@@ -4,20 +4,25 @@ import { libraryEntries, watchEvents } from "@schema";
 import { attempt, ok, type Result } from "@/result";
 import { runBatch, type Statement } from "@/db/kernel";
 import type { TrackingError } from "@/domain/errors";
-import { findMedia } from "@/domain/catalog/media";
+import { findMedia, type MediaRecord } from "@/domain/catalog/media";
 import { getUserTimeZone } from "@/domain/user";
 import { instantFor, type WatchInstant } from "@/domain/instant";
-import { buildWatchEvent, watchEventInsertWrite } from "./watch-events";
+import { buildWatchEvent, hasWatch, watchEventInsertWrite } from "./watch-events";
 import {
   buildEntry,
-  ensureEntryWrite,
+  entryForPlay,
   findEntry,
   upsertEntry,
   type EntryPatch,
   type LibraryEntryRecord,
 } from "./library-entries";
-import { deriveShowProgress, loadShowEpisodes, pickEpisodeToLog } from "./progress";
-import type { EpisodeRef } from "@/shared/tracking";
+import {
+  deriveShowProgress,
+  loadShowEpisodes,
+  pickEpisodeToLog,
+  resolveWatchedEpisodes,
+} from "./progress";
+import { episodeKey, type EpisodeRef } from "@/shared/tracking";
 
 export type WatchOutcome = { entry: LibraryEntryRecord; watchedEpisodeCount: number };
 
@@ -26,18 +31,60 @@ async function resolveInstant(userId: string, watchedAt?: number): Promise<Watch
   return instantFor(watchedAt ?? Date.now(), timeZone);
 }
 
+// A null count means the save did not touch plays.
+type SaveOutcome = { entry: LibraryEntryRecord; watchedEpisodeCount: number | null };
+
 // Validate media first so an unknown id is a clean 404 rather than an FK failure.
 export async function saveEntry(
   userId: string,
   mediaId: string,
   patch: EntryPatch,
-): Promise<Result<LibraryEntryRecord, TrackingError>> {
+): Promise<Result<SaveOutcome, TrackingError>> {
   const media = await findMedia(mediaId);
   if (!media.ok) return media;
 
   const prev = await findEntry(userId, mediaId);
   if (!prev.ok) return prev;
-  return upsertEntry(buildEntry(userId, mediaId, prev.value, patch));
+  const saved = await upsertEntry(buildEntry(userId, mediaId, prev.value, patch));
+  if (!saved.ok) return saved;
+  if (patch.filedStatus !== "completed")
+    return ok({ entry: saved.value, watchedEpisodeCount: null });
+
+  const completed = await completeWatches(userId, media.value);
+  if (!completed.ok) return completed;
+  return ok({ entry: saved.value, watchedEpisodeCount: completed.value });
+}
+
+// Filing a title as completed claims the user saw all of it, so the plays
+// follow: a movie with no play gets one, and a show gets one per aired episode
+// it lacks. The plays are undated, so the diary and stats invent no watch day.
+// Returns the watched episode count after the backfill.
+async function completeWatches(
+  userId: string,
+  media: MediaRecord,
+): Promise<Result<number, TrackingError>> {
+  if (media.mediaType === "movie") {
+    if (await hasWatch(userId, media.id)) return ok(1);
+    const written = await write([
+      watchEventInsertWrite(buildWatchEvent(userId, media, null, null)),
+    ]);
+    return written.ok ? ok(1) : written;
+  }
+
+  const { watched, aired, provisionalCount } = await loadShowEpisodes(userId, media.id);
+  const seen = new Set(
+    resolveWatchedEpisodes(watched, aired, provisionalCount).map((e) =>
+      episodeKey(e.seasonNumber, e.episodeNumber),
+    ),
+  );
+  const missing = aired.filter((e) => !seen.has(episodeKey(e.seasonNumber, e.episodeNumber)));
+  const after = deriveShowProgress([...watched, ...missing], aired, provisionalCount);
+  if (missing.length === 0) return ok(after.watchedEpisodeCount);
+
+  const written = await write(
+    missing.map((episode) => watchEventInsertWrite(buildWatchEvent(userId, media, null, episode))),
+  );
+  return written.ok ? ok(after.watchedEpisodeCount) : written;
 }
 
 export async function removeEntry(
@@ -59,7 +106,6 @@ export async function removeEntry(
   return ok(undefined);
 }
 
-// Ensure the library row exists without disturbing filed intent.
 export async function recordWatch(
   userId: string,
   mediaId: string,
@@ -71,12 +117,12 @@ export async function recordWatch(
 
   const prev = await findEntry(userId, mediaId);
   if (!prev.ok) return prev;
-  const entry = prev.value ?? buildEntry(userId, mediaId, null, {});
+  const { entry, write: entryWrite } = entryForPlay(userId, mediaId, prev.value);
   const instant = await resolveInstant(userId, watchedAt);
 
   if (media.value.mediaType === "movie") {
     const event = buildWatchEvent(userId, media.value, instant, null);
-    const written = await write([ensureEntryWrite(entry), watchEventInsertWrite(event)]);
+    const written = await write([entryWrite, watchEventInsertWrite(event)]);
     if (!written.ok) return written;
     return ok({ entry, watchedEpisodeCount: 1 });
   }
@@ -95,7 +141,7 @@ export async function recordWatch(
     : deriveShowProgress(watched, aired, provisionalCount + 1);
 
   const event = buildWatchEvent(userId, media.value, instant, picked.value);
-  const written = await write([ensureEntryWrite(entry), watchEventInsertWrite(event)]);
+  const written = await write([entryWrite, watchEventInsertWrite(event)]);
   if (!written.ok) return written;
   return ok({ entry, watchedEpisodeCount: after.watchedEpisodeCount });
 }

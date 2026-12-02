@@ -1,6 +1,7 @@
 import * as v from "valibot";
 import { tmdbFetch } from "./client";
 import { Id, NonEmptyStr, NullNum, NullStr, looseArray, parse } from "./parse";
+import { genreNames } from "@/shared/tmdb-genres";
 import type { FilmographyEntry, PersonCrewEntry, PersonDetail } from "@/shared/types/metadata";
 
 // Credits carry a stable credit_id (the view key) and must be movie/tv; person
@@ -17,6 +18,8 @@ const Credit = v.object({
   release_date: NullStr,
   first_air_date: NullStr,
   poster_path: NullStr,
+  // A malformed genre list costs the credit its genres, not the credit itself.
+  genre_ids: v.fallback(v.array(v.number()), []),
 });
 
 const Person = v.object({
@@ -49,6 +52,7 @@ function base(credit: CreditPayload): FilmographyEntry | null {
     subtitle: null,
     date: credit.release_date ?? credit.first_air_date,
     posterPath: credit.poster_path,
+    genres: genreNames(credit.genre_ids),
   };
 }
 

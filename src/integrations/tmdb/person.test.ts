@@ -51,4 +51,22 @@ describe("parsePersonDetail", () => {
     expect(detail.acting.map((entry) => entry.creditId)).toEqual(["keep"]);
     expect(detail.scalars).toMatchObject({ name: "Someone", imdbId: null });
   });
+
+  it("names a credit's genres and survives a malformed genre list", () => {
+    const detail = parsePersonDetail({
+      name: "Someone",
+      combined_credits: {
+        cast: [
+          credit({ credit_id: "action", genre_ids: [28, 18, 999_999] }),
+          credit({ credit_id: "broken", genre_ids: "not a list" }),
+        ],
+        crew: [],
+      },
+    });
+
+    expect(detail.acting.map((entry) => [entry.creditId, entry.genres])).toEqual([
+      ["action", ["action", "drama"]],
+      ["broken", []],
+    ]);
+  });
 });

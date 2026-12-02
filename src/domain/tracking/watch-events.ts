@@ -1,4 +1,4 @@
-import { and, eq, inArray } from "drizzle-orm";
+import { and, count, eq, inArray, max } from "drizzle-orm";
 import { db } from "void/db";
 import { watchEvents } from "@schema";
 import { selectByIds, type Statement } from "@/db/kernel";
@@ -10,11 +10,12 @@ export type WatchEventInsert = typeof watchEvents.$inferInsert;
 
 // A null episode is a provisional show watch: a real "I watched an episode"
 // fact logged before the catalog knew which episode. The progress core resolves
-// it onto the earliest unwatched aired row at read time.
+// it onto the earliest unwatched aired row at read time. A null instant is an
+// undated play: the user watched it at no known time, so dated views skip it.
 export function buildWatchEvent(
   userId: string,
   media: MediaRecord,
-  instant: WatchInstant,
+  instant: WatchInstant | null,
   episode: EpisodeRef | null,
 ): WatchEventInsert {
   return {
@@ -24,9 +25,9 @@ export function buildWatchEvent(
     mediaType: media.mediaType,
     seasonNumber: episode?.seasonNumber ?? null,
     episodeNumber: episode?.episodeNumber ?? null,
-    watchedAt: instant.watchedAt,
-    watchedOn: instant.watchedOn,
-    utcOffsetMinutes: instant.utcOffsetMinutes,
+    watchedAt: instant?.watchedAt ?? null,
+    watchedOn: instant?.watchedOn ?? null,
+    utcOffsetMinutes: instant?.utcOffsetMinutes ?? null,
     createdAt: Date.now(),
   };
 }
@@ -44,6 +45,17 @@ export async function hasWatch(userId: string, mediaId: string): Promise<boolean
     .where(and(eq(watchEvents.userId, userId), eq(watchEvents.mediaId, mediaId)))
     .limit(1);
   return rows.length > 0;
+}
+
+// lastWatchedAt is null when no play is dated.
+export type WatchTally = { plays: number; lastWatchedAt: number | null };
+
+export async function watchTally(userId: string, mediaId: string): Promise<WatchTally> {
+  const [row] = await db
+    .select({ plays: count(), lastWatchedAt: max(watchEvents.watchedAt) })
+    .from(watchEvents)
+    .where(and(eq(watchEvents.userId, userId), eq(watchEvents.mediaId, mediaId)));
+  return { plays: row?.plays ?? 0, lastWatchedAt: row?.lastWatchedAt ?? null };
 }
 
 // The titles among mediaIds the user has logged any watch for.

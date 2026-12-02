@@ -14,7 +14,7 @@ const hidden = computed(() => props.companies.length - LIMIT);
   <span>
     <template v-for="(company, index) in shown" :key="company.href">
       <span v-if="index > 0" class="text-fg-subtle" aria-hidden="true"> · </span>
-      <Link :href="company.href" class="company-link">{{ company.name }}</Link>
+      <Link :href="company.href" class="detail-link">{{ company.name }}</Link>
     </template>
     <template v-if="hidden > 0 && !open">
       <span class="text-fg-subtle" aria-hidden="true"> · </span>

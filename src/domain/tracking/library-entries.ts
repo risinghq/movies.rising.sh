@@ -75,8 +75,24 @@ function entryUpsertWrite(row: LibraryEntryRecord): Statement {
     });
 }
 
+// The entry a new play writes. A play on a paused or dropped title means the
+// user picked it back up, so it refiles the title as watching. Any other filed
+// status or score stays as the user set it.
+export function entryForPlay(
+  userId: string,
+  mediaId: string,
+  prev: LibraryEntryRecord | null,
+): { entry: LibraryEntryRecord; write: Statement } {
+  if (prev?.filedStatus === "paused" || prev?.filedStatus === "dropped") {
+    const entry = buildEntry(userId, mediaId, prev, { filedStatus: "watching" });
+    return { entry, write: entryUpsertWrite(entry) };
+  }
+  const entry = prev ?? buildEntry(userId, mediaId, null, {});
+  return { entry, write: ensureEntryWrite(entry) };
+}
+
 // Registers a title without overwriting an existing filed status or score.
-export function ensureEntryWrite(row: LibraryEntryRecord): Statement {
+function ensureEntryWrite(row: LibraryEntryRecord): Statement {
   return db
     .insert(libraryEntries)
     .values(row)

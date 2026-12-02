@@ -7,13 +7,14 @@ import { useToast } from "@/composables/useToast";
 import { useHydrationPoll } from "@/composables/useHydrationPoll";
 import CompanyLinks from "@/components/media/CompanyLinks.vue";
 import EpisodeList from "@/components/media/EpisodeList.vue";
-import FavoriteButton from "@/components/media/FavoriteButton.vue";
+import FavoriteButton from "@/components/FavoriteButton.vue";
 import MediaHeader from "@/components/media/MediaHeader.vue";
-import { LIBRARY_STATUSES } from "@/shared/library-status";
+import TrackingPanel from "@/components/media/TrackingPanel.vue";
+import type { LibraryStatus } from "@/shared/library-status";
 import { airedText, episodeSummary, runtimeText } from "@/shared/format-media";
 import { mediaStatusLabel } from "@/shared/media-status";
 import type { EpisodeRecord, SeasonEpisodes, SeasonSummary } from "@/domain/catalog/episodes";
-import type { ShowViewDto } from "@/shared/tracking";
+import type { ShowProgressDto, ShowViewDto } from "@/shared/tracking";
 import { companySlug, type CompanyKind } from "@/shared/company";
 import { languageName } from "@/shared/locale";
 
@@ -30,6 +31,8 @@ const episodeTotal = ref(props.media.episodeCount);
 const episodeHydrationError = ref(props.media.episodesError);
 
 const watchedKeys = ref<string[]>([...props.watchedEpisodeKeys]);
+const showProgress = ref<ShowProgressDto | null>(props.showProgress);
+const movieTally = ref({ ...props.movieTally });
 const canLogEpisodes = computed(() => !!props.user);
 const isShow = props.media.mediaType === "show";
 
@@ -67,6 +70,7 @@ function applyShowView(view: ShowViewDto) {
   episodeTotal.value = view.episodeCount;
   watchedKeys.value = view.watchedKeys;
   episodeHydrationError.value = view.episodesError;
+  showProgress.value = view.progress;
 }
 
 const { start: startHydrationPoll } = useHydrationPoll<ShowViewDto>({
@@ -79,55 +83,55 @@ const showAwaitingEpisodes = computed(
   () => isShow && seasons.value.length === 0 && !episodeHydrationError.value,
 );
 
+// The server owns which episode is next and which marks a play resolves onto,
+// so every show play refreshes the view instead of guessing them here.
+const refreshing = ref(false);
+async function refreshShowView() {
+  refreshing.value = true;
+  try {
+    applyShowView(await fetchShowView());
+  } catch {
+    // The count already updated; the marks catch up on the next load.
+  } finally {
+    refreshing.value = false;
+  }
+}
+
 async function onLogEpisode(seasonNumber: number, episodeNumber: number) {
-  const ok = await logEpisode(seasonNumber, episodeNumber);
-  if (!ok) return;
-  const k = `${seasonNumber}:${episodeNumber}`;
-  if (!watchedKeys.value.includes(k)) watchedKeys.value = [...watchedKeys.value, k];
+  if (await logEpisode(seasonNumber, episodeNumber)) await refreshShowView();
 }
 
 async function onUnlogEpisode(seasonNumber: number, episodeNumber: number) {
-  const ok = await unwatch(seasonNumber, episodeNumber);
-  if (!ok) return;
-  const k = `${seasonNumber}:${episodeNumber}`;
-  watchedKeys.value = watchedKeys.value.filter((key) => key !== k);
+  if (await unwatch(seasonNumber, episodeNumber)) await refreshShowView();
 }
 
-// Require a second click before discarding watch history. The delay replaces a
-// confirmation modal for this destructive action.
-const confirmRemove = ref(false);
-let confirmTimer: ReturnType<typeof setTimeout> | undefined;
-function onRemoveClick() {
-  if (!confirmRemove.value) {
-    confirmRemove.value = true;
-    clearTimeout(confirmTimer);
-    confirmTimer = setTimeout(() => (confirmRemove.value = false), 3000);
+async function onRemove() {
+  if (!(await untrack())) return;
+  watchedKeys.value = [];
+  movieTally.value = { plays: 0, lastWatchedAt: null };
+  if (isShow) await refreshShowView();
+  toast.info("removed from your library");
+}
+
+async function onLog() {
+  if (!(await logWatch())) return;
+  if (isShow) {
+    await refreshShowView();
     return;
   }
-  clearTimeout(confirmTimer);
-  confirmRemove.value = false;
-  void onUntrack();
-}
-async function onUntrack() {
-  const removed = await untrack();
-  if (removed) {
-    watchedKeys.value = [];
-    toast.info("removed from your library");
-  }
+  movieTally.value = { plays: movieTally.value.plays + 1, lastWatchedAt: Date.now() };
 }
 
-async function onQuickLogEpisode() {
-  const ok = await logWatch();
-  if (!ok) return;
-  // A provisional quick-log on a not-yet-hydrated show: refresh once so watched
-  // marks reflect the new event without waiting for the next poll tick.
-  if (showAwaitingEpisodes.value) {
-    try {
-      applyShowView(await fetchShowView());
-    } catch {
-      // Transient; the background poll (if running) will catch up.
-    }
-  }
+async function onSetStatus(status: LibraryStatus) {
+  if (!(await setStatus(status))) return;
+  // Completing a title fills its missing plays on the server.
+  if (status !== "completed") return;
+  if (isShow) await refreshShowView();
+  else if (movieTally.value.plays === 0) movieTally.value = { plays: 1, lastWatchedAt: null };
+}
+
+function onRate(value: number) {
+  void setScore(value);
 }
 
 const {
@@ -154,7 +158,8 @@ const {
         id: props.libraryEntry.id,
         filedStatus: props.libraryEntry.filedStatus,
         score100: props.libraryEntry.score100,
-        watchedEpisodeCount: props.watchedEpisodeCount,
+        watchedEpisodeCount:
+          props.showProgress?.watchedEpisodeCount ?? (props.movieTally.plays > 0 ? 1 : 0),
         updatedAt: Date.now(),
       }
     : null,
@@ -183,23 +188,11 @@ const aired = computed(() => {
 });
 const showOtherTitles = ref(false);
 
-const logLabel = computed(() => {
-  if (saving.value) return "saving…";
-  if (!isShow) return watchedCount.value > 0 ? "log a rewatch" : "log watch";
-  return canLogEpisode.value ? "+1 episode" : "all episodes logged";
-});
-
-async function onStatusChange(e: Event) {
-  const target = e.target as HTMLSelectElement;
-  const saved = await setStatus(target.value as (typeof LIBRARY_STATUSES)[number]);
-  if (!saved) target.value = displayStatus.value ?? "";
-}
-
-async function onScoreChange(e: Event) {
-  const target = e.target as HTMLInputElement;
-  const saved = await setScore(Number(target.value));
-  if (!saved) target.value = displayScore.value === null ? "" : String(displayScore.value);
-}
+// The panel counts aired episodes: an announced episode cannot be watched yet.
+const panelEpisodeTotal = computed(
+  () => showProgress.value?.airedEpisodeCount ?? episodeTotal.value,
+);
+const panelCanLog = computed(() => canLogEpisode.value && !showProgress.value?.complete);
 
 onMounted(() => {
   if (showAwaitingEpisodes.value) startHydrationPoll();
@@ -210,7 +203,11 @@ onMounted(() => {
   <main class="flex-1">
     <MediaHeader :media="liveMedia" page="overview">
       <template #actions>
-        <FavoriteButton :media-id="media.id" :initial="isFavorited" :logged-in="!!user" />
+        <FavoriteButton
+          :target="{ type: 'media', mediaId: media.id }"
+          :initial="isFavorited"
+          :logged-in="!!user"
+        />
         <span
           v-if="entry"
           class="title-action"
@@ -231,70 +228,24 @@ onMounted(() => {
       class="container w-full grid gap-7 pt-4 pb-10 sm:(pt-6 pb-16) lg:(grid-cols-[minmax(0,1fr)_20rem] gap-x-16 gap-y-6 items-start)"
     >
       <!-- Setting status, rating, or watch progress registers the title in the library. -->
-      <aside v-if="user" class="flex flex-col gap-1.5 lg:(col-start-2 row-start-1 gap-2)">
-        <section
-          aria-label="your tracking"
-          class="flex flex-col gap-3.5 rounded-lg border border-border bg-bg-subtle p-3.5 sm:p-4 font-mono"
-        >
-          <div class="flex items-center gap-2 sm:gap-2.5">
-            <select
-              :value="displayStatus ?? ''"
-              :disabled="saving"
-              class="select flex-1 min-w-0"
-              aria-label="library status"
-              @change="onStatusChange"
-            >
-              <option value="" disabled>not tracking</option>
-              <option v-for="status in LIBRARY_STATUSES" :key="status" :value="status">
-                {{ status }}
-              </option>
-            </select>
-            <input
-              type="number"
-              inputmode="numeric"
-              :min="0"
-              :max="scoreMax"
-              :value="displayScore ?? ''"
-              placeholder="0"
-              :disabled="saving"
-              class="number"
-              aria-label="your rating"
-              @change="onScoreChange"
-            />
-            <span class="text-xs text-fg-subtle">/ {{ scoreMax }}</span>
-          </div>
-
-          <div class="flex flex-col gap-2">
-            <span class="text-xs text-fg-subtle">
-              <template v-if="isShow">
-                <span class="text-fg">{{ watchedCount }}</span>
-                <template v-if="episodeTotal !== null"> / {{ episodeTotal }}</template>
-                episodes
-              </template>
-              <template v-else-if="watchedCount > 0">watched</template>
-              <template v-else>not watched yet</template>
-            </span>
-            <button
-              type="button"
-              class="h-11 sm:h-10 rounded-md bg-fg text-bg text-sm font-semibold transition-colors hover:bg-fg/90 disabled:opacity-60 focus-ring"
-              :disabled="saving || (isShow && !canLogEpisode)"
-              @click="isShow ? onQuickLogEpisode() : logWatch()"
-            >
-              {{ logLabel }}
-            </button>
-          </div>
-        </section>
-
-        <button
-          v-if="entry"
-          type="button"
-          class="self-end min-h-9 sm:min-h-0 px-0.5 py-1 font-mono text-xs transition-colors hover:text-red-400 disabled:opacity-60 focus-ring"
-          :class="confirmRemove ? 'text-red-400' : 'text-fg-subtle'"
-          :disabled="saving"
-          @click="onRemoveClick"
-        >
-          {{ confirmRemove ? "confirm?" : "remove" }}
-        </button>
+      <aside v-if="user" class="lg:(col-start-2 row-start-1)">
+        <TrackingPanel
+          :is-show="isShow"
+          :status="displayStatus"
+          :watched-count="watchedCount"
+          :episode-total="panelEpisodeTotal"
+          :next-episode="showProgress?.nextEpisode ?? null"
+          :can-log-episode="panelCanLog"
+          :movie-plays="movieTally.plays"
+          :last-watched-at="movieTally.lastWatchedAt"
+          :score="displayScore"
+          :score-max="scoreMax"
+          :busy="saving || refreshing"
+          @log="onLog"
+          @set-status="onSetStatus"
+          @rate="onRate"
+          @remove="onRemove"
+        />
       </aside>
 
       <section
@@ -303,8 +254,17 @@ onMounted(() => {
       >
         <h2 class="mb-3 text-[0.8125rem] font-medium text-fg-muted">details</h2>
         <dl
-          class="grid grid-cols-[5.25rem_minmax(0,1fr)] sm:grid-cols-[6rem_minmax(0,1fr)] gap-x-3 sm:gap-x-4 gap-y-2.5 leading-normal"
+          class="grid grid-cols-[6.5rem_minmax(0,1fr)] sm:grid-cols-[7rem_minmax(0,1fr)] gap-x-3 sm:gap-x-4 gap-y-2.5 leading-normal"
         >
+          <template v-for="credit in keyCredits" :key="credit.role">
+            <dt class="text-fg-subtle">{{ credit.role }}</dt>
+            <dd>
+              <template v-for="(person, i) in credit.people" :key="person.slug">
+                <template v-if="i > 0">, </template>
+                <Link :href="`/person/${person.slug}`" class="detail-link">{{ person.name }}</Link>
+              </template>
+            </dd>
+          </template>
           <template v-if="seasonsText">
             <dt class="text-fg-subtle">episodes</dt>
             <dd>{{ seasonsText }}</dd>
@@ -334,7 +294,7 @@ onMounted(() => {
             <dd>{{ aired }}</dd>
           </template>
           <template v-if="media.certification">
-            <dt class="text-fg-subtle">rating</dt>
+            <dt class="text-fg-subtle">age rating</dt>
             <dd>{{ media.certification }}</dd>
           </template>
         </dl>
@@ -355,7 +315,7 @@ onMounted(() => {
           </button>
           <dl
             v-if="showOtherTitles"
-            class="mt-2 grid grid-cols-[5.25rem_minmax(0,1fr)] sm:grid-cols-[6rem_minmax(0,1fr)] gap-x-3 sm:gap-x-4 gap-y-1.5"
+            class="mt-2 grid grid-cols-[6.5rem_minmax(0,1fr)] sm:grid-cols-[7rem_minmax(0,1fr)] gap-x-3 sm:gap-x-4 gap-y-1.5"
           >
             <template v-for="t in altTitles" :key="t.languageCode">
               <dt class="text-fg-subtle uppercase">{{ t.languageCode }}</dt>

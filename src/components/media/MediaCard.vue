@@ -65,7 +65,9 @@ const year = computed(() => (props.releaseDate ? new Date(props.releaseDate).get
         <div class="flex items-center gap-2 text-xs text-fg-subtle font-mono">
           <span v-if="year">{{ year }}</span>
           <span v-if="year && voteAverage" aria-hidden="true">·</span>
-          <span v-if="voteAverage">★ {{ (voteAverage / 2).toFixed(1) }}</span>
+          <span v-if="voteAverage" title="TMDB rating, out of 10"
+            >TMDB {{ voteAverage.toFixed(1) }}/10</span
+          >
         </div>
       </slot>
 

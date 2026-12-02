@@ -1,11 +1,11 @@
 import { defineHandler } from "void";
 import { requireAuth } from "void/auth";
-import { attempt, err, ok, type Result } from "@/result";
+import { err, ok, type Result } from "@/result";
 import type { TrackingError } from "@/domain/errors";
 import { httpStatusFor } from "@/domain/errors";
 import { entriesWithProgress } from "@/domain/tracking/library-entries";
 import { removeEntry, saveEntry } from "@/domain/tracking/commands";
-import { parseMediaRef, resolveMediaId } from "@/services/media-catalog";
+import { parseMediaRef, resolveMediaId, resolveMediaRef } from "@/services/media-catalog";
 import type { MediaRef } from "@/shared/tracking";
 import { parseLibraryStatus, type LibraryStatus } from "@/shared/library-status";
 
@@ -61,32 +61,24 @@ export const POST = defineHandler(async (c) => {
   }
 
   const { media, filedStatus, score100 } = parsed.value;
-  const resolved = await attempt(resolveMediaId(media), (cause): TrackingError => ({
-    kind: "invalid_payload",
-    field: "media",
-    reason: String(cause),
-  }));
+  const resolved = await resolveMediaId(media);
   if (!resolved.ok) return c.json({ error: resolved.error }, httpStatusFor(resolved.error));
 
   const result = await saveEntry(user.id, resolved.value, { filedStatus, score100 });
   if (!result.ok) {
     return c.json({ error: result.error }, httpStatusFor(result.error));
   }
-  return c.json({ ok: true, entry: result.value });
+  const { entry, watchedEpisodeCount } = result.value;
+  return c.json(
+    watchedEpisodeCount === null ? { ok: true, entry } : { ok: true, entry, watchedEpisodeCount },
+  );
 });
 
 export const DELETE = defineHandler(async (c) => {
   const user = requireAuth(c);
   const body = await c.req.json<Record<string, unknown>>();
 
-  const ref = parseMediaRef(body.media);
-  if (!ref.ok) return c.json({ error: ref.error }, httpStatusFor(ref.error));
-
-  const resolved = await attempt(resolveMediaId(ref.value), (cause): TrackingError => ({
-    kind: "invalid_payload",
-    field: "media",
-    reason: String(cause),
-  }));
+  const resolved = await resolveMediaRef(body.media);
   if (!resolved.ok) return c.json({ error: resolved.error }, httpStatusFor(resolved.error));
 
   const result = await removeEntry(user.id, resolved.value);
