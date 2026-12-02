@@ -14,7 +14,7 @@ import {
   type TmdbMediaResult,
   type TmdbPersonResult,
 } from "@/integrations/tmdb";
-import { err, ok, type Result } from "@/result";
+import { attempt, err, ok, type Result } from "@/result";
 import type { TrackingError } from "@/domain/errors";
 import type { MediaRef } from "@/shared/tracking";
 
@@ -161,8 +161,17 @@ export function parseMediaRef(value: unknown): Result<MediaRef, TrackingError> {
 }
 
 // Search candidates are cached on demand; bare ids are validated by commands.
-export async function resolveMediaId(ref: MediaRef): Promise<string> {
-  if (typeof ref === "string") return ref;
-  if (ref.cachedMediaId) return ref.cachedMediaId;
-  return (await cacheMediaSelection(ref)).mediaId;
+export async function resolveMediaId(ref: MediaRef): Promise<Result<string, TrackingError>> {
+  if (typeof ref === "string") return ok(ref);
+  if (ref.cachedMediaId) return ok(ref.cachedMediaId);
+  return attempt(
+    cacheMediaSelection(ref).then((cached) => cached.mediaId),
+    (cause): TrackingError => ({ kind: "invalid_payload", field: "media", reason: String(cause) }),
+  );
+}
+
+/** Parses the `media` field of a tracking request and resolves it to a media id. */
+export async function resolveMediaRef(value: unknown): Promise<Result<string, TrackingError>> {
+  const ref = parseMediaRef(value);
+  return ref.ok ? resolveMediaId(ref.value) : ref;
 }

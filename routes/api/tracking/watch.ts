@@ -1,9 +1,9 @@
 import { defineHandler } from "void";
 import { requireAuth } from "void/auth";
-import { attempt } from "@/result";
+import { err, ok, type Result } from "@/result";
 import { httpStatusFor, type TrackingError } from "@/domain/errors";
 import { recordWatch, unwatchEpisode } from "@/domain/tracking/commands";
-import { parseMediaRef, resolveMediaId } from "@/services/media-catalog";
+import { resolveMediaRef } from "@/services/media-catalog";
 import type { EpisodeRef } from "@/shared/tracking";
 
 type Body = {
@@ -13,36 +13,35 @@ type Body = {
   watchedAt?: unknown;
 };
 
+function parseEpisode(body: Body): Result<EpisodeRef, TrackingError> {
+  if (typeof body.seasonNumber !== "number" || typeof body.episodeNumber !== "number") {
+    return err({
+      kind: "invalid_payload",
+      field: "episode",
+      reason: "seasonNumber and episodeNumber must both be numbers",
+    });
+  }
+  return ok({ seasonNumber: body.seasonNumber, episodeNumber: body.episodeNumber });
+}
+
+// A watch without an episode logs a movie play or the next episode of a show.
+function parseOptionalEpisode(body: Body): Result<EpisodeRef | undefined, TrackingError> {
+  if (body.seasonNumber === undefined && body.episodeNumber === undefined) return ok(undefined);
+  return parseEpisode(body);
+}
+
 export const POST = defineHandler(async (c) => {
   const user = requireAuth(c);
   const body = await c.req.json<Body>();
 
-  const ref = parseMediaRef(body.media);
-  if (!ref.ok) return c.json({ error: ref.error }, httpStatusFor(ref.error));
-
-  const resolved = await attempt(resolveMediaId(ref.value), (cause): TrackingError => ({
-    kind: "invalid_payload",
-    field: "media",
-    reason: String(cause),
-  }));
+  const episode = parseOptionalEpisode(body);
+  if (!episode.ok) return c.json({ error: episode.error }, httpStatusFor(episode.error));
+  const resolved = await resolveMediaRef(body.media);
   if (!resolved.ok) return c.json({ error: resolved.error }, httpStatusFor(resolved.error));
-
-  let episode: EpisodeRef | undefined;
-  if (body.seasonNumber !== undefined || body.episodeNumber !== undefined) {
-    if (typeof body.seasonNumber !== "number" || typeof body.episodeNumber !== "number") {
-      const error: TrackingError = {
-        kind: "invalid_payload",
-        field: "episode",
-        reason: "seasonNumber and episodeNumber must both be numbers",
-      };
-      return c.json({ error }, httpStatusFor(error));
-    }
-    episode = { seasonNumber: body.seasonNumber, episodeNumber: body.episodeNumber };
-  }
 
   const watchedAt = typeof body.watchedAt === "number" ? body.watchedAt : undefined;
 
-  const result = await recordWatch(user.id, resolved.value, episode, watchedAt);
+  const result = await recordWatch(user.id, resolved.value, episode.value, watchedAt);
   if (!result.ok) {
     return c.json({ error: result.error }, httpStatusFor(result.error));
   }
@@ -60,29 +59,12 @@ export const DELETE = defineHandler(async (c) => {
   const user = requireAuth(c);
   const body = await c.req.json<Body>();
 
-  const ref = parseMediaRef(body.media);
-  if (!ref.ok) return c.json({ error: ref.error }, httpStatusFor(ref.error));
-
-  if (typeof body.seasonNumber !== "number" || typeof body.episodeNumber !== "number") {
-    const error: TrackingError = {
-      kind: "invalid_payload",
-      field: "episode",
-      reason: "seasonNumber and episodeNumber must both be numbers",
-    };
-    return c.json({ error }, httpStatusFor(error));
-  }
-
-  const resolved = await attempt(resolveMediaId(ref.value), (cause): TrackingError => ({
-    kind: "invalid_payload",
-    field: "media",
-    reason: String(cause),
-  }));
+  const episode = parseEpisode(body);
+  if (!episode.ok) return c.json({ error: episode.error }, httpStatusFor(episode.error));
+  const resolved = await resolveMediaRef(body.media);
   if (!resolved.ok) return c.json({ error: resolved.error }, httpStatusFor(resolved.error));
 
-  const result = await unwatchEpisode(user.id, resolved.value, {
-    seasonNumber: body.seasonNumber,
-    episodeNumber: body.episodeNumber,
-  });
+  const result = await unwatchEpisode(user.id, resolved.value, episode.value);
   if (!result.ok) return c.json({ error: result.error }, httpStatusFor(result.error));
 
   return c.json({
