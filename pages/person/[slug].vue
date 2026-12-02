@@ -10,6 +10,7 @@ import {
 } from "@/domain/catalog/filmography";
 import { useUrlState } from "@/composables/useUrlState";
 import FavoriteButton from "@/components/FavoriteButton.vue";
+import FilmographyFilters from "@/components/person/FilmographyFilters.vue";
 import FilmographySection from "@/components/person/FilmographySection.vue";
 import PersonBio from "@/components/person/PersonBio.vue";
 import { tmdbImage } from "@/shared/tmdb-image";
@@ -82,12 +83,6 @@ function clearFilters() {
   type.value = "all";
   genre.value = "";
 }
-
-const chip =
-  "shrink-0 px-2.5 py-1 rounded-md text-xs font-mono transition-colors focus-ring whitespace-nowrap";
-function chipClass(active: boolean) {
-  return active ? "bg-bg-muted text-fg" : "text-fg-muted hover:text-fg";
-}
 </script>
 
 <template>
@@ -139,49 +134,14 @@ function chipClass(active: boolean) {
     </header>
 
     <div class="container flex flex-col gap-8 pt-4 pb-10 sm:pb-16">
-      <div class="flex flex-col gap-2" role="group" aria-label="filter credits">
-        <div v-if="seenCount || hasBothTypes" class="flex flex-wrap items-center gap-x-4 gap-y-2">
-          <div v-if="seenCount" class="flex items-center gap-1">
-            <button
-              v-for="option in ['all', 'seen']"
-              :key="option"
-              type="button"
-              :class="[chip, chipClass(seen === option)]"
-              :aria-pressed="seen === option"
-              @click="seen = option"
-            >
-              {{ option === "seen" ? `seen · ${seenCount}` : "all" }}
-            </button>
-          </div>
-          <div v-if="hasBothTypes" class="flex items-center gap-1">
-            <button
-              v-for="option in ['all', 'movie', 'show']"
-              :key="option"
-              type="button"
-              :class="[chip, chipClass(type === option)]"
-              :aria-pressed="type === option"
-              @click="type = option"
-            >
-              {{ option === "all" ? "movies + shows" : `${option}s` }}
-            </button>
-          </div>
-        </div>
-        <div
-          v-if="genres.length > 1"
-          class="flex gap-1 overflow-x-auto sm:flex-wrap -mx-4 px-4 sm:(mx-0 px-0) chip-row"
-        >
-          <button
-            v-for="g in genres"
-            :key="g.genre"
-            type="button"
-            :class="[chip, chipClass(genre === g.genre)]"
-            :aria-pressed="genre === g.genre"
-            @click="genre = genre === g.genre ? '' : g.genre"
-          >
-            {{ g.genre }} <span class="text-fg-subtle">{{ g.count }}</span>
-          </button>
-        </div>
-      </div>
+      <FilmographyFilters
+        v-model:seen="seen"
+        v-model:type="type"
+        v-model:genre="genre"
+        :seen-count="seenCount"
+        :has-both-types="hasBothTypes"
+        :genres="genres"
+      />
 
       <FilmographySection
         v-for="section in shownSections"
@@ -199,13 +159,3 @@ function chipClass(active: boolean) {
     </div>
   </main>
 </template>
-
-<style scoped>
-.chip-row {
-  scrollbar-width: none;
-}
-
-.chip-row::-webkit-scrollbar {
-  display: none;
-}
-</style>

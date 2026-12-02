@@ -32,7 +32,7 @@ async function resolveInstant(userId: string, watchedAt?: number): Promise<Watch
 }
 
 // A null count means the save did not touch plays.
-export type SaveOutcome = { entry: LibraryEntryRecord; watchedEpisodeCount: number | null };
+type SaveOutcome = { entry: LibraryEntryRecord; watchedEpisodeCount: number | null };
 
 // Validate media first so an unknown id is a clean 404 rather than an FK failure.
 export async function saveEntry(

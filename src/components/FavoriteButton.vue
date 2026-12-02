@@ -3,9 +3,7 @@ import { ref } from "vue";
 import { useRouter } from "@void/vue";
 
 // The body /api/user/favorites takes for a title or a person.
-export type FavoriteTarget =
-  | { type: "media"; mediaId: string }
-  | { type: "person"; personId: string };
+type FavoriteTarget = { type: "media"; mediaId: string } | { type: "person"; personId: string };
 
 const props = defineProps<{
   target: FavoriteTarget;

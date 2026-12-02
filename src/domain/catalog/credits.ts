@@ -124,7 +124,7 @@ export async function listCast(
   return query;
 }
 
-export type KeyCredit = { role: string; people: { name: string; slug: string }[] };
+type KeyCredit = { role: string; people: { name: string; slug: string }[] };
 
 // The names a viewer looks for beside the title. A show changes directors and
 // writers from episode to episode, so its creators stand in for both.

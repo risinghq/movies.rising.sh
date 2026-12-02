@@ -8,7 +8,7 @@ export type FilmographyFilter = {
   genre: string;
 };
 
-export type GenreCount = { genre: string; count: number };
+type GenreCount = { genre: string; count: number };
 
 // One title counts once even when the person acted in it and directed it.
 function uniqueTitles(sections: FilmographySectionView[]): FilmographyView[] {
