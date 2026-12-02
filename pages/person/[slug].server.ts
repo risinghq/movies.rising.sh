@@ -74,6 +74,8 @@ export const loader = defineHandler(async (c) => {
       // A title outside the catalog links by its TMDB slug; the title page
       // caches it on first visit.
       slug: row?.slug ?? slugify(e.title, e.tmdbId),
+      mediaType: e.mediaType,
+      genres: e.genres,
       seen: row ? watched.has(row.id) : false,
     };
   };

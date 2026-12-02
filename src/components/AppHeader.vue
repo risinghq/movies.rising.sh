@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { nextTick, ref } from "vue";
-import { Link } from "@void/vue";
+import { computed, nextTick, ref } from "vue";
+import { Link, useRouter } from "@void/vue";
 import LogoMark from "@/components/brand/LogoMark.vue";
 import HeaderAccountMenu from "@/components/HeaderAccountMenu.vue";
 import HeaderMobileMenu from "@/components/HeaderMobileMenu.vue";
@@ -18,6 +18,9 @@ const searchBoxRef = ref<InstanceType<typeof HeaderSearchBox> | null>(null);
 const logoRef = ref<InstanceType<typeof LogoMark> | null>(null);
 const showMobileMenu = ref(false);
 const searchExpanded = ref(false);
+// The search page has its own input; a second one in the header competes with it.
+const router = useRouter();
+const onSearchPage = computed(() => router.path === "/search");
 
 function openPalette() {
   emit("openPalette");
@@ -57,10 +60,12 @@ function handleSearchBlur() {
       </Link>
 
       <HeaderSearchBox
+        v-if="!onSearchPage"
         ref="searchBoxRef"
         :class="searchExpanded ? 'flex-1 min-w-0' : 'hidden sm:block'"
         @blur="handleSearchBlur"
       />
+      <div v-else class="hidden sm:block" aria-hidden="true" />
 
       <button
         v-if="searchExpanded"
@@ -84,6 +89,7 @@ function handleSearchBlur() {
 
       <template v-if="!searchExpanded">
         <button
+          v-if="!onSearchPage"
           type="button"
           class="sm:hidden size-11 grid place-items-center rounded-lg text-fg hover:bg-fg/6 focus-ring"
           aria-label="search"

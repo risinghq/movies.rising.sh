@@ -10,11 +10,12 @@ export type WatchEventInsert = typeof watchEvents.$inferInsert;
 
 // A null episode is a provisional show watch: a real "I watched an episode"
 // fact logged before the catalog knew which episode. The progress core resolves
-// it onto the earliest unwatched aired row at read time.
+// it onto the earliest unwatched aired row at read time. A null instant is an
+// undated play: the user watched it at no known time, so dated views skip it.
 export function buildWatchEvent(
   userId: string,
   media: MediaRecord,
-  instant: WatchInstant,
+  instant: WatchInstant | null,
   episode: EpisodeRef | null,
 ): WatchEventInsert {
   return {
@@ -24,9 +25,9 @@ export function buildWatchEvent(
     mediaType: media.mediaType,
     seasonNumber: episode?.seasonNumber ?? null,
     episodeNumber: episode?.episodeNumber ?? null,
-    watchedAt: instant.watchedAt,
-    watchedOn: instant.watchedOn,
-    utcOffsetMinutes: instant.utcOffsetMinutes,
+    watchedAt: instant?.watchedAt ?? null,
+    watchedOn: instant?.watchedOn ?? null,
+    utcOffsetMinutes: instant?.utcOffsetMinutes ?? null,
     createdAt: Date.now(),
   };
 }

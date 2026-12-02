@@ -72,7 +72,10 @@ export const POST = defineHandler(async (c) => {
   if (!result.ok) {
     return c.json({ error: result.error }, httpStatusFor(result.error));
   }
-  return c.json({ ok: true, entry: result.value });
+  const { entry, watchedEpisodeCount } = result.value;
+  return c.json(
+    watchedEpisodeCount === null ? { ok: true, entry } : { ok: true, entry, watchedEpisodeCount },
+  );
 });
 
 export const DELETE = defineHandler(async (c) => {

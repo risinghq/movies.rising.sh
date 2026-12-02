@@ -124,6 +124,7 @@ const TvDetail = v.object({
   production_companies: looseArray(Company),
   networks: looseArray(Company),
   seasons: looseArray(v.object({ season_number: NullNum })),
+  created_by: looseArray(v.object({ ...personRef, credit_id: NonEmptyStr })),
   aggregate_credits: v.optional(
     v.object({ cast: looseArray(AggregateCast), crew: looseArray(AggregateCrew) }),
     { cast: [], crew: [] },
@@ -278,15 +279,27 @@ export function parseShowDetail(raw: unknown): MediaDetail {
     billingOrder: person.order,
     episodeCount: role.episode_count,
   }));
-  const crew: CrewInput[] = show.aggregate_credits.crew.flatMap((person) =>
-    person.jobs.map((job) => ({
-      creditId: job.credit_id,
-      personTmdbId: person.id,
-      department: person.department,
-      job: job.job,
-      episodeCount: job.episode_count,
-    })),
-  );
+  // TMDB names a show's creators only in created_by. They are stored as crew
+  // under the department and job TMDB gives them in a person's credits.
+  const creators: CrewInput[] = show.created_by.map((person) => ({
+    creditId: person.credit_id,
+    personTmdbId: person.id,
+    department: "Creator",
+    job: "Creator",
+    episodeCount: null,
+  }));
+  const crew: CrewInput[] = [
+    ...creators,
+    ...show.aggregate_credits.crew.flatMap((person) =>
+      person.jobs.map((job) => ({
+        creditId: job.credit_id,
+        personTmdbId: person.id,
+        department: person.department,
+        job: job.job,
+        episodeCount: job.episode_count,
+      })),
+    ),
+  ];
 
   const certification =
     show.content_ratings.results.find((r) => r.iso_3166_1 === "US")?.rating ?? null;
@@ -319,7 +332,9 @@ export function parseShowDetail(raw: unknown): MediaDetail {
       ...toCompanies(show.networks, "network"),
     ],
     people: uniquePeople(
-      [...topCast.map((c) => c.person), ...show.aggregate_credits.crew].map(toPersonStub),
+      [...topCast.map((c) => c.person), ...show.created_by, ...show.aggregate_credits.crew].map(
+        toPersonStub,
+      ),
     ),
     cast,
     crew,

@@ -162,6 +162,10 @@ describe("TMDB detail parsing", () => {
       ],
       networks: [{ id: 49, name: "HBO", logo_path: "/hbo.png", origin_country: "US" }],
       seasons: [{ season_number: 0 }, { season_number: 1 }, { season_number: 2 }],
+      created_by: [
+        { id: 9_813, credit_id: "creator-1", name: "David Benioff", profile_path: null },
+        { id: 9_814, name: "Missing credit id" },
+      ],
       aggregate_credits: {
         cast,
         crew: [
@@ -200,6 +204,13 @@ describe("TMDB detail parsing", () => {
     expect(detail.cast.some((row) => row.creditId === "role-100")).toBe(false);
     expect(detail.crew).toEqual([
       {
+        creditId: "creator-1",
+        personTmdbId: 9_813,
+        department: "Creator",
+        job: "Creator",
+        episodeCount: null,
+      },
+      {
         creditId: "job-1",
         personTmdbId: 12_000,
         department: "Writing",
@@ -207,7 +218,7 @@ describe("TMDB detail parsing", () => {
         episodeCount: 10,
       },
     ]);
-    expect(detail.people).toHaveLength(101);
+    expect(detail.people).toHaveLength(102);
     expect(detail.seasonNumbers).toEqual([1, 2]);
   });
 

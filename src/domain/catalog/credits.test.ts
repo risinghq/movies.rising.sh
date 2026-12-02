@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vite-plus/test";
-import { capDepartments, groupByDepartment, rankCrew, type CrewRow } from "./credits";
+import { capDepartments, groupByDepartment, keyCredits, rankCrew, type CrewRow } from "./credits";
 
 const groups = [
   { department: "Writing", members: ["a", "b", "c"] },
@@ -20,6 +20,46 @@ describe("capDepartments", () => {
       total: 3,
       members: ["a", "b", "c"],
     });
+  });
+});
+
+describe("keyCredits", () => {
+  const row = (personId: string, job: string): CrewRow => ({
+    id: `${personId}-${job}`,
+    mediaId: "m",
+    personId,
+    name: personId,
+    slug: personId,
+    profilePath: null,
+    department: "Writing",
+    job,
+    episodeCount: null,
+  });
+
+  it("names a movie's director and writers once each, and skips empty roles", () => {
+    const rows = [
+      row("nolan", "Director"),
+      row("nolan", "Screenplay"),
+      row("jonah", "Screenplay"),
+      row("nolan", "Story"),
+    ];
+    expect(keyCredits(rows, "movie")).toEqual([
+      { role: "directed by", people: [{ name: "nolan", slug: "nolan" }] },
+      {
+        role: "written by",
+        people: [
+          { name: "nolan", slug: "nolan" },
+          { name: "jonah", slug: "jonah" },
+        ],
+      },
+    ]);
+  });
+
+  it("names a show's creators and ignores its episode directors", () => {
+    const rows = [row("ep-director", "Director"), row("creator", "Creator")];
+    expect(keyCredits(rows, "show")).toEqual([
+      { role: "created by", people: [{ name: "creator", slug: "creator" }] },
+    ]);
   });
 });
 

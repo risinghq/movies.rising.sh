@@ -111,6 +111,7 @@ export type FilmographyEntry = {
   subtitle: string | null;
   date: string | null;
   posterPath: string | null;
+  genres: string[];
 };
 
 export type PersonCrewEntry = FilmographyEntry & { department: string };
@@ -123,6 +124,8 @@ export type FilmographyView = {
   year: string | null;
   posterPath: string | null;
   slug: string;
+  mediaType: "movie" | "show";
+  genres: string[];
   seen: boolean;
 };
 

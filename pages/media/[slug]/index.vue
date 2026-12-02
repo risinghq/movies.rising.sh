@@ -7,7 +7,7 @@ import { useToast } from "@/composables/useToast";
 import { useHydrationPoll } from "@/composables/useHydrationPoll";
 import CompanyLinks from "@/components/media/CompanyLinks.vue";
 import EpisodeList from "@/components/media/EpisodeList.vue";
-import FavoriteButton from "@/components/media/FavoriteButton.vue";
+import FavoriteButton from "@/components/FavoriteButton.vue";
 import MediaHeader from "@/components/media/MediaHeader.vue";
 import { LIBRARY_STATUSES } from "@/shared/library-status";
 import { airedText, episodeSummary, runtimeText } from "@/shared/format-media";
@@ -185,14 +185,27 @@ const showOtherTitles = ref(false);
 
 const logLabel = computed(() => {
   if (saving.value) return "saving…";
-  if (!isShow) return watchedCount.value > 0 ? "log a rewatch" : "log watch";
-  return canLogEpisode.value ? "+1 episode" : "all episodes logged";
+  if (!isShow) return watchedCount.value > 0 ? "watched it again" : "mark watched";
+  return canLogEpisode.value ? "mark next episode watched" : "all episodes watched";
 });
 
 async function onStatusChange(e: Event) {
   const target = e.target as HTMLSelectElement;
-  const saved = await setStatus(target.value as (typeof LIBRARY_STATUSES)[number]);
-  if (!saved) target.value = displayStatus.value ?? "";
+  const status = target.value as (typeof LIBRARY_STATUSES)[number];
+  const saved = await setStatus(status);
+  if (!saved) {
+    target.value = displayStatus.value ?? "";
+    return;
+  }
+  // Completing a show fills its unwatched episodes on the server; fetch the
+  // marks so the episode list shows them.
+  if (isShow && status === "completed") {
+    try {
+      applyShowView(await fetchShowView());
+    } catch {
+      // The count already updated; the marks catch up on the next load.
+    }
+  }
 }
 
 async function onScoreChange(e: Event) {
@@ -210,7 +223,11 @@ onMounted(() => {
   <main class="flex-1">
     <MediaHeader :media="liveMedia" page="overview">
       <template #actions>
-        <FavoriteButton :media-id="media.id" :initial="isFavorited" :logged-in="!!user" />
+        <FavoriteButton
+          :target="{ type: 'media', mediaId: media.id }"
+          :initial="isFavorited"
+          :logged-in="!!user"
+        />
         <span
           v-if="entry"
           class="title-action"
@@ -303,8 +320,17 @@ onMounted(() => {
       >
         <h2 class="mb-3 text-[0.8125rem] font-medium text-fg-muted">details</h2>
         <dl
-          class="grid grid-cols-[5.25rem_minmax(0,1fr)] sm:grid-cols-[6rem_minmax(0,1fr)] gap-x-3 sm:gap-x-4 gap-y-2.5 leading-normal"
+          class="grid grid-cols-[6.5rem_minmax(0,1fr)] sm:grid-cols-[7rem_minmax(0,1fr)] gap-x-3 sm:gap-x-4 gap-y-2.5 leading-normal"
         >
+          <template v-for="credit in keyCredits" :key="credit.role">
+            <dt class="text-fg-subtle">{{ credit.role }}</dt>
+            <dd>
+              <template v-for="(person, i) in credit.people" :key="person.slug">
+                <template v-if="i > 0">, </template>
+                <Link :href="`/person/${person.slug}`" class="detail-link">{{ person.name }}</Link>
+              </template>
+            </dd>
+          </template>
           <template v-if="seasonsText">
             <dt class="text-fg-subtle">episodes</dt>
             <dd>{{ seasonsText }}</dd>
@@ -334,7 +360,7 @@ onMounted(() => {
             <dd>{{ aired }}</dd>
           </template>
           <template v-if="media.certification">
-            <dt class="text-fg-subtle">rating</dt>
+            <dt class="text-fg-subtle">age rating</dt>
             <dd>{{ media.certification }}</dd>
           </template>
         </dl>
@@ -355,7 +381,7 @@ onMounted(() => {
           </button>
           <dl
             v-if="showOtherTitles"
-            class="mt-2 grid grid-cols-[5.25rem_minmax(0,1fr)] sm:grid-cols-[6rem_minmax(0,1fr)] gap-x-3 sm:gap-x-4 gap-y-1.5"
+            class="mt-2 grid grid-cols-[6.5rem_minmax(0,1fr)] sm:grid-cols-[7rem_minmax(0,1fr)] gap-x-3 sm:gap-x-4 gap-y-1.5"
           >
             <template v-for="t in altTitles" :key="t.languageCode">
               <dt class="text-fg-subtle uppercase">{{ t.languageCode }}</dt>

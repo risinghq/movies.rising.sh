@@ -2,8 +2,13 @@
 import { ref } from "vue";
 import { useRouter } from "@void/vue";
 
+// The body /api/user/favorites takes for a title or a person.
+export type FavoriteTarget =
+  | { type: "media"; mediaId: string }
+  | { type: "person"; personId: string };
+
 const props = defineProps<{
-  mediaId: string;
+  target: FavoriteTarget;
   initial: boolean;
   loggedIn: boolean;
 }>();
@@ -27,7 +32,7 @@ async function toggle() {
     const res = await fetch("/api/user/favorites", {
       method: favorited.value ? "DELETE" : "POST",
       headers: { "content-type": "application/json" },
-      body: JSON.stringify({ type: "media", mediaId: props.mediaId }),
+      body: JSON.stringify(props.target),
     });
     if (!res.ok) {
       const payload = (await res.json()) as { error?: string };

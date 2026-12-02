@@ -1,4 +1,4 @@
-import { asc, desc, eq, inArray } from "drizzle-orm";
+import { and, asc, desc, eq, inArray } from "drizzle-orm";
 import { db } from "void/db";
 import { castCredits, crewCredits, people } from "@schema";
 import { insertChunks, selectByIds, type Statement } from "@/db/kernel";
@@ -122,6 +122,43 @@ export async function listCast(
     .$dynamic();
   if (limit !== undefined) query = query.limit(limit);
   return query;
+}
+
+export type KeyCredit = { role: string; people: { name: string; slug: string }[] };
+
+// The names a viewer looks for beside the title. A show changes directors and
+// writers from episode to episode, so its creators stand in for both.
+const KEY_ROLES: Record<MediaType, { role: string; jobs: string[] }[]> = {
+  movie: [
+    { role: "directed by", jobs: ["Director"] },
+    { role: "written by", jobs: ["Screenplay", "Writer", "Story"] },
+    { role: "based on", jobs: ["Novel", "Original Story", "Characters"] },
+  ],
+  show: [{ role: "created by", jobs: ["Creator"] }],
+};
+
+const KEY_CREDIT_LIMIT = 3;
+
+export function keyCredits(rows: CrewRow[], mediaType: MediaType): KeyCredit[] {
+  return KEY_ROLES[mediaType].flatMap(({ role, jobs }) => {
+    const byPerson = new Map<string, { name: string; slug: string }>();
+    for (const row of rows) {
+      if (jobs.includes(row.job)) byPerson.set(row.personId, { name: row.name, slug: row.slug });
+    }
+    const people = [...byPerson.values()].slice(0, KEY_CREDIT_LIMIT);
+    return people.length ? [{ role, people }] : [];
+  });
+}
+
+export async function listKeyCredits(mediaId: string, mediaType: MediaType): Promise<KeyCredit[]> {
+  const jobs = KEY_ROLES[mediaType].flatMap((r) => r.jobs);
+  const rows = await db
+    .select(crewColumns)
+    .from(crewCredits)
+    .innerJoin(people, eq(crewCredits.personId, people.id))
+    .where(and(eq(crewCredits.mediaId, mediaId), inArray(crewCredits.job, jobs)))
+    .orderBy(desc(people.popularity), asc(people.name));
+  return keyCredits(rows, mediaType);
 }
 
 export async function listAllCrew(mediaId: string): Promise<CrewRow[]> {

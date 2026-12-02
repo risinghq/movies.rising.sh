@@ -30,7 +30,7 @@ const emit = defineEmits<{
   update: [entry: EntryUpdate];
 }>();
 
-const { entry, saving, displayStatus, displayScore, canLogEpisode, setStatus, logWatch } =
+const { entry, saving, displayStatus, displayScore, scoreMax, canLogEpisode, setStatus, logWatch } =
   useTracking({
     mediaId: props.mediaId,
     mediaType: props.mediaType,
@@ -116,7 +116,9 @@ async function onStatusChange(e: Event) {
       <div class="flex items-center gap-2 text-xs font-mono text-fg-subtle">
         <span v-if="progress">{{ progress }}</span>
         <span v-else-if="year">{{ year }}</span>
-        <span v-if="displayScore !== null" class="ml-auto text-fg-muted">★ {{ displayScore }}</span>
+        <span v-if="displayScore !== null" class="ml-auto text-fg-muted" title="your rating"
+          >you {{ displayScore }}/{{ scoreMax }}</span
+        >
       </div>
     </template>
   </MediaCard>
@@ -145,8 +147,11 @@ async function onStatusChange(e: Event) {
       </div>
     </MediaLink>
 
-    <span v-if="displayScore !== null" class="shrink-0 font-mono text-xs text-fg-muted"
-      >★ {{ displayScore }}</span
+    <span
+      v-if="displayScore !== null"
+      class="shrink-0 font-mono text-xs text-fg-muted"
+      title="your rating"
+      >you {{ displayScore }}/{{ scoreMax }}</span
     >
 
     <select

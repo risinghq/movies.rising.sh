@@ -17,12 +17,11 @@ const links = computed(() => [
   { page: "timeline", label: "community", href: `/media/${props.media.slug}/timeline` },
 ]);
 
-// TMDB scores are out of 10; the app shows a five-point scale.
 const meta = computed(() =>
   [
     yearOf(props.media.releaseDate),
     props.media.mediaType,
-    props.media.voteAverage ? `TMDB ${(props.media.voteAverage / 2).toFixed(1)}` : null,
+    props.media.voteAverage ? `TMDB ${props.media.voteAverage.toFixed(1)}/10` : null,
   ].filter(Boolean),
 );
 

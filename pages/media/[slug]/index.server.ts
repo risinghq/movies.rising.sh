@@ -9,6 +9,7 @@ import { buildShowView } from "@/domain/tracking/show-view";
 import type { SeasonEpisodes, SeasonSummary } from "@/domain/catalog/episodes";
 import { userRatingSystem } from "@/domain/user";
 import { loadMedia } from "@/services/media-hydration";
+import { listKeyCredits } from "@/domain/catalog/credits";
 import { listMediaCompanies, listMediaGenres, listMediaTitles } from "@/domain/catalog/metadata";
 
 export type Props = InferProps<typeof loader>;
@@ -53,7 +54,8 @@ export const loader = defineHandler(async (c) => {
 
   // Every query below needs only the media row and the viewer, so they share one
   // round trip to D1.
-  const [genres, companies, altTitles, show, viewer] = await Promise.all([
+  const [keyCredits, genres, companies, altTitles, show, viewer] = await Promise.all([
+    listKeyCredits(item.id, item.mediaType),
     listMediaGenres(item.id),
     listMediaCompanies(item.id),
     listMediaTitles(item.id),
@@ -66,6 +68,7 @@ export const loader = defineHandler(async (c) => {
 
   return {
     media: item,
+    keyCredits,
     genres,
     companies,
     altTitles,
