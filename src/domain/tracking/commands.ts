@@ -1,7 +1,7 @@
 import { db } from "void/db";
 import { and, eq } from "drizzle-orm";
 import { libraryEntries, watchEvents } from "@schema";
-import { attempt, ok, type Result } from "@/result";
+import { attempt, err, ok, type Result } from "@/result";
 import { runBatch, type Statement } from "@/db/kernel";
 import type { TrackingError } from "@/domain/errors";
 import { findMedia, type MediaRecord } from "@/domain/catalog/media";
@@ -106,6 +106,12 @@ export async function removeEntry(
   return ok(undefined);
 }
 
+const notAShow = (media: MediaRecord): TrackingError => ({
+  kind: "wrong_media_type",
+  expected: "show",
+  actual: media.mediaType,
+});
+
 export async function recordWatch(
   userId: string,
   mediaId: string,
@@ -114,6 +120,7 @@ export async function recordWatch(
 ): Promise<Result<WatchOutcome, TrackingError>> {
   const media = await findMedia(mediaId);
   if (!media.ok) return media;
+  if (episode && media.value.mediaType !== "show") return err(notAShow(media.value));
 
   const prev = await findEntry(userId, mediaId);
   if (!prev.ok) return prev;
@@ -151,6 +158,10 @@ export async function unwatchEpisode(
   mediaId: string,
   episode: EpisodeRef,
 ): Promise<Result<WatchOutcome, TrackingError>> {
+  const media = await findMedia(mediaId);
+  if (!media.ok) return media;
+  if (media.value.mediaType !== "show") return err(notAShow(media.value));
+
   const prev = await findEntry(userId, mediaId);
   if (!prev.ok) return prev;
   const entry = prev.value ?? buildEntry(userId, mediaId, null, {});

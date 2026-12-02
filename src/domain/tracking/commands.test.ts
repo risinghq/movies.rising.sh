@@ -6,7 +6,7 @@ import { resetDb } from "@/test/d1";
 import { addMedia, addUser } from "@/test/fixtures";
 import { runBatch } from "@/db/kernel";
 import { mediaEpisodesWrite } from "@/domain/catalog/episodes";
-import { recordWatch, saveEntry } from "./commands";
+import { recordWatch, saveEntry, unwatchEpisode } from "./commands";
 import { findEntry } from "./library-entries";
 
 const episode = (seasonNumber: number, episodeNumber: number) => ({
@@ -92,5 +92,42 @@ describe("recordWatch", () => {
 
     const stored = await findEntry("u1", movieId);
     expect(stored.ok && stored.value?.filedStatus).toBe("planned");
+  });
+
+  it("refuses an episode on a movie and logs no play", async () => {
+    const movieId = await addMedia({ tmdbId: 6 });
+
+    const result = await recordWatch("u1", movieId, { seasonNumber: 1, episodeNumber: 1 });
+
+    expect(result).toMatchObject({
+      ok: false,
+      error: { kind: "wrong_media_type", expected: "show", actual: "movie" },
+    });
+    expect(await plays(movieId)).toEqual([]);
+  });
+});
+
+describe("unwatchEpisode", () => {
+  it("refuses a movie and keeps its play", async () => {
+    const movieId = await addMedia({ tmdbId: 7 });
+    await recordWatch("u1", movieId);
+
+    const result = await unwatchEpisode("u1", movieId, { seasonNumber: 1, episodeNumber: 1 });
+
+    expect(result).toMatchObject({ ok: false, error: { kind: "wrong_media_type" } });
+    expect(await plays(movieId)).toHaveLength(1);
+  });
+
+  it("removes the plays of one episode of a show", async () => {
+    const showId = await addMedia({ mediaType: "show", tmdbId: 8 });
+    await runBatch(mediaEpisodesWrite(showId, [episode(1, 1), episode(1, 2)]));
+    await recordWatch("u1", showId, { seasonNumber: 1, episodeNumber: 1 });
+    await recordWatch("u1", showId, { seasonNumber: 1, episodeNumber: 2 });
+
+    const result = await unwatchEpisode("u1", showId, { seasonNumber: 1, episodeNumber: 1 });
+
+    expect(result.ok && result.value.watchedEpisodeCount).toBe(1);
+    const rows = await plays(showId);
+    expect(rows.map((r) => `S${r.seasonNumber}E${r.episodeNumber}`)).toEqual(["S1E2"]);
   });
 });
