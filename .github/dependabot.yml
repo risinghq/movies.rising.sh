@@ -7,6 +7,10 @@ updates:
       interval: weekly
     cooldown:
       default-days: 7
+    # satori stays pinned: newer releases read self.location, which Workers
+    # lack (vercel/satori#878). See src/og/render.ts.
+    ignore:
+      - dependency-name: satori
     groups:
       minor-and-patch:
         update-types:
