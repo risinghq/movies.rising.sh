@@ -179,6 +179,13 @@ export function useTracking(options: Options) {
     });
   }
 
+  // A play on a paused or dropped title refiles it as watching, as the server does.
+  function playPatch(watchedEpisodeCount: number): Partial<TrackedEntry> {
+    const filed = entry.value?.filedStatus;
+    const resumes = filed === "paused" || filed === "dropped";
+    return resumes ? { watchedEpisodeCount, filedStatus: "watching" } : { watchedEpisodeCount };
+  }
+
   function logWatch() {
     const watchedEpisodeCount =
       options.mediaType === "movie" ? 1 : (entry.value?.watchedEpisodeCount ?? 0) + 1;
@@ -186,7 +193,7 @@ export function useTracking(options: Options) {
       method: "POST",
       url: "/api/tracking/watch",
       body: { media: options.mediaId },
-      optimistic: { watchedEpisodeCount },
+      optimistic: playPatch(watchedEpisodeCount),
     });
   }
 
@@ -196,7 +203,7 @@ export function useTracking(options: Options) {
       method: "POST",
       url: "/api/tracking/watch",
       body: { media: options.mediaId, seasonNumber, episodeNumber },
-      optimistic: { watchedEpisodeCount: (entry.value?.watchedEpisodeCount ?? 0) + 1 },
+      optimistic: playPatch((entry.value?.watchedEpisodeCount ?? 0) + 1),
     });
   }
 

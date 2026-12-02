@@ -488,11 +488,15 @@ input[type="search"]::-webkit-search-results-decoration {
   color: var(--fg-subtle);
 }
 
-/* Native controls need 44px touch targets on phones. */
+/* Native controls need 44px touch targets on phones. iOS zooms the page when
+   it focuses a text field under 16px. */
 @media (max-width: 639px) {
   .select,
   .number {
     height: 2.75rem;
+  }
+  .number {
+    font-size: 1rem;
   }
 }
 

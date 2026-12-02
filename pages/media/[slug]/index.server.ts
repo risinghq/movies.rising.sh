@@ -4,7 +4,8 @@ import { mediaHead } from "@/shared/head";
 import { getUser } from "void/auth";
 import { isMediaFavorited } from "@/domain/tracking/favorites";
 import { findEntry } from "@/domain/tracking/library-entries";
-import { hasWatch } from "@/domain/tracking/watch-events";
+import { watchTally, type WatchTally } from "@/domain/tracking/watch-events";
+import type { ShowProgressDto } from "@/shared/tracking";
 import { buildShowView } from "@/domain/tracking/show-view";
 import type { SeasonEpisodes, SeasonSummary } from "@/domain/catalog/episodes";
 import { userRatingSystem } from "@/domain/user";
@@ -23,7 +24,7 @@ async function loadShow(userId: string | null, item: MediaItem) {
       seasons: [] as SeasonSummary[],
       openSeason: null as SeasonEpisodes | null,
       watchedEpisodeKeys: [] as string[],
-      watchedEpisodeCount: 0,
+      progress: null as ShowProgressDto | null,
     };
   }
   const view = await buildShowView(userId, item);
@@ -31,19 +32,21 @@ async function loadShow(userId: string | null, item: MediaItem) {
     seasons: view.seasons,
     openSeason: view.openSeason,
     watchedEpisodeKeys: view.watchedKeys,
-    watchedEpisodeCount: view.progress.watchedEpisodeCount,
+    progress: view.progress,
   };
 }
 
+const NO_PLAYS: WatchTally = { plays: 0, lastWatchedAt: null };
+
 async function loadViewerState(userId: string | null, item: MediaItem) {
-  if (!userId) return { libraryEntry: null, isFavorited: false, movieWatched: false };
-  const [entry, isFavorited, movieWatched] = await Promise.all([
+  if (!userId) return { libraryEntry: null, isFavorited: false, movieTally: NO_PLAYS };
+  const [entry, isFavorited, movieTally] = await Promise.all([
     findEntry(userId, item.id),
     isMediaFavorited(userId, item.id),
-    item.mediaType === "movie" ? hasWatch(userId, item.id) : Promise.resolve(false),
+    item.mediaType === "movie" ? watchTally(userId, item.id) : Promise.resolve(NO_PLAYS),
   ]);
   if (!entry.ok) throw new Error("failed to load library entry", { cause: entry.error });
-  return { libraryEntry: entry.value, isFavorited, movieWatched };
+  return { libraryEntry: entry.value, isFavorited, movieTally };
 }
 
 export const loader = defineHandler(async (c) => {
@@ -62,8 +65,7 @@ export const loader = defineHandler(async (c) => {
     loadShow(user?.id ?? null, item),
     loadViewerState(user?.id ?? null, item),
   ]);
-  const { libraryEntry, isFavorited, movieWatched } = viewer;
-  const watchedEpisodeCount = movieWatched ? 1 : show.watchedEpisodeCount;
+  const { libraryEntry, isFavorited, movieTally } = viewer;
   const ratingSystem = userRatingSystem(user);
 
   return {
@@ -75,7 +77,8 @@ export const loader = defineHandler(async (c) => {
     seasons: show.seasons,
     openSeason: show.openSeason,
     libraryEntry,
-    watchedEpisodeCount,
+    showProgress: show.progress,
+    movieTally,
     watchedEpisodeKeys: show.watchedEpisodeKeys,
     isFavorited,
     user: user ?? null,

@@ -10,7 +10,7 @@ import { instantFor, type WatchInstant } from "@/domain/instant";
 import { buildWatchEvent, hasWatch, watchEventInsertWrite } from "./watch-events";
 import {
   buildEntry,
-  ensureEntryWrite,
+  entryForPlay,
   findEntry,
   upsertEntry,
   type EntryPatch,
@@ -106,7 +106,6 @@ export async function removeEntry(
   return ok(undefined);
 }
 
-// Ensure the library row exists without disturbing filed intent.
 export async function recordWatch(
   userId: string,
   mediaId: string,
@@ -118,12 +117,12 @@ export async function recordWatch(
 
   const prev = await findEntry(userId, mediaId);
   if (!prev.ok) return prev;
-  const entry = prev.value ?? buildEntry(userId, mediaId, null, {});
+  const { entry, write: entryWrite } = entryForPlay(userId, mediaId, prev.value);
   const instant = await resolveInstant(userId, watchedAt);
 
   if (media.value.mediaType === "movie") {
     const event = buildWatchEvent(userId, media.value, instant, null);
-    const written = await write([ensureEntryWrite(entry), watchEventInsertWrite(event)]);
+    const written = await write([entryWrite, watchEventInsertWrite(event)]);
     if (!written.ok) return written;
     return ok({ entry, watchedEpisodeCount: 1 });
   }
@@ -142,7 +141,7 @@ export async function recordWatch(
     : deriveShowProgress(watched, aired, provisionalCount + 1);
 
   const event = buildWatchEvent(userId, media.value, instant, picked.value);
-  const written = await write([ensureEntryWrite(entry), watchEventInsertWrite(event)]);
+  const written = await write([entryWrite, watchEventInsertWrite(event)]);
   if (!written.ok) return written;
   return ok({ entry, watchedEpisodeCount: after.watchedEpisodeCount });
 }

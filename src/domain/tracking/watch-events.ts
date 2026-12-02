@@ -1,4 +1,4 @@
-import { and, eq, inArray } from "drizzle-orm";
+import { and, count, eq, inArray, max } from "drizzle-orm";
 import { db } from "void/db";
 import { watchEvents } from "@schema";
 import { selectByIds, type Statement } from "@/db/kernel";
@@ -45,6 +45,17 @@ export async function hasWatch(userId: string, mediaId: string): Promise<boolean
     .where(and(eq(watchEvents.userId, userId), eq(watchEvents.mediaId, mediaId)))
     .limit(1);
   return rows.length > 0;
+}
+
+// lastWatchedAt is null when no play is dated.
+export type WatchTally = { plays: number; lastWatchedAt: number | null };
+
+export async function watchTally(userId: string, mediaId: string): Promise<WatchTally> {
+  const [row] = await db
+    .select({ plays: count(), lastWatchedAt: max(watchEvents.watchedAt) })
+    .from(watchEvents)
+    .where(and(eq(watchEvents.userId, userId), eq(watchEvents.mediaId, mediaId)));
+  return { plays: row?.plays ?? 0, lastWatchedAt: row?.lastWatchedAt ?? null };
 }
 
 // The titles among mediaIds the user has logged any watch for.
