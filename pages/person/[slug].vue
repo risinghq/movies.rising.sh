@@ -13,25 +13,14 @@ import FavoriteButton from "@/components/FavoriteButton.vue";
 import FilmographyFilters from "@/components/person/FilmographyFilters.vue";
 import FilmographySection from "@/components/person/FilmographySection.vue";
 import PersonBio from "@/components/person/PersonBio.vue";
+import { lifespanText } from "@/shared/lifespan";
 import { tmdbImage } from "@/shared/tmdb-image";
 
 const props = defineProps<Props>();
 
-function yearsBetween(from: string, to: Date): number | null {
-  const start = new Date(from);
-  let years = to.getFullYear() - start.getFullYear();
-  const monthDiff = to.getMonth() - start.getMonth();
-  if (monthDiff < 0 || (monthDiff === 0 && to.getDate() < start.getDate())) years -= 1;
-  return years >= 0 ? years : null;
-}
-
-const lifespan = computed(() => {
-  const { birthday, deathday } = props.person;
-  if (!birthday) return deathday ? `died ${deathday}` : null;
-  const age = yearsBetween(birthday, deathday ? new Date(deathday) : new Date());
-  if (deathday) return `${birthday} to ${deathday}${age === null ? "" : ` (aged ${age})`}`;
-  return `born ${birthday}${age === null ? "" : ` (age ${age})`}`;
-});
+const lifespan = computed(() =>
+  lifespanText(props.person.birthday, props.person.deathday, new Date()),
+);
 
 const meta = computed(() =>
   [genderLabel(props.person.gender)?.toLowerCase(), lifespan.value, props.person.placeOfBirth]
