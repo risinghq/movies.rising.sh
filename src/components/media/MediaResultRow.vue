@@ -1,9 +1,8 @@
 <script setup lang="ts">
 import { computed } from "vue";
 import { useResultAction } from "@/composables/useResultAction";
-import MediaLink from "./MediaLink.vue";
+import MediaRowLink from "./MediaRowLink.vue";
 import type { MediaRef } from "@/shared/tracking";
-import { tmdbImage } from "@/shared/tmdb-image";
 
 const props = defineProps<{
   title: string;
@@ -31,24 +30,13 @@ const { state, doneLabel, action, act } = useResultAction({
     :class="active ? 'bg-bg-elevated' : 'hover:bg-bg-elevated'"
     :data-active="active ? 'true' : undefined"
   >
-    <MediaLink :slug="slug" class="flex min-w-0 flex-1 items-center gap-3 px-2 py-1.5 no-underline">
-      <div class="w-8 h-12 shrink-0 overflow-hidden rounded bg-bg-elevated">
-        <img
-          v-if="posterPath"
-          :src="tmdbImage(posterPath, 'w92')"
-          :alt="`${title} poster`"
-          loading="lazy"
-          decoding="async"
-          class="w-full h-full object-cover"
-        />
-      </div>
-      <div class="min-w-0 flex flex-col">
-        <span class="truncate font-mono text-sm text-fg">{{ title }}</span>
-        <span class="font-mono text-xs text-fg-subtle">
-          {{ mediaType }}<span v-if="year"> · {{ year }}</span>
-        </span>
-      </div>
-    </MediaLink>
+    <MediaRowLink
+      :title="title"
+      :media-type="mediaType"
+      :poster-path="posterPath"
+      :year="year"
+      :slug="slug"
+    />
 
     <span
       v-if="state === 'done'"
