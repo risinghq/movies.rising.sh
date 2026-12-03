@@ -11,11 +11,6 @@ import LibraryBrowser from "@/components/media/LibraryBrowser.vue";
 const props = defineProps<Props>();
 const router = useRouter();
 
-const CONTINUE_LIMIT = 12;
-const continueWatching = computed(() =>
-  props.entries.filter((e) => e.status === "watching").slice(0, CONTINUE_LIMIT),
-);
-
 const homeQuery = ref("");
 const popularTitles = computed(() => props.catalog.slice(0, 8));
 function goHomeSearch() {
@@ -27,13 +22,13 @@ function goHomeSearch() {
 <template>
   <main v-if="props.user" class="container flex flex-col gap-12 py-8 sm:py-12">
     <section
-      v-if="continueWatching.length"
+      v-if="props.rotation.length"
       class="flex flex-col gap-5 motion-safe:animate-slide-up animate-fill-both"
     >
       <h2 class="text-base font-mono text-fg">continue watching</h2>
       <MediaCollection layout="grid">
         <ContinueCard
-          v-for="item in continueWatching"
+          v-for="item in props.rotation"
           :key="item.id"
           :media-id="item.media.id"
           :title="item.media.title"
