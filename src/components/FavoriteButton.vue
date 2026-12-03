@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { ref } from "vue";
 import { useRouter } from "@void/vue";
+import { loginHref } from "@/shared/next-path";
 
 // The body /api/user/favorites takes for a title or a person.
 type FavoriteTarget = { type: "media"; mediaId: string } | { type: "person"; personId: string };
@@ -20,7 +21,7 @@ const pulse = ref(0);
 
 async function toggle() {
   if (!props.loggedIn) {
-    void router.visit("/login");
+    void router.visit(loginHref(location.pathname + location.search));
     return;
   }
 

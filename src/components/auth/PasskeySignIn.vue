@@ -4,12 +4,13 @@ import { useRouter } from "@void/vue";
 import { useSaveAction } from "@/composables/useSaveAction";
 import { withPasskeyMessage } from "@/shared/passkey-errors";
 
+const props = defineProps<{ next: string }>();
 const router = useRouter();
 const signIn = useSaveAction();
 
 async function submit() {
   if (await signIn.run(async () => withPasskeyMessage(await auth.signIn.passkey())))
-    await router.visit("/");
+    await router.visit(props.next);
 }
 </script>
 

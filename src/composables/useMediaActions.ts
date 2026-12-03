@@ -1,6 +1,7 @@
+import { failureKind } from "@/composables/trackingError";
 import type { MediaRef } from "@/shared/tracking";
 
-export type ActionResult = { ok: boolean; error?: string };
+type ActionResult = { ok: boolean; error?: string };
 
 async function send(
   method: "POST" | "DELETE",
@@ -17,9 +18,8 @@ async function send(
       error?: { kind?: string } | string;
     };
     if (!res.ok) {
-      const kind =
-        typeof payload.error === "string" ? payload.error : (payload.error?.kind ?? "failed");
-      return { ok: false, error: kind };
+      const kind = typeof payload.error === "string" ? payload.error : payload.error?.kind;
+      return { ok: false, error: failureKind(res.status, kind) };
     }
     return { ok: true };
   } catch (caught) {

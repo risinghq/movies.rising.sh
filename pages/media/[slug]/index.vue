@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed, onMounted, ref } from "vue";
-import { Link } from "@void/vue";
+import { Link, useParams } from "@void/vue";
+import { loginHref } from "@/shared/next-path";
 import type { Props } from "./index.server";
 import { useTracking } from "@/composables/useTracking";
 import { useToast } from "@/composables/useToast";
@@ -19,6 +20,7 @@ import { companySlug, type CompanyKind } from "@/shared/company";
 import { languageName } from "@/shared/locale";
 
 const props = defineProps<Props>();
+const { slug } = useParams<{ slug: string }>();
 const toast = useToast();
 
 const seasons = ref<SeasonSummary[]>(props.seasons);
@@ -226,7 +228,7 @@ onMounted(() => {
           logged-in
         />
       </TitleActions>
-      <Link v-else href="/login" class="title-button">sign in to track</Link>
+      <Link v-else :href="loginHref(`/media/${slug}`)" class="title-button">sign in to track</Link>
     </MediaHeader>
 
     <article class="container w-full flex flex-col gap-10 pt-6 pb-10 sm:(pt-8 pb-16)">

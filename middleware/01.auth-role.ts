@@ -1,19 +1,38 @@
 import { defineMiddleware, type CloudContext as Context } from "void";
 import { getUser } from "void/auth";
 import { userContext, type UserRole } from "@/domain/user";
+import { loginHref } from "@/shared/next-path";
 
 // Pages the username prompt must not block: itself, and the auth screens a
 // signed-in user can still reach.
 const USERNAME_EXEMPT = new Set(["/welcome", "/login", "/reset-password"]);
 
-/** A signed-in user without a username is sent to /welcome from any page
- * request, document or page data. API calls and assets pass through. */
-function needsUsernamePage(c: Context): boolean {
-  const { method, path } = c.req;
-  if (method !== "GET" || path.startsWith("/api/") || USERNAME_EXEMPT.has(path)) return false;
+// Sections that only make sense for a signed-in user. A guest is sent to sign
+// in and brought back, instead of a bare 401 from the loader's requireAuth.
+const SIGNED_IN_SECTIONS = ["/settings", "/import", "/welcome"];
+
+/** A page request, document or page data. API calls and assets are not. */
+function isPageRequest(c: Context): boolean {
+  if (c.req.method !== "GET" || c.req.path.startsWith("/api/")) return false;
   return (
     c.req.header("x-voidpages") === "true" || c.req.header("accept")?.includes("text/html") === true
   );
+}
+
+function inSignedInSection(path: string): boolean {
+  return SIGNED_IN_SECTIONS.some((section) => path === section || path.startsWith(`${section}/`));
+}
+
+function guestNeedsSignIn(c: Context): boolean {
+  return inSignedInSection(c.req.path) && isPageRequest(c);
+}
+
+function needsUsernamePage(c: Context): boolean {
+  return !USERNAME_EXEMPT.has(c.req.path) && isPageRequest(c);
+}
+
+function requestPath(c: Context): string {
+  return c.req.path + new URL(c.req.url).search;
 }
 
 export default defineMiddleware(async (c, next) => {
@@ -26,6 +45,7 @@ export default defineMiddleware(async (c, next) => {
   const user = getUser();
 
   if (!user) {
+    if (guestNeedsSignIn(c)) return c.redirect(loginHref(requestPath(c)));
     c.set("role", "anonymous" satisfies UserRole);
     c.set("shared", { user: null, role: "anonymous" satisfies UserRole });
     await next();
@@ -42,9 +62,7 @@ export default defineMiddleware(async (c, next) => {
 
   const ctx = userContext(user);
   if (!ctx.username && needsUsernamePage(c)) {
-    return c.redirect(
-      `/welcome?next=${encodeURIComponent(c.req.path + new URL(c.req.url).search)}`,
-    );
+    return c.redirect(`/welcome?next=${encodeURIComponent(requestPath(c))}`);
   }
   c.set("role", ctx.role);
   c.set("shared", {

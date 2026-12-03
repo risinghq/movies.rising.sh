@@ -5,7 +5,9 @@ import { useRouter } from "@void/vue";
 import ForgotPasswordForm from "@/components/auth/ForgotPasswordForm.vue";
 import PasskeySignIn from "@/components/auth/PasskeySignIn.vue";
 import UsernameField from "@/components/auth/UsernameField.vue";
+import type { Props } from "./login.server";
 
+const props = defineProps<Props>();
 const router = useRouter();
 const email = ref("");
 const password = ref("");
@@ -44,7 +46,7 @@ async function submit() {
   loading.value = true;
   try {
     await unwrap(authenticate());
-    await router.visit("/");
+    await router.visit(props.next);
   } catch (err) {
     error.value = err instanceof Error ? err.message : "authentication failed";
   } finally {
@@ -135,7 +137,7 @@ async function submit() {
       </form>
 
       <template v-if="mode === 'signin'">
-        <PasskeySignIn />
+        <PasskeySignIn :next="next" />
         <button
           type="button"
           class="self-center text-xs font-mono text-fg-muted hover:text-fg transition-colors"
