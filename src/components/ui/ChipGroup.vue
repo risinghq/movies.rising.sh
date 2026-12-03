@@ -21,48 +21,36 @@ const model = defineModel<T>({ required: true });
 
 const base =
   "chip h-9 sm:h-8 shrink-0 inline-flex items-center gap-1.5 rounded-md text-xs font-mono whitespace-nowrap transition-colors duration-150 focus-ring";
-const tone = (active: boolean) =>
-  active ? "bg-bg-muted text-fg" : "text-fg-muted hover:(text-fg bg-fg/4)";
+
+function chipAttrs(opt: ChipOption<T>) {
+  const active = model.value === opt.value;
+  const shape = opt.icon ? "w-9 sm:w-8 justify-center" : "px-2.5";
+  const tone = active ? "bg-bg-muted text-fg" : "text-fg-muted hover:(text-fg bg-fg/4)";
+  const state = opt.href
+    ? { href: opt.href, "aria-current": active ? "page" : undefined }
+    : { type: "button", "aria-pressed": active };
+  return { ...state, class: [base, tone, shape], "aria-label": opt.icon ? opt.label : undefined };
+}
+
+function select(opt: ChipOption<T>) {
+  if (!opt.href) model.value = opt.value;
+}
 </script>
 
 <template>
   <div class="flex items-center gap-0.5" role="group" :aria-label="label">
-    <template v-for="opt in options" :key="opt.value">
-      <Link
-        v-if="opt.href"
-        :href="opt.href"
-        :class="[
-          base,
-          tone(model === opt.value),
-          opt.icon ? 'w-9 sm:w-8 justify-center' : 'px-2.5',
-        ]"
-        :aria-current="model === opt.value ? 'page' : undefined"
-        :aria-label="opt.icon ? opt.label : undefined"
-      >
-        <span v-if="opt.icon" :class="opt.icon" class="size-4" aria-hidden="true" />
-        <template v-else>{{ opt.label }}</template>
-        <span v-if="opt.count !== undefined" class="text-fg-subtle tabular-nums">{{
-          opt.count
-        }}</span>
-      </Link>
-      <button
-        v-else
-        type="button"
-        :class="[
-          base,
-          tone(model === opt.value),
-          opt.icon ? 'w-9 sm:w-8 justify-center' : 'px-2.5',
-        ]"
-        :aria-pressed="model === opt.value"
-        :aria-label="opt.icon ? opt.label : undefined"
-        @click="model = opt.value"
-      >
-        <span v-if="opt.icon" :class="opt.icon" class="size-4" aria-hidden="true" />
-        <template v-else>{{ opt.label }}</template>
-        <span v-if="opt.count !== undefined" class="text-fg-subtle tabular-nums">{{
-          opt.count
-        }}</span>
-      </button>
-    </template>
+    <component
+      :is="opt.href ? Link : 'button'"
+      v-for="opt in options"
+      :key="opt.value"
+      v-bind="chipAttrs(opt)"
+      @click="select(opt)"
+    >
+      <span v-if="opt.icon" :class="opt.icon" class="size-4" aria-hidden="true" />
+      <template v-else>{{ opt.label }}</template>
+      <span v-if="opt.count !== undefined" class="text-fg-subtle tabular-nums">{{
+        opt.count
+      }}</span>
+    </component>
   </div>
 </template>
