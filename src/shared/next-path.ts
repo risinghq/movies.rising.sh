@@ -6,3 +6,8 @@ export function safeNextPath(value: string | null | undefined): string {
   }
   return value;
 }
+
+/** The sign-in page, set to return to `path` afterwards. */
+export function loginHref(path: string): string {
+  return path === "/" ? "/login" : `/login?next=${encodeURIComponent(path)}`;
+}

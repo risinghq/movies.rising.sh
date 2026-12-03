@@ -2,7 +2,7 @@
 import { computed, ref } from "vue";
 import { addToPlan, logWatch, removeFromLibrary } from "@/composables/useMediaActions";
 import { useToast } from "@/composables/useToast";
-import { trackingMessage } from "@/shared/tracking-messages";
+import { reportTrackingError } from "@/composables/trackingError";
 import type { MediaRef } from "@/shared/tracking";
 
 export function useResultAction(args: {
@@ -35,7 +35,7 @@ export function useResultAction(args: {
   async function undo() {
     const result = await removeFromLibrary(args.media);
     if (!result.ok) {
-      toast.error(trackingMessage(result.error ?? "failed"));
+      reportTrackingError(result.error ?? "failed");
       return;
     }
     state.value = "idle";
@@ -54,7 +54,7 @@ export function useResultAction(args: {
       return;
     }
     state.value = "idle";
-    toast.error(trackingMessage(result.error ?? "failed"));
+    reportTrackingError(result.error ?? "failed");
   }
 
   return { state, doneLabel, action, act };

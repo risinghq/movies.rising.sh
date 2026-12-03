@@ -1,8 +1,7 @@
 import { computed, ref, unref, type Ref } from "vue";
 import type { MediaType } from "@/domain/catalog/media";
 import { toDisplayScore, scoreMax, toScore100, type RatingSystem } from "@/domain/rating";
-import { useToast } from "@/composables/useToast";
-import { trackingMessage } from "@/shared/tracking-messages";
+import { failureKind, reportTrackingError } from "@/composables/trackingError";
 import type { TrackedEntryDto } from "@/shared/tracking";
 import { resolveStatus, type LibraryStatus } from "@/shared/library-status";
 
@@ -52,7 +51,6 @@ function readEntry(payload: TrackingResponse, prevCount: number): TrackedEntry {
 const JSON_HEADERS = { "content-type": "application/json" };
 
 export function useTracking(options: Options) {
-  const toast = useToast();
   const entry: Ref<TrackedEntry | null> = ref(
     options.initialEntry ? { ...options.initialEntry } : null,
   );
@@ -118,8 +116,7 @@ export function useTracking(options: Options) {
   }
 
   function fail(caught: unknown): false {
-    const kind = caught instanceof Error ? caught.message : "request failed";
-    toast.error(trackingMessage(kind));
+    reportTrackingError(caught instanceof Error ? caught.message : "request failed");
     return false;
   }
 
@@ -143,7 +140,7 @@ export function useTracking(options: Options) {
         body: JSON.stringify(opts.body),
       });
       const payload = (await res.json().catch(() => ({}))) as TrackingResponse;
-      if (!res.ok) throw new Error(payload.error?.kind ?? "request failed");
+      if (!res.ok) throw new Error(failureKind(res.status, payload.error?.kind));
       if (opts.clears) {
         entry.value = null;
       } else {
