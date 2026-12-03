@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import ChipGroup from "@/components/ui/ChipGroup.vue";
 import type { MediaLayout } from "@/composables/useLayoutPreference";
 
 const layout = defineModel<MediaLayout>({ default: "grid" });
@@ -10,26 +11,5 @@ const options = [
 </script>
 
 <template>
-  <div
-    class="flex rounded-md border border-border p-0.5 bg-bg-subtle"
-    role="group"
-    aria-label="layout"
-  >
-    <button
-      v-for="opt in options"
-      :key="opt.value"
-      type="button"
-      class="flex items-center px-2 py-1 rounded-sm border transition-colors focus-ring"
-      :class="
-        layout === opt.value
-          ? 'bg-bg-elevated text-fg border-border'
-          : 'text-fg-muted hover:text-fg border-transparent'
-      "
-      :aria-pressed="layout === opt.value"
-      :aria-label="opt.label"
-      @click="layout = opt.value"
-    >
-      <span :class="opt.icon" class="w-4 h-4" aria-hidden="true" />
-    </button>
-  </div>
+  <ChipGroup v-model="layout" :options="options" label="layout" />
 </template>

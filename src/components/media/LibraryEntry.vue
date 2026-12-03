@@ -72,7 +72,7 @@ const logLabel = computed(() => (isShow.value ? "log next episode" : "mark watch
 const logTitle = computed(() =>
   logAvailable.value ? logLabel.value : "every episode is already logged",
 );
-const logIcon = computed(() => (isShow.value ? "i-lucide:plus" : "i-lucide:check"));
+const logIcon = computed(() => (isShow.value ? "i-lucide:plus" : "i-lucide:eye"));
 
 async function onStatusChange(e: Event) {
   const target = e.target as HTMLSelectElement;
@@ -103,7 +103,7 @@ async function onStatusChange(e: Event) {
     <template #poster-action>
       <button
         type="button"
-        class="flex h-7 w-7 items-center justify-center rounded-full border border-border bg-bg/80 text-fg-muted backdrop-blur-sm opacity-0 transition group-hover:opacity-100 focus-visible:opacity-100 hover:border-fg hover:bg-fg hover:text-bg disabled:opacity-40 focus-ring"
+        class="flex h-7 w-7 items-center justify-center rounded-full border border-border bg-bg/80 text-fg-muted backdrop-blur-sm opacity-0 transition group-hover:opacity-100 focus-visible:opacity-100 [@media(hover:none)]:opacity-100 hover:border-fg hover:bg-fg hover:text-bg disabled:opacity-40 focus-ring"
         :disabled="saving || !logAvailable"
         :aria-label="logLabel"
         :title="logTitle"

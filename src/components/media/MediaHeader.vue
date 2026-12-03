@@ -36,14 +36,14 @@ onMounted(() => {
 
 <template>
   <header
-    class="w-full container grid grid-cols-[4.5rem_minmax(0,1fr)] gap-x-3.5 gap-y-3 pt-4 pb-4 sm:(grid-cols-[6.5rem_minmax(0,1fr)] gap-x-6 gap-y-2 pt-7 pb-6)"
+    class="w-full container grid grid-cols-[7rem_minmax(0,1fr)] gap-x-4 gap-y-4 pt-4 pb-5 sm:(grid-cols-[10rem_minmax(0,1fr)] grid-rows-[auto_auto_auto_1fr] gap-x-8 gap-y-4 pt-8 pb-7) lg:grid-cols-[13rem_minmax(0,1fr)]"
   >
     <div
-      class="poster-wrap self-start sm:row-span-2 rounded-md overflow-hidden border border-border bg-bg-elevated"
+      class="poster-wrap self-start sm:row-span-4 rounded-md overflow-hidden border border-border bg-bg-elevated"
     >
       <img
         v-if="media.posterPath"
-        :src="tmdbImage(media.posterPath, 'w185')"
+        :src="tmdbImage(media.posterPath, 'w342')"
         :alt="`${media.title} poster`"
         loading="eager"
       />
@@ -95,15 +95,17 @@ onMounted(() => {
         {{ overviewOpen ? "less" : "more" }}
       </button>
     </div>
+
+    <div v-if="$slots.default" class="col-span-2 sm:(col-span-1 col-start-2) min-w-0 pt-1">
+      <slot />
+    </div>
   </header>
 
   <div class="w-full bg-bg z-40 border-b border-border" data-testid="media-subheader">
-    <!-- wrap-reverse: on a narrow phone the actions take their own line above
-         the tabs, so the tab underline stays on the bottom border. -->
-    <div class="w-full container flex flex-wrap-reverse items-center justify-between gap-x-3">
+    <div class="w-full container">
       <nav
         aria-label="title navigation"
-        class="flex shrink-0 max-w-full gap-3 sm:gap-6 -mb-px overflow-x-auto font-mono text-[0.8125rem] sm:text-[0.9375rem] media-nav"
+        class="flex max-w-full gap-4 sm:gap-6 -mb-px overflow-x-auto font-mono text-[0.8125rem] sm:text-[0.9375rem] media-nav"
       >
         <Link
           v-for="link in links"
@@ -116,10 +118,6 @@ onMounted(() => {
           {{ link.label }}
         </Link>
       </nav>
-
-      <div v-if="$slots.actions" class="ml-auto flex shrink-0 items-center gap-1.5 sm:gap-2">
-        <slot name="actions" />
-      </div>
     </div>
   </div>
 </template>

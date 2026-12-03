@@ -109,9 +109,15 @@ export default defineConfig({
     // Not `link-*`: UnoCSS reads `-` as a variant separator, so `link-subtle`
     // parses as the :link variant of a missing `subtle` utility and emits nothing.
     ["quiet-link", "text-fg-muted hover:text-fg transition-colors duration-200 focus-ring"],
+    // A title or person page's own buttons: text buttons and an icon button
+    // of one height, 44px on a phone.
     [
-      "title-action",
-      "inline-flex h-8.5 items-center justify-center gap-1.5 rounded-md border border-border bg-transparent px-3 font-mono text-[0.8125rem] text-fg no-underline transition-colors hover:border-border-hover disabled:opacity-60 focus-ring max-sm:(size-11 px-0)",
+      "title-button",
+      "inline-flex h-11 sm:h-8.5 items-center justify-center gap-1.5 rounded-md border border-border px-3.5 font-mono text-[0.8125rem] text-fg no-underline transition-colors duration-150 hover:border-border-hover disabled:opacity-60 focus-ring",
+    ],
+    [
+      "title-icon-button",
+      "inline-flex size-11 sm:size-8.5 items-center justify-center rounded-md border border-border text-fg transition-colors duration-150 hover:border-border-hover disabled:opacity-60 focus-ring",
     ],
     [
       "box-action",

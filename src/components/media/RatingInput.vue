@@ -23,7 +23,7 @@ function onBox(e: Event) {
 </script>
 
 <template>
-  <div class="flex flex-wrap items-center justify-between gap-x-3 gap-y-2">
+  <div class="flex flex-wrap items-center gap-x-3 gap-y-2">
     <span id="rating-label" class="text-xs text-fg-subtle">your rating</span>
     <div
       v-if="cells.length"
@@ -39,7 +39,9 @@ function onBox(e: Event) {
         class="grid place-items-center rounded text-xs tabular-nums transition-colors focus-ring disabled:opacity-60"
         :class="[
           max === 5 ? 'size-11 sm:size-8' : 'h-11 w-6.5 sm:(h-8 w-6)',
-          value !== null && cell <= value ? 'bg-fg text-bg' : 'bg-bg text-fg-subtle hover:text-fg',
+          value !== null && cell <= value
+            ? 'bg-fg text-bg'
+            : 'bg-bg-muted text-fg-subtle hover:text-fg',
         ]"
         :aria-pressed="cell === value"
         :aria-label="`${cell} of ${max}`"

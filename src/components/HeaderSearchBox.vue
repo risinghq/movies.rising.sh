@@ -1,17 +1,14 @@
 <script setup lang="ts">
-import { computed, onMounted, ref } from "vue";
+import { computed, onMounted, ref, watch } from "vue";
 import { useRouter } from "@void/vue";
 import Input from "@/components/ui/Input.vue";
-
-const emit = defineEmits<{
-  focus: [];
-  blur: [];
-}>();
+import { useSearchQuery } from "@/composables/useSearchQuery";
 
 const router = useRouter();
-const query = ref("");
+const query = useSearchQuery();
 const inputRef = ref<InstanceType<typeof Input> | null>(null);
 const hasQuery = computed(() => query.value.trim().length > 0);
+const onSearchPage = computed(() => router.path === "/search");
 // The server cannot know the platform, so it renders ⌘ and the client corrects it.
 const modKey = ref("⌘");
 
@@ -19,7 +16,18 @@ onMounted(() => {
   if (!/mac|iphone|ipad/i.test(navigator.platform)) modKey.value = "ctrl ";
 });
 
+// The field shows the query of the search page it drives; anywhere else it starts empty.
+watch(onSearchPage, (on) => {
+  if (!on) query.value = "";
+});
+
+// On the search page the results follow each keystroke, so submit only closes
+// the phone keyboard.
 function handleSubmit() {
+  if (onSearchPage.value) {
+    inputRef.value?.blur();
+    return;
+  }
   const q = query.value.trim();
   void router.visit(q ? `/search?q=${encodeURIComponent(q)}` : "/search");
 }
@@ -31,7 +39,6 @@ function clearSearch() {
 
 defineExpose({
   focus: () => inputRef.value?.focus(),
-  blur: () => inputRef.value?.blur(),
 });
 </script>
 
@@ -52,17 +59,17 @@ defineExpose({
           v-model="query"
           type="search"
           name="q"
-          placeholder="search titles, people"
-          class="w-full min-w-25 ps-9 pe-24 [@media(hover:none)]:pe-9 max-sm:text-base"
+          placeholder="search"
+          class="w-full min-w-25 ps-9 pe-24 [@media(hover:none)]:pe-9 max-sm:(pe-9 text-base)"
           aria-keyshortcuts="/"
-          @focus="emit('focus')"
-          @blur="emit('blur')"
+          enterkeyhint="search"
+          autocomplete="off"
         />
 
         <!-- The palette's ⌘K listener lives in CommandPalette.vue; "/" in layout.vue. -->
         <span
           v-if="!hasQuery"
-          class="absolute inset-ie-1.5 flex gap-1 pointer-events-none [@media(hover:none)]:hidden"
+          class="absolute inset-ie-1.5 flex gap-1 pointer-events-none max-sm:hidden [@media(hover:none)]:hidden"
           aria-hidden="true"
         >
           <kbd class="search-kbd font-mono" data-kbd-hint>/</kbd>

@@ -9,7 +9,7 @@ import CompanyLinks from "@/components/media/CompanyLinks.vue";
 import EpisodeList from "@/components/media/EpisodeList.vue";
 import FavoriteButton from "@/components/FavoriteButton.vue";
 import MediaHeader from "@/components/media/MediaHeader.vue";
-import TrackingPanel from "@/components/media/TrackingPanel.vue";
+import TitleActions from "@/components/media/TitleActions.vue";
 import type { LibraryStatus } from "@/shared/library-status";
 import { airedText, episodeSummary, runtimeText } from "@/shared/format-media";
 import { mediaStatusLabel } from "@/shared/media-status";
@@ -135,7 +135,6 @@ function onRate(value: number) {
 }
 
 const {
-  entry,
   saving,
   displayStatus,
   displayScore,
@@ -202,56 +201,36 @@ onMounted(() => {
 <template>
   <main class="flex-1">
     <MediaHeader :media="liveMedia" page="overview">
-      <template #actions>
+      <!-- Setting status, rating, or watch progress registers the title in the library. -->
+      <TitleActions
+        v-if="user"
+        :is-show="isShow"
+        :status="displayStatus"
+        :watched-count="watchedCount"
+        :episode-total="panelEpisodeTotal"
+        :next-episode="showProgress?.nextEpisode ?? null"
+        :can-log-episode="panelCanLog"
+        :movie-plays="movieTally.plays"
+        :last-watched-at="movieTally.lastWatchedAt"
+        :score="displayScore"
+        :score-max="scoreMax"
+        :busy="saving || refreshing"
+        @log="onLog"
+        @set-status="onSetStatus"
+        @rate="onRate"
+        @remove="onRemove"
+      >
         <FavoriteButton
           :target="{ type: 'media', mediaId: media.id }"
           :initial="isFavorited"
-          :logged-in="!!user"
+          logged-in
         />
-        <span
-          v-if="entry"
-          class="title-action"
-          title="in your library"
-          aria-label="in your library"
-        >
-          <span class="i-lucide:library size-[1.1em]" aria-hidden="true" />
-          <span class="max-sm:sr-only">library</span>
-        </span>
-        <Link v-else-if="!user" href="/login" class="title-action" aria-label="sign in to track">
-          <span class="i-lucide:plus size-[1.1em]" aria-hidden="true" />
-          <span class="max-sm:sr-only">track</span>
-        </Link>
-      </template>
+      </TitleActions>
+      <Link v-else href="/login" class="title-button">sign in to track</Link>
     </MediaHeader>
 
-    <article
-      class="container w-full grid gap-7 pt-4 pb-10 sm:(pt-6 pb-16) lg:(grid-cols-[minmax(0,1fr)_20rem] gap-x-16 gap-y-6 items-start)"
-    >
-      <!-- Setting status, rating, or watch progress registers the title in the library. -->
-      <aside v-if="user" class="lg:(col-start-2 row-start-1)">
-        <TrackingPanel
-          :is-show="isShow"
-          :status="displayStatus"
-          :watched-count="watchedCount"
-          :episode-total="panelEpisodeTotal"
-          :next-episode="showProgress?.nextEpisode ?? null"
-          :can-log-episode="panelCanLog"
-          :movie-plays="movieTally.plays"
-          :last-watched-at="movieTally.lastWatchedAt"
-          :score="displayScore"
-          :score-max="scoreMax"
-          :busy="saving || refreshing"
-          @log="onLog"
-          @set-status="onSetStatus"
-          @rate="onRate"
-          @remove="onRemove"
-        />
-      </aside>
-
-      <section
-        class="font-mono text-sm min-w-0"
-        :class="user ? 'lg:(col-start-1 row-start-1)' : 'lg:col-span-2'"
-      >
+    <article class="container w-full flex flex-col gap-10 pt-6 pb-10 sm:(pt-8 pb-16)">
+      <section class="font-mono text-sm min-w-0">
         <h2 class="mb-3 text-[0.8125rem] font-medium text-fg-muted">details</h2>
         <dl
           class="grid grid-cols-[6.5rem_minmax(0,1fr)] sm:grid-cols-[7rem_minmax(0,1fr)] gap-x-3 sm:gap-x-4 gap-y-2.5 leading-normal"
@@ -325,7 +304,7 @@ onMounted(() => {
         </template>
       </section>
 
-      <section v-if="isShow" class="flex flex-col gap-3 min-w-0 lg:(col-span-2 mt-4)">
+      <section v-if="isShow" class="flex flex-col gap-3 min-w-0">
         <h2 class="font-mono text-[0.8125rem] font-medium text-fg-muted">episodes</h2>
         <EpisodeList
           :seasons="seasons"

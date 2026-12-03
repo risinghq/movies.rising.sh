@@ -77,14 +77,14 @@ function clearFilters() {
 <template>
   <main class="flex-1">
     <header
-      class="container grid grid-cols-[4.5rem_minmax(0,1fr)] gap-x-3.5 gap-y-3 pt-4 pb-2 sm:(grid-cols-[6.5rem_minmax(0,1fr)] gap-x-6 gap-y-2 pt-7 pb-4) motion-safe:animate-slide-up animate-fill-both"
+      class="container grid grid-cols-[7rem_minmax(0,1fr)] gap-x-4 gap-y-4 pt-4 pb-2 sm:(grid-cols-[10rem_minmax(0,1fr)] grid-rows-[auto_auto_1fr] gap-x-8 gap-y-4 pt-8 pb-4) lg:grid-cols-[13rem_minmax(0,1fr)] motion-safe:animate-slide-up animate-fill-both"
     >
       <div
-        class="poster-wrap self-start sm:row-span-2 rounded-md overflow-hidden border border-border bg-bg-elevated"
+        class="poster-wrap self-start sm:row-span-3 rounded-md overflow-hidden border border-border bg-bg-elevated"
       >
         <img
           v-if="person.profilePath"
-          :src="tmdbImage(person.profilePath, 'w185')"
+          :src="tmdbImage(person.profilePath, 'w342')"
           :alt="person.name"
           loading="eager"
         />

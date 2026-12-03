@@ -13,7 +13,7 @@ defineProps<{ name: string; slug: string; profilePath: string | null }>();
     class="group flex flex-col items-center gap-1.5 rounded-lg focus-ring"
   >
     <span
-      class="flex aspect-square w-full max-w-16 items-center justify-center overflow-hidden rounded-full border border-border bg-bg-elevated"
+      class="flex aspect-square w-full max-w-24 items-center justify-center overflow-hidden rounded-full border border-border bg-bg-elevated"
     >
       <img
         v-if="profilePath"

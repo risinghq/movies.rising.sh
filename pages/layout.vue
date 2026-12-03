@@ -11,9 +11,12 @@ import CommandPalette from "@/components/CommandPalette.vue";
 import NavProgress from "@/components/ui/NavProgress.vue";
 import ScrollToTop from "@/components/ui/ScrollToTop.vue";
 import ToastHost from "@/components/ui/ToastHost.vue";
+import { provideSearchQuery } from "@/composables/useSearchQuery";
 
-const shared = useShared();
 const router = useRouter();
+// Seeded here because the header renders before the page, on the server too.
+provideSearchQuery(router.path === "/search" ? (router.query.get("q") ?? "") : "");
+const shared = useShared();
 const user = shared.user;
 const paletteRef = ref<InstanceType<typeof CommandPalette> | null>(null);
 
@@ -28,12 +31,7 @@ function isEditable(target: EventTarget | null): boolean {
 }
 
 function focusSearch() {
-  const input = document.querySelector<HTMLInputElement>('input[type="search"], input[name="q"]');
-  if (input) {
-    input.focus();
-    return;
-  }
-  void router.visit("/search");
+  document.querySelector<HTMLInputElement>("#header-search")?.focus();
 }
 
 function onKeydown(e: KeyboardEvent) {
