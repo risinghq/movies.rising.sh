@@ -80,7 +80,7 @@ async function bump() {
         @click="bump"
       >
         <span
-          :class="mediaType === 'show' ? 'i-lucide:plus' : 'i-lucide:check'"
+          :class="mediaType === 'show' ? 'i-lucide:plus' : 'i-lucide:eye'"
           class="w-3.5 h-3.5"
           aria-hidden="true"
         />

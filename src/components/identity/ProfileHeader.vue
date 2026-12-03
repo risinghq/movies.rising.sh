@@ -21,9 +21,10 @@ const joined = computed(() =>
 </script>
 
 <template>
-  <!-- The avatar spans the rows beside it: name and handle on a phone, the stats too from sm. -->
+  <!-- The avatar spans the rows beside it: name and handle on a phone, the stats too from sm.
+       The aside joins the first row only from lg; narrower, it would squeeze the name column. -->
   <header
-    class="grid grid-cols-[auto_minmax(0,1fr)] items-center gap-x-4 gap-y-1 border-b border-border pb-8 sm:grid-cols-[auto_minmax(0,1fr)_auto]"
+    class="grid grid-cols-[auto_minmax(0,1fr)] items-center gap-x-4 gap-y-1 border-b border-border pb-8 lg:grid-cols-[auto_minmax(0,1fr)_auto]"
   >
     <Avatar
       :emoji="props.identity.avatarEmoji"
@@ -34,7 +35,7 @@ const joined = computed(() =>
     <h1 class="text-2xl sm:text-3xl font-mono font-bold truncate">
       {{ props.identity.displayName }}
     </h1>
-    <div class="flex items-center gap-3 text-sm font-mono text-fg-muted">
+    <div class="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm font-mono text-fg-muted">
       <span v-if="props.identity.username">@{{ props.identity.username }}</span>
       <span v-if="props.identity.username" aria-hidden="true">·</span>
       <span>joined {{ joined }}</span>
@@ -44,7 +45,7 @@ const joined = computed(() =>
     </div>
     <div
       v-if="$slots.aside"
-      class="col-span-2 mt-3 justify-self-end flex flex-col items-end gap-2 sm:(col-span-1 col-start-3 row-start-1 row-span-3 mt-0)"
+      class="col-span-2 mt-3 justify-self-end flex flex-col items-end gap-2 sm:mt-4 lg:(col-span-1 col-start-3 row-start-1 row-span-3 mt-0)"
     >
       <slot name="aside" />
     </div>

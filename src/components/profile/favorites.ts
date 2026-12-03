@@ -1,12 +1,14 @@
-// A collapsed favorites row shows one line of columns: 4 on a phone, 6 from the
-// sm breakpoint, 8 from lg. The breakpoint decides how many items fit, so
+// @unocss-include: UnoCSS skips .ts files by default, and the classes below exist only here.
+
+// A collapsed favorites row shows one line of columns: 3 on a phone, 5 from the
+// sm breakpoint, 7 from lg. The breakpoint decides how many items fit, so
 // visibility is expressed as responsive classes rather than a JS width check.
 
-export const COLLAPSED_MAX = 8;
+export const COLLAPSED_MAX = 7;
 
 const STEPS = [
-  { from: 4, show: "sm:block" },
-  { from: 6, show: "lg:block" },
+  { from: 3, show: "sm:block" },
+  { from: 5, show: "lg:block" },
 ] as const;
 
 // Classes for the item at `index` while the row is collapsed.
@@ -19,8 +21,8 @@ export function collapsedItemClass(index: number): string {
 // breakpoint where all `count` items already fit on the line.
 export function collapsedToggleClass(count: number): string {
   if (count > COLLAPSED_MAX) return "";
-  if (count > 6) return "lg:hidden";
-  if (count > 4) return "sm:hidden";
+  if (count > 5) return "lg:hidden";
+  if (count > 3) return "sm:hidden";
   return "hidden";
 }
 

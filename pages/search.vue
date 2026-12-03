@@ -5,8 +5,11 @@ import { useMediaSearch, type LocalResult, type RemoteResult } from "@/composabl
 import SearchTitles, { type SearchItem } from "@/components/media/SearchTitles.vue";
 import SearchPeople from "@/components/SearchPeople.vue";
 import LayoutToggle from "@/components/ui/LayoutToggle.vue";
+import ChipGroup from "@/components/ui/ChipGroup.vue";
+import FilterBar from "@/components/ui/FilterBar.vue";
 import { useLayoutPreference } from "@/composables/useLayoutPreference";
 import { useUrlState } from "@/composables/useUrlState";
+import { useSearchQuery } from "@/composables/useSearchQuery";
 
 const props = defineProps<Props>();
 
@@ -18,8 +21,7 @@ search.people.value = props.results.people;
 search.remoteEnabled.value = props.results.remoteEnabled;
 if (props.query) search.hasSearched.value = true;
 
-const inputRef = ref<HTMLInputElement | null>(null);
-const queryInput = ref(props.query);
+const queryInput = useSearchQuery();
 const { layout } = useLayoutPreference();
 const typeFilter = ref("all");
 const sortKey = ref("relevance");
@@ -122,85 +124,32 @@ watch(queryInput, (q) => {
 });
 
 onMounted(() => {
-  if (!props.query) inputRef.value?.focus();
+  if (!props.query) document.querySelector<HTMLInputElement>("#header-search")?.focus();
 });
 </script>
 
 <template>
-  <main class="container flex flex-col gap-8 py-8 sm:py-12">
-    <div class="flex flex-col gap-1">
-      <h1 class="text-3xl font-mono font-bold">search</h1>
-      <p class="text-fg-muted text-sm">find a movie, show or person. track titles inline.</p>
-    </div>
-
-    <div
-      class="flex items-center gap-3 rounded-xl border border-border bg-bg-subtle px-4 py-3 focus-within:border-border-hover transition-colors"
-    >
-      <span class="i-lucide:search w-5 h-5 shrink-0 text-fg-subtle" aria-hidden="true" />
-      <input
-        ref="inputRef"
-        v-model="queryInput"
-        type="text"
-        placeholder="search titles and people..."
-        class="w-full bg-transparent text-fg placeholder:text-fg-subtle text-base outline-none font-mono"
-        aria-label="search titles and people"
-      />
-      <span
-        v-if="search.loading.value"
-        class="i-lucide:loader-circle w-4 h-4 shrink-0 text-fg-subtle animate-spin"
-        aria-hidden="true"
-      />
-    </div>
+  <main class="container flex flex-col gap-6 py-6 sm:py-10">
+    <h1 class="sr-only">search</h1>
 
     <template v-if="trimmed">
-      <div class="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-        <h2 class="text-sm font-mono text-fg-muted" aria-live="polite">
-          results
-          <span class="text-fg-subtle ml-1">({{ resultCount }})</span>
-        </h2>
+      <div class="flex flex-col gap-3">
+        <p class="flex items-center gap-2 text-sm font-mono text-fg-muted" aria-live="polite">
+          <span class="tabular-nums">{{ resultCount }}</span>
+          {{ resultCount === 1 ? "result" : "results" }} for
+          <span class="text-fg truncate">"{{ trimmed }}"</span>
+          <span
+            v-if="search.loading.value"
+            class="i-lucide:loader-circle size-3.5 shrink-0 text-fg-subtle animate-spin"
+            aria-hidden="true"
+          />
+        </p>
 
-        <div class="flex flex-wrap items-center gap-2">
-          <div class="flex gap-1">
-            <button
-              v-for="opt in typeOptions"
-              :key="opt.value"
-              type="button"
-              class="px-2.5 py-1 rounded-lg border text-xs font-mono transition-colors focus-ring"
-              :class="
-                typeFilter === opt.value
-                  ? 'border-accent/40 bg-accent/10 text-accent'
-                  : 'border-border bg-bg-subtle text-fg-muted hover:border-border-hover hover:text-fg'
-              "
-              @click="typeFilter = opt.value"
-            >
-              {{ opt.label }}
-            </button>
-          </div>
-
-          <div
-            v-if="!peopleOnly"
-            class="flex rounded-lg border border-border overflow-hidden"
-            role="group"
-            aria-label="sort by"
-          >
-            <button
-              v-for="opt in sortOptions"
-              :key="opt.value"
-              type="button"
-              class="px-2.5 py-1 text-xs font-mono transition-colors focus-ring"
-              :class="
-                sortKey === opt.value
-                  ? 'bg-bg-elevated text-fg'
-                  : 'bg-bg-subtle text-fg-muted hover:bg-bg-elevated hover:text-fg'
-              "
-              @click="sortKey = opt.value"
-            >
-              {{ opt.label }}
-            </button>
-          </div>
-
+        <FilterBar>
+          <ChipGroup v-model="typeFilter" :options="typeOptions" label="type" />
+          <ChipGroup v-if="!peopleOnly" v-model="sortKey" :options="sortOptions" label="sort by" />
           <LayoutToggle v-if="!peopleOnly" v-model="layout" />
-        </div>
+        </FilterBar>
       </div>
 
       <p v-if="search.error.value" class="text-sm text-red-400 font-mono">

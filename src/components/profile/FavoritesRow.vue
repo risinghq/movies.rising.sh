@@ -33,7 +33,7 @@ const toggleClass = computed(() =>
     </div>
     <ul
       :id="gridId"
-      class="grid grid-cols-4 gap-x-2.5 gap-y-3.5 sm:(grid-cols-[repeat(6,5rem)] gap-x-4 gap-y-5) lg:grid-cols-[repeat(8,5rem)]"
+      class="grid grid-cols-3 gap-x-3 gap-y-4 sm:(grid-cols-[repeat(5,6.25rem)] gap-x-4 gap-y-5) lg:(grid-cols-[repeat(7,7.5rem)] gap-x-5)"
     >
       <li
         v-for="(item, index) in rendered"

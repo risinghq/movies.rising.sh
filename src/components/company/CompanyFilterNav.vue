@@ -1,29 +1,25 @@
 <script setup lang="ts">
+import { computed } from "vue";
 import type { CompanyFilter } from "@/shared/company";
+import ChipGroup, { type ChipOption } from "@/components/ui/ChipGroup.vue";
+import FilterBar from "@/components/ui/FilterBar.vue";
 
-defineProps<{ filter: CompanyFilter; href: (filter: CompanyFilter) => string }>();
+// Each filter is its own URL, so the chips are links and the server loads the list.
+const props = defineProps<{ filter: CompanyFilter; href: (filter: CompanyFilter) => string }>();
 
-const FILTERS: { value: CompanyFilter; label: string }[] = [
-  { value: "all", label: "all" },
-  { value: "movie", label: "movies" },
-  { value: "show", label: "shows" },
-];
+const options = computed<ChipOption<CompanyFilter>[]>(() =>
+  (
+    [
+      ["all", "movies + shows"],
+      ["movie", "movies"],
+      ["show", "shows"],
+    ] as const
+  ).map(([value, label]) => ({ value, label, href: props.href(value) })),
+);
 </script>
 
 <template>
-  <nav
-    aria-label="filter titles"
-    class="grid grid-cols-3 gap-0.5 rounded-lg border border-border bg-bg-subtle p-0.75 sm:flex"
-  >
-    <a
-      v-for="opt in FILTERS"
-      :key="opt.value"
-      :href="href(opt.value)"
-      :aria-current="filter === opt.value ? 'page' : undefined"
-      class="flex h-9.5 items-center justify-center rounded-[5px] px-3.5 text-[0.8125rem] transition-colors focus-ring sm:h-7.5"
-      :class="filter === opt.value ? 'bg-bg-elevated text-fg' : 'text-fg-muted hover:text-fg'"
-    >
-      {{ opt.label }}
-    </a>
-  </nav>
+  <FilterBar>
+    <ChipGroup :model-value="filter" label="type" :options="options" />
+  </FilterBar>
 </template>

@@ -49,23 +49,22 @@ async function toggle() {
 <template>
   <button
     type="button"
-    class="title-action"
+    class="title-icon-button"
     :aria-label="favorited ? 'remove from favorites' : 'add to favorites'"
     :aria-pressed="favorited ? 'true' : 'false'"
     :disabled="saving"
-    :title="error || undefined"
+    :title="error || (favorited ? 'favorited' : 'favorite')"
     @click="toggle"
   >
     <span
       :key="pulse"
-      class="size-[1.1em]"
+      class="size-4"
       :class="[
-        favorited ? 'i-lucide:heart text-red-400' : 'i-lucide:heart',
+        favorited ? 'i-lucide:heart text-red-400' : 'i-lucide:heart text-fg-muted',
         pulse > 0 ? (favorited ? 'pulse-spring' : 'pulse-settle') : '',
       ]"
       aria-hidden="true"
     />
-    <span class="max-sm:sr-only">{{ favorited ? "favorited" : "favorite" }}</span>
     <span v-if="error" role="alert" class="sr-only">{{ error }}</span>
   </button>
 </template>

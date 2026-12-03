@@ -11,7 +11,7 @@ defineProps<{ title: string; slug: string; posterPath: string | null }>();
     <span class="block aspect-[2/3] overflow-hidden rounded-lg border border-border bg-bg-elevated">
       <img
         v-if="posterPath"
-        :src="tmdbImage(posterPath, 'w185')"
+        :src="tmdbImage(posterPath, 'w342')"
         alt=""
         loading="lazy"
         decoding="async"

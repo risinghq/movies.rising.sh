@@ -1,3 +1,4 @@
+// @unocss-include: the action icons below are class names, and UnoCSS skips .ts files by default.
 import { computed, ref } from "vue";
 import { addToPlan, logWatch, removeFromLibrary } from "@/composables/useMediaActions";
 import { useToast } from "@/composables/useToast";
@@ -19,7 +20,7 @@ export function useResultAction(args: {
           label: "watched",
           done: "watched",
           success: "watch logged",
-          icon: "i-lucide:check",
+          icon: "i-lucide:eye",
           run: () => logWatch(args.media),
         }
       : {

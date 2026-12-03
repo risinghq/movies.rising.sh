@@ -3,6 +3,8 @@ import { computed, ref, watch } from "vue";
 import MediaCollection from "./MediaCollection.vue";
 import LibraryEntry from "./LibraryEntry.vue";
 import LayoutToggle from "@/components/ui/LayoutToggle.vue";
+import ChipGroup, { type ChipOption } from "@/components/ui/ChipGroup.vue";
+import FilterBar from "@/components/ui/FilterBar.vue";
 import { useLayoutPreference } from "@/composables/useLayoutPreference";
 import { usePersistentRef } from "@/composables/usePersistentRef";
 import { LIBRARY_STATUSES, LIBRARY_STATUS_LABELS } from "@/shared/library-status";
@@ -22,25 +24,32 @@ const filterStatus = usePersistentRef("library.filterStatus", "all");
 const filterType = usePersistentRef("library.filterType", "all");
 const sortKey = usePersistentRef("library.sortKey", "updated");
 
-type SortKey = "updated" | "title" | "rating" | "status";
-
-const sortOptions: { value: SortKey; label: string }[] = [
+const sortOptions: ChipOption[] = [
   { value: "updated", label: "recent" },
   { value: "title", label: "title" },
   { value: "rating", label: "rating" },
   { value: "status", label: "status" },
 ];
 
-const typeOptions: { value: "all" | "movie" | "show"; label: string }[] = [
-  { value: "all", label: "all" },
+const typeOptions: ChipOption[] = [
+  { value: "all", label: "movies + shows" },
   { value: "movie", label: "movies" },
   { value: "show", label: "shows" },
 ];
 
-const statusOptions = [
-  { value: "all", label: "all" },
-  ...LIBRARY_STATUSES.map((status) => ({ value: status, label: LIBRARY_STATUS_LABELS[status] })),
-];
+// Status counts follow the type filter, so each chip says what it would show.
+// An empty status is left out unless it is the one selected.
+const statusOptions = computed<ChipOption[]>(() => {
+  const ofType = localEntries.value.filter(
+    (e) => filterType.value === "all" || e.media.mediaType === filterType.value,
+  );
+  const statuses = LIBRARY_STATUSES.map((status) => ({
+    value: status,
+    label: LIBRARY_STATUS_LABELS[status],
+    count: ofType.filter((e) => e.status === status).length,
+  })).filter((opt) => opt.count > 0 || opt.value === filterStatus.value);
+  return [{ value: "all", label: "any status", count: ofType.length }, ...statuses];
+});
 
 const statusOrder: Record<string, number> = {
   watching: 0,
@@ -93,75 +102,26 @@ function onEntryUpdate(update: EntryUpdate) {
 
 <template>
   <section class="flex flex-col gap-5">
-    <div class="flex flex-col gap-3">
-      <div class="flex items-center justify-between gap-3">
-        <h2 class="text-sm font-mono text-fg-muted">
-          library
-          <span class="text-fg-subtle ml-1">({{ filteredEntries.length }})</span>
-        </h2>
-        <LayoutToggle v-model="layout" />
-      </div>
-
-      <div class="flex flex-wrap items-center gap-2">
-        <div class="flex gap-1 shrink-0">
-          <button
-            v-for="opt in typeOptions"
-            :key="opt.value"
-            type="button"
-            class="px-3 py-1.5 rounded-lg border text-xs font-mono whitespace-nowrap transition-colors focus-ring"
-            :class="
-              filterType === opt.value
-                ? 'border-accent/40 bg-accent/10 text-accent'
-                : 'border-border bg-bg-subtle text-fg-muted hover:border-border-hover hover:text-fg'
-            "
-            @click="filterType = opt.value"
-          >
-            {{ opt.label }}
-          </button>
+    <!-- Sort and layout arrange the list, so they sit with the heading; the filters
+         below decide what is in it. On a phone, sort takes its own row. -->
+    <div
+      class="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-4 gap-y-3 sm:grid-cols-[minmax(0,1fr)_auto_auto]"
+    >
+      <h2 class="text-sm font-mono text-fg-muted">
+        library
+        <span class="text-fg-subtle ml-1">({{ filteredEntries.length }})</span>
+      </h2>
+      <FilterBar class="col-span-2 row-start-2 sm:(col-span-1 col-start-2 row-start-1)">
+        <div class="flex shrink-0 items-center gap-1.5">
+          <span class="text-xs font-mono text-fg-subtle" aria-hidden="true">sort</span>
+          <ChipGroup v-model="sortKey" label="sort by" :options="sortOptions" />
         </div>
-
-        <span class="w-px h-5 bg-border shrink-0" aria-hidden="true" />
-
-        <div class="flex gap-1 shrink-0">
-          <button
-            v-for="opt in statusOptions"
-            :key="opt.value"
-            type="button"
-            class="px-3 py-1.5 rounded-lg border text-xs font-mono whitespace-nowrap transition-colors focus-ring"
-            :class="
-              filterStatus === opt.value
-                ? 'border-accent/40 bg-accent/10 text-accent'
-                : 'border-border bg-bg-subtle text-fg-muted hover:border-border-hover hover:text-fg'
-            "
-            @click="filterStatus = opt.value"
-          >
-            {{ opt.label }}
-          </button>
-        </div>
-
-        <span class="w-px h-5 bg-border shrink-0 hidden sm:block" aria-hidden="true" />
-
-        <div
-          class="flex shrink-0 rounded-lg border border-border overflow-hidden"
-          role="group"
-          aria-label="sort by"
-        >
-          <button
-            v-for="opt in sortOptions"
-            :key="opt.value"
-            type="button"
-            class="px-3 py-1.5 text-xs font-mono whitespace-nowrap transition-colors focus-ring"
-            :class="
-              sortKey === opt.value
-                ? 'bg-bg-elevated text-fg'
-                : 'bg-bg-subtle text-fg-muted hover:bg-bg-elevated hover:text-fg'
-            "
-            @click="sortKey = opt.value"
-          >
-            {{ opt.label }}
-          </button>
-        </div>
-      </div>
+      </FilterBar>
+      <LayoutToggle v-model="layout" class="col-start-2 row-start-1 sm:col-start-3" />
+      <FilterBar class="col-span-2 sm:col-span-3">
+        <ChipGroup v-model="filterType" label="type" :options="typeOptions" />
+        <ChipGroup v-model="filterStatus" label="status" :options="statusOptions" />
+      </FilterBar>
     </div>
 
     <div
