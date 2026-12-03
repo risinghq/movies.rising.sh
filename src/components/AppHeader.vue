@@ -22,7 +22,7 @@ const showMobileMenu = ref(false);
   <header class="relative z-50 border-b border-border">
     <div class="absolute inset-0 bg-bg/80 backdrop-blur-md" />
     <nav
-      class="relative container min-h-14 z-1 flex items-center gap-2 sm:(grid grid-cols-[auto_minmax(0,360px)_1fr] gap-6)"
+      class="relative container min-h-14 z-1 flex items-center gap-2 sm:(grid grid-cols-[auto_1fr_auto_auto] gap-3)"
       aria-label="main navigation"
     >
       <Link
@@ -36,7 +36,8 @@ const showMobileMenu = ref(false);
         <span class="max-sm:hidden">track</span>
       </Link>
 
-      <HeaderSearchBox class="flex-1 min-w-0" />
+      <!-- Beside the account menu on wide screens; it fills the bar on phones. -->
+      <HeaderSearchBox class="flex-1 min-w-0 sm:(col-start-3 w-64)" />
 
       <div class="hidden sm:flex justify-self-end items-center gap-1">
         <HeaderAccountMenu v-if="props.user" :user="props.user" />
