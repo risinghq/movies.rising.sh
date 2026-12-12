@@ -133,11 +133,12 @@ same resources.
 
 The Worker runs in `aws:us-east-1`, next to D1, so a request that reaches it
 crosses to that region. Void lets Cloudflare serve hashed JS files without the
-Worker, but only in apps without middleware. `patches/void@1.11.0.patch` lifts
+Worker, but only in apps without middleware. `patches/void@1.14.0.patch` lifts
 that check, because `middleware/01.auth-role.ts` has nothing to do for a build
-file. A Void upgrade drops the patch: carry it forward with `bun patch void`,
-then confirm the built `worker.config.json` lists `!/assets/...` rules under
-`runWorkerFirst`.
+file. A Void upgrade drops the patch without an error, so `bun run build` runs
+`scripts/check-asset-routing.ts`, which fails when the built
+`worker.config.json` has no `!/assets/...` rules under `runWorkerFirst`. Carry
+the patch forward with `bun patch void`.
 
 ```sh
 bun run release
@@ -183,8 +184,7 @@ every 15 minutes in `crons/reconcile.ts`.
 
 ## Inspecting local data
 
-`vp dev` uses Miniflare D1. It is not the same database as the CLI's D1. Inspect
-development data under:
+`vp dev` and the Void CLI use the same Miniflare D1 database. Inspect it under:
 
 ```text
 .void/v3/d1/miniflare-D1DatabaseObject/*.sqlite
