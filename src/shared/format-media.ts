@@ -1,7 +1,7 @@
+// `date` is a calendar day, YYYY-MM-DD. A `Date` would read it as UTC midnight,
+// which is the previous year for January 1 west of UTC.
 export function yearOf(date: string | null | undefined): string | null {
-  if (!date) return null;
-  const year = new Date(date).getFullYear();
-  return Number.isNaN(year) ? null : String(year);
+  return date?.match(/^\d{4}/)?.[0] ?? null;
 }
 
 export function runtimeText(runtime: number | null | undefined): string | null {

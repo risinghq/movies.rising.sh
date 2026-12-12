@@ -3,6 +3,7 @@ import { computed } from "vue";
 import MediaCard from "./MediaCard.vue";
 import MediaRowLink from "./MediaRowLink.vue";
 import type { MediaLayout } from "@/composables/useLayoutPreference";
+import { yearOf } from "@/shared/format-media";
 import { LIBRARY_STATUSES, statusBg, type LibraryStatus } from "@/shared/library-status";
 import type { RatingSystem } from "@/domain/rating";
 import { useTracking, type EntryUpdate } from "@/composables/useTracking";
@@ -55,7 +56,7 @@ const { entry, saving, displayStatus, displayScore, scoreMax, canLogEpisode, set
 
 const status = computed(() => displayStatus.value ?? props.status);
 const statusDot = computed(() => statusBg(status.value));
-const year = computed(() => (props.releaseDate ? new Date(props.releaseDate).getFullYear() : null));
+const year = computed(() => yearOf(props.releaseDate));
 const progress = computed(() => {
   if (props.mediaType !== "show") return null;
   const c = entry.value?.watchedEpisodeCount ?? 0;

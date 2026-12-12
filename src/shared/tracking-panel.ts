@@ -10,7 +10,8 @@ export type PanelState = {
   nextEpisode: EpisodeRef | null;
   canLogEpisode: boolean;
   moviePlays: number;
-  lastWatchedAt: number | null;
+  /** The viewer's calendar day, YYYY-MM-DD; null when no play is dated. */
+  lastWatchedOn: string | null;
   score: number | null;
 };
 
@@ -33,15 +34,23 @@ type PanelView = {
   actions: PanelAction[];
 };
 
-const dayFormat = new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short" });
+const dayFormat = new Intl.DateTimeFormat("en-GB", {
+  day: "numeric",
+  month: "short",
+  timeZone: "UTC",
+});
 const yearDayFormat = new Intl.DateTimeFormat("en-GB", {
   day: "numeric",
   month: "short",
   year: "numeric",
+  timeZone: "UTC",
 });
 
-function dayText(at: number, now: Date): string {
-  const sameYear = new Date(at).getFullYear() === now.getFullYear();
+// `day` is already the viewer's calendar day. Reading it at UTC midnight gives
+// the same text on the Worker and in the browser.
+function dayText(day: string, now: Date): string {
+  const at = new Date(`${day}T00:00:00Z`);
+  const sameYear = at.getUTCFullYear() === now.getUTCFullYear();
   return (sameYear ? dayFormat : yearDayFormat).format(at).toLowerCase();
 }
 
@@ -57,8 +66,8 @@ function progressText(s: PanelState): string {
 function movieWatchedText(s: PanelState, now: Date): string {
   const plays = s.moviePlays;
   const times = plays === 1 ? "watched" : plays === 2 ? "watched twice" : `watched ${plays} times`;
-  if (s.lastWatchedAt === null) return times;
-  const day = dayText(s.lastWatchedAt, now);
+  if (s.lastWatchedOn === null) return times;
+  const day = dayText(s.lastWatchedOn, now);
   return plays === 1 ? `${times} · ${day}` : `${times} · last ${day}`;
 }
 

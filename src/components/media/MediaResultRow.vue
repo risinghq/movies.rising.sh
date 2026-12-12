@@ -2,6 +2,7 @@
 import { computed } from "vue";
 import { useResultAction } from "@/composables/useResultAction";
 import MediaRowLink from "./MediaRowLink.vue";
+import { yearOf } from "@/shared/format-media";
 import type { MediaRef } from "@/shared/tracking";
 
 const props = defineProps<{
@@ -15,7 +16,7 @@ const props = defineProps<{
   active?: boolean;
 }>();
 
-const year = computed(() => (props.releaseDate ? new Date(props.releaseDate).getFullYear() : null));
+const year = computed(() => yearOf(props.releaseDate));
 
 const { state, doneLabel, action, act } = useResultAction({
   media: props.media,

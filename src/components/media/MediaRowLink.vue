@@ -8,7 +8,7 @@ defineProps<{
   title: string;
   mediaType: "movie" | "show";
   posterPath?: string | null;
-  year: number | null;
+  year: string | null;
   slug?: string | null;
 }>();
 </script>

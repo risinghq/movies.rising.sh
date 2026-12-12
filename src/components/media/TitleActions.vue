@@ -17,7 +17,7 @@ const props = defineProps<{
   nextEpisode: EpisodeRef | null;
   canLogEpisode: boolean;
   moviePlays: number;
-  lastWatchedAt: number | null;
+  lastWatchedOn: string | null;
   score: number | null;
   scoreMax: number;
   busy: boolean;

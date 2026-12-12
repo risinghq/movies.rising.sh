@@ -11,7 +11,7 @@ const untracked: PanelState = {
   nextEpisode: null,
   canLogEpisode: true,
   moviePlays: 0,
-  lastWatchedAt: null,
+  lastWatchedOn: null,
   score: null,
 };
 
@@ -42,7 +42,7 @@ describe("trackingPanelView", () => {
         ...untracked,
         status: "completed" as const,
         moviePlays: 2,
-        lastWatchedAt: Date.parse("2026-11-28"),
+        lastWatchedOn: "2026-11-28",
       },
       ["watched again", "remove"],
       null,

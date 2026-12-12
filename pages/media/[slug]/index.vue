@@ -11,6 +11,7 @@ import EpisodeList from "@/components/media/EpisodeList.vue";
 import FavoriteButton from "@/components/FavoriteButton.vue";
 import MediaHeader from "@/components/media/MediaHeader.vue";
 import TitleActions from "@/components/media/TitleActions.vue";
+import { instantFor } from "@/domain/instant";
 import type { LibraryStatus } from "@/shared/library-status";
 import { airedText, episodeSummary, runtimeText } from "@/shared/format-media";
 import { mediaStatusLabel } from "@/shared/media-status";
@@ -110,7 +111,7 @@ async function onUnlogEpisode(seasonNumber: number, episodeNumber: number) {
 async function onRemove() {
   if (!(await untrack())) return;
   watchedKeys.value = [];
-  movieTally.value = { plays: 0, lastWatchedAt: null };
+  movieTally.value = { plays: 0, lastWatchedOn: null };
   if (isShow) await refreshShowView();
   toast.info("removed from your library");
 }
@@ -121,7 +122,9 @@ async function onLog() {
     await refreshShowView();
     return;
   }
-  movieTally.value = { plays: movieTally.value.plays + 1, lastWatchedAt: Date.now() };
+  // The server stamps the play with the account's time zone, not the browser's.
+  const { watchedOn } = instantFor(Date.now(), props.user?.timeZone ?? null);
+  movieTally.value = { plays: movieTally.value.plays + 1, lastWatchedOn: watchedOn };
 }
 
 async function onSetStatus(status: LibraryStatus) {
@@ -129,7 +132,7 @@ async function onSetStatus(status: LibraryStatus) {
   // Completing a title fills its missing plays on the server.
   if (status !== "completed") return;
   if (isShow) await refreshShowView();
-  else if (movieTally.value.plays === 0) movieTally.value = { plays: 1, lastWatchedAt: null };
+  else if (movieTally.value.plays === 0) movieTally.value = { plays: 1, lastWatchedOn: null };
 }
 
 function onRate(value: number) {
@@ -213,7 +216,7 @@ onMounted(() => {
         :next-episode="showProgress?.nextEpisode ?? null"
         :can-log-episode="panelCanLog"
         :movie-plays="movieTally.plays"
-        :last-watched-at="movieTally.lastWatchedAt"
+        :last-watched-on="movieTally.lastWatchedOn"
         :score="displayScore"
         :score-max="scoreMax"
         :busy="saving || refreshing"

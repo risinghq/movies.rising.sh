@@ -36,7 +36,7 @@ async function loadShow(userId: string | null, item: MediaItem) {
   };
 }
 
-const NO_PLAYS: WatchTally = { plays: 0, lastWatchedAt: null };
+const NO_PLAYS: WatchTally = { plays: 0, lastWatchedOn: null };
 
 async function loadViewerState(userId: string | null, item: MediaItem) {
   if (!userId) return { libraryEntry: null, isFavorited: false, movieTally: NO_PLAYS };

@@ -13,11 +13,13 @@ const props = defineProps<{
   };
 }>();
 
-const joined = computed(() =>
-  new Intl.DateTimeFormat("en-US", { month: "short", year: "numeric" }).format(
-    props.identity.joinedAt,
-  ),
-);
+// UTC, so the server and every visitor's browser render the same month.
+const joinedFormat = new Intl.DateTimeFormat("en-US", {
+  month: "short",
+  year: "numeric",
+  timeZone: "UTC",
+});
+const joined = computed(() => joinedFormat.format(props.identity.joinedAt));
 </script>
 
 <template>

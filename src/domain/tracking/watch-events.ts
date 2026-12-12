@@ -47,15 +47,15 @@ export async function hasWatch(userId: string, mediaId: string): Promise<boolean
   return rows.length > 0;
 }
 
-// lastWatchedAt is null when no play is dated.
-export type WatchTally = { plays: number; lastWatchedAt: number | null };
+// lastWatchedOn is the viewer's calendar day, null when no play is dated.
+export type WatchTally = { plays: number; lastWatchedOn: string | null };
 
 export async function watchTally(userId: string, mediaId: string): Promise<WatchTally> {
   const [row] = await db
-    .select({ plays: count(), lastWatchedAt: max(watchEvents.watchedAt) })
+    .select({ plays: count(), lastWatchedOn: max(watchEvents.watchedOn) })
     .from(watchEvents)
     .where(and(eq(watchEvents.userId, userId), eq(watchEvents.mediaId, mediaId)));
-  return { plays: row?.plays ?? 0, lastWatchedAt: row?.lastWatchedAt ?? null };
+  return { plays: row?.plays ?? 0, lastWatchedOn: row?.lastWatchedOn ?? null };
 }
 
 // The titles among mediaIds the user has logged any watch for.

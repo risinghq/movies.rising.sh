@@ -3,6 +3,7 @@ import { computed } from "vue";
 import BaseCard from "@/components/ui/BaseCard.vue";
 import MediaLink from "./MediaLink.vue";
 import type { MediaType } from "@/domain/catalog/media";
+import { yearOf } from "@/shared/format-media";
 import { tmdbImage } from "@/shared/tmdb-image";
 
 // Poster actions stay outside the link so nested buttons never trigger navigation.
@@ -15,7 +16,7 @@ const props = defineProps<{
   slug?: string | null;
 }>();
 
-const year = computed(() => (props.releaseDate ? new Date(props.releaseDate).getFullYear() : null));
+const year = computed(() => yearOf(props.releaseDate));
 </script>
 
 <template>
