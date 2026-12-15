@@ -9,12 +9,20 @@ import { formatDay, formatHours, formatNumber, formatShare } from "./format";
 
 export type StoryTone = "violet" | "ember" | "moss" | "coral" | "tide" | "orchid" | "gold";
 
-type RankingRow = { label: string; value: string; image: string | null };
+export type RankingRow = { label: string; value: string; image: string | null };
 
 type StoryVisual =
   | { kind: "histogram"; buckets: WrappedBucket[]; peak: number; unit: string }
   | { kind: "ranking"; rows: RankingRow[]; imageShape: "round" | "poster" }
   | { kind: "poster"; posterPath: string | null; title: string; href: string };
+
+// A slide that starts as a question. `answer` indexes `options`.
+export type StoryGuess = {
+  question: string;
+  options: RankingRow[];
+  answer: number;
+  imageShape: "round" | "poster";
+};
 
 export type StorySlide = {
   id: string;
@@ -24,7 +32,35 @@ export type StorySlide = {
   caption: string | null;
   visual: StoryVisual | null;
   soundtrackHref?: string;
+  // The title whose soundtrack plays while the slide shows.
+  musicTitle?: string;
+  guess?: StoryGuess;
 };
+
+const GUESS_OPTIONS = 3;
+
+// The ranking's leaders as options with the answer placed by the year, so it
+// is not always first and the same story reads the same on every visit.
+function guessOf(
+  question: string,
+  rows: RankingRow[],
+  imageShape: "round" | "poster",
+  year: number,
+): StoryGuess | undefined {
+  const leaders = rows.slice(0, GUESS_OPTIONS);
+  if (leaders.length < GUESS_OPTIONS) return undefined;
+  const [answer, ...others] = leaders;
+  if (!answer) return undefined;
+  const position = year % GUESS_OPTIONS;
+  const options = [...others.slice(0, position), answer, ...others.slice(position)];
+  return { question, options, answer: position, imageShape };
+}
+
+// `pick` is -1 when the viewer skipped the guess, which earns no comment.
+export function reactionTo(guess: StoryGuess | undefined, pick: number | null): string | null {
+  if (!guess || pick === null || pick < 0) return null;
+  return pick === guess.answer ? "You called it." : "Not quite.";
+}
 
 function soundtrackHref(title: string): string {
   return `https://open.spotify.com/search/${encodeURIComponent(`${title} soundtrack`)}`;
@@ -110,6 +146,11 @@ function topTitlesSlide(wrapped: WrappedSummary): StorySlide[] {
     movies && shows && movies.watchCount > 0 && shows.watchCount > 0
       ? `${formatShare(movies.share)} movies, ${formatShare(shows.share)} shows.`
       : null;
+  const rows = titles.map((title) => ({
+    label: title.title,
+    value: formatHours(title.minutes),
+    image: title.posterPath,
+  }));
   return [
     {
       id: "top-titles",
@@ -118,17 +159,9 @@ function topTitlesSlide(wrapped: WrappedSummary): StorySlide[] {
       title: `${first.title} took ${formatHours(first.minutes)}`,
       caption: split,
       visual:
-        titles.length > 1
-          ? {
-              kind: "ranking",
-              imageShape: "poster",
-              rows: titles.map((title) => ({
-                label: title.title,
-                value: formatHours(title.minutes),
-                image: title.posterPath,
-              })),
-            }
-          : posterVisual(first),
+        titles.length > 1 ? { kind: "ranking", imageShape: "poster", rows } : posterVisual(first),
+      musicTitle: first.title,
+      guess: guessOf("Which title took the most of your time?", rows, "poster", wrapped.year),
     },
   ];
 }
@@ -145,6 +178,7 @@ function favoriteSlide(wrapped: WrappedSummary): StorySlide[] {
       caption: `Rated ${formatScore(favorite.score100, "score100")}. The highest of your year.`,
       visual: posterVisual(favorite),
       soundtrackHref: soundtrackHref(favorite.title),
+      musicTitle: favorite.title,
     },
   ];
 }
@@ -154,6 +188,11 @@ function genreSlide(wrapped: WrappedSummary): StorySlide[] {
   if (!first) return [];
   const { newGenres } = wrapped.history;
   const fresh = newGenres.length > 0 ? ` New to you: ${joinNames(newGenres.slice(0, 3))}.` : "";
+  const rows = wrapped.topGenres.slice(0, RANKING_ROWS).map((genre) => ({
+    label: genre.name,
+    value: formatShare(genre.share),
+    image: null,
+  }));
   return [
     {
       id: "genres",
@@ -161,15 +200,8 @@ function genreSlide(wrapped: WrappedSummary): StorySlide[] {
       eyebrow: "genres",
       title: `${first.name} kept pulling you back`,
       caption: `${formatShare(first.share)} of your time.${fresh}`,
-      visual: {
-        kind: "ranking",
-        imageShape: "round",
-        rows: wrapped.topGenres.slice(0, RANKING_ROWS).map((genre) => ({
-          label: genre.name,
-          value: formatShare(genre.share),
-          image: null,
-        })),
-      },
+      visual: { kind: "ranking", imageShape: "round", rows },
+      guess: guessOf("Which genre did you watch most?", rows, "round", wrapped.year),
     },
   ];
 }
@@ -192,6 +224,7 @@ function peopleSlides(wrapped: WrappedSummary): StorySlide[] {
   const slides: StorySlide[] = [];
   const [actor] = wrapped.topActors;
   if (actor) {
+    const rows = peopleRows(wrapped.topActors);
     slides.push({
       id: "actors",
       tone: "coral",
@@ -201,7 +234,8 @@ function peopleSlides(wrapped: WrappedSummary): StorySlide[] {
           ? `${actor.name} was everywhere`
           : `${actor.name} showed up most`,
       caption: inTitles(actor),
-      visual: { kind: "ranking", imageShape: "round", rows: peopleRows(wrapped.topActors) },
+      visual: { kind: "ranking", imageShape: "round", rows },
+      guess: guessOf("Whose face did you see most?", rows, "round", wrapped.year),
     });
   }
   const [director] = wrapped.topDirectors;
@@ -304,6 +338,7 @@ function bookendSlide(wrapped: WrappedSummary): StorySlide[] {
       title: first.title.title,
       caption: latest,
       visual: posterVisual(first.title),
+      musicTitle: first.title.title,
     },
   ];
 }
@@ -375,6 +410,7 @@ function quirkSlides(wrapped: WrappedSummary): StorySlide[] {
       title: `${plural(moments.binge.episodes, "episode")} of ${moments.binge.title.title}`,
       caption: `On ${formatDay(moments.binge.date)}, in one day.`,
       visual: posterVisual(moments.binge.title),
+      musicTitle: moments.binge.title.title,
     });
   }
   if (moments.rewatches.extraPlays > 0) {
@@ -386,6 +422,7 @@ function quirkSlides(wrapped: WrappedSummary): StorySlide[] {
       title: `${plural(moments.rewatches.extraPlays, "rewatch", "rewatches")}`,
       caption: top ? `${top.title.title} came back most.` : null,
       visual: top ? posterVisual(top.title) : null,
+      musicTitle: top?.title.title,
     });
   }
   if (moments.hotTake) {
@@ -399,6 +436,7 @@ function quirkSlides(wrapped: WrappedSummary): StorySlide[] {
         yours > crowd ? "You liked it more than most." : "You were harder on it than most."
       }`,
       visual: posterVisual(title),
+      musicTitle: title.title,
     });
   }
   return slides;

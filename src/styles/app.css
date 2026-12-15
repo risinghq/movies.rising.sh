@@ -562,3 +562,21 @@ input[type="search"]::-webkit-search-results-decoration {
   outline: 2px solid var(--accent);
   outline-offset: 1px;
 }
+
+.story-rise {
+  animation: story-rise 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation-delay: calc(var(--i, 0) * 70ms);
+}
+
+@keyframes story-rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .story-rise {
+    animation: none;
+  }
+}

@@ -57,15 +57,44 @@ function fadeOutAndPause(audio: HTMLAudioElement, id: number): void {
   requestAnimationFrame(step);
 }
 
+const TRACK_VOLUME = 0.6;
+let trackSrc: string | null = null;
+let track: HTMLAudioElement | null = null;
+
+function trackElement(): HTMLAudioElement {
+  track ??= new Audio();
+  track.loop = true;
+  return track;
+}
+
+// A title's soundtrack clip replaces the pad while it plays.
 function syncAmbient(): void {
   const audio = pad();
   fade += 1;
-  if (ambientWanted && !document.hidden) {
+  const playing = ambientWanted && !document.hidden;
+  const clip = playing ? trackSrc : null;
+  if (clip) {
+    const music = trackElement();
+    if (!music.src.endsWith(clip)) music.src = clip;
+    music.volume = TRACK_VOLUME;
+    void music.play().catch(() => {});
+    fadeOutAndPause(audio, fade);
+    return;
+  }
+  if (track) fadeOutAndPause(track, fade);
+  if (playing) {
     audio.volume = 1;
     void audio.play().catch(() => {});
     return;
   }
   fadeOutAndPause(audio, fade);
+}
+
+// `null` returns to the pad. Takes effect now when the sound is on.
+export function setMusic(src: string | null): void {
+  if (src === trackSrc) return;
+  trackSrc = src;
+  if (ambientWanted) syncAmbient();
 }
 
 let visibilityHooked = false;

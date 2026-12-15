@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { buildWrappedSummary } from "@/domain/insights/wrapped";
-import { buildStory } from "./story";
+import { buildStory, reactionTo } from "./story";
 
 const row = (id: string, score100: number | null, releaseDate: string, watchedOn: string) => ({
   id: `w-${id}`,
@@ -101,6 +101,42 @@ describe("buildStory", () => {
     expect(byId.intro?.caption).toContain("100% more than 2025.");
     expect(byId.genres?.caption).toContain("New to you: Drama.");
     expect(byId.favorite?.soundtrackHref).toBe("https://open.spotify.com/search/a%20soundtrack");
+  });
+
+  it("asks which title won before it shows the ranking, with the answer among three", () => {
+    const slides = buildStory(
+      build(["a", "b", "c", "d"].map((id, n) => row(id, null, "2021-03-01", `2026-03-0${n + 1}`))),
+    );
+    const slide = slides.find((item) => item.id === "top-titles");
+    const { guess, visual } = slide ?? {};
+    expect(guess?.options).toHaveLength(3);
+    expect(visual?.kind === "ranking" && guess?.options[guess.answer]?.label).toBe(
+      visual?.kind === "ranking" ? visual.rows[0]?.label : null,
+    );
+  });
+
+  it("reacts to a right pick and a wrong one, and stays quiet on a skip", () => {
+    const guess = { question: "?", options: [], answer: 1, imageShape: "round" as const };
+    expect(reactionTo(guess, 1)).toBe("You called it.");
+    expect(reactionTo(guess, 0)).toBe("Not quite.");
+    expect(reactionTo(guess, -1)).toBeNull();
+    expect(reactionTo(guess, null)).toBeNull();
+  });
+
+  it("does not ask when fewer than three rows exist", () => {
+    const slides = buildStory(build([row("a", null, "2021-03-01", "2026-03-02")]));
+    expect(slides.some((slide) => slide.guess)).toBe(false);
+  });
+
+  it("plays a title's soundtrack on the slides about one title", () => {
+    const byId = Object.fromEntries(
+      buildStory(build([row("a", 95, "1994-05-01", "2026-01-05")])).map((slide) => [
+        slide.id,
+        slide,
+      ]),
+    );
+    expect(byId.favorite?.musicTitle).toBe("a");
+    expect(byId["top-titles"]?.musicTitle).toBe("a");
   });
 
   it("skips both comparisons for a first year", () => {
