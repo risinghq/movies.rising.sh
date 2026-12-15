@@ -461,8 +461,10 @@ function quirkSlides(wrapped: WrappedSummary): StorySlide[] {
       id: "hot-take",
       tone: "coral",
       eyebrow: "hot take",
-      title: `${title.title}: you said ${yours}, the crowd said ${crowd}`,
-      caption: yours > crowd ? "You liked it more than most." : "You were harder on it than most.",
+      title: title.title,
+      caption: `You gave it ${formatScore(yours, "score100")}, the crowd ${formatScore(crowd, "score100")}. ${
+        yours > crowd ? "You liked it more than most." : "You were harder on it than most."
+      }`,
       visual: posterVisual(title),
     });
   }
