@@ -3,9 +3,16 @@ import { Link } from "@void/vue";
 import { computed, onBeforeUnmount, onMounted, ref } from "vue";
 import type { WrappedSummary } from "@/domain/insights/wrapped";
 import StorySlide from "./StorySlide.vue";
+import StoryShare from "./StoryShare.vue";
 import { buildStory, type StoryTone } from "./story";
 
-const props = defineProps<{ wrapped: WrappedSummary; overviewHref: string }>();
+// `shareUrl` is null for a profile that is not public: its link would show a lock.
+const props = defineProps<{
+  wrapped: WrappedSummary;
+  overviewHref: string;
+  shareUrl: string | null;
+  shareFooter: string;
+}>();
 
 const TINTS: Record<StoryTone, string> = {
   violet: "#a78bfa",
@@ -105,7 +112,16 @@ onBeforeUnmount(() => {
         @click="go(index + 1)"
       />
 
-      <footer class="relative z-30 flex justify-center px-4 pb-6 text-xs font-mono">
+      <footer
+        class="relative z-30 flex flex-wrap items-center justify-center gap-2 px-4 pb-6 text-xs font-mono"
+      >
+        <StoryShare
+          v-if="props.shareUrl"
+          :slide="slide"
+          :tint="tint"
+          :url="props.shareUrl"
+          :footer="props.shareFooter"
+        />
         <Link
           v-if="index === last"
           :href="props.overviewHref"
@@ -114,7 +130,7 @@ onBeforeUnmount(() => {
         >
           see everything →
         </Link>
-        <span v-else class="py-2 text-white/40">tap or use ← →</span>
+        <span v-else-if="!props.shareUrl" class="py-2 text-white/40">tap or use ← →</span>
       </footer>
     </div>
   </section>
