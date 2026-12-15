@@ -5,6 +5,7 @@ import type { WrappedSummary } from "@/domain/insights/wrapped";
 import StorySlide from "./StorySlide.vue";
 import StoryShare from "./StoryShare.vue";
 import { buildStory, type StoryTone } from "./story";
+import { playSlideTone, rememberSound, soundWasEnabled } from "./story-sound";
 
 // `shareUrl` is null for a profile that is not public: its link would show a lock.
 const props = defineProps<{
@@ -30,8 +31,18 @@ const last = computed(() => slides.value.length - 1);
 const slide = computed(() => slides.value[index.value]);
 const tint = computed(() => TINTS[slide.value?.tone ?? "violet"]);
 
+const sound = ref(false);
+
+function toggleSound() {
+  sound.value = !sound.value;
+  rememberSound(sound.value);
+  if (sound.value) playSlideTone(index.value, slides.value.length);
+}
+
 function go(next: number) {
-  index.value = Math.min(Math.max(next, 0), last.value);
+  const target = Math.min(Math.max(next, 0), last.value);
+  if (sound.value && target !== index.value) playSlideTone(target, slides.value.length);
+  index.value = target;
   history.replaceState(null, "", `#${slides.value[index.value]?.id ?? ""}`);
 }
 
@@ -47,6 +58,7 @@ function onKey(event: KeyboardEvent) {
 onMounted(() => {
   const start = slides.value.findIndex((item) => `#${item.id}` === location.hash);
   if (start > 0) index.value = start;
+  sound.value = soundWasEnabled();
   window.addEventListener("keydown", onKey);
   document.documentElement.style.overflow = "hidden";
 });
@@ -82,13 +94,23 @@ onBeforeUnmount(() => {
 
       <header class="relative z-30 flex items-center justify-between px-4 pt-3 text-xs font-mono">
         <span class="text-white/60">{{ index + 1 }} / {{ slides.length }}</span>
-        <Link
-          :href="props.overviewHref"
-          class="rounded-full px-3 py-2 text-white/80"
-          aria-label="Close story"
-        >
-          close ✕
-        </Link>
+        <span class="flex items-center gap-1">
+          <button
+            type="button"
+            class="rounded-full px-3 py-2 text-white/80"
+            :aria-pressed="sound"
+            @click="toggleSound"
+          >
+            sound {{ sound ? "on" : "off" }}
+          </button>
+          <Link
+            :href="props.overviewHref"
+            class="rounded-full px-3 py-2 text-white/80"
+            aria-label="Close story"
+          >
+            close ✕
+          </Link>
+        </span>
       </header>
 
       <Transition name="slide" mode="out-in">
