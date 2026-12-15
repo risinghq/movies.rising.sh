@@ -1,0 +1,67 @@
+import { describe, expect, it } from "vitest";
+import { buildWrappedSummary } from "@/domain/insights/wrapped";
+import { buildStory } from "./story";
+
+const row = (id: string, score100: number | null, releaseDate: string, watchedOn: string) => ({
+  id: `w-${id}`,
+  mediaId: id,
+  mediaType: "movie" as const,
+  title: id,
+  slug: id,
+  posterPath: null,
+  releaseDate,
+  runtime: 100,
+  score100,
+  watchedAt: 0,
+  watchedOn,
+  utcOffsetMinutes: 0,
+  seasonNumber: null,
+  episodeNumber: null,
+});
+
+const build = (watchRows: ReturnType<typeof row>[]) =>
+  buildWrappedSummary(
+    {
+      watchRows,
+      episodeRows: [],
+      genresByMedia: new Map([["a", ["Drama"]]]),
+      castRows: [],
+      crewRows: [],
+    },
+    2026,
+  );
+
+describe("buildStory", () => {
+  it("tells nothing for a year without watches", () => {
+    expect(buildStory(build([]))).toEqual([]);
+  });
+
+  it("leaves out slides with nothing to say", () => {
+    const ids = buildStory(build([row("a", null, "2021-03-01", "2026-03-02")])).map(
+      (slide) => slide.id,
+    );
+    expect(ids).toContain("intro");
+    expect(ids).toContain("weekday");
+    expect(ids).toContain("genres");
+    expect(ids).not.toContain("streak");
+    expect(ids).not.toContain("ratings");
+    expect(ids).not.toContain("favorite");
+    expect(ids).not.toContain("decades");
+    expect(ids).not.toContain("actors");
+  });
+
+  it("names the favorite, the busiest weekday and the rating habit", () => {
+    const story = buildStory(
+      build([
+        row("a", 95, "1994-05-01", "2026-01-05"),
+        row("b", 72, "1999-01-01", "2026-01-12"),
+        row("c", 75, "2021-03-01", "2026-03-02"),
+      ]),
+    );
+    const byId = Object.fromEntries(story.map((slide) => [slide.id, slide]));
+    expect(byId.favorite?.title).toBe("a");
+    expect(byId.weekday?.title).toBe("Mondays are your day");
+    expect(byId.ratings?.title).toBe("Most of your ratings land in the 71s");
+    expect(byId.decades?.visual).toMatchObject({ kind: "histogram" });
+  });
+});

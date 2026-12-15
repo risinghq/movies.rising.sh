@@ -14,14 +14,14 @@ defineProps<{ titles: WrappedTitleStat[]; ratingSystem: RatingSystem }>();
       <p class="text-sm text-fg-subtle">The titles you rated highest this year.</p>
     </div>
 
-    <div class="grid gap-5 md:grid-cols-3">
+    <div class="grid gap-4 md:grid-cols-3">
       <a
         v-for="(title, index) in titles"
         :key="title.mediaId"
         :href="`/media/${title.slug}`"
-        class="group flex flex-col gap-3 rounded-lg border border-border bg-bg-subtle p-4 transition-colors hover:border-border-hover"
+        class="group flex gap-4 rounded-lg border border-border bg-bg-subtle p-3 transition-colors hover:border-border-hover"
       >
-        <div class="poster-wrap rounded-lg">
+        <div class="poster-wrap w-20 shrink-0 self-start rounded-md">
           <img
             v-if="title.posterPath"
             :src="tmdbImage(title.posterPath, 'w342')"
@@ -37,12 +37,8 @@ defineProps<{ titles: WrappedTitleStat[]; ratingSystem: RatingSystem }>();
           </div>
         </div>
 
-        <div class="flex items-center justify-between gap-3 text-[0.7rem] font-mono text-fg-subtle">
-          <span>#{{ index + 1 }}</span>
-          <span>{{ formatMetric(title.minutes, title.watchCount) }}</span>
-        </div>
-
-        <div class="flex flex-col gap-1">
+        <div class="flex min-w-0 flex-col gap-1.5">
+          <span class="text-[0.7rem] font-mono text-fg-subtle">#{{ index + 1 }}</span>
           <span class="text-sm font-mono text-fg transition-colors group-hover:text-accent">
             {{ title.title }}
           </span>
@@ -52,10 +48,12 @@ defineProps<{ titles: WrappedTitleStat[]; ratingSystem: RatingSystem }>();
             <span>{{ title.mediaType }}</span>
             <span v-if="title.releaseDate" aria-hidden="true">·</span>
             <span v-if="title.releaseDate">{{ title.releaseDate.slice(0, 4) }}</span>
-            <span v-if="title.score100 !== null" aria-hidden="true">·</span>
-            <span v-if="title.score100 !== null">
-              rated {{ formatScore(title.score100, ratingSystem) }}
+          </div>
+          <div class="text-[0.7rem] font-mono text-fg-subtle">
+            <span v-if="title.score100 !== null" class="text-fg-muted">
+              {{ formatScore(title.score100, ratingSystem) }} ·
             </span>
+            {{ formatMetric(title.minutes, title.watchCount) }}
           </div>
         </div>
       </a>
