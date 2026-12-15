@@ -67,4 +67,28 @@ describe("buildStory", () => {
     expect(byId.ratings?.title).toBe("Most of your ratings land in the 71s");
     expect(byId.decades?.visual).toMatchObject({ kind: "histogram" });
   });
+
+  it("ends on an archetype and names a rewatcher", () => {
+    const plays = [0, 1, 2, 3].map((n) => ({
+      ...row("a", null, "2021-03-01", "2026-03-02"),
+      id: `w-a-${n}`,
+      watchedAt: n * 86_400_000,
+    }));
+    const story = buildStory(build(plays));
+    const last = story[story.length - 1];
+    expect(last?.id).toBe("archetype");
+    expect(last?.title).toBe("The Rewatcher");
+    expect(story.map((slide) => slide.id)).toContain("rewatches");
+  });
+
+  it("calls a movies-only year cinephile and skips the clock for a thin year", () => {
+    const story = buildStory(
+      build([
+        row("a", null, "2021-03-01", "2026-03-02"),
+        row("b", null, "2021-03-01", "2026-03-03"),
+      ]),
+    );
+    expect(story[story.length - 1]?.title).toBe("The Cinephile");
+    expect(story.map((slide) => slide.id)).not.toContain("clock");
+  });
 });
