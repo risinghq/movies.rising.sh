@@ -4,6 +4,7 @@ import type { RatingSystem } from "@/domain/rating";
 import Empty from "./Empty.vue";
 import Hero from "./Hero.vue";
 import TopTitles from "./TopTitles.vue";
+import Shape from "./Shape.vue";
 import MostTime from "./MostTime.vue";
 import People from "./People.vue";
 import Distribution from "./Distribution.vue";
@@ -28,6 +29,7 @@ const props = defineProps<{
         :rating-system="props.ratingSystem"
       />
       <MostTime :titles="props.wrapped.topTitles" :rating-system="props.ratingSystem" />
+      <Shape :shape="props.wrapped.shape" />
       <People
         :actors="props.wrapped.topActors"
         :directors="props.wrapped.topDirectors"

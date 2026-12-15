@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import type { WrappedFormatStat, WrappedGenreStat } from "@/domain/insights/wrapped";
+import { formatScore } from "@/domain/rating";
 import { formatMetric } from "./format";
 import ShareBar from "./ShareBar.vue";
 
@@ -22,7 +23,11 @@ defineProps<{ genres: WrappedGenreStat[]; formats: WrappedFormatStat[] }>();
           <div class="flex items-center justify-between gap-3">
             <span class="text-sm font-mono text-fg">{{ genre.name }}</span>
             <span class="text-[0.7rem] font-mono text-fg-subtle">
-              {{ formatMetric(genre.minutes, genre.watchCount) }}
+              {{ genre.titleCount }} {{ genre.titleCount === 1 ? "title" : "titles" }}
+              <template v-if="genre.meanScore !== null">
+                · avg {{ formatScore(genre.meanScore, "score100") }}
+              </template>
+              · {{ formatMetric(genre.minutes, genre.watchCount) }}
             </span>
           </div>
           <ShareBar :share="genre.share" />
