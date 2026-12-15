@@ -32,6 +32,17 @@ defineProps<{ slide: StorySlide; tint: string }>();
       {{ slide.caption }}
     </p>
 
+    <a
+      v-if="slide.soundtrackHref"
+      :href="slide.soundtrackHref"
+      target="_blank"
+      rel="noopener"
+      class="rise text-sm font-mono underline underline-offset-4"
+      :style="{ '--i': 4, color: tint }"
+    >
+      find the soundtrack ↗
+    </a>
+
     <Histogram
       v-if="slide.visual?.kind === 'histogram'"
       class="rise w-full"

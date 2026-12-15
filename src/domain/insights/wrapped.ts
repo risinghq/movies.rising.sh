@@ -8,6 +8,7 @@ import {
 } from "@/domain/tracking/watch-history";
 import type { MediaType } from "@/domain/catalog/media";
 import { resolveWrappedYear } from "@/domain/recaps";
+import { emptyHistory, newGenresOf, type WrappedHistory } from "./wrapped-history";
 import {
   buildMoments,
   emptyMoments,
@@ -154,6 +155,7 @@ export type WrappedSummary = {
   topDirectors: WrappedPersonStat[];
   topCrew: WrappedPersonStat[];
   moments: WrappedMoments;
+  history: WrappedHistory;
 };
 
 type WrappedBuildInput = {
@@ -191,6 +193,7 @@ function emptyWrappedSummary(year: number): WrappedSummary {
     topDirectors: [],
     topCrew: [],
     moments: emptyMoments(),
+    history: emptyHistory(),
   };
 }
 
@@ -727,7 +730,7 @@ export async function getWrappedSummary(
     episodeRuntimesByMedia(mediaIds),
   ]);
 
-  return buildWrappedSummary(
+  const summary = buildWrappedSummary(
     {
       watchRows,
       genresByMedia: genresOf,
@@ -738,6 +741,52 @@ export async function getWrappedSummary(
     },
     year,
   );
+  summary.history = await loadHistory(userId, summary, since);
+  return summary;
+}
+
+async function loadHistory(
+  userId: string,
+  summary: WrappedSummary,
+  since: string,
+): Promise<WrappedHistory> {
+  const priorRows = await listWatchHistory(userId, { until: since });
+  if (priorRows.length === 0) return emptyHistory();
+
+  const priorIds = [...new Set(priorRows.map((row) => row.mediaId))];
+  const [priorGenres, priorEpisodes] = await Promise.all([
+    genresByMedia(priorIds),
+    episodeRuntimesByMedia(priorIds),
+  ]);
+
+  const previousYear = summary.year - 1;
+  const { since: previousSince } = wrappedYearWindow(previousYear);
+  const previous = buildWrappedSummary(
+    {
+      watchRows: priorRows.filter((row) => row.watchedOn >= previousSince),
+      genresByMedia: new Map(),
+      castRows: [],
+      crewRows: [],
+      episodeRows: priorEpisodes,
+    },
+    previousYear,
+  );
+
+  return {
+    previous:
+      previous.totalWatchCount > 0
+        ? {
+            year: previousYear,
+            minutes: previous.totalMinutes,
+            watchCount: previous.totalWatchCount,
+          }
+        : null,
+    newGenres: newGenresOf(
+      summary.topGenres.map((genre) => genre.name),
+      priorRows,
+      priorGenres,
+    ),
+  };
 }
 
 export async function wrappedYearsForUser(userId: string): Promise<number[]> {

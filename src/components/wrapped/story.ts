@@ -21,7 +21,12 @@ export type StorySlide = {
   title: string;
   caption: string | null;
   visual: StoryVisual | null;
+  soundtrackHref?: string;
 };
+
+function soundtrackHref(title: string): string {
+  return `https://open.spotify.com/search/${encodeURIComponent(`${title} soundtrack`)}`;
+}
 
 const WEEKDAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
 const MONTHS = [
@@ -115,6 +120,62 @@ function rhythmSlides(wrapped: WrappedSummary): StorySlide[] {
   ];
 }
 
+function discoverySlide(wrapped: WrappedSummary): StorySlide[] {
+  const { newGenres } = wrapped.history;
+  if (newGenres.length === 0) return [];
+  const shown = newGenres.slice(0, RANKING_ROWS);
+  const share = new Map(wrapped.topGenres.map((genre) => [genre.name, genre.share]));
+  return [
+    {
+      id: "discovery",
+      tone: "moss",
+      eyebrow: "new territory",
+      title:
+        newGenres.length === 1
+          ? `${newGenres[0]} was new to you`
+          : `${plural(newGenres.length, "genre")} you had never watched`,
+      caption: "First time in your history.",
+      visual: {
+        kind: "ranking",
+        rows: shown.map((name) => ({
+          label: name,
+          value: formatShare(share.get(name) ?? 0),
+          image: null,
+        })),
+      },
+    },
+  ];
+}
+
+function yearOverYearSlide(wrapped: WrappedSummary): StorySlide[] {
+  const { previous } = wrapped.history;
+  if (!previous || previous.minutes === 0 || wrapped.totalMinutes === 0) return [];
+  const change = (wrapped.totalMinutes - previous.minutes) / previous.minutes;
+  const percent = Math.round(Math.abs(change) * 100);
+  if (percent === 0) {
+    return [
+      {
+        id: "year-over-year",
+        tone: "tide",
+        eyebrow: `${wrapped.year} against ${previous.year}`,
+        title: "Almost exactly the same",
+        caption: `${formatHours(previous.minutes)} then, ${formatHours(wrapped.totalMinutes)} now.`,
+        visual: null,
+      },
+    ];
+  }
+  return [
+    {
+      id: "year-over-year",
+      tone: change > 0 ? "ember" : "tide",
+      eyebrow: `${wrapped.year} against ${previous.year}`,
+      title: `${percent}% ${change > 0 ? "more" : "less"} than ${previous.year}`,
+      caption: `${formatHours(previous.minutes)} then, ${formatHours(wrapped.totalMinutes)} now.`,
+      visual: null,
+    },
+  ];
+}
+
 function genreSlide(wrapped: WrappedSummary): StorySlide[] {
   const [first] = wrapped.topGenres;
   if (!first) return [];
@@ -157,6 +218,7 @@ function titleSlides(wrapped: WrappedSummary): StorySlide[] {
       title: favorite.title,
       caption: `Rated ${formatScore(favorite.score100, "score100")}. The highest of your year.`,
       visual: posterVisual(favorite),
+      soundtrackHref: soundtrackHref(favorite.title),
     });
   }
   const [longest] = wrapped.topTitles;
@@ -172,6 +234,7 @@ function titleSlides(wrapped: WrappedSummary): StorySlide[] {
       title: `${longest.title} took ${formatHours(longest.minutes)}`,
       caption: rating,
       visual: posterVisual(longest),
+      soundtrackHref: soundtrackHref(longest.title),
     });
   }
   return slides;
@@ -451,11 +514,13 @@ export function buildStory(wrapped: WrappedSummary): StorySlide[] {
   return [
     introSlide(wrapped),
     ...scaleSlides(wrapped),
+    ...yearOverYearSlide(wrapped),
     ...bookendSlides(wrapped),
     ...streakSlides(wrapped),
     ...rhythmSlides(wrapped),
     ...clockSlide(wrapped),
     ...genreSlide(wrapped),
+    ...discoverySlide(wrapped),
     ...titleSlides(wrapped),
     ...habitSlides(wrapped),
     ...peopleSlides(wrapped),
