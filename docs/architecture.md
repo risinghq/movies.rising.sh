@@ -143,9 +143,18 @@ Media hydration has two tiers:
 Media loaders block only on a bare stub. The queue handles background hydration.
 [`crons/reconcile.ts`](../crons/reconcile.ts) runs every 15 minutes and enqueues
 a bounded stale, failed, or unhydrated backlog. Refreshing is not done per page
-view. Each run takes at most `RECONCILE_BATCH` titles ordered by popularity, so
-the seeded catalog hydrates most-popular first and a title hydrates without its
-detail page ever being opened.
+view. Each run takes at most `RECONCILE_BATCH` titles ordered by popularity.
+
+D1 bills every row written, indexes included, and crawlers follow every link, so
+background writes are bounded by who asked for the title. `media.tier` is
+`indexed` or `known`:
+
+- A signed-in viewer, a library import or a cache-on-select makes a title
+  `indexed`. Only `indexed` titles are refreshed by the cron.
+- A `known` title keeps the data it holds and is never refreshed in the
+  background. A signed-in view promotes it.
+- An anonymous view reads stored rows only. It never adds a title, hydrates a
+  stub or promotes a tier (`loadMedia` takes `canIngest`).
 
 Media operations return a `HydrationOutcome` and do not throw into a loader.
 TMDB fetch failures are recorded in `*Error` columns. A failed `runBatch`
