@@ -1,5 +1,6 @@
 import { index, integer, real, sqliteTable, text, uniqueIndex } from "void/schema-d1";
 import type { MediaTier, MediaType } from "@/domain/catalog/media";
+import type { IngestRunKind } from "@/domain/catalog/ingest-runs";
 import type { MediaStatus } from "@/shared/media-status";
 import type { LibraryStatus } from "@/shared/library-status";
 import type { ImportSource, ImportState } from "@/shared/import";
@@ -324,3 +325,18 @@ export const passwordResetLinks = sqliteTable("password_reset_links", {
   url: text("url").notNull(),
   createdAt: integer("created_at").notNull(),
 });
+
+// One row per cron batch or admin action that enqueues catalog refreshes, so a
+// jump in D1 writes can be traced to what asked for it. The cron has no actor.
+export const ingestRuns = sqliteTable(
+  "ingest_runs",
+  {
+    id: text("id").primaryKey(),
+    kind: text("kind").$type<IngestRunKind>().notNull(),
+    actorId: text("actor_id"),
+    count: integer("count").notNull(),
+    detail: text("detail"),
+    createdAt: integer("created_at").notNull(),
+  },
+  (t) => [index("idx_ingest_runs_created").on(t.createdAt)],
+);

@@ -156,6 +156,13 @@ background writes are bounded by who asked for the title. `media.tier` is
 - An anonymous view reads stored rows only. It never adds a title, hydrates a
   stub or promotes a tier (`loadMedia` takes `canIngest`).
 
+The admin page at `/admin` is the one place a title is indexed by hand. It is
+visible to the user whose email equals `ADMIN_EMAIL` and answers 404 to anyone
+else, as do `/api/admin/*`. It shows tier counts, how many indexed titles are
+due and the age of the oldest, and the last 20 `ingest_runs`. Each run is a cron
+batch that queued titles, or an admin action with its actor
+(`src/services/catalog-admin.ts`). A jump in D1 writes traces to a row there.
+
 Media operations return a `HydrationOutcome` and do not throw into a loader.
 TMDB fetch failures are recorded in `*Error` columns. A failed `runBatch`
 persistence write returns `persistence_failed` without recording a new failure,
