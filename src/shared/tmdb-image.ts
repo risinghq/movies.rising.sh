@@ -11,6 +11,10 @@ export function tmdbImage(path: string, size: TmdbImageSize): string {
   return `${TMDB_IMAGE_BASE}/${size}${path}`;
 }
 
+export function proxiedImage(path: string, size: TmdbImageSize): string {
+  return `/img/${size}${path}`;
+}
+
 const FILE_PATTERN = /^[A-Za-z0-9_-]+\.(jpg|png)$/;
 
 // The CDN sends no CORS headers, so a canvas that draws its images taints and
