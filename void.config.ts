@@ -33,6 +33,11 @@ export default defineConfig({
   auth: {
     providers: ["email"],
   },
+  // Catalog pages are the same for every anonymous visitor, so crawlers read a
+  // cached copy. A request with a session cookie always renders live.
+  routing: {
+    revalidate: { "/media/*": 3600, "/person/*": 3600, "/company/*": 3600 },
+  },
   inference: {
     appType: "void",
     bindings: {
