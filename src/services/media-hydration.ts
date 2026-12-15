@@ -147,8 +147,18 @@ async function hydrateMediaEpisodes(msg: EpisodeHydrationMessage): Promise<Hydra
 }
 
 // Unknown slugs return null so callers can choose their not-found response.
-export async function loadMedia(slug: string): Promise<MediaRecord | null> {
-  const found = (await findMediaBySlug(slug)) ?? (await cacheFromSlug(slug));
+// Only a signed-in viewer may add a title to the catalog or hydrate a stub. An
+// anonymous view reads what is stored, so a crawler cannot make us write rows
+// or spend TMDB calls: D1 bills every row written and a crawler follows every
+// link.
+export async function loadMedia(
+  slug: string,
+  viewer: { canIngest: boolean },
+): Promise<MediaRecord | null> {
+  const stored = await findMediaBySlug(slug);
+  if (!viewer.canIngest) return stored;
+
+  const found = stored ?? (await cacheFromSlug(slug));
   if (!found) return null;
   return ensureMediaDetails(found);
 }

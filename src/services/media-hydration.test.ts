@@ -5,13 +5,17 @@ import { castCredits, media, people } from "@schema";
 import { resetDb } from "@/test/d1";
 import { addMedia } from "@/test/fixtures";
 import type { MediaDetail } from "@/shared/types/metadata";
-import { runHydrationMessage } from "./media-hydration";
+import { loadMedia, runHydrationMessage } from "./media-hydration";
 
 const tmdb = vi.hoisted(() => ({
   fetchMovieDetail: vi.fn<(tmdbId: number) => Promise<unknown>>(),
   fetchShowDetail: vi.fn<(tmdbId: number) => Promise<unknown>>(),
 }));
 vi.mock("@/integrations/tmdb", () => ({ ...tmdb, tmdbToken: () => "token" }));
+const catalog = vi.hoisted(() => ({
+  cacheMediaBySlug: vi.fn<(slug: string) => Promise<string | null>>(),
+}));
+vi.mock("@/services/media-catalog", () => catalog);
 vi.mock("void/queues", () => ({
   queues: { "media-hydration": { send: vi.fn<(message: unknown) => Promise<void>>() } },
 }));
@@ -140,5 +144,47 @@ describe("media details refresh", () => {
     ]);
     expect(credits.find((c) => c.id === "a")?.updatedAt).toBe(1);
     expect(credits.find((c) => c.id === "b")?.updatedAt).not.toBe(1);
+  });
+});
+
+describe("loading a title page", () => {
+  beforeEach(async () => {
+    await resetDb();
+    tmdb.fetchMovieDetail.mockReset();
+    catalog.cacheMediaBySlug.mockReset();
+  });
+
+  it("gives an anonymous viewer a miss without a TMDB lookup", async () => {
+    expect(await loadMedia("movie-99", { canIngest: false })).toBeNull();
+    expect(catalog.cacheMediaBySlug).not.toHaveBeenCalled();
+  });
+
+  it("leaves a stub unhydrated for an anonymous viewer", async () => {
+    await addMedia({ tmdbId: 1 });
+
+    const item = await loadMedia("movie-1", { canIngest: false });
+
+    expect(item?.tmdbId).toBe(1);
+    expect(tmdb.fetchMovieDetail).not.toHaveBeenCalled();
+    const [stored] = await db.select().from(media);
+    expect(stored?.detailsHydratedAt).toBeNull();
+  });
+
+  it("looks up an unknown title for a signed-in viewer", async () => {
+    catalog.cacheMediaBySlug.mockResolvedValue(null);
+
+    await loadMedia("movie-99", { canIngest: true });
+
+    expect(catalog.cacheMediaBySlug).toHaveBeenCalledWith("movie-99");
+  });
+
+  it("hydrates a stub for a signed-in viewer", async () => {
+    const id = await addMedia({ tmdbId: 1 });
+    tmdb.fetchMovieDetail.mockResolvedValue(detail({}));
+
+    await loadMedia("movie-1", { canIngest: true });
+
+    const [stored] = await db.select().from(media).where(eq(media.id, id));
+    expect(stored?.detailsHydratedAt).not.toBeNull();
   });
 });
