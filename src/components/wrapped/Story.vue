@@ -41,58 +41,82 @@ onMounted(() => {
   const start = slides.value.findIndex((item) => `#${item.id}` === location.hash);
   if (start > 0) index.value = start;
   window.addEventListener("keydown", onKey);
+  document.documentElement.style.overflow = "hidden";
 });
-onBeforeUnmount(() => window.removeEventListener("keydown", onKey));
+onBeforeUnmount(() => {
+  window.removeEventListener("keydown", onKey);
+  document.documentElement.style.overflow = "";
+});
 </script>
 
 <template>
   <section
     v-if="slide"
-    class="relative flex min-h-[32rem] flex-col overflow-hidden rounded-xl border border-border bg-bg-subtle"
+    class="fixed inset-0 z-50 flex justify-center overflow-hidden bg-black"
     aria-roledescription="story"
     aria-label="Your year as a story"
   >
     <div
-      class="pointer-events-none absolute inset-0 opacity-20 transition-colors duration-500"
-      :style="{ background: `radial-gradient(circle at 50% 0%, ${tint}, transparent 65%)` }"
+      class="pointer-events-none absolute inset-0 transition-colors duration-700"
+      :style="{
+        background: `radial-gradient(circle at 50% 20%, ${tint}55, transparent 60%), radial-gradient(circle at 50% 110%, ${tint}33, transparent 55%)`,
+      }"
     />
 
-    <ol class="relative z-10 flex gap-1 p-3" aria-hidden="true">
-      <li
-        v-for="(item, position) in slides"
-        :key="item.id"
-        class="h-1 flex-1 rounded-full transition-colors duration-300"
-        :style="{ background: position <= index ? tint : 'var(--color-border, #3f3f46)' }"
+    <div class="relative flex h-full w-full max-w-[28rem] flex-col">
+      <ol class="relative z-10 flex gap-1 px-3 pt-3" aria-hidden="true">
+        <li
+          v-for="(item, position) in slides"
+          :key="item.id"
+          class="h-1 flex-1 rounded-full transition-colors duration-300"
+          :style="{ background: position <= index ? tint : 'rgb(255 255 255 / 0.2)' }"
+        />
+      </ol>
+
+      <header class="relative z-30 flex items-center justify-between px-4 pt-3 text-xs font-mono">
+        <span class="text-white/60">{{ index + 1 }} / {{ slides.length }}</span>
+        <Link
+          :href="props.overviewHref"
+          class="rounded-full px-3 py-2 text-white/80"
+          aria-label="Close story"
+        >
+          close ✕
+        </Link>
+      </header>
+
+      <Transition name="slide" mode="out-in">
+        <div :key="slide.id" class="relative z-10 flex flex-1 items-center justify-center px-6">
+          <StorySlide :slide="slide" :tint="tint" />
+        </div>
+      </Transition>
+
+      <button
+        type="button"
+        class="absolute inset-y-24 left-0 z-20 w-1/3 cursor-w-resize"
+        aria-label="Previous"
+        :disabled="index === 0"
+        @click="go(index - 1)"
       />
-    </ol>
+      <button
+        type="button"
+        class="absolute inset-y-24 right-0 z-20 w-2/3 cursor-e-resize"
+        aria-label="Next"
+        :disabled="index === last"
+        @click="go(index + 1)"
+      />
 
-    <Transition name="slide" mode="out-in">
-      <div :key="slide.id" class="relative z-10 flex flex-1 items-center justify-center px-6 py-8">
-        <StorySlide :slide="slide" :tint="tint" />
-      </div>
-    </Transition>
-
-    <button
-      type="button"
-      class="absolute inset-y-12 left-0 z-20 w-1/4 cursor-w-resize"
-      aria-label="Previous"
-      :disabled="index === 0"
-      @click="go(index - 1)"
-    />
-    <button
-      type="button"
-      class="absolute inset-y-12 right-0 z-20 w-1/4 cursor-e-resize"
-      aria-label="Next"
-      :disabled="index === last"
-      @click="go(index + 1)"
-    />
-
-    <footer class="relative z-30 flex items-center justify-between px-4 pb-3 text-xs font-mono">
-      <span class="text-fg-subtle">{{ index + 1 }} / {{ slides.length }} · ← → or space</span>
-      <Link v-if="index === last" :href="props.overviewHref" class="text-accent">
-        see everything →
-      </Link>
-    </footer>
+      <footer class="relative z-30 flex justify-center px-4 pb-6 text-xs font-mono">
+        <Link
+          v-if="index === last"
+          :href="props.overviewHref"
+          class="rounded-full border px-4 py-2"
+          :style="{ borderColor: tint, color: tint }"
+        >
+          see everything →
+        </Link>
+        <span v-else class="py-2 text-white/40">tap or use ← →</span>
+      </footer>
+    </div>
   </section>
 </template>
 
@@ -101,11 +125,11 @@ onBeforeUnmount(() => window.removeEventListener("keydown", onKey));
 .slide-leave-active {
   transition:
     opacity 0.2s ease,
-    transform 0.2s ease;
+    transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
 }
 .slide-enter-from {
   opacity: 0;
-  transform: translateY(12px);
+  transform: scale(0.96) translateY(16px);
 }
 .slide-leave-to {
   opacity: 0;
