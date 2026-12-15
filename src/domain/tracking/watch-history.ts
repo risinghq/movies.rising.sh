@@ -18,6 +18,9 @@ export type WatchHistoryRow = {
   utcOffsetMinutes: number;
   seasonNumber: number | null;
   episodeNumber: number | null;
+  importId: string | null;
+  voteAverage: number | null;
+  voteCount: number | null;
 };
 
 // Dated plays only: every reader (heatmap, feed, recaps, mirror) places a play
@@ -48,6 +51,9 @@ export async function listWatchHistory(
       utcOffsetMinutes: sql<number>`${watchEvents.utcOffsetMinutes}`,
       seasonNumber: watchEvents.seasonNumber,
       episodeNumber: watchEvents.episodeNumber,
+      importId: watchEvents.importId,
+      voteAverage: media.voteAverage,
+      voteCount: media.voteCount,
     })
     .from(watchEvents)
     .innerJoin(media, eq(watchEvents.mediaId, media.id))

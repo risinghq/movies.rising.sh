@@ -23,6 +23,9 @@ describe("buildWrappedSummary favorites", () => {
     utcOffsetMinutes: 0,
     seasonNumber: null,
     episodeNumber: null,
+    importId: null,
+    voteAverage: null,
+    voteCount: null,
   });
 
   it("keeps a disliked title in most-time but out of favorites", () => {
@@ -65,6 +68,9 @@ describe("buildWrappedSummary shape", () => {
     utcOffsetMinutes: 0,
     seasonNumber: null,
     episodeNumber: null,
+    importId: null,
+    voteAverage: null,
+    voteCount: null,
   });
   const summary = buildWrappedSummary(
     {
@@ -117,6 +123,9 @@ describe("buildWrappedSummary people limit", () => {
     watchRows: [
       {
         id: "p1",
+        importId: null,
+        voteAverage: null,
+        voteCount: null,
         mediaId: "film",
         mediaType: "movie" as const,
         title: "Film",
@@ -162,6 +171,9 @@ describe("buildWrappedSummary", () => {
         watchRows: [
           {
             id: "e1",
+            importId: null,
+            voteAverage: null,
+            voteCount: null,
             mediaId: "movie-a",
             mediaType: "movie",
             title: "Movie A",
@@ -178,6 +190,9 @@ describe("buildWrappedSummary", () => {
           },
           {
             id: "e2",
+            importId: null,
+            voteAverage: null,
+            voteCount: null,
             mediaId: "movie-a",
             mediaType: "movie",
             title: "Movie A",
@@ -194,6 +209,9 @@ describe("buildWrappedSummary", () => {
           },
           {
             id: "e3",
+            importId: null,
+            voteAverage: null,
+            voteCount: null,
             mediaId: "show-b",
             mediaType: "show",
             title: "Show B",
@@ -210,6 +228,9 @@ describe("buildWrappedSummary", () => {
           },
           {
             id: "e4",
+            importId: null,
+            voteAverage: null,
+            voteCount: null,
             mediaId: "show-b",
             mediaType: "show",
             title: "Show B",
@@ -226,6 +247,9 @@ describe("buildWrappedSummary", () => {
           },
           {
             id: "e5",
+            importId: null,
+            voteAverage: null,
+            voteCount: null,
             mediaId: "movie-c",
             mediaType: "movie",
             title: "Movie C",
