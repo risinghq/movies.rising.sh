@@ -14,7 +14,7 @@ export function rememberSound(on: boolean): void {
 const elements = new Map<string, HTMLAudioElement>();
 
 // One element per file for the whole visit. A browser that unlocked it with a
-// tap keeps it unlocked, and a tick restarts instead of allocating another.
+// tap keeps it unlocked, and a sound restarts instead of allocating another.
 function element(src: string): HTMLAudioElement {
   let audio = elements.get(src);
   if (!audio) {
@@ -86,9 +86,9 @@ export function stopAmbient(): void {
   syncAmbient();
 }
 
-// The last slide gets its own chime; every other slide a tick.
-export function playSlideSound(final: boolean): void {
-  const audio = element(final ? "/sounds/finish.mp3" : "/sounds/tick.mp3");
+// Only the last slide has a sound of its own. A tick on every tap felt awkward.
+export function playFinishSound(): void {
+  const audio = element("/sounds/finish.mp3");
   audio.currentTime = 0;
   void audio.play().catch(() => {});
 }

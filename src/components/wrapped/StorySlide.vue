@@ -66,7 +66,10 @@ defineProps<{ slide: StorySlide; tint: string }>();
           v-if="row.image"
           :src="tmdbImage(row.image, 'w185')"
           :alt="row.label"
-          class="size-8 rounded-full object-cover"
+          class="object-cover"
+          :class="
+            slide.visual.imageShape === 'poster' ? 'h-12 w-8 rounded-sm' : 'size-8 rounded-full'
+          "
           loading="lazy"
         />
         <span class="min-w-0 flex-1 truncate text-sm font-mono">{{ row.label }}</span>

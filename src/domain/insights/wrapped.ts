@@ -24,6 +24,7 @@ const FAVORITE_LIMIT = 3;
 const FAVORITE_MIN_SCORE = 70;
 const TOP_GENRE_LIMIT = 6;
 const TOP_PERSON_LIMIT = 5;
+const PERSON_TITLE_LIMIT = 3;
 
 const DIRECTOR_JOBS = ["Director", "Creator"] as const;
 const CREW_JOBS = [
@@ -58,7 +59,7 @@ type WrappedPersonAccumulator = {
   profilePath: string | null;
   minutes: number;
   watchCount: number;
-  mediaIds: Set<string>;
+  minutesByMedia: Map<string, number>;
   subtitleCounts: Map<string, number>;
 };
 
@@ -122,6 +123,8 @@ export type WrappedPersonStat = {
   minutes: number;
   watchCount: number;
   titleCount: number;
+  // The person's titles with the most watch time, at most PERSON_TITLE_LIMIT.
+  titles: string[];
   subtitle: string | null;
 };
 
@@ -409,13 +412,13 @@ function addPeople(
       profilePath: credit.profilePath,
       minutes: 0,
       watchCount: 0,
-      mediaIds: new Set<string>(),
+      minutesByMedia: new Map<string, number>(),
       subtitleCounts: new Map<string, number>(),
     };
 
     current.minutes += sharedMinutes;
     current.watchCount += 1;
-    current.mediaIds.add(mediaId);
+    current.minutesByMedia.set(mediaId, (current.minutesByMedia.get(mediaId) ?? 0) + minutes);
 
     if (credit.subtitle) {
       current.subtitleCounts.set(
@@ -585,13 +588,24 @@ function buildShape(
 const comparePeople = compareBy<WrappedPersonAccumulator>(
   (a, b) => numberDesc(a.minutes, b.minutes),
   (a, b) => numberDesc(a.watchCount, b.watchCount),
-  (a, b) => numberDesc(a.mediaIds.size, b.mediaIds.size),
+  (a, b) => numberDesc(a.minutesByMedia.size, b.minutesByMedia.size),
   (a, b) => textAsc(a.name, b.name),
 );
+
+function personTitles(
+  person: WrappedPersonAccumulator,
+  titles: Map<string, WrappedTitleStat>,
+): string[] {
+  return [...person.minutesByMedia]
+    .sort(([, a], [, b]) => b - a)
+    .slice(0, PERSON_TITLE_LIMIT)
+    .flatMap(([mediaId]) => titles.get(mediaId)?.title ?? []);
+}
 
 function finalizePeople(
   values: Iterable<WrappedPersonAccumulator>,
   limit: number,
+  titles: Map<string, WrappedTitleStat>,
 ): WrappedPersonStat[] {
   return [...values]
     .sort(comparePeople)
@@ -603,7 +617,8 @@ function finalizePeople(
       profilePath: person.profilePath,
       minutes: person.minutes,
       watchCount: person.watchCount,
-      titleCount: person.mediaIds.size,
+      titleCount: person.minutesByMedia.size,
+      titles: personTitles(person, titles),
       subtitle: favoriteSubtitle(person.subtitleCounts),
     }));
 }
@@ -701,9 +716,9 @@ export function buildWrappedSummary(input: WrappedBuildInput, year: number): Wra
     summary.totalWatchCount,
   );
   const personLimit = input.personLimit ?? TOP_PERSON_LIMIT;
-  summary.topActors = finalizePeople(actorStats.values(), personLimit);
-  summary.topDirectors = finalizePeople(directorStats.values(), personLimit);
-  summary.topCrew = finalizePeople(crewStats.values(), personLimit);
+  summary.topActors = finalizePeople(actorStats.values(), personLimit, titleStats);
+  summary.topDirectors = finalizePeople(directorStats.values(), personLimit, titleStats);
+  summary.topCrew = finalizePeople(crewStats.values(), personLimit, titleStats);
   summary.moments = buildMoments(plays, titleStats);
 
   return summary;
