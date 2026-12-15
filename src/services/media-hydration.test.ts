@@ -1,0 +1,144 @@
+import { eq } from "drizzle-orm";
+import { db } from "void/db";
+import { beforeEach, describe, expect, it, vi } from "vite-plus/test";
+import { castCredits, media, people } from "@schema";
+import { resetDb } from "@/test/d1";
+import { addMedia } from "@/test/fixtures";
+import type { MediaDetail } from "@/shared/types/metadata";
+import { runHydrationMessage } from "./media-hydration";
+
+const tmdb = vi.hoisted(() => ({
+  fetchMovieDetail: vi.fn<(tmdbId: number) => Promise<unknown>>(),
+  fetchShowDetail: vi.fn<(tmdbId: number) => Promise<unknown>>(),
+}));
+vi.mock("@/integrations/tmdb", () => ({ ...tmdb, tmdbToken: () => "token" }));
+vi.mock("void/queues", () => ({
+  queues: { "media-hydration": { send: vi.fn<(message: unknown) => Promise<void>>() } },
+}));
+
+const scalars: MediaDetail["scalars"] = {
+  title: "Film",
+  originalTitle: null,
+  overview: null,
+  tagline: null,
+  posterPath: null,
+  backdropPath: null,
+  releaseDate: null,
+  lastAirDate: null,
+  runtime: null,
+  seasonCount: null,
+  episodeCount: null,
+  status: null,
+  inProduction: null,
+  originalLanguage: null,
+  certification: null,
+  imdbId: null,
+  voteAverage: null,
+  voteCount: null,
+  popularity: 1,
+};
+
+function person(tmdbId: number, popularity: number) {
+  return {
+    tmdbId,
+    name: `Person ${tmdbId}`,
+    profilePath: null,
+    gender: null,
+    knownForDepartment: "Acting",
+    popularity,
+  };
+}
+
+function cast(creditId: string, personTmdbId: number, character: string) {
+  return { creditId, personTmdbId, character, billingOrder: 0, episodeCount: null };
+}
+
+function detail(overrides: Partial<MediaDetail>): MediaDetail {
+  return {
+    scalars,
+    genres: [],
+    companies: [],
+    people: [],
+    cast: [],
+    crew: [],
+    titles: [],
+    seasonNumbers: [],
+    ...overrides,
+  };
+}
+
+// Stamps every credit with a sentinel so a rewrite shows as a changed value.
+async function markCreditsUntouched() {
+  await db.update(castCredits).set({ updatedAt: 1 });
+}
+
+async function refresh(mediaId: string, fetched: MediaDetail) {
+  tmdb.fetchMovieDetail.mockResolvedValue(fetched);
+  await db.update(media).set({ detailsHydratedAt: 1 }).where(eq(media.id, mediaId));
+  const outcome = await runHydrationMessage({ kind: "media-details", mediaId });
+  expect(outcome).toEqual({ ok: true, skipped: false });
+}
+
+async function storedCredits() {
+  const rows = await db.select().from(castCredits);
+  return rows.map((r) => ({ id: r.id, character: r.character, updatedAt: r.updatedAt }));
+}
+
+describe("media details refresh", () => {
+  let mediaId: string;
+
+  beforeEach(async () => {
+    await resetDb();
+    tmdb.fetchMovieDetail.mockReset();
+    mediaId = await addMedia({ tmdbId: 1 });
+  });
+
+  it("rewrites no relation when TMDB returns the same content", async () => {
+    const same = detail({
+      people: [person(10, 5), person(11, 5)],
+      cast: [cast("a", 10, "Hero"), cast("b", 11, "Villain")],
+    });
+    await refresh(mediaId, same);
+    await markCreditsUntouched();
+
+    await refresh(mediaId, {
+      ...same,
+      people: [person(10, 9), person(11, 9)],
+    });
+
+    expect(await storedCredits()).toEqual([
+      { id: "a", character: "Hero", updatedAt: 1 },
+      { id: "b", character: "Villain", updatedAt: 1 },
+    ]);
+    const [stored] = await db.select().from(people).where(eq(people.tmdbId, 10));
+    expect(stored?.popularity).toBe(5);
+  });
+
+  it("writes only the credits that changed or vanished", async () => {
+    await refresh(
+      mediaId,
+      detail({
+        people: [person(10, 5), person(11, 5), person(12, 5)],
+        cast: [cast("a", 10, "Hero"), cast("b", 11, "Villain"), cast("c", 12, "Extra")],
+      }),
+    );
+    await markCreditsUntouched();
+
+    await refresh(
+      mediaId,
+      detail({
+        people: [person(10, 5), person(11, 5), person(13, 5)],
+        cast: [cast("a", 10, "Hero"), cast("b", 11, "Anti-hero"), cast("d", 13, "Newcomer")],
+      }),
+    );
+
+    const credits = (await storedCredits()).sort((x, y) => x.id.localeCompare(y.id));
+    expect(credits.map((c) => [c.id, c.character])).toEqual([
+      ["a", "Hero"],
+      ["b", "Anti-hero"],
+      ["d", "Newcomer"],
+    ]);
+    expect(credits.find((c) => c.id === "a")?.updatedAt).toBe(1);
+    expect(credits.find((c) => c.id === "b")?.updatedAt).not.toBe(1);
+  });
+});

@@ -56,6 +56,13 @@ export function personStubsWrite(stubs: PersonStubInput[]): Statement[] {
           popularity: sql`excluded.popularity`,
           updatedAt: now,
         },
+        // Popularity drifts on every fetch; a person's own page refreshes it.
+        // A stub that matches bills nothing, where a plain upsert billed four
+        // rows (table, primary key, tmdb and popularity indexes).
+        setWhere: sql`people.name is not excluded.name
+          or people.gender is not excluded.gender
+          or people.known_for_department is not excluded.known_for_department
+          or people.profile_path is not excluded.profile_path`,
       }),
   );
 }

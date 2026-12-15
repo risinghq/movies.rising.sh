@@ -181,7 +181,11 @@ export function mediaStubsWrite(
 
 // One statement writes the scalars, stamps the freshness marker and clears any
 // prior error, so the marker can never land without its data.
-export function mediaScalarsWrite(mediaId: string, scalars: MediaDetailScalars): Statement[] {
+export function mediaScalarsWrite(
+  mediaId: string,
+  scalars: MediaDetailScalars,
+  detailsDigest: string,
+): Statement[] {
   const now = Date.now();
   return [
     db
@@ -208,6 +212,7 @@ export function mediaScalarsWrite(mediaId: string, scalars: MediaDetailScalars):
         popularity: scalars.popularity,
         detailsHydratedAt: now,
         detailsError: null,
+        detailsDigest,
         updatedAt: now,
       })
       .where(eq(media.id, mediaId)),

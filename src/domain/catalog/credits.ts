@@ -1,7 +1,8 @@
-import { and, asc, desc, eq, inArray } from "drizzle-orm";
+import { and, asc, desc, eq, inArray, sql } from "drizzle-orm";
 import { db } from "void/db";
 import { castCredits, crewCredits, people } from "@schema";
-import { insertChunks, selectByIds, type Statement } from "@/db/kernel";
+import { insertChunks, PARAM_CAP, selectByIds, type Statement } from "@/db/kernel";
+import { chunk } from "@/shared/chunk";
 import type { CastInput, CrewInput } from "@/shared/types/metadata";
 import type { MediaType } from "./media";
 import { toPersonId } from "./people";
@@ -10,15 +11,22 @@ function dedupeByCreditId<T extends { creditId: string }>(items: T[]): T[] {
   return Array.from(new Map(items.map((item) => [item.creditId, item])).values());
 }
 
-// A full refresh: a person dropped from the title should disappear, so we
-// replace the media's credits (delete + chunked inserts) rather than upserting
-// row-by-row. Returned as statements for the atomic hydration batch.
-export function mediaCreditsWrite(
+// D1 bills each row written once per index entry, and a credit carries four
+// (table, primary key, media and person indexes). Replacing a title's credits
+// with delete and insert billed eight rows per credit on every refresh, so a
+// refresh now deletes only the credits TMDB dropped and upserts the rest where a
+// field differs. An unchanged credit bills nothing (measured on D1: a guarded
+// upsert that matches reports rows_written 0).
+export async function mediaCreditsWrite(
   mediaId: string,
   cast: CastInput[],
   crew: CrewInput[],
-): Statement[] {
+): Promise<Statement[]> {
   const now = Date.now();
+  const [storedCast, storedCrew] = await Promise.all([
+    db.select({ id: castCredits.id }).from(castCredits).where(eq(castCredits.mediaId, mediaId)),
+    db.select({ id: crewCredits.id }).from(crewCredits).where(eq(crewCredits.mediaId, mediaId)),
+  ]);
 
   const castRows = dedupeByCreditId(cast).map((c) => ({
     id: c.creditId,
@@ -42,11 +50,65 @@ export function mediaCreditsWrite(
   }));
 
   return [
-    db.delete(castCredits).where(eq(castCredits.mediaId, mediaId)),
-    ...insertChunks(castRows, (part) => db.insert(castCredits).values(part)),
-    db.delete(crewCredits).where(eq(crewCredits.mediaId, mediaId)),
-    ...insertChunks(crewRows, (part) => db.insert(crewCredits).values(part)),
+    ...deleteDropped(
+      castCredits,
+      storedCast.map((r) => r.id),
+      castRows.map((r) => r.id),
+    ),
+    ...insertChunks(castRows, (part) =>
+      db
+        .insert(castCredits)
+        .values(part)
+        .onConflictDoUpdate({
+          target: castCredits.id,
+          set: {
+            personId: sql`excluded.person_id`,
+            character: sql`excluded.character`,
+            billingOrder: sql`excluded.billing_order`,
+            episodeCount: sql`excluded.episode_count`,
+            updatedAt: now,
+          },
+          setWhere: sql`cast_credits.person_id is not excluded.person_id
+            or cast_credits.character is not excluded.character
+            or cast_credits.billing_order is not excluded.billing_order
+            or cast_credits.episode_count is not excluded.episode_count`,
+        }),
+    ),
+    ...deleteDropped(
+      crewCredits,
+      storedCrew.map((r) => r.id),
+      crewRows.map((r) => r.id),
+    ),
+    ...insertChunks(crewRows, (part) =>
+      db
+        .insert(crewCredits)
+        .values(part)
+        .onConflictDoUpdate({
+          target: crewCredits.id,
+          set: {
+            personId: sql`excluded.person_id`,
+            department: sql`excluded.department`,
+            job: sql`excluded.job`,
+            episodeCount: sql`excluded.episode_count`,
+            updatedAt: now,
+          },
+          setWhere: sql`crew_credits.person_id is not excluded.person_id
+            or crew_credits.department is not excluded.department
+            or crew_credits.job is not excluded.job
+            or crew_credits.episode_count is not excluded.episode_count`,
+        }),
+    ),
   ];
+}
+
+function deleteDropped(
+  table: typeof castCredits | typeof crewCredits,
+  storedIds: string[],
+  freshIds: string[],
+): Statement[] {
+  const fresh = new Set(freshIds);
+  const dropped = storedIds.filter((id) => !fresh.has(id));
+  return chunk(dropped, PARAM_CAP).map((part) => db.delete(table).where(inArray(table.id, part)));
 }
 
 export type CastRow = {

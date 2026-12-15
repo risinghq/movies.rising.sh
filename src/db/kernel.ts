@@ -5,7 +5,7 @@ import { chunk } from "@/shared/chunk";
 // D1 caps bound parameters at 100 per statement. We size every bulk write off
 // the actual bound-column count of a row and keep headroom under that hard cap,
 // so adding a column can never silently breach it.
-const PARAM_CAP = 90;
+export const PARAM_CAP = 90;
 
 export type Statement = BatchItem<"sqlite">;
 

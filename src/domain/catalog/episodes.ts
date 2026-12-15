@@ -110,12 +110,12 @@ export function mediaEpisodesWrite(mediaId: string, items: EpisodeInput[]): Stat
   ];
 }
 
-export function markEpisodesFreshWrite(mediaId: string): Statement[] {
+export function markEpisodesFreshWrite(mediaId: string, episodesDigest: string): Statement[] {
   const now = Date.now();
   return [
     db
       .update(media)
-      .set({ episodesHydratedAt: now, episodesError: null, updatedAt: now })
+      .set({ episodesHydratedAt: now, episodesError: null, episodesDigest, updatedAt: now })
       .where(eq(media.id, mediaId)),
   ];
 }
