@@ -7,7 +7,7 @@ import { pageHead } from "@/shared/head";
 export type Props = InferProps<typeof loader>;
 
 export const loader = defineHandler(async (c) => {
-  if (!adminUser(c)) return c.notFound();
+  if (!(await adminUser(c))) return c.notFound();
   return adminOverview();
 });
 

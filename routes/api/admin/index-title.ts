@@ -3,7 +3,7 @@ import { indexTitle } from "@/services/catalog-admin";
 import { adminUser } from "@/shared/admin";
 
 export const POST = defineHandler(async (c) => {
-  const admin = adminUser(c);
+  const admin = await adminUser(c);
   if (!admin) return c.notFound();
 
   const body = (await c.req.json()) as { slug?: string };

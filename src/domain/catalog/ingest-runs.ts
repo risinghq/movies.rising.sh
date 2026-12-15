@@ -4,7 +4,7 @@ import { ingestRuns, media } from "@schema";
 
 export type IngestRunKind = "reconcile" | "index-title" | "reconcile-now";
 
-export type IngestRunRecord = typeof ingestRuns.$inferSelect;
+type IngestRunRecord = typeof ingestRuns.$inferSelect;
 
 export async function recordIngestRun(run: {
   kind: IngestRunKind;
@@ -26,7 +26,7 @@ export async function listIngestRuns(limit: number): Promise<IngestRunRecord[]> 
   return db.select().from(ingestRuns).orderBy(desc(ingestRuns.createdAt)).limit(limit);
 }
 
-export type CatalogOverview = {
+type CatalogOverview = {
   indexed: number;
   known: number;
   due: number;
