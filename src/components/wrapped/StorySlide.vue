@@ -7,30 +7,50 @@ defineProps<{ slide: StorySlide; tint: string }>();
 </script>
 
 <template>
-  <div class="flex w-full max-w-2xl flex-col items-center gap-6 text-center">
-    <p class="text-xs font-mono uppercase tracking-widest" :style="{ color: tint }">
+  <div class="flex w-full flex-col items-center gap-5 text-center text-white">
+    <p class="rise text-xs font-mono uppercase tracking-widest" :style="{ color: tint, '--i': 0 }">
       {{ slide.eyebrow }}
     </p>
-    <h2 class="text-balance text-4xl font-mono font-bold sm:text-6xl">{{ slide.title }}</h2>
-    <p v-if="slide.caption" class="max-w-md text-base text-fg-muted">{{ slide.caption }}</p>
+
+    <a
+      v-if="slide.visual?.kind === 'poster'"
+      :href="slide.visual.href"
+      class="rise block w-44 overflow-hidden rounded-lg"
+      :style="{ '--i': 1, boxShadow: `0 20px 60px -10px ${tint}88` }"
+    >
+      <img
+        v-if="slide.visual.posterPath"
+        :src="tmdbImage(slide.visual.posterPath, 'w342')"
+        :alt="`${slide.visual.title} poster`"
+      />
+    </a>
+
+    <h2 class="rise text-balance text-4xl font-mono font-bold leading-tight" :style="{ '--i': 2 }">
+      {{ slide.title }}
+    </h2>
+    <p v-if="slide.caption" class="rise max-w-xs text-base text-white/70" :style="{ '--i': 3 }">
+      {{ slide.caption }}
+    </p>
 
     <Histogram
       v-if="slide.visual?.kind === 'histogram'"
-      class="w-full"
+      class="rise w-full"
+      :style="{ '--i': 4 }"
       :buckets="slide.visual.buckets"
       :unit="slide.visual.unit"
       :peak="slide.visual.peak"
       :tint="tint"
-      height-class="h-44"
+      height-class="h-40"
     />
 
-    <ol v-else-if="slide.visual?.kind === 'ranking'" class="flex w-full max-w-md flex-col gap-2">
+    <ol v-else-if="slide.visual?.kind === 'ranking'" class="flex w-full flex-col gap-2">
       <li
         v-for="(row, index) in slide.visual.rows"
         :key="row.label"
-        class="flex items-center gap-3 rounded-md border border-border bg-bg-subtle/80 px-3 py-2 text-left"
+        class="rise flex items-center gap-3 rounded-lg bg-white/10 px-3 py-2 text-left"
+        :style="{ '--i': 4 + index }"
       >
-        <span class="w-4 text-xs font-mono text-fg-subtle">{{ index + 1 }}</span>
+        <span class="w-4 text-xs font-mono text-white/50">{{ index + 1 }}</span>
         <img
           v-if="row.image"
           :src="tmdbImage(row.image, 'w185')"
@@ -39,20 +59,28 @@ defineProps<{ slide: StorySlide; tint: string }>();
           loading="lazy"
         />
         <span class="min-w-0 flex-1 truncate text-sm font-mono">{{ row.label }}</span>
-        <span class="text-xs font-mono text-fg-subtle">{{ row.value }}</span>
+        <span class="text-xs font-mono text-white/60">{{ row.value }}</span>
       </li>
     </ol>
-
-    <a
-      v-else-if="slide.visual?.kind === 'poster'"
-      :href="slide.visual.href"
-      class="poster-wrap block w-36 border border-border"
-    >
-      <img
-        v-if="slide.visual.posterPath"
-        :src="tmdbImage(slide.visual.posterPath, 'w342')"
-        :alt="`${slide.visual.title} poster`"
-      />
-    </a>
   </div>
 </template>
+
+<style scoped>
+.rise {
+  animation: rise 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation-delay: calc(var(--i, 0) * 70ms);
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rise {
+    animation: none;
+  }
+}
+</style>
