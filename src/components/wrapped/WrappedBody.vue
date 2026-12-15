@@ -4,6 +4,7 @@ import type { RatingSystem } from "@/domain/rating";
 import Empty from "./Empty.vue";
 import Hero from "./Hero.vue";
 import TopTitles from "./TopTitles.vue";
+import MostTime from "./MostTime.vue";
 import People from "./People.vue";
 import Distribution from "./Distribution.vue";
 
@@ -20,7 +21,12 @@ const props = defineProps<{
 
     <template v-else>
       <Hero :wrapped="props.wrapped" :user-name="props.userName" />
-      <TopTitles :titles="props.wrapped.topTitles" :rating-system="props.ratingSystem" />
+      <TopTitles
+        v-if="props.wrapped.favorites.length > 0"
+        :titles="props.wrapped.favorites"
+        :rating-system="props.ratingSystem"
+      />
+      <MostTime :titles="props.wrapped.topTitles" :rating-system="props.ratingSystem" />
       <People
         :actors="props.wrapped.topActors"
         :directors="props.wrapped.topDirectors"

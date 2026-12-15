@@ -5,14 +5,14 @@ import { formatDay, formatHours, formatMetric, formatNumber } from "./format";
 
 const props = defineProps<{ wrapped: WrappedSummary; userName: string }>();
 
-const topTitle = computed(() => props.wrapped.topTitles[0] ?? null);
+const topTitle = computed(() => props.wrapped.favorites[0] ?? null);
 const topGenre = computed(() => props.wrapped.topGenres[0] ?? null);
 
 const headline = computed(() => {
   if (!topTitle.value) {
     return `${props.userName}, here is your ${props.wrapped.year} watch story so far.`;
   }
-  return `${props.userName}, ${topTitle.value.title} led your ${props.wrapped.year} watch story.`;
+  return `${props.userName}, ${topTitle.value.title} stood out in your ${props.wrapped.year} watch story.`;
 });
 
 const dek = computed(() => {
