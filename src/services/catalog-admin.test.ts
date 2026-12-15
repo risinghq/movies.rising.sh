@@ -2,6 +2,7 @@ import { eq } from "drizzle-orm";
 import { db } from "void/db";
 import { beforeEach, describe, expect, it, vi } from "vite-plus/test";
 import { media } from "@schema";
+import { recordIngestRun } from "@/domain/catalog/ingest-runs";
 import { resetDb } from "@/test/d1";
 import { addMedia } from "@/test/fixtures";
 import { adminOverview, indexTitle, reconcileNow, reconcileScheduled } from "./catalog-admin";
@@ -38,6 +39,16 @@ describe("indexing a title", () => {
     expect(await indexTitle("movie-404", "admin-1")).toBe(false);
     expect(queue.sendBatch).not.toHaveBeenCalled();
     expect((await adminOverview()).runs).toEqual([]);
+  });
+});
+
+describe("daily queue budget", () => {
+  it("pauses the schedule once the last day's runs reach the budget", async () => {
+    await addMedia({ tmdbId: 1 });
+    await recordIngestRun({ kind: "reconcile-now", actorId: "admin-1", count: 6000 });
+
+    expect(await reconcileScheduled()).toBe(0);
+    expect((await adminOverview()).overview.queuedLastDay).toBe(6000);
   });
 });
 
