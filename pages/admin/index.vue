@@ -46,6 +46,14 @@ const when = (ms: number) => new Date(ms).toISOString().slice(0, 16).replace("T"
         <dd>{{ props.overview.due }}</dd>
       </div>
       <div>
+        <dt class="text-fg-subtle">failed</dt>
+        <dd>{{ props.overview.failed }}</dd>
+      </div>
+      <div>
+        <dt class="text-fg-subtle">queued, 24h</dt>
+        <dd>{{ props.overview.queuedLastDay }} / {{ props.queueBudget }}</dd>
+      </div>
+      <div>
         <dt class="text-fg-subtle">oldest due</dt>
         <dd>{{ props.overview.oldestDueAt ? when(props.overview.oldestDueAt) : "none" }}</dd>
       </div>
