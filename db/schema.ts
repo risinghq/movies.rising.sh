@@ -251,6 +251,9 @@ export const libraryEntries = sqliteTable(
     score100: integer("score100"),
     notes: text("notes"),
     importId: text("import_id"),
+    // When the user filed the title as completed. Plays backfilled by that
+    // filing are undated, so this is the only dated trace of the finish.
+    completedAt: integer("completed_at"),
     createdAt: integer("created_at").notNull(),
     updatedAt: integer("updated_at").notNull(),
   },

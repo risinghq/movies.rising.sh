@@ -8,7 +8,7 @@ import { buildRecapYears, type RecapYear } from "@/domain/recaps";
 import { favoriteMediaForUser, favoritePeopleForUser } from "@/domain/tracking/favorites";
 import { entriesWithProgress } from "@/domain/tracking/library-entries";
 import { listWatchHistory } from "@/domain/tracking/watch-history";
-import { getUserSettings } from "@/domain/user";
+import { getUserSettings, getUserTimeZone } from "@/domain/user";
 import { findViewableProfile } from "./viewable-profile";
 
 export type ProfilePageModel =
@@ -33,21 +33,43 @@ export async function profilePage(input: {
   const { profile, owner } = visible;
   const today = input.today ?? new Date();
 
-  const [viewerRatingSystem, history, entries, favoriteMedia, favoritePeople, activityYears] =
-    await Promise.all([
-      viewerRatingSystemFor(input.viewerId),
-      listWatchHistory(profile.id),
-      entriesWithProgress(profile.id),
-      favoriteMediaForUser(profile.id),
-      favoritePeopleForUser(profile.id),
-      wrappedYearsForUser(profile.id),
-    ]);
+  const [
+    viewerRatingSystem,
+    history,
+    entries,
+    favoriteMedia,
+    favoritePeople,
+    activityYears,
+    timeZone,
+  ] = await Promise.all([
+    viewerRatingSystemFor(input.viewerId),
+    listWatchHistory(profile.id),
+    entriesWithProgress(profile.id),
+    favoriteMediaForUser(profile.id),
+    favoritePeopleForUser(profile.id),
+    wrappedYearsForUser(profile.id),
+    getUserTimeZone(profile.id),
+  ]);
 
   const library = entries.map((entry) => ({
     mediaType: entry.media.mediaType,
     score100: entry.score100,
   }));
-  const { stats, activity } = buildProfileActivity(library, history, today);
+  const finished = entries.flatMap((entry) =>
+    entry.completedAt === null || entry.filedStatus !== "completed"
+      ? []
+      : [
+          {
+            id: entry.id,
+            mediaId: entry.media.id,
+            mediaType: entry.media.mediaType,
+            title: entry.media.title,
+            slug: entry.media.slug,
+            completedAt: entry.completedAt,
+          },
+        ],
+  );
+  const { stats, activity } = buildProfileActivity(library, history, today, finished, timeZone);
   const recapYears = buildRecapYears({ activityYears, profile, owner, today });
   const insights = owner
     ? buildMirror(history, await genresForHistory(history), entries, today.getTime())

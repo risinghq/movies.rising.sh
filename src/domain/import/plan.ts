@@ -236,6 +236,7 @@ function planEntry(
       score100: intent.rating?.score100 ?? null,
       notes: intent.note,
       importId: context.importId,
+      completedAt: null,
       createdAt: context.now,
       updatedAt: context.now,
     };

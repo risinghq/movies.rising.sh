@@ -47,17 +47,30 @@ export function buildEntry(
   patch: EntryPatch,
 ): LibraryEntryRecord {
   const now = Date.now();
+  const filedStatus = patch.filedStatus ?? prev?.filedStatus ?? "planned";
   return {
     id: prev?.id ?? crypto.randomUUID(),
     userId,
     mediaId,
-    filedStatus: patch.filedStatus ?? prev?.filedStatus ?? "planned",
+    filedStatus,
+    completedAt: completedAtFor(filedStatus, prev, now),
     score100: patch.score100 !== undefined ? patch.score100 : (prev?.score100 ?? null),
     notes: patch.notes !== undefined ? patch.notes : (prev?.notes ?? null),
     importId: prev?.importId ?? null,
     createdAt: prev?.createdAt ?? now,
     updatedAt: now,
   };
+}
+
+// Set on the move into completed, kept while it stays there, cleared when the
+// title leaves it so a later finish dates itself again.
+function completedAtFor(
+  status: LibraryStatus,
+  prev: LibraryEntryRecord | null,
+  now: number,
+): number | null {
+  if (status !== "completed") return null;
+  return prev?.filedStatus === "completed" ? (prev.completedAt ?? null) : now;
 }
 
 function entryUpsertWrite(row: LibraryEntryRecord): Statement {
@@ -70,6 +83,7 @@ function entryUpsertWrite(row: LibraryEntryRecord): Statement {
         filedStatus: row.filedStatus,
         score100: row.score100,
         notes: row.notes,
+        completedAt: row.completedAt,
         updatedAt: row.updatedAt,
       },
     });

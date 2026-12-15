@@ -1,4 +1,5 @@
 import type { MediaType } from "@/domain/catalog/media";
+import { instantFor } from "@/domain/instant";
 
 type FormatStatsSource = {
   mediaType: MediaType;
@@ -12,6 +13,15 @@ type WatchDaySource = {
 
 type CalendarSource = {
   watchedOn: string;
+};
+
+type FinishedSource = {
+  id: string;
+  mediaId: string;
+  mediaType: MediaType;
+  title: string;
+  slug: string;
+  completedAt: number;
 };
 
 type ProfileActivitySource = {
@@ -52,6 +62,7 @@ export type ProfileCalendarDay = {
 // Day-level by design: the feed exposes `watchedOn` (a calendar day) and never a
 // timestamp, so the same shape is safe to render on a public profile.
 export type ProfileActivityItem = {
+  kind: "watched" | "finished";
   id: string;
   mediaId: string;
   mediaType: MediaType;
@@ -145,11 +156,16 @@ export function buildActivityCalendar(
   });
 }
 
-function recentWatches(history: ProfileActivitySource[], limit = 20): ProfileActivityItem[] {
-  return [...history]
-    .sort((a, b) => b.watchedAt - a.watchedAt)
-    .slice(0, limit)
-    .map((row) => ({
+function recentActivity(
+  history: ProfileActivitySource[],
+  finished: FinishedSource[],
+  timeZone: string | null,
+  limit = 20,
+): ProfileActivityItem[] {
+  const watched = history.map((row) => ({
+    at: row.watchedAt,
+    item: {
+      kind: "watched" as const,
       id: row.id,
       mediaId: row.mediaId,
       mediaType: row.mediaType,
@@ -158,7 +174,26 @@ function recentWatches(history: ProfileActivitySource[], limit = 20): ProfileAct
       watchedOn: row.watchedOn,
       seasonNumber: row.seasonNumber,
       episodeNumber: row.episodeNumber,
-    }));
+    },
+  }));
+  const finishes = finished.map((row) => ({
+    at: row.completedAt,
+    item: {
+      kind: "finished" as const,
+      id: `finished-${row.id}`,
+      mediaId: row.mediaId,
+      mediaType: row.mediaType,
+      title: row.title,
+      slug: row.slug,
+      watchedOn: instantFor(row.completedAt, timeZone).watchedOn,
+      seasonNumber: null,
+      episodeNumber: null,
+    },
+  }));
+  return [...watched, ...finishes]
+    .sort((a, b) => b.at - a.at)
+    .slice(0, limit)
+    .map((entry) => entry.item);
 }
 
 // The public projection: stats and activity, no ratings system and no genre data.
@@ -166,12 +201,14 @@ export function buildProfileActivity(
   library: FormatStatsSource[],
   history: ProfileActivitySource[],
   today = new Date(),
+  finished: FinishedSource[] = [],
+  timeZone: string | null = null,
 ): { stats: ProfileStats; activity: ProfileActivity } {
   return {
     stats: buildProfileStats(library, history),
     activity: {
       calendar: buildActivityCalendar(history, 365, today),
-      recent: recentWatches(history),
+      recent: recentActivity(history, finished, timeZone),
     },
   };
 }
