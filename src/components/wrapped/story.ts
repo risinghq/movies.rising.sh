@@ -9,7 +9,7 @@ import { formatDay, formatHours, formatNumber, formatShare } from "./format";
 
 export type StoryTone = "violet" | "ember" | "moss" | "coral" | "tide" | "orchid" | "gold";
 
-export type StoryVisual =
+type StoryVisual =
   | { kind: "histogram"; buckets: WrappedBucket[]; peak: number; unit: string }
   | { kind: "ranking"; rows: { label: string; value: string; image: string | null }[] }
   | { kind: "poster"; posterPath: string | null; title: string; href: string };
