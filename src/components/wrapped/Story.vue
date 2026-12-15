@@ -1,13 +1,15 @@
 <script setup lang="ts">
 import { Link } from "@void/vue";
-import { computed, onBeforeUnmount, onMounted, ref } from "vue";
+import { computed, onBeforeUnmount, onMounted, ref, watch } from "vue";
 import type { WrappedSummary } from "@/domain/insights/wrapped";
 import StorySlide from "./StorySlide.vue";
-import StoryShare from "./StoryShare.vue";
+import StoryFooter from "./StoryFooter.vue";
 import { buildStory, type StoryTone } from "./story";
+import { soundtrackFor, type SoundtrackClip } from "./story-music";
 import {
   playFinishSound,
   rememberSound,
+  setMusic,
   soundWasEnabled,
   startAmbient,
   stopAmbient,
@@ -46,7 +48,31 @@ function toggleSound() {
   else stopAmbient();
 }
 
+// A guess slide shows its question first. A pick of -1 means the viewer skipped the guess.
+const picks = ref<Record<string, number>>({});
+const teaser = computed(
+  () => Boolean(slide.value?.guess) && picks.value[slide.value!.id] === undefined,
+);
+const pick = computed(() => picks.value[slide.value?.id ?? ""] ?? null);
+
+function choose(option: number) {
+  if (teaser.value && slide.value) picks.value = { ...picks.value, [slide.value.id]: option };
+}
+
+const nowPlaying = ref<SoundtrackClip | null>(null);
+
+watch([slide, sound], async ([current, on]) => {
+  nowPlaying.value = null;
+  const title = on ? current?.musicTitle : undefined;
+  if (!title) return setMusic(null);
+  const clip = await soundtrackFor(title);
+  if (slide.value !== current || !sound.value) return;
+  nowPlaying.value = clip;
+  setMusic(clip?.src ?? null);
+});
+
 function go(next: number) {
+  if (next > index.value && teaser.value) return choose(-1);
   const target = Math.min(Math.max(next, 0), last.value);
   if (sound.value) {
     startAmbient();
@@ -74,6 +100,7 @@ onMounted(() => {
 });
 onBeforeUnmount(() => {
   window.removeEventListener("keydown", onKey);
+  setMusic(null);
   stopAmbient();
   document.documentElement.style.overflow = "";
 });
@@ -125,8 +152,11 @@ onBeforeUnmount(() => {
       </header>
 
       <Transition name="slide" mode="out-in">
-        <div :key="slide.id" class="relative z-10 flex flex-1 items-center justify-center px-6">
-          <StorySlide :slide="slide" :tint="tint" />
+        <div
+          :key="slide.id"
+          class="pointer-events-none relative z-30 flex flex-1 items-center justify-center px-6"
+        >
+          <StorySlide :slide="slide" :tint="tint" :pick="pick" @pick="choose" />
         </div>
       </Transition>
 
@@ -145,26 +175,16 @@ onBeforeUnmount(() => {
         @click="go(index + 1)"
       />
 
-      <footer
-        class="relative z-30 flex flex-wrap items-center justify-center gap-2 px-4 pb-6 text-xs font-mono"
-      >
-        <StoryShare
-          v-if="props.shareUrl"
-          :slide="slide"
-          :tint="tint"
-          :url="props.shareUrl"
-          :footer="props.shareFooter"
-        />
-        <Link
-          v-if="index === last"
-          :href="props.overviewHref"
-          class="rounded-full border px-4 py-2"
-          :style="{ borderColor: tint, color: tint }"
-        >
-          see everything →
-        </Link>
-        <span v-else-if="!props.shareUrl" class="py-2 text-white/40">tap or use ← →</span>
-      </footer>
+      <StoryFooter
+        :slide="slide"
+        :tint="tint"
+        :teaser="teaser"
+        :at-end="index === last"
+        :now-playing="nowPlaying"
+        :overview-href="props.overviewHref"
+        :share-url="props.shareUrl"
+        :share-footer="props.shareFooter"
+      />
     </div>
   </section>
 </template>
