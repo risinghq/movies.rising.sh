@@ -10,8 +10,8 @@ defineProps<{ titles: WrappedTitleStat[]; ratingSystem: RatingSystem }>();
 <template>
   <section class="flex flex-col gap-6 border-b border-border pb-10">
     <div class="flex flex-col gap-2">
-      <h2 class="text-sm font-mono text-fg-muted">most watched</h2>
-      <p class="text-sm text-fg-subtle">The titles that absorbed the most time this year.</p>
+      <h2 class="text-sm font-mono text-fg-muted">favorites</h2>
+      <p class="text-sm text-fg-subtle">The titles you rated highest this year.</p>
     </div>
 
     <div class="grid gap-5 md:grid-cols-3">

@@ -7,6 +7,48 @@ describe("wrappedYearWindow", () => {
   });
 });
 
+describe("buildWrappedSummary favorites", () => {
+  const play = (mediaId: string, score100: number | null, day: number) => ({
+    id: `${mediaId}-${day}`,
+    mediaId,
+    mediaType: "movie" as const,
+    title: mediaId,
+    slug: mediaId,
+    posterPath: null,
+    releaseDate: null,
+    runtime: 100,
+    score100,
+    watchedAt: 0,
+    watchedOn: `2026-01-0${day}`,
+    utcOffsetMinutes: 0,
+    seasonNumber: null,
+    episodeNumber: null,
+  });
+
+  it("keeps a disliked title in most-time but out of favorites", () => {
+    const wrapped = buildWrappedSummary(
+      {
+        watchRows: [
+          play("disliked", 30, 1),
+          play("disliked", 30, 2),
+          play("disliked", 30, 3),
+          play("loved", 90, 4),
+          play("liked", 75, 5),
+          play("unrated", null, 6),
+        ],
+        episodeRows: [],
+        genresByMedia: new Map(),
+        castRows: [],
+        crewRows: [],
+      },
+      2026,
+    );
+
+    expect(wrapped.topTitles[0]?.title).toBe("disliked");
+    expect(wrapped.favorites.map((title) => title.title)).toEqual(["loved", "liked", "unrated"]);
+  });
+});
+
 describe("buildWrappedSummary", () => {
   it("aggregates minutes, formats, people, and genres from watch activity", () => {
     const wrapped = buildWrappedSummary(
