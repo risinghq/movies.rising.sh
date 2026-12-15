@@ -1,5 +1,5 @@
 import { index, integer, real, sqliteTable, text, uniqueIndex } from "void/schema-d1";
-import type { MediaType } from "@/domain/catalog/media";
+import type { MediaTier, MediaType } from "@/domain/catalog/media";
 import type { MediaStatus } from "@/shared/media-status";
 import type { LibraryStatus } from "@/shared/library-status";
 import type { ImportSource, ImportState } from "@/shared/import";
@@ -30,6 +30,7 @@ export const media = sqliteTable(
     voteAverage: real("vote_average"),
     voteCount: integer("vote_count"),
     popularity: real("popularity"),
+    tier: text("tier").$type<MediaTier>().notNull().default("known"),
     detailsHydratedAt: integer("details_hydrated_at"),
     detailsError: text("details_error"),
     detailsDigest: text("details_digest"),
@@ -42,6 +43,7 @@ export const media = sqliteTable(
   (t) => [
     uniqueIndex("uq_media_type_tmdb").on(t.mediaType, t.tmdbId),
     index("idx_media_type_popularity").on(t.mediaType, t.popularity),
+    index("idx_media_tier_popularity").on(t.tier, t.popularity),
     index("idx_media_title").on(t.title),
   ],
 );

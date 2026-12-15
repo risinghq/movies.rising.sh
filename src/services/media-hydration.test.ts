@@ -5,7 +5,7 @@ import { castCredits, media, people } from "@schema";
 import { resetDb } from "@/test/d1";
 import { addMedia } from "@/test/fixtures";
 import type { MediaDetail } from "@/shared/types/metadata";
-import { loadMedia, runHydrationMessage } from "./media-hydration";
+import { loadMedia, reconcileMediaDetails, runHydrationMessage } from "./media-hydration";
 
 const tmdb = vi.hoisted(() => ({
   fetchMovieDetail: vi.fn<(tmdbId: number) => Promise<unknown>>(),
@@ -16,9 +16,8 @@ const catalog = vi.hoisted(() => ({
   cacheMediaBySlug: vi.fn<(slug: string) => Promise<string | null>>(),
 }));
 vi.mock("@/services/media-catalog", () => catalog);
-vi.mock("void/queues", () => ({
-  queues: { "media-hydration": { send: vi.fn<(message: unknown) => Promise<void>>() } },
-}));
+const queue = vi.hoisted(() => ({ send: vi.fn<(message: unknown) => Promise<void>>() }));
+vi.mock("void/queues", () => ({ queues: { "media-hydration": queue } }));
 
 const scalars: MediaDetail["scalars"] = {
   title: "Film",
@@ -147,6 +146,19 @@ describe("media details refresh", () => {
   });
 });
 
+describe("reconcile", () => {
+  beforeEach(resetDb);
+
+  it("enqueues only indexed titles that are due", async () => {
+    const indexed = await addMedia({ tmdbId: 1 });
+    await addMedia({ tmdbId: 2, tier: "known" });
+    queue.send.mockClear();
+
+    expect(await reconcileMediaDetails()).toBe(1);
+    expect(queue.send).toHaveBeenCalledWith({ kind: "media-details", mediaId: indexed });
+  });
+});
+
 describe("loading a title page", () => {
   beforeEach(async () => {
     await resetDb();
@@ -176,6 +188,18 @@ describe("loading a title page", () => {
     await loadMedia("movie-99", { canIngest: true });
 
     expect(catalog.cacheMediaBySlug).toHaveBeenCalledWith("movie-99");
+  });
+
+  it("promotes a known title only for a signed-in viewer", async () => {
+    const id = await addMedia({ tmdbId: 1, tier: "known" });
+    tmdb.fetchMovieDetail.mockResolvedValue(detail({}));
+    const tierOf = async () => (await db.select().from(media).where(eq(media.id, id)))[0]?.tier;
+
+    await loadMedia("movie-1", { canIngest: false });
+    expect(await tierOf()).toBe("known");
+
+    await loadMedia("movie-1", { canIngest: true });
+    expect(await tierOf()).toBe("indexed");
   });
 
   it("hydrates a stub for a signed-in viewer", async () => {

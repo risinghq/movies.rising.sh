@@ -12,6 +12,7 @@ import {
   listMediaNeedingDetails,
   markDetailsFailedWrite,
   mediaScalarsWrite,
+  promoteMedia,
   type MediaRecord,
 } from "@/domain/catalog/media";
 import { personStubsWrite } from "@/domain/catalog/people";
@@ -147,7 +148,8 @@ async function hydrateMediaEpisodes(msg: EpisodeHydrationMessage): Promise<Hydra
 }
 
 // Unknown slugs return null so callers can choose their not-found response.
-// Only a signed-in viewer may add a title to the catalog or hydrate a stub. An
+// Only a signed-in viewer may add a title to the catalog, promote it to the
+// indexed tier or hydrate a stub. An
 // anonymous view reads what is stored, so a crawler cannot make us write rows
 // or spend TMDB calls: D1 bills every row written and a crawler follows every
 // link.
@@ -160,6 +162,7 @@ export async function loadMedia(
 
   const found = stored ?? (await cacheFromSlug(slug));
   if (!found) return null;
+  if (found.tier === "known") await promoteMedia(found.id);
   return ensureMediaDetails(found);
 }
 

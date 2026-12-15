@@ -9,6 +9,10 @@ import type { TrackingError } from "@/domain/errors";
 
 export type MediaType = "movie" | "show";
 
+// An indexed title keeps fresh credits and episodes: a person asked for it. A
+// known title keeps what it holds and is never refreshed in the background.
+export type MediaTier = "indexed" | "known";
+
 export type MediaRecord = typeof media.$inferSelect;
 
 export type UpsertMediaInput = {
@@ -62,6 +66,13 @@ export async function findMediaBySlug(slug: string): Promise<MediaRecord | null>
   return rows[0] ?? null;
 }
 
+export async function promoteMedia(mediaId: string): Promise<void> {
+  await db
+    .update(media)
+    .set({ tier: "indexed" })
+    .where(and(eq(media.id, mediaId), eq(media.tier, "known")));
+}
+
 export async function searchLocalMedia(query: string, limit = 20) {
   const safeLimit = Math.min(Math.max(limit, 1), 50);
   const q = `%${query.trim()}%`;
@@ -83,7 +94,12 @@ export async function listMediaNeedingDetails(
   return db
     .select()
     .from(media)
-    .where(or(isNull(media.detailsHydratedAt), lt(media.detailsHydratedAt, cutoff)))
+    .where(
+      and(
+        eq(media.tier, "indexed"),
+        or(isNull(media.detailsHydratedAt), lt(media.detailsHydratedAt, cutoff)),
+      ),
+    )
     .orderBy(desc(media.popularity))
     .limit(limit);
 }
@@ -135,6 +151,7 @@ export async function upsertMediaFromTmdb(input: UpsertMediaInput) {
       voteAverage: input.voteAverage ?? null,
       voteCount: input.voteCount ?? null,
       popularity: input.popularity ?? null,
+      tier: "indexed",
       createdAt: now,
       updatedAt: now,
     })
@@ -154,6 +171,7 @@ export async function upsertMediaFromTmdb(input: UpsertMediaInput) {
         voteAverage: input.voteAverage ?? null,
         voteCount: input.voteCount ?? null,
         popularity: input.popularity ?? null,
+        tier: "indexed",
         updatedAt: now,
       },
     });
@@ -173,6 +191,7 @@ export function mediaStubsWrite(
     tmdbId: ref.tmdbId,
     slug: slugify(ref.title, ref.tmdbId),
     title: ref.title,
+    tier: "indexed" as const,
     createdAt: now,
     updatedAt: now,
   }));

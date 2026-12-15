@@ -1,7 +1,7 @@
 import { db } from "void/db";
 import { libraryEntries, media, watchEvents } from "@schema";
 import { userTable } from "@/db/auth-schema";
-import { toMediaId, type MediaType } from "@/domain/catalog/media";
+import { toMediaId, type MediaTier, type MediaType } from "@/domain/catalog/media";
 import type { RatingSystem } from "@/domain/rating";
 import type { Visibility } from "@/shared/types/identity";
 
@@ -30,7 +30,12 @@ export async function addUser(input: {
   });
 }
 
-export async function addMedia(input: { mediaType?: MediaType; tmdbId: number; title?: string }) {
+export async function addMedia(input: {
+  mediaType?: MediaType;
+  tmdbId: number;
+  title?: string;
+  tier?: MediaTier;
+}) {
   const mediaType = input.mediaType ?? "movie";
   const title = input.title ?? `Title ${input.tmdbId}`;
   const id = toMediaId(mediaType, input.tmdbId);
@@ -40,6 +45,7 @@ export async function addMedia(input: { mediaType?: MediaType; tmdbId: number; t
     tmdbId: input.tmdbId,
     slug: `${mediaType}-${input.tmdbId}`,
     title,
+    tier: input.tier ?? "indexed",
     createdAt: 0,
     updatedAt: 0,
   });
