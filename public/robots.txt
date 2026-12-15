@@ -1,11 +1,2 @@
-# AI training crawlers followed every title link and made us write a catalog
-# row per page (Dec 2026). Search engines stay allowed.
-User-agent: GPTBot
-User-agent: meta-externalagent
-User-agent: CCBot
-User-agent: Bytespider
-User-agent: ClaudeBot
-Disallow: /
-
 User-agent: *
 Disallow:
