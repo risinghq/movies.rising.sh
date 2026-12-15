@@ -91,4 +91,24 @@ describe("buildStory", () => {
     expect(story[story.length - 1]?.title).toBe("The Cinephile");
     expect(story.map((slide) => slide.id)).not.toContain("clock");
   });
+
+  it("compares with last year and names genres seen for the first time", () => {
+    const wrapped = build([row("a", 90, "2021-03-01", "2026-03-02")]);
+    wrapped.history = {
+      previous: { year: 2025, minutes: 50, watchCount: 1 },
+      newGenres: ["Drama"],
+    };
+    const byId = Object.fromEntries(buildStory(wrapped).map((slide) => [slide.id, slide]));
+    expect(byId["year-over-year"]?.title).toBe("100% more than 2025");
+    expect(byId.discovery?.title).toBe("Drama was new to you");
+    expect(byId.favorite?.soundtrackHref).toBe("https://open.spotify.com/search/a%20soundtrack");
+  });
+
+  it("skips both comparisons for a first year", () => {
+    const ids = buildStory(build([row("a", null, "2021-03-01", "2026-03-02")])).map(
+      (slide) => slide.id,
+    );
+    expect(ids).not.toContain("year-over-year");
+    expect(ids).not.toContain("discovery");
+  });
 });
