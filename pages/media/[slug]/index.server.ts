@@ -52,7 +52,7 @@ async function loadViewerState(userId: string | null, item: MediaItem) {
 export const loader = defineHandler(async (c) => {
   const user = getUser();
 
-  const item = await loadMedia(c.req.param("slug") as string);
+  const item = await loadMedia(c.req.param("slug") as string, { canIngest: user !== null });
   if (!item) return c.notFound();
 
   // Every query below needs only the media row and the viewer, so they share one

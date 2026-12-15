@@ -1,5 +1,6 @@
 import { defineHandler, defineHead } from "void";
 import type { InferProps } from "void";
+import { getUser } from "void/auth";
 import { mediaHead } from "@/shared/head";
 import { loadMedia } from "@/services/media-hydration";
 import { capDepartments, groupByDepartment, listAllCrew, rankCrew } from "@/domain/catalog/credits";
@@ -11,7 +12,7 @@ export type Props = InferProps<typeof loader>;
 const DEPARTMENT_PREVIEW = 12;
 
 export const loader = defineHandler(async (c) => {
-  const item = await loadMedia(c.req.param("slug") as string);
+  const item = await loadMedia(c.req.param("slug") as string, { canIngest: getUser() !== null });
   if (!item) return c.notFound();
 
   const expanded = c.req.query("department") ?? null;
