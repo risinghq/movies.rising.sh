@@ -17,6 +17,9 @@ const row = (id: string, score100: number | null, releaseDate: string, watchedOn
   utcOffsetMinutes: 0,
   seasonNumber: null,
   episodeNumber: null,
+  importId: null,
+  voteAverage: null,
+  voteCount: null,
 });
 
 const build = (watchRows: ReturnType<typeof row>[]) =>

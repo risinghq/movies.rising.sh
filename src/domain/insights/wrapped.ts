@@ -8,6 +8,12 @@ import {
 } from "@/domain/tracking/watch-history";
 import type { MediaType } from "@/domain/catalog/media";
 import { resolveWrappedYear } from "@/domain/recaps";
+import {
+  buildMoments,
+  emptyMoments,
+  type WrappedMoments,
+  type WrappedPlay,
+} from "./wrapped-moments";
 
 const ACTOR_LIMIT_PER_TITLE = 5;
 const DIRECTOR_LIMIT_PER_TITLE = 2;
@@ -147,6 +153,7 @@ export type WrappedSummary = {
   topActors: WrappedPersonStat[];
   topDirectors: WrappedPersonStat[];
   topCrew: WrappedPersonStat[];
+  moments: WrappedMoments;
 };
 
 type WrappedBuildInput = {
@@ -183,6 +190,7 @@ function emptyWrappedSummary(year: number): WrappedSummary {
     topActors: [],
     topDirectors: [],
     topCrew: [],
+    moments: emptyMoments(),
   };
 }
 
@@ -627,8 +635,10 @@ export function buildWrappedSummary(input: WrappedBuildInput, year: number): Wra
     ["show", { mediaType: "show", label: "shows", minutes: 0, watchCount: 0 }],
   ]);
 
+  const plays: WrappedPlay[] = [];
   for (const row of input.watchRows) {
     const minutes = watchMinutes(row, episodeRuntimeIndex);
+    plays.push({ row, minutes });
 
     summary.totalMinutes += minutes;
     summary.totalWatchCount += 1;
@@ -691,6 +701,7 @@ export function buildWrappedSummary(input: WrappedBuildInput, year: number): Wra
   summary.topActors = finalizePeople(actorStats.values(), personLimit);
   summary.topDirectors = finalizePeople(directorStats.values(), personLimit);
   summary.topCrew = finalizePeople(crewStats.values(), personLimit);
+  summary.moments = buildMoments(plays, titleStats);
 
   return summary;
 }
