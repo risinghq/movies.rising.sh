@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { onMounted, onUnmounted, ref } from "vue";
+import { computed, onMounted, onUnmounted, ref } from "vue";
 import "@fontsource-variable/geist";
 import "@fontsource-variable/geist-mono";
 import "virtual:uno.css";
@@ -17,7 +17,8 @@ const router = useRouter();
 // Seeded here because the header renders before the page, on the server too.
 provideSearchQuery(router.path === "/search" ? (router.query.get("q") ?? "") : "");
 const shared = useShared();
-const user = shared.user;
+// Void replaces `shared` on every navigation, so the header reads it lazily.
+const user = computed(() => shared.user);
 const paletteRef = ref<InstanceType<typeof CommandPalette> | null>(null);
 
 function openPalette() {
