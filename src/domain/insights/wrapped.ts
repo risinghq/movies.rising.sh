@@ -90,7 +90,21 @@ export type WrappedGenreStat = {
   name: string;
   minutes: number;
   watchCount: number;
+  titleCount: number;
+  meanScore: number | null;
   share: number;
+};
+
+// `count` is titles for scores and decades, and watch days for weekdays and months.
+export type WrappedBucket = { label: string; count: number; minutes: number };
+
+export type WrappedShape = {
+  // Ten buckets of ten points; `unrated` titles are counted apart.
+  scores: WrappedBucket[];
+  unrated: number;
+  decades: WrappedBucket[];
+  weekdays: WrappedBucket[];
+  months: WrappedBucket[];
 };
 
 export type WrappedPersonStat = {
@@ -128,6 +142,7 @@ export type WrappedSummary = {
   formatBreakdown: WrappedFormatStat[];
   topTitles: WrappedTitleStat[];
   favorites: WrappedTitleStat[];
+  shape: WrappedShape;
   topGenres: WrappedGenreStat[];
   topActors: WrappedPersonStat[];
   topDirectors: WrappedPersonStat[];
@@ -163,6 +178,7 @@ function emptyWrappedSummary(year: number): WrappedSummary {
     ],
     topTitles: [],
     favorites: [],
+    shape: buildShape([], new Map()),
     topGenres: [],
     topActors: [],
     topDirectors: [],
@@ -452,16 +468,107 @@ const compareGenres = compareBy<WrappedGenreAccumulator>(
 
 function finalizeGenres(
   values: Iterable<WrappedGenreAccumulator>,
+  titles: WrappedTitleStat[],
+  genresOf: Map<string, string[]>,
   totalMinutes: number,
   totalWatchCount: number,
 ): WrappedGenreStat[] {
+  const perGenre = new Map<string, { titles: number; scores: number[] }>();
+  for (const title of titles) {
+    for (const name of genresOf.get(title.mediaId) ?? []) {
+      const current = perGenre.get(name) ?? { titles: 0, scores: [] };
+      current.titles += 1;
+      if (title.score100 !== null) current.scores.push(title.score100);
+      perGenre.set(name, current);
+    }
+  }
+
   return [...values]
     .sort(compareGenres)
     .slice(0, TOP_GENRE_LIMIT)
-    .map((genre) => ({
-      ...genre,
-      share: shareOf(totalMinutes, totalWatchCount, genre.minutes, genre.watchCount),
-    }));
+    .map((genre) => {
+      const seen = perGenre.get(genre.name);
+      const scores = seen?.scores ?? [];
+      return {
+        ...genre,
+        titleCount: seen?.titles ?? 0,
+        meanScore:
+          scores.length > 0 ? scores.reduce((sum, score) => sum + score, 0) / scores.length : null,
+        share: shareOf(totalMinutes, totalWatchCount, genre.minutes, genre.watchCount),
+      };
+    });
+}
+
+const WEEKDAY_LABELS = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"] as const;
+const MONTH_LABELS = [
+  "jan",
+  "feb",
+  "mar",
+  "apr",
+  "may",
+  "jun",
+  "jul",
+  "aug",
+  "sep",
+  "oct",
+  "nov",
+  "dec",
+] as const;
+
+function buildShape(
+  titles: WrappedTitleStat[],
+  dayStats: Map<string, WrappedDayStat>,
+): WrappedShape {
+  const scores: WrappedBucket[] = Array.from({ length: 10 }, (_, i) => ({
+    label: String((i + 1) * 10),
+    count: 0,
+    minutes: 0,
+  }));
+  let unrated = 0;
+  const decades = new Map<number, WrappedBucket>();
+
+  for (const title of titles) {
+    if (title.score100 === null) {
+      unrated += 1;
+    } else {
+      const bucket = scores[Math.min(9, Math.max(0, Math.ceil(title.score100 / 10) - 1))]!;
+      bucket.count += 1;
+      bucket.minutes += title.minutes;
+    }
+
+    const year = title.releaseDate ? Number(title.releaseDate.slice(0, 4)) : NaN;
+    if (Number.isInteger(year)) {
+      const decade = Math.floor(year / 10) * 10;
+      const bucket = decades.get(decade) ?? { label: `${decade}s`, count: 0, minutes: 0 };
+      bucket.count += 1;
+      bucket.minutes += title.minutes;
+      decades.set(decade, bucket);
+    }
+  }
+
+  const weekdays: WrappedBucket[] = WEEKDAY_LABELS.map((label) => ({
+    label,
+    count: 0,
+    minutes: 0,
+  }));
+  const months: WrappedBucket[] = MONTH_LABELS.map((label) => ({ label, count: 0, minutes: 0 }));
+  for (const day of dayStats.values()) {
+    const date = new Date(`${day.date}T00:00:00Z`);
+    const weekday = weekdays[(date.getUTCDay() + 6) % 7]!;
+    weekday.count += 1;
+    weekday.minutes += day.minutes;
+    const month = months[date.getUTCMonth()]!;
+    month.count += 1;
+    month.minutes += day.minutes;
+  }
+
+  return {
+    scores,
+    unrated,
+    decades: [...decades.entries()].sort(([a], [b]) => a - b).map(([, bucket]) => bucket),
+    weekdays,
+    months,
+  };
 }
 
 const comparePeople = compareBy<WrappedPersonAccumulator>(
@@ -572,8 +679,11 @@ export function buildWrappedSummary(input: WrappedBuildInput, year: number): Wra
   }));
   summary.topTitles = finalizeTitles(titleStats.values());
   summary.favorites = finalizeFavorites([...titleStats.values()]);
+  summary.shape = buildShape([...titleStats.values()], dayStats);
   summary.topGenres = finalizeGenres(
     genreStats.values(),
+    [...titleStats.values()],
+    genresOf,
     summary.totalMinutes,
     summary.totalWatchCount,
   );

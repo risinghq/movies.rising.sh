@@ -49,6 +49,69 @@ describe("buildWrappedSummary favorites", () => {
   });
 });
 
+describe("buildWrappedSummary shape", () => {
+  const row = (id: string, score100: number | null, releaseDate: string, watchedOn: string) => ({
+    id: `w-${id}`,
+    mediaId: id,
+    mediaType: "movie" as const,
+    title: id,
+    slug: id,
+    posterPath: null,
+    releaseDate,
+    runtime: 100,
+    score100,
+    watchedAt: 0,
+    watchedOn,
+    utcOffsetMinutes: 0,
+    seasonNumber: null,
+    episodeNumber: null,
+  });
+  const summary = buildWrappedSummary(
+    {
+      watchRows: [
+        row("a", 85, "1994-05-01", "2026-01-05"),
+        row("b", 100, "1999-01-01", "2026-01-12"),
+        row("c", 90, "2021-03-01", "2026-03-02"),
+        row("d", null, "2022-03-01", "2026-03-03"),
+      ],
+      episodeRows: [],
+      genresByMedia: new Map([
+        ["a", ["Drama"]],
+        ["b", ["Drama"]],
+        ["c", ["Comedy"]],
+      ]),
+      castRows: [],
+      crewRows: [],
+    },
+    2026,
+  );
+
+  it("counts titles by score bucket and keeps unrated apart", () => {
+    const counts = summary.shape.scores.map((bucket) => bucket.count);
+    expect(counts).toEqual([0, 0, 0, 0, 0, 0, 0, 0, 2, 1]);
+    expect(summary.shape.unrated).toBe(1);
+  });
+
+  it("buckets titles by release decade", () => {
+    const decades = Object.fromEntries(summary.shape.decades.map((b) => [b.label, b.count]));
+    expect(decades).toEqual({ "1990s": 2, "2020s": 2 });
+  });
+
+  it("counts watch days by weekday and month", () => {
+    const weekdays = Object.fromEntries(summary.shape.weekdays.map((b) => [b.label, b.count]));
+    expect(weekdays.mon).toBe(3);
+    expect(weekdays.tue).toBe(1);
+    expect(summary.shape.months[0]?.count).toBe(2);
+    expect(summary.shape.months[2]?.count).toBe(2);
+  });
+
+  it("gives each genre its title count and mean score", () => {
+    const drama = summary.topGenres.find((genre) => genre.name === "Drama");
+    expect(drama?.titleCount).toBe(2);
+    expect(drama?.meanScore).toBeCloseTo(92.5);
+  });
+});
+
 describe("buildWrappedSummary people limit", () => {
   const input = (personLimit?: number) => ({
     watchRows: [
