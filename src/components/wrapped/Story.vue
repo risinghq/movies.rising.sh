@@ -5,7 +5,13 @@ import type { WrappedSummary } from "@/domain/insights/wrapped";
 import StorySlide from "./StorySlide.vue";
 import StoryShare from "./StoryShare.vue";
 import { buildStory, type StoryTone } from "./story";
-import { playSlideTone, rememberSound, soundWasEnabled } from "./story-sound";
+import {
+  playSlideSound,
+  rememberSound,
+  soundWasEnabled,
+  startAmbient,
+  stopAmbient,
+} from "./story-sound";
 
 // `shareUrl` is null for a profile that is not public: its link would show a lock.
 const props = defineProps<{
@@ -36,12 +42,16 @@ const sound = ref(false);
 function toggleSound() {
   sound.value = !sound.value;
   rememberSound(sound.value);
-  if (sound.value) playSlideTone(index.value, slides.value.length);
+  if (sound.value) startAmbient();
+  else stopAmbient();
 }
 
 function go(next: number) {
   const target = Math.min(Math.max(next, 0), last.value);
-  if (sound.value && target !== index.value) playSlideTone(target, slides.value.length);
+  if (sound.value) {
+    startAmbient();
+    if (target !== index.value) playSlideSound(target === last.value);
+  }
   index.value = target;
   history.replaceState(null, "", `#${slides.value[index.value]?.id ?? ""}`);
 }
@@ -64,6 +74,7 @@ onMounted(() => {
 });
 onBeforeUnmount(() => {
   window.removeEventListener("keydown", onKey);
+  stopAmbient();
   document.documentElement.style.overflow = "";
 });
 </script>

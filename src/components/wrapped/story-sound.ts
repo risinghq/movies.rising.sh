@@ -1,4 +1,6 @@
 const STORAGE_KEY = "movies:story-sound";
+const PAD_VOLUME = 0.25;
+const TICK_VOLUME = 0.5;
 
 export function soundWasEnabled(): boolean {
   return localStorage.getItem(STORAGE_KEY) === "on";
@@ -8,26 +10,36 @@ export function rememberSound(on: boolean): void {
   localStorage.setItem(STORAGE_KEY, on ? "on" : "off");
 }
 
-let context: AudioContext | null = null;
+let pad: HTMLAudioElement | null = null;
+let ambientWanted = false;
 
-// A short soft pitch per slide, synthesised so no audio file is shipped or
-// licensed. The audio context is created on the first call, which always
-// follows a tap or key press, as browsers require.
-export function playSlideTone(position: number, total: number): void {
-  context ??= new AudioContext();
-  const now = context.currentTime;
-  const oscillator = context.createOscillator();
-  const gain = context.createGain();
-  // A pentatonic climb across the story: it rises as the year unfolds.
-  const scale = [0, 2, 4, 7, 9];
-  const step = scale[position % scale.length] ?? 0;
-  const octave = Math.floor((position / Math.max(1, total)) * 2);
-  oscillator.frequency.value = 330 * 2 ** ((step + octave * 12) / 12);
-  oscillator.type = "sine";
-  gain.gain.setValueAtTime(0.0001, now);
-  gain.gain.exponentialRampToValueAtTime(0.12, now + 0.02);
-  gain.gain.exponentialRampToValueAtTime(0.0001, now + 0.35);
-  oscillator.connect(gain).connect(context.destination);
-  oscillator.start(now);
-  oscillator.stop(now + 0.4);
+function syncAmbient() {
+  if (!pad) return;
+  if (ambientWanted && !document.hidden) void pad.play().catch(() => {});
+  else pad.pause();
+}
+
+// Browsers refuse audio before a tap or key press, so the first call must come
+// from one. The pad is faded in and out inside the file, so its loop does not click.
+export function startAmbient(): void {
+  if (!pad) {
+    pad = new Audio("/sounds/pad.mp3");
+    pad.loop = true;
+    pad.volume = PAD_VOLUME;
+    document.addEventListener("visibilitychange", syncAmbient);
+  }
+  ambientWanted = true;
+  syncAmbient();
+}
+
+export function stopAmbient(): void {
+  ambientWanted = false;
+  syncAmbient();
+}
+
+// The last slide gets its own chime; every other slide a tick.
+export function playSlideSound(final: boolean): void {
+  const sound = new Audio(final ? "/sounds/finish.mp3" : "/sounds/tick.mp3");
+  sound.volume = TICK_VOLUME;
+  void sound.play().catch(() => {});
 }
