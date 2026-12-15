@@ -168,6 +168,7 @@ describe("planImport", () => {
       score100: 40,
       notes: "mine",
       importId: null,
+      completedAt: null,
       createdAt: 1,
       updatedAt: 1,
     };
@@ -193,6 +194,7 @@ describe("planImport", () => {
       score100: null,
       notes: null,
       importId: null,
+      completedAt: null,
       createdAt: 1,
       updatedAt: 1,
     };

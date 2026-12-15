@@ -48,7 +48,17 @@ function formatDay(watchedOn: string) {
 
       <div class="flex min-w-0 flex-1 flex-col gap-1">
         <p class="text-sm font-mono text-fg leading-snug">
-          <template v-if="item.seasonNumber === null">
+          <template v-if="item.kind === 'finished'">
+            Finished
+            <Link
+              :href="`/media/${item.slug}`"
+              class="text-accent hover:text-accent/80 transition-colors"
+            >
+              {{ item.title }}
+            </Link>
+          </template>
+
+          <template v-else-if="item.seasonNumber === null">
             Watched
             <Link
               :href="`/media/${item.slug}`"

@@ -61,6 +61,25 @@ describe("saveEntry as completed", () => {
     ]);
   });
 
+  it("dates the finish once and clears it when the title leaves completed", async () => {
+    const movieId = await addMedia({ tmdbId: 4 });
+
+    const completedAt = async () => {
+      const found = await findEntry("u1", movieId);
+      return found.ok ? found.value?.completedAt : undefined;
+    };
+    await saveEntry("u1", movieId, { filedStatus: "completed" });
+    const first = await completedAt();
+    await saveEntry("u1", movieId, { score100: 80 });
+    const kept = await completedAt();
+    await saveEntry("u1", movieId, { filedStatus: "watching" });
+    const cleared = await completedAt();
+
+    expect(first).toBeTypeOf("number");
+    expect(kept).toBe(first);
+    expect(cleared).toBeNull();
+  });
+
   it("leaves plays alone for any other status", async () => {
     const movieId = await addMedia({ tmdbId: 3 });
 

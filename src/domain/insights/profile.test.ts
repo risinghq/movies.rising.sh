@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vite-plus/test";
-import { buildActivityCalendar, buildProfileStats } from "./profile";
+import { buildActivityCalendar, buildProfileActivity, buildProfileStats } from "./profile";
 
 describe("buildProfileStats", () => {
   it("splits by format and combines totals without double-counting cross-format days", () => {
@@ -50,5 +50,44 @@ describe("buildActivityCalendar", () => {
       { date: "2024-05-30", count: 0 },
       { date: "2024-05-31", count: 1 },
     ]);
+  });
+});
+
+describe("buildProfileActivity recent feed", () => {
+  const watch = {
+    id: "w1",
+    mediaId: "m1",
+    mediaType: "show" as const,
+    title: "Glitch",
+    slug: "glitch",
+    watchedAt: Date.parse("2026-12-01T12:00:00Z"),
+    watchedOn: "2026-12-01",
+    seasonNumber: 1,
+    episodeNumber: 1,
+  };
+
+  it("puts a later finish above the last play and leaves the heatmap alone", () => {
+    const { activity } = buildProfileActivity(
+      [],
+      [watch],
+      new Date("2026-12-15T00:00:00Z"),
+      [
+        {
+          id: "e1",
+          mediaId: "m1",
+          mediaType: "show",
+          title: "Glitch",
+          slug: "glitch",
+          completedAt: Date.parse("2026-12-10T03:00:00Z"),
+        },
+      ],
+      "America/Lima",
+    );
+
+    expect(activity.recent.map((i) => [i.kind, i.watchedOn])).toEqual([
+      ["finished", "2026-12-09"],
+      ["watched", "2026-12-01"],
+    ]);
+    expect(activity.calendar.filter((d) => d.count > 0)).toHaveLength(1);
   });
 });
