@@ -25,6 +25,7 @@ import {
 import { runBatch, type Statement } from "@/db/kernel";
 import { cacheMediaBySlug } from "@/services/media-catalog";
 import {
+  contentDigest,
   DETAILS_TTL_MS,
   EPISODES_TTL_MS,
   hydrationState,
@@ -33,6 +34,7 @@ import {
 import { attempt } from "@/result";
 import { chunk } from "@/shared/chunk";
 import type {
+  MediaDetail,
   EpisodeHydrationMessage,
   EpisodeInput,
   HydrationMessage,
@@ -62,15 +64,14 @@ async function hydrateMediaDetails(item: MediaRecord): Promise<HydrationOutcome>
   }
 
   const detail = fetched.value;
+  const digest = await contentDigest(relationsOf(detail));
+  const unchanged = digest === item.detailsDigest;
   const written = await attempt(
-    runBatch([
-      ...mediaScalarsWrite(item.id, detail.scalars),
-      ...personStubsWrite(detail.people),
-      ...mediaCreditsWrite(item.id, detail.cast, detail.crew),
-      ...mediaGenresWrite(item.id, detail.genres),
-      ...mediaCompaniesWrite(item.id, detail.companies),
-      ...mediaTitlesWrite(item.id, detail.titles),
-    ]),
+    (async () =>
+      runBatch([
+        ...mediaScalarsWrite(item.id, detail.scalars, digest),
+        ...(unchanged ? [] : await relationWrites(item.id, detail)),
+      ]))(),
     (cause): HydrationError => ({ kind: "persistence_failed", cause }),
   );
   if (!written.ok) return { ok: false, error: written.error };
@@ -88,6 +89,30 @@ async function hydrateMediaDetails(item: MediaRecord): Promise<HydrationOutcome>
     });
   }
   return { ok: true, skipped: false };
+}
+
+// Everything a title links to. Person popularity drifts between fetches and a
+// person's own page refreshes it, so it stays out of the digest.
+function relationsOf(detail: MediaDetail) {
+  const people = detail.people.map(({ popularity: _popularity, ...person }) => person);
+  return {
+    people,
+    cast: detail.cast,
+    crew: detail.crew,
+    genres: detail.genres,
+    companies: detail.companies,
+    titles: detail.titles,
+  };
+}
+
+async function relationWrites(mediaId: string, detail: MediaDetail): Promise<Statement[]> {
+  return [
+    ...personStubsWrite(detail.people),
+    ...(await mediaCreditsWrite(mediaId, detail.cast, detail.crew)),
+    ...mediaGenresWrite(mediaId, detail.genres),
+    ...mediaCompaniesWrite(mediaId, detail.companies),
+    ...mediaTitlesWrite(mediaId, detail.titles),
+  ];
 }
 
 async function hydrateMediaEpisodes(msg: EpisodeHydrationMessage): Promise<HydrationOutcome> {
@@ -108,10 +133,13 @@ async function hydrateMediaEpisodes(msg: EpisodeHydrationMessage): Promise<Hydra
     return { ok: false, error: fetched.error };
   }
 
+  const digest = await contentDigest(fetched.value);
+  const stored = await findMedia(msg.mediaId);
+  const unchanged = stored.ok && stored.value.episodesDigest === digest;
   const written = await attempt(
     runBatch([
-      ...mediaEpisodesWrite(msg.mediaId, fetched.value),
-      ...markEpisodesFreshWrite(msg.mediaId),
+      ...(unchanged ? [] : mediaEpisodesWrite(msg.mediaId, fetched.value)),
+      ...markEpisodesFreshWrite(msg.mediaId, digest),
     ]),
     (cause): HydrationError => ({ kind: "persistence_failed", cause }),
   );
