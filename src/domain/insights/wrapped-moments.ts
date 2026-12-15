@@ -10,11 +10,11 @@ const MIN_RATED_FOR_LOWEST = 3;
 
 export type WrappedPlay = { row: WatchHistoryRow; minutes: number };
 
-export type WrappedMoment = { title: WrappedTitleStat; date: string };
+type WrappedMoment = { title: WrappedTitleStat; date: string };
 
-export type WrappedRewatch = { title: WrappedTitleStat; extraPlays: number };
+type WrappedRewatch = { title: WrappedTitleStat; extraPlays: number };
 
-export type WrappedBinge = {
+type WrappedBinge = {
   title: WrappedTitleStat;
   date: string;
   episodes: number;
@@ -22,7 +22,7 @@ export type WrappedBinge = {
 };
 
 // `gap` is your score minus the crowd's, both out of 100.
-export type WrappedHotTake = { title: WrappedTitleStat; yours: number; crowd: number; gap: number };
+type WrappedHotTake = { title: WrappedTitleStat; yours: number; crowd: number; gap: number };
 
 export type WrappedMoments = {
   first: WrappedMoment | null;
@@ -133,22 +133,29 @@ function biggestBinge(
     : null;
 }
 
-function taste(
-  plays: WrappedPlay[],
-  titles: Map<string, WrappedTitleStat>,
-): Pick<WrappedMoments, "hotTake" | "tasteGap"> {
+function hasStableCrowd(row: WatchHistoryRow): row is WatchHistoryRow & { voteAverage: number } {
+  return !!row.voteAverage && (row.voteCount ?? 0) >= CROWD_MIN_VOTES;
+}
+
+function crowdGaps(plays: WrappedPlay[], titles: Map<string, WrappedTitleStat>): WrappedHotTake[] {
   const seen = new Set<string>();
   const gaps: WrappedHotTake[] = [];
   for (const { row } of plays) {
     if (seen.has(row.mediaId)) continue;
     seen.add(row.mediaId);
     const title = titles.get(row.mediaId);
-    if (!title || title.score100 === null) continue;
-    if (!row.voteAverage || (row.voteCount ?? 0) < CROWD_MIN_VOTES) continue;
+    if (!title || title.score100 === null || !hasStableCrowd(row)) continue;
     const crowd = Math.round(row.voteAverage * 10);
     gaps.push({ title, yours: title.score100, crowd, gap: title.score100 - crowd });
   }
+  return gaps;
+}
 
+function taste(
+  plays: WrappedPlay[],
+  titles: Map<string, WrappedTitleStat>,
+): Pick<WrappedMoments, "hotTake" | "tasteGap"> {
+  const gaps = crowdGaps(plays, titles);
   const hotTake =
     [...gaps].sort(
       (a, b) => Math.abs(b.gap) - Math.abs(a.gap) || a.title.title.localeCompare(b.title.title),

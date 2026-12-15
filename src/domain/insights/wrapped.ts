@@ -132,7 +132,7 @@ export type WrappedFormatStat = {
   share: number;
 };
 
-export type WrappedDayStat = {
+type WrappedDayStat = {
   date: string;
   minutes: number;
   watchCount: number;
