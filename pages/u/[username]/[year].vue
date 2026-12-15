@@ -25,6 +25,7 @@ const ratingSystem = "score100" as const;
       :wrapped="props.wrapped"
       :rating-system="ratingSystem"
       :user-name="props.profile.displayName"
+      :username="props.profile.username"
     />
   </main>
 </template>

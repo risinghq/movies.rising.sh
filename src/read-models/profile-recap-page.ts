@@ -24,6 +24,7 @@ export async function profileRecapPage(input: {
   year: string | undefined;
   viewerId: string | null;
   today?: Date;
+  personLimit?: number;
 }): Promise<ProfileRecapPageModel> {
   const visible = await findViewableProfile(input.username, input.viewerId);
   if (!visible) return { kind: "not_found" };
@@ -45,7 +46,10 @@ export async function profileRecapPage(input: {
     year,
     recapAccess: recap.access,
     recapYears,
-    wrapped: recap.access === "locked" ? null : await getWrappedSummary(profile.id, { year }),
+    wrapped:
+      recap.access === "locked"
+        ? null
+        : await getWrappedSummary(profile.id, { year, personLimit: input.personLimit }),
   };
 }
 

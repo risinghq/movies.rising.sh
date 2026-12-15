@@ -9,6 +9,7 @@ const props = defineProps<{
   actors: WrappedPersonStat[];
   directors: WrappedPersonStat[];
   crew: WrappedPersonStat[];
+  allHref?: string;
 }>();
 
 const sections = computed(() => [
@@ -35,6 +36,13 @@ function personMeta(subtitle: string | null, titleCount: number) {
       <p class="text-sm text-fg-subtle">
         Ranked by how much watch time flowed through each title’s key cast and crew.
       </p>
+      <Link
+        v-if="props.allHref"
+        :href="props.allHref"
+        class="w-fit text-sm font-mono text-accent hover:underline"
+      >
+        see everyone →
+      </Link>
     </div>
 
     <div class="grid gap-8 xl:grid-cols-3">
