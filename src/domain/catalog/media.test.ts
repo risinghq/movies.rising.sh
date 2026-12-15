@@ -1,10 +1,14 @@
 import { beforeEach, describe, expect, it } from "vite-plus/test";
+import { db } from "void/db";
+import { media } from "@schema";
 import { runBatch } from "@/db/kernel";
 import { resetDb } from "@/test/d1";
 import {
   findMediaByTmdbIds,
+  listIndexedSlugs,
   mediaStubsWrite,
   searchLocalMedia,
+  toMediaId,
   upsertMediaFromTmdb,
 } from "./media";
 
@@ -44,6 +48,25 @@ describe("findMediaByTmdbIds", () => {
     ]);
 
     expect(rows.map((row) => row.slug)).toEqual(["movie-1"]);
+  });
+});
+
+describe("listIndexedSlugs", () => {
+  it("lists indexed titles only, most popular first", async () => {
+    await addMovies(2);
+    await db.insert(media).values({
+      id: toMediaId("movie", 99),
+      mediaType: "movie",
+      tmdbId: 99,
+      slug: "known-99",
+      title: "Known",
+      popularity: 999,
+      tier: "known",
+      createdAt: 0,
+      updatedAt: 0,
+    });
+
+    expect(await listIndexedSlugs(10)).toEqual(["movie-2", "movie-1"]);
   });
 });
 

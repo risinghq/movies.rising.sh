@@ -104,6 +104,16 @@ export async function listMediaNeedingDetails(
     .limit(limit);
 }
 
+export async function listIndexedSlugs(limit: number): Promise<string[]> {
+  const rows = await db
+    .select({ slug: media.slug })
+    .from(media)
+    .where(eq(media.tier, "indexed"))
+    .orderBy(desc(media.popularity))
+    .limit(limit);
+  return rows.map((row) => row.slug);
+}
+
 export async function findMediaByTmdbIds(items: Array<{ mediaType: MediaType; tmdbId: number }>) {
   if (items.length === 0) return [];
 
