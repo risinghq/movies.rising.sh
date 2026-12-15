@@ -49,6 +49,49 @@ describe("buildWrappedSummary favorites", () => {
   });
 });
 
+describe("buildWrappedSummary people limit", () => {
+  const input = (personLimit?: number) => ({
+    watchRows: [
+      {
+        id: "p1",
+        mediaId: "film",
+        mediaType: "movie" as const,
+        title: "Film",
+        slug: "film",
+        posterPath: null,
+        releaseDate: null,
+        runtime: 100,
+        score100: null,
+        watchedAt: 0,
+        watchedOn: "2026-01-01",
+        utcOffsetMinutes: 0,
+        seasonNumber: null,
+        episodeNumber: null,
+      },
+    ],
+    episodeRows: [],
+    genresByMedia: new Map(),
+    castRows: Array.from({ length: 5 }, (_, i) => ({
+      id: `c${i}`,
+      mediaId: "film",
+      personId: `actor-${i}`,
+      name: `Actor ${i}`,
+      slug: `actor-${i}`,
+      profilePath: null,
+      character: null,
+      billingOrder: i,
+      episodeCount: null,
+    })),
+    crewRows: [],
+    personLimit,
+  });
+
+  it("lists five people by default and as many as asked", () => {
+    expect(buildWrappedSummary(input(), 2026).topActors).toHaveLength(5);
+    expect(buildWrappedSummary(input(2), 2026).topActors).toHaveLength(2);
+  });
+});
+
 describe("buildWrappedSummary", () => {
   it("aggregates minutes, formats, people, and genres from watch activity", () => {
     const wrapped = buildWrappedSummary(

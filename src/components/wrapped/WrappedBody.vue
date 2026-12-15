@@ -12,6 +12,7 @@ const props = defineProps<{
   wrapped: WrappedSummary;
   ratingSystem: RatingSystem;
   userName: string;
+  username: string;
 }>();
 </script>
 
@@ -31,6 +32,7 @@ const props = defineProps<{
         :actors="props.wrapped.topActors"
         :directors="props.wrapped.topDirectors"
         :crew="props.wrapped.topCrew"
+        :all-href="`/u/${props.username}/${props.wrapped.year}/people`"
       />
       <Distribution :genres="props.wrapped.topGenres" :formats="props.wrapped.formatBreakdown" />
     </template>

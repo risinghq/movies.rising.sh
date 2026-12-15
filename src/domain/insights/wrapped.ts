@@ -140,6 +140,7 @@ type WrappedBuildInput = {
   genresByMedia: Map<string, string[]>;
   castRows: CastRow[];
   crewRows: CrewRow[];
+  personLimit?: number;
 };
 
 // `watchedOn` is already a local calendar day (YYYY-MM-DD), so a year is a plain
@@ -470,10 +471,13 @@ const comparePeople = compareBy<WrappedPersonAccumulator>(
   (a, b) => textAsc(a.name, b.name),
 );
 
-function finalizePeople(values: Iterable<WrappedPersonAccumulator>): WrappedPersonStat[] {
+function finalizePeople(
+  values: Iterable<WrappedPersonAccumulator>,
+  limit: number,
+): WrappedPersonStat[] {
   return [...values]
     .sort(comparePeople)
-    .slice(0, TOP_PERSON_LIMIT)
+    .slice(0, limit)
     .map((person) => ({
       personId: person.personId,
       name: person.name,
@@ -573,16 +577,17 @@ export function buildWrappedSummary(input: WrappedBuildInput, year: number): Wra
     summary.totalMinutes,
     summary.totalWatchCount,
   );
-  summary.topActors = finalizePeople(actorStats.values());
-  summary.topDirectors = finalizePeople(directorStats.values());
-  summary.topCrew = finalizePeople(crewStats.values());
+  const personLimit = input.personLimit ?? TOP_PERSON_LIMIT;
+  summary.topActors = finalizePeople(actorStats.values(), personLimit);
+  summary.topDirectors = finalizePeople(directorStats.values(), personLimit);
+  summary.topCrew = finalizePeople(crewStats.values(), personLimit);
 
   return summary;
 }
 
 export async function getWrappedSummary(
   userId: string,
-  opts: { year?: number; today?: Date; timeZone?: string | null } = {},
+  opts: { year?: number; today?: Date; timeZone?: string | null; personLimit?: number } = {},
 ): Promise<WrappedSummary> {
   const today = opts.today ?? new Date();
   const year = opts.year ?? resolveWrappedYear(today, opts.timeZone ?? null);
@@ -602,7 +607,14 @@ export async function getWrappedSummary(
   ]);
 
   return buildWrappedSummary(
-    { watchRows, genresByMedia: genresOf, castRows, crewRows, episodeRows },
+    {
+      watchRows,
+      genresByMedia: genresOf,
+      castRows,
+      crewRows,
+      episodeRows,
+      personLimit: opts.personLimit,
+    },
     year,
   );
 }
