@@ -162,6 +162,11 @@ describe("buildWrappedSummary people limit", () => {
     expect(buildWrappedSummary(input(), 2026).topActors).toHaveLength(5);
     expect(buildWrappedSummary(input(2), 2026).topActors).toHaveLength(2);
   });
+
+  it("names the titles a person appeared in", () => {
+    const [actor] = buildWrappedSummary(input(), 2026).topActors;
+    expect(actor?.titles).toEqual(["Film"]);
+  });
 });
 
 describe("buildWrappedSummary", () => {

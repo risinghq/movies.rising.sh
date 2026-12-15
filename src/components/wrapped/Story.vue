@@ -6,7 +6,7 @@ import StorySlide from "./StorySlide.vue";
 import StoryShare from "./StoryShare.vue";
 import { buildStory, type StoryTone } from "./story";
 import {
-  playSlideSound,
+  playFinishSound,
   rememberSound,
   soundWasEnabled,
   startAmbient,
@@ -50,7 +50,7 @@ function go(next: number) {
   const target = Math.min(Math.max(next, 0), last.value);
   if (sound.value) {
     startAmbient();
-    if (target !== index.value) playSlideSound(target === last.value);
+    if (target !== index.value && target === last.value) playFinishSound();
   }
   index.value = target;
   history.replaceState(null, "", `#${slides.value[index.value]?.id ?? ""}`);
@@ -132,14 +132,14 @@ onBeforeUnmount(() => {
 
       <button
         type="button"
-        class="absolute inset-y-24 left-0 z-20 w-1/3 cursor-w-resize"
+        class="absolute inset-y-24 left-0 z-20 w-1/3 cursor-w-resize outline-none"
         aria-label="Previous"
         :disabled="index === 0"
         @click="go(index - 1)"
       />
       <button
         type="button"
-        class="absolute inset-y-24 right-0 z-20 w-2/3 cursor-e-resize"
+        class="absolute inset-y-24 right-0 z-20 w-2/3 cursor-e-resize outline-none"
         aria-label="Next"
         :disabled="index === last"
         @click="go(index + 1)"

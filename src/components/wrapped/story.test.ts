@@ -44,12 +44,11 @@ describe("buildStory", () => {
       (slide) => slide.id,
     );
     expect(ids).toContain("intro");
-    expect(ids).toContain("weekday");
+    expect(ids).toContain("top-titles");
+    expect(ids).toContain("rhythm");
     expect(ids).toContain("genres");
-    expect(ids).not.toContain("streak");
     expect(ids).not.toContain("ratings");
     expect(ids).not.toContain("favorite");
-    expect(ids).not.toContain("decades");
     expect(ids).not.toContain("actors");
   });
 
@@ -63,9 +62,9 @@ describe("buildStory", () => {
     );
     const byId = Object.fromEntries(story.map((slide) => [slide.id, slide]));
     expect(byId.favorite?.title).toBe("a");
-    expect(byId.weekday?.title).toBe("Mondays are your day");
+    expect(byId.rhythm?.title).toBe("Mondays");
     expect(byId.ratings?.title).toBe("Most of your ratings land in the 71s");
-    expect(byId.decades?.visual).toMatchObject({ kind: "histogram" });
+    expect(byId["top-titles"]?.visual).toMatchObject({ kind: "ranking", imageShape: "poster" });
   });
 
   it("ends on an archetype and names a rewatcher", () => {
@@ -89,7 +88,7 @@ describe("buildStory", () => {
       ]),
     );
     expect(story[story.length - 1]?.title).toBe("The Cinephile");
-    expect(story.map((slide) => slide.id)).not.toContain("clock");
+    expect(story.find((slide) => slide.id === "rhythm")?.title).not.toContain("around");
   });
 
   it("compares with last year and names genres seen for the first time", () => {
@@ -99,16 +98,14 @@ describe("buildStory", () => {
       newGenres: ["Drama"],
     };
     const byId = Object.fromEntries(buildStory(wrapped).map((slide) => [slide.id, slide]));
-    expect(byId["year-over-year"]?.title).toBe("100% more than 2025");
-    expect(byId.discovery?.title).toBe("Drama was new to you");
+    expect(byId.intro?.caption).toContain("100% more than 2025.");
+    expect(byId.genres?.caption).toContain("New to you: Drama.");
     expect(byId.favorite?.soundtrackHref).toBe("https://open.spotify.com/search/a%20soundtrack");
   });
 
   it("skips both comparisons for a first year", () => {
-    const ids = buildStory(build([row("a", null, "2021-03-01", "2026-03-02")])).map(
-      (slide) => slide.id,
-    );
-    expect(ids).not.toContain("year-over-year");
-    expect(ids).not.toContain("discovery");
+    const [intro, , genres] = buildStory(build([row("a", null, "2021-03-01", "2026-03-02")]));
+    expect(intro?.caption).not.toContain("than");
+    expect(genres?.caption).not.toContain("New to you");
   });
 });
