@@ -1,104 +1,82 @@
 <script setup lang="ts">
 import { computed } from "vue";
 import type { WrappedSummary } from "@/domain/insights/wrapped";
-import { formatDay, formatHours, formatMetric, formatNumber } from "./format";
+import { againstLastYear, formatDay, formatHours, formatNumber, formatShare } from "./format";
 
-const props = defineProps<{ wrapped: WrappedSummary; userName: string }>();
+const props = defineProps<{ wrapped: WrappedSummary }>();
 
-const topTitle = computed(() => props.wrapped.favorites[0] ?? null);
-const topGenre = computed(() => props.wrapped.topGenres[0] ?? null);
-
-const headline = computed(() => {
-  if (!topTitle.value) {
-    return `${props.userName}, here is your ${props.wrapped.year} watch story so far.`;
-  }
-  return `${props.userName}, ${topTitle.value.title} stood out in your ${props.wrapped.year} watch story.`;
-});
+// "367h" splits into the figure and its unit so the unit can sit quieter.
+const hours = computed(() => formatHours(props.wrapped.totalMinutes));
+const figure = computed(() => hours.value.slice(0, -1));
 
 const dek = computed(() => {
-  const hours = formatHours(props.wrapped.totalMinutes);
-  const parts = [`You logged ${hours} across ${props.wrapped.watchDays} watch days.`];
-  if (topGenre.value) {
-    parts.push(`${topGenre.value.name} kept pulling you back in.`);
-  }
+  const topGenre = props.wrapped.topGenres[0];
+  const days = props.wrapped.watchDays;
+  const parts = [`on screen across ${days} ${days === 1 ? "day" : "days"}.`];
+  const change = againstLastYear(props.wrapped);
+  if (change) parts.push(change);
+  if (topGenre) parts.push(`${topGenre.name} kept pulling you back in.`);
   return parts.join(" ");
 });
 
-const summaryCards = computed(() => [
-  {
-    key: "minutes",
-    label: "minutes watched",
-    value: formatNumber(Math.round(props.wrapped.totalMinutes)),
-    detail: `${formatHours(props.wrapped.totalMinutes)} total time`,
-    icon: "i-lucide:clock-3",
-  },
-  {
-    key: "days",
-    label: "watch days",
-    value: formatNumber(props.wrapped.watchDays),
-    detail: `${props.wrapped.totalWatchCount} logged sessions`,
-    icon: "i-lucide:calendar-days",
-  },
-  {
-    key: "streak",
-    label: "longest streak",
-    value: `${props.wrapped.longestStreak}`,
-    detail: props.wrapped.longestStreak === 1 ? "one day in a row" : "days in a row",
-    icon: "i-lucide:flame",
-  },
-  {
-    key: "busiest",
-    label: "busiest day",
-    value: props.wrapped.busiestDay ? formatDay(props.wrapped.busiestDay.date) : "n/a",
-    detail: props.wrapped.busiestDay
-      ? formatMetric(props.wrapped.busiestDay.minutes, props.wrapped.busiestDay.watchCount)
-      : "log more watches to find it",
-    icon: "i-lucide:sparkles",
-  },
-]);
+const split = computed(() => props.wrapped.formatBreakdown.filter((format) => format.share > 0));
+
+const ledger = computed(() => {
+  const { busiestDay, longestStreak, totalWatchCount, watchDays } = props.wrapped;
+  const rows = [
+    { label: "sessions", value: formatNumber(totalWatchCount) },
+    { label: "watch days", value: formatNumber(watchDays) },
+    { label: "longest streak", value: `${longestStreak} ${longestStreak === 1 ? "day" : "days"}` },
+  ];
+  if (busiestDay) {
+    rows.push({
+      label: "busiest day",
+      value: `${formatDay(busiestDay.date)} · ${formatHours(busiestDay.minutes)}`,
+    });
+  }
+  return rows;
+});
 </script>
 
 <template>
-  <section
-    class="grid gap-8 border-b border-border pb-10 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,0.8fr)]"
-  >
-    <div class="flex flex-col gap-5">
-      <div class="flex flex-wrap items-center gap-3 text-xs font-mono text-fg-muted">
-        <span class="rounded-full border border-border bg-bg-subtle px-2.5 py-1">
-          {{ wrapped.year }} wrapped
-        </span>
-        <span>year to date</span>
-      </div>
+  <section class="flex flex-col gap-6 border-b border-border pb-10">
+    <p class="text-xs font-mono text-fg-muted">{{ wrapped.year }} wrapped · year to date</p>
 
-      <div class="flex flex-col gap-3 max-w-2xl">
-        <h1 class="text-4xl sm:text-5xl font-mono font-bold">{{ headline }}</h1>
-        <p class="text-base text-fg-muted leading-relaxed">
-          {{ dek }}
-        </p>
-      </div>
+    <div class="grid gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,22rem)] lg:items-end">
+      <div class="flex flex-col gap-5">
+        <h1 class="font-mono font-bold leading-none tabular-nums text-7xl sm:text-9xl">
+          {{ figure }}<span class="text-fg-subtle">h</span>
+        </h1>
+        <p class="max-w-xl text-base leading-relaxed text-fg-muted">{{ dek }}</p>
 
-      <div class="flex flex-wrap gap-3 text-sm font-mono text-fg-subtle">
-        <span v-if="topTitle">top title: {{ topTitle.title }}</span>
-        <span v-if="topTitle && topGenre" aria-hidden="true">·</span>
-        <span v-if="topGenre">top genre: {{ topGenre.name.toLowerCase() }}</span>
-      </div>
-    </div>
-
-    <div class="grid gap-3 sm:grid-cols-2">
-      <article
-        v-for="card in summaryCards"
-        :key="card.key"
-        class="flex flex-col gap-3 rounded-lg border border-border bg-bg-subtle p-4"
-      >
-        <div class="flex items-center justify-between gap-3">
-          <span class="text-[0.7rem] font-mono text-fg-muted">{{ card.label }}</span>
-          <span :class="card.icon" class="h-4 w-4 text-fg-subtle" aria-hidden="true" />
+        <div v-if="split.length > 0" class="flex max-w-xl flex-col gap-2">
+          <div class="flex h-2 gap-0.5 overflow-hidden rounded-full" aria-hidden="true">
+            <span
+              v-for="(format, index) in split"
+              :key="format.mediaType"
+              class="h-full"
+              :class="index === 0 ? 'bg-accent' : 'bg-accent/35'"
+              :style="{ flexGrow: format.share }"
+            />
+          </div>
+          <p class="flex gap-4 text-xs font-mono text-fg-subtle">
+            <span v-for="format in split" :key="format.mediaType">
+              {{ formatShare(format.share) }} {{ format.label }}
+            </span>
+          </p>
         </div>
-        <div class="flex flex-col gap-1">
-          <span class="text-2xl font-mono font-bold text-fg">{{ card.value }}</span>
-          <span class="text-[0.7rem] font-mono text-fg-subtle">{{ card.detail }}</span>
+      </div>
+
+      <dl class="flex flex-col divide-y divide-border font-mono text-sm">
+        <div
+          v-for="row in ledger"
+          :key="row.label"
+          class="flex items-baseline justify-between gap-4 py-3 first:pt-0"
+        >
+          <dt class="text-fg-subtle">{{ row.label }}</dt>
+          <dd class="text-fg tabular-nums">{{ row.value }}</dd>
         </div>
-      </article>
+      </dl>
     </div>
   </section>
 </template>

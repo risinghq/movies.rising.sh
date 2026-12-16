@@ -12,7 +12,6 @@ import Distribution from "./Distribution.vue";
 const props = defineProps<{
   wrapped: WrappedSummary;
   ratingSystem: RatingSystem;
-  userName: string;
   username: string;
 }>();
 </script>
@@ -22,7 +21,7 @@ const props = defineProps<{
     <Empty v-if="props.wrapped.totalWatchCount === 0" :year="props.wrapped.year" />
 
     <template v-else>
-      <Hero :wrapped="props.wrapped" :user-name="props.userName" />
+      <Hero :wrapped="props.wrapped" />
       <TopTitles
         v-if="props.wrapped.favorites.length > 0"
         :titles="props.wrapped.favorites"

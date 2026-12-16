@@ -14,49 +14,44 @@ defineProps<{ titles: WrappedTitleStat[]; ratingSystem: RatingSystem }>();
       <p class="text-sm text-fg-subtle">The titles you rated highest this year.</p>
     </div>
 
-    <div class="grid gap-4 md:grid-cols-3">
-      <a
-        v-for="(title, index) in titles"
-        :key="title.mediaId"
-        :href="`/media/${title.slug}`"
-        class="group flex gap-4 rounded-lg border border-border bg-bg-subtle p-3 transition-colors hover:border-border-hover"
-      >
-        <div class="poster-wrap w-20 shrink-0 self-start rounded-md">
-          <img
-            v-if="title.posterPath"
-            :src="tmdbImage(title.posterPath, 'w342')"
-            :alt="`${title.title} poster`"
-            loading="lazy"
-            decoding="async"
-          />
-          <div
-            v-else
-            class="flex h-full w-full items-end bg-bg-elevated p-3 text-xs font-mono text-fg-subtle"
-          >
-            no poster
+    <ol class="grid grid-cols-2 gap-x-4 gap-y-8 md:grid-cols-4 md:gap-x-5">
+      <li v-for="(title, index) in titles" :key="title.mediaId">
+        <a :href="`/media/${title.slug}`" class="group flex flex-col gap-3">
+          <div class="poster-wrap outline outline-1 -outline-offset-1 outline-white/10">
+            <img
+              v-if="title.posterPath"
+              :src="tmdbImage(title.posterPath, 'w342')"
+              :alt="`${title.title} poster`"
+              loading="lazy"
+              decoding="async"
+            />
+            <div
+              v-else
+              class="flex h-full w-full items-end bg-bg-elevated p-3 text-xs font-mono text-fg-subtle"
+            >
+              no poster
+            </div>
           </div>
-        </div>
 
-        <div class="flex min-w-0 flex-col gap-1.5">
-          <span class="text-[0.7rem] font-mono text-fg-subtle">#{{ index + 1 }}</span>
-          <span class="text-sm font-mono text-fg transition-colors group-hover:text-accent">
-            {{ title.title }}
-          </span>
-          <div
-            class="flex flex-wrap items-center gap-x-2 gap-y-1 text-[0.7rem] font-mono text-fg-subtle"
-          >
-            <span>{{ title.mediaType }}</span>
-            <span v-if="title.releaseDate" aria-hidden="true">·</span>
-            <span v-if="title.releaseDate">{{ title.releaseDate.slice(0, 4) }}</span>
-          </div>
-          <div class="text-[0.7rem] font-mono text-fg-subtle">
-            <span v-if="title.score100 !== null" class="text-fg-muted">
-              {{ formatScore(title.score100, ratingSystem) }} ·
+          <div class="flex min-w-0 flex-col gap-1">
+            <span
+              class="text-xs font-mono tabular-nums"
+              :class="index === 0 ? 'text-accent' : 'text-fg-subtle'"
+            >
+              #{{ index + 1 }}
             </span>
-            {{ formatMetric(title.minutes, title.watchCount) }}
+            <span class="text-sm font-mono text-fg transition-colors group-hover:text-accent">
+              {{ title.title }}
+            </span>
+            <span class="text-[0.7rem] font-mono text-fg-subtle">
+              <span v-if="title.score100 !== null" class="text-fg-muted">
+                {{ formatScore(title.score100, ratingSystem) }} ·
+              </span>
+              {{ formatMetric(title.minutes, title.watchCount) }}
+            </span>
           </div>
-        </div>
-      </a>
-    </div>
+        </a>
+      </li>
+    </ol>
   </section>
 </template>

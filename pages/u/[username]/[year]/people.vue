@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { Link } from "@void/vue";
 import type { Props } from "./people.server";
-import ProfileHeader from "@/components/identity/ProfileHeader.vue";
+import WrappedBar from "@/components/wrapped/WrappedBar.vue";
 import People from "@/components/wrapped/People.vue";
 import WrappedLocked from "@/components/wrapped/WrappedLocked.vue";
 
@@ -9,8 +9,8 @@ const props = defineProps<Props>();
 </script>
 
 <template>
-  <main class="container flex flex-col gap-12 py-8 sm:py-12">
-    <ProfileHeader :identity="props.profile" />
+  <main class="container flex flex-col gap-10 py-8 sm:py-12">
+    <WrappedBar :profile="props.profile" :years="props.recapYears" :year="props.year" />
 
     <Link
       :href="`/u/${props.profile.username}/${props.year}`"
