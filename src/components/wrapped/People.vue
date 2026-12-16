@@ -66,11 +66,13 @@ function personMeta(subtitle: string | null, titleCount: number) {
             <Link
               :href="`/person/${person.slug}`"
               class="h-11 w-11 overflow-hidden rounded-lg bg-bg-elevated"
+              tabindex="-1"
+              aria-hidden="true"
             >
               <img
                 v-if="person.profilePath"
                 :src="tmdbImage(person.profilePath, 'w185')"
-                :alt="person.name"
+                alt=""
                 loading="lazy"
                 decoding="async"
                 class="h-full w-full object-cover"
