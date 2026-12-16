@@ -1,3 +1,5 @@
+import type { WrappedSummary } from "@/domain/insights/wrapped";
+
 const numberFormatter = new Intl.NumberFormat("en-US");
 const dateFormatter = new Intl.DateTimeFormat("en-US", {
   month: "short",
@@ -25,6 +27,15 @@ export function formatMetric(minutes: number, watchCount: number): string {
 
 export function formatShare(share: number): string {
   return `${Math.round(share * 100)}%`;
+}
+
+export function againstLastYear(wrapped: WrappedSummary): string | null {
+  const { previous } = wrapped.history;
+  if (!previous || previous.minutes === 0 || wrapped.totalMinutes === 0) return null;
+  const change = (wrapped.totalMinutes - previous.minutes) / previous.minutes;
+  const percent = Math.round(Math.abs(change) * 100);
+  if (percent === 0) return `About the same as ${previous.year}.`;
+  return `${percent}% ${change > 0 ? "more" : "less"} than ${previous.year}.`;
 }
 
 export function formatDay(date: string): string {

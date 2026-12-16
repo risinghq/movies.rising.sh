@@ -1,8 +1,7 @@
 <script setup lang="ts">
 import type { Props } from "./story.server";
-import ProfileHeader from "@/components/identity/ProfileHeader.vue";
 import Empty from "@/components/wrapped/Empty.vue";
-import ModeSwitch from "@/components/wrapped/ModeSwitch.vue";
+import WrappedBar from "@/components/wrapped/WrappedBar.vue";
 import Story from "@/components/wrapped/Story.vue";
 import WrappedLocked from "@/components/wrapped/WrappedLocked.vue";
 
@@ -22,9 +21,12 @@ const props = defineProps<Props>();
     :share-footer="`movies.rising.sh · ${props.profile.displayName} · ${props.year}`"
   />
   <main v-else class="container flex flex-col gap-8 py-8 sm:py-12">
-    <ProfileHeader :identity="props.profile" />
-
-    <ModeSwitch :username="props.profile.username" :year="props.year" mode="story" />
+    <WrappedBar
+      :profile="props.profile"
+      :years="props.recapYears"
+      :year="props.year"
+      mode="story"
+    />
 
     <WrappedLocked
       v-if="props.recapAccess === 'locked'"

@@ -1,8 +1,6 @@
 <script setup lang="ts">
 import type { Props } from "./[year].server";
-import ProfileHeader from "@/components/identity/ProfileHeader.vue";
-import ModeSwitch from "@/components/wrapped/ModeSwitch.vue";
-import YearNav from "@/components/wrapped/YearNav.vue";
+import WrappedBar from "@/components/wrapped/WrappedBar.vue";
 import WrappedBody from "@/components/wrapped/WrappedBody.vue";
 import WrappedLocked from "@/components/wrapped/WrappedLocked.vue";
 
@@ -11,12 +9,13 @@ const ratingSystem = "score100" as const;
 </script>
 
 <template>
-  <main class="container flex flex-col gap-12 py-8 sm:py-12">
-    <ProfileHeader :identity="props.profile" />
-
-    <YearNav :username="props.profile.username" :items="props.recapYears" :year="props.year" />
-
-    <ModeSwitch :username="props.profile.username" :year="props.year" mode="overview" />
+  <main class="container flex flex-col gap-10 py-8 sm:py-12">
+    <WrappedBar
+      :profile="props.profile"
+      :years="props.recapYears"
+      :year="props.year"
+      mode="overview"
+    />
 
     <WrappedLocked
       v-if="props.recapAccess === 'locked'"
@@ -27,7 +26,6 @@ const ratingSystem = "score100" as const;
       v-else-if="props.wrapped"
       :wrapped="props.wrapped"
       :rating-system="ratingSystem"
-      :user-name="props.profile.displayName"
       :username="props.profile.username"
     />
   </main>
