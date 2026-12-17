@@ -3,6 +3,8 @@ import { yearOf } from "./format-media";
 import { tmdbImage } from "./tmdb-image";
 
 export const SITE_NAME = "track";
+/** Canonical links name this host even when a page is reached by another. */
+export const SITE_ORIGIN = "https://movies.rising.sh";
 export const SITE_DESCRIPTION =
   "Search any film or show, log episodes, and keep a personal history of everything you've seen.";
 
@@ -16,6 +18,8 @@ export type PageHeadInput = {
   image?: string | null;
   type?: "website" | "profile" | "video.movie" | "video.tv_show";
   noindex?: boolean;
+  /** The page's path without a query string; a public page gives it. */
+  canonicalPath?: string;
 };
 
 export function pageHead(input: PageHeadInput): HeadDescriptor {
@@ -36,7 +40,10 @@ export function pageHead(input: PageHeadInput): HeadDescriptor {
     );
   }
   if (input.noindex) meta.push({ name: "robots", content: "noindex" });
-  return { title, meta };
+  const link = input.canonicalPath
+    ? [{ rel: "canonical", href: `${SITE_ORIGIN}${input.canonicalPath}` }]
+    : undefined;
+  return { title, meta, link };
 }
 
 type MediaHeadSource = {
@@ -49,7 +56,11 @@ type MediaHeadSource = {
 };
 
 /** A title page's head; `section` names a tab such as "cast". */
-export function mediaHead(media: MediaHeadSource, section?: string): HeadDescriptor {
+export function mediaHead(
+  media: MediaHeadSource,
+  canonicalPath: string,
+  section?: string,
+): HeadDescriptor {
   const year = yearOf(media.releaseDate);
   const name = year ? `${media.title} (${year})` : media.title;
   // Link previews crop to a wide frame, so the backdrop fits better than the poster.
@@ -62,6 +73,7 @@ export function mediaHead(media: MediaHeadSource, section?: string): HeadDescrip
     title: section ? `${name} ${section}` : name,
     description: media.overview,
     image,
+    canonicalPath,
     type: media.mediaType === "movie" ? "video.movie" : "video.tv_show",
   });
 }

@@ -22,6 +22,7 @@ describe("pageHead", () => {
     expect(meta(head, "description")).toBe(SITE_DESCRIPTION);
     expect(meta(head, "og:image")).toBeUndefined();
     expect(meta(head, "robots")).toBeUndefined();
+    expect(head.link).toBeUndefined();
   });
 
   it("marks a page noindex on request", () => {
@@ -31,15 +32,22 @@ describe("pageHead", () => {
 
 describe("mediaHead", () => {
   it("names the year and prefers the wide backdrop", () => {
-    const head = mediaHead(movie);
+    const head = mediaHead(movie, "/media/arrival-329865");
     expect(head.title).toBe("Arrival (2016) · track");
+    expect(head.link).toEqual([
+      { rel: "canonical", href: "https://movies.rising.sh/media/arrival-329865" },
+    ]);
     expect(meta(head, "og:type")).toBe("video.movie");
     expect(meta(head, "og:image")).toBe("https://image.tmdb.org/t/p/w1280/backdrop.jpg");
     expect(meta(head, "twitter:image")).toBe(meta(head, "og:image"));
   });
 
   it("falls back to the poster and names the tab", () => {
-    const head = mediaHead({ ...movie, mediaType: "show", backdropPath: null }, "cast");
+    const head = mediaHead(
+      { ...movie, mediaType: "show", backdropPath: null },
+      "/media/arrival-1/cast",
+      "cast",
+    );
     expect(head.title).toBe("Arrival (2016) cast · track");
     expect(meta(head, "og:type")).toBe("video.tv_show");
     expect(meta(head, "og:image")).toBe("https://image.tmdb.org/t/p/w500/poster.jpg");

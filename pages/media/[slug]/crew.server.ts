@@ -24,4 +24,4 @@ export const loader = defineHandler(async (c) => {
   return { media: item, crewGroups, expanded };
 });
 
-export const head = defineHead<Props>((_c, props) => mediaHead(props.media, "crew"));
+export const head = defineHead<Props>((c, props) => mediaHead(props.media, c.req.path, "crew"));

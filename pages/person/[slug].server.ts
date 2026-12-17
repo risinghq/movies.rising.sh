@@ -109,9 +109,10 @@ export const loader = defineHandler(async (c) => {
   };
 });
 
-export const head = defineHead<Props>((_c, { person }) =>
+export const head = defineHead<Props>((c, { person }) =>
   pageHead({
     title: person.name,
+    canonicalPath: c.req.path,
     description: person.biography,
     image: person.profilePath ? tmdbImage(person.profilePath, "w500") : null,
     type: "profile",

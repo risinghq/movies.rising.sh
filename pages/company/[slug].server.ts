@@ -35,9 +35,10 @@ export const loader = defineHandler(async (c) => {
   return { company, filter, titles, hasMore, failed, signedIn: Boolean(user) };
 });
 
-export const head = defineHead<Props>((_c, { company }) =>
+export const head = defineHead<Props>((c, { company }) =>
   pageHead({
     title: company.name,
+    canonicalPath: c.req.path,
     description:
       company.kind === "network"
         ? `Shows on ${company.name}, with what you have tracked.`
