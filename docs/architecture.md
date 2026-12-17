@@ -156,6 +156,12 @@ background writes are bounded by who asked for the title. `media.tier` is
 - An anonymous view reads stored rows only. It never adds a title, hydrates a
   stub or promotes a tier (`loadMedia` takes `canIngest`).
 
+[`public/robots.txt`](../public/robots.txt) keeps search crawlers allowed and
+opts out of AI training: `Content-Signal: search=yes, ai-train=no`, and `GPTBot`
+is disallowed. GPTBot was about 80% of crawler requests, and Googlebot and
+Bingbot are separate user agents, so the opt-out does not touch search.
+`robots.txt` is voluntary. Add an edge block only if a crawler ignores it.
+
 The admin page at `/admin` is the one place a title is indexed by hand. It is
 visible to the user whose email equals `ADMIN_EMAIL` and answers 404 to anyone
 else, as do `/api/admin/*`. It shows tier counts, how many indexed titles are

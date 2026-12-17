@@ -1,4 +1,8 @@
 User-agent: *
-Disallow:
+Content-Signal: search=yes, ai-train=no
+Disallow: /login
+
+User-agent: GPTBot
+Disallow: /
 
 Sitemap: https://movies.rising.sh/sitemap.xml
