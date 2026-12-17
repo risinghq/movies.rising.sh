@@ -15,4 +15,4 @@ export const loader = defineHandler(async (c) => {
   return { media: item, cast };
 });
 
-export const head = defineHead<Props>((_c, props) => mediaHead(props.media, "cast"));
+export const head = defineHead<Props>((c, props) => mediaHead(props.media, c.req.path, "cast"));

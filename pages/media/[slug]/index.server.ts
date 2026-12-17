@@ -86,4 +86,4 @@ export const loader = defineHandler(async (c) => {
   };
 });
 
-export const head = defineHead<Props>((_c, props) => mediaHead(props.media));
+export const head = defineHead<Props>((c, props) => mediaHead(props.media, c.req.path));
