@@ -48,7 +48,12 @@ export async function listMedia(input: { type?: MediaType; limit?: number } = {}
       .limit(limit);
   }
 
-  return db.select().from(media).orderBy(desc(media.popularity)).limit(limit);
+  return db
+    .select()
+    .from(media)
+    .where(eq(media.tier, "indexed"))
+    .orderBy(desc(media.popularity))
+    .limit(limit);
 }
 
 export async function findMedia(mediaId: string): Promise<Result<MediaRecord, TrackingError>> {
@@ -73,6 +78,8 @@ export async function promoteMedia(mediaId: string): Promise<void> {
     .where(and(eq(media.id, mediaId), eq(media.tier, "known")));
 }
 
+// A LIKE with a leading wildcard reads every row it is given, so only the
+// indexed tier is searched. TMDB's own search finds the known titles.
 export async function searchLocalMedia(query: string, limit = 20) {
   const safeLimit = Math.min(Math.max(limit, 1), 50);
   const q = `%${query.trim()}%`;
@@ -80,7 +87,7 @@ export async function searchLocalMedia(query: string, limit = 20) {
   return db
     .select()
     .from(media)
-    .where(or(like(media.title, q), like(media.originalTitle, q)))
+    .where(and(eq(media.tier, "indexed"), or(like(media.title, q), like(media.originalTitle, q))))
     .orderBy(desc(media.popularity))
     .limit(safeLimit);
 }

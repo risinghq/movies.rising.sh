@@ -69,9 +69,9 @@ describe("searchCatalog", () => {
       ],
     };
     await addUser({ id: "u1" });
-    const tracked = await addMedia({ tmdbId: 7, title: "Dune" });
+    const tracked = await addMedia({ tmdbId: 7, title: "Dune", popularity: 2 });
     await addEntry({ userId: "u1", mediaId: tracked });
-    await addMedia({ tmdbId: 8, title: "Dune Two" });
+    await addMedia({ tmdbId: 8, title: "Dune Two", popularity: 1 });
 
     const signedIn = await searchCatalog({ query: "dune", userId: "u1" });
     expect(signedIn.local.map((r) => [r.title, r.inLibrary])).toEqual([

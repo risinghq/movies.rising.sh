@@ -35,6 +35,7 @@ export async function addMedia(input: {
   tmdbId: number;
   title?: string;
   tier?: MediaTier;
+  popularity?: number;
 }) {
   const mediaType = input.mediaType ?? "movie";
   const title = input.title ?? `Title ${input.tmdbId}`;
@@ -46,6 +47,7 @@ export async function addMedia(input: {
     slug: `${mediaType}-${input.tmdbId}`,
     title,
     tier: input.tier ?? "indexed",
+    popularity: input.popularity ?? null,
     createdAt: 0,
     updatedAt: 0,
   });
