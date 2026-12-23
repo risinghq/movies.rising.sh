@@ -37,10 +37,10 @@ const showMobileMenu = ref(false);
       </Link>
 
       <Link
-        href="/lists"
+        href="/explore"
         class="hidden sm:inline-flex h-8 justify-self-start items-center px-3 rounded-md font-mono text-sm text-fg-muted hover:(text-fg bg-fg/6) transition-colors focus-ring"
       >
-        lists
+        explore
       </Link>
 
       <!-- Beside the account menu on wide screens; it fills the bar on phones. -->

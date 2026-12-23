@@ -19,6 +19,7 @@ import type { EpisodeRecord, SeasonEpisodes, SeasonSummary } from "@/domain/cata
 import type { ShowProgressDto, ShowViewDto } from "@/shared/tracking";
 import { companySlug, type CompanyKind } from "@/shared/company";
 import { languageName } from "@/shared/locale";
+import { countText } from "@/shared/voices";
 
 const props = defineProps<Props>();
 const { slug } = useParams<{ slug: string }>();
@@ -197,6 +198,11 @@ const panelEpisodeTotal = computed(
   () => showProgress.value?.airedEpisodeCount ?? episodeTotal.value,
 );
 const panelCanLog = computed(() => canLogEpisode.value && !showProgress.value?.complete);
+const talkText = computed(() => {
+  const [first, ...others] = props.voiceNames;
+  if (!first || others.length === 0) return first;
+  return `${first} and ${countText(others.length, "other")}`;
+});
 
 onMounted(() => {
   if (showAwaitingEpisodes.value) startHydrationPoll();
@@ -247,6 +253,12 @@ onMounted(() => {
                 <template v-if="i > 0">, </template>
                 <Link :href="`/person/${person.slug}`" class="detail-link">{{ person.name }}</Link>
               </template>
+            </dd>
+          </template>
+          <template v-if="talkText">
+            <dt class="text-fg-subtle">talk</dt>
+            <dd>
+              <Link :href="`/media/${slug}/talk`" class="detail-link">{{ talkText }}</Link>
             </dd>
           </template>
           <template v-if="seasonsText">

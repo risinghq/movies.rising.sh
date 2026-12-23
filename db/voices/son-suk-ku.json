@@ -1,0 +1,54 @@
+{
+  "slug": "son-suk-ku",
+  "name": "Son Suk-ku",
+  "kind": "person",
+  "about": "The South Korean actor's favourite films.",
+  "url": "https://www.instagram.com/_sonsukku_/",
+  "language": "en",
+  "personTmdbId": 2035488,
+  "titles": {
+    "movie:111": {
+      "title": "Scarface",
+      "releaseDate": "1983-12-09",
+      "posterPath": "/iQ5ztdjvteGeboxtmRdXEChJOHh.jpg"
+    },
+    "movie:238": {
+      "title": "The Godfather",
+      "releaseDate": "1972-03-14",
+      "posterPath": "/3bhkrj58Vtu7enYsRolD1fZdja1.jpg"
+    },
+    "movie:95482": {
+      "title": "Green Fish",
+      "releaseDate": "1997-02-07",
+      "posterPath": "/td3XJKc0fpvdkDQIGgXJEPsEj8r.jpg"
+    },
+    "movie:329": {
+      "title": "Jurassic Park",
+      "releaseDate": "1993-06-11",
+      "posterPath": "/oU7Oq2kFAAlGqbU4VoAE36g4hoI.jpg"
+    }
+  },
+  "posts": [
+    {
+      "title": "Four favorites",
+      "url": "https://www.instagram.com/p/DF-qIF5v3yQ/",
+      "mentions": [
+        {
+          "title": "movie:111",
+          "quote": "I've seen it so many times. I watched it three or four times a day in a row for about a month."
+        },
+        {
+          "title": "movie:238"
+        },
+        {
+          "title": "movie:95482",
+          "quote": "I want to throw one Korean film in there, too."
+        },
+        {
+          "title": "movie:329",
+          "quote": "I think that's the first film I ever saw in a theater, for the first time in my life, ever."
+        }
+      ]
+    }
+  ]
+}

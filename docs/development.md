@@ -32,9 +32,9 @@ bun run dev
 The `dev` script first runs `setup`, which executes `bun scripts/setup.ts`.
 Setup reads the generated Better Auth schema, applies pending migrations with
 `vp exec void db migrate`, and inserts the committed rows from
-`db/fixtures/media.json` through a temporary SQL file. It does not need a
-network connection or a TMDB token. The seed path in `db/seed.ts` also uses only
-committed fixtures.
+`db/fixtures/media.json` and `db/voices/` through a temporary SQL file. It does
+not need a network connection or a TMDB token. The seed path in `db/seed.ts`
+also uses only committed fixtures.
 
 ## Checks and tests
 
@@ -69,8 +69,8 @@ bun run db:seed:remote
 ```
 
 The first two run `vp exec void db migrate` and `vp exec void db seed`.
-`db:seed:remote` loads `db/fixtures/media.json` into the deployed D1 database
-with `INSERT OR IGNORE`, so it never overwrites existing rows. Remote migrations
+`db:seed:remote` loads `db/fixtures/media.json` and every voice into the
+deployed D1 database. It never overwrites an existing title. Remote migrations
 need no script: `void deploy` applies them. Void also provides these direct
 operations:
 
@@ -84,6 +84,20 @@ vp exec void db seed
 re-applies migrations. `db seed` resets the local database, reapplies
 migrations, and runs the default `db/seed.ts` file. Use the local Void CLI
 reference at `node_modules/void/docs/reference/cli.md` for flags.
+
+### Voices
+
+`db/voices/<slug>.json` holds what one show or person said about films. After
+adding or changing a file, load it:
+
+```sh
+bun run voices
+bun run voices corridor-crew --remote
+```
+
+Without a slug it loads every file. `--remote` loads the deployed database, and
+a deploy does not do it for you. Anonymous visitors may see the previous version
+for up to an hour.
 
 ### Password reset links
 

@@ -175,26 +175,18 @@ export async function libraryMediaIds(
   return new Set(rows.map((r) => r.mediaId));
 }
 
-// The displayed status of each movie in the library; other ids are absent.
-export async function movieStatuses(
+// The status the user filed each title under; ids outside the library are absent.
+export async function filedStatuses(
   userId: string,
-  movieIds: readonly string[],
+  mediaIds: readonly string[],
 ): Promise<Map<string, LibraryStatus>> {
-  const [entries, summaries] = await Promise.all([
-    selectByIds(movieIds, (batch) =>
-      db
-        .select({ mediaId: libraryEntries.mediaId, filedStatus: libraryEntries.filedStatus })
-        .from(libraryEntries)
-        .where(and(eq(libraryEntries.userId, userId), inArray(libraryEntries.mediaId, batch))),
-    ),
-    watchSummaries(userId, movieIds),
-  ]);
-  return new Map(
-    entries.map(({ mediaId, filedStatus }) => {
-      const complete = summaries.has(mediaId);
-      return [mediaId, resolveStatus(filedStatus, { complete, watchedCount: complete ? 1 : 0 })];
-    }),
+  const rows = await selectByIds(mediaIds, (batch) =>
+    db
+      .select({ mediaId: libraryEntries.mediaId, filedStatus: libraryEntries.filedStatus })
+      .from(libraryEntries)
+      .where(and(eq(libraryEntries.userId, userId), inArray(libraryEntries.mediaId, batch))),
   );
+  return new Map(rows.map((row) => [row.mediaId, row.filedStatus]));
 }
 
 export async function entriesWithProgress(userId: string): Promise<LibraryEntryWithProgress[]> {

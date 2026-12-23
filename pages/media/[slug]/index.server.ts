@@ -12,6 +12,7 @@ import { userRatingSystem } from "@/domain/user";
 import { loadMedia } from "@/services/media-hydration";
 import { listKeyCredits } from "@/domain/catalog/credits";
 import { listMediaCompanies, listMediaGenres, listMediaTitles } from "@/domain/catalog/metadata";
+import { listTalkingVoiceNames } from "@/domain/voices/voices";
 
 export type Props = InferProps<typeof loader>;
 
@@ -57,11 +58,12 @@ export const loader = defineHandler(async (c) => {
 
   // Every query below needs only the media row and the viewer, so they share one
   // round trip to D1.
-  const [keyCredits, genres, companies, altTitles, show, viewer] = await Promise.all([
+  const [keyCredits, genres, companies, altTitles, voiceNames, show, viewer] = await Promise.all([
     listKeyCredits(item.id, item.mediaType),
     listMediaGenres(item.id),
     listMediaCompanies(item.id),
     listMediaTitles(item.id),
+    listTalkingVoiceNames(item.id),
     loadShow(user?.id ?? null, item),
     loadViewerState(user?.id ?? null, item),
   ]);
@@ -74,6 +76,7 @@ export const loader = defineHandler(async (c) => {
     genres,
     companies,
     altTitles,
+    voiceNames,
     seasons: show.seasons,
     openSeason: show.openSeason,
     libraryEntry,

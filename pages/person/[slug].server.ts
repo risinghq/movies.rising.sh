@@ -8,6 +8,7 @@ import { findMediaByTmdbIds } from "@/domain/catalog/media";
 import { groupByDepartment } from "@/domain/catalog/credits";
 import { isPersonFavorited } from "@/domain/tracking/favorites";
 import { watchedMediaIds } from "@/domain/tracking/watch-events";
+import { findVoiceOfPerson } from "@/domain/voices/voices";
 import { ensurePersonDetails, loadPerson } from "@/services/person-hydration";
 import type { FilmographyEntry, FilmographyView } from "@/shared/types/metadata";
 
@@ -45,9 +46,10 @@ export const loader = defineHandler(async (c) => {
   const existing = await loadPerson(slug);
   if (!existing) return c.notFound();
 
-  const [{ person, acting, crew }, isFavorited] = await Promise.all([
+  const [{ person, acting, crew }, isFavorited, voice] = await Promise.all([
     ensurePersonDetails(existing),
     user ? isPersonFavorited(user.id, existing.id) : false,
+    findVoiceOfPerson(existing.tmdbId),
   ]);
 
   const entries = [...acting, ...crew];
@@ -103,6 +105,7 @@ export const loader = defineHandler(async (c) => {
       placeOfBirth: person.placeOfBirth,
       biography: person.biography,
     },
+    voice,
     sections,
     isFavorited,
     user: user ?? null,

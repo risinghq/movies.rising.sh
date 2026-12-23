@@ -7,14 +7,14 @@ import { tmdbImage } from "@/shared/tmdb-image";
 
 const props = defineProps<{
   media: MediaSummary;
-  page: "overview" | "cast" | "crew" | "timeline";
+  page: "overview" | "cast" | "crew" | "talk";
 }>();
 
 const links = computed(() => [
   { page: "overview", label: "overview", href: `/media/${props.media.slug}` },
   { page: "cast", label: "cast", href: `/media/${props.media.slug}/cast` },
   { page: "crew", label: "crew", href: `/media/${props.media.slug}/crew` },
-  { page: "timeline", label: "community", href: `/media/${props.media.slug}/timeline` },
+  { page: "talk", label: "talk", href: `/media/${props.media.slug}/talk` },
 ]);
 
 const meta = computed(() =>
