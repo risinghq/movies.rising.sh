@@ -1,5 +1,6 @@
 import { defineHandler } from "void";
 import { getUser } from "void/auth";
+import { logger } from "void/log";
 import { searchCatalog } from "@/services/media-catalog";
 
 export const GET = defineHandler(async (c) => {
@@ -14,7 +15,7 @@ export const GET = defineHandler(async (c) => {
   try {
     return await searchCatalog({ query: q, limit, userId: getUser()?.id ?? null });
   } catch (error) {
-    const message = error instanceof Error ? error.message : "Search failed";
-    return c.json({ error: message }, 502);
+    logger.error("media search failed", { error: String(error) });
+    return c.json({ error: "search failed" }, 502);
   }
 });

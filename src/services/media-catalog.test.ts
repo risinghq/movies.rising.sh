@@ -97,4 +97,13 @@ describe("searchCatalog", () => {
     const anonymous = await searchCatalog({ query: "dune", userId: null });
     expect([...anonymous.local, ...anonymous.remote].some((r) => r.inLibrary)).toBe(false);
   });
+
+  it("finds a title longer than D1 allows in a LIKE pattern", async () => {
+    tmdb["/3/search/multi"] = { results: [] };
+    const title = "Indiana Jones and the Kingdom of the Crystal Skull";
+    await addMedia({ tmdbId: 217, title });
+
+    const found = await searchCatalog({ query: title.toLowerCase(), userId: null });
+    expect(found.local.map((r) => r.title)).toEqual([title]);
+  });
 });

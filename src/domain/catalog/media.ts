@@ -1,4 +1,4 @@
-import { and, desc, eq, inArray, isNull, like, lt, or } from "drizzle-orm";
+import { and, desc, eq, inArray, isNull, lt, or, sql } from "drizzle-orm";
 import { db } from "void/db";
 import { media } from "@schema";
 import { insertChunks, selectByIds, type Statement } from "@/db/kernel";
@@ -36,26 +36,6 @@ export function toMediaId(mediaType: MediaType, tmdbId: number) {
   return `tmdb:${mediaType}:${tmdbId}`;
 }
 
-export async function listMedia(input: { type?: MediaType; limit?: number } = {}) {
-  const limit = Math.min(Math.max(input.limit ?? 20, 1), 200);
-
-  if (input.type) {
-    return db
-      .select()
-      .from(media)
-      .where(eq(media.mediaType, input.type))
-      .orderBy(desc(media.popularity))
-      .limit(limit);
-  }
-
-  return db
-    .select()
-    .from(media)
-    .where(eq(media.tier, "indexed"))
-    .orderBy(desc(media.popularity))
-    .limit(limit);
-}
-
 export async function findMedia(mediaId: string): Promise<Result<MediaRecord, TrackingError>> {
   const rows = await attempt(
     db.select().from(media).where(eq(media.id, mediaId)).limit(1),
@@ -78,16 +58,19 @@ export async function promoteMedia(mediaId: string): Promise<void> {
     .where(and(eq(media.id, mediaId), eq(media.tier, "known")));
 }
 
-// A LIKE with a leading wildcard reads every row it is given, so only the
-// indexed tier is searched. TMDB's own search finds the known titles.
+// A substring match reads every row it is given, so only the indexed tier is
+// searched. TMDB's own search finds the known titles. It uses instr because D1
+// rejects a LIKE pattern over 50 bytes, which a long title exceeds.
 export async function searchLocalMedia(query: string, limit = 20) {
   const safeLimit = Math.min(Math.max(limit, 1), 50);
-  const q = `%${query.trim()}%`;
+  const q = query.trim();
+  const contains = (column: typeof media.title | typeof media.originalTitle) =>
+    sql`instr(lower(${column}), lower(${q})) > 0`;
 
   return db
     .select()
     .from(media)
-    .where(and(eq(media.tier, "indexed"), or(like(media.title, q), like(media.originalTitle, q))))
+    .where(and(eq(media.tier, "indexed"), or(contains(media.title), contains(media.originalTitle))))
     .orderBy(desc(media.popularity))
     .limit(safeLimit);
 }

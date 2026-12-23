@@ -5,7 +5,6 @@ import { addMedia } from "@/test/fixtures";
 import {
   findMediaByTmdbIds,
   listIndexedSlugs,
-  listMedia,
   mediaStubsWrite,
   searchLocalMedia,
   upsertMediaFromTmdb,
@@ -78,14 +77,5 @@ describe("searchLocalMedia", () => {
     const rows = await searchLocalMedia("movie 1", 5);
 
     expect(rows.map((row) => row.tmdbId)).toEqual([1]);
-  });
-});
-
-describe("listMedia", () => {
-  it("lists indexed titles only, most popular first", async () => {
-    await addMovies(2);
-    await addKnownMovie();
-
-    expect((await listMedia()).map((row) => row.tmdbId)).toEqual([2, 1]);
   });
 });
