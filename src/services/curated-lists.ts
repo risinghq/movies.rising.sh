@@ -1,11 +1,11 @@
-import { findMediaByTmdbIds, toMediaId } from "@/domain/catalog/media";
+import { findMediaByTmdbIds, toMediaId, type MediaRecord } from "@/domain/catalog/media";
 import { movieStatuses } from "@/domain/tracking/library-entries";
 import { CURATED_LISTS, type CuratedList, type CuratedTitle } from "@/shared/curated-lists";
 import type { LibraryStatus } from "@/shared/library-status";
 import { slugify } from "@/shared/slug";
 import type { MediaSearchCandidate } from "@/shared/tracking";
 
-export type ListTitle = MediaSearchCandidate & {
+type ListTitle = MediaSearchCandidate & {
   quote: string | null;
   status: LibraryStatus | null;
 };
@@ -28,21 +28,32 @@ export async function listTitles(list: CuratedList, userId: string | null): Prom
   ]);
   const rows = new Map(cached.map((row) => [row.id, row]));
 
-  return list.titles.map((title) => {
-    const row = rows.get(mediaIdOf(title));
+  return list.titles.map((title) => ({
+    mediaType: "movie",
+    tmdbId: title.tmdbId,
+    title: title.title,
+    releaseDate: title.releaseDate,
+    quote: title.quote ?? null,
+    status: statuses.get(mediaIdOf(title)) ?? null,
+    ...catalogFields(title, rows.get(mediaIdOf(title))),
+  }));
+}
+
+function catalogFields(title: CuratedTitle, row: MediaRecord | undefined) {
+  if (!row) {
     return {
-      mediaType: "movie",
-      tmdbId: title.tmdbId,
-      title: title.title,
-      slug: row?.slug ?? slugify(title.title, title.tmdbId),
-      posterPath: row?.posterPath ?? title.posterPath,
-      releaseDate: title.releaseDate,
-      voteAverage: row?.voteAverage ?? null,
-      cachedMediaId: row?.id ?? null,
-      quote: title.quote ?? null,
-      status: statuses.get(mediaIdOf(title)) ?? null,
+      slug: slugify(title.title, title.tmdbId),
+      posterPath: title.posterPath,
+      voteAverage: null,
+      cachedMediaId: null,
     };
-  });
+  }
+  return {
+    slug: row.slug,
+    posterPath: row.posterPath ?? title.posterPath,
+    voteAverage: row.voteAverage,
+    cachedMediaId: row.id,
+  };
 }
 
 export async function listSummaries(userId: string | null) {
