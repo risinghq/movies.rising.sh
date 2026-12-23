@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { watch } from "vue";
 import MediaCard from "@/components/media/MediaCard.vue";
 import { useResultAction } from "@/composables/useResultAction";
 import type { MediaRef } from "@/shared/tracking";
@@ -12,12 +13,20 @@ const props = defineProps<{
   slug?: string | null;
   media: MediaRef;
   tracked?: boolean;
+  trackedLabel?: string;
 }>();
+
+const emit = defineEmits<{ trackedChange: [tracked: boolean] }>();
 
 const { state, doneLabel, action, act } = useResultAction({
   media: props.media,
   mediaType: props.mediaType,
   tracked: props.tracked,
+  trackedLabel: props.trackedLabel,
+});
+
+watch(state, (next) => {
+  if (next !== "saving") emit("trackedChange", next === "done");
 });
 </script>
 
@@ -55,5 +64,6 @@ const { state, doneLabel, action, act } = useResultAction({
         />
       </button>
     </template>
+    <template #action><slot name="note" /></template>
   </MediaCard>
 </template>

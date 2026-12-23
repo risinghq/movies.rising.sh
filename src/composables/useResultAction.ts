@@ -9,10 +9,11 @@ export function useResultAction(args: {
   media: MediaRef;
   mediaType: "movie" | "show";
   tracked?: boolean;
+  trackedLabel?: string;
 }) {
   const toast = useToast();
   const state = ref<"idle" | "saving" | "done">(args.tracked ? "done" : "idle");
-  const doneLabel = ref(args.tracked ? "in library" : "");
+  const doneLabel = ref(args.tracked ? (args.trackedLabel ?? "in library") : "");
 
   const action = computed(() =>
     args.mediaType === "movie"
