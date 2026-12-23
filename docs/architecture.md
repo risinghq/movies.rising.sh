@@ -183,6 +183,15 @@ empty filmography on failure rather than an outcome. Search links to people that
 no credit has stored yet: `loadPerson` stores a person from TMDB when the id
 that ends the slug names someone whose own slug matches.
 
+## Curated lists
+
+The lists at `/lists` are written by hand in
+[`src/shared/curated-lists.ts`](../src/shared/curated-lists.ts). To add one,
+append an entry with the post it comes from and the TMDB id, title, release date
+and poster path of each film. A list page view writes nothing. A film the
+catalogue does not hold is drawn from that entry, and is stored when someone
+opens or logs it. A film counts as seen when its library status is completed.
+
 ## Persistence kernel
 
 In application runtime code under `src/`, every bulk insert and every user-sized
