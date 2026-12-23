@@ -1,0 +1,123 @@
+import { sql } from "drizzle-orm";
+import { db } from "void/db";
+import { beforeEach, describe, expect, it } from "vite-plus/test";
+import { voiceStatements, type VoiceFile } from "../../scripts/voice-file";
+import { findVoice, listTalk, type Voice } from "@/domain/voices/voices";
+import type { PostFilter } from "@/shared/voices";
+import { resetDb } from "@/test/d1";
+import { addEntry, addMedia, addUser, addWatch } from "@/test/fixtures";
+import { loadVoicePage, POSTS_PER_PAGE } from "./voice-page";
+
+const movieKey = (tmdbId: number) => `movie:${tmdbId}`;
+
+/** One post for each list of TMDB ids, titled "post 1", "post 2" and so on. */
+function voiceFile(slug: string, posts: number[][]): VoiceFile {
+  return {
+    slug,
+    name: slug,
+    kind: "show",
+    about: "about",
+    url: "https://example.test",
+    language: "en",
+    titles: Object.fromEntries(
+      posts
+        .flat()
+        .map((id) => [
+          movieKey(id),
+          { title: `Film ${id}`, releaseDate: "2000-01-01", posterPath: `/${id}.jpg` },
+        ]),
+    ),
+    posts: posts.map((ids, index) => ({
+      title: `post ${index + 1}`,
+      url: `https://example.test/${index + 1}`,
+      mentions: ids.map((id) => ({ title: movieKey(id), quote: "it's great" })),
+    })),
+  };
+}
+
+async function load(file: VoiceFile): Promise<Voice> {
+  for (const statement of voiceStatements(file, 1)) await db.run(sql.raw(statement));
+  const voice = await findVoice(file.slug);
+  if (!voice) throw new Error(`${file.slug} was not loaded`);
+  return voice;
+}
+
+async function pageFor(voice: Voice, filter: PostFilter, userId: string | null = "u1") {
+  const page = await loadVoicePage(voice, { userId, filter, page: 1 });
+  return { ...page, titles: page.posts.map((post) => post.title) };
+}
+
+beforeEach(async () => {
+  await resetDb();
+  await addUser({ id: "u1" });
+});
+
+describe("loading a voice", () => {
+  it("keeps the catalogue's own row and fills in what it lacks", async () => {
+    await addMedia({ tmdbId: 1, title: "Catalogue title" });
+
+    const [post] = (await pageFor(await load(voiceFile("show", [[1]])), "all")).posts;
+
+    expect(post.titles[0]).toMatchObject({
+      title: "Catalogue title",
+      posterPath: "/1.jpg",
+      quote: "it's great",
+    });
+  });
+
+  it("replaces the voice's earlier posts", async () => {
+    await load(voiceFile("show", [[1], [2], [3]]));
+    const voice = await load(voiceFile("show", [[2, 3]]));
+
+    expect(voice).toMatchObject({ postCount: 1, titleCount: 2 });
+    expect((await pageFor(voice, "all")).posts.map((post) => post.titles.length)).toEqual([2]);
+    expect(await listTalk("tmdb:movie:1")).toEqual([]);
+  });
+});
+
+describe("loadVoicePage", () => {
+  it("counts a title as seen when it was played or filed as completed", async () => {
+    const voice = await load(voiceFile("show", [[1, 2], [2, 3], [1]]));
+    await addWatch({ userId: "u1", mediaId: "tmdb:movie:1", watchedOn: "2026-01-01" });
+    await addEntry({ userId: "u1", mediaId: "tmdb:movie:2" });
+
+    const all = await pageFor(voice, "all");
+    expect(all.progress).toEqual({ seenCount: 2, readyCount: 2 });
+    expect(all.posts[1].titles.map((title) => title.status)).toEqual(["completed", null]);
+
+    const ready = await pageFor(voice, "ready");
+    expect(ready.titles).toEqual(["post 1", "post 3"]);
+  });
+
+  it("shows a guest every post and no progress", async () => {
+    const voice = await load(voiceFile("show", [[1], [2]]));
+
+    const page = await pageFor(voice, "ready", null);
+
+    expect(page).toMatchObject({ filter: "all", progress: null, titles: ["post 1", "post 2"] });
+  });
+
+  it("splits the posts into pages", async () => {
+    const posts = Array.from({ length: POSTS_PER_PAGE + 1 }, (_, index) => [index + 1]);
+    const voice = await load(voiceFile("show", posts));
+
+    const second = await loadVoicePage(voice, { userId: null, filter: "all", page: 2 });
+
+    expect(second.pageCount).toBe(2);
+    expect(second.posts.map((post) => post.title)).toEqual([`post ${POSTS_PER_PAGE + 1}`]);
+  });
+});
+
+describe("listTalk", () => {
+  it("groups a title's mentions by voice, the most talkative first", async () => {
+    await load(voiceFile("a-once", [[1]]));
+    await load(voiceFile("b-twice", [[1], [2], [1]]));
+
+    const talk = await listTalk("tmdb:movie:1");
+
+    expect(talk.map((voice) => [voice.slug, voice.mentions.map((m) => m.postTitle)])).toEqual([
+      ["b-twice", ["post 1", "post 3"]],
+      ["a-once", ["post 1"]],
+    ]);
+  });
+});

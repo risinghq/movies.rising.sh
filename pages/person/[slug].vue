@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { computed, ref } from "vue";
+import { Link } from "@void/vue";
 import type { Props } from "./[slug].server";
 import { genderLabel } from "@/domain/catalog/people";
 import {
@@ -15,6 +16,7 @@ import FilmographySection from "@/components/person/FilmographySection.vue";
 import PersonBio from "@/components/person/PersonBio.vue";
 import { lifespanText } from "@/shared/lifespan";
 import { tmdbImage } from "@/shared/tmdb-image";
+import { countText } from "@/shared/voices";
 
 const props = defineProps<Props>();
 
@@ -106,6 +108,13 @@ function clearFilters() {
           <p v-if="knownFor" class="font-mono text-xs sm:text-[0.8125rem] text-fg-subtle">
             {{ knownFor }}
           </p>
+          <Link
+            v-if="voice"
+            :href="`/voices/${voice.slug}`"
+            class="self-start rounded font-mono text-xs sm:text-[0.8125rem] text-accent hover:underline underline-offset-3 focus-ring"
+          >
+            talks about {{ countText(voice.titleCount, "title") }}
+          </Link>
         </div>
         <FavoriteButton
           class="shrink-0 max-sm:(-mt-1.5 -mr-1.5 border-transparent)"

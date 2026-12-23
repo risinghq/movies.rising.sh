@@ -183,14 +183,24 @@ empty filmography on failure rather than an outcome. Search links to people that
 no credit has stored yet: `loadPerson` stores a person from TMDB when the id
 that ends the slug names someone whose own slug matches.
 
-## Curated lists
+## Voices
 
-The lists at `/lists` are written by hand in
-[`src/shared/curated-lists.ts`](../src/shared/curated-lists.ts). To add one,
-append an entry with the post it comes from and the TMDB id, title, release date
-and poster path of each film. A list page view writes nothing. A film the
-catalogue does not hold is drawn from that entry, and is stored when someone
-opens or logs it. A film counts as seen when its library status is completed.
+A voice is a show or a person with something to say about films. A voice has
+posts, such as episodes, videos or interviews, and a post mentions titles, each
+with an optional quote and start time. A post belongs to the voice that speaks;
+`publishedBy` names the channel when that is someone else's. A voice with a
+`personTmdbId` is also on TMDB, and its page and the person page link to each
+other.
+
+Each file in `db/voices/` holds one voice and is the source of its rows.
+[`scripts/voice-file.ts`](../scripts/voice-file.ts) defines the format. Loading
+a file replaces every row of its voice, so post ids do not survive a load and no
+other table may refer to one. A title the catalogue lacks is stored with the
+`known` tier, which is never refreshed in the background. The voice row carries
+its counts and cover posters, so `/explore` reads one row for each voice.
+
+A title counts as seen when it has a play or its filed status is completed. An
+episode is ready when every title it mentions is seen.
 
 ## Persistence kernel
 

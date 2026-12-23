@@ -1,9 +1,10 @@
-import { index, integer, real, sqliteTable, text, uniqueIndex } from "void/schema-d1";
+import { index, integer, primaryKey, real, sqliteTable, text, uniqueIndex } from "void/schema-d1";
 import type { MediaTier, MediaType } from "@/domain/catalog/media";
 import type { IngestRunKind } from "@/domain/catalog/ingest-runs";
 import type { MediaStatus } from "@/shared/media-status";
 import type { LibraryStatus } from "@/shared/library-status";
 import type { ImportSource, ImportState } from "@/shared/import";
+import type { VoiceKind } from "@/shared/voices";
 
 export const media = sqliteTable(
   "media",
@@ -342,4 +343,66 @@ export const ingestRuns = sqliteTable(
     createdAt: integer("created_at").notNull(),
   },
   (t) => [index("idx_ingest_runs_created").on(t.createdAt)],
+);
+
+// People and shows with something to say about films. The files in db/voices are
+// the source: `bun run voices` replaces a voice's rows with its file, so nothing
+// else writes these three tables or refers to a post by its id.
+export const voices = sqliteTable(
+  "voices",
+  {
+    slug: text("slug").primaryKey(),
+    name: text("name").notNull(),
+    kind: text("kind").$type<VoiceKind>().notNull(),
+    about: text("about").notNull(),
+    url: text("url").notNull(),
+    language: text("language").notNull(),
+    // Set when the voice is also on TMDB, which links it to a person page.
+    personTmdbId: integer("person_tmdb_id"),
+    // Counted when the file loads, so a list of voices reads one row for each.
+    postCount: integer("post_count").notNull(),
+    titleCount: integer("title_count").notNull(),
+    posterPaths: text("poster_paths", { mode: "json" }).$type<string[]>().notNull(),
+  },
+  (t) => [uniqueIndex("uq_voices_person").on(t.personTmdbId)],
+);
+
+// An episode, a video, an Instagram post or an interview.
+export const posts = sqliteTable(
+  "posts",
+  {
+    id: text("id").primaryKey(),
+    voiceSlug: text("voice_slug")
+      .notNull()
+      .references(() => voices.slug, { onDelete: "cascade" }),
+    // Newest first.
+    position: integer("position").notNull(),
+    title: text("title").notNull(),
+    url: text("url").notNull(),
+    // Where the voice said it, when that is not its own channel.
+    publishedBy: text("published_by"),
+    publishedOn: text("published_on"),
+    featuring: text("featuring"),
+  },
+  (t) => [uniqueIndex("uq_posts_voice_position").on(t.voiceSlug, t.position)],
+);
+
+export const mentions = sqliteTable(
+  "mentions",
+  {
+    postId: text("post_id")
+      .notNull()
+      .references(() => posts.id, { onDelete: "cascade" }),
+    mediaId: text("media_id")
+      .notNull()
+      .references(() => media.id, { onDelete: "cascade" }),
+    position: integer("position").notNull(),
+    // Word for word.
+    quote: text("quote"),
+    startsAtSeconds: integer("starts_at_seconds"),
+  },
+  (t) => [
+    primaryKey({ columns: [t.postId, t.mediaId] }),
+    index("idx_mentions_media").on(t.mediaId),
+  ],
 );

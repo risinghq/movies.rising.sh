@@ -1,18 +1,17 @@
 <script setup lang="ts">
-import { computed, ref } from "vue";
+import { ref } from "vue";
 import type { Props } from "./index.server";
-import { useRouter } from "@void/vue";
+import { Link, useRouter } from "@void/vue";
 import ImportInvite from "@/components/import/ImportInvite.vue";
-import MediaCard from "@/components/media/MediaCard.vue";
 import MediaCollection from "@/components/media/MediaCollection.vue";
 import ContinueCard from "@/components/media/ContinueCard.vue";
 import LibraryBrowser from "@/components/media/LibraryBrowser.vue";
+import VoiceGrid from "@/components/voices/VoiceGrid.vue";
 
 const props = defineProps<Props>();
 const router = useRouter();
 
 const homeQuery = ref("");
-const popularTitles = computed(() => props.catalog.slice(0, 8));
 function goHomeSearch() {
   const q = homeQuery.value.trim();
   void router.visit(q ? `/search?q=${encodeURIComponent(q)}` : "/search");
@@ -96,56 +95,22 @@ function goHomeSearch() {
           </div>
         </form>
       </div>
-
-      <nav
-        v-if="popularTitles.length"
-        class="mt-6 flex max-w-xl flex-wrap items-center justify-center gap-x-5 gap-y-2"
-        aria-label="popular titles"
-      >
-        <a
-          v-for="item in popularTitles"
-          :key="item.id"
-          :href="`/media/${item.slug}`"
-          class="group inline-flex items-center gap-2 font-mono text-sm text-fg-muted hover:text-fg transition-colors"
-        >
-          <span
-            class="w-1 h-1 rounded-full bg-accent group-hover:bg-fg transition-colors"
-            aria-hidden="true"
-          />
-          {{ item.title }}
-        </a>
-      </nav>
     </section>
 
-    <section v-if="catalog.length > 0" class="border-t border-border py-24 bg-bg-subtle/10">
+    <section
+      v-if="voices.length > 0"
+      class="border-t border-border py-16 sm:py-24 bg-bg-subtle/10 font-mono"
+    >
       <div
         class="container flex flex-col gap-6 motion-safe:animate-slide-up animate-fill-both"
         style="animation-delay: 0.1s"
       >
         <div class="flex-split">
-          <h2 class="text-base font-mono text-fg-muted">browse the catalog</h2>
-          <span class="text-xs font-mono text-fg-subtle">{{ catalog.length }} titles</span>
+          <h2 class="text-base text-fg-muted">find your next film</h2>
+          <Link href="/explore" class="text-xs quiet-link rounded">explore all</Link>
         </div>
-
-        <MediaCollection layout="grid">
-          <MediaCard
-            v-for="item in catalog"
-            :key="item.id"
-            :title="item.title"
-            :media-type="item.mediaType"
-            :poster-path="item.posterPath"
-            :release-date="item.releaseDate"
-            :vote-average="item.voteAverage"
-            :slug="item.slug"
-          />
-        </MediaCollection>
+        <VoiceGrid :voices="voices" />
       </div>
-    </section>
-
-    <section v-else class="container flex flex-col items-center gap-4 py-16 text-center">
-      <span class="i-lucide:film w-12 h-12 text-fg-subtle" aria-hidden="true" />
-      <p class="font-mono text-fg-muted">no titles yet</p>
-      <p class="text-sm text-fg-subtle">seed the database to populate the catalog.</p>
     </section>
   </main>
 </template>
