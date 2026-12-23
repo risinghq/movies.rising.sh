@@ -37,6 +37,13 @@ export default defineConfig({
   // cached copy. A request with a session cookie always renders live.
   routing: {
     revalidate: { "/media/*": 3600, "/person/*": 3600, "/company/*": 3600, "/voices/*": 3600 },
+    // The cache ignores every query parameter that is not listed here, so a page
+    // that reads one must name it.
+    revalidateQueryAllowlist: {
+      "/media/*": ["department"],
+      "/company/*": ["type"],
+      "/voices/*": ["page", "show"],
+    },
   },
   inference: {
     appType: "void",
