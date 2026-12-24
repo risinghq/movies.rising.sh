@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed } from "vue";
 import { Link } from "@void/vue";
-import type { Props } from "./[slug].server";
+import type { Props } from "./index.server";
 import MediaCollection from "@/components/media/MediaCollection.vue";
 import ChipGroup from "@/components/ui/ChipGroup.vue";
 import MentionCard from "@/components/voices/MentionCard.vue";

@@ -1,12 +1,9 @@
 import { defineHandler } from "void";
+import { edgeCache } from "@/shared/edge-cache";
 import { proxiedImageSource } from "@/shared/tmdb-image";
 
 // TMDB image paths never change content, so the response is immutable.
 const CACHE_SECONDS = 30 * 24 * 60 * 60;
-
-function edgeCache(): Cache | undefined {
-  return (globalThis as { caches?: { default?: Cache } }).caches?.default;
-}
 
 export const GET = defineHandler(async (c) => {
   const source = proxiedImageSource(c.req.param("size"), c.req.param("file"));

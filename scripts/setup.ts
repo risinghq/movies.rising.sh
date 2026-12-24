@@ -3,7 +3,8 @@
 // deployed D1 database instead; `void deploy` has already applied its migrations.
 import { readFileSync } from "node:fs";
 import { executeSql, insertRows, run } from "./sql";
-import { readVoiceFiles, voiceStatements } from "./voice-file";
+import { readVoices } from "./voice-file";
+import { voiceStatements } from "./voice-sql";
 
 type MediaFixture = {
   id: string;
@@ -52,7 +53,7 @@ const now = Date.now();
 
 if (!remote) run("vp exec void db migrate");
 executeSql(
-  [...catalogStatements(now), ...readVoiceFiles().flatMap((voice) => voiceStatements(voice, now))],
+  [...catalogStatements(now), ...readVoices().flatMap((voice) => voiceStatements(voice, now))],
   { remote },
 );
 console.log("✓ ready");

@@ -1,23 +1,37 @@
-// The format of db/voices/<slug>.json, and the SQL that loads one.
-import { readdirSync, readFileSync } from "node:fs";
+// The formats of db/voices/<voice>.json and db/voices/talk/<voice>/<post>.json.
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import * as v from "valibot";
-import { slugify } from "../src/shared/slug";
-import { deleteWhere, insertRows } from "./sql";
 
 const VOICES_DIR = "db/voices";
-const COVER_POSTERS = 4;
+const TALK_DIR = join(VOICES_DIR, "talk");
 
+const slug = v.pipe(v.string(), v.regex(/^[a-z0-9-]+$/));
+const seconds = v.pipe(v.number(), v.integer(), v.minValue(0));
 const titleKey = v.pipe(v.string(), v.regex(/^(?:movie|show):\d+$/));
 
 const voiceFile = v.strictObject({
-  slug: v.pipe(v.string(), v.regex(/^[a-z0-9-]+$/)),
+  slug,
   name: v.string(),
   kind: v.picklist(["show", "person"]),
   about: v.string(),
   url: v.pipe(v.string(), v.url()),
   language: v.string(),
   personTmdbId: v.optional(v.number()),
+  /**
+   * Who speaks on a show. A show with hosts has a page for each post, whose
+   * address comes from the post's title, so changing a title moves its page.
+   */
+  hosts: v.optional(
+    v.array(
+      v.strictObject({
+        slug,
+        name: v.string(),
+        face: v.pipe(v.string(), v.regex(/^[a-z0-9-]+\.jpg$/)),
+      }),
+    ),
+    [],
+  ),
   /** Every title the posts mention, by "movie:603". */
   titles: v.record(
     titleKey,
@@ -39,6 +53,7 @@ const voiceFile = v.strictObject({
         v.array(
           v.strictObject({
             title: titleKey,
+            /** What a person says in their own post. A show's quotes are in its talk files. */
             quote: v.optional(v.string()),
             startsAtSeconds: v.optional(v.number()),
           }),
@@ -49,94 +64,95 @@ const voiceFile = v.strictObject({
   ),
 });
 
-export type VoiceFile = v.InferOutput<typeof voiceFile>;
+const otherLines = v.optional(
+  v.array(v.strictObject({ host: v.nullable(slug), text: v.string() })),
+  [],
+);
 
-export function readVoiceFiles(slugs: readonly string[] = []): VoiceFile[] {
+/** What the hosts say in one post. The file is named after the post's page. */
+const talkFile = v.strictObject({
+  durationSeconds: seconds,
+  /** The hosts who were there. */
+  hosts: v.array(slug),
+  quotes: v.array(
+    v.strictObject({
+      title: titleKey,
+      host: slug,
+      /** Word for word, without stutters. */
+      text: v.string(),
+      /** What a reader needs to know first, in the voice's language. */
+      context: v.optional(v.string()),
+      /** The audio file's name, without its extension. */
+      clip: slug,
+      startsAtSeconds: seconds,
+      /** What others say in the clip, around the quote. */
+      before: otherLines,
+      after: otherLines,
+    }),
+  ),
+});
+
+type VoiceFile = v.InferOutput<typeof voiceFile>;
+export type Talk = v.InferOutput<typeof talkFile>;
+export type Post = VoiceFile["posts"][number];
+/** A voice with the talk of its posts, by the post's page. */
+export type VoiceSource = VoiceFile & { talks: ReadonlyMap<string, Talk> };
+
+/** The last part of the post's address, or null when it has no page. */
+export function pageSlug(voice: VoiceFile, post: Post): string | null {
+  if (voice.hosts.length === 0) return null;
+  return post.title
+    .normalize("NFD")
+    .replace(/\p{Mark}/gu, "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
+}
+
+function assertTalkFits(voice: VoiceFile, page: string, talk: Talk) {
+  const post = voice.posts.find((candidate) => pageSlug(voice, candidate) === page);
+  if (!post) throw new Error(`${voice.slug}: no post has the page ${page}`);
+
+  const titles = new Set(post.mentions.map((mention) => mention.title));
+  const stray = talk.quotes.find((quote) => !titles.has(quote.title));
+  if (stray) throw new Error(`${page}: ${stray.clip} is about a title the post does not mention`);
+
+  const hosts = new Set(voice.hosts.map((host) => host.slug));
+  const speakers = talk.quotes.flatMap(({ host, before, after }) => [
+    host,
+    ...[...before, ...after].flatMap((line) => line.host ?? []),
+  ]);
+  const stranger = [...talk.hosts, ...speakers].find((host) => !hosts.has(host));
+  if (stranger) throw new Error(`${page}: ${stranger} is not a host of ${voice.slug}`);
+}
+
+function readJson<Schema extends v.GenericSchema>(schema: Schema, path: string) {
+  const parsed = v.safeParse(schema, JSON.parse(readFileSync(path, "utf8")));
+  if (parsed.success) return parsed.output;
+  throw new Error(`${path}: ${JSON.stringify(v.flatten(parsed.issues))}`);
+}
+
+function readTalks(voiceSlug: string): Map<string, Talk> {
+  const directory = join(TALK_DIR, voiceSlug);
+  if (!existsSync(directory)) return new Map();
+  return new Map(
+    readdirSync(directory).map((name) => [
+      name.replace(/\.json$/, ""),
+      readJson(talkFile, join(directory, name)),
+    ]),
+  );
+}
+
+function readVoice(name: string): VoiceSource {
+  const voice = readJson(voiceFile, join(VOICES_DIR, name));
+  const talks = readTalks(voice.slug);
+  for (const [page, talk] of talks) assertTalkFits(voice, page, talk);
+  return { ...voice, talks };
+}
+
+export function readVoices(slugs: readonly string[] = []): VoiceSource[] {
   const names = slugs.length
-    ? slugs.map((slug) => `${slug}.json`)
+    ? slugs.map((voiceSlug) => `${voiceSlug}.json`)
     : readdirSync(VOICES_DIR).filter((name) => name.endsWith(".json"));
-  return names.map((name) => {
-    const parsed = v.safeParse(voiceFile, JSON.parse(readFileSync(join(VOICES_DIR, name), "utf8")));
-    if (parsed.success) return parsed.output;
-    throw new Error(`${name}: ${JSON.stringify(v.flatten(parsed.issues))}`);
-  });
-}
-
-const mediaIdOf = (key: string) => `tmdb:${key}`;
-
-// A title the catalogue lacks becomes a "known" row, which is never refreshed
-// in the background. A title it holds keeps its data and only gains what the
-// row is missing.
-function titleStatements(voice: VoiceFile, now: number): string[] {
-  const rows = Object.entries(voice.titles).map(([key, title]) => {
-    const [mediaType, id] = key.split(":");
-    const tmdbId = Number(id);
-    return {
-      id: mediaIdOf(key),
-      media_type: mediaType,
-      tmdb_id: tmdbId,
-      slug: slugify(title.title, tmdbId),
-      title: title.title,
-      release_date: title.releaseDate,
-      poster_path: title.posterPath,
-      tier: "known",
-      created_at: now,
-      updated_at: now,
-    };
-  });
-  return insertRows(
-    "media",
-    rows,
-    `ON CONFLICT (media_type, tmdb_id) DO UPDATE SET
-      poster_path = coalesce(media.poster_path, excluded.poster_path),
-      release_date = coalesce(media.release_date, excluded.release_date)
-      WHERE media.poster_path IS NULL OR media.release_date IS NULL`,
-  );
-}
-
-function coverPosters(voice: VoiceFile): string[] {
-  const keys = new Set(voice.posts.flatMap((post) => post.mentions.map(({ title }) => title)));
-  return [...keys].flatMap((key) => voice.titles[key]?.posterPath ?? []).slice(0, COVER_POSTERS);
-}
-
-/** Replaces everything the database holds for this voice. */
-export function voiceStatements(voice: VoiceFile, now: number): string[] {
-  const posts = voice.posts.map((post, position) => ({
-    id: `${voice.slug}:${position}`,
-    voice_slug: voice.slug,
-    position,
-    title: post.title,
-    url: post.url,
-    published_by: post.publishedBy,
-    published_on: post.publishedOn,
-    featuring: post.featuring,
-  }));
-  const mentions = voice.posts.flatMap((post, postPosition) =>
-    post.mentions.map((mention, position) => ({
-      post_id: `${voice.slug}:${postPosition}`,
-      media_id: mediaIdOf(mention.title),
-      position,
-      quote: mention.quote,
-      starts_at_seconds: mention.startsAtSeconds,
-    })),
-  );
-  const row = {
-    slug: voice.slug,
-    name: voice.name,
-    kind: voice.kind,
-    about: voice.about,
-    url: voice.url,
-    language: voice.language,
-    person_tmdb_id: voice.personTmdbId,
-    post_count: posts.length,
-    title_count: new Set(mentions.map((mention) => mention.media_id)).size,
-    poster_paths: JSON.stringify(coverPosters(voice)),
-  };
-  return [
-    ...titleStatements(voice, now),
-    deleteWhere("voices", "slug", voice.slug),
-    ...insertRows("voices", [row]),
-    ...insertRows("posts", posts),
-    ...insertRows("mentions", mentions),
-  ];
+  return names.map(readVoice);
 }

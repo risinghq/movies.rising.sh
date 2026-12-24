@@ -1,10 +1,21 @@
 export type VoiceKind = "show" | "person";
 
+/** Someone who speaks on a show. `face` is the image's file name. */
+export type Host = { slug: string; name: string; face: string };
+
+/** What someone else says in a quote's clip. No host when the voice is unclear. */
+export type QuoteLine = { host: string | null; text: string };
+
 /** The filter a member can put on a voice's posts. */
 export type PostFilter = "all" | "ready";
 
 export function countText(count: number, noun: string) {
   return `${count.toLocaleString("en")} ${noun}${count === 1 ? "" : "s"}`;
+}
+
+/** Where the site serves a voice's clip or face. `folder` is a post's slug or "faces". */
+export function voiceFileUrl(voiceSlug: string, folder: string, file: string) {
+  return `/voice-files/${voiceSlug}/${folder}/${file}`;
 }
 
 /** A link into the post, at the second the film comes up when it is known. */
@@ -13,6 +24,26 @@ export function postUrlAt(url: string, startsAtSeconds: number | null) {
   const target = new URL(url);
   target.searchParams.set("t", `${startsAtSeconds}s`);
   return target.href;
+}
+
+/**
+ * How long a post stays on each title: until the next one starts, or the post
+ * ends. Null where a start or the post's length is unknown.
+ */
+export function secondsOnEach(
+  starts: readonly (number | null)[],
+  durationSeconds: number | null,
+): (number | null)[] {
+  if (durationSeconds === null) return starts.map(() => null);
+  return starts.map((start) => {
+    if (start === null) return null;
+    const later = starts.flatMap((other) => (other !== null && other > start ? other : []));
+    return Math.min(durationSeconds, ...later) - start;
+  });
+}
+
+export function minutesText(seconds: number) {
+  return `${Math.max(1, Math.round(seconds / 60))} min`;
 }
 
 export function timestampText(seconds: number) {

@@ -2,10 +2,19 @@
 import { Link } from "@void/vue";
 import type { TalkingVoice } from "@/domain/voices/voices";
 import { postUrlAt, timestampText } from "@/shared/voices";
+import QuoteCard from "./QuoteCard.vue";
 
-defineProps<{ voice: TalkingVoice }>();
+const props = defineProps<{ voice: TalkingVoice }>();
 
-function detailsText(mention: TalkingVoice["mentions"][number]) {
+type Mention = TalkingVoice["mentions"][number];
+
+function postHref(mention: Mention) {
+  return mention.postSlug
+    ? `/voices/${props.voice.slug}/${mention.postSlug}`
+    : postUrlAt(mention.url, mention.startsAtSeconds);
+}
+
+function detailsText(mention: Mention) {
   return [
     mention.startsAtSeconds === null ? null : `at ${timestampText(mention.startsAtSeconds)}`,
     mention.featuring,
@@ -28,17 +37,28 @@ function detailsText(mention: TalkingVoice["mentions"][number]) {
       </Link>
     </h2>
     <ul class="flex flex-col divide-y divide-border border-y border-border">
-      <li v-for="mention in voice.mentions" :key="mention.postId" class="flex flex-col gap-1 py-3">
-        <a
-          :href="postUrlAt(mention.url, mention.startsAtSeconds)"
-          class="self-start rounded text-sm text-fg-muted hover:text-accent transition-colors focus-ring"
-        >
-          {{ mention.postTitle }}
-        </a>
-        <p v-if="mention.quote" class="max-w-prose text-sm leading-relaxed text-fg">
-          “{{ mention.quote }}”
-        </p>
-        <p v-if="detailsText(mention)" class="text-xs text-fg-subtle">{{ detailsText(mention) }}</p>
+      <li v-for="mention in voice.mentions" :key="mention.postId" class="flex flex-col gap-6 py-4">
+        <div class="flex flex-col gap-1">
+          <h3>
+            <component
+              :is="mention.postSlug ? Link : 'a'"
+              :href="postHref(mention)"
+              class="rounded text-sm text-fg-muted hover:text-accent transition-colors focus-ring"
+            >
+              {{ mention.postTitle }}
+            </component>
+          </h3>
+          <p v-if="detailsText(mention)" class="text-xs text-fg-subtle">
+            {{ detailsText(mention) }}
+          </p>
+        </div>
+        <QuoteCard
+          v-for="quote in mention.quotes"
+          :key="quote.id"
+          :quote="quote"
+          :post-url="mention.url"
+          :language="voice.language"
+        />
       </li>
     </ul>
   </section>

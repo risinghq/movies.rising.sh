@@ -5,6 +5,28 @@
   "about": "A Spanish podcast that spends each episode on one director, genre or story.",
   "url": "https://www.youtube.com/channel/UC_LQrLv47K0Fd3k2MB1kBRQ",
   "language": "es",
+  "hosts": [
+    {
+      "slug": "arturo-gonzalez-campos",
+      "name": "Arturo González-Campos",
+      "face": "arturo-gonzalez-campos.jpg"
+    },
+    {
+      "slug": "rodrigo-cortes",
+      "name": "Rodrigo Cortés",
+      "face": "rodrigo-cortes.jpg"
+    },
+    {
+      "slug": "juan-gomez-jurado",
+      "name": "Juan Gómez-Jurado",
+      "face": "juan-gomez-jurado.jpg"
+    },
+    {
+      "slug": "javier-cansado",
+      "name": "Javier Cansado",
+      "face": "javier-cansado.jpg"
+    }
+  ],
   "titles": {
     "movie:601": {
       "title": "E.T. the Extra-Terrestrial",
@@ -1080,6 +1102,16 @@
       "title": "Spirited Away",
       "releaseDate": "2001-07-20",
       "posterPath": "/jUo8cNmU400WtZiJss45HNXlQ2e.jpg"
+    },
+    "movie:12429": {
+      "title": "Ponyo",
+      "releaseDate": "2008-07-19",
+      "posterPath": "/yp8vEZflGynlEylxEesbYasc06i.jpg"
+    },
+    "movie:149870": {
+      "title": "The Wind Rises",
+      "releaseDate": "2013-07-20",
+      "posterPath": "/jfwSexzlIzaOgxP9A8bTA6t8YYb.jpg"
     },
     "movie:4935": {
       "title": "Howl's Moving Castle",
@@ -2909,7 +2941,7 @@
   },
   "posts": [
     {
-      "title": "NAVIDAD",
+      "title": "Navidad",
       "url": "https://www.youtube.com/watch?v=wxpN4s04xBs",
       "publishedOn": "2026-12-10",
       "mentions": [
@@ -2964,7 +2996,7 @@
       ]
     },
     {
-      "title": "SAM RAIMI 2",
+      "title": "Sam Raimi 2",
       "url": "https://www.youtube.com/watch?v=IgOYpu7Ott8",
       "publishedOn": "2026-11-27",
       "mentions": [
@@ -3034,7 +3066,7 @@
       ]
     },
     {
-      "title": "DESIERTOS",
+      "title": "Desiertos",
       "url": "https://www.youtube.com/watch?v=ntZbhWViT0Y",
       "publishedOn": "2026-09-18",
       "mentions": [
@@ -3077,7 +3109,7 @@
       ]
     },
     {
-      "title": "SPIELBERG 8",
+      "title": "Spielberg 8",
       "url": "https://www.youtube.com/watch?v=yCFdbizT75Q",
       "publishedOn": "2026-06-12",
       "mentions": [
@@ -3112,7 +3144,7 @@
       ]
     },
     {
-      "title": "MONOS",
+      "title": "Monos",
       "url": "https://www.youtube.com/watch?v=zFaNVAwczzg",
       "publishedOn": "2026-05-14",
       "mentions": [
@@ -3151,7 +3183,7 @@
       ]
     },
     {
-      "title": "FRITZ LANG 2",
+      "title": "Fritz Lang 2",
       "url": "https://www.youtube.com/watch?v=wYnXhJqXqVE",
       "publishedOn": "2026-05-05",
       "mentions": [
@@ -3194,7 +3226,7 @@
       ]
     },
     {
-      "title": "HERMANOS GRIMM",
+      "title": "Hermanos Grimm",
       "url": "https://www.youtube.com/watch?v=-NWE-L1d35E",
       "publishedOn": "2026-03-12",
       "mentions": [
@@ -3205,7 +3237,7 @@
       ]
     },
     {
-      "title": "KUROSAWA 5",
+      "title": "Kurosawa 5",
       "url": "https://www.youtube.com/watch?v=GTfiJsAoswc",
       "publishedOn": "2026-02-06",
       "mentions": [
@@ -3236,7 +3268,7 @@
       ]
     },
     {
-      "title": "FIN DEL MUNDO",
+      "title": "Fin del mundo",
       "url": "https://www.youtube.com/watch?v=ZUEwYgtpSUA",
       "publishedOn": "2026-01-27",
       "mentions": [
@@ -3330,7 +3362,7 @@
       ]
     },
     {
-      "title": "KUROSAWA 4",
+      "title": "Kurosawa 4",
       "url": "https://www.youtube.com/watch?v=G1S7OG0vHRU",
       "publishedOn": "2025-11-20",
       "mentions": [
@@ -3392,7 +3424,7 @@
       ]
     },
     {
-      "title": "JUICIOS",
+      "title": "Juicios",
       "url": "https://www.youtube.com/watch?v=kJbrARQdmFM",
       "publishedOn": "2025-03-10",
       "mentions": [
@@ -3515,7 +3547,7 @@
       ]
     },
     {
-      "title": "KUROSAWA 3",
+      "title": "Kurosawa 3",
       "url": "https://www.youtube.com/watch?v=incGUw_HtIA",
       "publishedOn": "2025-02-13",
       "mentions": [
@@ -3546,7 +3578,7 @@
       ]
     },
     {
-      "title": "TIM BURTON 2",
+      "title": "Tim Burton 2",
       "url": "https://www.youtube.com/watch?v=6jpUaVSnLyI",
       "publishedOn": "2024-12-12",
       "mentions": [
@@ -3573,7 +3605,7 @@
       ]
     },
     {
-      "title": "TIM BURTON",
+      "title": "Tim Burton",
       "url": "https://www.youtube.com/watch?v=4lApHiYeRls",
       "publishedOn": "2024-11-14",
       "mentions": [
@@ -3642,7 +3674,7 @@
       ]
     },
     {
-      "title": "KUROSAWA 2",
+      "title": "Kurosawa 2",
       "url": "https://www.youtube.com/watch?v=XlLjM8kZjpU",
       "publishedOn": "2024-06-10",
       "mentions": [
@@ -3673,7 +3705,7 @@
       ]
     },
     {
-      "title": "TARANTINO 3",
+      "title": "Tarantino 3",
       "url": "https://www.youtube.com/watch?v=13eGn4njnbk",
       "publishedOn": "2024-04-12",
       "mentions": [
@@ -3696,7 +3728,7 @@
       ]
     },
     {
-      "title": "AGATHA CHRISTIE",
+      "title": "Agatha Christie",
       "url": "https://www.youtube.com/watch?v=O00gkLZUKNc",
       "publishedOn": "2024-03-06",
       "mentions": [
@@ -3711,7 +3743,7 @@
       ]
     },
     {
-      "title": "KUROSAWA",
+      "title": "Kurosawa",
       "url": "https://www.youtube.com/watch?v=_wE-FfGOnCM",
       "publishedOn": "2024-02-09",
       "mentions": [
@@ -3815,7 +3847,7 @@
       ]
     },
     {
-      "title": "TARANTINO 2",
+      "title": "Tarantino 2",
       "url": "https://www.youtube.com/watch?v=2gQwtyARWLY",
       "publishedOn": "2023-09-22",
       "mentions": [
@@ -3842,7 +3874,7 @@
       ]
     },
     {
-      "title": "somos lo que comemos vol. III",
+      "title": "Somos lo que comemos (Vol. III)",
       "url": "https://www.youtube.com/watch?v=M8gTZz9C6DA",
       "publishedOn": "2023-07-24",
       "mentions": [
@@ -4669,7 +4701,7 @@
       ]
     },
     {
-      "title": "no te metas (Vol. II)",
+      "title": "Con mi peli no te metas (Vol. II)",
       "url": "https://www.youtube.com/watch?v=tleTTXMOolQ",
       "publishedOn": "2020-04-06",
       "mentions": [
@@ -5633,12 +5665,20 @@
           "startsAtSeconds": 6160
         },
         {
+          "title": "movie:12429",
+          "startsAtSeconds": 6586
+        },
+        {
           "title": "movie:4935",
           "startsAtSeconds": 6730
         },
         {
           "title": "movie:37933",
           "startsAtSeconds": 6996
+        },
+        {
+          "title": "movie:149870",
+          "startsAtSeconds": 7125
         }
       ]
     },

@@ -1,6 +1,6 @@
 import { defineHandler } from "void";
 import { listIndexedSlugs } from "@/domain/catalog/media";
-import { listVoices } from "@/domain/voices/voices";
+import { listPostPaths, listVoices } from "@/domain/voices/voices";
 
 // The sitemap protocol allows 50,000 URLs per file.
 const MAX_URLS = 50_000;
@@ -8,8 +8,8 @@ const CACHE_SECONDS = 60 * 60;
 
 export const GET = defineHandler(async (c) => {
   const origin = new URL(c.req.url).origin;
-  const voices = await listVoices();
-  const voicePaths = ["/explore", ...voices.map((voice) => `/voices/${voice.slug}`)];
+  const [voices, postPaths] = await Promise.all([listVoices(), listPostPaths()]);
+  const voicePaths = ["/explore", ...voices.map((voice) => `/voices/${voice.slug}`), ...postPaths];
   const slugs = await listIndexedSlugs(MAX_URLS - voicePaths.length);
   const mediaPaths = slugs.map((slug) => `/media/${encodeURIComponent(slug)}`);
   const urls = [...voicePaths, ...mediaPaths].map(

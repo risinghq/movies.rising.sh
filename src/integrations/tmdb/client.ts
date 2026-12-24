@@ -1,4 +1,5 @@
 import { env } from "void/env";
+import { edgeCache } from "@/shared/edge-cache";
 
 const TMDB_BASE = "https://api.themoviedb.org/3";
 
@@ -37,10 +38,6 @@ export async function tmdbFetch<T>(path: string, params: Record<string, string> 
 // of edge staleness is invisible to them. Outside Workers (tests, scripts)
 // there is no `caches.default` and every call reaches TMDB.
 const EDGE_TTL_SECONDS = 6 * 60 * 60;
-
-function edgeCache(): Cache | undefined {
-  return (globalThis as { caches?: { default?: Cache } }).caches?.default;
-}
 
 function cachedResponse(body: string): Response {
   return new Response(body, {

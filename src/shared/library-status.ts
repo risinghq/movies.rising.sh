@@ -10,6 +10,12 @@ export const LIBRARY_STATUS_LABELS: Record<LibraryStatus, string> = {
   dropped: "dropped",
 };
 
+/** The mark on a title's card. A completed title reads as "watched". */
+export function trackedText(status: LibraryStatus | null): string | undefined {
+  if (!status) return undefined;
+  return status === "completed" ? "watched" : LIBRARY_STATUS_LABELS[status];
+}
+
 export function parseLibraryStatus(value: unknown): LibraryStatus | null {
   return LIBRARY_STATUSES.find((status) => status === value) ?? null;
 }

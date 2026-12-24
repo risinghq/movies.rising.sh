@@ -1,7 +1,8 @@
-import { and, asc, desc, eq, inArray, sql } from "drizzle-orm";
+import { and, asc, desc, eq, inArray, isNotNull, sql } from "drizzle-orm";
 import { db } from "void/db";
 import { libraryEntries, media, mentions, posts, voices, watchEvents } from "@schema";
 import { selectByIds } from "@/db/kernel";
+import { listTitleQuotes } from "./quotes";
 
 export type Voice = typeof voices.$inferSelect;
 export type Post = typeof posts.$inferSelect;
@@ -40,6 +41,25 @@ export async function listPosts(
     .offset(page.offset);
 }
 
+export async function findPost(voiceSlug: string, slug: string): Promise<Post | null> {
+  const rows = await db
+    .select()
+    .from(posts)
+    .where(and(eq(posts.voiceSlug, voiceSlug), eq(posts.slug, slug)))
+    .limit(1);
+  return rows[0] ?? null;
+}
+
+/** The address of every post that has a page. */
+export async function listPostPaths(): Promise<string[]> {
+  const rows = await db
+    .select({ voiceSlug: posts.voiceSlug, slug: posts.slug })
+    .from(posts)
+    .where(isNotNull(posts.slug))
+    .orderBy(asc(posts.voiceSlug), asc(posts.position));
+  return rows.map(({ voiceSlug, slug }) => `/voices/${voiceSlug}/${slug}`);
+}
+
 export async function listPostsByIds(ids: readonly string[]): Promise<Post[]> {
   const rows = await selectByIds(ids, (batch) =>
     db.select().from(posts).where(inArray(posts.id, batch)),
@@ -53,7 +73,6 @@ export async function listPostTitles(postIds: readonly string[]) {
       .select({
         postId: mentions.postId,
         position: mentions.position,
-        quote: mentions.quote,
         startsAtSeconds: mentions.startsAtSeconds,
         mediaId: media.id,
         mediaType: media.mediaType,
@@ -63,6 +82,7 @@ export async function listPostTitles(postIds: readonly string[]) {
         posterPath: media.posterPath,
         releaseDate: media.releaseDate,
         voteAverage: media.voteAverage,
+        overview: media.overview,
       })
       .from(mentions)
       .innerJoin(media, eq(mentions.mediaId, media.id))
@@ -99,19 +119,19 @@ export async function listVoiceProgress(voiceSlug: string, userId: string) {
     .orderBy(asc(posts.position));
 }
 
-type MediaMention = Awaited<ReturnType<typeof listMediaMentions>>[number];
+type QuotedMention = Awaited<ReturnType<typeof listQuotedMentions>>[number];
 
 async function listMediaMentions(mediaId: string) {
   return db
     .select({
       voice: { slug: voices.slug, name: voices.name, language: voices.language },
       postId: posts.id,
+      postSlug: posts.slug,
       postTitle: posts.title,
       url: posts.url,
       publishedBy: posts.publishedBy,
       publishedOn: posts.publishedOn,
       featuring: posts.featuring,
-      quote: mentions.quote,
       startsAtSeconds: mentions.startsAtSeconds,
     })
     .from(mentions)
@@ -137,15 +157,33 @@ export async function listTalkingVoiceNames(mediaId: string): Promise<string[]> 
   return rows.map((row) => row.name);
 }
 
-/** Who talked about a title, the voice with the most mentions first. */
+/** A title's mentions, the most quoted first. */
+async function listQuotedMentions(mediaId: string) {
+  const mediaMentions = await listMediaMentions(mediaId);
+  const quotes = await listTitleQuotes(
+    mediaId,
+    mediaMentions.map((mention) => mention.postId),
+  );
+  return mediaMentions
+    .map((mention) => ({
+      ...mention,
+      quotes: quotes.filter((quote) => quote.postId === mention.postId),
+    }))
+    .sort((a, b) => b.quotes.length - a.quotes.length);
+}
+
+const quoteCount = (group: readonly QuotedMention[]) =>
+  group.reduce((count, mention) => count + mention.quotes.length, 0);
+
+/** Who talked about a title: the most quoted voice first, then the one with the most mentions. */
 export async function listTalk(mediaId: string) {
-  const byVoice = new Map<string, MediaMention[]>();
-  for (const mention of await listMediaMentions(mediaId)) {
+  const byVoice = new Map<string, QuotedMention[]>();
+  for (const mention of await listQuotedMentions(mediaId)) {
     const group = byVoice.get(mention.voice.slug);
     if (group) group.push(mention);
     else byVoice.set(mention.voice.slug, [mention]);
   }
   return [...byVoice.values()]
-    .sort((a, b) => b.length - a.length)
+    .sort((a, b) => quoteCount(b) - quoteCount(a) || b.length - a.length)
     .map((group) => ({ ...group[0].voice, mentions: group }));
 }

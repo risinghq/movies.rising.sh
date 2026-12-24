@@ -1,0 +1,248 @@
+{
+  "durationSeconds": 7360,
+  "hosts": [
+    "arturo-gonzalez-campos",
+    "rodrigo-cortes",
+    "juan-gomez-jurado",
+    "javier-cansado"
+  ],
+  "quotes": [
+    {
+      "title": "movie:81",
+      "host": "juan-gomez-jurado",
+      "text": "Es una gran película para mí, a mí me gusta mucho. Pero es imperfecta. Es imperfecta, entre otras cosas, porque ni siquiera sabía a dónde iba a llevar ese manga que iba escribiendo.",
+      "context": "Miyazaki empezó la película sin haber terminado el manga.",
+      "clip": "nausicaa-juan-imperfecta",
+      "startsAtSeconds": 2369
+    },
+    {
+      "title": "movie:81",
+      "host": "arturo-gonzalez-campos",
+      "text": "Yo he querido crear a mujeres que puedan tener un compañero, pero que no necesiten un salvador.",
+      "context": "Sobre las heroínas de Miyazaki, citando al director.",
+      "clip": "nausicaa-arturo-salvador",
+      "startsAtSeconds": 2673
+    },
+    {
+      "title": "movie:10515",
+      "host": "rodrigo-cortes",
+      "text": "Aquí no podían decir los niños: «Mamá, quiero ver la de las nubes de Laputa».",
+      "context": "El castillo de la película se llama Laputa. El doblaje de España lo cambió por «Lapuntu».",
+      "clip": "castle-rodrigo-nombre",
+      "startsAtSeconds": 3230,
+      "after": [
+        {
+          "host": "juan-gomez-jurado",
+          "text": "La punta, la punta, punta."
+        }
+      ]
+    },
+    {
+      "title": "movie:10515",
+      "host": "rodrigo-cortes",
+      "text": "Técnicamente muestra un salto enorme de calidad, pero aún no llega a la profundidad que después desarrollará Miyazaki con obras ulteriores.",
+      "context": "Comparada con las películas posteriores de Miyazaki.",
+      "clip": "castle-rodrigo-salto",
+      "startsAtSeconds": 3318
+    },
+    {
+      "title": "movie:12477",
+      "host": "arturo-gonzalez-campos",
+      "text": "No te lo voy a perdonar jamás. No se puede hacer una película de animación… ¡De animación! Yo soy un niño.",
+      "context": "A Takahata, el director.",
+      "clip": "fireflies-arturo-perdonar",
+      "startsAtSeconds": 3360
+    },
+    {
+      "title": "movie:12477",
+      "host": "rodrigo-cortes",
+      "text": "Literalmente la película más triste que he visto nunca.",
+      "context": "Arturo cuenta que, ya de mayor, le sigue dejando hecho polvo.",
+      "clip": "fireflies-rodrigo-triste",
+      "startsAtSeconds": 3398,
+      "before": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Ahora la veo de mayor, y yo ya he superado lo de la madre de Dumbo y yo ya estoy bien."
+        },
+        {
+          "host": null,
+          "text": "Pues yo no lo he hecho."
+        }
+      ],
+      "after": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Jamás, efectivamente."
+        }
+      ]
+    },
+    {
+      "title": "movie:12477",
+      "host": "rodrigo-cortes",
+      "text": "Los últimos minutos simplemente te rompen el alma en pedazos. Y al día siguiente, después de ver la película, estás duchándote y diciendo: «¿Y yo por qué estoy llorando?».",
+      "context": "Un niño cuida de su hermana pequeña durante los bombardeos de Kobe.",
+      "clip": "fireflies-rodrigo-llorando",
+      "startsAtSeconds": 3536
+    },
+    {
+      "title": "movie:12477",
+      "host": "arturo-gonzalez-campos",
+      "text": "«…fue el día en que yo morí». Y te estoy diciendo que la película acaba de empezar.",
+      "context": "Le cuenta a Cansado, que no la ha visto, cómo empieza.",
+      "clip": "fireflies-arturo-primera-frase",
+      "startsAtSeconds": 3569
+    },
+    {
+      "title": "movie:8392",
+      "host": "arturo-gonzalez-campos",
+      "text": "Yo con Totoro siento una sensación muy absurda, que es lo largos que me parecían los veranos cuando yo era niño.",
+      "context": "Para él, la película transmite sensaciones más que contar una historia.",
+      "clip": "totoro-arturo-veranos",
+      "startsAtSeconds": 4505
+    },
+    {
+      "title": "movie:8392",
+      "host": "juan-gomez-jurado",
+      "text": "Una de las mejores escenas de la historia del cine para mí: el momento de la parada de autobús.",
+      "context": "Satsuki espera el autobús con su hermana dormida y aparece Totoro.",
+      "clip": "totoro-juan-parada",
+      "startsAtSeconds": 4574
+    },
+    {
+      "title": "movie:11621",
+      "host": "arturo-gonzalez-campos",
+      "text": "«Si eres un cerdo y no vuelas, solo eres un cerdo». Esa frase me parece tan prodigiosa, me parece tan maravillosa, me parece tan gloriosa.",
+      "context": "Cita la frase más conocida de la película.",
+      "clip": "porco-arturo-cerdo",
+      "startsAtSeconds": 4754
+    },
+    {
+      "title": "movie:11621",
+      "host": "rodrigo-cortes",
+      "text": "Probablemente sea mi película favorita de Ghibli. La película que más me gustó cuando la vi, que me descubrió un mundo único. No había visto una animación tan bella nunca.",
+      "clip": "porco-rodrigo-favorita",
+      "startsAtSeconds": 4938
+    },
+    {
+      "title": "movie:11621",
+      "host": "juan-gomez-jurado",
+      "text": "Lo que de verdad importa es que Porco se ve a sí mismo como una persona que no merece compartir el mundo de los humanos.",
+      "context": "Por qué el protagonista se convirtió en cerdo.",
+      "clip": "porco-juan-levedad",
+      "startsAtSeconds": 5307
+    },
+    {
+      "title": "movie:15283",
+      "host": "rodrigo-cortes",
+      "text": "No diré que funcione particularmente como comedia, pero es de las más delirantes que he visto jamás.",
+      "clip": "pompoko-rodrigo-delirante",
+      "startsAtSeconds": 5395
+    },
+    {
+      "title": "movie:15283",
+      "host": "rodrigo-cortes",
+      "text": "No es tan fácil poner para un niño de siete años de Wisconsin… la madre: «Mira, Juanito, mira esta película, que está muy bien, porque vas a ver que con las pelotas de los animales hacen unas cosas, unas transformaciones».",
+      "context": "Los mapaches de la película se transforman usando los testículos.",
+      "clip": "pompoko-rodrigo-wisconsin",
+      "startsAtSeconds": 5541,
+      "before": [
+        {
+          "host": "juan-gomez-jurado",
+          "text": "No ha conseguido trascender fronteras como otras películas del estudio Ghibli."
+        }
+      ],
+      "after": [
+        {
+          "host": null,
+          "text": "Te digo que es de las películas que mejor estamos vendiendo."
+        }
+      ]
+    },
+    {
+      "title": "movie:128",
+      "host": "rodrigo-cortes",
+      "text": "Esta es la película más perfecta y la que lleva más lejos el arte de la animación en toda la etapa Ghibli. De alguna manera, la que demuestra a dónde quería llegar Miyazaki.",
+      "clip": "mononoke-rodrigo-perfecta",
+      "startsAtSeconds": 5786
+    },
+    {
+      "title": "movie:4935",
+      "host": "rodrigo-cortes",
+      "text": "Es una película que tira bastante de ordenador. Eso se nota mucho, por ejemplo, en el movimiento del castillo ambulante, lo cual no es particularmente expresivo, no funciona muy bien.",
+      "context": "Sobre la animación por ordenador en el estudio.",
+      "clip": "howl-rodrigo-movimiento",
+      "startsAtSeconds": 5896
+    },
+    {
+      "title": "movie:128",
+      "host": "juan-gomez-jurado",
+      "text": "Ninguno de los bandos tiene razón. Ninguno de los bandos consigue su propósito. Y todos los bandos estaban justificados. Y eso es precioso.",
+      "context": "Sobre los personajes enfrentados de la película.",
+      "clip": "mononoke-juan-bandos",
+      "startsAtSeconds": 6064
+    },
+    {
+      "title": "movie:129",
+      "host": "javier-cansado",
+      "text": "Yo pensaba que la película más bella que he visto en mi vida era Días del cielo, de Malick. Pero viendo ayer El viaje de Chihiro me volvió loco.",
+      "context": "La vio el día antes de grabar.",
+      "clip": "spirited-cansado-bella",
+      "startsAtSeconds": 6214
+    },
+    {
+      "title": "movie:129",
+      "host": "javier-cansado",
+      "text": "La sensación que tengo, del refractario que soy a la animación… Quizá empiece a ver Los Simpson a partir de ahora.",
+      "context": "De niño le daban miedo los dibujos animados.",
+      "clip": "spirited-cansado-simpson",
+      "startsAtSeconds": 6328
+    },
+    {
+      "title": "movie:129",
+      "host": "juan-gomez-jurado",
+      "text": "La película donde creo que Miyazaki lleva al máximo toda su intencionalidad.",
+      "context": "Miyazaki recupera el sintoísmo y la antigua tradición japonesa.",
+      "clip": "spirited-juan-imprescindible",
+      "startsAtSeconds": 6356
+    },
+    {
+      "title": "movie:12429",
+      "host": "rodrigo-cortes",
+      "text": "Te limpia por dentro, te enfrenta a almas muy puras, y es muy difícil no ver con una sonrisa constante, pero además con una sonrisa realmente bonita.",
+      "context": "Una de sus tres favoritas del estudio.",
+      "clip": "ponyo-rodrigo-limpia",
+      "startsAtSeconds": 6627
+    },
+    {
+      "title": "movie:4935",
+      "host": "arturo-gonzalez-campos",
+      "text": "Es otra maravilla, es una auténtica delicia. Aunque es verdad que, claro, cuando vienes de Chihiro y cuando vienes de Mononoke es muy difícil continuar la burrada que has visto. La burrada visual.",
+      "context": "Vio seguidas las películas del estudio para preparar el programa.",
+      "clip": "howl-arturo-dificil",
+      "startsAtSeconds": 6746
+    },
+    {
+      "title": "movie:37933",
+      "host": "arturo-gonzalez-campos",
+      "text": "Miyazaki le echa la bronca, porque dice el hijo: «Papá, yo también quiero dirigir». Y hace semejante truño. Y le dice Miyazaki: «La última vez que te dejo el coche».",
+      "context": "La dirigió Goro, el hijo de Miyazaki.",
+      "clip": "earthsea-arturo-hijo",
+      "startsAtSeconds": 6999,
+      "after": [
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Es un poco: si no sabes torear, ¿para qué te metes?"
+        }
+      ]
+    },
+    {
+      "title": "movie:149870",
+      "host": "arturo-gonzalez-campos",
+      "text": "El viento se levanta es una preciosidad, es un bofetón visual y es, sin duda, la vida de Miyazaki. Ahí está todo.",
+      "context": "Miyazaki había anunciado que sería su última película.",
+      "clip": "windrises-arturo-vida",
+      "startsAtSeconds": 7132
+    }
+  ]
+}

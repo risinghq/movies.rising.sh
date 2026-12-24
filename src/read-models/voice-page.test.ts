@@ -1,17 +1,19 @@
 import { sql } from "drizzle-orm";
 import { db } from "void/db";
 import { beforeEach, describe, expect, it } from "vite-plus/test";
-import { voiceStatements, type VoiceFile } from "../../scripts/voice-file";
-import { findVoice, listTalk, type Voice } from "@/domain/voices/voices";
+import type { Talk, VoiceSource } from "../../scripts/voice-file";
+import { voiceStatements } from "../../scripts/voice-sql";
+import { listMediaNeedingDetails } from "@/domain/catalog/media";
+import { findPost, findVoice, listTalk, type Voice } from "@/domain/voices/voices";
 import type { PostFilter } from "@/shared/voices";
 import { resetDb } from "@/test/d1";
 import { addEntry, addMedia, addUser, addWatch } from "@/test/fixtures";
-import { loadVoicePage, POSTS_PER_PAGE } from "./voice-page";
+import { loadPostPage, loadVoicePage, POSTS_PER_PAGE } from "./voice-page";
 
 const movieKey = (tmdbId: number) => `movie:${tmdbId}`;
 
 /** One post for each list of TMDB ids, titled "post 1", "post 2" and so on. */
-function voiceFile(slug: string, posts: number[][]): VoiceFile {
+function voiceFile(slug: string, posts: number[][]): VoiceSource {
   return {
     slug,
     name: slug,
@@ -32,10 +34,59 @@ function voiceFile(slug: string, posts: number[][]): VoiceFile {
       url: `https://example.test/${index + 1}`,
       mentions: ids.map((id) => ({ title: movieKey(id), quote: "it's great" })),
     })),
+    hosts: [],
+    talks: new Map(),
   };
 }
 
-async function load(file: VoiceFile): Promise<Voice> {
+/** A show with one post about films 1 and 2, where Ana and Leo talk. */
+function talkShow(): VoiceSource {
+  const show = voiceFile("show", [[1, 2]]);
+  const [post] = show.posts;
+  const talk: Talk = {
+    durationSeconds: 1000,
+    hosts: ["ana"],
+    quotes: [
+      {
+        title: movieKey(2),
+        host: "ana",
+        text: "second",
+        clip: "two",
+        startsAtSeconds: 700,
+        before: [{ host: "leo", text: "and this one?" }],
+        after: [{ host: null, text: "right" }],
+      },
+      {
+        title: movieKey(1),
+        host: "leo",
+        text: "first",
+        clip: "one",
+        startsAtSeconds: 150,
+        before: [],
+        after: [],
+      },
+    ],
+  };
+  return {
+    ...show,
+    hosts: [
+      { slug: "ana", name: "Ana", face: "ana.jpg" },
+      { slug: "leo", name: "Leo", face: "leo.jpg" },
+    ],
+    posts: [
+      {
+        ...post,
+        mentions: [
+          { title: movieKey(1), startsAtSeconds: 100 },
+          { title: movieKey(2), startsAtSeconds: 600 },
+        ],
+      },
+    ],
+    talks: new Map([["post-1", talk]]),
+  };
+}
+
+async function load(file: VoiceSource): Promise<Voice> {
   for (const statement of voiceStatements(file, 1)) await db.run(sql.raw(statement));
   const voice = await findVoice(file.slug);
   if (!voice) throw new Error(`${file.slug} was not loaded`);
@@ -61,8 +112,17 @@ describe("loading a voice", () => {
     expect(post.titles[0]).toMatchObject({
       title: "Catalogue title",
       posterPath: "/1.jpg",
-      quote: "it's great",
+      quotes: [{ text: "it's great", speaker: null, audio: null }],
     });
+  });
+
+  it("asks for the details of the titles its hosts talk about, and of no other", async () => {
+    await load(talkShow());
+    await load(voiceFile("no-talk", [[3]]));
+
+    const due = await listMediaNeedingDetails(1000, 10);
+
+    expect(new Set(due.map((media) => media.tmdbId))).toEqual(new Set([1, 2]));
   });
 
   it("replaces the voice's earlier posts", async () => {
@@ -105,6 +165,30 @@ describe("loadVoicePage", () => {
 
     expect(second.pageCount).toBe(2);
     expect(second.posts.map((post) => post.title)).toEqual([`post ${POSTS_PER_PAGE + 1}`]);
+  });
+});
+
+describe("loadPostPage", () => {
+  it("gives each title its quotes, its speakers and its share of the talk", async () => {
+    const voice = await load(talkShow());
+    const post = await findPost("show", "post-1");
+    if (!post) throw new Error("the post has no page");
+
+    const page = await loadPostPage(voice, post, null);
+
+    const leo = { name: "Leo", face: "/voice-files/show/faces/leo.jpg" };
+    const ana = { name: "Ana", face: "/voice-files/show/faces/ana.jpg" };
+    expect(page.hosts).toEqual([ana]);
+    expect(page.titles.map((title) => title.talkSeconds)).toEqual([500, 400]);
+    expect(page.titles[0].quotes).toMatchObject([{ text: "first", speaker: leo }]);
+    expect(page.titles[1].quotes).toMatchObject([
+      {
+        speaker: ana,
+        audio: "/voice-files/show/post-1/two.m4a",
+        before: [{ speaker: leo, text: "and this one?" }],
+        after: [{ speaker: null, text: "right" }],
+      },
+    ]);
   });
 });
 

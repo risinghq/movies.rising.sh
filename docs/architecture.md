@@ -186,18 +186,32 @@ that ends the slug names someone whose own slug matches.
 ## Voices
 
 A voice is a show or a person with something to say about films. A voice has
-posts, such as episodes, videos or interviews, and a post mentions titles, each
-with an optional quote and start time. A post belongs to the voice that speaks;
-`publishedBy` names the channel when that is someone else's. A voice with a
-`personTmdbId` is also on TMDB, and its page and the person page link to each
-other.
+posts, such as episodes, videos or interviews. A post mentions titles, each with
+an optional start time, and holds quotes about them. A post belongs to the voice
+that speaks; `publishedBy` names the channel when that is someone else's. A
+voice with a `personTmdbId` is also on TMDB, and its page and the person page
+link to each other.
 
-Each file in `db/voices/` holds one voice and is the source of its rows.
-[`scripts/voice-file.ts`](../scripts/voice-file.ts) defines the format. Loading
-a file replaces every row of its voice, so post ids do not survive a load and no
-other table may refer to one. A title the catalogue lacks is stored with the
-`known` tier, which is never refreshed in the background. The voice row carries
+A show can name its hosts. Each post of such a show has a page at
+`/voices/<voice>/<post>`, whose address comes from the post's title. A quote
+there has a host, an audio clip, and what others say around it. A line whose
+speaker is unknown has no host, and the page shows it without a name.
+
+Each file in `db/voices/` holds one voice and is the source of its rows. The
+quotes of a post with a page are in `db/voices/talk/<voice>/<post>.json`.
+[`scripts/voice-file.ts`](../scripts/voice-file.ts) defines both formats.
+Loading a voice replaces every row it has, so post ids do not survive a load and
+only `mentions` and `quotes`, which are replaced with them, may refer to one. A
+title the catalogue lacks is stored with the `known` tier, which is never
+refreshed in the background. A title in a talk file joins the `indexed` tier, so
+the refresh job fetches the summary its post's page shows. The voice row carries
 its counts and cover posters, so `/explore` reads one row for each voice.
+
+Clips and hosts' faces are in the `STORAGE` bucket under
+`voices/<voice>/<post or faces>/`, and
+[`routes/voice-files/`](../routes/voice-files/[voice]/[folder]/[file].ts) serves
+them. [`useClipPlayer`](../src/composables/useClipPlayer.ts) plays every clip
+through one audio element, so starting one stops the other.
 
 A title counts as seen when it has a play or its filed status is completed. An
 episode is ready when every title it mentions is seen.
