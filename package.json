@@ -21,7 +21,7 @@
     "fixtures:trending": "bun --env-file .env scripts/fetch-metadata.ts --trending",
     "deploy": "vp exec void deploy --platform cloudflare",
     "release": "bun run check && bun run deploy",
-    "audit": "vp dlx fallow audit --format pr-comment-github --quiet"
+    "audit": "fallow audit --format pr-comment-github --quiet"
   },
   "dependencies": {
     "@better-auth/passkey": "1.7.30",
@@ -44,6 +44,7 @@
     "@iconify-json/lucide": "^1.2.165",
     "@types/bun": "^1.4.5",
     "eslint-plugin-regexp": "3.3.3",
+    "fallow": "4.0.0",
     "miniflare": "5.20261208.1",
     "typescript": "^7.0.2",
     "unocss": "^66.14.0",

@@ -24,7 +24,7 @@
     "eslint-plugin-regexp"
   ],
   "rules": {
-    "unused-exports": "warn",
-    "unused-files": "warn"
+    "unused-export": "warn",
+    "unused-file": "warn"
   }
 }
