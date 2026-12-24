@@ -1,11 +1,8 @@
 import { defineHandler } from "void";
 import { previewUrl } from "@/domain/soundtrack/deezer";
+import { edgeCache } from "@/shared/edge-cache";
 
 const CACHE_SECONDS = 24 * 60 * 60;
-
-function edgeCache(): Cache | undefined {
-  return (globalThis as { caches?: { default?: Cache } }).caches?.default;
-}
 
 // The clip is served from here, not from Deezer's signed URL: the URL expires,
 // and Safari will not play audio from a server that ignores Range requests,

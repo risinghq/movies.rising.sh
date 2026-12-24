@@ -6,9 +6,10 @@ import {
   type Post,
   type Voice,
 } from "@/domain/voices/voices";
+import { listPostQuotes, speakerOf } from "@/domain/voices/quotes";
 import { filedStatuses } from "@/domain/tracking/library-entries";
 import type { LibraryStatus } from "@/shared/library-status";
-import type { PostFilter } from "@/shared/voices";
+import { secondsOnEach, type PostFilter } from "@/shared/voices";
 
 export const POSTS_PER_PAGE = 12;
 
@@ -23,18 +24,51 @@ function memberProgress(rows: readonly ProgressRow[]) {
   };
 }
 
-async function withTitles(
-  pagePosts: Post[],
-  statusesOf: (mediaIds: string[]) => Promise<ReadonlyMap<string, LibraryStatus>>,
-) {
-  const titles = await listPostTitles(pagePosts.map((post) => post.id));
+type StatusLookup = (mediaIds: string[]) => Promise<ReadonlyMap<string, LibraryStatus>>;
+
+const guestStatuses: StatusLookup = async () => new Map();
+
+/** What a member filed each title as. A title they played counts as completed. */
+function memberStatuses(userId: string, seenIds: ReadonlySet<string>): StatusLookup {
+  return async (mediaIds) => {
+    const statuses = await filedStatuses(userId, mediaIds);
+    for (const id of mediaIds) if (seenIds.has(id)) statuses.set(id, "completed");
+    return statuses;
+  };
+}
+
+async function withTitles(pagePosts: Post[], statusesOf: StatusLookup) {
+  const postIds = pagePosts.map((post) => post.id);
+  const [titles, quotes] = await Promise.all([listPostTitles(postIds), listPostQuotes(postIds)]);
   const statuses = await statusesOf(titles.map((title) => title.mediaId));
   return pagePosts.map((post) => ({
     ...post,
     titles: titles
       .filter((title) => title.postId === post.id)
-      .map((title) => ({ ...title, status: statuses.get(title.mediaId) ?? null })),
+      .map((title) => ({
+        ...title,
+        status: statuses.get(title.mediaId) ?? null,
+        quotes: quotes.filter(
+          (quote) => quote.postId === post.id && quote.mediaId === title.mediaId,
+        ),
+      })),
   }));
+}
+
+/** One post with its titles, and who was there. */
+export async function loadPostPage(voice: Voice, post: Post, userId: string | null) {
+  const statusesOf = userId
+    ? memberStatuses(userId, memberProgress(await listVoiceProgress(voice.slug, userId)).seenIds)
+    : guestStatuses;
+  const [{ titles }] = await withTitles([post], statusesOf);
+  const talkSeconds = secondsOnEach(
+    titles.map((title) => title.startsAtSeconds),
+    post.durationSeconds,
+  );
+  return {
+    hosts: post.hostSlugs.flatMap((slug) => speakerOf(voice, slug) ?? []),
+    titles: titles.map((title, index) => ({ ...title, talkSeconds: talkSeconds[index] })),
+  };
 }
 
 const pageCountOf = (postCount: number) => Math.max(1, Math.ceil(postCount / POSTS_PER_PAGE));
@@ -43,7 +77,7 @@ const pageCountOf = (postCount: number) => Math.max(1, Math.ceil(postCount / POS
 async function loadGuestPage(voice: Voice, offset: number) {
   const pagePosts = await listPosts(voice.slug, { limit: POSTS_PER_PAGE, offset });
   return {
-    posts: await withTitles(pagePosts, async () => new Map()),
+    posts: await withTitles(pagePosts, guestStatuses),
     pageCount: pageCountOf(voice.postCount),
     filter: "all" as PostFilter,
     progress: null,
@@ -57,13 +91,8 @@ async function loadMemberPage(voice: Voice, userId: string, filter: PostFilter, 
       ? await listPostsByIds(readyPostIds.slice(offset, offset + POSTS_PER_PAGE))
       : await listPosts(voice.slug, { limit: POSTS_PER_PAGE, offset });
 
-  const statusesOf = async (mediaIds: string[]) => {
-    const statuses = await filedStatuses(userId, mediaIds);
-    for (const id of mediaIds) if (seenIds.has(id)) statuses.set(id, "completed");
-    return statuses;
-  };
   return {
-    posts: await withTitles(pagePosts, statusesOf),
+    posts: await withTitles(pagePosts, memberStatuses(userId, seenIds)),
     pageCount: pageCountOf(filter === "ready" ? readyPostIds.length : voice.postCount),
     filter,
     progress: { seenCount: seenIds.size, readyCount: readyPostIds.length },

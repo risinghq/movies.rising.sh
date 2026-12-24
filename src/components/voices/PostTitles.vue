@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed } from "vue";
-import type { Props as VoicePage } from "../../../pages/voices/[slug].server";
+import type { Props as VoicePage } from "../../../pages/voices/[slug]/index.server";
 import MediaCollection from "@/components/media/MediaCollection.vue";
 import MentionCard from "./MentionCard.vue";
 

@@ -87,8 +87,9 @@ reference at `node_modules/void/docs/reference/cli.md` for flags.
 
 ### Voices
 
-`db/voices/<slug>.json` holds what one show or person said about films. After
-adding or changing a file, load it:
+`db/voices/<slug>.json` holds what one show or person said about films, and
+`db/voices/talk/<slug>/<post>.json` the quotes of one post. After adding or
+changing a file, load its voice:
 
 ```sh
 bun run voices
@@ -98,6 +99,14 @@ bun run voices corridor-crew --remote
 Without a slug it loads every file. `--remote` loads the deployed database, and
 a deploy does not do it for you. Anonymous visitors may see the previous version
 for up to an hour.
+
+Audio clips and hosts' faces are not in the repository. Upload a folder of them
+under the post's address, or under `faces`:
+
+```sh
+bun run voices:files todopoderosos/kurosawa-5 ~/clips/kurosawa-5
+bun run voices:files todopoderosos/faces ~/faces --remote
+```
 
 ### Password reset links
 

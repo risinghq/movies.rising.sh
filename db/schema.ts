@@ -4,7 +4,7 @@ import type { IngestRunKind } from "@/domain/catalog/ingest-runs";
 import type { MediaStatus } from "@/shared/media-status";
 import type { LibraryStatus } from "@/shared/library-status";
 import type { ImportSource, ImportState } from "@/shared/import";
-import type { VoiceKind } from "@/shared/voices";
+import type { Host, QuoteLine, VoiceKind } from "@/shared/voices";
 
 export const media = sqliteTable(
   "media",
@@ -363,6 +363,7 @@ export const voices = sqliteTable(
     postCount: integer("post_count").notNull(),
     titleCount: integer("title_count").notNull(),
     posterPaths: text("poster_paths", { mode: "json" }).$type<string[]>().notNull(),
+    hosts: text("hosts", { mode: "json" }).$type<Host[]>().notNull().default([]),
   },
   (t) => [uniqueIndex("uq_voices_person").on(t.personTmdbId)],
 );
@@ -377,14 +378,21 @@ export const posts = sqliteTable(
       .references(() => voices.slug, { onDelete: "cascade" }),
     // Newest first.
     position: integer("position").notNull(),
+    // Set when the post has a page of its own.
+    slug: text("slug"),
     title: text("title").notNull(),
     url: text("url").notNull(),
+    durationSeconds: integer("duration_seconds"),
+    hostSlugs: text("host_slugs", { mode: "json" }).$type<string[]>().notNull().default([]),
     // Where the voice said it, when that is not its own channel.
     publishedBy: text("published_by"),
     publishedOn: text("published_on"),
     featuring: text("featuring"),
   },
-  (t) => [uniqueIndex("uq_posts_voice_position").on(t.voiceSlug, t.position)],
+  (t) => [
+    uniqueIndex("uq_posts_voice_position").on(t.voiceSlug, t.position),
+    uniqueIndex("uq_posts_voice_slug").on(t.voiceSlug, t.slug),
+  ],
 );
 
 export const mentions = sqliteTable(
@@ -397,12 +405,36 @@ export const mentions = sqliteTable(
       .notNull()
       .references(() => media.id, { onDelete: "cascade" }),
     position: integer("position").notNull(),
-    // Word for word.
-    quote: text("quote"),
     startsAtSeconds: integer("starts_at_seconds"),
   },
   (t) => [
     primaryKey({ columns: [t.postId, t.mediaId] }),
     index("idx_mentions_media").on(t.mediaId),
   ],
+);
+
+// Something said about a title in a post. A title can have several.
+export const quotes = sqliteTable(
+  "quotes",
+  {
+    postId: text("post_id")
+      .notNull()
+      .references(() => posts.id, { onDelete: "cascade" }),
+    // Counts over the whole post, in the order it was said.
+    position: integer("position").notNull(),
+    mediaId: text("media_id")
+      .notNull()
+      .references(() => media.id, { onDelete: "cascade" }),
+    // One of the voice's hosts. A person's own quote names none.
+    hostSlug: text("host_slug"),
+    text: text("text").notNull(),
+    context: text("context"),
+    // The audio file's name, without its extension.
+    clip: text("clip"),
+    startsAtSeconds: integer("starts_at_seconds"),
+    // What the others say in the same clip.
+    before: text("before", { mode: "json" }).$type<QuoteLine[]>().notNull(),
+    after: text("after", { mode: "json" }).$type<QuoteLine[]>().notNull(),
+  },
+  (t) => [primaryKey({ columns: [t.postId, t.position] }), index("idx_quotes_media").on(t.mediaId)],
 );

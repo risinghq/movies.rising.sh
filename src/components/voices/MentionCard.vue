@@ -1,24 +1,20 @@
 <script setup lang="ts">
 import { computed } from "vue";
-import type { Props as VoicePage } from "../../../pages/voices/[slug].server";
+import type { Props as VoicePage } from "../../../pages/voices/[slug]/index.server";
 import SearchResultCard from "@/components/media/SearchResultCard.vue";
-import { LIBRARY_STATUS_LABELS } from "@/shared/library-status";
+import { trackedText } from "@/shared/library-status";
 import { postUrlAt, timestampText } from "@/shared/voices";
 
 type VoicePost = VoicePage["posts"][number];
 
 const props = defineProps<{
-  post: VoicePost;
+  post: Pick<VoicePost, "title" | "url">;
   mention: VoicePost["titles"][number];
   /** Names the post under the title, where no heading above the card does. */
   captioned?: boolean;
 }>();
 
-const statusLabel = computed(() => {
-  const { status } = props.mention;
-  if (!status) return undefined;
-  return status === "completed" ? "watched" : LIBRARY_STATUS_LABELS[status];
-});
+const quote = computed(() => props.mention.quotes[0]?.text);
 
 const linkText = computed(() => {
   const { title, startsAtSeconds } = props.mention;
@@ -38,11 +34,11 @@ const linkText = computed(() => {
     :slug="mention.slug"
     :media="mention.mediaId"
     :tracked="mention.status !== null"
-    :tracked-label="statusLabel"
+    :tracked-label="trackedText(mention.status)"
   >
-    <template v-if="mention.quote || linkText" #note>
-      <blockquote v-if="mention.quote" class="text-xs leading-relaxed text-fg-muted">
-        “{{ mention.quote }}”
+    <template v-if="quote || linkText" #note>
+      <blockquote v-if="quote" class="text-xs leading-relaxed text-fg-muted">
+        “{{ quote }}”
       </blockquote>
       <a
         v-if="linkText"

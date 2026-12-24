@@ -50,7 +50,7 @@ export default defineConfig({
     bindings: {
       db: true,
       kv: false,
-      storage: false,
+      storage: true,
       ai: false,
     },
   },
@@ -65,6 +65,8 @@ export default defineConfig({
     // a Worker whose workers.dev and preview URL state the config leaves out.
     workers_dev: false,
     preview_urls: false,
+    // Voice clips and hosts' faces, which scripts/upload-voice-files.ts puts there.
+    r2_buckets: [{ binding: "STORAGE", bucket_name: "movies-files" }],
     // rising.sh is onboarded for Email Sending on the account. Leaving
     // `email.from` unset keeps Void's setup out of the deploy, which needs a
     // token scope the CI token lacks; the sender is passed per send instead.

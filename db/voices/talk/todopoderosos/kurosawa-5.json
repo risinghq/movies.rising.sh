@@ -1,0 +1,194 @@
+{
+  "durationSeconds": 7100,
+  "hosts": ["arturo-gonzalez-campos", "rodrigo-cortes", "juan-gomez-jurado"],
+  "quotes": [
+    {
+      "title": "movie:9764",
+      "host": "rodrigo-cortes",
+      "text": "Hay un puñado de películas a la altura de esta. Es de una belleza infinita.",
+      "clip": "dersu-rodrigo-milagrosa",
+      "startsAtSeconds": 1836
+    },
+    {
+      "title": "movie:9764",
+      "host": "arturo-gonzalez-campos",
+      "text": "Yo estoy condicionado por algo que es más grande que yo, que es esta película, y me va moviendo a donde la película quiera.",
+      "context": "En la película, la naturaleza es más grande que los personajes. A quien la ve le pasa lo mismo.",
+      "clip": "dersu-arturo-mas-grande",
+      "startsAtSeconds": 2018
+    },
+    {
+      "title": "movie:9764",
+      "host": "rodrigo-cortes",
+      "text": "La naturaleza está hecha a la medida de la naturaleza, no a la medida del hombre. Y por lo tanto, para el hombre va a ser implacable. Eso no significa que sea cruel. Significa que es implacable porque es impersonal.",
+      "clip": "dersu-rodrigo-naturaleza",
+      "startsAtSeconds": 2038,
+      "after": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Porque una ventisca no te quiere destruir, pero es una ventisca."
+        }
+      ]
+    },
+    {
+      "title": "movie:9764",
+      "host": "juan-gomez-jurado",
+      "text": "Cuando ocurría la escena de la tormenta de nieve, el silencio en la sala era abrumador.",
+      "context": "Los tres proyectaron la película en un cine.",
+      "clip": "dersu-juan-silencio",
+      "startsAtSeconds": 2143
+    },
+    {
+      "title": "movie:9764",
+      "host": "rodrigo-cortes",
+      "text": "En un lado del cuadro está el sol y en el otro lado del cuadro está la luna. Eso significa que ahí estaba el sol y ahí estaba la luna, compartiendo cuadro.",
+      "context": "Sobre rodar sin trucos.",
+      "clip": "dersu-rodrigo-sol-luna",
+      "startsAtSeconds": 2228
+    },
+    {
+      "title": "movie:11953",
+      "host": "juan-gomez-jurado",
+      "text": "Lo que necesita el poder para existir no es ni siquiera que exista el señor, sino que alguien se crea que existe el señor.",
+      "context": "Un ladrón ocupa el lugar de un señor de la guerra que ha muerto.",
+      "clip": "kagemusha-juan-poder",
+      "startsAtSeconds": 3159
+    },
+    {
+      "title": "movie:11953",
+      "host": "arturo-gonzalez-campos",
+      "text": "Puedes ver cómo él va creyéndose al personaje, hasta que el personaje se lo come a sí mismo.",
+      "context": "Sobre el doble.",
+      "clip": "kagemusha-arturo-personaje",
+      "startsAtSeconds": 3295
+    },
+    {
+      "title": "movie:11953",
+      "host": "juan-gomez-jurado",
+      "text": "Va sobre un puesto de trabajo que se come al trabajador.",
+      "context": "Javier Cansado no estaba. Juan lee lo que mandó por WhatsApp.",
+      "clip": "kagemusha-juan-cansado",
+      "startsAtSeconds": 3533
+    },
+    {
+      "title": "movie:11953",
+      "host": "rodrigo-cortes",
+      "text": "No cuenta la trama ni acompaña las acciones, sino que genera una especie de bloques emocionales, casi filosóficos.",
+      "context": "Sobre la banda sonora, de Shin'ichirō Ikebe.",
+      "clip": "kagemusha-rodrigo-musica",
+      "startsAtSeconds": 3749
+    },
+    {
+      "title": "movie:11645",
+      "host": "juan-gomez-jurado",
+      "text": "En pantalla está todo ordenadísimo. Los ejércitos están codificados por colores, como si fueran Pokémons.",
+      "context": "El título significa «caos».",
+      "clip": "ran-juan-ordenadisimo",
+      "startsAtSeconds": 4357
+    },
+    {
+      "title": "movie:11645",
+      "host": "arturo-gonzalez-campos",
+      "text": "El único hijo de los tres que le anuncia al padre: «Esto no es buena idea, papá», es el que peor lo va a pasar a lo largo de toda la película.",
+      "context": "Un rey reparte su reino entre sus tres hijos.",
+      "clip": "ran-arturo-lucido",
+      "startsAtSeconds": 4428
+    },
+    {
+      "title": "movie:11645",
+      "host": "rodrigo-cortes",
+      "text": "A Kurosawa le pasa lo que a Kubrick, que su pesimismo antropológico es producto de su lucidez.",
+      "clip": "ran-rodrigo-lucidez",
+      "startsAtSeconds": 4538
+    },
+    {
+      "title": "movie:12516",
+      "host": "juan-gomez-jurado",
+      "text": "Viendo Dreams me di cuenta de que el túnel que saca Garland en Men es el mismo.",
+      "context": "Sobre Men, de Alex Garland.",
+      "clip": "dreams-juan-tunel",
+      "startsAtSeconds": 4874
+    },
+    {
+      "title": "movie:12516",
+      "host": "rodrigo-cortes",
+      "text": "Es como si dices: voy a hacer una película sobre que el pescado no es muy bueno y que la carne es lo que hay que comer. ¿Y de qué va? Pues va a salir alguien que se va a comer un pescado y va a decir «qué malo es», y luego va a comer carne y va a decir «esto es mejor, me va mejor».",
+      "context": "Sobre los sueños que tratan de la energía nuclear.",
+      "clip": "dreams-rodrigo-pescado",
+      "startsAtSeconds": 4942
+    },
+    {
+      "title": "movie:12516",
+      "host": "arturo-gonzalez-campos",
+      "text": "Hay un bache en la película, pero es verdad que, a mí por lo menos, sí que está compensado a nivel visual, porque es una película eminentemente visual.",
+      "clip": "dreams-arturo-belleza",
+      "startsAtSeconds": 4959
+    },
+    {
+      "title": "movie:12516",
+      "host": "rodrigo-cortes",
+      "text": "Te das cuenta que la madre se está despidiendo del niño, que probablemente no va a volver nunca.",
+      "context": "En el primer sueño, un niño espía a los zorros. Su madre le da un cuchillo y lo manda a verlos.",
+      "clip": "dreams-rodrigo-zorros",
+      "startsAtSeconds": 5047
+    },
+    {
+      "title": "movie:20645",
+      "host": "arturo-gonzalez-campos",
+      "text": "Aparece Richard Gere. Y dices: «Perdóname, Akira, empieza por aquí».",
+      "clip": "rhapsody-arturo-gere",
+      "startsAtSeconds": 5658,
+      "before": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "En esta película hay partes que están hechas en inglés, porque el hijo de este… Aparece Richard Gere."
+        }
+      ]
+    },
+    {
+      "title": "movie:20645",
+      "host": "juan-gomez-jurado",
+      "text": "Qué guapo es Richard Gere, por cierto. Es que a lo mejor no lo hemos dicho lo suficiente en este programa.",
+      "clip": "rhapsody-juan-gere",
+      "startsAtSeconds": 5703,
+      "after": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "No, pero es un momento, Juan. Adelante, Juan. Nos parece guapísimo. No es un momento para que hagas preguntas, es un momento para que te hagas fuerte en tu opinión."
+        }
+      ]
+    },
+    {
+      "title": "movie:20645",
+      "host": "rodrigo-cortes",
+      "text": "Las películas no deberían telegrafiarse y las ideas no deberían telegrafiarse, sino rodarse.",
+      "context": "Sobre la escena final, la del tifón, comparada con las que explican su mensaje.",
+      "clip": "rhapsody-rodrigo-telegrafiarse",
+      "startsAtSeconds": 5964
+    },
+    {
+      "title": "movie:13889",
+      "host": "juan-gomez-jurado",
+      "text": "El mundo se acaba, pero hoy cenamos igual.",
+      "context": "El título significa «todavía no».",
+      "clip": "madadayo-juan-cenamos",
+      "startsAtSeconds": 6492
+    },
+    {
+      "title": "movie:13889",
+      "host": "rodrigo-cortes",
+      "text": "Es una especie de «club de los poetas muertos», no occidentalizado, y en el que los alumnos tienen 50 años en lugar de tener 14.",
+      "context": "Un profesor jubilado y los antiguos alumnos que lo homenajean cada año.",
+      "clip": "madadayo-rodrigo-club",
+      "startsAtSeconds": 6870
+    },
+    {
+      "title": "movie:13889",
+      "host": "arturo-gonzalez-campos",
+      "text": "Pasa por el mundo, intenta no hacer daño y deja algo bonito para los demás, aunque sea un parque de columpios.",
+      "context": "Sobre lo que Kurosawa piensa de la muerte.",
+      "clip": "madadayo-arturo-legado",
+      "startsAtSeconds": 6928
+    }
+  ]
+}

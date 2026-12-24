@@ -2,14 +2,11 @@ import { defineHandler } from "void";
 import { profilePage } from "@/read-models/profile-page";
 import { PROFILE_CARD_SIZE, profileCard } from "@/og/profile-card";
 import { renderPng } from "@/og/render";
+import { edgeCache } from "@/shared/edge-cache";
 
 // The page links here with `?v=` set from the card's contents, so a cached
 // image under one URL never goes stale; a day bounds the cache for old links.
 const CACHE_SECONDS = 24 * 60 * 60;
-
-function edgeCache(): Cache | undefined {
-  return (globalThis as { caches?: { default?: Cache } }).caches?.default;
-}
 
 export const GET = defineHandler(async (c) => {
   const cache = edgeCache();
