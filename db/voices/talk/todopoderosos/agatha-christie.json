@@ -10,18 +10,34 @@
     {
       "title": "movie:37257",
       "clip": "testigo-rodrigo-wilder",
-      "startsAtSeconds": 6646,
-      "loudness": "87898898631207878896887877798425776888977776589830011008978899748985899687511000287697879997767588899773215887896868985",
+      "startsAtSeconds": 6644,
+      "loudness": "87888986779889998556765778988888789862110777888788577699723577777886776658971001000887889865888799877641000077769778999776748889977213688799585997577878788648757532078989967797746364779967868868765884331567620",
       "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "Esta dicotomía entre el negro y el detectivesco, y lo digo por",
+          "starts": [
+            0.02, 0.11, 0.76, 1.02, 1.18, 1.43, 1.51, 1.92, 2.33, 2.39, 2.51,
+            2.68
+          ]
+        },
         {
           "host": "rodrigo-cortes",
           "main": true,
           "text": "El propio Billy Wilder, que de alguna manera a través de Perdición se mete en el universo del noir, y a través de Testigo de cargo se mete en el de la resolución del relato policial.",
           "starts": [
-            0.02, 0.09, 0.37, 0.55, 1.34, 1.4, 1.47, 1.7, 1.85, 1.91, 2.16,
-            2.24, 3.14, 3.3, 3.52, 3.59, 3.65, 4.14, 4.52, 5.53, 5.68, 5.75,
-            6.45, 6.57, 7.02, 7.1, 8.1, 8.53, 8.79, 8.86, 8.95, 9.01, 9.19,
-            9.92, 10.7, 11.3
+            2.79, 2.86, 3.14, 3.32, 4.11, 4.17, 4.24, 4.47, 4.62, 4.68, 4.93,
+            5.01, 5.91, 6.07, 6.29, 6.36, 6.42, 6.91, 7.29, 8.3, 8.45, 8.52,
+            9.22, 9.34, 9.79, 9.87, 10.87, 11.3, 11.56, 11.63, 11.72, 11.78,
+            11.96, 12.69, 13.47, 14.07
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "O del relato de misterio, que tienen claves completamente distintas y cada uno elegirá las suyas en lo personal.",
+          "starts": [
+            14.73, 14.87, 15.04, 15.39, 15.47, 16.53, 16.62, 16.87, 17.15,
+            17.63, 18.1, 18.16, 18.31, 18.46, 18.81, 18.96, 19.29, 19.37, 19.45
           ]
         }
       ]
@@ -29,16 +45,33 @@
     {
       "title": "movie:37257",
       "clip": "testigo-cansado-gusta",
-      "startsAtSeconds": 6795,
-      "loudness": "9899999858588798643407899878467788877100",
+      "startsAtSeconds": 6791,
+      "loudness": "789688998887578998899799998798898899998755979898884848888752424799988746788787610025688488776899997784305558887887887888888898767883110687687778887821739779999887778888799867461000000",
       "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "¿Alguna peli, Javi, a ti, de las adaptaciones de Agatha Christie?",
+          "starts": [
+            0.02, 0.32, 0.85, 1.14, 1.21, 2.16, 2.31, 2.46, 3.08, 3.54, 3.85
+          ]
+        },
         {
           "host": "javier-cansado",
           "main": true,
           "text": "Casi la que más me gusta y la que más me gusta. La que más me gusta es Testigo de cargo.",
           "starts": [
-            0.02, 0.27, 0.37, 0.44, 0.6, 0.71, 1.11, 1.18, 1.28, 1.37, 1.52,
-            1.63, 2.11, 2.21, 2.28, 2.38, 2.49, 2.92, 3.0, 3.31, 3.38
+            4.18, 4.43, 4.53, 4.6, 4.76, 4.87, 5.27, 5.34, 5.44, 5.53, 5.68,
+            5.79, 6.27, 6.37, 6.44, 6.54, 6.65, 7.08, 7.16, 7.47, 7.54
+          ]
+        },
+        {
+          "host": "javier-cansado",
+          "text": "Porque tiene sentido del humor. No sé si es... Billy Wilder ha metido mucha mano ahí en los diálogos. Y casi la que más me gusta es una que se llama «Culpable de inocencia».",
+          "starts": [
+            8.35, 8.75, 9.16, 9.34, 9.52, 9.7, 9.81, 9.9, 10.02, 10.68, 10.93,
+            11.18, 11.27, 11.47, 11.68, 11.91, 12.06, 12.15, 12.29, 15.02,
+            15.09, 15.57, 15.67, 15.75, 15.85, 15.96, 16.27, 16.35, 16.45,
+            16.51, 16.58, 16.71, 17.05, 17.11
           ]
         }
       ]
@@ -47,17 +80,37 @@
       "title": "movie:37257",
       "context": "Sobre Inocencia trágica, otra adaptación de Agatha Christie.",
       "clip": "testigo-cansado-jazz",
-      "startsAtSeconds": 6829,
-      "loudness": "8788888969797858875457798872108899684387888879783675073798978999869876888973179995",
+      "startsAtSeconds": 6823,
+      "loudness": "998888888776536899996968998988799893889488686888888970087787878888887787654578978511097988743888887988817736777998899988798588798615899837898948979777889696962588789686488775752",
       "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Es tan difícil darte en el gusto... Claro, porque no sabes.",
+          "starts": [
+            0.02, 0.17, 0.34, 0.76, 0.98, 1.06, 1.17, 1.47, 2.03, 2.42, 2.52
+          ]
+        },
+        {
+          "host": "javier-cansado",
+          "text": "Cuando es jazz, cuando la música...",
+          "starts": [3.58, 3.85, 4.02, 4.42, 4.64, 4.73]
+        },
         {
           "host": "javier-cansado",
           "main": true,
           "text": "Cuando la música de la película es música de jazz, no sabes si es música de la película o el tipo va a ir a un sitio donde están tocando.",
           "starts": [
-            0.02, 0.24, 0.33, 0.88, 0.95, 1.04, 1.99, 2.11, 2.4, 2.47, 3.03,
-            3.13, 3.74, 3.86, 3.96, 4.25, 4.31, 4.4, 4.95, 5.3, 5.43, 6.0, 6.06,
-            6.12, 6.21, 6.27, 6.37, 6.69, 6.82, 7.12
+            5.48, 5.7, 5.79, 6.34, 6.41, 6.5, 7.45, 7.57, 7.86, 7.93, 8.49,
+            8.59, 8.84, 8.99, 9.42, 9.71, 9.77, 9.86, 10.41, 10.76, 10.89,
+            11.46, 11.52, 11.58, 11.67, 11.73, 11.83, 12.15, 12.28, 12.58
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Mira, no es jazz puro, pero en «Muerte bajo el sol» suena Cole Porter todo el rato.",
+          "starts": [
+            13.73, 13.85, 13.97, 14.05, 14.23, 14.5, 14.71, 14.93, 15.27, 15.43,
+            15.5, 15.86, 16.19, 16.51, 16.81, 16.87, 17.0
           ]
         }
       ]
@@ -66,7 +119,7 @@
       "title": "movie:4176",
       "clip": "orient-juan-dos",
       "startsAtSeconds": 6860,
-      "loudness": "799896898638699888710000788888502888776466777898364300027971002998898887989797873002897598888888393775989885468895777987200006644322676504585736768766988522",
+      "loudness": "799896898648699888710000788888502888776466777898364300027971002998898887989797873002897598888888393775989885468895777987200006644322676504585736768766988522687620",
       "lines": [
         {
           "host": "juan-gomez-jurado",
@@ -85,17 +138,34 @@
       "title": "movie:4176",
       "context": "Sobre las películas de Kenneth Branagh.",
       "clip": "orient-rodrigo-mimo",
-      "startsAtSeconds": 7008,
-      "loudness": "998869999877352636589877667998757668667689789887518973764566897888987787576777766579741221",
+      "startsAtSeconds": 7001,
+      "loudness": "8978567543220389983998689974776889888888874758676741011109996100998869999877452636689887667988757668667689788887518872764566897788976787576777756479741221487877967499879559588886867884767888978957777676789561220677642",
       "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "Realmente estupendas por varias razones, y muchas veces no se le reconoce.",
+          "starts": [
+            0.02, 0.34, 1.87, 2.35, 2.62, 3.01, 3.11, 3.36, 3.56, 3.65, 3.75,
+            4.68
+          ]
+        },
         {
           "host": "rodrigo-cortes",
           "main": true,
           "text": "Están hechas con un mimo muy especial. Para empezar, en lo narrativo, en lo cinematográfico, siempre hay formas únicas de contar algo, ángulos diferentes para contar la misma historia.",
           "starts": [
-            0.02, 0.25, 0.43, 0.59, 0.73, 0.97, 1.15, 1.64, 1.78, 2.05, 2.16,
-            2.27, 2.9, 2.99, 3.07, 3.9, 4.17, 4.25, 5.0, 5.68, 5.75, 6.06, 6.37,
-            6.83, 7.26, 7.44, 7.71, 7.83, 8.09
+            6.42, 6.65, 6.83, 6.99, 7.13, 7.37, 7.55, 8.04, 8.18, 8.45, 8.56,
+            8.67, 9.3, 9.39, 9.47, 10.3, 10.57, 10.65, 11.4, 12.08, 12.15,
+            12.46, 12.77, 13.23, 13.66, 13.84, 14.11, 14.23, 14.49
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Siempre decide que esto lo va a hacer de este modo, con esta articulación, y esto lo va a hacer de este otro.",
+          "starts": [
+            15.44, 15.78, 16.13, 16.25, 16.46, 16.56, 16.62, 16.68, 17.08,
+            17.14, 17.38, 17.69, 17.87, 18.4, 19.18, 19.34, 19.57, 19.66, 19.73,
+            19.79, 20.05, 20.11, 20.35
           ]
         }
       ]
@@ -105,7 +175,7 @@
       "context": "Sobre los actores de Kenneth Branagh.",
       "clip": "orient-rodrigo-subtexto",
       "startsAtSeconds": 7110,
-      "loudness": "888588898898875776589688887998876883775971000000688879898998998622207998872967841008767987889667477676400000788888766887755357665",
+      "loudness": "888588898898975776599688888998876883775972000000688879898998998622207998872967851008767987889667477676400000788888766888755458665478775",
       "lines": [
         {
           "host": "rodrigo-cortes",
@@ -123,18 +193,32 @@
     {
       "title": "movie:4176",
       "clip": "orient-arturo-lujo",
-      "startsAtSeconds": 7126,
-      "loudness": "3898979977485776666859999987431462887979886867787887768942105548988887799885978988766467778799898978887667788898",
+      "startsAtSeconds": 7123,
+      "loudness": "69899889997389987888767787973661179998998778867767677899998863236578889899777778588786797221055789979878998399879987654777888999898888766779588888954334574487822089987668776899562",
       "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "Son películas mucho más finas de lo que pueda parecer una película de estudio.",
+          "starts": [
+            0.02, 0.23, 0.56, 0.78, 1.1, 1.54, 1.6, 1.67, 1.77, 1.98, 2.28,
+            2.45, 2.71, 2.78
+          ]
+        },
         {
           "host": "arturo-gonzalez-campos",
           "main": true,
           "text": "Son un lujo y además que dejan muy claro la actualidad de Agatha Christie. O sea que todavía, como todas las buenas novelas, las puede coger un autor y darle una vuelta nueva.",
           "starts": [
-            0.02, 0.23, 0.4, 0.67, 0.76, 1.04, 1.7, 1.92, 2.02, 2.32, 3.26,
-            4.28, 4.34, 4.59, 4.89, 4.98, 5.04, 5.12, 6.03, 6.24, 6.55, 6.7,
-            7.0, 7.37, 7.5, 7.73, 8.04, 8.99, 9.36, 9.47, 9.77, 10.61, 10.93
+            3.26, 3.47, 3.64, 3.91, 4.0, 4.28, 4.94, 5.16, 5.26, 5.56, 6.5,
+            7.52, 7.58, 7.83, 8.13, 8.22, 8.28, 8.36, 9.27, 9.48, 9.79, 9.94,
+            10.24, 10.61, 10.74, 10.97, 11.28, 12.23, 12.6, 12.71, 13.65, 13.85,
+            14.17
           ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "¿No? Están siendo ahora mismo hechas.",
+          "starts": [14.48, 15.15, 15.46, 16.21, 16.59, 16.94]
         }
       ]
     },
@@ -142,7 +226,7 @@
       "title": "movie:4176",
       "clip": "orient-rodrigo-bond",
       "startsAtSeconds": 7221,
-      "loudness": "7999788888743788886779984687888987577668889788788858577788877678877886766898898289888999998796887661113677789631106788674886521368788986765566521",
+      "loudness": "7999788888743788886779984687888987577668889788788868677788877678877886766899898289888999998796887661113677789631106788684886521368788986765566521987853",
       "lines": [
         {
           "host": "rodrigo-cortes",
