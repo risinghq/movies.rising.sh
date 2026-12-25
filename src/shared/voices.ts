@@ -13,8 +13,8 @@ export type QuoteLine = {
   starts: number[];
 };
 
-/** The filter a member can put on a voice's posts. */
-export type PostFilter = "all" | "ready";
+/** Which of a voice's posts to list. `ready` needs a member: they have seen every title. */
+export type PostFilter = "all" | "quoted" | "ready";
 
 export function countText(count: number, noun: string) {
   return `${count.toLocaleString("en")} ${noun}${count === 1 ? "" : "s"}`;

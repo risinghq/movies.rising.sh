@@ -3,6 +3,7 @@ import { computed, ref } from "vue";
 import { Link } from "@void/vue";
 import type { Props } from "./[post].server";
 import MediaCollection from "@/components/media/MediaCollection.vue";
+import HostList from "@/components/voices/HostList.vue";
 import MentionCard from "@/components/voices/MentionCard.vue";
 import PostFilm from "@/components/voices/PostFilm.vue";
 import { countText, minutesText } from "@/shared/voices";
@@ -49,17 +50,7 @@ const details = computed(() =>
           full episode
         </a>
       </p>
-      <ul v-if="hosts.length" aria-label="who was there" class="flex flex-wrap gap-x-5 gap-y-2">
-        <li v-for="host in hosts" :key="host.name">
-          <Link
-            :href="host.href"
-            class="flex min-h-11 items-center gap-2 rounded text-xs quiet-link sm:min-h-0"
-          >
-            <img :src="host.face" alt="" width="32" height="32" class="size-8 rounded-full" />
-            {{ host.name }}
-          </Link>
-        </li>
-      </ul>
+      <HostList v-if="hosts.length" :hosts="hosts" label="who was there" />
     </header>
 
     <div v-if="quotedTitles.length" class="flex flex-col gap-14">

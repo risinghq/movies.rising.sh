@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed } from "vue";
 import type { Props } from "./index.server";
+import OpinionList from "@/components/voices/OpinionList.vue";
 import VoiceGrid from "@/components/voices/VoiceGrid.vue";
 
 const props = defineProps<Props>();
@@ -21,6 +22,11 @@ const sections = computed(() =>
         find your next film through the shows and people who talk about them.
       </p>
     </div>
+
+    <section v-if="opinions.length" class="flex flex-col gap-6">
+      <h2 class="text-sm text-fg-muted">what they say</h2>
+      <OpinionList :opinions="opinions" />
+    </section>
 
     <section v-for="section in sections" :key="section.name" class="flex flex-col gap-4">
       <h2 class="text-sm text-fg-muted">{{ section.name }}</h2>

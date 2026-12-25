@@ -8,6 +8,7 @@ import { findPost, findVoice, listTalk, type Voice } from "@/domain/voices/voice
 import type { PostFilter } from "@/shared/voices";
 import { resetDb } from "@/test/d1";
 import { addEntry, addMedia, addUser, addWatch } from "@/test/fixtures";
+import { loadOpinions, type Opinion } from "./opinions";
 import { loadPostPage, loadVoicePage, POSTS_PER_PAGE } from "./voice-page";
 
 const movieKey = (tmdbId: number) => `movie:${tmdbId}`;
@@ -164,6 +165,16 @@ describe("loadVoicePage", () => {
     expect(page).toMatchObject({ filter: "all", progress: null, titles: ["post 1", "post 2"] });
   });
 
+  it("lists only the posts with a quote, for a guest too", async () => {
+    const show = voiceFile("show", [[1], [2], [3]]);
+    show.posts[1].mentions = [{ title: movieKey(2) }];
+    const voice = await load(show);
+
+    const page = await pageFor(voice, "quoted", null);
+
+    expect(page).toMatchObject({ filter: "quoted", quotedCount: 2, titles: ["post 1", "post 3"] });
+  });
+
   it("splits the posts into pages", async () => {
     const posts = Array.from({ length: POSTS_PER_PAGE + 1 }, (_, index) => [index + 1]);
     const voice = await load(voiceFile("show", posts));
@@ -172,6 +183,30 @@ describe("loadVoicePage", () => {
 
     expect(second.pageCount).toBe(2);
     expect(second.posts.map((post) => post.title)).toEqual([`post ${POSTS_PER_PAGE + 1}`]);
+  });
+});
+
+describe("loadOpinions", () => {
+  const filmsOf = (opinions: Opinion[]) => opinions.map((opinion) => opinion.film.title);
+
+  it("takes one film from each post before a second from any", async () => {
+    await load(voiceFile("show", [[1, 2, 3], [4]]));
+
+    expect(filmsOf(await loadOpinions({ limit: 3 }))).toEqual(["Film 1", "Film 4", "Film 2"]);
+  });
+
+  it("gives the first quote of a film, and the page of the post it is from", async () => {
+    await load(talkShow());
+    await load(voiceFile("other", [[3]]));
+
+    const opinions = await loadOpinions({ voiceSlug: "show", limit: 5 });
+
+    expect(filmsOf(opinions)).toEqual(["Film 1", "Film 2"]);
+    expect(opinions[0]).toMatchObject({
+      quote: { clip: { src: "/voice-files/show/post-1/late.m4a" } },
+      post: { slug: "post-1" },
+      voice: { slug: "show" },
+    });
   });
 });
 

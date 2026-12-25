@@ -1,6 +1,6 @@
-import { and, asc, desc, eq, inArray, isNotNull, sql } from "drizzle-orm";
+import { and, asc, desc, eq, exists, inArray, isNotNull, sql } from "drizzle-orm";
 import { db } from "void/db";
-import { libraryEntries, media, mentions, posts, voices, watchEvents } from "@schema";
+import { libraryEntries, media, mentions, posts, quotes, voices, watchEvents } from "@schema";
 import { selectByIds } from "@/db/kernel";
 import { listTitleQuotes } from "./quotes";
 
@@ -48,6 +48,29 @@ export async function findPost(voiceSlug: string, slug: string): Promise<Post | 
     .where(and(eq(posts.voiceSlug, voiceSlug), eq(posts.slug, slug)))
     .limit(1);
   return rows[0] ?? null;
+}
+
+const isQuoted = exists(
+  db
+    .select({ one: sql`1` })
+    .from(quotes)
+    .where(eq(quotes.postId, posts.id)),
+);
+
+/** Posts with a quote and the voice of each, newest first. */
+export async function listQuotedPosts(page: { voiceSlug?: string; limit: number; offset: number }) {
+  return db
+    .select({ post: posts, voice: voices })
+    .from(posts)
+    .innerJoin(voices, eq(posts.voiceSlug, voices.slug))
+    .where(and(isQuoted, page.voiceSlug ? eq(posts.voiceSlug, page.voiceSlug) : undefined))
+    .orderBy(desc(posts.publishedOn), asc(posts.position))
+    .limit(page.limit)
+    .offset(page.offset);
+}
+
+export async function countQuotedPosts(voiceSlug: string): Promise<number> {
+  return db.$count(posts, and(isQuoted, eq(posts.voiceSlug, voiceSlug)));
 }
 
 /** The address of every post that has a page. */
@@ -160,14 +183,14 @@ export async function listTalkingVoiceNames(mediaId: string): Promise<string[]> 
 /** A title's mentions, the most quoted first. */
 async function listQuotedMentions(mediaId: string) {
   const mediaMentions = await listMediaMentions(mediaId);
-  const quotes = await listTitleQuotes(
+  const titleQuotes = await listTitleQuotes(
     mediaId,
     mediaMentions.map((mention) => mention.postId),
   );
   return mediaMentions
     .map((mention) => ({
       ...mention,
-      quotes: quotes.filter((quote) => quote.postId === mention.postId),
+      quotes: titleQuotes.filter((quote) => quote.postId === mention.postId),
     }))
     .sort((a, b) => b.quotes.length - a.quotes.length);
 }
