@@ -1,0 +1,240 @@
+{
+  "durationSeconds": 7080,
+  "hosts": ["arturo-gonzalez-campos", "rodrigo-cortes", "juan-gomez-jurado"],
+  "quotes": [
+    {
+      "title": "movie:274",
+      "context": "Sobre la música de Howard Shore",
+      "clip": "corderos-juan-banda",
+      "startsAtSeconds": 3062,
+      "loudness": "6895007870999988876766447445641440378720000998686926799888732876866865666430",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Creo que es una de las mejores bandas sonoras que yo he escuchado jamás. De hecho, es una que escucho muy a menudo mientras estoy escribiendo.",
+          "starts": [
+            0.02, 0.17, 0.26, 0.99, 1.11, 1.18, 1.3, 1.61, 1.85, 2.08, 2.17,
+            2.25, 2.31, 2.59, 3.49, 3.55, 3.69, 4.29, 4.5, 4.58, 5.11, 5.47,
+            5.54, 6.07, 6.32, 6.48
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "¿Nos la puedes silbar?",
+          "starts": [7.01, 7.13, 7.2, 7.41]
+        }
+      ]
+    },
+    {
+      "title": "movie:274",
+      "clip": "corderos-rodrigo-silbable",
+      "startsAtSeconds": 3075,
+      "loudness": "74126787667676678599797582997764998663888635999888866683453000000798247798888789988676656999877888576343445544226655415567779644339886666877510000536773004468675086654",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Además es verdad que no es silbable. De hecho, Howard Shore se hizo conocido, o razonablemente muy conocido, con «El silencio de los corderos». Pero lo habíamos conocido antes como el músico habitual de Cronenberg, precisamente, y con esa música atmosférica no silbable. Atonal, abstracta.",
+          "starts": [
+            0.02, 0.42, 0.54, 0.71, 0.81, 0.89, 0.95, 1.48, 1.54, 1.8, 2.05,
+            2.31, 2.46, 2.86, 3.53, 3.6, 4.37, 4.59, 5.0, 5.09, 5.16, 5.43,
+            5.49, 6.03, 6.56, 6.97, 7.32, 7.69, 8.08, 8.32, 8.52, 8.61, 9.2,
+            9.65, 9.77, 10.35, 11.05, 11.27, 11.83, 12.04, 12.66, 13.32, 13.47,
+            14.58, 15.44
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:274",
+      "clip": "corderos-juan-lenguajes",
+      "startsAtSeconds": 3116,
+      "loudness": "976596978658677887477278510099987689760017777665429996767983896110079787788199998979627678786795766100008776888878588773578888776677676642565496244441",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "La mejor película de asesinos en serie de la historia del cine, uno de los mejores thrillers de la historia del cine y además una película que yo creo que inventa lenguajes que nosotros no habíamos visto antes, o por lo menos yo no había visto antes cuando la vi.",
+          "starts": [
+            0.02, 0.15, 0.51, 0.87, 0.93, 1.28, 1.37, 1.64, 1.71, 1.77, 2.05,
+            2.11, 2.79, 3.04, 3.11, 3.24, 4.87, 5.4, 5.47, 5.53, 5.84, 5.91,
+            6.74, 6.85, 7.23, 7.6, 7.98, 8.07, 8.19, 8.43, 8.64, 9.11, 10.34,
+            10.45, 10.77, 10.91, 11.32, 11.6, 11.98, 12.05, 12.14, 12.2, 12.42,
+            12.49, 12.58, 12.75, 13.01, 13.22, 14.06, 14.18
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:274",
+      "clip": "corderos-juan-niebla",
+      "startsAtSeconds": 3244,
+      "loudness": "88778877958687898779899931009996889888898854798668786898869795118577846669867878753776466332068748998868899875787747785599622959588767786667977786768889956835467621",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Con nuestra protagonista que está corriendo entre la niebla, siendo la más pequeña de todos los que están ahí y además yendo, os fijáis, en todo el momento en dirección contraria. Mientras que todo el mundo está corriendo en dirección opuesta a la que va Clarice Starling, ella no, ella se interna en el bosque.",
+          "starts": [
+            0.02, 0.16, 0.45, 1.07, 1.15, 1.32, 1.75, 1.94, 2.04, 3.14, 3.44,
+            3.52, 3.7, 4.38, 4.44, 4.59, 4.73, 4.81, 5.04, 5.33, 5.43, 5.77,
+            6.48, 6.57, 7.04, 7.2, 7.47, 7.56, 7.95, 8.06, 8.5, 9.36, 9.67,
+            9.78, 9.98, 10.05, 10.22, 10.41, 11.02, 11.67, 12.48, 13.01, 13.09,
+            13.2, 13.29, 13.4, 13.7, 14.12, 14.31, 14.43, 14.54, 14.65, 14.97,
+            15.06, 15.18
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:274",
+      "clip": "corderos-juan-ascensor",
+      "startsAtSeconds": 3276,
+      "loudness": "886689898871006896667961087789988864989799879787573647976698999898734258799899988988654023987576388731000078872778678554200366399676500576787875788656642",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Vemos cómo ella entra en el ascensor",
+          "starts": [0.02, 0.26, 0.47, 0.68, 1.44, 1.57, 1.68]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Que ella sube y los demás bajan.",
+          "starts": [3.59, 3.73, 3.87, 4.3, 4.39, 4.57, 4.88]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Está rodeada de maromos,",
+          "starts": [5.65, 5.95, 7.84, 7.93]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "todos más altos que ella, con polos rojos, mientras que ella llega sudada.",
+          "starts": [
+            8.96, 9.2, 9.38, 9.65, 9.76, 11.08, 12.63, 12.97, 13.54, 13.8, 13.9,
+            14.02, 14.28
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:274",
+      "clip": "corderos-arturo-cinco",
+      "startsAtSeconds": 3330,
+      "loudness": "798789878889795899889789838867656568787899879978898889899788888682229888888768666788762",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Cada vez que Juan dice: «Podría estar cinco horas hablando de esto», y nosotros hacemos la broma de: «Ah, jejeje, claro, claro, ¿cómo no lo vamos a hacer?». Luego esas cinco horas me las como yo.",
+          "starts": [
+            0.02, 0.15, 0.26, 0.38, 0.63, 0.87, 1.2, 1.43, 1.7, 1.91, 2.3, 2.41,
+            3.13, 3.2, 3.55, 3.82, 3.94, 4.33, 4.42, 4.61, 4.98, 5.16, 5.71,
+            5.9, 5.99, 6.06, 6.27, 6.33, 6.78, 6.93, 7.08, 7.26, 7.42, 7.49,
+            7.61, 7.82
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Eso es verdad.",
+          "starts": [8.27, 8.38, 8.47]
+        }
+      ]
+    },
+    {
+      "title": "movie:274",
+      "clip": "corderos-juan-cazar",
+      "startsAtSeconds": 3358,
+      "loudness": "69956797888768886810158799738878997758766677677899863",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Ha sido extraordinariamente influyente a la hora de cazar a los asesinos en serie de verdad.",
+          "starts": [
+            0.02, 0.08, 0.37, 1.17, 2.14, 2.26, 2.39, 2.84, 2.92, 3.25, 3.33,
+            3.5, 3.97, 4.05, 4.3, 4.4
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:274",
+      "context": "Sobre Thomas Harris",
+      "clip": "corderos-juan-thomas",
+      "startsAtSeconds": 3412,
+      "loudness": "88599999988748798599876865845444220",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "El problema que tiene Thomas es que solo escribe cuando se queda sin pasta.",
+          "starts": [
+            0.02, 0.19, 0.52, 0.58, 0.86, 1.14, 1.25, 1.38, 1.61, 1.94, 2.18,
+            2.28, 2.41, 2.59
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:274",
+      "clip": "corderos-rodrigo-lente",
+      "startsAtSeconds": 3496,
+      "loudness": "8789998889962889874887887967666652012008988877999876888776666998788889498888366988887766797658978968877751004788658888999841458886883546537556646647897884399876",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Muchas veces Jonathan Demme pedía a los actores que miraran directamente a la lente y hablan entre sí a través de esa jaula, mirando directamente a cámara, pero la percepción del espectador no es de mirada a cámara, sino de mirada cerradísima, pero sí se produce una inquietud muy particular.",
+          "starts": [
+            0.02, 0.31, 0.5, 0.91, 1.31, 1.54, 1.6, 1.75, 2.1, 2.19, 2.47, 2.95,
+            3.01, 3.1, 3.92, 4.04, 4.29, 4.53, 4.72, 4.78, 5.02, 5.09, 5.18,
+            6.47, 6.81, 7.7, 7.81, 8.18, 8.34, 8.45, 8.95, 9.02, 9.55, 9.76,
+            9.89, 9.96, 10.87, 10.96, 11.31, 11.56, 11.63, 12.49, 13.33, 13.46,
+            13.6, 13.71, 14.08, 14.38, 14.75, 14.84
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:274",
+      "clip": "corderos-rodrigo-cinefilo",
+      "startsAtSeconds": 3561,
+      "loudness": "77989899878588610577798886878699989997112786787976576576567689563467678888898778768979887985598853",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Se convierte en un tema recurrente del que el cinéfilo habla sin darse cuenta de que lo ha visto otras 35 veces y que nadie se lo ha dicho antes para que lo pueda repetir él.",
+          "starts": [
+            0.02, 0.1, 0.49, 0.65, 1.22, 1.86, 2.42, 2.53, 2.62, 2.68, 3.45,
+            4.06, 4.24, 4.46, 4.76, 4.84, 5.03, 5.18, 5.24, 5.44, 5.61, 6.14,
+            6.97, 7.06, 7.16, 7.37, 7.48, 7.59, 7.65, 7.9, 8.13, 8.28, 8.35,
+            8.43, 8.65, 8.98
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:274",
+      "clip": "corderos-juan-mirada",
+      "startsAtSeconds": 3579,
+      "loudness": "888899887879760000097202997986198988886188979878746478543453006879988877989889987666830006888867537858669961036530",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "De que en realidad lo que más importa es cómo miran todo el mundo, no solo a Clarice, sino a las mujeres en general. Es una historia sobre la mirada del hombre, la mirada salvaje y depredadora.",
+          "starts": [
+            0.02, 0.09, 0.16, 0.24, 0.47, 0.56, 0.68, 0.9, 1.96, 2.37, 2.63,
+            3.11, 3.37, 3.45, 3.99, 4.09, 4.27, 4.43, 4.59, 4.81, 4.87, 5.0,
+            5.51, 5.58, 6.17, 6.27, 6.34, 6.68, 6.88, 7.0, 7.47, 7.66, 8.07,
+            8.16, 8.9, 9.78, 9.88
+          ]
+        }
+      ]
+    }
+  ]
+}
