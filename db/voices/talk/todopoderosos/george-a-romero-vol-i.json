@@ -1,0 +1,836 @@
+{
+  "durationSeconds": 7109,
+  "hosts": [
+    "arturo-gonzalez-campos",
+    "rodrigo-cortes",
+    "juan-gomez-jurado",
+    "javier-cansado"
+  ],
+  "quotes": [
+    {
+      "title": "movie:10331",
+      "clip": "noche-rodrigo-copyright",
+      "startsAtSeconds": 1150,
+      "loudness": "87899998499888889886869898200088998778879850878799878987998869857550331589988866978688898879989978700878788888888877750000551",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Le cambiaron el título, pero no pusieron el copyright, que la ley exigía que apareciera en la propia pantalla debajo del título. De modo que si un título no tenía el copyright debajo, se consideraba del dominio público.",
+          "starts": [
+            0.02, 0.14, 0.56, 0.69, 1.1, 1.28, 1.4, 1.79, 1.94, 3.01, 3.13,
+            3.28, 3.57, 4.39, 4.48, 4.93, 5.01, 5.1, 5.38, 5.82, 6.18, 6.34,
+            7.21, 7.27, 7.5, 7.63, 7.96, 8.14, 8.47, 8.58, 8.81, 8.87, 9.41,
+            10.08, 10.24, 10.85, 11.01, 11.38
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:10331",
+      "clip": "noche-juan-worldwide",
+      "startsAtSeconds": 1242,
+      "loudness": "899989799798999996598988666788979977788765899996686789886752013006979877898997675463000550",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Cometió un error muy grave, efectivamente, que fue firmarle al distribuidor,",
+          "starts": [
+            0.02, 0.71, 0.85, 1.21, 1.41, 1.67, 2.4, 2.51, 2.75, 3.51, 4.05
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "le firmó «worldwide». Y eso es lo peor que puedes hacer.",
+          "starts": [
+            4.85, 5.04, 5.42, 6.56, 6.71, 7.23, 7.34, 7.47, 7.72, 7.83, 8.08
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:10331",
+      "context": "Los actores preguntaban cómo debía moverse un muerto viviente.",
+      "clip": "noche-rodrigo-hazlo",
+      "startsAtSeconds": 1711,
+      "loudness": "88878899998847977878866698888888769978788899877968788849988862124100878888840888888867778788896620000699887859999988888888877888959998200089988876979987786687987588677734",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "«Se supone que tengo que tener la fuerza de abrir este coche y poder atacar, pero a la vez me muevo despacio. ¿Cómo puedo hacer esto?». Y Romero solamente dijo: «Simplemente hazlo».",
+          "starts": [
+            0.02, 0.21, 0.56, 0.64, 0.79, 0.85, 1.11, 1.22, 1.73, 1.8, 2.0,
+            2.28, 2.81, 2.87, 3.1, 3.7, 3.77, 3.83, 3.94, 4.08, 4.17, 4.45,
+            5.05, 5.51, 5.73, 5.93, 6.84, 7.02, 7.71, 8.31, 8.72, 9.3
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Y el resultado de eso, de esa contradicción, es el arrastrarse de los zombies.",
+          "starts": [
+            10.18, 10.28, 10.45, 11.18, 11.35, 11.73, 11.8, 12.43, 13.87, 14.14,
+            15.37, 15.88, 15.95, 16.12
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:10331",
+      "clip": "noche-juan-chocolate",
+      "startsAtSeconds": 1860,
+      "loudness": "8969888899988888500599840056868696158896788871000078898986668999789899620038998677887664663000656",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "No tengas dinero para pagar sangre y tengas que usar sirope de chocolate. Hace que la textura de esa película sea de una forma distinta.",
+          "starts": [
+            0.02, 0.58, 0.81, 1.08, 1.28, 1.91, 2.67, 2.73, 2.98, 3.07, 3.46,
+            3.86, 3.92, 5.07, 5.38, 5.56, 5.72, 6.3, 6.37, 6.56, 7.47, 7.72,
+            7.78, 7.93, 8.62
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:10331",
+      "clip": "noche-cansado-peplum",
+      "startsAtSeconds": 1919,
+      "loudness": "7789999698988889851002888989799995598986889989873889534108999878631078664",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "Es un zombie como de péplum. ¿Sabes? No es un zombie que ataca. Tarda, piensa en atacar.",
+          "starts": [
+            0.02, 0.17, 0.26, 0.72, 1.0, 1.57, 2.14, 3.46, 3.58, 4.02, 4.17,
+            4.44, 4.54, 4.94, 5.74, 6.03, 6.11
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:10331",
+      "clip": "noche-arturo-barrio",
+      "startsAtSeconds": 1944,
+      "loudness": "88598688888889857767876877884787888687876666757669999985427987731",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Los que en las peleas de barrio empiezan: «Que no me toques, que no me toques, que no me toques». Pero se están echando un poco para atrás.",
+          "starts": [
+            0.02, 0.25, 0.37, 0.46, 0.56, 0.92, 1.02, 1.58, 2.18, 2.27, 2.35,
+            2.43, 2.8, 2.93, 3.03, 3.12, 3.26, 3.48, 3.6, 3.67, 3.98, 4.13,
+            4.26, 4.48, 4.77, 4.85, 5.14, 5.3
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:10331",
+      "clip": "noche-rodrigo-soflamas",
+      "startsAtSeconds": 2159,
+      "loudness": "686888999986989898688744001008898998878784899888889987988761007898489767888878897858965602320899989887989887989898889884027978888876467850010877752",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Sus películas nunca son soflamas. Nunca son traslaciones literales de ideologías, no son panfletos. Pero esa sensibilidad, esa inteligencia que tiene Romero, se filtra en cada una de sus decisiones.",
+          "starts": [
+            0.02, 0.24, 1.17, 1.48, 1.67, 2.91, 3.18, 3.81, 4.56, 5.38, 6.27,
+            7.14, 7.79, 8.01, 9.35, 9.55, 9.74, 10.32, 10.45, 11.03, 11.11,
+            11.36, 11.68, 12.16, 12.52, 12.59, 12.72, 12.89, 12.96, 13.17
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:10331",
+      "context": "Una anécdota que le contó un primo de Romero.",
+      "clip": "noche-cansado-primo",
+      "startsAtSeconds": 2341,
+      "loudness": "8887778787699869988777887687788545378788974331059878689898998778868999985488996975999999851020144",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "text": "En el instituto, en el college, cuando le presentaban: «Romero».",
+          "starts": [0.02, 0.82, 0.92, 1.27, 1.33, 1.44, 1.73, 1.89, 1.96, 3.89]
+        },
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "Y le decía a la gente «Rómero», y decía: «No, Romero, my name is Romero».",
+          "starts": [
+            4.77, 4.84, 4.95, 5.12, 5.18, 5.24, 5.66, 6.07, 6.13, 6.31, 6.58,
+            7.38, 7.54, 7.88, 8.46
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:10331",
+      "clip": "noche-rodrigo-nosotros",
+      "startsAtSeconds": 2767,
+      "loudness": "889999998747879968989888970013259987898687179999989898889885431098797888989788988785776764",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Se ve ese salvajismo del género humano. De alguna manera es cuando comprendemos que los muertos vivientes somos nosotros.",
+          "starts": [
+            0.02, 0.24, 1.68, 1.9, 3.23, 3.5, 3.82, 4.32, 4.38, 4.62, 4.83,
+            4.92, 5.15, 6.38, 6.48, 6.65, 7.02, 7.63, 7.98
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:87734",
+      "clip": "vainilla-rodrigo-peor",
+      "startsAtSeconds": 2459,
+      "loudness": "89999979978786676000007899877876755000079989998878788898886777744110163",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Probablemente la peor película de Romero. La menos interesante. Hecha por razones también seguramente equivocadas.",
+          "starts": [
+            0.02, 0.51, 0.63, 0.91, 1.24, 1.36, 2.26, 2.39, 2.75, 3.98, 4.25,
+            4.66, 5.05, 5.31, 5.8
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:87734",
+      "clip": "vainilla-rodrigo-pesimismo",
+      "startsAtSeconds": 2694,
+      "loudness": "9998183898886998779831110107889875101778887650000899969898879867887987838879987576310004650",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "El espectador del cine de terror admite el pesimismo. Es algo que no sucede en otros géneros.",
+          "starts": [
+            0.02, 0.22, 1.04, 1.16, 1.47, 1.56, 2.73, 3.76, 3.85, 4.96, 5.12,
+            5.33, 5.49, 5.66, 6.35, 6.5, 7.84
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:87734",
+      "clip": "vainilla-rodrigo-amor",
+      "startsAtSeconds": 2783,
+      "loudness": "67999999986765222212866554898787899840088888998998998887300488860588766766767621000000",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "De alguna manera te habla de que esa fantasía que la poesía vende, llamada amor, no es posible.",
+          "starts": [
+            0.02, 0.09, 0.36, 0.6, 0.73, 0.96, 1.05, 2.66, 2.89, 3.89, 3.98,
+            4.25, 4.51, 4.84, 5.98, 7.35, 7.46, 7.54
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:29424",
+      "context": "Sobre el título español, «La estación de la bruja».",
+      "clip": "bruja-arturo-feria",
+      "startsAtSeconds": 2853,
+      "loudness": "88888899988989877689999961228899788986988588888888875878865",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Es verdad que pide feria, que pide papelón de churros ver la película.",
+          "starts": [
+            0.02, 0.13, 0.89, 1.0, 1.19, 1.56, 1.67, 3.19, 3.62, 3.69, 4.73,
+            4.84, 4.97
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:29424",
+      "clip": "bruja-juan-jack",
+      "startsAtSeconds": 2862,
+      "loudness": "998989999968988732000005877799468897978897787948668987189878738849997589840000789978986997265766777987845789767587579797998752",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Con el título de «La mujer de Jack», que para él era lo que de verdad reflejaba la importancia de la historia, que era la de una mujer que poco a poco va adquiriendo conciencia de sí misma.",
+          "starts": [
+            0.02, 0.18, 0.29, 0.68, 0.75, 0.86, 1.24, 1.35, 2.36, 2.46, 2.75,
+            3.16, 3.4, 3.54, 3.83, 3.99, 4.5, 5.53, 5.66, 6.68, 6.75, 6.83,
+            7.77, 7.87, 7.96, 8.09, 8.25, 8.44, 9.12, 9.53, 9.69, 9.75, 10.06,
+            10.24, 10.81, 11.33, 11.41, 11.59
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:29424",
+      "context": "Sobre la zona de adultos del videoclub.",
+      "clip": "bruja-cansado-dieciocho",
+      "startsAtSeconds": 2966,
+      "loudness": "5666887887889888887898778775677678768678857687407888868887878777876678868789798788975078656246877755566598778899856339888997999899886654",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "text": "A mí me gustaba mucho ir ahí al videoclub, a la zona esta de porno, porque",
+          "starts": [
+            0.02, 0.34, 0.44, 0.53, 0.78, 1.01, 1.12, 1.33, 1.66, 2.78, 2.93,
+            3.16, 3.45, 3.66, 3.73, 4.23
+          ]
+        },
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "iba a entrar y me decía el dependiente: «¿Tiene usted dieciocho años?». Digo: «Sí». Eso me rejuvenecía mucho.",
+          "starts": [
+            4.85, 4.95, 5.01, 5.36, 5.44, 5.56, 6.0, 6.7, 7.16, 7.3, 7.5, 8.11,
+            8.67, 9.25, 9.6, 11.03, 11.24, 12.57
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:29424",
+      "clip": "bruja-rodrigo-borro",
+      "startsAtSeconds": 3230,
+      "loudness": "8999979873000888899888879877100087979799717888888888889788779884001142",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Lía un porro que en realidad no tiene hierba, para hacerle creer a una de estas amas de casa que la tiene.",
+          "starts": [
+            0.02, 0.38, 0.85, 1.32, 1.41, 1.47, 1.81, 1.98, 2.3, 3.2, 3.36,
+            3.69, 4.22, 4.3, 4.54, 4.6, 4.94, 5.22, 5.3, 5.58, 5.75, 5.9
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:29424",
+      "clip": "bruja-rodrigo-real",
+      "startsAtSeconds": 3878,
+      "loudness": "889978882989878888788788887500069998888999988865000088899998777788788999977788777730786741",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Incluso si todo sucediera, si todo fuera real, da igual, porque seguiría hablando de lo mismo. Seguiría hablando de la represión, seguiría hablando de la posición de la mujer.",
+          "starts": [
+            0.02, 0.56, 0.92, 1.15, 1.78, 1.91, 2.13, 2.43, 3.18, 3.27, 3.5,
+            3.69, 4.02, 4.29, 4.35, 4.45, 5.19, 5.61, 5.89, 5.96, 6.06, 6.59,
+            6.93, 7.19, 7.25, 7.33, 7.69, 7.75, 7.84
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:29424",
+      "context": "Sobre «La bruja» de Robert Eggers.",
+      "clip": "bruja-juan-malvada",
+      "startsAtSeconds": 3451,
+      "loudness": "5678571287678877476120788888999998778998747887286999727748665026666644877520",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "A pesar de saber que es una obra maestra, me parece tan malvada y tan tan horrenda que no me gusta.",
+          "starts": [
+            0.02, 0.09, 0.31, 0.66, 1.01, 1.07, 1.16, 1.24, 1.42, 2.25, 2.36,
+            2.63, 2.91, 3.37, 3.45, 4.21, 4.68, 5.41, 6.45, 6.62, 6.71
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:29424",
+      "context": "Sobre el cine underground.",
+      "clip": "bruja-cansado-vasco",
+      "startsAtSeconds": 3699,
+      "loudness": "687899999796189985100000017698888988788988587023000",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "Como su propio nombre indica, «Under». Que es un nombre vasco, un nombre vasco.",
+          "starts": [
+            0.02, 0.23, 0.34, 0.52, 0.71, 1.31, 2.57, 2.65, 2.78, 2.87, 3.11,
+            3.68, 3.81, 4.04
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:29425",
+      "clip": "locos-rodrigo-fragmento",
+      "startsAtSeconds": 4235,
+      "loudness": "4999998798778829888889989987877850000988848998899899898796878879888748298640220799742",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Todo el mundo tiene solamente un fragmento ínfimo de información, y respecto de ese fragmento trata de comportarse lo mejor que puede.",
+          "starts": [
+            0.02, 0.22, 0.29, 0.48, 0.68, 1.52, 1.67, 2.19, 2.59, 2.65, 3.72,
+            3.84, 4.34, 4.4, 4.59, 5.07, 5.61, 5.73, 6.36, 6.45, 6.76, 6.98
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:29425",
+      "clip": "locos-juan-favorita",
+      "startsAtSeconds": 4381,
+      "loudness": "999979898988888576664058677636265100000768798889989997767888998689999885787767566400000775079988788989896887756530658877489988787888998724",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "text": "No voy a hacer ningún paralelismo con la realidad actual. Se hace solo, y yo creo que no hace falta remarcar eso. Solo voy a decir",
+          "starts": [
+            0.02, 0.25, 0.37, 0.43, 0.56, 0.81, 1.53, 2.27, 2.46, 2.94, 4.42,
+            4.52, 6.32, 6.65, 6.71, 6.82, 6.88, 6.97, 7.07, 7.25, 7.64, 8.04,
+            9.07, 9.32, 9.55, 9.61
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "que es mi película favorita de Romero. Igual no es la mejor, pero es la que más.",
+          "starts": [
+            9.77, 9.85, 9.93, 10.05, 10.43, 10.86, 10.96, 12.12, 12.33, 12.4,
+            12.47, 12.56, 12.83, 12.92, 12.99, 13.06, 13.14
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:29425",
+      "clip": "locos-juan-humano",
+      "startsAtSeconds": 4468,
+      "loudness": "899887886858986400009978308886765998886100059879898978885332000000",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Cuando tú tienes enfrente algo que deja de ser humano, entiendes de verdad la humanidad.",
+          "starts": [
+            0.02, 0.38, 0.53, 0.89, 2.0, 2.59, 2.77, 3.1, 3.18, 3.39, 4.38,
+            5.06, 5.17, 5.43, 5.5
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:29425",
+      "clip": "locos-arturo-imbecil",
+      "startsAtSeconds": 4550,
+      "loudness": "8584998888959878887778688887776650",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Me finjo a hacer el imbécil, pero en este caso lo estoy bordando.",
+          "starts": [
+            0.02, 0.12, 0.53, 0.6, 0.78, 0.86, 1.37, 1.65, 1.73, 1.92, 2.15,
+            2.21, 2.39
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:29425",
+      "context": "Sobre el primero que tira una lata en una zanja.",
+      "clip": "locos-cansado-pioneros",
+      "startsAtSeconds": 4713,
+      "loudness": "7747658988899668987786898358799979998989775750066740000000",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "text": "«Ah, pero se puede, porque ya alguien lo ha hecho». O sea que",
+          "starts": [
+            0.02, 0.29, 0.41, 0.52, 0.8, 0.98, 1.45, 1.7, 1.76, 1.86, 2.12,
+            2.26, 2.36
+          ]
+        },
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "los pioneros tienen un valor muy importante en la vida.",
+          "starts": [2.67, 2.81, 3.27, 3.5, 3.62, 3.87, 4.0, 4.69, 4.77, 4.87]
+        }
+      ]
+    },
+    {
+      "title": "movie:560981",
+      "clip": "parque-rodrigo-bestia",
+      "startsAtSeconds": 4902,
+      "loudness": "8999989898788689988888886998999838889987968788787827677787610000888889898698886652",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Una película de servicio público, por decirlo de algún modo, que no llega a emitirse nunca porque se considera demasiado bestia.",
+          "starts": [
+            0.02, 0.29, 0.82, 0.98, 1.83, 2.22, 2.35, 2.6, 2.66, 2.88, 3.25,
+            3.36, 3.51, 3.74, 3.8, 4.25, 4.53, 4.78, 5.0, 6.43, 7.06
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:26517",
+      "clip": "martin-rodrigo-matar",
+      "startsAtSeconds": 5191,
+      "loudness": "888997989889971079884838730000799999899997688674798878899998500000668876997888888886888676758988747768877788840453007888899956998868898688898885897787888568788760000000",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Que muestra que matar es muy difícil. No hay ningún tipo de estilización.",
+          "starts": [
+            0.02, 0.18, 0.76, 0.87, 1.18, 1.63, 1.86, 3.07, 3.28, 3.36, 3.67,
+            3.98, 4.04
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "De forma más cruda, pero de alguna manera recuerda al Hitchcock de «Cortina rasgada», cuando muestran lo difícil que es conseguir que un cuerpo se doblegue.",
+          "starts": [
+            5.25, 6.72, 6.96, 7.14, 7.45, 7.6, 7.66, 7.91, 8.24, 8.63, 8.73,
+            9.22, 9.89, 10.36, 11.63, 11.84, 12.57, 12.84, 13.42, 13.48, 13.57,
+            14.08, 14.18, 14.33, 14.85, 15.37
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:26517",
+      "clip": "martin-rodrigo-vampiro",
+      "startsAtSeconds": 5287,
+      "loudness": "999998878958871068699984877389988889887788678887788988897888869999977988403310897751",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "No tenemos en absoluto un vampiro tradicional, lo cual nos hace pensar precisamente que tal vez no sea un vampiro en absoluto.",
+          "starts": [
+            0.02, 0.16, 0.53, 0.62, 1.14, 1.67, 2.37, 3.21, 3.36, 3.59, 3.78,
+            3.95, 4.26, 4.85, 4.98, 5.17, 5.3, 5.43, 6.17, 6.29, 6.58, 6.67
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:26517",
+      "context": "Rodrigo ha hablado del «fragor homicida» de Martin.",
+      "clip": "martin-cansado-fragor",
+      "startsAtSeconds": 5366,
+      "loudness": "668863878888887789773747508877865646666857893004385673343745500004247939768486868688889598875672002953878987788799989999988757877885796899764",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "Si tú cometes un homicidio normal, pues tienes tu pena, la que sea. Pues lo cometes con fragor…",
+          "starts": [
+            0.02, 0.14, 0.55, 0.83, 0.9, 1.39, 1.89, 2.07, 2.26, 2.57, 2.76,
+            2.85, 2.95, 3.09, 3.32, 3.45, 3.8, 3.99
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "O sea, te vale como excusa. «Es que tenía muchísimo fragor, señor juez».",
+          "starts": [
+            7.72, 7.78, 7.93, 8.27, 8.46, 8.65, 10.29, 10.58, 10.7, 11.05,
+            11.68, 12.42, 12.78
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:26517",
+      "clip": "martin-juan-inicio",
+      "startsAtSeconds": 5391,
+      "loudness": "898995979988698600089888998798689789739752000008888788788940089952000442",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "text": "El principio de «Martin»",
+          "starts": [0.02, 0.25, 0.95, 1.03]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "creo que es uno de los mejores inicios que yo he visto en una película nunca.",
+          "starts": [
+            1.92, 2.12, 2.21, 2.34, 2.53, 2.59, 2.77, 3.44, 4.7, 4.81, 4.93,
+            4.99, 5.2, 5.26, 5.41, 6.14
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:26517",
+      "clip": "martin-juan-monstruo",
+      "startsAtSeconds": 5430,
+      "loudness": "999978975689978872004889878997297889887999887653",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Un monstruo se ve mejor desde una perspectiva inferior, da más miedo.",
+          "starts": [
+            0.02, 0.22, 0.83, 1.1, 1.2, 2.14, 2.35, 2.43, 3.11, 3.65, 3.73, 3.9
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:26517",
+      "context": "El guion de «Martin» tenía casi 500 páginas.",
+      "clip": "martin-juan-paginas",
+      "startsAtSeconds": 5569,
+      "loudness": "792077899978599987877897208505988998887865666545561005855666787776767888887795888899864240002044788376673788787996888988899689986889996998898885899899896788999773",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Se considera que una página es un minuto de media. Claro, entonces",
+          "starts": [
+            5.34, 5.61, 6.2, 6.31, 6.53, 6.88, 7.01, 7.18, 7.82, 8.08, 9.64,
+            10.01
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "500 páginas sería una película inrodable completamente, pero es que simplemente era lo que necesitaba.",
+          "starts": [
+            10.39, 10.9, 11.35, 11.69, 11.89, 12.42, 13.44, 14.13, 14.24, 14.34,
+            14.44, 14.67, 14.9, 14.99, 15.11
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:26517",
+      "clip": "martin-rodrigo-actores",
+      "startsAtSeconds": 5803,
+      "loudness": "89998898988868798888883000189849988828888864000087897896998997888898788888887630000263",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Nunca te encuentras en las películas de Romero reacciones esperables o que no estén dotadas de enorme densidad humana.",
+          "starts": [
+            0.02, 0.55, 0.66, 1.11, 1.17, 1.26, 1.66, 1.78, 2.75, 3.47, 4.86,
+            4.96, 5.1, 5.21, 5.45, 5.95, 6.25, 6.87, 7.4
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:26517",
+      "context": "Sobre Romero cuando ibas a su casa.",
+      "clip": "martin-cansado-plato",
+      "startsAtSeconds": 5999,
+      "loudness": "468969897667777899979996687650",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "Te ponía un plato y te daba de comer lo que él tuviera.",
+          "starts": [
+            0.02, 0.09, 0.34, 0.47, 0.95, 1.03, 1.14, 1.32, 1.39, 1.65, 1.74,
+            1.83, 1.91
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:26517",
+      "clip": "martin-rodrigo-deuda",
+      "startsAtSeconds": 6055,
+      "loudness": "68989998999866788777788655778787987887677988778778775654257889699999899987406797630",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Llegó a acumular una deuda cercana al millón de dólares, que no es moco de pavo, y mucho menos en los 70.",
+          "starts": [
+            0.02, 0.25, 0.31, 0.59, 0.8, 1.17, 1.55, 1.67, 1.94, 2.07, 2.51,
+            2.63, 2.85, 3.0, 3.3, 3.4, 3.61, 3.67, 3.91, 4.16, 4.28, 4.55
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Ya, a ver, tuvo para pedirle un huevo.",
+          "starts": [5.81, 5.96, 6.02, 6.26, 6.47, 6.62, 6.99, 7.13]
+        }
+      ]
+    },
+    {
+      "title": "movie:923",
+      "clip": "zombie-cansado-monja",
+      "startsAtSeconds": 6270,
+      "loudness": "768797873037688998978899788745888756787629959789986999988958798997302778879868678675678852057753",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "Que es una monja, que se le queda el hábito atorado en la puerta, y entonces no puede moverse, y entonces ella le abre la puerta para que la monja quite.",
+          "starts": [
+            0.02, 0.1, 0.21, 0.32, 1.03, 1.1, 1.2, 1.26, 1.42, 1.51, 1.87, 2.33,
+            3.79, 4.09, 4.55, 4.61, 4.9, 5.03, 5.28, 5.86, 5.95, 6.29, 6.88,
+            7.0, 7.18, 7.3, 7.62, 7.79, 7.88, 7.98, 8.43
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:923",
+      "clip": "zombie-cansado-helicoptero",
+      "startsAtSeconds": 6309,
+      "loudness": "8899898857778867285000078889677388599410030000878569983107887999899578778879889658468979889969597420878788869788999899858864",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "«Yo quiero aprender a conducir el helicóptero». Y entonces se supone que le enseña allí, a ratos perdidos, le enseña a conducir un helicóptero, que es la cosa más complicada del mundo.",
+          "starts": [
+            0.02, 0.14, 0.29, 0.6, 0.92, 1.13, 1.34, 2.34, 2.42, 4.64, 4.7,
+            5.73, 5.82, 5.89, 6.36, 7.09, 7.2, 7.49, 8.1, 8.17, 8.4, 8.63, 8.96,
+            9.06, 9.99, 10.07, 10.16, 10.34, 10.62, 10.78, 11.36, 11.5
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:923",
+      "clip": "zombie-rodrigo-somos",
+      "startsAtSeconds": 6382,
+      "loudness": "79968899786478777785775100000879798887878861888868775000568689883074866787776166788777688766554556566402799895068966889870000002",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Que nosotros somos el zombie. Y que esa sociedad zombie repite actos banales como el de ir a comprar al templo del consumo.",
+          "starts": [
+            0.02, 0.43, 1.18, 1.76, 1.9, 2.89, 2.99, 3.31, 3.73, 4.27, 5.78,
+            6.58, 7.09, 7.71, 7.95, 8.04, 8.11, 8.18, 8.36, 9.41, 10.47, 11.24,
+            11.44
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:923",
+      "context": "Sobre Tom Savini, el maquillador.",
+      "clip": "zombie-rodrigo-vietnam",
+      "startsAtSeconds": 6463,
+      "loudness": "6897873789888988777000068987782500007777888378820000887998999795778985088787788959997886866666651",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Toda su experiencia de Vietnam se la trajo a «Dawn of the Dead». Y de alguna manera él replicaba las barbaridades que había visto en la guerra.",
+          "starts": [
+            0.02, 0.26, 0.48, 1.28, 1.4, 2.35, 2.61, 2.76, 3.62, 3.9, 4.2, 4.39,
+            4.5, 5.23, 5.31, 5.42, 5.72, 5.98, 6.21, 7.09, 7.35, 8.02, 8.12,
+            8.35, 8.57, 8.65, 8.76
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:923",
+      "clip": "zombie-rodrigo-sangre",
+      "startsAtSeconds": 6553,
+      "loudness": "79899989739688998868899678675788888879778776765500000988899880899777999787778786668877776888867783210068899786647981000632",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "Dio con una mezcla que no le satisfacía en absoluto, porque",
+          "starts": [
+            0.02, 0.24, 0.43, 0.66, 1.14, 1.27, 1.45, 1.55, 2.13, 2.21, 2.8
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "era prácticamente fluorescente. Y sin embargo, eso es precisamente lo que abrazó Romero, porque le parecía más cercano al mundo del tebeo.",
+          "starts": [
+            3.04, 3.15, 3.84, 5.3, 5.38, 5.58, 6.22, 6.48, 6.56, 7.01, 7.11,
+            7.2, 7.59, 8.04, 8.38, 8.57, 8.98, 9.2, 10.27, 10.4, 10.63, 11.44
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:923",
+      "clip": "zombie-rodrigo-democratico",
+      "startsAtSeconds": 6679,
+      "loudness": "889889899979878889888878777867024167989968887878876455888987877887864",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Cuando algo es democrático, nadie tiene que decirte «sí, sí, hazlo». Es él el que dice «sí, sí, hazlo». Es él el que manda.",
+          "starts": [
+            0.4, 0.6, 0.77, 0.85, 1.44, 1.65, 1.85, 1.98, 2.35, 2.52, 2.73,
+            3.55, 3.8, 3.92, 4.02, 4.19, 4.42, 4.6, 4.81, 5.5, 5.69, 5.82, 5.92,
+            6.04
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:923",
+      "context": "Sobre los zombies lentos.",
+      "clip": "zombie-rodrigo-lentos",
+      "startsAtSeconds": 6834,
+      "loudness": "8988799787776788767778797966884889988874987778869787888970000089999988888877888877886798652",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Solo es cuestión de tiempo que te rodeen, porque son más que tú, y al final da igual que puedas escapar con cierta naturalidad, que siempre llegarás a un callejón sin salida.",
+          "starts": [
+            0.02, 0.2, 0.28, 0.65, 0.73, 1.02, 1.12, 1.39, 1.66, 1.87, 2.07,
+            2.23, 2.38, 2.75, 2.9, 3.0, 3.41, 3.48, 3.79, 3.9, 4.22, 4.6, 4.74,
+            5.04, 6.2, 6.31, 6.68, 7.15, 7.24, 7.48, 7.9, 8.07
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:923",
+      "context": "Dario Argento decidió el montaje internacional.",
+      "clip": "zombie-juan-naranjas",
+      "startsAtSeconds": 6977,
+      "loudness": "688999968999886999848638989798997989799748787778889888887565418833086200",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Si a mí me llega un escritor y me dice que decide cómo se va a publicar mi próxima novela, le digo que naranjas de la China.",
+          "starts": [
+            0.02, 0.12, 0.19, 0.29, 0.38, 0.56, 0.67, 1.11, 1.18, 1.33, 1.55,
+            2.12, 2.48, 2.73, 2.86, 2.92, 2.98, 4.29, 4.39, 4.79, 5.09, 5.21,
+            5.37, 5.44, 5.92, 5.98, 6.1
+          ]
+        }
+      ]
+    }
+  ]
+}
