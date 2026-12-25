@@ -5,16 +5,18 @@
     {
       "title": "movie:16380",
       "clip": "mundos-rodrigo-fuego",
-      "startsAtSeconds": 2917,
-      "loudness": "989998879869996979878687668878689987876661",
+      "startsAtSeconds": 2912,
+      "loudness": "789996783899986788897121099988887765887677786620216989998879978998887959777668887778987886472275641",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "La primera vez que te enfrentas a un concepto te marca a fuego por alguna razón.",
+          "text": "Esta es una de las películas que más me han impresionado en la vida, obviamente porque la vi con seis años o con siete años. Y la primera vez que te enfrentas a un concepto te marca a fuego por alguna razón.",
           "starts": [
-            0.02, 0.12, 0.38, 0.47, 0.57, 0.65, 1.06, 1.16, 1.44, 2.2, 2.57,
-            2.79, 3.01, 3.34, 3.48, 3.79
+            0.02, 0.19, 0.27, 0.36, 0.42, 0.53, 0.84, 0.96, 1.15, 1.22, 1.28,
+            1.72, 1.79, 1.87, 2.48, 2.87, 3.05, 3.16, 3.25, 3.38, 3.59, 3.92,
+            3.98, 4.09, 4.36, 5.07, 5.15, 5.25, 5.51, 5.6, 5.7, 5.78, 6.19,
+            6.29, 6.57, 7.33, 7.7, 7.92, 8.14, 8.47, 8.61, 8.92
           ]
         }
       ]
@@ -23,7 +25,7 @@
       "title": "movie:16380",
       "clip": "mundos-rodrigo-nave",
       "startsAtSeconds": 2977,
-      "loudness": "888988788798799860000499788868868887879887887407778774787467987725437989984208988987876886377899961111009958989858221004898688786795000",
+      "loudness": "8889887887987998600004997888688688878798878874077787747874679877254379899842089889878768863778999611110099589898582210048986887867950001430",
       "lines": [
         {
           "host": "rodrigo-cortes",
@@ -41,7 +43,7 @@
       "title": "movie:16380",
       "clip": "mundos-rodrigo-meteorito",
       "startsAtSeconds": 3013,
-      "loudness": "4798708888979889899899888899577987899967678999889994887886888799845231009998998489952899487878789978887889986877899678875232",
+      "loudness": "4798708888979889899899888899577987899967678999889994887886888799845231009998998489952899487878789978887889986877899678875232858742",
       "lines": [
         {
           "host": "rodrigo-cortes",
@@ -60,7 +62,7 @@
       "title": "movie:16380",
       "clip": "mundos-rodrigo-sorteo",
       "startsAtSeconds": 3029,
-      "loudness": "299996755389988788774344779896898741989886686349886869877795722217886888458959995978989993973011068888987888787888774766988859966978500499788878887775876567777999123310",
+      "loudness": "299996755389888788774344779896898741889886686349886869877795722217886888458959995978989993973011068888987888787888774766988859966978500499788878887775876567777999133310897642",
       "lines": [
         {
           "host": "rodrigo-cortes",
@@ -79,19 +81,34 @@
     {
       "title": "movie:35412",
       "clip": "playa-rodrigo-nube",
-      "startsAtSeconds": 3680,
-      "loudness": "88999870000005899589888979849978878758971366689999898898841688999888999741108888888788788888888689875988878888738",
+      "startsAtSeconds": 3676,
+      "loudness": "788888679998887888899675378888889796540079789978500000078984988898898998786885798324748999989989986346889988889886020587889787887988979788796788884888886899889887106677889886769988675888653",
       "lines": [
         {
           "host": "rodrigo-cortes",
+          "text": "Era Gregory Peck y Ava Gardner…",
+          "starts": [0.02, 0.3, 0.74, 1.13, 1.23, 1.4]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Y Fred Astaire.",
+          "starts": [1.87, 2.15, 3.09]
+        },
+        {
+          "host": "rodrigo-cortes",
           "main": true,
-          "text": "Es gente reaccionando y diciendo cosas y hablando de la muerte, sabiendo que esa nube ha acabado ya con la mitad del planeta y que solo es cuestión de horas que llegue donde está.",
+          "text": "Y es gente reaccionando y diciendo cosas y hablando de la muerte, sabiendo que esa nube ha acabado ya con la mitad del planeta y que solo es cuestión de horas que llegue donde está.",
           "starts": [
-            0.02, 0.15, 1.43, 2.51, 2.61, 3.06, 3.68, 4.45, 4.67, 4.89, 5.0,
-            5.9, 6.52, 6.61, 6.79, 7.63, 7.71, 8.13, 8.34, 8.52, 8.6, 8.8, 8.87,
-            9.44, 9.53, 9.64, 9.82, 9.89, 10.22, 10.29, 10.51, 10.71, 10.9,
-            11.07
+            4.04, 4.17, 4.3, 5.58, 6.66, 6.76, 7.21, 7.83, 8.6, 8.82, 9.04,
+            9.15, 10.05, 10.67, 10.76, 10.94, 11.78, 11.86, 12.28, 12.49, 12.67,
+            12.75, 12.95, 13.02, 13.59, 13.68, 13.79, 13.97, 14.04, 14.37,
+            14.44, 14.66, 14.86, 15.05, 15.22
           ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Yo le recuerdo con tremendo terror, esa película.",
+          "starts": [15.46, 15.56, 15.62, 15.95, 16.45, 17.36, 17.81, 18.04]
         }
       ]
     },
@@ -99,7 +116,7 @@
       "title": "movie:935",
       "clip": "strangelove-arturo-botones",
       "startsAtSeconds": 3860,
-      "loudness": "86871888997999588889897887841112799978988989887899669999886546534675877887686888884878788999323789889878977799789968777775644",
+      "loudness": "76871888997999588889897887841112799978988988887899669999886546534674877887686888884878788999323789889878977789789968777775544997764",
       "lines": [
         {
           "host": "arturo-gonzalez-campos",
@@ -117,14 +134,19 @@
     {
       "title": "movie:935",
       "clip": "strangelove-juan-mejor",
-      "startsAtSeconds": 3908,
-      "loudness": "26697989971588865888877427886787889899576002",
+      "startsAtSeconds": 3906,
+      "loudness": "8498587551000164985037697989981698865899887537886787889899586002132210998999797857748979865507888289888688700000688789884295878106961798784200777966899862088543",
       "lines": [
         {
           "host": "juan-gomez-jurado",
           "main": true,
-          "text": "Es la mejor película de catástrofes nucleares que hay.",
-          "starts": [0.02, 0.08, 0.16, 0.43, 1.2, 2.87, 3.4, 3.85, 3.99]
+          "text": "Doctor Strangelove. Me flipa. Es la mejor película de catástrofes nucleares que hay. Pero creo que una película que nos coloca más en el pánico nuclear de aquella época es Fail Safe, de Sidney Lumet.",
+          "starts": [
+            0.02, 0.37, 1.41, 1.52, 2.02, 2.08, 2.16, 2.43, 4.55, 4.87, 5.4,
+            5.85, 5.99, 6.99, 7.19, 7.38, 7.45, 7.6, 8.03, 8.14, 8.35, 8.79,
+            9.34, 9.5, 9.71, 10.21, 11.36, 11.45, 12.19, 12.97, 13.35, 13.57,
+            14.66, 14.73, 15.39
+          ]
         }
       ]
     },
@@ -132,15 +154,19 @@
       "title": "movie:935",
       "clip": "strangelove-rodrigo-satira",
       "startsAtSeconds": 4139,
-      "loudness": "989987888899888867869881175698787786998688488888988997788787888199434443",
+      "loudness": "989986878899888867868881175688786785988688488888988987788787888199323443099899898978988978898778765788776767898788786998568675889775899601007999889787888797787789887658898978878998971000000",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Es sobre la paranoia nuclear, y efectivamente es una sátira política que acaba directamente en los terrenos del slapstick.",
+          "text": "Es sobre la paranoia nuclear, y efectivamente es una sátira política que acaba directamente en los terrenos del slapstick. Y de hecho se basan dos libros en Red Alert, y la segunda obra no la recuerdo ahora, que era literatura, bueno, en serio, un thriller, y él lo lleva al terreno disparatado de la comedia para hablar de lo mismo.",
           "starts": [
             0.02, 0.1, 0.35, 0.53, 1.72, 2.5, 2.59, 2.98, 3.08, 3.21, 3.88,
-            4.51, 4.58, 4.83, 5.21, 5.28, 5.39, 5.76, 6.53
+            4.51, 4.58, 4.83, 5.21, 5.28, 5.39, 5.76, 6.53, 7.29, 7.35, 7.43,
+            7.6, 7.74, 8.05, 8.3, 8.71, 8.87, 9.02, 9.47, 9.7, 9.82, 10.11,
+            10.28, 10.39, 10.52, 10.88, 11.11, 11.2, 11.31, 12.15, 12.4, 12.52,
+            12.95, 13.13, 14.04, 14.15, 14.27, 14.36, 14.64, 14.75, 15.4, 16.22,
+            16.29, 16.56, 17.19, 17.34, 17.58, 17.65, 17.75
           ]
         }
       ]
@@ -150,7 +176,7 @@
       "context": "Sobre el cine postapocalíptico.",
       "clip": "carretera-rodrigo-refutacion",
       "startsAtSeconds": 4425,
-      "loudness": "77997989999978776676661010899879883665794578997133",
+      "loudness": "779989999999797766766620108998798947657946799971348897987766988887757867899888898898787688879998898765786888788878897878789873778998688888897969995777868887756779767612",
       "lines": [
         {
           "host": "rodrigo-cortes",
@@ -158,7 +184,22 @@
           "text": "Lo que va después del fin del mundo no puede ser el fin del mundo. Es más, es una refutación.",
           "starts": [
             0.02, 0.14, 0.24, 0.34, 0.59, 0.66, 0.78, 0.89, 1.12, 1.23, 1.43,
-            1.57, 1.66, 1.87, 1.98, 2.64, 2.78, 2.99, 3.11, 3.33
+            1.57, 1.66, 1.87, 1.98, 2.64, 2.78, 5.25, 5.41, 5.56
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Pero wow, wow. Tienes razón, estoy súper a favor de Rodrigo.",
+          "starts": [
+            6.49, 6.84, 7.29, 7.69, 7.97, 8.4, 8.67, 9.08, 9.14, 9.48, 9.59
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Ojo, que puede haber aquí una batalla de varones españoles. El compañero Cortés. Ojo que igual me remango, ¿eh?",
+          "starts": [
+            10.02, 10.31, 10.41, 10.63, 10.77, 10.97, 11.12, 11.66, 12.02,
+            12.45, 13.25, 13.44, 14.04, 14.71, 15.14, 15.29, 15.56, 15.75, 16.24
           ]
         }
       ]
@@ -166,17 +207,18 @@
     {
       "title": "movie:646380",
       "clip": "arriba-arturo-pasividad",
-      "startsAtSeconds": 6231,
-      "loudness": "5837878878788888869997867878330288677997898861132876747789888888889987577678998",
+      "startsAtSeconds": 6229,
+      "loudness": "7774699899877869837762887868689888877998877788713048737998789882103683856679988888888997767775999788788888878889988888997766640",
       "lines": [
         {
           "host": "arturo-gonzalez-campos",
           "main": true,
-          "text": "Más que hablar del fin del mundo como tal, de lo que habla es de una actitud humana de pasividad, o de los medios de comunicación.",
+          "text": "No mires arriba, de Adam McKay, que más que hablar del fin del mundo como tal, de lo que habla es de una actitud humana de pasividad, o de los medios de comunicación, compartirlo actualmente.",
           "starts": [
-            0.02, 0.3, 0.58, 0.86, 0.97, 1.16, 1.27, 1.49, 1.72, 2.17, 2.24,
-            2.31, 2.43, 2.56, 2.68, 3.24, 3.39, 3.86, 4.92, 5.06, 5.86, 6.08,
-            6.42, 6.63, 6.94, 7.02
+            0.02, 0.13, 0.39, 0.93, 1.21, 1.49, 1.77, 1.87, 2.15, 2.43, 2.71,
+            2.82, 3.01, 3.12, 3.34, 3.57, 4.02, 4.09, 4.16, 4.28, 4.41, 4.53,
+            5.09, 5.24, 5.71, 6.77, 6.91, 7.71, 7.93, 8.27, 8.48, 8.79, 8.87,
+            9.76, 10.32
           ]
         }
       ]
@@ -185,17 +227,22 @@
       "title": "movie:218",
       "clip": "terminator-juan-sibilina",
       "startsAtSeconds": 5781,
-      "loudness": "8989798968798899976888687778950677998986029978797677743888979951279889958388998988452501008987799889976000",
+      "loudness": "89897988687988999768886877789506779988860199787976777428889799512798899583789989874524010089877898898760000101009999959988996510124279887787888877664",
       "lines": [
         {
           "host": "juan-gomez-jurado",
           "main": true,
-          "text": "Es mucho más interesante una inteligencia artificial sibilina que una confrontacional. Me parece mucho más. Porque, al final, Terminator es una máquina. La Matrix es otra.",
+          "text": "Es mucho más interesante una inteligencia artificial sibilina que una confrontacional. Me parece mucho más. Porque, al final, Terminator es una máquina. La Matrix es otra. Pero una que va por debajo…",
           "starts": [
             0.02, 0.11, 0.33, 0.5, 1.34, 1.86, 2.33, 3.24, 4.15, 4.25, 4.42,
             5.48, 5.59, 5.8, 6.04, 6.54, 6.69, 6.76, 7.39, 7.91, 7.99, 8.11,
-            9.06, 9.55, 9.96, 10.06
+            9.06, 9.55, 9.96, 10.06, 11.22, 11.5, 11.72, 11.85, 11.96, 12.17
           ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Bueno, como Juegos de guerra, ¿no?",
+          "starts": [13.25, 13.47, 13.67, 13.99, 14.07, 14.39]
         }
       ]
     },
@@ -203,15 +250,19 @@
       "title": "movie:63",
       "clip": "monos-juan-contagio",
       "startsAtSeconds": 6431,
-      "loudness": "8797988869885399896830000000098897978888875000000388979893988988888976000",
+      "loudness": "8898988879886399996940000000098898978898875000000388979893998988888976000878893889478988886830087888910000005888355335798878799998887687988772677699710795898787599899123288768773876289989699973020797477858798598788996057664",
       "lines": [
         {
           "host": "juan-gomez-jurado",
           "main": true,
-          "text": "Es una peli que te explica un contagio maravillosísimamente, que solo puede suceder en el mundo moderno.",
+          "text": "Es una peli que te explica un contagio maravillosísimamente, que solo puede suceder en el mundo moderno. Porque tú antes tenías un contagio, y el contagio, pues la gente que tenía peste bubónica, pues las ratas o lo que transmitiera, o los piojos o lo que fuera aquello, la bacteria la transmitía, pues dentro de una zona determinada.",
           "starts": [
             0.02, 0.16, 0.31, 0.57, 0.67, 0.75, 1.38, 1.52, 2.9, 4.98, 5.07,
-            5.34, 5.56, 6.02, 6.1, 6.22, 6.48
+            5.34, 5.56, 6.02, 6.1, 6.22, 6.48, 7.32, 7.57, 7.87, 8.4, 8.68,
+            8.75, 9.51, 9.58, 9.65, 10.86, 11.63, 11.73, 11.95, 12.01, 12.24,
+            12.52, 13.04, 13.21, 13.38, 13.76, 13.85, 13.94, 14.19, 15.14,
+            15.22, 15.33, 15.79, 15.85, 15.92, 16.02, 16.28, 17.04, 17.96,
+            18.42, 18.53, 19.97, 20.39, 20.61, 20.67, 20.8, 21.05
           ]
         }
       ]
@@ -219,16 +270,25 @@
     {
       "title": "movie:10722",
       "clip": "bestia-arturo-apocalipsis",
-      "startsAtSeconds": 6783,
-      "loudness": "687887994767888988768867873993128599875755789978996",
+      "startsAtSeconds": 6778,
+      "loudness": "8998988888999886678867777795458985779954858778889957878778699576788898877886787299412869996675477997899658777899621079987685496785587653",
       "lines": [
         {
           "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "Todo está basado en: se acaba el mundo porque han pasado las cosas que dice el Apocalipsis que iban a pasar.",
+          "text": "Pero el libro no acaba el mundo. Pero sí, bueno, porque lo evitan.",
           "starts": [
-            0.02, 0.21, 0.4, 0.69, 0.83, 0.98, 1.22, 1.29, 1.53, 1.73, 1.83,
-            2.12, 2.26, 2.63, 3.21, 3.52, 3.62, 4.3, 4.39, 4.58, 4.64
+            0.02, 0.22, 0.37, 0.56, 0.64, 0.85, 0.92, 1.3, 1.37, 1.65, 1.89,
+            2.17, 2.32
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Todo está basado en: se acaba el mundo porque han pasado las cosas que dice el Apocalipsis que iban a pasar. Y entonces ahora va a empezar.",
+          "starts": [
+            5.33, 5.52, 5.71, 6.0, 6.14, 6.29, 6.53, 6.6, 6.84, 7.04, 7.14,
+            7.43, 7.57, 7.94, 8.52, 8.83, 8.93, 9.61, 9.7, 9.89, 9.95, 10.46,
+            10.54, 10.83, 11.65, 12.15, 12.23
           ]
         }
       ]
@@ -237,15 +297,25 @@
       "title": "movie:10722",
       "clip": "bestia-juan-angel",
       "startsAtSeconds": 6808,
-      "loudness": "7788778688798389888640000069799899988763",
+      "loudness": "8999778876868878938898863000005859988998876167889877688787664353466778877776888434437778767897999998799778988776653",
       "lines": [
         {
           "host": "juan-gomez-jurado",
           "main": true,
-          "text": "¿Que está más cerca El ángel exterminador del fin del mundo o del Día de la bestia?",
+          "text": "¿Te diría que está más cerca El ángel exterminador del fin del mundo o del Día de la bestia? Fíjate lo que te digo.",
           "starts": [
-            0.02, 0.11, 0.32, 0.5, 0.81, 0.9, 1.22, 2.68, 2.8, 3.01, 3.11, 3.35,
-            3.41, 3.53, 3.62, 3.69, 3.8
+            0.02, 0.15, 0.43, 0.52, 0.73, 0.91, 1.22, 1.31, 1.63, 3.09, 3.21,
+            3.42, 3.52, 3.76, 3.82, 3.94, 4.03, 4.1, 4.21, 4.48, 4.8, 4.87,
+            4.95, 5.06
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Bueno, pues mira, por nombrar también a autores de aquí, ¿no? Es que del fin del mundo habéis visto que no hay películas.",
+          "starts": [
+            5.31, 5.52, 5.7, 6.15, 6.38, 6.7, 7.01, 7.44, 8.44, 8.51, 8.78,
+            8.99, 9.1, 9.21, 9.27, 9.46, 9.55, 10.04, 10.35, 10.55, 10.63,
+            10.72, 10.79
           ]
         }
       ]
