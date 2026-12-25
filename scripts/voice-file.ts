@@ -22,15 +22,18 @@ const voiceFile = v.strictObject({
   language: v.string(),
   personTmdbId: v.optional(v.number()),
   /**
-   * Who speaks on a show. A show with hosts has a page for each post, whose
-   * address comes from the post's title, so changing a title moves its page.
+   * Gives each post a page. Its address comes from the post's title, so
+   * changing a title moves its page.
    */
+  postPages: v.optional(v.boolean(), false),
+  /** Who speaks on a show. */
   hosts: v.optional(
     v.array(
       v.strictObject({
         slug,
         name: v.string(),
-        face: v.pipe(v.string(), v.regex(/^[a-z0-9-]+\.jpg$/)),
+        /** An image we uploaded, or with a slash first the path of one on TMDB. */
+        face: v.pipe(v.string(), v.regex(/^(?:[a-z0-9-]+|\/[A-Za-z0-9]+)\.jpg$/)),
         personTmdbId: v.number(),
       }),
     ),
@@ -122,7 +125,7 @@ export type VoiceSource = VoiceFile & { talks: ReadonlyMap<string, Talk> };
 
 /** The last part of the post's address, or null when it has no page. */
 export function pageSlug(voice: VoiceFile, post: Post): string | null {
-  if (voice.hosts.length === 0) return null;
+  if (!voice.postPages) return null;
   return post.title
     .normalize("NFD")
     .replace(/\p{Mark}/gu, "")

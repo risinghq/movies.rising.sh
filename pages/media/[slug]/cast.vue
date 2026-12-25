@@ -2,8 +2,10 @@
 import type { Props } from "./cast.server";
 import MediaHeader from "@/components/media/MediaHeader.vue";
 import PersonChip from "@/components/PersonChip.vue";
+import { useTitleTracker } from "@/composables/useTitleTracker";
 
 const props = defineProps<Props>();
+const tracker = useTitleTracker({ media: props.media, tracking: props.tracking });
 
 function caption(episodeCount: number | null): string | null {
   if (props.media.mediaType !== "show" || !episodeCount) return null;
@@ -13,7 +15,7 @@ function caption(episodeCount: number | null): string | null {
 
 <template>
   <main class="flex-1 pb-8">
-    <MediaHeader :media="media" page="cast" />
+    <MediaHeader :media="media" page="cast" :tracker="tracker" />
 
     <section v-if="cast.length" class="container flex flex-col gap-4 py-6 sm:py-8 lg:py-12">
       <h2 class="text-sm font-mono text-fg-muted">cast · {{ cast.length }}</h2>

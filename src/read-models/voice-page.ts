@@ -8,7 +8,7 @@ import {
   type Post,
   type Voice,
 } from "@/domain/voices/voices";
-import { listPostQuotes, speakerOf } from "@/domain/voices/quotes";
+import { hostsOf, linkHosts, listPostQuotes } from "@/domain/voices/quotes";
 import { filedStatuses } from "@/domain/tracking/library-entries";
 import type { LibraryStatus } from "@/shared/library-status";
 import { mainText } from "@/shared/spoken-words";
@@ -53,10 +53,6 @@ async function quotedTitles(postIds: readonly string[], statusesOf: StatusLookup
   }));
 }
 
-function hostsOf(voice: Voice, hostSlugs: readonly string[]) {
-  return hostSlugs.flatMap((slug) => speakerOf(voice, slug) ?? []);
-}
-
 /** Posts for a list, where a title shows the text of its first quote. */
 async function withTitles(voice: Voice, pagePosts: Post[], statusesOf: StatusLookup) {
   const titles = await quotedTitles(
@@ -69,6 +65,7 @@ async function withTitles(voice: Voice, pagePosts: Post[], statusesOf: StatusLoo
   }));
   return pagePosts.map((post) => ({
     ...post,
+    featuring: linkHosts(post.featuring, voice.hosts),
     hosts: hostsOf(voice, post.hostSlugs),
     titles: listed.filter((title) => title.postId === post.id),
   }));
@@ -124,10 +121,7 @@ export async function loadVoicePage(voice: Voice, viewer: Viewer) {
   const { count, load } = lists[filter];
 
   return {
-    hosts: hostsOf(
-      voice,
-      voice.hosts.map((host) => host.slug),
-    ),
+    hosts: hostsOf(voice),
     posts: await withTitles(voice, await load(), member?.statusesOf ?? guestStatuses),
     pageCount: pageCountOf(count),
     filter,

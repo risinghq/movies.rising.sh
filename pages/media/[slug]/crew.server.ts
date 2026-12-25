@@ -4,6 +4,7 @@ import { getUser } from "void/auth";
 import { mediaHead } from "@/shared/head";
 import { loadMedia } from "@/services/media-hydration";
 import { capDepartments, groupByDepartment, listAllCrew, rankCrew } from "@/domain/catalog/credits";
+import { loadTitleTracking } from "@/domain/tracking/title-view";
 
 export type Props = InferProps<typeof loader>;
 
@@ -12,16 +13,19 @@ export type Props = InferProps<typeof loader>;
 const DEPARTMENT_PREVIEW = 12;
 
 export const loader = defineHandler(async (c) => {
-  const item = await loadMedia(c.req.param("slug") as string, { canIngest: getUser() !== null });
+  const user = getUser();
+  const item = await loadMedia(c.req.param("slug") as string, { canIngest: user !== null });
   if (!item) return c.notFound();
 
+  const [crew, tracking] = await Promise.all([listAllCrew(item.id), loadTitleTracking(user, item)]);
+
   const expanded = c.req.query("department") ?? null;
-  const groups = groupByDepartment(await listAllCrew(item.id)).map(({ department, members }) => ({
+  const groups = groupByDepartment(crew).map(({ department, members }) => ({
     department,
     members: rankCrew(members),
   }));
   const crewGroups = capDepartments(groups, DEPARTMENT_PREVIEW, expanded);
-  return { media: item, crewGroups, expanded };
+  return { media: item, crewGroups, expanded, tracking };
 });
 
 export const head = defineHead<Props>((c, props) => mediaHead(props.media, c.req.path, "crew"));

@@ -1,18 +1,10 @@
 <script setup lang="ts">
-import { computed } from "vue";
 import type { Props as VoicePage } from "../../../pages/voices/[slug]/index.server";
 import MediaCollection from "@/components/media/MediaCollection.vue";
 import MentionCard from "./MentionCard.vue";
+import PostDetails from "./PostDetails.vue";
 
-const props = defineProps<{ post: VoicePage["posts"][number] }>();
-
-const details = computed(() =>
-  [
-    props.post.featuring,
-    props.post.publishedBy ? `on ${props.post.publishedBy}` : null,
-    props.post.publishedOn,
-  ].filter(Boolean),
-);
+defineProps<{ post: VoicePage["posts"][number] }>();
 </script>
 
 <template>
@@ -23,7 +15,11 @@ const details = computed(() =>
           {{ post.title }}
         </a>
       </h2>
-      <p v-if="details.length" class="text-xs text-fg-subtle">{{ details.join(" · ") }}</p>
+      <PostDetails
+        :featuring="post.featuring"
+        :published-by="post.publishedBy"
+        :published-on="post.publishedOn"
+      />
     </header>
 
     <MediaCollection layout="grid">

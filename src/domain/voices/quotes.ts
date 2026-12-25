@@ -3,6 +3,7 @@ import { db } from "void/db";
 import { posts, quotes, voices } from "@schema";
 import { selectByIds } from "@/db/kernel";
 import { slugify } from "@/shared/slug";
+import { tmdbImage } from "@/shared/tmdb-image";
 import { voiceFileUrl, type Host, type QuoteLine } from "@/shared/voices";
 
 /** A host as a page shows them. `face` is the image's URL, `href` their own page. */
@@ -16,15 +17,49 @@ export type HeardQuote = Quote & { clip: Clip };
 
 type QuoteRow = Awaited<ReturnType<typeof selectQuotes>>[number];
 type HostedVoice = { slug: string; hosts: readonly Host[] };
+/** A piece of a sentence, with a link when it names someone who has a page. */
+export type TextPart = { text: string; href: string | null };
+
+const personHref = (host: Host) => `/person/${slugify(host.name, host.personTmdbId)}`;
+
+/** A face is a path on TMDB, which starts with a slash, or the name of our own file. */
+function faceUrl(voiceSlug: string, face: string): string {
+  return face.startsWith("/") ? tmdbImage(face, "w185") : voiceFileUrl(voiceSlug, "faces", face);
+}
 
 export function speakerOf(voice: HostedVoice, hostSlug: string | null): Speaker | null {
   const host = voice.hosts.find((candidate) => candidate.slug === hostSlug);
   if (!host) return null;
-  return {
-    name: host.name,
-    face: voiceFileUrl(voice.slug, "faces", host.face),
-    href: `/person/${slugify(host.name, host.personTmdbId)}`,
-  };
+  return { name: host.name, face: faceUrl(voice.slug, host.face), href: personHref(host) };
+}
+
+export function hostsOf(
+  voice: HostedVoice,
+  hostSlugs: readonly string[] = voice.hosts.map((host) => host.slug),
+): Speaker[] {
+  return hostSlugs.flatMap((slug) => speakerOf(voice, slug) ?? []);
+}
+
+const escapeRegExp = (text: string) => text.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+
+/** Splits a text such as "Niko and guest Zach King" so that each host's name can be a link. */
+export function linkHosts(text: string | null, hosts: readonly Host[]): TextPart[] {
+  if (!text) return [];
+  const hrefs = new Map(
+    hosts.flatMap((host) =>
+      [host.name, host.name.split(" ")[0]].map((name) => [name, personHref(host)] as const),
+    ),
+  );
+  if (hrefs.size === 0) return [{ text, href: null }];
+
+  // The longest name goes first, so a full name wins over the first name in it.
+  // A first name before another surname is someone else: "guest Sam Neill".
+  const names = [...hrefs.keys()].sort((a, b) => b.length - a.length).map(escapeRegExp);
+  const hostName = new RegExp(`(?<!\\p{L})(${names.join("|")})(?!\\p{L}| \\p{Lu})`, "u");
+  return text
+    .split(hostName)
+    .filter((part) => part !== "")
+    .map((part) => ({ text: part, href: hrefs.get(part) ?? null }));
 }
 
 /** A short text that changes with the content. */
