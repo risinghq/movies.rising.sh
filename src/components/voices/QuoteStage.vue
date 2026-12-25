@@ -19,6 +19,10 @@ const props = defineProps<{
   nextFilm?: string;
 }>();
 const emit = defineEmits<{ next: [] }>();
+defineSlots<{
+  /** A quote that is not playing. Without it, the whole quote shows. */
+  rest?: (slot: { quote: HeardQuote }) => unknown;
+}>();
 
 const PHONE = "(width < 48rem)";
 
@@ -50,7 +54,11 @@ defineExpose({ play });
 
 <template>
   <div ref="stage" class="flex max-w-[42rem] flex-col gap-4">
-    <SpokenQuote :sequence="sequence" :quotes="quotes" :language="language" />
+    <SpokenQuote :sequence="sequence" :quotes="quotes" :language="language">
+      <template v-if="$slots.rest" #rest="{ quote }">
+        <slot name="rest" :quote="quote" />
+      </template>
+    </SpokenQuote>
     <QuoteSegments :sequence="sequence" />
 
     <div

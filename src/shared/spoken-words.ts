@@ -10,11 +10,19 @@ export type Phrase = {
 
 type TimedLine = { text: string; starts: readonly number[] };
 
-const LONG_PHRASE = 15;
+// Two lines on a narrow card.
+const LONGEST_PHRASE_TEXT = 56;
 const CLAUSE_PHRASE = 8;
 const SHORT_PHRASE = 4;
 // Spanish words that open a clause, so a phrase can end before one.
 const JOINING_WORDS = new Set(["y", "pero", "que", "porque", "como", "cuando", "donde"]);
+// Words that belong to the one after them, so a full phrase does not end on one.
+const LEANING_WORDS = new Set(
+  (
+    "y pero que porque como cuando donde o a al de del en con por para sin " +
+    "el la los las lo un una unos unas su sus se no muy más es ha"
+  ).split(" "),
+);
 
 // A change of colour takes a moment to be seen, so a word lights just before
 // it is heard.
@@ -27,13 +35,36 @@ export function wordsOf(text: string): string[] {
   return text.split(/\s+/).filter(Boolean);
 }
 
-/** Whether a phrase of `length` words ends with the word at `index`. */
-function endsPhrase(words: readonly string[], index: number, length: number): boolean {
+function fitsPhrase(words: readonly string[]): boolean {
+  return words.join(" ").length <= LONGEST_PHRASE_TEXT;
+}
+
+/** How many of the words, from the first, one phrase can take. */
+function mostWords(words: readonly string[]): number {
+  if (fitsPhrase(words)) return words.length;
+  const fitting = words.findIndex((_, index) => !fitsPhrase(words.slice(0, index + 1)));
+  const lastStrong = words.slice(0, fitting).findLastIndex((word) => !LEANING_WORDS.has(word));
+  return Math.max(1, lastStrong + 1);
+}
+
+/** The start of a text, as long as a phrase may be. */
+export function openingOf(text: string): string {
+  const words = wordsOf(text);
+  if (fitsPhrase(words)) return text;
+  const opening = words.slice(0, mostWords(words)).join(" ");
+  return `${opening.replace(/[.,;:…]+$/, "")}…`;
+}
+
+/** Whether the phrase that opens at `first` ends with the word at `index`. */
+function endsPhrase(words: readonly string[], first: number, index: number): boolean {
+  const length = index - first + 1;
   const wordsLeft = words.length - index - 1;
   if (wordsLeft === 0) return true;
+  if (length >= mostWords(words.slice(first))) return true;
+  // Ends early when the rest would not fit, so no word is left on its own.
+  if (wordsLeft === SHORT_PHRASE && !fitsPhrase(words.slice(first))) return true;
   if (length < SHORT_PHRASE || wordsLeft < SHORT_PHRASE) return false;
   if (/[.!?…:»,]$/.test(words[index])) return true;
-  if (length >= LONG_PHRASE) return true;
   return length >= CLAUSE_PHRASE && JOINING_WORDS.has(words[index + 1]);
 }
 
@@ -42,7 +73,7 @@ function linePhrases({ text, starts }: TimedLine, line: number): Phrase[] {
   const phrases: Phrase[] = [];
   let first = 0;
   for (let index = 0; index < words.length; index += 1) {
-    if (!endsPhrase(words, index, index - first + 1)) continue;
+    if (!endsPhrase(words, first, index)) continue;
     const next = index + 1;
     phrases.push({ line, words: words.slice(first, next), starts: starts.slice(first, next) });
     first = next;

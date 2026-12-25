@@ -13,6 +13,10 @@ const props = defineProps<{
   quotes: readonly HeardQuote[];
   language: string;
 }>();
+defineSlots<{
+  /** A quote that is not playing. Without it, the whole quote shows. */
+  rest?: (slot: { quote: HeardQuote }) => unknown;
+}>();
 
 // A phrase takes a moment to arrive before its first word is said.
 const PHRASE_LEAD_SECONDS = 0.1;
@@ -42,13 +46,15 @@ const loudness = computed(() =>
 
     <div class="words">
       <!-- All of them hold the space, so the page keeps still from one to the next. -->
-      <QuoteAtRest
+      <div
         v-for="resting in quotes"
         :key="resting.id"
-        :quote="resting"
-        :language="language"
         :class="{ invisible: spokenLine || resting.id !== quote.id }"
-      />
+      >
+        <slot name="rest" :quote="resting">
+          <QuoteAtRest :quote="resting" :language="language" />
+        </slot>
+      </div>
       <div v-if="spokenLine" class="spoken">
         <SpeakerName :speaker="spokenLine.speaker" />
         <SpokenPhrase
@@ -65,8 +71,8 @@ const loudness = computed(() =>
 <style scoped>
 .words {
   display: grid;
-  /* The name and three lines, the most that a phrase takes. */
-  min-block-size: calc(1.75rem + 3 * 1.3 * var(--phrase-size, 1.5rem));
+  /* The name and the most lines that a phrase takes. */
+  min-block-size: calc(1.75rem + var(--phrase-lines, 2) * 1.3 * var(--phrase-size, 1.5rem));
 }
 
 .words > * {

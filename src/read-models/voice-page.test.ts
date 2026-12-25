@@ -195,7 +195,7 @@ describe("loadOpinions", () => {
     expect(filmsOf(await loadOpinions({ limit: 3 }))).toEqual(["Film 1", "Film 4", "Film 2"]);
   });
 
-  it("gives the first quote of a film, and the page of the post it is from", async () => {
+  it("gives every quote of a film, and the page of the post it is from", async () => {
     await load(talkShow());
     await load(voiceFile("other", [[3]]));
 
@@ -203,7 +203,10 @@ describe("loadOpinions", () => {
 
     expect(filmsOf(opinions)).toEqual(["Film 1", "Film 2"]);
     expect(opinions[0]).toMatchObject({
-      quote: { clip: { src: "/voice-files/show/post-1/late.m4a" } },
+      quotes: [
+        { clip: { src: "/voice-files/show/post-1/late.m4a" } },
+        { clip: { src: "/voice-files/show/post-1/early.m4a" } },
+      ],
       post: { slug: "post-1" },
       voice: { slug: "show" },
     });
