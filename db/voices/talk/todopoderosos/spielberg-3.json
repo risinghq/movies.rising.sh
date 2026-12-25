@@ -1,0 +1,534 @@
+{
+  "durationSeconds": 7296,
+  "hosts": [
+    "arturo-gonzalez-campos",
+    "rodrigo-cortes",
+    "juan-gomez-jurado",
+    "javier-cansado"
+  ],
+  "quotes": [
+    {
+      "title": "movie:601",
+      "context": "Sobre los extraterrestres que recogen plantas al principio.",
+      "clip": "et-cansado-buenos",
+      "startsAtSeconds": 1173,
+      "loudness": "5689978978968868998768426899938799888617588488878796758888867674",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "Me parece un detalle tan naif, tan bonito. Dicen: «No, no, escuchadme, son extraterrestres». «¿Qué aspecto tienen?». «Pero son buenos».",
+          "starts": [
+            0.02, 0.1, 0.59, 0.73, 2.44, 2.64, 2.94, 3.14, 3.4, 3.52, 3.67,
+            3.89, 4.3, 4.5, 5.18, 5.28, 5.58, 5.78, 5.93, 6.12
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:601",
+      "clip": "et-rodrigo-perfecta",
+      "startsAtSeconds": 1298,
+      "loudness": "8997889898285868673887385200089998589777767987488888766786666765360101000",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "No hay muchas películas perfectas en la historia del cine. Y no creo que fuera la intención de Steven Spielberg ni la de nadie hacer una película perfecta.",
+          "starts": [
+            0.02, 0.13, 0.19, 0.52, 1.11, 1.65, 1.71, 1.77, 2.1, 2.21, 2.94,
+            3.02, 3.14, 3.29, 3.42, 3.63, 3.7, 4.09, 4.15, 4.62, 5.01, 5.14,
+            5.32, 5.4, 5.64, 5.8, 5.98, 6.3
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:601",
+      "context": "Sobre por qué le gusta a todo el mundo.",
+      "clip": "et-cansado-bicis",
+      "startsAtSeconds": 1889,
+      "loudness": "89999989799888877859843838867675885",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "Lo que le da la dimensión ecuménica a esa película es que las bicis vuelan.",
+          "starts": [
+            0.02, 0.08, 0.15, 0.25, 0.33, 0.42, 0.78, 1.36, 1.42, 1.6, 2.27,
+            2.44, 2.57, 2.78, 3.15
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:601",
+      "clip": "et-juan-protector",
+      "startsAtSeconds": 2043,
+      "loudness": "888886657447887749730148998978898668876400048888289841108976888777766999898777687431",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Ese niño que necesita protección se convierte en una figura paterna y protectora para ese extraterrestre todavía más indefenso que él.",
+          "starts": [
+            0.02, 0.2, 0.49, 0.76, 1.26, 2.24, 2.36, 2.68, 2.74, 2.84, 3.28,
+            4.39, 4.47, 5.62, 5.78, 5.89, 6.55, 7.12, 7.33, 7.8, 7.97
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:601",
+      "clip": "et-juan-mito",
+      "startsAtSeconds": 2105,
+      "loudness": "3886969579887456442545555397326789984123566652110877599987766510000022246114258986377888877997300000087877578883766568487656288777797972000768777657899966666565677887654466788866675564988821",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Harry Potter y E.T. son exactamente la misma historia, y Superman. Exactamente. Es la historia de un ser enviado de los cielos por un padre que desaparece durante toda la película, que tiene poderes extraordinarios, que es capaz de resucitar a los muertos, que resucita él mismo al cabo de un tiempo.",
+          "starts": [
+            0.02, 0.32, 0.83, 1.11, 1.4, 1.63, 2.14, 2.22, 2.45, 3.03, 3.1,
+            3.98, 4.91, 5.08, 5.15, 5.76, 5.83, 7.68, 8.3, 8.76, 8.85, 9.02,
+            10.07, 10.29, 10.74, 11.21, 11.32, 12.01, 12.48, 12.95, 13.05,
+            13.92, 14.03, 14.27, 14.57, 15.26, 15.33, 15.4, 15.62, 15.68, 16.13,
+            16.19, 16.32, 16.62, 16.72, 17.19, 17.27, 17.56, 17.63, 17.86,
+            18.16, 18.34
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:601",
+      "context": "Sobre el personaje de Peter Coyote.",
+      "clip": "et-rodrigo-coyote",
+      "startsAtSeconds": 2606,
+      "loudness": "8799996787656765179897878660",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Es el único que aún es un niño, el único que todavía cree.",
+          "starts": [
+            0.02, 0.18, 0.29, 0.62, 0.77, 0.99, 1.14, 1.28, 1.69, 1.8, 2.05,
+            2.14, 2.52
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:601",
+      "context": "Sobre su hijo de tres años en el teatro, viendo Peter Pan.",
+      "clip": "et-juan-hadas",
+      "startsAtSeconds": 2651,
+      "loudness": "78687977898866767584520078879898666888873116882126778999972785898322995205998899878968899888778888723",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "No os imagináis lo que pasó por su cabeza. O sea, de repente dijo: «No, no, no, no. No, no». O sea, Campanilla muerta, ni de coña. Y entonces se levantó, se puso de pie en la butaca y empezó a gritar.",
+          "starts": [
+            0.02, 0.27, 0.5, 1.04, 1.13, 1.22, 1.46, 1.57, 1.7, 2.4, 2.47, 2.57,
+            2.68, 3.16, 3.44, 3.58, 3.69, 3.82, 4.31, 4.5, 4.84, 4.91, 4.97,
+            5.4, 5.92, 6.09, 6.19, 6.78, 6.84, 7.29, 7.49, 7.97, 8.09, 8.34,
+            8.42, 8.66, 8.73, 8.82, 9.25, 9.37, 9.61, 9.68
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:601",
+      "clip": "et-arturo-casa",
+      "startsAtSeconds": 2740,
+      "loudness": "88988998878579933868397888667899820078878878687876786962100798785985889598888877886888787589669811005798787789987775",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Cuando Elliott se levanta y finge que está malo para no ir al colegio y quedarse con E.T. La habitación, la luz que entra por la habitación. A mí me parece que huele a casa.",
+          "starts": [
+            0.02, 0.23, 0.44, 0.58, 1.22, 1.65, 2.63, 2.7, 2.89, 3.64, 3.92,
+            4.03, 4.13, 4.23, 4.56, 4.62, 4.99, 5.17, 5.93, 6.16, 6.82, 6.96,
+            7.15, 7.28, 7.52, 7.65, 7.74, 10.07, 10.15, 10.3, 10.44, 10.73,
+            10.88, 11.19, 11.28
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:601",
+      "context": "Sobre la escena de la mesa.",
+      "clip": "et-juan-aliento",
+      "startsAtSeconds": 2872,
+      "loudness": "565799798289999789898100000048719953107896488788874556877899851000798471687687788986859887763104200000798689588661009997987788874200",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Dice: «Tú cállate, aliento de pene». Y tú ves como el contraplano, nosotros vemos a Dee Wallace. Y vemos que por su cara primero pasa la risa y después la ofensa, en décimas de segundo.",
+          "starts": [
+            0.02, 0.21, 0.34, 1.02, 1.68, 1.78, 2.87, 3.17, 3.27, 3.82, 4.28,
+            4.39, 5.09, 5.41, 5.72, 6.03, 6.34, 6.65, 6.75, 6.95, 7.25, 7.37,
+            7.52, 7.77, 8.34, 8.67, 8.82, 10.26, 10.37, 10.7, 10.78, 11.61,
+            11.85, 12.26, 12.33
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:601",
+      "clip": "et-arturo-coyote",
+      "startsAtSeconds": 3022,
+      "loudness": "77981899988899956989999886287988899987888877679689597588876856479479788777757998758944332",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Tengo que pediros que borremos la idea de que me llaméis Arturo Coyote y, si podéis, llamarme Arturo Aliento de Pene a partir de ahora, por favor.",
+          "starts": [
+            0.02, 0.49, 1.04, 1.58, 2.71, 3.23, 3.33, 3.63, 3.72, 3.85, 3.98,
+            4.32, 4.71, 5.18, 5.25, 5.37, 5.6, 6.13, 6.59, 7.0, 7.08, 7.34, 7.4,
+            7.69, 7.75, 7.95, 8.12
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:601",
+      "context": "Sobre la despedida del final.",
+      "clip": "et-juan-triunfal",
+      "startsAtSeconds": 3666,
+      "loudness": "8879785973897299877769987788899889862889987688674898775004878896677778420078979957876789899867763756899988998",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Que la música sea triunfal, como si se estuviera levantando una medalla de oro o alguien hubiera encontrado el tesoro de los mayas en cualquier sitio. Eso es de tener unos huevos como del tamaño de balones medicinales.",
+          "starts": [
+            0.02, 0.13, 0.23, 0.58, 1.01, 1.59, 1.75, 1.86, 1.96, 2.24, 2.62,
+            2.71, 3.12, 3.22, 3.7, 3.79, 3.99, 4.15, 4.56, 4.67, 5.21, 5.79,
+            6.0, 6.39, 6.46, 6.7, 7.48, 7.66, 8.14, 8.45, 8.62, 8.87, 9.2, 9.7,
+            9.8, 10.14, 10.21, 10.61
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:601",
+      "clip": "et-cansado-descuento",
+      "startsAtSeconds": 3747,
+      "loudness": "7989888872777888610087885789984678538987666789988776777886601210499982798798997899998788788888767647845",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "John Williams, al final, le dijo: «Mira, te voy a hacer un descuento, porque he quedado muy satisfecho con la música. Y lo que no me vas a dar en dinero, me lo vas a dar en satisfacción».",
+          "starts": [
+            0.02, 0.25, 1.0, 1.15, 1.99, 2.05, 2.24, 2.44, 2.56, 2.62, 2.72,
+            2.81, 2.94, 4.12, 4.32, 4.38, 4.61, 4.74, 5.26, 5.39, 5.47, 6.47,
+            7.32, 7.52, 7.6, 7.67, 7.74, 7.89, 7.95, 8.02, 8.15, 8.54, 8.66,
+            8.74, 8.88, 8.96, 9.12, 9.59
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:601",
+      "clip": "et-rodrigo-peluche",
+      "startsAtSeconds": 3993,
+      "loudness": "567788689688699998858383657878858988764006398122207978777666565985",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "En Gremlins tienes como el peluche perfecto, el peluche abrazable, qué mono. Lo quiero. No pasa eso con E.T.",
+          "starts": [
+            0.02, 0.08, 0.39, 0.66, 0.86, 0.93, 1.81, 2.42, 2.54, 2.93, 3.42,
+            3.54, 4.12, 4.22, 5.04, 5.2, 5.5, 5.71, 6.11
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:601",
+      "context": "Sobre qué haría él, con once años, si se encontrara a E.T.",
+      "clip": "et-cansado-policia",
+      "startsAtSeconds": 4035,
+      "loudness": "78899997877888787879549988877",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "Aparte de darle un golpe, luego ya llamar a la policía.",
+          "starts": [
+            0.02, 0.23, 0.33, 0.52, 0.6, 0.97, 1.16, 1.33, 1.56, 1.63, 1.74
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:87",
+      "clip": "doom-rodrigo-nombre",
+      "startsAtSeconds": 5313,
+      "loudness": "96988878788872216988668888975313834367797210088587667769987787699999989978888899879997997",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Decía de pequeño «el templo de Doom», porque ponía Temple of Doom. Digo: pues el templo de Doom. Y además tenía toda la pinta, un señor con cuernos y con un corazón en la mano, ese es Doom.",
+          "starts": [
+            0.02, 0.28, 0.34, 0.63, 0.7, 1.02, 1.12, 1.65, 1.78, 2.15, 2.44,
+            2.56, 3.2, 3.31, 3.47, 3.57, 3.83, 3.91, 4.8, 4.87, 5.1, 5.29, 5.39,
+            5.46, 5.77, 5.88, 6.1, 6.26, 7.02, 7.25, 7.42, 7.62, 7.98, 8.06,
+            8.15, 8.33, 8.43, 8.6
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:87",
+      "context": "Sobre las películas de Spielberg.",
+      "clip": "doom-cansado-favorita",
+      "startsAtSeconds": 5493,
+      "loudness": "2598886768998788767887779785765008854421344798898699799998979987676",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "Todas tienen escenas que son mis escenas favoritas de Spielberg. Todas. Cada película tiene mi escena favorita de Spielberg.",
+          "starts": [
+            0.02, 1.07, 1.28, 1.69, 1.79, 1.95, 2.03, 2.29, 2.66, 2.72, 3.35,
+            4.35, 4.58, 5.3, 5.5, 5.63, 5.92, 6.28, 6.35
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:87",
+      "context": "Sobre la escena del sacrificio en el templo.",
+      "clip": "doom-cansado-listo",
+      "startsAtSeconds": 5543,
+      "loudness": "7987950688462100884369797766110376888767775000588552200001179989878989872169799970985899898",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "«Quedaos aquí, que voy a bajar». Cientos de personas. Y en ese momento, cuando empieza a bajar, se han ido todos. Se han ido todos del círculo. Digo: qué listo, Indiana Jones.",
+          "starts": [
+            0.13, 0.26, 0.68, 0.8, 0.88, 0.94, 1.75, 2.38, 2.45, 3.16, 3.22,
+            3.28, 3.42, 3.7, 3.83, 4.04, 4.11, 4.6, 4.71, 4.77, 4.91, 5.85,
+            5.98, 6.05, 6.18, 6.46, 6.56, 6.92, 7.62, 7.82, 8.45, 8.86
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:87",
+      "clip": "doom-juan-favorita",
+      "startsAtSeconds": 5689,
+      "loudness": "898999998751896997677500888948898778898879847988989898964799998887775100",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Yo con Indiana Jones soy Javier Cansado. Cada vez que veo una película de Indiana Jones, esa es mi película favorita de Indiana Jones.",
+          "starts": [
+            0.02, 0.19, 0.36, 0.68, 1.17, 1.39, 1.69, 2.39, 2.68, 2.87, 3.03,
+            3.15, 3.38, 3.76, 3.82, 4.1, 4.47, 4.65, 4.74, 4.88, 5.75, 6.18,
+            6.24, 6.55
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:87",
+      "clip": "doom-arturo-musical",
+      "startsAtSeconds": 5709,
+      "loudness": "87969986987753742364886886799378998756599982889999888988899852000086762268887887407541002288387799986751697300",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Empieza ya con un musical. O sea, empieza con ese número musical, Anything Goes, cantado en chino. Y a partir de ahí ya no puedes parar.",
+          "starts": [
+            0.02, 0.47, 0.75, 0.92, 1.1, 1.69, 1.75, 1.86, 2.22, 2.46, 2.99,
+            3.46, 4.4, 4.73, 5.06, 5.47, 5.56, 8.97, 9.11, 9.18, 9.65, 9.72,
+            9.78, 9.94, 10.04, 10.34
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:87",
+      "context": "Sobre la escena del banquete.",
+      "clip": "doom-cansado-cultura",
+      "startsAtSeconds": 5781,
+      "loudness": "898999799687557776615755679854300258768788897417669997788987754410568788985834888548747477883989799677410788871677677899863105",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "Cuando quieres ridiculizar a las culturas, otras culturas, y se ríe de lo que comen en la mesa. Y sacan insectos y sacan gente gruesa babeando.",
+          "starts": [
+            0.02, 0.25, 0.5, 1.35, 2.05, 2.28, 3.73, 3.99, 4.68, 4.75, 4.95,
+            5.14, 5.21, 5.32, 5.45, 5.78, 5.89, 5.97, 6.8, 6.89, 7.24, 8.29,
+            8.45, 9.19, 9.65, 10.52
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:87",
+      "context": "Sobre la lancha que sale del avión.",
+      "clip": "doom-arturo-compro",
+      "startsAtSeconds": 5838,
+      "loudness": "6887897977887888789423865820768578578886888878979998787788997988",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Sobrevolando y cayendo sobre un río, que dices: es que a estas alturas te lo compro todo, Spielberg, dame de lo tuyo.",
+          "starts": [
+            0.02, 0.75, 0.81, 1.23, 1.52, 1.7, 2.19, 2.33, 2.84, 2.96, 3.05,
+            3.15, 3.31, 3.62, 3.7, 3.77, 4.07, 4.28, 5.64, 5.85, 5.92, 6.04
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:87",
+      "clip": "doom-rodrigo-ponga",
+      "startsAtSeconds": 5992,
+      "loudness": "897782899978888876478879777677510000",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Cuando quiero ver una Indiana Jones, lo más fácil es que me ponga esta.",
+          "starts": [
+            0.02, 0.5, 0.87, 0.97, 1.12, 1.46, 1.91, 2.04, 2.22, 2.46, 2.54,
+            2.61, 2.71, 2.97
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:873",
+      "context": "Sobre Celie, la protagonista.",
+      "clip": "purpura-rodrigo-mujer",
+      "startsAtSeconds": 6473,
+      "loudness": "785886879877777887888889869777787776579878888667789998532158998542110384988757699853310",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Que no solamente es negra en el momento en que es muy mala idea serlo, sino que además es mujer en un momento en que es muy mala idea serlo. Concita todo.",
+          "starts": [
+            0.02, 0.11, 0.2, 0.63, 0.75, 1.15, 1.26, 1.34, 1.67, 1.74, 1.82,
+            1.89, 2.01, 2.21, 2.47, 2.85, 3.06, 3.13, 3.41, 3.53, 3.93, 4.05,
+            4.13, 4.45, 4.52, 4.6, 4.67, 4.81, 5.03, 5.82, 6.97, 7.93
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:873",
+      "context": "Cuenta cómo defendió la película Alice Walker, la autora de la novela.",
+      "clip": "purpura-juan-opresion",
+      "startsAtSeconds": 6752,
+      "loudness": "9999898563201879888656599820577997866655200",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "No es una historia sobre la raza. Es una historia sobre la opresión de la masculinidad hacia lo femenino.",
+          "starts": [
+            0.02, 0.09, 0.16, 0.22, 0.46, 0.67, 0.79, 1.34, 1.41, 1.67, 1.84,
+            1.9, 1.96, 2.26, 2.57, 2.87, 3.31, 3.49, 3.55
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:873",
+      "context": "Sobre las nominaciones al Oscar que no ganó.",
+      "clip": "purpura-rodrigo-academia",
+      "startsAtSeconds": 6990,
+      "loudness": "788888588986788867889788888879603997539967878788898288899877887740000873978978999878788787587778887",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "La Academia no es un señor que toma decisiones humanas. Es el retrato de un estado de opinión conformado por miles de personas que no saben que están votando otras.",
+          "starts": [
+            0.02, 0.11, 0.42, 0.49, 0.55, 0.63, 1.11, 1.23, 1.47, 2.24, 3.28,
+            3.79, 4.13, 4.81, 4.88, 4.98, 5.61, 5.69, 7.16, 7.63, 7.78, 8.07,
+            8.13, 8.49, 8.58, 8.68, 8.94, 9.02, 9.21, 9.55
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:873",
+      "context": "Sobre Shug y la escena del góspel.",
+      "clip": "purpura-rodrigo-gospel",
+      "startsAtSeconds": 7145,
+      "loudness": "898698858998730000300887787888996787499753854186089987688888755787877779779888698898758797675429898998898777648784788631000001888877599989999887758886998489995952579964",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Una mujer disoluta que de repente vuelve a ser acogida, o pide que sea acogida por su padre, reverendo, en un momento absolutamente emocionante, pero que además musicalmente está construido como para ver en el televisor cinco veces seguidas.",
+          "starts": [
+            0.02, 0.19, 0.56, 2.1, 2.26, 2.4, 2.92, 3.17, 3.23, 3.4, 4.62, 4.92,
+            5.32, 5.42, 5.62, 5.98, 6.1, 6.26, 6.86, 7.3, 7.37, 7.44, 7.74,
+            8.28, 9.5, 9.64, 9.72, 9.99, 10.84, 11.09, 12.57, 12.76, 13.3,
+            13.51, 13.67, 14.59, 15.29, 15.71, 16.18
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:873",
+      "context": "Sobre la misma escena.",
+      "clip": "purpura-arturo-llorar",
+      "startsAtSeconds": 7180,
+      "loudness": "8979888998878589988898989986876689788788899664988888869879711100279798565998878879959987876869979898767887899995888866656587634858888757720889869899898787532",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Yo me harto de llorar ahí. Te lo juro. Mira, la película os podrá parecer lo que sea, pero llegar a hacer todo ese camino, ver toda esa película solo para poder disfrutar de ese momento, de verdad, ya te ha merecido, ya te ha valido la pena.",
+          "starts": [
+            0.02, 0.13, 0.25, 0.76, 0.83, 1.12, 1.33, 2.23, 2.33, 3.45, 3.77,
+            3.86, 4.42, 4.54, 4.79, 5.11, 5.23, 5.33, 5.61, 6.5, 6.93, 7.03,
+            7.27, 7.49, 7.7, 8.12, 8.33, 8.62, 8.81, 9.19, 9.51, 9.72, 10.0,
+            10.43, 10.49, 10.61, 11.21, 11.29, 12.9, 13.02, 13.09, 13.15, 13.94,
+            14.03, 14.13, 14.71, 15.02, 15.15
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:873",
+      "context": "Sobre el reencuentro de las hermanas.",
+      "clip": "purpura-cansado-whoopi",
+      "startsAtSeconds": 7221,
+      "loudness": "79899878577137869878898877888278878786988877767712219899888974215898677699989988616887878889863430000",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "¿Cómo cambia el rostro? ¿Os acordáis que nunca sonríe? Porque le dice que tiene una sonrisa muy fea y siempre se la tapa. Y en ese momento, o sea, la cara de Whoopi Goldberg es lo mejor que ha rodado nunca Spielberg.",
+          "starts": [
+            0.02, 0.21, 0.5, 0.69, 1.22, 1.31, 1.55, 1.64, 1.84, 2.27, 2.72,
+            2.83, 2.99, 3.1, 3.18, 3.28, 3.59, 3.71, 3.93, 3.99, 4.23, 4.68,
+            4.92, 5.17, 5.23, 5.29, 5.41, 6.38, 6.44, 6.93, 7.12, 7.37, 7.65,
+            7.92, 8.2, 8.36, 8.47, 8.7, 8.78, 8.84, 9.07, 9.32
+          ]
+        }
+      ]
+    }
+  ]
+}

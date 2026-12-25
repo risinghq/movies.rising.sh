@@ -1,0 +1,706 @@
+{
+  "durationSeconds": 7166,
+  "hosts": [
+    "arturo-gonzalez-campos",
+    "rodrigo-cortes",
+    "juan-gomez-jurado",
+    "javier-cansado"
+  ],
+  "quotes": [
+    {
+      "title": "movie:10110",
+      "context": "Sobre qué hace falta para filmar una tragedia.",
+      "clip": "sol-juan-botella",
+      "startsAtSeconds": 899,
+      "loudness": "6848773998577797476677787652466436555555598423",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Se puede hacer arte con alguien echando agua en una botella.",
+          "starts": [
+            0.02, 0.2, 0.5, 1.13, 1.65, 1.82, 2.11, 2.83, 3.27, 3.43, 3.96
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:10110",
+      "context": "Sobre la pasión del niño por los aviones, que le recuerda su infancia.",
+      "clip": "sol-cansado-aviones",
+      "startsAtSeconds": 996,
+      "loudness": "776775989988696988777998575788656985211078887778597998687758989752065877889999877888687488851122210",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "Íbamos con mi padre al aeropuerto a ver los aviones y hacíamos un juego, que era a ver si coincidíamos cuando decíamos: «¡Ah, arriba!». Y si se despegaba el avión, ganábamos un bollo.",
+          "starts": [
+            0.02, 0.26, 0.44, 0.53, 0.94, 1.08, 1.65, 1.73, 1.83, 2.01, 2.5,
+            2.57, 2.85, 3.25, 3.98, 4.07, 4.51, 4.6, 4.66, 4.82, 5.4, 5.56, 5.9,
+            6.07, 6.73, 6.85, 6.94, 7.06, 7.46, 7.54, 7.95, 8.48, 8.94
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:10110",
+      "context": "Sobre la escena en la que el niño se pierde entre la multitud de Shanghái.",
+      "clip": "sol-cansado-asfixiante",
+      "startsAtSeconds": 1032,
+      "loudness": "79979768407995873687988764678778979788467717871088288748789996772159786987877983",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "Yo no he visto una cosa tan asfixiante en mi vida, o sea, tan agobiante, tan primaria, tan cercana, tan brutal.",
+          "starts": [
+            0.02, 0.11, 0.17, 0.23, 0.41, 0.51, 1.37, 1.51, 2.03, 2.13, 2.24,
+            2.45, 2.52, 2.66, 2.84, 3.47, 5.67, 6.66, 6.82, 7.3, 7.5
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:10110",
+      "clip": "sol-rodrigo-irritante",
+      "startsAtSeconds": 1178,
+      "loudness": "898888698899887878875879994888576987767687696986310000",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "El niño es irritante y el niño tiene sus propios tropos circulares de los que no hay quien le saque.",
+          "starts": [
+            0.02, 0.08, 0.24, 0.38, 1.18, 1.3, 1.41, 1.61, 1.86, 2.08, 2.72,
+            3.07, 3.55, 3.61, 3.71, 3.8, 3.88, 3.94, 4.12, 4.2
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:10110",
+      "clip": "sol-arturo-batalla",
+      "startsAtSeconds": 1492,
+      "loudness": "889878697897789887888946531156876689847759876487798974201799987488898886888888989621068888737856775546465764686654875787861128776698",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Cuando el niño encuentra un avión abandonado y vemos cómo la cámara y el niño juegan a una batalla aérea. Y es eso, es un virtuosismo, es algo magistral, es algo que ves de rodillas.",
+          "starts": [
+            0.02, 0.24, 0.33, 0.55, 0.99, 1.17, 1.52, 2.81, 2.97, 3.3, 3.76,
+            3.97, 4.56, 4.68, 4.85, 5.69, 6.4, 6.72, 7.0, 7.65, 9.17, 9.33,
+            9.54, 9.8, 9.96, 10.11, 10.71, 10.81, 11.01, 11.57, 11.69, 11.88,
+            11.97, 12.51, 12.64
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:10110",
+      "context": "Sobre J. G. Ballard, el autor de la novela.",
+      "clip": "sol-juan-cigarro",
+      "startsAtSeconds": 2058,
+      "loudness": "88799999998847789979872988988778766789889898878778687625778875879668977673300",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Es de gente encendiéndose el cigarro con el cañón del revólver aún humeante. El universo de Ballard, eso es lo que es.",
+          "starts": [
+            0.02, 0.15, 0.22, 1.26, 1.96, 2.17, 2.77, 2.95, 3.41, 3.73, 3.89,
+            4.37, 4.85, 5.62, 5.84, 6.25, 6.42, 6.59, 6.85, 6.96, 7.06, 7.21
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:10110",
+      "context": "Sobre el resplandor de la bomba atómica.",
+      "clip": "sol-rodrigo-hiroshima",
+      "startsAtSeconds": 2219,
+      "loudness": "789888688989898888788999869859798989797768979486100468889697749898879730000589984869888885155527997998735420",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "El niño cree que está viendo un alma abandonar un cuerpo y cómo Dios por fin la acoge, y en realidad está asistiendo a los ecos de algo que está sesgando miles de vidas.",
+          "starts": [
+            0.02, 0.13, 0.37, 0.55, 0.64, 0.85, 1.11, 1.29, 1.66, 2.18, 2.51,
+            2.99, 3.05, 3.65, 3.87, 4.01, 4.21, 4.29, 5.26, 5.32, 5.41, 5.68,
+            5.87, 6.39, 6.45, 6.65, 7.63, 7.7, 7.89, 7.96, 8.18, 9.53, 9.89,
+            10.0
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:10110",
+      "clip": "sol-cansado-fumar",
+      "startsAtSeconds": 2248,
+      "loudness": "89789799538889988898888789895469",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "Cuando se pone a fumar, ya ha cambiado radicalmente el niño. Ya es otro.",
+          "starts": [
+            0.02, 0.18, 0.27, 0.42, 0.48, 1.02, 1.08, 1.14, 1.48, 1.96, 2.03,
+            2.35, 2.43, 2.54
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:10110",
+      "context": "Sobre los bombones de licor de la película.",
+      "clip": "sol-juan-bombones",
+      "startsAtSeconds": 2350,
+      "loudness": "8888989999698769878588999997899828776643874100",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Cuando se comen un bombón lo hacen mordiéndolo por la mitad.",
+          "starts": [
+            0.02, 0.24, 0.37, 0.72, 0.89, 1.47, 1.62, 2.13, 3.29, 3.52, 3.73
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:10110",
+      "context": "Sobre la charla de los bombones, que Juan trae preparada.",
+      "clip": "sol-rodrigo-infierno",
+      "startsAtSeconds": 2479,
+      "loudness": "888998998998989785987699968996898948889878998889988835",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Porque tú vas andando por la calle y por error tomas una bocacalle que no es la que es y acabas en el infierno.",
+          "starts": [
+            0.02, 0.24, 0.39, 0.53, 0.85, 1.01, 1.13, 1.62, 1.71, 1.96, 2.51,
+            3.0, 3.52, 4.03, 4.14, 4.23, 4.3, 4.42, 4.5, 4.59, 4.67, 4.76, 4.84,
+            4.9
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:11352",
+      "context": "Sobre la despedida de los protagonistas.",
+      "clip": "always-cansado-quiero",
+      "startsAtSeconds": 1894,
+      "loudness": "879989785998586867999756000637789878889846895198988887967877884879864679997279998899988889997476688829777686",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "Entonces se besan, se despiden y entonces se va ella caminando, dejando el avión, y él le empieza a gritar, le empieza a decir: «Te quiero, te quiero». Ya no le oye. Ya no le oye, ya se muere. Pero es un fantasma.",
+          "starts": [
+            0.02, 0.13, 0.27, 0.63, 0.76, 1.28, 1.36, 1.65, 1.75, 1.88, 2.86,
+            3.37, 3.68, 3.74, 4.13, 4.59, 4.77, 4.84, 5.14, 5.2, 5.83, 5.9,
+            6.11, 6.2, 6.28, 6.36, 6.93, 7.04, 7.63, 7.76, 7.87, 7.94, 8.15,
+            8.27, 8.36, 8.44, 8.67, 9.53, 9.64, 9.86, 10.13, 10.3, 10.39
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:11352",
+      "clip": "always-cansado-dreyfus",
+      "startsAtSeconds": 1946,
+      "loudness": "8799778887788677768869988728875167797889689798788799847668997779741278999456898889886878898898842688798899798898899987878999999788789977999",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "Qué suerte tiene Richard Dreyfuss, perdona, en ser tan buen actor, ¿eh? Qué suerte tiene. Con la altura que tiene, ¿no? Porque si no, no hubiera hecho carrera. O sea, si no fuera tan buenísimo actor. Es como John Turturro, que tiene la suerte de que son muy buenos actores.",
+          "starts": [
+            0.02, 0.09, 0.53, 0.78, 1.08, 1.37, 1.85, 1.99, 2.19, 2.39, 2.52,
+            2.87, 3.23, 3.33, 3.74, 4.07, 4.2, 4.26, 4.55, 4.64, 4.86, 5.29,
+            5.59, 5.7, 5.77, 5.83, 5.98, 6.13, 6.74, 6.88, 7.0, 7.12, 7.8, 7.9,
+            8.03, 8.42, 8.57, 8.66, 8.85, 9.02, 9.73, 10.38, 10.55, 10.63,
+            11.15, 11.86, 13.09, 13.2, 13.3, 13.51
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:11352",
+      "context": "Sobre un plano con un avión que aterriza tras las ventanas.",
+      "clip": "always-rodrigo-casa",
+      "startsAtSeconds": 2840,
+      "loudness": "6696878479885210068989898799879866400",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Aquí han construido la casa entera a mitad del aeródromo.",
+          "starts": [0.02, 0.4, 0.54, 1.76, 1.88, 2.1, 2.35, 2.41, 2.71, 2.8]
+        }
+      ]
+    },
+    {
+      "title": "movie:11352",
+      "clip": "always-rodrigo-volumen",
+      "startsAtSeconds": 2931,
+      "loudness": "89998889789999731116888997987689762000027989997975798987661636200",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Yo me vería ahora mismo otra vez Always, y me la vería sin volumen, solo para disfrutar de ese ejercicio.",
+          "starts": [
+            0.02, 0.1, 0.23, 0.4, 0.52, 0.74, 0.98, 1.14, 1.96, 2.03, 2.14,
+            2.28, 2.54, 2.96, 3.92, 4.24, 4.73, 5.3, 5.39, 5.55
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:11352",
+      "clip": "always-cansado-amor",
+      "startsAtSeconds": 2956,
+      "loudness": "78678998698977877328688798720588718988866889879888578988767866667689875667660884886842238889867799777296757538882424221007999599888",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "Como se quieren Richard Dreyfuss y Holly Hunter, no he visto ninguna historia de amor en ninguna película. Como se quieren esos dos personajes, cómo se desean, se aman, se respetan. Es algo impresionante.",
+          "starts": [
+            0.02, 0.22, 0.36, 0.73, 1.3, 1.88, 2.03, 2.27, 2.97, 3.1, 3.17, 3.5,
+            4.43, 4.7, 4.77, 5.73, 5.8, 6.02, 6.28, 6.47, 6.59, 6.83, 7.0, 7.12,
+            7.7, 8.72, 8.88, 9.35, 9.54, 9.85, 9.97, 12.1, 12.23, 12.57
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:11352",
+      "context": "Sobre los incendios de Yellowstone de 1988, que salen en la película.",
+      "clip": "always-juan-bosques",
+      "startsAtSeconds": 3134,
+      "loudness": "768899978885798710003787456468576248868830003889887859978969986100005698899986689985789847777667787578862687",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Esos señores no prendieron fuego a los bosques de verdad. Esos bosques que estaban ahí ardiendo, estaban ardiendo porque había ido algunas personas a apagarlos.",
+          "starts": [
+            0.02, 0.28, 0.61, 0.72, 1.15, 2.07, 2.19, 2.89, 3.57, 3.68, 4.48,
+            4.72, 5.07, 5.17, 5.53, 5.72, 6.87, 7.15, 7.57, 7.81, 8.4, 8.85,
+            9.31, 9.76, 9.82
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:11352",
+      "context": "Sobre los aviones de la película.",
+      "clip": "always-rodrigo-verdad",
+      "startsAtSeconds": 3178,
+      "loudness": "998868798987898988678898988789998998851788978887477778978821",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "De verdad pasa al lado de la cámara, de verdad que está volando por encima del avión, de verdad en otro avión, de verdad o en un helicóptero.",
+          "starts": [
+            0.02, 0.12, 0.42, 0.69, 0.75, 0.96, 1.02, 1.13, 1.39, 1.49, 1.84,
+            1.93, 2.13, 2.47, 2.6, 2.93, 3.02, 3.27, 3.38, 3.91, 4.03, 4.2, 4.4,
+            4.48, 4.91, 5.01, 5.08, 5.25
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:11352",
+      "context": "Sobre cómo filma Spielberg cada escena.",
+      "clip": "always-rodrigo-perfecta",
+      "startsAtSeconds": 2718,
+      "loudness": "989984597888566768898877521089888988837678873000599967688668888700089789621138687886869899887678888778678886889799999888888499987100069",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Da igual si es una conversación, si es un baile, si es la primera vez que la conozca, la segunda, siempre es perfecta. Empiezan unos pasos, la cámara se va hacia atrás y eso se convierte en un plano general, pero sube la grúa y acaba en el rostro de alguien.",
+          "starts": [
+            0.02, 0.09, 0.57, 0.76, 0.85, 0.99, 1.67, 1.79, 1.88, 2.03, 2.73,
+            2.84, 2.91, 3.01, 3.2, 3.26, 3.35, 3.45, 3.86, 3.95, 4.78, 5.16,
+            5.27, 5.8, 6.12, 6.74, 7.88, 7.99, 8.28, 8.4, 8.47, 8.68, 9.13,
+            9.19, 9.32, 9.45, 9.85, 9.91, 10.01, 10.23, 10.55, 10.71, 11.0,
+            11.15, 11.61, 11.72, 11.99, 12.07, 12.22, 12.52, 12.61
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:89",
+      "clip": "cruzada-cansado-adoptar",
+      "startsAtSeconds": 3474,
+      "loudness": "7977998977769759799888738312",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "¿El hijo puede adoptar al padre? ¿Eso existe? ¿Ese concepto existe?",
+          "starts": [
+            0.02, 0.14, 0.33, 0.46, 0.73, 0.81, 1.11, 1.26, 1.59, 1.8, 2.15
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:89",
+      "clip": "cruzada-juan-pared",
+      "startsAtSeconds": 3586,
+      "loudness": "979586820988988845878885883478299777874200000599878799967899856943188366666040002",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Cualquier foto que yo encontraba de Harrison Ford vestido de Indiana Jones, yo la recortaba y la pegaba en mi pared con pegamento.",
+          "starts": [
+            0.02, 0.32, 0.9, 0.99, 1.1, 1.79, 1.86, 2.34, 2.87, 3.25, 3.31,
+            3.61, 4.56, 4.71, 4.83, 5.35, 5.41, 5.52, 5.88, 6.03, 6.13, 6.68,
+            7.03
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:89",
+      "context": "Sobre su película favorita de Indiana Jones.",
+      "clip": "cruzada-juan-favorita",
+      "startsAtSeconds": 3792,
+      "loudness": "58779998978788786667765553",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "De la que estemos hablando va a ser mi favorita en cada momento.",
+          "starts": [
+            0.02, 0.15, 0.24, 0.31, 0.56, 0.83, 0.89, 0.95, 1.02, 1.13, 1.73,
+            1.9, 2.11
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:89",
+      "context": "Sobre Spielberg, que aplaudía a David Lean por no hacer secuelas.",
+      "clip": "cruzada-arturo-rolex",
+      "startsAtSeconds": 3437,
+      "loudness": "878988999987997898799987777798864467789887688868888898997759767",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Pero según aplaudía, el Rolex de oro en su mano vibraba y la cadena hacía un poquito de ruido.",
+          "starts": [
+            0.02, 0.1, 0.38, 1.15, 1.45, 1.87, 1.96, 2.24, 2.35, 2.54, 3.48,
+            3.96, 4.36, 4.88, 5.24, 5.52, 5.67, 5.98, 6.06
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:89",
+      "context": "Sobre el fichaje de Sean Connery.",
+      "clip": "cruzada-rodrigo-bond",
+      "startsAtSeconds": 3930,
+      "loudness": "86999795877775799869764523266678798877777738977867775875000047699963000",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Me traigo a James Bond a la película. Para su franquicia, para su James Bond de los años 30, para su James Bond arqueólogo.",
+          "starts": [
+            0.02, 0.13, 0.45, 0.51, 0.76, 0.95, 1.05, 1.14, 1.53, 1.73, 1.99,
+            2.67, 2.86, 3.03, 3.26, 3.42, 3.48, 3.63, 4.32, 4.68, 4.84, 5.03,
+            5.28, 6.07
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:89",
+      "clip": "cruzada-juan-padre",
+      "startsAtSeconds": 4597,
+      "loudness": "8998665776678763177776477653000118978999887888665657565444100",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "No es una historia de un hombre que busca el grial. Es la historia de un hombre que tiene que reencontrarse con su padre.",
+          "starts": [
+            0.02, 0.29, 0.5, 0.59, 0.99, 1.05, 1.16, 1.65, 1.77, 2.35, 2.53,
+            3.32, 3.43, 3.49, 3.8, 3.86, 3.95, 4.19, 4.27, 4.49, 4.63, 5.34,
+            5.47, 5.58
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:89",
+      "context": "Sobre el momento en que el padre renuncia al grial.",
+      "clip": "cruzada-juan-valioso",
+      "startsAtSeconds": 4704,
+      "loudness": "87898888898778999878540069999888776762086998888789887889783100",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "El que alguien ha descubierto qué era lo valioso, qué era lo verdaderamente importante, y cómo a un hijo no se le debe dejar nunca.",
+          "starts": [
+            0.02, 0.16, 0.31, 0.59, 0.69, 1.24, 1.45, 1.62, 1.73, 2.46, 2.53,
+            2.61, 2.71, 3.22, 3.91, 4.01, 4.21, 4.27, 4.39, 4.64, 4.73, 4.87,
+            5.04, 5.13, 5.42
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:89",
+      "clip": "cruzada-rodrigo-salvavidas",
+      "startsAtSeconds": 4111,
+      "loudness": "776988999989878998889987877888887659775978986999899773216679999879865898657977630000",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Cuando está en mitad del agua y mira alrededor, y de repente en primer término flota un salvavidas al lado de la lente, resulta tan divertido que ya no cuestionas.",
+          "starts": [
+            0.02, 0.21, 0.38, 0.49, 0.74, 0.89, 1.38, 1.47, 1.67, 2.15, 2.21,
+            2.28, 2.53, 2.6, 2.87, 3.34, 3.71, 3.81, 4.5, 4.57, 4.8, 4.86, 4.98,
+            5.66, 5.96, 6.17, 6.84, 6.94, 7.09, 7.21
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:879",
+      "clip": "hook-juan-pirata",
+      "startsAtSeconds": 5175,
+      "loudness": "8898887899696978688866577889699856568862777768766766783867",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Cuando digo me la compré en VHS, quiero decir que la alquilé en el videoclub, la pirateé y luego compré la carátula en el Rastro.",
+          "starts": [
+            0.02, 0.17, 0.33, 0.41, 0.49, 0.72, 0.8, 1.39, 1.57, 1.77, 1.93,
+            2.14, 2.45, 2.54, 2.65, 3.09, 3.21, 3.99, 4.09, 4.28, 4.57, 4.78,
+            4.99, 5.11, 5.26
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:879",
+      "clip": "hook-juan-titulo",
+      "startsAtSeconds": 5347,
+      "loudness": "87898978998989758265678876457766566498972116888887288899866557875888897646555678889876877767756388766558666441024001100079999998401979899889789797766687884200",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "La película que yo había visto cuando era un adolescente no se parecía nada a la película que estaba viendo con 44 años y a punto de cumplir 45 dentro de dos semanas exactas. Y que la película no va sobre Peter Pan, sino que va sobre Hook.",
+          "starts": [
+            0.02, 0.14, 0.61, 0.72, 0.92, 1.24, 1.72, 2.12, 2.74, 3.23, 4.36,
+            4.58, 4.75, 5.26, 5.72, 5.79, 5.9, 6.28, 6.35, 6.67, 7.0, 7.27,
+            8.03, 8.27, 8.33, 8.39, 8.68, 8.74, 9.08, 9.79, 10.02, 10.28, 10.41,
+            10.79, 12.07, 12.16, 13.08, 13.22, 13.59, 13.71, 13.8, 14.03, 14.3,
+            14.55, 14.74, 14.83, 14.94, 15.18
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:879",
+      "context": "Sobre por qué Spielberg perdió el interés por el proyecto durante años.",
+      "clip": "hook-rodrigo-madre",
+      "startsAtSeconds": 5401,
+      "loudness": "6879779677776664886648849994098998988875877698863000001977877596",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Se dio cuenta de que él no era Peter Pan y que Peter Pan en realidad era un cabrón cobarde que no quería crecer.",
+          "starts": [
+            0.02, 0.25, 0.4, 0.65, 0.71, 0.81, 0.93, 1.01, 1.25, 1.53, 1.93,
+            2.03, 2.3, 2.88, 3.09, 3.21, 3.48, 3.54, 3.99, 4.32, 5.46, 5.59,
+            5.72, 5.94
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:879",
+      "clip": "hook-rodrigo-carton",
+      "startsAtSeconds": 5638,
+      "loudness": "09999639878386879579787798757599",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Estoy viendo los focos siempre en todas partes y estoy viendo el cartón piedra.",
+          "starts": [
+            0.02, 0.22, 0.41, 0.62, 1.12, 1.43, 1.52, 1.79, 2.14, 2.22, 2.38,
+            2.52, 2.58, 2.92
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:879",
+      "clip": "hook-rodrigo-musica",
+      "startsAtSeconds": 5507,
+      "loudness": "598988558599894988648438998898938687201111008777898889668749987987896788688656999731110",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "John Williams es una especie de genio que está fuera de deporte, que casi está jugando por exhibición, entonces ya no tiene que competir con nadie.",
+          "starts": [
+            0.02, 0.28, 0.7, 0.76, 0.85, 1.29, 1.4, 1.83, 1.91, 2.11, 2.66,
+            2.79, 3.38, 4.38, 4.61, 4.75, 5.21, 5.36, 6.22, 6.43, 6.51, 6.59,
+            6.75, 6.82, 7.26, 7.69
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:879",
+      "context": "Sobre lo que Garfio le dice al hijo de Peter.",
+      "clip": "hook-juan-felices",
+      "startsAtSeconds": 5885,
+      "loudness": "89878988430000589777555877710000695996443000986639864553542245440610064",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "«Quiero que sepas, Jack, que antes de tenerte a ti, tus padres eran muchísimo más felices». Yo dije: «Olé».",
+          "starts": [
+            0.02, 0.21, 0.3, 0.66, 1.11, 1.56, 1.9, 1.96, 2.38, 2.44, 3.27,
+            3.45, 4.42, 4.73, 5.34, 5.56, 6.12, 6.2, 6.65
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:879",
+      "context": "Sobre su amor por los musicales y Los tres mosqueteros de George Sidney.",
+      "clip": "hook-arturo-feliz",
+      "startsAtSeconds": 5942,
+      "loudness": "1787668488978886799886113778665776747675758978664688757678985689978958678310",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Cuando veo los duelos de espada que hay aquí en esta película, me recuerda mucho a eso, me lleva a un sitio feliz.",
+          "starts": [
+            0.02, 0.81, 2.47, 2.64, 2.89, 2.95, 3.27, 3.4, 3.46, 3.63, 3.72,
+            3.92, 4.37, 4.82, 5.23, 5.44, 5.5, 5.63, 5.73, 6.21, 6.7, 6.8, 7.03
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:879",
+      "context": "Cuenta qué dijo Richard Dreyfuss, que quería ser Garfio.",
+      "clip": "hook-rodrigo-envidia",
+      "startsAtSeconds": 5997,
+      "loudness": "6887798976887777731122138879998588888988766",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "«Tengo envidia hasta de Campanilla». O sea, mataría por estar en esa película y no va a ser posible.",
+          "starts": [
+            0.02, 0.25, 0.85, 1.1, 1.18, 2.35, 2.43, 2.5, 2.95, 3.05, 3.27,
+            3.33, 3.51, 3.77, 3.83, 3.9, 3.96, 4.02, 4.15
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:329",
+      "context": "Sobre cómo le vendió Michael Crichton la novela a Spielberg.",
+      "clip": "jurasico-rodrigo-condicion",
+      "startsAtSeconds": 6368,
+      "loudness": "9999952024898799867425300676589877769998975777519987524989888869997766466889721010366787878648878978897889732",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "«Te la doy si la diriges tú». Porque le estaba produciendo sin parar y es como: no quiero dártela para que la dirija no sé quién. Se bajó Spielberg. Entonces ya empezó a dudar.",
+          "starts": [
+            0.02, 0.09, 0.27, 0.89, 1.17, 1.37, 2.11, 2.48, 2.69, 2.75, 2.98,
+            3.36, 3.56, 3.92, 4.08, 4.23, 4.47, 4.63, 5.55, 6.47, 6.66, 6.74,
+            6.86, 7.16, 7.25, 7.4, 8.74, 8.85, 9.33, 9.81, 10.06, 10.13, 10.41,
+            10.48
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:329",
+      "context": "Sobre la novela.",
+      "clip": "jurasico-juan-cinco",
+      "startsAtSeconds": 6424,
+      "loudness": "69999988588755542008899786768",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Creo que la leí como cinco veces seguidas. Una novela que me cautivaba.",
+          "starts": [
+            0.02, 0.19, 0.27, 0.39, 0.59, 0.8, 1.11, 1.32, 1.89, 2.02, 2.31,
+            2.42, 2.54
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:329",
+      "clip": "jurasico-juan-matematica",
+      "startsAtSeconds": 6641,
+      "loudness": "9655557766776689682988979631007719997988778886952077767998777456998520678998536699765287788776208876643031989696211079768689978699884100889788896177579852",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "El personaje más importante de la novela, que es Ian Malcolm, en todo lo que era la matemática, que para mí era una cosa horrenda y terrible, que suspendía con cierta frecuencia, pero que contada por este hombre podía ser algo apasionante.",
+          "starts": [
+            0.02, 0.25, 0.62, 0.76, 1.14, 1.2, 1.29, 1.58, 1.64, 1.9, 2.15,
+            3.01, 3.28, 3.5, 3.6, 3.7, 3.81, 3.91, 5.02, 5.12, 5.33, 5.57, 5.69,
+            5.82, 6.21, 7.01, 7.09, 7.5, 7.61, 8.2, 8.52, 10.55, 11.65, 11.8,
+            12.16, 12.51, 12.67, 12.89, 13.61, 13.94, 14.13, 14.59
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:329",
+      "clip": "jurasico-rodrigo-animales",
+      "startsAtSeconds": 6890,
+      "loudness": "87769989989769841004997667986200000000097899889856379879987978877689977766767785660011069975679710",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Los dinosaurios no son ni buenos ni malos. Son animales. Y se mueven cada uno por su instinto peculiar. Y desde luego son peligrosísimos y mejor no acercarse a ellos en general.",
+          "starts": [
+            0.02, 0.16, 0.55, 0.64, 0.79, 0.89, 1.16, 1.27, 1.91, 2.33, 3.9,
+            3.97, 4.09, 4.32, 4.5, 4.66, 4.77, 4.92, 5.25, 5.67, 5.74, 5.9,
+            6.01, 6.19, 7.0, 7.23, 7.51, 7.62, 8.73, 8.82, 9.07, 9.14
+          ]
+        }
+      ]
+    }
+  ]
+}
