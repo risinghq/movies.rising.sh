@@ -1,0 +1,579 @@
+{
+  "durationSeconds": 7263,
+  "hosts": [
+    "arturo-gonzalez-campos",
+    "rodrigo-cortes",
+    "juan-gomez-jurado",
+    "javier-cansado"
+  ],
+  "quotes": [
+    {
+      "title": "movie:857",
+      "context": "Sobre el título en español, Salvar al soldado Ryan.",
+      "clip": "ryan-arturo-imperativo",
+      "startsAtSeconds": 410,
+      "loudness": "688297886679787688897888778686785767899421106864898686862000",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Es una película que sirve muchísimo para aprender la diferencia entre infinitivo e imperativo.",
+          "starts": [
+            0.02, 0.14, 0.3, 0.78, 0.88, 1.18, 1.77, 1.95, 2.3, 2.42, 2.89,
+            3.26, 4.12, 4.99
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:857",
+      "context": "Sobre las películas en las que alguien dice el título.",
+      "clip": "ryan-arturo-goonies",
+      "startsAtSeconds": 513,
+      "loudness": "8988998896899788878789686987766889889899879652110008688873878888423",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "El momento en el que alguien dice «somos los Goonies». Digo: claro, es que se llama Los Goonies. Entonces es que está muy bien.",
+          "starts": [
+            0.02, 0.19, 0.72, 0.81, 0.95, 1.08, 1.55, 1.87, 2.29, 2.5, 2.8,
+            2.98, 3.23, 3.31, 3.41, 3.56, 3.85, 4.15, 5.12, 5.64, 5.76, 5.87,
+            6.04, 6.2
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:857",
+      "clip": "ryan-rodrigo-marquesina",
+      "startsAtSeconds": 610,
+      "loudness": "8888989986678888779777872876988899879887888737657889987308899985868796998877256629665787776876897586223210",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "27 minutos de desembarco de Normandía, que efectivamente revientan la pantalla del cine y las butacas y, en fin, hasta la marquesina de fuera.",
+          "starts": [
+            0.02, 0.4, 0.72, 0.81, 1.31, 1.38, 2.47, 2.56, 3.6, 4.2, 4.51, 5.18,
+            5.47, 6.02, 6.11, 6.57, 7.27, 7.89, 8.02, 8.36, 8.62, 9.05, 9.57,
+            9.66
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:857",
+      "clip": "ryan-juan-warhammer",
+      "startsAtSeconds": 856,
+      "loudness": "8988898896886207658798986457776665889875640000028858789978888999786638788571069810686775889830089848778979887652000002445557676406997778863578888898979977987878897",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Los alemanes mueren como las piececitas de los wargames de Javi. O sea, al alemán le pegas un tiro y el alemán hace en el pecho ¡ay! y se cae al suelo y ya está muerto. El americano no. Los americanos mueren de todas las formas horribles.",
+          "starts": [
+            0.02, 0.25, 0.67, 0.94, 1.12, 1.53, 2.15, 3.04, 3.47, 3.9, 3.96,
+            4.72, 4.88, 5.05, 5.18, 5.48, 5.57, 5.86, 5.99, 6.21, 6.27, 6.34,
+            6.88, 7.05, 7.12, 7.19, 7.74, 9.89, 9.97, 10.14, 10.35, 10.48,
+            10.62, 10.68, 10.77, 10.92, 11.85, 12.18, 13.74, 13.93, 14.05,
+            14.46, 14.85, 14.92, 15.13, 15.3, 15.72
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:857",
+      "context": "Los alemanes son, dice, «gusanos despersonalizados».",
+      "clip": "ryan-rodrigo-gusanos",
+      "startsAtSeconds": 1147,
+      "loudness": "6867779746558766677677774579956667776878687688887999998688521188997578",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Si la peli fuera sobre gusanos y se llamara Gusanos, gusanos con unos ojos perfectamente detallados y enorme expresividad.",
+          "starts": [
+            0.02, 0.15, 0.25, 0.46, 0.8, 1.06, 1.53, 1.61, 1.72, 1.98, 2.51,
+            3.4, 3.47, 3.69, 4.02, 4.73, 5.59, 6.22, 6.59
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:857",
+      "context": "Sobre el señor que recibió los negativos.",
+      "clip": "ryan-juan-capa",
+      "startsAtSeconds": 1501,
+      "loudness": "99899884894999688387400089988877858818498683698688689478878984888778678",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Sobrecalienta y destruye, atención, el 93 % de las fotografías que toma Robert Capa en el desembarco.",
+          "starts": [
+            0.02, 0.77, 0.88, 1.46, 2.44, 2.64, 3.55, 4.47, 4.55, 4.71, 5.35,
+            5.46, 5.75, 6.08, 6.42, 6.59, 6.72
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:857",
+      "context": "Sobre el peso de lo que cargan los actores.",
+      "clip": "ryan-rodrigo-pesar",
+      "startsAtSeconds": 1744,
+      "loudness": "9987775200222209899796986976889998978788788698899998888889986999889888743000009988969886756640010",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Tiene que pesar. No puede parecer que pesan, porque nadie sabe hacer como que las cosas pesan, salvo que sea Marcel Marceau. Y las cosas tienen que pesar.",
+          "starts": [
+            0.02, 0.24, 0.34, 1.5, 1.64, 1.91, 2.28, 2.4, 2.76, 3.02, 3.28,
+            3.49, 3.71, 3.89, 3.98, 4.11, 4.36, 5.29, 5.57, 5.67, 6.27, 7.05,
+            7.83, 7.95, 8.11, 8.36, 8.76, 8.9
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:644",
+      "clip": "ia-juan-triste",
+      "startsAtSeconds": 2861,
+      "loudness": "998998998798897868978867642777788998789998861788978967878987788985888775779955776453655667364766010686524299999988776",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Con esta película me pasa como con Salvar al soldado Ryan, que me parece muy buena hasta que vuelvo a verla y digo: «No vuelvas a verla en tu vida». Pero no porque sea mala, sino porque es que causa una tristeza infinita.",
+          "starts": [
+            0.02, 0.17, 0.35, 0.69, 0.81, 1.09, 1.47, 1.65, 1.86, 2.08, 2.29,
+            2.67, 2.76, 2.88, 3.19, 3.37, 3.52, 3.7, 3.76, 4.05, 4.12, 4.55,
+            4.96, 5.33, 5.6, 5.94, 6.0, 6.15, 6.23, 6.33, 6.54, 6.69, 6.77,
+            7.12, 7.34, 7.72, 8.0, 8.22, 8.33, 8.48, 8.78, 9.01, 10.62
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:644",
+      "context": "Kubrick le pide a Spielberg que ponga un fax en el dormitorio.",
+      "clip": "ia-juan-fax",
+      "startsAtSeconds": 3404,
+      "loudness": "88849886599898748699853025333676301219998887608879857786897699756879787967757788459977983898976400098878498998758798878897579985000",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "«Para que podamos comunicarnos off hours, ¿sabes?». Que tengamos comunicación secreta a todas horas. O sea, como niños que le han atado a la tapa de los yogures un hilo.",
+          "starts": [
+            0.02, 0.15, 0.39, 0.86, 1.6, 1.77, 2.88, 5.13, 5.28, 5.57, 6.3, 6.9,
+            7.0, 7.33, 7.57, 7.63, 8.52, 8.89, 9.9, 10.02, 10.16, 10.29, 10.85,
+            10.92, 11.1, 11.49, 11.56, 11.78, 12.28, 12.43
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:644",
+      "clip": "ia-cansado-cuentas",
+      "startsAtSeconds": 3840,
+      "loudness": "88874999777798787855335",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "Yo en el cine, fundamentalmente, hago cuentas.",
+          "starts": [0.02, 0.24, 0.3, 0.4, 0.85, 1.42, 1.59]
+        }
+      ]
+    },
+    {
+      "title": "movie:644",
+      "clip": "ia-rodrigo-incondicional",
+      "startsAtSeconds": 3970,
+      "loudness": "9899898678776756655553000007795145453046896987889866566634565206862688765797",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Un padre puede sentir amor incondicional por un niño. Eso sucede. La madre puede sentir amor incondicional por su hijo y dar su vida por él.",
+          "starts": [
+            0.02, 0.13, 0.44, 0.68, 0.96, 1.17, 1.7, 1.83, 2.02, 2.76, 3.18,
+            3.83, 3.91, 4.22, 4.43, 4.68, 4.86, 5.45, 5.61, 5.95, 6.31, 6.41,
+            6.56, 6.81, 7.17, 7.38
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:644",
+      "clip": "ia-juan-entiendes",
+      "startsAtSeconds": 4072,
+      "loudness": "587778887649985657887777978778998988676558865200",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Tú no puedes amar algo que no entiendes. O sea, puedes amar una idea, pero no puedes amar a alguien a quien no comprendes.",
+          "starts": [
+            0.02, 0.13, 0.23, 0.41, 0.61, 0.82, 0.91, 0.98, 1.44, 1.5, 1.62,
+            1.83, 2.07, 2.23, 2.53, 2.67, 2.78, 2.96, 3.24, 3.34, 3.58, 3.64,
+            3.79, 3.88
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:644",
+      "context": "Cuando el amor del niño ya no tiene a quién ir, habría que destruirlo.",
+      "clip": "ia-rodrigo-perrete",
+      "startsAtSeconds": 4333,
+      "loudness": "8898979799799767687898888774454589877575033276988776499978878878777773000",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "La madre no se atreve a hacer eso y lo suelta como un perrete en la carretera. Lo cual es un acto de egoísmo en realidad.",
+          "starts": [
+            0.02, 0.13, 0.34, 0.49, 0.65, 0.94, 1.0, 1.15, 1.49, 1.57, 1.66,
+            1.95, 2.12, 2.21, 3.24, 3.36, 3.46, 4.43, 4.52, 4.68, 4.8, 5.08,
+            5.42, 5.61, 6.2, 6.3
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:644",
+      "clip": "ia-juan-sangre",
+      "startsAtSeconds": 4408,
+      "loudness": "9999988989989798788588888798998888875786666758666500",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Las motivaciones de la madre son las mismas por las que uno aparta la mirada cuando le van a sacar sangre. Es como: «Yo, esto no lo quiero ver».",
+          "starts": [
+            0.02, 0.21, 0.68, 0.74, 0.85, 1.1, 1.24, 1.38, 1.67, 1.8, 1.96,
+            2.07, 2.3, 2.63, 2.71, 2.98, 3.15, 3.23, 3.32, 3.38, 3.6, 3.99,
+            4.09, 4.28, 4.37, 4.54, 4.61, 4.68, 4.85
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:644",
+      "context": "Sobre el último día del niño con su madre.",
+      "clip": "ia-cansado-cuenca",
+      "startsAtSeconds": 4522,
+      "loudness": "8978969687978697887997879586688866666654358998896999986689999969786961278975897648899597474788998787588787854688888788786657897999999878847",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "Cada vez que voy a Cuenca voy dos, tres días, ¿no? Entonces el último día, que sé que me voy a volver para casa, voy deambulando por las calles. Porque ya no vas a estar en Cuenca durante unos días.",
+          "starts": [
+            0.02, 0.17, 0.26, 0.37, 0.46, 0.52, 0.99, 1.19, 1.36, 1.57, 1.88,
+            4.21, 4.61, 4.72, 5.1, 5.43, 5.54, 5.65, 5.78, 5.87, 5.93, 5.99,
+            6.24, 6.46, 8.61, 9.15, 9.74, 9.86, 10.01, 11.35, 11.67, 11.84,
+            11.98, 12.14, 12.2, 12.37, 12.65, 13.14, 13.5, 13.77
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:644",
+      "context": "Sobre el final, que muchos criticaron por sensiblero.",
+      "clip": "ia-rodrigo-quirurgico",
+      "startsAtSeconds": 4448,
+      "loudness": "859688978889967678620001044888587750000068495189989995799477575567785000",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Lo cierto es que, analizado, no es sensiblero. De hecho, es muy quirúrgico en cierto sentido.",
+          "starts": [
+            0.02, 0.11, 0.42, 0.5, 0.58, 1.02, 1.24, 1.3, 4.1, 4.16, 4.36, 4.65,
+            5.37, 5.96, 6.03, 6.29
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:180",
+      "context": "Sobre su mala relación con la ciencia ficción desde que cumplió 60 años.",
+      "clip": "minority-cansado-verlo",
+      "startsAtSeconds": 5206,
+      "loudness": "5986785257788998721798882868898841004767658898",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "Todo lo que se va prometiendo, digo: «Uy, qué maravilla». Y digo: «Y yo no lo voy a ver».",
+          "starts": [
+            0.02, 0.18, 0.26, 0.34, 0.48, 1.03, 2.16, 2.51, 2.61, 2.74, 3.68,
+            3.81, 4.15, 4.21, 4.32, 4.39, 4.48, 4.54, 4.61
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:180",
+      "clip": "minority-rodrigo-coches",
+      "startsAtSeconds": 5175,
+      "loudness": "998888888888778678998635765555666667899876799889798686367763777999893746300",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Más de cien años viendo pelis de coches voladores y aún no aparecen, ni las paletas, y que empiecen ya a construir eso, ni los jetpacks.",
+          "starts": [
+            0.02, 0.19, 0.26, 0.47, 0.76, 0.98, 1.27, 1.35, 1.67, 2.36, 2.45,
+            2.66, 3.5, 4.34, 4.46, 4.58, 5.06, 5.12, 5.22, 5.63, 5.7, 5.76,
+            6.16, 6.33, 6.45, 6.66
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:180",
+      "clip": "minority-rodrigo-resuenan",
+      "startsAtSeconds": 5699,
+      "loudness": "77899898688987899852107988878388899578877898888987976747775487875536688878958767988877788756678501110",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Y cuando alguien habla de según qué dilemas morales, dice inmediatamente: «Eso es como en Minority Report». Eso es lo que consigue, hacer esas películas que resuenan en la cultura popular.",
+          "starts": [
+            0.02, 0.09, 0.32, 0.54, 0.74, 0.8, 0.99, 1.08, 1.39, 2.22, 2.44,
+            3.03, 3.36, 3.58, 3.82, 3.92, 4.45, 6.0, 6.17, 6.23, 6.31, 6.43,
+            6.86, 7.03, 7.21, 7.56, 7.75, 8.25, 8.34, 8.43, 9.15
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:180",
+      "context": "Sobre la cámara de Spielberg.",
+      "clip": "minority-rodrigo-cortado",
+      "startsAtSeconds": 5870,
+      "loudness": "999999888878886210697777889587636883000678867657664100",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Varios de esos momentos alucinantes en los que en el minuto 8 dices: «Perdona, no ha cortado, ¿verdad?».",
+          "starts": [
+            0.02, 0.29, 0.35, 0.5, 0.85, 1.86, 1.97, 2.09, 2.17, 2.23, 2.3,
+            2.62, 2.89, 3.15, 3.93, 4.07, 4.13, 4.58
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:180",
+      "context": "Sobre los planos largos que no se notan.",
+      "clip": "minority-arturo-ocho",
+      "startsAtSeconds": 5915,
+      "loudness": "8778776997888887489897878783207887963579977769998867669889898278687779722088879699898",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "De repente has visto una escena de ocho minutos que tendrías, de nuevo, que volver a ver la peli ya mirando dónde está el movimiento de cámara.",
+          "starts": [
+            0.02, 0.09, 0.38, 0.52, 0.97, 1.53, 1.94, 2.04, 2.3, 3.0, 3.1, 3.76,
+            3.84, 4.15, 4.29, 4.63, 4.74, 4.84, 5.0, 5.29, 5.51, 6.5, 6.73,
+            7.42, 7.56, 8.09, 8.16
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:180",
+      "context": "Sobre el texto de Philip K. Dick.",
+      "clip": "minority-juan-corto",
+      "startsAtSeconds": 4806,
+      "loudness": "88989998887795838584787899986989999989827977887766888986434420",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Es una historia corta. Estaría bien que fuera una novela, pero Philip K. Dick no escribió tantas.",
+          "starts": [
+            0.02, 0.14, 0.23, 0.57, 2.12, 2.59, 2.73, 2.82, 3.02, 3.19, 3.58,
+            3.96, 4.18, 4.4, 4.62, 4.75, 5.17
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:640",
+      "context": "Sobre Christopher Walken.",
+      "clip": "atrapame-rodrigo-bailan",
+      "startsAtSeconds": 6023,
+      "loudness": "5998899768877645554356544438897876988987777978889987752038689854308998598774541682788888886644420",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Qué bien se mueven los que bailan, ¿eh? Qué bien se mueven. Pensáis en Christopher Walken, pensáis en Kevin Bacon y pensáis en Travolta.",
+          "starts": [
+            0.02, 0.16, 0.3, 0.42, 0.7, 0.81, 0.91, 1.26, 1.99, 2.09, 2.2, 2.34,
+            3.35, 4.37, 4.46, 4.89, 5.68, 6.62, 7.05, 7.33, 8.19, 8.25, 8.55,
+            8.68
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:640",
+      "clip": "atrapame-juan-soledad",
+      "startsAtSeconds": 6060,
+      "loudness": "8989989888899689898797959688759997888762999998725888778887898399717879821478832",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Es una película terrorífica sobre cómo alguien haría cualquier cosa con tal de llamar la atención de los demás y llenar el vacío interior.",
+          "starts": [
+            0.02, 0.12, 0.23, 0.53, 1.05, 1.3, 1.53, 1.89, 2.14, 2.51, 2.8,
+            2.96, 3.11, 3.18, 3.51, 3.63, 4.26, 5.06, 5.25, 5.55, 5.61, 5.88,
+            6.0, 6.64
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:640",
+      "context": "Cansado dice que se parece mucho a Tom Hanks en esta película.",
+      "clip": "atrapame-juan-idiotas",
+      "startsAtSeconds": 6272,
+      "loudness": "78988888789878979567777778978789876666789889965233",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Es que interpreta a un agente del FBI que sí que tiene ciertas similitudes conmigo, porque en su trabajo está rodeado de idiotas.",
+          "starts": [
+            0.02, 0.1, 0.28, 0.7, 0.79, 1.06, 1.13, 1.19, 1.53, 1.71, 1.9, 1.99,
+            2.18, 2.53, 2.88, 3.22, 3.38, 3.44, 3.55, 3.79, 3.94, 4.19, 4.27
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:640",
+      "clip": "atrapame-rodrigo-raton",
+      "startsAtSeconds": 6411,
+      "loudness": "7988878887778887788640000049976647818300004768786667787876678664400772768899786899988688986744",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "La única relación de verdadero amor y respeto se produce precisamente entre el gato y el ratón. El fugitivo incansable y el perseguidor implacable.",
+          "starts": [
+            0.02, 0.1, 0.37, 0.75, 0.84, 1.57, 2.68, 3.08, 4.24, 4.41, 4.77,
+            5.38, 5.6, 5.75, 5.98, 6.05, 6.2, 6.76, 6.88, 7.56, 8.19, 8.28,
+            8.38, 8.94
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:640",
+      "context": "Sobre Spielberg.",
+      "clip": "atrapame-arturo-musical",
+      "startsAtSeconds": 6761,
+      "loudness": "478789858867666786989984889988559843188877487679788321898786789587467774675520",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Que se hace musical encima. O sea, que está loco por rodar un musical y hay movimientos, planos de zapatos que parecen bailes.",
+          "starts": [
+            0.02, 0.15, 0.29, 0.55, 0.96, 1.31, 1.37, 1.52, 1.66, 1.91, 2.31,
+            2.51, 2.77, 2.91, 3.73, 3.79, 4.27, 5.43, 5.82, 5.89, 6.67, 6.74,
+            7.19
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:640",
+      "context": "Sobre el talento narrativo de Spielberg.",
+      "clip": "atrapame-rodrigo-escritura",
+      "startsAtSeconds": 6834,
+      "loudness": "88989788799851678501972959661008988796898677568874000007899988969488710865738510000088977989678730375636400011100",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Eso significa que con la cámara hace cualquier cosa. La dota de significado y todo lo convierte en escritura. En una forma de guiar la atención.",
+          "starts": [
+            0.02, 0.17, 0.48, 0.57, 0.76, 0.86, 1.47, 1.98, 2.43, 3.14, 3.58,
+            3.93, 4.03, 5.57, 5.65, 5.91, 6.01, 6.58, 7.11, 8.44, 8.59, 8.74,
+            9.05, 9.21, 9.87, 10.0
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:640",
+      "clip": "atrapame-arturo-bond",
+      "startsAtSeconds": 7004,
+      "loudness": "49998889877998697877577888998211599988777889889996989995778987797888888886877879787",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Suena de repente la música de James Bond porque él se está poniendo un traje y demás, y acaba en un coche y acaba en un movimiento de coche.",
+          "starts": [
+            0.02, 0.31, 0.38, 0.67, 0.82, 1.18, 1.26, 1.49, 1.68, 1.9, 1.96,
+            2.07, 2.22, 4.03, 4.23, 5.12, 5.22, 5.63, 5.71, 5.99, 6.07, 6.21,
+            6.61, 6.75, 6.99, 7.06, 7.19, 7.7, 7.79
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:640",
+      "context": "Sobre el final de la escena del aeropuerto.",
+      "clip": "atrapame-cansado-avion",
+      "startsAtSeconds": 7030,
+      "loudness": "36788999988798869582643567687699876879978889887899998863356643",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "Sale un avión volando por el aeropuerto y está justo cuando acaba la escena el avión que vuela y dices: «Pero esto, ¿cómo lo ha rodado?».",
+          "starts": [
+            0.02, 0.28, 0.38, 0.69, 1.13, 1.28, 1.36, 2.35, 2.41, 2.62, 3.53,
+            3.59, 3.79, 3.86, 4.69, 4.83, 5.07, 5.16, 5.33, 5.4, 5.47, 5.59,
+            5.77, 5.92, 5.98, 6.05
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:640",
+      "clip": "atrapame-cansado-reales",
+      "startsAtSeconds": 7178,
+      "loudness": "68989977868656306897478998895787557786677888788899899868888887578885888842177979985300888424497898778530796377",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "Fijaos en todos los personajes que no tienen ningún valor. No aparecen en ningún lado, no tienen ningún valor, no van a decir nada. Están todos, todos, son personajes reales, todos.",
+          "starts": [
+            0.02, 0.37, 0.52, 0.6, 0.73, 1.6, 1.71, 2.11, 2.27, 2.57, 4.31,
+            4.41, 4.71, 4.77, 4.99, 5.27, 5.43, 5.58, 5.78, 6.34, 6.49, 6.59,
+            6.69, 6.94, 7.52, 7.93, 8.6, 9.17, 9.42, 9.87, 10.44
+          ]
+        }
+      ]
+    }
+  ]
+}
