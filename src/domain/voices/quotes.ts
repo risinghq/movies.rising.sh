@@ -9,9 +9,9 @@ import { voiceFileUrl, type Host, type QuoteLine } from "@/shared/voices";
 export type Speaker = { name: string; face: string; href: string };
 /** No speaker when it is unclear who talks. */
 export type SpokenLine = Omit<QuoteLine, "host"> & { speaker: Speaker | null };
-export type Clip = { src: string; loudness: string };
+type Clip = { src: string; loudness: string };
 /** No clip when the quote was written. */
-export type Quote = ReturnType<typeof toQuote>;
+type Quote = ReturnType<typeof toQuote>;
 export type HeardQuote = Quote & { clip: Clip };
 
 type QuoteRow = Awaited<ReturnType<typeof selectQuotes>>[number];
