@@ -1,0 +1,995 @@
+{
+  "durationSeconds": 7380,
+  "hosts": [
+    "arturo-gonzalez-campos",
+    "rodrigo-cortes",
+    "juan-gomez-jurado",
+    "javier-cansado"
+  ],
+  "quotes": [
+    {
+      "title": "movie:11663",
+      "clip": "commit-arturo-felicidad",
+      "startsAtSeconds": 363,
+      "loudness": "74777978868876689978998756636766687774438686799787773887556776877953219874679633127986889969857948875658959877588697",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Esta película me llena de orgullo y satisfacción. O sea, es que me gusta tanto esta película, me da felicidad. Me da una felicidad muy parecida a los musicales clásicos de Gene Kelly.",
+          "starts": [
+            0.02, 0.29, 0.65, 1.43, 2.8, 3.12, 3.48, 3.54, 4.08, 4.14, 4.27,
+            4.38, 4.91, 5.05, 5.38, 5.71, 5.89, 6.32, 6.42, 7.01, 8.18, 8.3,
+            8.38, 8.54, 8.88, 9.03, 9.69, 9.83, 10.09, 10.54, 11.08, 11.22,
+            11.37
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:11663",
+      "clip": "commit-cansado-adoran",
+      "startsAtSeconds": 477,
+      "loudness": "89999986688889888787888848410387888797894368887752567315879958969998867887257988878788878987110888999788899888988885844877186884888687210288987898786",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "Yo conozco a bastante gente que no le interesa mucho Alan Parker. Pero, sin embargo, The Commitments sí que la adora. O sea, como tanta música soul en Dublín y tal, es una atmósfera muy curiosa, digamos que esa sí que la acepta.",
+          "starts": [
+            0.02, 0.11, 0.45, 0.74, 1.07, 1.3, 1.38, 1.44, 1.5, 1.82, 2.12,
+            2.25, 2.97, 3.06, 3.15, 3.44, 3.5, 4.22, 4.42, 4.51, 4.6, 5.5, 5.56,
+            7.02, 7.57, 8.49, 8.74, 9.49, 9.64, 10.08, 10.14, 10.32, 10.44,
+            10.59, 11.1, 11.26, 11.89, 12.21, 12.38, 12.68, 13.87, 13.97, 14.49
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:11663",
+      "context": "Andrew Strong, el cantante",
+      "clip": "commit-juan-ducados",
+      "startsAtSeconds": 610,
+      "loudness": "89988541697386887878848898979888868973",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Tenía dieciséis años. Y da la sensación de que ha fumado Ducados desde la cuna.",
+          "starts": [
+            0.02, 0.32, 0.61, 1.19, 1.38, 1.46, 1.55, 1.92, 1.99, 2.06, 2.12,
+            2.56, 3.02, 3.24, 3.38
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:11663",
+      "clip": "commit-rodrigo-sonrisa",
+      "startsAtSeconds": 681,
+      "loudness": "57688899976889964674646420006689878779827675200106889897698597877775898998569687667876778668886776",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Cuando los ves saliendo del hospital, por ejemplo, porque hay uno que casi se electrocuta, y dos segundos después los sientan en una silla de ruedas y salen todos empujando la silla y cantando y saltando.",
+          "starts": [
+            0.02, 0.19, 0.32, 0.98, 1.39, 1.48, 1.94, 2.09, 2.81, 2.93, 3.12,
+            3.26, 3.36, 3.59, 3.73, 4.96, 5.05, 5.16, 5.51, 5.8, 5.94, 6.28,
+            6.38, 6.71, 7.0, 7.08, 7.44, 7.51, 7.76, 7.99, 8.4, 8.49, 8.84, 8.9,
+            9.36, 9.42
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:11663",
+      "context": "Las cintas que vendía en la calle",
+      "clip": "commit-cansado-soul",
+      "startsAtSeconds": 910,
+      "loudness": "8888997798787678688676767767676679697989887312787876666",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "Yo vendía mucho soul también, vendía mucho. Música negra. Wilson Pickett. Wilson Pickett, por supuesto.",
+          "starts": [
+            0.02, 0.23, 0.51, 0.72, 0.94, 1.28, 1.48, 1.73, 3.21, 3.66, 4.01,
+            4.58, 4.83, 5.02, 5.11
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:11663",
+      "context": "Una frase de la película",
+      "clip": "commit-juan-negros",
+      "startsAtSeconds": 1189,
+      "loudness": "879887877888972002968854687697788868889978510048978778768877888998872289864898889989988778986888875147788969987854",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "¿Por qué vamos a cantar música soul? Porque los irlandeses somos los negros de Europa, los dublineses somos los negros de Irlanda y los del norte de Dublín somos los negros de Dublín. Qué bonito es eso.",
+          "starts": [
+            0.02, 0.13, 0.23, 0.4, 0.46, 0.7, 1.04, 1.77, 2.09, 2.46, 3.05,
+            3.31, 3.46, 3.77, 3.83, 4.67, 5.04, 5.55, 5.85, 6.0, 6.28, 6.34,
+            7.04, 7.1, 7.8, 7.98, 8.34, 8.43, 8.81, 9.1, 9.27, 9.64, 10.24,
+            10.84, 10.94, 11.13, 11.24
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:11663",
+      "context": "El arreglo de «All You Need Is Love»",
+      "clip": "commit-rodrigo-papa",
+      "startsAtSeconds": 1245,
+      "loudness": "59699988988686798389858778558847758988857288599642",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Para poder cantar el «papá, parabá» tuvieron que pagar más que por todas las demás canciones juntas.",
+          "starts": [
+            0.02, 0.22, 0.49, 0.85, 0.97, 1.27, 1.83, 2.14, 2.25, 2.74, 3.06,
+            3.18, 3.35, 3.56, 3.7, 3.94, 4.43
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:11663",
+      "context": "Juan la vio por primera vez hace una semana",
+      "clip": "commit-juan-universo",
+      "startsAtSeconds": 1526,
+      "loudness": "77788689999566106896528857777989888965885775688648720003",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Me volvió loco. O sea, es que era como entrar en un universo del que no te querías ir.",
+          "starts": [
+            0.02, 0.25, 0.89, 1.64, 1.71, 2.0, 2.12, 2.27, 2.43, 2.64, 2.96,
+            3.1, 3.27, 3.88, 4.02, 4.15, 4.32, 4.45, 4.91
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:11663",
+      "context": "Las películas de Alan Parker",
+      "clip": "commit-arturo-comedia",
+      "startsAtSeconds": 1695,
+      "loudness": "6799897310767896796467888868477779843018875768978679789966894285666757",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "No puedo decir «esto es un musical» y, sin embargo, es un musical. No se puede decir «esto es una comedia» y, sin embargo, es una comedia.",
+          "starts": [
+            0.02, 0.1, 0.39, 1.01, 1.2, 1.3, 1.41, 1.92, 1.99, 2.1, 2.68, 2.9,
+            3.0, 4.3, 4.39, 4.49, 4.65, 4.84, 5.0, 5.09, 5.22, 5.49, 5.55, 5.67,
+            6.19, 6.35, 6.49
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:11663",
+      "context": "El musical puro",
+      "clip": "commit-rodrigo-musical",
+      "startsAtSeconds": 1766,
+      "loudness": "8788887777686530106998886889988776898987678795785889997775568528788897789779789982556865012110",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Las cosas se las dicen cantando. Y eso no sucede en el mundo real, sino que es una estilización de esa conversación. Y esa conversación es un baile, o esa pelea es un baile.",
+          "starts": [
+            0.02, 0.17, 0.4, 0.48, 0.65, 0.9, 1.83, 1.98, 2.22, 2.36, 2.82,
+            3.33, 3.39, 3.65, 3.94, 4.16, 4.23, 4.33, 4.45, 5.25, 5.31, 5.48,
+            6.31, 6.38, 6.52, 6.9, 6.99, 7.12, 7.42, 7.53, 7.69, 8.23, 8.37,
+            8.48
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:11663",
+      "context": "Juan explica un truco de sonido",
+      "clip": "commit-arturo-abrazar",
+      "startsAtSeconds": 1990,
+      "loudness": "887777988898647627889869888799526999884664787777859721033868599420389967387486695335334",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "A esa gente me quiero abrazar. A la gente que ahora mismo, para sus adentros, ha dicho la frase: «¿Qué mierda estás diciendo, Juan?».",
+          "starts": [
+            0.02, 0.12, 0.31, 0.74, 0.86, 1.11, 1.72, 1.8, 1.87, 2.23, 2.38,
+            2.57, 3.89, 4.05, 4.24, 4.75, 4.82, 5.69, 5.81, 6.66, 6.76, 7.15,
+            7.44, 7.79
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:11663",
+      "context": "La cancelación de sonido",
+      "clip": "commit-cansado-vecino",
+      "startsAtSeconds": 2202,
+      "loudness": "67769987977767888775863889795068748888877765335986965544",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "¿Ese sistema se puede utilizar, por ejemplo, cuando haces una obra en el piso de arriba de tu casa?",
+          "starts": [
+            0.02, 0.22, 0.63, 0.73, 0.84, 1.22, 1.34, 1.57, 1.8, 2.28, 2.5,
+            3.03, 3.22, 3.39, 3.6, 3.66, 3.93, 4.0, 4.11
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:11663",
+      "context": "La cancelación de sonido",
+      "clip": "commit-arturo-nevera",
+      "startsAtSeconds": 2212,
+      "loudness": "67897866688777611988998888994878978746799885888488997699669888787689999787884864",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Mi nevera hace muchísimo ruido. Yo me grabo mi nevera un día entero y luego lo pongo inverso, al día siguiente. Lo pongo satánico.",
+          "starts": [
+            0.02, 0.14, 0.38, 0.52, 1.02, 1.72, 1.83, 1.96, 2.25, 2.37, 2.88,
+            3.07, 3.22, 3.75, 3.85, 4.38, 4.7, 5.16, 5.93, 6.04, 6.14, 6.66,
+            6.79, 7.11
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:11663",
+      "clip": "commit-juan-vacio",
+      "startsAtSeconds": 2290,
+      "loudness": "38668967587538785877899888869977987777855389866388878687763357777424654779898997886436896888759998984766577688888469710",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Cuando tú ves a gente que está en una discoteca bailando, y te das cuenta de que no están bailando al ritmo de lo que está sonando, que eso va por otro lado, y que, cuando las voces suenan, digo: esa gente está bailando en el vacío.",
+          "starts": [
+            0.02, 0.34, 0.5, 0.71, 0.79, 1.11, 1.19, 1.32, 1.39, 1.54, 2.01,
+            3.84, 3.9, 4.05, 4.14, 4.39, 4.45, 4.56, 4.67, 4.92, 5.27, 5.42,
+            5.67, 5.73, 5.81, 5.97, 6.14, 7.11, 7.19, 7.34, 7.41, 7.53, 7.7,
+            8.57, 8.66, 8.8, 9.15, 9.39, 9.69, 10.11, 10.24, 10.4, 10.62, 10.78,
+            11.09, 11.16, 11.27
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:11663",
+      "context": "Los especiales de Nochevieja",
+      "clip": "commit-arturo-droga",
+      "startsAtSeconds": 2319,
+      "loudness": "376669757788889885785787788688566553212767797669779864458999889636888632223174889763",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Tú lo estás viendo, que está Vivaldi ahí, que dices: no están bailando Vivaldi, están... Se han pasado de Vivaldi, ¿sabes? Esto no es bulería, esto es... Esto es droga.",
+          "starts": [
+            0.02, 0.17, 0.24, 0.46, 0.67, 0.73, 0.96, 1.19, 1.52, 1.64, 1.89,
+            1.98, 2.24, 2.62, 3.0, 3.83, 3.96, 4.06, 4.43, 4.64, 4.86, 5.48,
+            5.71, 5.82, 5.93, 6.35, 6.63, 7.63, 7.85, 7.94
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:11663",
+      "clip": "commit-juan-corales",
+      "startsAtSeconds": 2551,
+      "loudness": "9998896767778878777200000009998799996757775488887368962576887535",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "En una película tan increíblemente coral, todos y cada uno de los personajes están identificados de manera perfecta.",
+          "starts": [
+            0.02, 0.13, 0.28, 0.65, 0.82, 1.59, 2.72, 3.06, 3.13, 3.33, 3.49,
+            3.55, 3.67, 4.27, 4.54, 5.58, 5.66, 5.95
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:11663",
+      "clip": "commit-arturo-carino",
+      "startsAtSeconds": 2557,
+      "loudness": "67667255664878878887999999998877765555768988988988796756887220165979665653789766567998999998876874574787776546586337777577779888888776767667",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Conoces y les coges cariño a todos. A los que no tienen aparentemente un rol positivo, les tienes cariño, quieres a esa gente.",
+          "starts": [
+            0.02, 0.61, 0.88, 1.08, 1.29, 1.62, 1.68, 1.94, 2.03, 2.96, 3.72,
+            3.92, 4.29, 4.88, 5.05, 5.22, 5.84, 6.46, 6.65, 7.59, 7.87, 7.93,
+            8.07
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Incluso el violento mola también.",
+          "starts": [8.34, 8.6, 8.69, 9.39, 9.69]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Sí, tío, el violento es tan guay. Y es que la violencia también tiene una mala prensa.",
+          "starts": [
+            9.84, 10.03, 10.32, 10.42, 10.73, 10.87, 11.03, 11.24, 11.39, 11.47,
+            11.59, 11.7, 12.5, 12.86, 13.0, 13.15, 13.34
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:10467",
+      "context": "El balneario de Battle Creek",
+      "clip": "balneario-arturo-titulo",
+      "startsAtSeconds": 2602,
+      "loudness": "585489985789798988773877898698962100088488527889979969958567555747888764779731100100008998889998796988677866554",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Lo primero que flipo es con el traductor en España, que dijo: «Camino de Wellville es muy complicado para los españoles. Pero El balneario de Battle Creek la gente lo va a entender».",
+          "starts": [
+            0.02, 0.39, 0.69, 0.79, 1.12, 1.19, 1.44, 2.09, 2.55, 2.66, 3.66,
+            3.79, 4.43, 4.83, 4.92, 5.59, 5.81, 6.01, 6.42, 6.94, 7.11, 8.65,
+            8.85, 8.97, 9.46, 9.52, 9.82, 10.09, 10.19, 10.4, 10.5, 10.58, 10.64
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:10467",
+      "context": "Spielberg rodó El diablo sobre ruedas en unos días",
+      "clip": "balneario-rodrigo-spielberg",
+      "startsAtSeconds": 2856,
+      "loudness": "789978978698777968756797511078889678888878875988787777368899854033200778989899778686789847667029768878862",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Eso es algo que seguramente no puede hacer uno de setenta y cinco años, porque además ya no siente que tenga que hacerlo, de alguna manera. Es como: ya lo he hecho. De alguna manera, tiene que hacerlo alguien con veintidós que dice: «Me como el mundo».",
+          "starts": [
+            0.02, 0.13, 0.22, 0.38, 0.45, 0.83, 0.92, 1.13, 1.31, 1.49, 1.68,
+            1.86, 2.04, 2.22, 2.83, 2.99, 3.2, 3.28, 3.38, 3.79, 3.88, 4.18,
+            4.29, 4.69, 4.75, 5.06, 5.35, 5.44, 5.71, 5.85, 5.95, 6.01, 6.91,
+            6.97, 7.17, 7.28, 7.43, 7.5, 7.71, 7.94, 8.43, 8.91, 9.02, 9.16,
+            9.47, 9.9, 10.05
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:10467",
+      "clip": "balneario-arturo-dientes",
+      "startsAtSeconds": 3060,
+      "loudness": "6788785868877777867668687666543676666410653778672188888856575999994997989989899776676",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Coge a Anthony Hopkins y le pone unos dientes, lo pone a hablar como si fuera un sapo. Que venía de hacer El silencio de los corderos.",
+          "starts": [
+            0.02, 0.28, 0.34, 0.61, 0.99, 1.08, 1.29, 1.38, 1.53, 1.86, 1.94,
+            2.15, 2.22, 3.05, 3.33, 4.25, 4.5, 4.75, 5.0, 6.09, 6.5, 6.56, 6.8,
+            6.9, 7.23, 7.29, 7.41
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:10467",
+      "clip": "balneario-cansado-tono",
+      "startsAtSeconds": 3249,
+      "loudness": "8799998999997678778869876767887889989988875775",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "La premisa que estáis diciendo es que tienes que entrar en el tono. Entonces, claro, yo me he callado la boca, porque yo no he entrado en el tono de esa.",
+          "starts": [
+            0.02, 0.13, 0.52, 0.6, 0.86, 1.15, 1.21, 1.39, 1.6, 1.68, 1.84,
+            1.93, 2.07, 2.41, 2.66, 2.83, 2.91, 3.01, 3.18, 3.25, 3.44, 3.53,
+            3.6, 3.7, 3.77, 3.83, 4.08, 4.16, 4.24, 4.43, 4.5
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:10467",
+      "clip": "balneario-rodrigo-cohen",
+      "startsAtSeconds": 3294,
+      "loudness": "88898797984887401066898778897456867877578760000788769798898874649762087977500006879999750068882875000599699850008889388865899887885678535",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "La magia precisamente de los Coen es que están en ese equilibrio rarísimo e indefinible, en que lo que estás viendo no sabes si es absurdo, terrible, cruel, ridículo, divertido. Pero a la vez todo es extrañamente verdadero.",
+          "starts": [
+            0.02, 0.13, 0.39, 0.84, 0.9, 1.37, 1.84, 1.93, 2.01, 2.18, 2.27,
+            2.4, 2.99, 3.55, 3.61, 4.69, 4.81, 4.91, 5.03, 5.09, 5.37, 5.57,
+            5.66, 5.9, 5.98, 6.16, 6.89, 8.13, 9.1, 10.19, 11.21, 11.38, 11.46,
+            11.59, 11.65, 11.81, 11.94, 12.85
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:10467",
+      "clip": "balneario-arturo-cusack",
+      "startsAtSeconds": 3356,
+      "loudness": "889985887788475768878889999768787778678778675200000078778977662000009999877798779731027589664200086962",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Te voy a dar el argumento caprichoso número uno del mundo. Yo, esta película me gusta porque está John Cusack. Y a mí me gustan todas las películas si está John Cusack. ¿Por qué?",
+          "starts": [
+            0.02, 0.12, 0.28, 0.35, 0.58, 0.69, 1.07, 1.95, 2.47, 2.91, 3.03,
+            3.46, 3.53, 3.69, 3.95, 4.09, 5.25, 5.46, 5.66, 6.23, 6.81, 7.01,
+            7.09, 7.21, 7.3, 7.57, 7.71, 7.79, 8.55, 8.69, 8.87, 9.29, 9.71,
+            9.84
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:10467",
+      "context": "Lo que hace buena a una película",
+      "clip": "balneario-arturo-monos",
+      "startsAtSeconds": 3372,
+      "loudness": "167996678888664310499799889988878676652",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Salen monos, submarinos o John Cusack. Voy ampliando el espectro.",
+          "starts": [0.02, 0.31, 0.53, 1.03, 1.09, 1.24, 1.88, 2.03, 2.71, 3.28]
+        }
+      ]
+    },
+    {
+      "title": "movie:10467",
+      "clip": "balneario-arturo-taburete",
+      "startsAtSeconds": 3401,
+      "loudness": "98798859665899668757788988986652",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Me lo tenía en mi casa sentado, diciendo: «Siéntate en un taburete, John Cusack».",
+          "starts": [
+            0.02, 0.09, 0.18, 0.39, 0.51, 0.62, 0.96, 1.43, 1.74, 2.12, 2.18,
+            2.29, 2.65, 2.84
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:10467",
+      "clip": "balneario-juan-banquito",
+      "startsAtSeconds": 3406,
+      "loudness": "69684200089963268997576100088969767850246652899987563099648986298399958997778778886429778967443",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "John Cusack, Keanu Reeves y Pedro Pascal. O sea, cualquiera de esos tres. Es la misma persona. Son el señor que te querrías comprar para tener en un banquito.",
+          "starts": [
+            0.02, 0.24, 0.71, 1.19, 1.56, 1.66, 1.92, 2.71, 2.78, 2.84, 3.19,
+            3.28, 3.4, 3.87, 4.6, 4.68, 4.92, 5.37, 6.58, 6.93, 7.3, 7.41, 7.5,
+            7.81, 8.47, 8.61, 8.86, 8.97, 9.1
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:8818",
+      "clip": "evita-arturo-entera",
+      "startsAtSeconds": 3439,
+      "loudness": "657676267785564239999898877799875678789876787886247857767686686786777757675877778597422110328999999888620016899999988621589987736787679",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Porque me sé la música de arriba abajo, en inglés y en español. Podemos, si queréis, dedicar el resto del programa a que yo os cante Evita entera, número a número. Primero en inglés y luego en español.",
+          "starts": [
+            0.02, 0.24, 0.34, 0.7, 0.94, 1.68, 2.46, 2.92, 3.42, 3.58, 3.89,
+            3.95, 4.01, 4.94, 5.18, 5.3, 5.6, 5.93, 6.16, 6.4, 6.49, 6.66, 6.83,
+            6.91, 7.02, 7.1, 7.48, 7.95, 10.72, 11.26, 11.34, 12.1, 12.37,
+            12.44, 12.83, 12.91, 13.07, 13.14
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:8818",
+      "clip": "evita-cansado-tarda",
+      "startsAtSeconds": 3473,
+      "loudness": "4888899998488989877838777736787778777466647456554341289647888998689783258888488779798999989896698699787875566665",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "¿No te parece que Madonna tarda mucho en decir «Don't cry for me, Argentina»? Tú ves la película y dices: «Por favor, que la cante ya. Que lo diga ya». Y luego llega la canción y el estribillo tarda muchísimo.",
+          "starts": [
+            0.02, 0.08, 0.15, 0.38, 0.48, 1.0, 1.29, 1.57, 1.7, 2.1, 2.28, 2.65,
+            2.82, 3.02, 5.69, 5.79, 5.89, 5.99, 6.26, 6.32, 6.38, 6.48, 6.66,
+            7.1, 7.19, 7.46, 7.69, 7.83, 8.0, 8.22, 8.45, 8.52, 8.69, 8.86,
+            8.94, 9.42, 9.55, 9.63, 10.04, 10.33
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:8818",
+      "clip": "evita-juan-madonna",
+      "startsAtSeconds": 3584,
+      "loudness": "99899899598887688979697688789875558856869667776768877864",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Para que todos los demás, que no saben cantar en la película, se puso a Madonna, que tampoco sabe. Y eso a mí es una cosa que me parece preciosa.",
+          "starts": [
+            0.02, 0.19, 0.28, 0.45, 0.58, 0.83, 0.95, 1.06, 1.3, 1.59, 1.69,
+            1.81, 2.21, 2.32, 2.54, 2.65, 2.97, 3.04, 3.37, 3.71, 3.85, 4.21,
+            4.31, 4.53, 4.66, 4.76, 4.94, 5.0, 5.12, 5.37
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:8818",
+      "clip": "evita-rodrigo-avion",
+      "startsAtSeconds": 3657,
+      "loudness": "787898787887798777767969984776784777668999986110006788998538867898888877527987877878476457678878889865688887578899999998468889999996678",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "La película en la que más sobrado ha andado Alan Parker, en la que más dinero ha tenido, en la que más extras, más tiempo. Fotográficamente es increíble. Ahí pasaba un avión y se cortaba.",
+          "starts": [
+            0.02, 0.16, 0.62, 0.72, 0.79, 0.89, 1.07, 1.48, 1.54, 1.79, 1.99,
+            2.69, 2.81, 2.9, 3.02, 3.28, 3.59, 3.66, 5.03, 5.17, 5.26, 5.35,
+            5.94, 6.61, 7.41, 8.84, 11.02, 11.2, 12.21, 12.37, 12.73, 12.83,
+            13.08, 13.14, 13.23
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:8818",
+      "context": "Jonathan Pryce como Perón",
+      "clip": "evita-rodrigo-autoritas",
+      "startsAtSeconds": 4366,
+      "loudness": "667788897300044998752144764771167898977676773341000000006988897987648",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Tiene una autoridad absoluta. Dices: un actor de verdad.",
+          "starts": [0.02, 0.14, 0.24, 1.31, 1.79, 2.17, 2.26, 2.5, 2.59]
+        },
+        {
+          "host": "javier-cansado",
+          "text": "¿Más auctoritas o más gravitas?",
+          "starts": [3.23, 3.58, 3.92, 3.98, 4.21]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Más auctoritas, quizá.",
+          "starts": [5.83, 6.21, 6.59]
+        }
+      ]
+    },
+    {
+      "title": "movie:8818",
+      "clip": "evita-cansado-estrenar",
+      "startsAtSeconds": 4622,
+      "loudness": "399999988878775885677177621366754223331236965778994996883999878875886568868896786645899997998888986883899899",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "¿Parece que llevan la ropa demasiado a estrenar todos, todo el rato? El vestuario, ¿no está demasiado exquisito todo el tiempo? O sea, no está rozado nada. Nada está rozado.",
+          "starts": [
+            0.02, 0.41, 0.49, 0.76, 0.91, 1.25, 1.65, 1.71, 2.21, 2.76, 2.88,
+            2.99, 5.37, 5.51, 5.96, 6.05, 6.25, 6.79, 7.42, 7.64, 7.77, 8.19,
+            8.3, 8.78, 8.9, 9.11, 9.54, 9.84, 10.05, 10.28
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:8818",
+      "context": "Los figurantes",
+      "clip": "evita-cansado-etiquetas",
+      "startsAtSeconds": 4650,
+      "loudness": "7778783765766678799896998899789886897885786876565344556653355",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "Van todos lustrosísimos. Van todos con ropa muy bien, muy lustrosa. Y las etiquetas se las podían haber quitado.",
+          "starts": [
+            0.02, 0.2, 0.48, 1.22, 1.39, 1.7, 1.97, 2.36, 2.85, 3.63, 3.76,
+            4.17, 4.35, 4.49, 4.96, 5.05, 5.31, 5.58, 5.71
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:8818",
+      "context": "Los miserables, cantada en el rodaje",
+      "clip": "evita-rodrigo-miserables",
+      "startsAtSeconds": 4535,
+      "loudness": "45457889998788787778798987668898877865868889899658759799848882898887773",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Es que está cantando ahí, y entonces su emoción es real y se rompe de verdad. Y si se le quiebra la voz por una inflamación emocional, ahí está.",
+          "starts": [
+            0.02, 0.1, 0.19, 0.34, 0.79, 1.1, 1.21, 1.48, 1.61, 1.99, 2.1, 2.38,
+            2.44, 2.59, 2.92, 3.03, 3.48, 3.6, 3.71, 3.84, 3.93, 4.29, 4.45,
+            4.85, 4.94, 5.06, 5.53, 6.2, 6.4
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:10397",
+      "context": "Juan cuenta su cena con Frank McCourt",
+      "clip": "cenizas-arturo-ensaladillas",
+      "startsAtSeconds": 5086,
+      "loudness": "768987868677685677676898688877308848777747377777767687746866767738998899899888986975422110103233235689897976877498387777887766598",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Que todo el mundo piensa que lo está descubriendo por primera vez: «Oye, oye, ¿por qué no hacemos que primero pedimos algo así al centro y luego cada uno... segundo?». Pues eso lo inventó Juan Gómez-Jurado en Lituania.",
+          "starts": [
+            0.02, 0.13, 0.39, 0.48, 0.74, 1.07, 1.14, 1.2, 1.36, 1.83, 1.96,
+            2.28, 2.46, 2.69, 3.21, 3.42, 3.59, 3.7, 4.04, 4.17, 4.7, 5.18, 5.4,
+            5.73, 5.85, 6.5, 6.59, 6.79, 7.07, 7.38, 10.12, 10.31, 10.75, 10.87,
+            11.49, 11.91, 12.32, 12.47
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:10397",
+      "context": "Lo que le contó Frank McCourt",
+      "clip": "cenizas-juan-reflexion",
+      "startsAtSeconds": 5282,
+      "loudness": "8987888877988678868987775878889996753898888662789877776766967887211055668953022665466997410",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "«Lo único que se me ocurrió para llenar el tiempo era ponerme a reflexionar sobre mi vida, y empecé a darme cuenta de quién era y qué es lo que me había convertido en quién era a través de la reflexión».",
+          "starts": [
+            0.02, 0.21, 0.65, 0.76, 0.82, 0.88, 1.15, 1.32, 1.6, 1.73, 2.0,
+            2.07, 2.24, 2.37, 2.79, 2.99, 3.13, 3.39, 3.46, 3.76, 3.82, 4.08,
+            4.45, 4.52, 4.74, 4.89, 4.96, 5.07, 5.16, 5.23, 5.31, 5.4, 5.47,
+            5.9, 5.98, 6.17, 6.83, 6.95, 7.93, 8.01, 8.16
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:10397",
+      "context": "La respuesta de la mujer de McCourt",
+      "clip": "cenizas-juan-dinero",
+      "startsAtSeconds": 5493,
+      "loudness": "699868878637688488799885108787967887677468782169796777767479852187879943698777867589878998664203",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "«Hay una ventaja de ganar mucho dinero cuando te queda poco tiempo para disfrutarlo: no tienes que tener ningún cuidado. Así que nos lo estamos gastando lo más rápido que podemos».",
+          "starts": [
+            0.02, 0.15, 0.32, 1.11, 1.19, 1.6, 2.02, 2.59, 2.84, 2.94, 3.13,
+            3.38, 3.68, 3.85, 4.64, 4.84, 5.1, 5.2, 5.42, 5.72, 6.42, 6.73,
+            7.51, 7.66, 7.73, 7.99, 8.33, 8.41, 8.6, 8.89, 8.97
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:10397",
+      "context": "Lo que ganó McCourt con la novela",
+      "clip": "cenizas-cansado-cifra",
+      "startsAtSeconds": 5517,
+      "loudness": "899787897668889767667655778788867456798552688799997869996663587667777886468888682667896",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "Yo he de decir que no me estaba impresionando mucho, Juan. Pero a raíz de la cifra ya digo: ostras, vamos, me he puesto ojiplático.",
+          "starts": [
+            0.02, 0.13, 0.25, 0.31, 0.58, 0.81, 1.15, 1.22, 1.42, 1.93, 3.66,
+            4.21, 4.39, 4.47, 4.83, 4.91, 5.04, 5.37, 5.52, 5.84, 6.34, 6.6,
+            7.46, 7.52, 8.15
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:10397",
+      "clip": "cenizas-rodrigo-historia",
+      "startsAtSeconds": 5351,
+      "loudness": "8999887678765999858851677564302221656778898984478787896868679787665778888656686758888785768983995379989798899888764787641666648798741136887685665788511110000",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Hay gente que tiene una historia que contar, y esa es la historia que tiene que contar. Y cuando cuenta su historia, que es la que lleva dentro, y a lo mejor lo hace a los sesenta y seis años, y que responde a la acumulación precisamente de toda una vida destilada, quintaesenciando algo que sale con una fuerza incontenible.",
+          "starts": [
+            0.02, 0.11, 0.3, 0.36, 0.56, 0.7, 0.95, 1.02, 1.31, 1.4, 1.52, 1.6,
+            1.68, 2.19, 2.27, 2.45, 2.55, 3.43, 3.5, 3.72, 3.96, 4.08, 4.64,
+            4.71, 4.78, 4.87, 4.98, 5.2, 5.26, 5.65, 5.73, 5.8, 5.99, 6.09,
+            6.23, 6.3, 6.49, 6.67, 6.86, 7.05, 7.52, 7.63, 7.97, 8.31, 8.39,
+            8.65, 9.75, 10.26, 10.32, 10.52, 10.7, 11.25, 12.05, 12.86, 13.45,
+            13.53, 13.76, 13.85, 13.95, 14.22
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:10397",
+      "clip": "cenizas-juan-padre",
+      "startsAtSeconds": 5627,
+      "loudness": "88898988987779892764663339877988799898888985667678688878689987989867878227888876667756697",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Cuando tú estás contando que tu padre te maltrataba, que te podía haber matado un día volviendo borracho a casa, pero le adoras y le quieres mucho, eso sale de un sitio muy concreto.",
+          "starts": [
+            0.02, 0.26, 0.4, 0.61, 0.98, 1.04, 1.15, 1.95, 2.04, 2.62, 2.7,
+            2.78, 2.97, 3.08, 3.46, 3.6, 3.83, 4.39, 4.81, 4.87, 5.19, 5.42,
+            5.58, 6.2, 6.26, 6.36, 6.68, 7.35, 7.55, 7.85, 7.91, 7.99, 8.27,
+            8.41
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:10397",
+      "context": "El niño prueba la cerveza",
+      "clip": "cenizas-cansado-cerveza",
+      "startsAtSeconds": 5784,
+      "loudness": "899788786756877995776767888750000785867567898877871000078998999769867798977977987888878467785778879710089886686767747775667530",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "Bebe un vaso de cerveza, una pinta de cerveza negra, y se rechupetea los... Nadie en su sano juicio, la primera vez que bebe cerveza, puede rechupetearse los labios.",
+          "starts": [
+            0.02, 0.26, 0.43, 0.72, 0.82, 1.17, 1.4, 1.91, 2.0, 2.36, 3.34, 3.5,
+            3.73, 4.66, 5.54, 6.43, 6.66, 6.86, 7.34, 7.9, 8.05, 8.54, 8.79,
+            8.94, 9.22, 10.3, 10.6, 11.77, 12.02
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:10397",
+      "clip": "cenizas-cansado-alioli",
+      "startsAtSeconds": 5806,
+      "loudness": "7598987989888768898889889999898899798876679877530",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "Es como cuando pruebas el alioli. Nadie puede probar el alioli y decir: «Mmm, qué rico». Nadie.",
+          "starts": [
+            0.02, 0.16, 0.35, 0.62, 0.91, 1.0, 1.46, 1.79, 2.0, 2.2, 2.32, 2.72,
+            2.8, 3.05, 3.5, 3.72, 4.08
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:10397",
+      "clip": "cenizas-cansado-bolsillo",
+      "startsAtSeconds": 6030,
+      "loudness": "777996159768769972058978888687836764488887675655797969798983998899888989969668763556884678876458",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "¿Las novelas de bolsillo debían tener menos capítulos que las otras? No es justo que te hayas gastado veinte pavos en una novela y luego por ocho te la den. Pues quítale los adjetivos.",
+          "starts": [
+            0.02, 0.22, 1.08, 1.15, 1.97, 2.26, 2.49, 2.71, 3.15, 3.23, 3.35,
+            4.86, 4.96, 5.07, 5.41, 5.59, 5.68, 5.82, 6.11, 6.39, 6.65, 6.71,
+            6.8, 7.08, 7.14, 7.32, 7.46, 7.64, 7.73, 7.84, 8.05, 8.22, 9.11,
+            9.25
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:10397",
+      "clip": "cenizas-rodrigo-encargo",
+      "startsAtSeconds": 6177,
+      "loudness": "8998888987486302222697759988885868887766789877588889666676577740886579979887899982004998888777458843342000",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Tiburón es una película de encargo. Bueno, es que el noventa por ciento de las historias que se han rodado en la vida son películas de encargo, y solo un porcentaje de ellas son enormemente personales.",
+          "starts": [
+            0.02, 0.39, 0.53, 0.64, 0.95, 1.01, 1.95, 2.05, 2.13, 2.37, 2.6,
+            2.83, 3.05, 3.28, 3.56, 3.85, 4.4, 4.48, 4.55, 4.65, 4.85, 4.93,
+            5.03, 5.23, 5.41, 5.76, 5.82, 6.44, 6.83, 7.07, 7.17, 7.69, 7.83,
+            8.39, 8.61, 9.2
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:10397",
+      "context": "Un niño que crece",
+      "clip": "cenizas-rodrigo-actores",
+      "startsAtSeconds": 6623,
+      "loudness": "9999989777876076534633300000003797788775661001987388988755758799698988876",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "En una película son tres actores distintos. No se puede resolver. Y eso es muy complicado. Boyhood lo intentó resolver.",
+          "starts": [
+            0.02, 0.13, 0.29, 0.73, 0.99, 1.22, 1.66, 3.09, 3.29, 3.44, 3.8,
+            4.59, 4.69, 4.83, 5.01, 5.36, 6.23, 6.64, 6.74, 7.12
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:10397",
+      "context": "El actor cambia al crecer el personaje",
+      "clip": "cenizas-rodrigo-otro",
+      "startsAtSeconds": 6650,
+      "loudness": "88998899888867987675500000000396899876966331351697899667761200009699898776799777778516688687875137685989887885764676",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Cuando de repente se agacha y el que se levanta es otro, tienes que volver a arrancarlo. Este es otro.",
+          "starts": [
+            0.02, 0.3, 0.38, 0.65, 0.77, 1.09, 1.16, 1.22, 1.29, 1.39, 1.7,
+            1.79, 2.96, 3.19, 3.28, 3.51, 3.6, 5.35, 5.51, 5.59
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "O darle muchos esteroides al niño.",
+          "starts": [6.59, 6.74, 6.98, 7.29, 7.93, 8.06]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Este no es el niño, y tienes que volver a enamorarte de ese niño.",
+          "starts": [
+            8.56, 8.79, 8.89, 8.99, 9.14, 9.73, 9.82, 10.08, 10.19, 10.39,
+            10.45, 11.1, 11.16, 11.34
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:11615",
+      "context": "La anarrosca",
+      "clip": "gale-cansado-rosca",
+      "startsAtSeconds": 6729,
+      "loudness": "78976687787754478797978799467989895779997885653675778757787668",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "Es anarrosca: no saben cerrar las cosas. O no sé enroscar. No sabe enroscar las cosas. Me pasa como a mí, que yo no sé enroscar.",
+          "starts": [
+            0.16, 0.32, 0.48, 0.56, 0.73, 0.97, 1.1, 1.41, 1.5, 1.61, 2.6, 3.59,
+            3.67, 3.84, 4.21, 4.31, 4.82, 4.89, 5.01, 5.13, 5.19, 5.36, 5.49,
+            5.59, 5.65, 5.75
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:11615",
+      "clip": "gale-juan-crepuscular",
+      "startsAtSeconds": 6852,
+      "loudness": "78867686664788667885788778876899876738677745513079972189865889997798889768984886476979678765479610000566764767664254414232231565679942100000367956437746542167376899698877676861",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Es una película crepuscular, es una película de final de carrera de director, de un director que ya había, creo, perdido, no sé si el interés por contar, pero desde luego la energía. Es una película hecha por un señor muy mayor. No, no tan mayor, pero vamos. Mayor por dentro, como Arturo.",
+          "starts": [
+            0.02, 0.12, 0.43, 0.7, 1.34, 1.45, 1.55, 1.84, 1.9, 2.23, 2.3, 2.61,
+            2.68, 3.17, 3.24, 3.47, 3.79, 3.9, 4.04, 5.38, 5.66, 6.54, 6.73,
+            6.85, 6.99, 7.07, 7.63, 8.0, 8.42, 8.56, 8.74, 8.91, 9.01, 10.03,
+            10.11, 10.2, 10.56, 11.79, 11.95, 12.54, 12.77, 12.91, 14.1, 14.39,
+            14.48, 14.67, 14.97, 15.18, 16.07, 16.44, 16.65, 16.98, 17.13
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:11615",
+      "clip": "gale-rodrigo-ducha",
+      "startsAtSeconds": 6800,
+      "loudness": "7877689888885000997327778888775557788898397297788695",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Tú te pones frente a la ducha de un hotel y hay unos treinta segundos de pasmo. De: esto, ¿por dónde empiezo?",
+          "starts": [
+            0.02, 0.11, 0.21, 0.4, 0.54, 0.61, 0.67, 0.86, 0.93, 1.06, 1.59,
+            1.7, 2.07, 2.27, 2.47, 2.68, 2.76, 3.77, 4.11, 4.62, 4.69, 4.86
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:11615",
+      "context": "La carrera de Alan Parker",
+      "clip": "gale-rodrigo-mala",
+      "startsAtSeconds": 7218,
+      "loudness": "58477758878777799731110969968886009978876887",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "No ha hecho una sola mala película. Ni una. Y todas están con pulso narrativo.",
+          "starts": [
+            0.02, 0.16, 0.22, 0.38, 0.57, 0.91, 1.17, 1.53, 1.59, 2.31, 2.39,
+            2.71, 2.94, 3.38, 3.77
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:11615",
+      "clip": "gale-rodrigo-perdon",
+      "startsAtSeconds": 7097,
+      "loudness": "97778997888998958785766611333211",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Es imposible que en tu carrera todas las pelis sean Sin perdón.",
+          "starts": [
+            0.02, 0.14, 0.59, 0.67, 0.8, 0.92, 1.3, 1.47, 1.55, 1.77, 1.92, 2.11
+          ]
+        }
+      ]
+    }
+  ]
+}
