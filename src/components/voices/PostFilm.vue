@@ -6,8 +6,8 @@ import { yearOf } from "@/shared/format-media";
 import { tmdbImage } from "@/shared/tmdb-image";
 import { minutesText } from "@/shared/voices";
 import { isHeard } from "@/shared/spoken-words";
+import FilmActions from "./FilmActions.vue";
 import QuoteStage from "./QuoteStage.vue";
-import WatchedButton from "./WatchedButton.vue";
 
 const props = defineProps<{
   title: PostPage["titles"][number];
@@ -62,7 +62,7 @@ defineExpose({ play: () => stage.value?.play() });
       >
         {{ title.overview }}
       </p>
-      <WatchedButton :media="title.mediaId" :media-type="title.mediaType" :status="title.status" />
+      <FilmActions :media="title.mediaId" :media-type="title.mediaType" :status="title.status" />
     </header>
 
     <QuoteStage

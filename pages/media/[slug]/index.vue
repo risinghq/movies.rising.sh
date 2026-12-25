@@ -11,6 +11,7 @@ import EpisodeList from "@/components/media/EpisodeList.vue";
 import FavoriteButton from "@/components/FavoriteButton.vue";
 import MediaHeader from "@/components/media/MediaHeader.vue";
 import TitleActions from "@/components/media/TitleActions.vue";
+import FilmTalk from "@/components/voices/FilmTalk.vue";
 import { instantFor } from "@/domain/instant";
 import type { LibraryStatus } from "@/shared/library-status";
 import { airedText, episodeSummary, runtimeText } from "@/shared/format-media";
@@ -198,8 +199,10 @@ const panelEpisodeTotal = computed(
   () => showProgress.value?.airedEpisodeCount ?? episodeTotal.value,
 );
 const panelCanLog = computed(() => canLogEpisode.value && !showProgress.value?.complete);
+// The talk with audio has its own section, which links to the rest.
 const talkText = computed(() => {
-  const [first, ...others] = props.voiceNames;
+  if (props.talk.featured) return null;
+  const [first, ...others] = props.talk.voiceNames;
   if (!first || others.length === 0) return first;
   return `${first} and ${countText(others.length, "other")}`;
 });
@@ -241,6 +244,8 @@ onMounted(() => {
     </MediaHeader>
 
     <article class="container w-full flex flex-col gap-10 pt-6 pb-10 sm:(pt-8 pb-16)">
+      <FilmTalk v-if="talk.featured" :talk="talk.featured" :film="media" />
+
       <section class="font-mono text-sm min-w-0">
         <h2 class="mb-3 text-[0.8125rem] font-medium text-fg-muted">details</h2>
         <dl

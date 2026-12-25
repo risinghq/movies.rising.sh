@@ -8,6 +8,7 @@ import { findPost, findVoice, listTalk, type Voice } from "@/domain/voices/voice
 import type { PostFilter } from "@/shared/voices";
 import { resetDb } from "@/test/d1";
 import { addEntry, addMedia, addUser, addWatch } from "@/test/fixtures";
+import { loadFilmTalk } from "./film-talk";
 import { loadOpinions, type Opinion } from "./opinions";
 import { loadPostPage, loadVoicePage, POSTS_PER_PAGE } from "./voice-page";
 
@@ -210,6 +211,32 @@ describe("loadOpinions", () => {
       post: { slug: "post-1" },
       voice: { slug: "show" },
     });
+  });
+});
+
+describe("loadFilmTalk", () => {
+  it("features the post with audio and its other films, and names every voice", async () => {
+    await load(talkShow());
+    await load(voiceFile("written", [[1], [1], [1]]));
+
+    const talk = await loadFilmTalk("tmdb:movie:1");
+
+    expect(new Set(talk.voiceNames)).toEqual(new Set(["show", "written"]));
+    expect(talk.featured).toMatchObject({
+      quotes: [
+        { clip: { src: expect.stringContaining("/late.m4a") } },
+        { clip: { src: expect.stringContaining("/early.m4a") } },
+      ],
+      voice: { slug: "show" },
+      post: { slug: "post-1" },
+      otherFilms: [{ title: "Film 2" }],
+    });
+  });
+
+  it("features nothing when no quote has audio", async () => {
+    await load(voiceFile("written", [[1, 2]]));
+
+    expect(await loadFilmTalk("tmdb:movie:1")).toEqual({ voiceNames: ["written"], featured: null });
   });
 });
 

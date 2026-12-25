@@ -8,7 +8,7 @@ const props = defineProps<{
   status: LibraryStatus | null;
 }>();
 
-const { state, doneLabel, action, act } = useResultAction({
+const { state, doneLabel, add, log } = useResultAction({
   media: props.media,
   mediaType: props.mediaType,
   tracked: props.status !== null,
@@ -21,12 +21,18 @@ const { state, doneLabel, action, act } = useResultAction({
     <span class="i-lucide:check size-3.5 text-green-500" aria-hidden="true" />
     {{ doneLabel }}
   </p>
-  <button v-else type="button" class="title-button" :disabled="state === 'saving'" @click="act">
-    <span
-      :class="state === 'saving' ? 'i-lucide:loader-circle animate-spin' : action.icon"
-      class="size-3.5"
-      aria-hidden="true"
-    />
-    {{ action.label }}
-  </button>
+  <div v-else class="flex flex-wrap gap-2">
+    <button type="button" class="title-button" :disabled="state === 'saving'" @click="add">
+      want to watch
+    </button>
+    <button
+      v-if="mediaType === 'movie'"
+      type="button"
+      class="title-button"
+      :disabled="state === 'saving'"
+      @click="log"
+    >
+      watched
+    </button>
+  </div>
 </template>

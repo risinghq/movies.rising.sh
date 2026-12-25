@@ -12,7 +12,7 @@ import { userRatingSystem } from "@/domain/user";
 import { loadMedia } from "@/services/media-hydration";
 import { listKeyCredits } from "@/domain/catalog/credits";
 import { listMediaCompanies, listMediaGenres, listMediaTitles } from "@/domain/catalog/metadata";
-import { listTalkingVoiceNames } from "@/domain/voices/voices";
+import { loadFilmTalk } from "@/read-models/film-talk";
 
 export type Props = InferProps<typeof loader>;
 
@@ -56,14 +56,14 @@ export const loader = defineHandler(async (c) => {
   const item = await loadMedia(c.req.param("slug") as string, { canIngest: user !== null });
   if (!item) return c.notFound();
 
-  // Every query below needs only the media row and the viewer, so they share one
-  // round trip to D1.
-  const [keyCredits, genres, companies, altTitles, voiceNames, show, viewer] = await Promise.all([
+  // Everything below needs only the media row and the viewer, so nothing waits
+  // for another.
+  const [keyCredits, genres, companies, altTitles, talk, show, viewer] = await Promise.all([
     listKeyCredits(item.id, item.mediaType),
     listMediaGenres(item.id),
     listMediaCompanies(item.id),
     listMediaTitles(item.id),
-    listTalkingVoiceNames(item.id),
+    loadFilmTalk(item.id),
     loadShow(user?.id ?? null, item),
     loadViewerState(user?.id ?? null, item),
   ]);
@@ -76,7 +76,7 @@ export const loader = defineHandler(async (c) => {
     genres,
     companies,
     altTitles,
-    voiceNames,
+    talk,
     seasons: show.seasons,
     openSeason: show.openSeason,
     libraryEntry,
