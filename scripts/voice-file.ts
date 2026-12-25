@@ -1,4 +1,5 @@
-// The formats of db/voices/<voice>.json and db/voices/talk/<voice>/<post>.json.
+// The formats of db/voices/<voice>.json, db/voices/starts/<voice>.json and
+// db/voices/talk/<voice>/<post>.json.
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import * as v from "valibot";
@@ -6,6 +7,7 @@ import { wordsOf } from "../src/shared/spoken-words";
 
 const VOICES_DIR = "db/voices";
 const TALK_DIR = join(VOICES_DIR, "talk");
+const STARTS_DIR = join(VOICES_DIR, "starts");
 
 const slug = v.pipe(v.string(), v.regex(/^[a-z0-9-]+$/));
 const seconds = v.pipe(v.number(), v.integer(), v.minValue(0));
@@ -66,6 +68,12 @@ const voiceFile = v.strictObject({
   ),
 });
 
+/**
+ * The second at which each title comes up in a post, by the post's address. A
+ * program reads these from the videos, so they stay out of the voice's file.
+ */
+const startsFile = v.record(v.pipe(v.string(), v.url()), v.record(titleKey, seconds));
+
 /** What one person says without a break in a clip. */
 const talkLine = v.pipe(
   v.strictObject({
@@ -106,6 +114,7 @@ const talkFile = v.strictObject({
 });
 
 type VoiceFile = v.InferOutput<typeof voiceFile>;
+type Starts = v.InferOutput<typeof startsFile>;
 export type Talk = v.InferOutput<typeof talkFile>;
 export type Post = VoiceFile["posts"][number];
 /** A voice with the talk of its posts, by the post's page. */
@@ -120,6 +129,37 @@ export function pageSlug(voice: VoiceFile, post: Post): string | null {
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, "");
+}
+
+/** Two posts with one address are a wrong link: each post is its own video. */
+function assertOwnAddresses(voice: VoiceFile) {
+  const urls = voice.posts.map((post) => post.url);
+  const shared = urls.find((url, index) => urls.indexOf(url) !== index);
+  if (shared) throw new Error(`${voice.slug}: two posts have the address ${shared}`);
+}
+
+function assertStartsFit(voice: VoiceFile, starts: Starts) {
+  const posts = new Map(voice.posts.map((post) => [post.url, post]));
+
+  for (const [url, found] of Object.entries(starts)) {
+    const mentions = posts.get(url)?.mentions ?? [];
+    const open = new Set(
+      mentions.filter((mention) => mention.startsAtSeconds === undefined).map(({ title }) => title),
+    );
+    const stray = Object.keys(found).find((title) => !open.has(title));
+    if (stray) throw new Error(`${voice.slug}: ${url} has no open start for ${stray}`);
+  }
+}
+
+function withStarts(voice: VoiceFile, starts: Starts): VoiceFile {
+  const posts = voice.posts.map((post) => ({
+    ...post,
+    mentions: post.mentions.map((mention) => ({
+      ...mention,
+      startsAtSeconds: mention.startsAtSeconds ?? starts[post.url]?.[mention.title],
+    })),
+  }));
+  return { ...voice, posts };
 }
 
 function assertTalkFits(voice: VoiceFile, page: string, talk: Talk) {
@@ -142,6 +182,11 @@ function readJson<Schema extends v.GenericSchema>(schema: Schema, path: string) 
   throw new Error(`${path}: ${JSON.stringify(v.flatten(parsed.issues))}`);
 }
 
+function readStarts(voiceSlug: string): Starts {
+  const path = join(STARTS_DIR, `${voiceSlug}.json`);
+  return existsSync(path) ? readJson(startsFile, path) : {};
+}
+
 function readTalks(voiceSlug: string): Map<string, Talk> {
   const directory = join(TALK_DIR, voiceSlug);
   if (!existsSync(directory)) return new Map();
@@ -155,9 +200,15 @@ function readTalks(voiceSlug: string): Map<string, Talk> {
 
 function readVoice(name: string): VoiceSource {
   const voice = readJson(voiceFile, join(VOICES_DIR, name));
+  assertOwnAddresses(voice);
+
+  const starts = readStarts(voice.slug);
+  assertStartsFit(voice, starts);
+
   const talks = readTalks(voice.slug);
   for (const [page, talk] of talks) assertTalkFits(voice, page, talk);
-  return { ...voice, talks };
+
+  return { ...withStarts(voice, starts), talks };
 }
 
 export function readVoices(slugs: readonly string[] = []): VoiceSource[] {

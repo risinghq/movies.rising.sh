@@ -218,14 +218,17 @@ three links open a post without audio here at the second it comes to the film. A
 film without audio keeps a line that links to its talk tab.
 
 Each file in `db/voices/` holds one voice and is the source of its rows. The
-quotes of a post with a page are in `db/voices/talk/<voice>/<post>.json`.
-[`scripts/voice-file.ts`](../scripts/voice-file.ts) defines both formats.
-Loading a voice replaces every row it has, so post ids do not survive a load and
-only `mentions` and `quotes`, which are replaced with them, may refer to one. A
-title the catalogue lacks is stored with the `known` tier, which is never
-refreshed in the background. A title in a talk file joins the `indexed` tier, so
-the refresh job fetches the summary its post's page shows. The voice row carries
-its counts and cover posters, so `/explore` reads one row for each voice.
+quotes of a post with a page are in `db/voices/talk/<voice>/<post>.json`. The
+second at which each film comes up in a post is with its mention when a person
+wrote it down, and in `db/voices/starts/<voice>.json` when a program read it
+from the video. [`scripts/voice-file.ts`](../scripts/voice-file.ts) defines the
+formats. Loading a voice replaces every row it has, so post ids do not survive a
+load and only `mentions` and `quotes`, which are replaced with them, may refer
+to one. A title the catalogue lacks is stored with the `known` tier, which is
+never refreshed in the background. A title in a talk file joins the `indexed`
+tier, so the refresh job fetches the summary its post's page shows. The voice
+row carries its counts and cover posters, so `/explore` reads one row for each
+voice.
 
 Clips and hosts' faces are in the `STORAGE` bucket under
 `voices/<voice>/<post or faces>/`, and
