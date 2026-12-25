@@ -1,0 +1,553 @@
+{
+  "durationSeconds": 7348,
+  "hosts": [
+    "arturo-gonzalez-campos",
+    "rodrigo-cortes",
+    "juan-gomez-jurado",
+    "javier-cansado"
+  ],
+  "quotes": [
+    {
+      "title": "movie:24774",
+      "clip": "idiot-rodrigo-buena",
+      "startsAtSeconds": 563,
+      "loudness": "49878896850000000899788888888539895878488655646675654100275561",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Creo que «El idiota» no es una buena película, y a la vez creo que es una de las mejores películas de Kurosawa.",
+          "starts": [
+            0.02, 0.34, 0.44, 0.52, 1.73, 1.98, 2.1, 2.24, 2.44, 3.08, 3.16,
+            3.22, 3.32, 3.44, 3.64, 3.72, 3.88, 3.96, 4.02, 4.15, 4.49, 4.97,
+            5.62
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:24774",
+      "context": "Sobre el protagonista.",
+      "clip": "idiot-rodrigo-espejo",
+      "startsAtSeconds": 1193,
+      "loudness": "898983699978987187978750000099888577877620000898868899988776987554110000006889597987998868878865",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Incluso gente que consigue odiarle cuando no está frente a él, pero cuando está frente a él ya no puede odiar, porque ese espejo les vuelve a devolver una imagen.",
+          "starts": [
+            0.02, 0.56, 0.91, 1.01, 1.58, 2.84, 3.1, 3.26, 3.46, 3.8, 3.9, 4.56,
+            4.7, 4.91, 5.08, 5.36, 5.42, 5.53, 5.66, 5.85, 6.27, 7.42, 7.6,
+            7.74, 8.17, 8.34, 8.53, 8.59, 8.9, 9.09
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:24774",
+      "context": "Sobre la duración de sus películas.",
+      "clip": "idiot-cansado-cortometrajes",
+      "startsAtSeconds": 1259,
+      "loudness": "68788788786778897998877537778798888996855666677756788875836576575565575665467636898879668999995268998889994878875887620",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "Le preguntaron una vez a Kurosawa: «Oye, tú, ¿una película de noventa minutos?». Dice: «No, yo no hago cortometrajes. Yo no estoy para esto».",
+          "starts": [
+            0.02, 0.12, 0.39, 0.47, 0.54, 1.01, 1.48, 1.62, 2.52, 2.67, 3.1,
+            3.33, 3.55, 3.95, 4.11, 4.34, 4.47, 4.56, 4.81, 8.05, 8.15, 8.25,
+            8.38, 8.55
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:24774",
+      "clip": "idiot-juan-lirica",
+      "startsAtSeconds": 1464,
+      "loudness": "88779978994888978985767899878888997878797775579",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Claro, porque es que en lo que queda hay momentos en los que hay una belleza lírica que es incluso arrebatadora.",
+          "starts": [
+            0.02, 0.11, 0.29, 0.38, 0.43, 0.49, 0.57, 0.7, 1.08, 1.26, 1.75,
+            1.84, 1.95, 2.19, 2.31, 2.5, 2.98, 3.4, 3.47, 3.57, 4.04
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:3782",
+      "clip": "ikiru-cansado-comen",
+      "startsAtSeconds": 2496,
+      "loudness": "6787988976848876676568899866788797110786539967977867887577677768721688887233139887178887857888799997388857932102999",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "text": "En cualquier película de la época que sea, los actores están mal comiendo, están haciendo que comen.",
+          "starts": [
+            1.95, 2.08, 2.23, 2.73, 2.8, 2.86, 3.14, 3.24, 3.71, 4.01, 4.45,
+            4.9, 5.04, 5.5, 5.79, 6.12, 6.23
+          ]
+        },
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "En esta peli comen de una manera asertiva. O sea, comen, y yo: ¡qué hambre!",
+          "starts": [
+            6.75, 6.84, 7.02, 7.76, 8.34, 8.4, 8.52, 8.69, 9.35, 9.41, 9.52,
+            10.44, 10.56, 11.17, 11.26
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:3782",
+      "clip": "ikiru-rodrigo-cancion",
+      "startsAtSeconds": 2417,
+      "loudness": "989889987478777978887678886986659599678877851000099677868848889884198469489753065888862200977699888785889789878201100779958786497989988868876888876667899410007774755988851078449975788677740000689873000",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "Cómo de repente, cuando escucha no sé qué tonada, o cuando la pide,",
+          "starts": [
+            0.02, 0.28, 0.35, 0.7, 0.88, 1.19, 1.29, 1.43, 1.6, 2.15, 2.25,
+            2.48, 2.59
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "empieza a cantar con una tristeza infinita, algo que detiene la película, que detiene la atmósfera del momento, a todos los personajes que hay a su alrededor y a nosotros, de forma vicaria, como espectadores, en la sala. Cómo nos congela por un instante la vida.",
+          "starts": [
+            3.03, 3.66, 3.76, 4.87, 5.01, 5.1, 5.72, 6.24, 6.65, 7.08, 7.9,
+            8.01, 8.96, 9.13, 9.74, 9.85, 10.39, 10.54, 11.73, 11.83, 12.0,
+            12.17, 12.62, 12.68, 12.74, 12.8, 12.92, 13.39, 13.47, 13.53, 13.89,
+            13.96, 14.19, 14.47, 14.69, 15.82, 15.97, 16.08, 16.41, 16.68,
+            17.24, 17.94, 18.11, 18.24, 19.23, 19.41
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:3782",
+      "clip": "ikiru-juan-guion",
+      "startsAtSeconds": 2459,
+      "loudness": "79989969773000000006747578976676798767789610003888859677762004888998768888866788584764",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Esta película la cuentas y en realidad dices: pues hay un señor que le dicen que se va a morir y él decide hacer cosas. Entonces, claro, desde el guion no puedes explicar esta historia.",
+          "starts": [
+            0.02, 0.17, 0.52, 0.62, 1.95, 2.19, 2.38, 2.62, 2.85, 3.02, 3.09,
+            3.16, 3.39, 3.48, 3.64, 3.7, 3.79, 3.85, 3.91, 3.99, 4.69, 4.89,
+            5.05, 5.3, 5.5, 6.17, 6.4, 6.7, 6.84, 7.02, 7.2, 7.29, 7.5, 7.94,
+            8.15
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:3782",
+      "clip": "ikiru-arturo-tolstoi",
+      "startsAtSeconds": 2799,
+      "loudness": "69789978777798646677776668868689",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Es una maravilla. Para mí supera a la novela de Tolstói.",
+          "starts": [
+            0.02, 0.08, 0.25, 0.62, 0.82, 0.94, 1.56, 1.95, 2.31, 2.66, 2.98
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:3782",
+      "context": "Sobre la novela de Tolstói.",
+      "clip": "ikiru-cansado-ilich",
+      "startsAtSeconds": 1890,
+      "loudness": "7889999999659999878877745868999998753879982033335788789789889867636466566555477978754243",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "«La muerte de Iván Ilich» yo la he leído. He leído al principio, ya que dice: «Pues parece que se encuentra mal Iván Ilich». Así empieza.",
+          "starts": [
+            0.02, 0.2, 0.51, 0.72, 0.92, 1.13, 1.27, 1.34, 1.4, 1.68, 1.75,
+            1.92, 1.98, 2.47, 2.6, 3.72, 4.76, 4.9, 5.15, 5.21, 5.3, 5.64, 5.82,
+            6.78, 7.73, 7.98
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:346",
+      "clip": "samurai-juan-espadas",
+      "startsAtSeconds": 3316,
+      "loudness": "978698888988888876420000005869510018793897177773655464758998666599669494000006777784767667654054556589750",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Las espadas, cinematográficamente, son un coñazo. ¿Por qué? Porque tú le pegas un espadazo a alguien, lo tiras al suelo, ya se ha muerto, y vas a por el siguiente.",
+          "starts": [
+            0.02, 0.19, 0.63, 1.41, 1.49, 1.6, 2.71, 2.83, 3.49, 3.94, 4.77,
+            4.93, 5.2, 5.27, 5.65, 5.71, 5.9, 5.98, 6.23, 6.31, 6.55, 6.64,
+            6.71, 6.77, 7.74, 7.89, 8.07, 8.13, 9.81, 9.88
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:346",
+      "clip": "samurai-rodrigo-western",
+      "startsAtSeconds": 3204,
+      "loudness": "797988973799869978888585000009986576997888486473787631000",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Creo que es una película muy influida por el western. Pero influida por westerns posteriores.",
+          "starts": [
+            0.02, 0.17, 0.24, 0.33, 0.41, 0.94, 1.19, 1.63, 1.77, 1.88, 2.92,
+            3.36, 3.79, 3.98, 4.49
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:346",
+      "clip": "samurai-cansado-combate",
+      "startsAtSeconds": 3281,
+      "loudness": "5679978868783987510068699798899988889989946737647787777787731687888776788411455757667677564266547998877671105667787676777757787777753378788888878858732088899999975837388779875779997888978",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "text": "Las escenas de combate son cumbre. Son cumbre. Tres cámaras cada vez. Es algo, lo horrible de la guerra se manifiesta con eso, aparte de la muerte, claro, en el barro, en lo sucio que es todo.",
+          "starts": [
+            0.02, 0.13, 0.45, 0.52, 0.97, 1.21, 1.99, 2.63, 3.27, 3.5, 3.86,
+            4.04, 4.25, 7.01, 9.18, 9.56, 10.01, 10.07, 10.18, 10.77, 10.91,
+            11.7, 11.84, 12.23, 12.46, 12.52, 12.61, 12.86, 13.39, 13.67, 13.78,
+            14.1, 14.16, 14.25, 14.52, 14.6, 14.67
+          ]
+        },
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "Pero las escenas de combate es que te sabes exactamente qué está pasando en cada momento.",
+          "starts": [
+            15.2, 15.26, 15.35, 15.63, 15.7, 16.17, 16.27, 16.39, 16.54, 16.85,
+            17.32, 17.38, 17.54, 17.9, 18.01, 18.22
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:346",
+      "clip": "samurai-cansado-cebada",
+      "startsAtSeconds": 3964,
+      "loudness": "89899978978771877786100077777556795863057738988633686885664544100013000057996699877698778876777006400699897400878658687689872047647986827866100000",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "Toda la movida que montan es por la cosecha de un pueblo de que son veinte casas, y son cuarenta y siete bandidos, no sé cuánto. O sea, mueren por la cosecha de cebada de veinte casas.",
+          "starts": [
+            0.02, 0.15, 0.24, 0.6, 0.71, 1.17, 2.42, 2.6, 3.03, 3.95, 4.05,
+            4.23, 4.72, 4.92, 5.0, 5.29, 5.65, 7.22, 7.28, 7.74, 8.2, 8.26,
+            8.59, 9.05, 9.12, 9.21, 9.66, 9.72, 10.09, 11.0, 11.14, 11.29,
+            11.77, 11.84, 12.72, 13.07, 13.62
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:346",
+      "clip": "samurai-rodrigo-cuatro",
+      "startsAtSeconds": 4525,
+      "loudness": "6889996320999786784189857440000888738689884886677986300000899989688885786759563000088969688975238756798630673667550873100",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "Cuando alguien planta los puntos para que el espectador los una por sí solo,",
+          "starts": [
+            0.02, 0.34, 1.0, 1.64, 1.89, 3.1, 3.27, 3.38, 3.45, 4.02, 4.3, 4.52,
+            4.69, 4.82
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "y en lugar de decirle: «Mira, dos y dos son cuatro», lo que le está diciendo es: «Dos y dos». Y el espectador hace «cuatro».",
+          "starts": [
+            5.83, 5.92, 6.0, 6.26, 6.33, 6.68, 6.99, 7.1, 7.16, 7.23, 7.42,
+            8.33, 8.44, 8.53, 8.6, 8.74, 9.14, 9.62, 9.95, 10.09, 10.63, 10.71,
+            10.77, 11.21, 11.4
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:21490",
+      "clip": "fear-juan-hoy",
+      "startsAtSeconds": 5291,
+      "loudness": "8887665677799953776178878878886577578732208984556677669820000000589876893238989868887941008989987536766165565367893",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Hoy tenemos otras preocupaciones. Bueno, lo de la bomba atómica, pues mira, es una más,",
+          "starts": [
+            0.02, 0.17, 0.47, 0.68, 1.63, 1.98, 2.15, 2.23, 2.37, 2.6, 3.0,
+            3.19, 3.37, 3.47, 3.6
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "pero lo que estamos viendo es que el mundo se acaba. Así, despacito, delante de nuestras narices, y todo el mundo parece que le da igual.",
+          "starts": [
+            4.19, 4.35, 4.45, 4.51, 4.77, 4.87, 4.93, 4.99, 5.05, 5.21, 5.3,
+            6.46, 6.68, 7.48, 7.82, 7.88, 8.22, 9.04, 9.93, 10.0, 10.06, 10.42,
+            10.97, 11.08, 11.15, 11.21
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:21490",
+      "clip": "fear-rodrigo-ventana",
+      "startsAtSeconds": 5267,
+      "loudness": "89858998764951278773479978889724279897169969865568353037878853288888664243389979998872788899889851005578343968885876498878589884456599894779875100258859988986336979978889888867567668877767876565520",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "Y ese cuadro lo dice todo. Y en el guion daría igual. Y de hecho, no recuerdo qué es lo que dicen, ni importa qué es lo que dicen, porque uno está viendo que el mundo ha estallado, si dices así.",
+          "starts": [
+            0.02, 0.12, 0.32, 0.76, 0.82, 1.01, 1.48, 1.62, 1.76, 2.12, 2.47,
+            2.71, 3.36, 3.45, 3.51, 3.92, 4.12, 4.57, 4.64, 4.7, 4.76, 4.89,
+            5.47, 5.63, 6.26, 6.34, 6.41, 6.5, 6.65, 7.48, 7.67, 7.8, 8.02,
+            8.31, 8.6, 8.77, 10.02, 10.69, 11.23, 11.37, 11.58
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Uno está siendo cegado por el fin del mundo. Y podrían estar hablando de lo que van a cenar por la noche y tendría exactamente el mismo poder.",
+          "starts": [
+            11.73, 12.15, 13.03, 13.58, 14.81, 14.93, 15.02, 15.24, 15.36,
+            16.07, 16.15, 16.48, 16.69, 16.97, 17.04, 17.11, 17.2, 17.31, 17.37,
+            17.62, 17.77, 17.91, 18.15, 18.21, 18.52, 18.98, 19.04, 19.3
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:21490",
+      "clip": "fear-cansado-calor",
+      "startsAtSeconds": 5402,
+      "loudness": "7799787887203537899899899998999985699988786587998316864667993024568786",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "El calor es presentísimo. El calor de esta película está presente de una manera que te agobia, que dices: «Kurosawa, vale ya».",
+          "starts": [
+            0.02, 0.09, 0.36, 0.46, 1.29, 1.43, 1.68, 1.74, 1.88, 2.19, 2.37,
+            2.8, 2.86, 3.03, 3.97, 4.41, 4.5, 5.14, 5.23, 5.48, 6.45, 6.69
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:21490",
+      "clip": "fear-rodrigo-verdad",
+      "startsAtSeconds": 5521,
+      "loudness": "8899989899848889878898767898879988972166599959898998996787435568898898889447888787377888978774257784898776110000",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "La bomba de hidrógeno podría explotar y él tendría toda la razón del mundo. Si no explota la bomba de hidrógeno, se van todos a Brasil, tan tontos del primero al último. O sea, todo es verdad.",
+          "starts": [
+            0.02, 0.14, 0.28, 0.39, 0.73, 1.02, 1.45, 1.53, 1.6, 1.88, 2.05,
+            2.17, 2.39, 2.49, 3.97, 4.19, 4.32, 4.75, 4.84, 5.12, 5.77, 6.42,
+            6.57, 6.7, 6.86, 6.96, 7.54, 7.7, 8.35, 8.45, 8.71, 8.84, 9.72,
+            9.79, 10.03, 10.24, 10.34
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:3777",
+      "clip": "throne-rodrigo-hierro",
+      "startsAtSeconds": 5908,
+      "loudness": "868998889785766971001000988997767788185224768997875000089998666679730112220",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "La sangre, mucho antes de aparecer, lo está impregnando todo. O sea, la película entera huele a hierro.",
+          "starts": [
+            0.02, 0.13, 0.44, 0.71, 0.98, 1.05, 2.4, 2.55, 2.73, 3.68, 4.07,
+            4.15, 4.27, 4.37, 4.67, 5.52, 5.94, 6.38
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:3777",
+      "clip": "throne-rodrigo-flecha",
+      "startsAtSeconds": 6742,
+      "loudness": "99865987667674776668677777500001136777389887999886563100988768997879996778998785686756566557999884100135454798864587655599599987510000544665876778675867665897832100998888699774683868453000",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "Hay un plano en el que se le atraviesa directamente el cuello con la flecha, y todo sucede delante de cámara, y está rodada con una técnica determinada, y",
+          "starts": [
+            0.02, 0.14, 0.44, 0.92, 1.06, 1.17, 1.31, 1.52, 1.61, 2.14, 3.45,
+            3.81, 4.39, 4.97, 5.55, 6.04, 6.14, 6.43, 6.91, 7.16, 7.39, 7.62,
+            7.68, 7.95, 8.1, 8.26, 8.41, 8.82, 9.55
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "en realidad se hace de forma inversa, y lo que se le hace es quitar esa flecha en lugar de ponérsela. Pero el efecto al ojo es perfecto.",
+          "starts": [
+            10.72, 10.82, 11.29, 11.45, 11.61, 11.67, 11.89, 13.42, 13.68,
+            13.78, 13.87, 13.93, 14.09, 14.18, 14.27, 14.55, 14.78, 15.08,
+            15.14, 15.36, 15.42, 16.42, 16.61, 16.7, 17.14, 17.26, 17.67, 17.93
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:3777",
+      "clip": "throne-juan-camara",
+      "startsAtSeconds": 6704,
+      "loudness": "9858869998985999888788878765676765765779865367788277",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Las flechas caen de nuestro lado de la cámara para que parezca que están mucho más cerca de lo que están de verdad.",
+          "starts": [
+            0.02, 0.23, 0.57, 0.82, 0.91, 1.36, 1.72, 1.8, 1.9, 2.33, 2.52,
+            2.62, 2.93, 2.99, 3.24, 3.46, 3.62, 3.95, 4.02, 4.12, 4.22, 4.54,
+            4.63
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:3777",
+      "clip": "throne-arturo-telaranas",
+      "startsAtSeconds": 6589,
+      "loudness": "686899969999888688738776876577867778877787868848877877217785787489887564189883214788989898599678888536785867210997669988866698889",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "La trama al final es lo de menos. Quiero decir que aquí lo que te está contando es un montón de cosas con imágenes, con ese bosque de las telarañas, esos planos a caballo por el bosque de las telarañas, que me parece una cosa absolutamente magistral.",
+          "starts": [
+            0.02, 0.24, 0.6, 0.71, 0.99, 1.1, 1.2, 1.3, 1.59, 1.74, 1.95, 2.07,
+            2.42, 2.52, 2.61, 2.69, 2.83, 3.09, 3.2, 3.26, 3.58, 3.64, 3.91,
+            4.07, 4.66, 5.65, 5.84, 6.15, 6.21, 6.38, 6.97, 7.2, 8.07, 8.17,
+            8.67, 8.81, 8.91, 9.17, 9.24, 9.39, 9.93, 10.01, 10.09, 10.31,
+            10.46, 11.4, 11.98
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:3777",
+      "clip": "throne-juan-rosario",
+      "startsAtSeconds": 5847,
+      "loudness": "6986657998889987668888886861777761065899899955497420046587860237768888842",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Tú empiezas a ver la historia de Lady Macbeth y del parguela del marido, y dices: «Bueno, pues esto va a acabar como el rosario de la aurora».",
+          "starts": [
+            0.02, 0.29, 0.65, 0.79, 0.91, 1.01, 1.83, 2.02, 2.25, 2.79, 2.91,
+            3.5, 3.88, 3.98, 4.31, 4.37, 4.68, 5.35, 5.5, 5.67, 5.74, 5.8, 6.28,
+            6.4, 6.47, 6.75, 6.81, 6.87
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:26893",
+      "clip": "depths-juan-elegimos",
+      "startsAtSeconds": 6975,
+      "loudness": "888989877678983777567868986677887210987598851000689885655142052004847599720089877598999837658779887583105687888879997758777531001564565786300",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Normalmente los espectadores, cuando vemos una película o leemos una novela, elegimos alguien con quien vamos. Estás viendo «Vengadores» y vas con Iron Man, y dices: «Este es el bueno».",
+          "starts": [
+            0.02, 0.55, 0.7, 1.42, 1.87, 2.07, 2.19, 2.59, 2.67, 2.86, 2.96,
+            3.6, 4.86, 5.18, 5.33, 5.54, 10.38, 10.62, 11.11, 11.65, 11.71,
+            11.86, 12.13, 12.36, 12.93, 13.03, 13.3, 13.5, 13.58, 13.67
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:26893",
+      "clip": "depths-arturo-ambiguedad",
+      "startsAtSeconds": 6950,
+      "loudness": "75756485100089987986998977689886785110009889866117502400136677578488967875785998998777789975621007679999956296",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Unos personajes todo el rato con una ambigüedad: no sabes nunca si ese personaje va a pegar un giro hacia lo bueno o hacia lo malo.",
+          "starts": [
+            0.02, 0.18, 1.24, 1.4, 1.56, 1.86, 2.15, 2.33, 2.89, 3.05, 4.2, 5.6,
+            5.89, 6.09, 6.75, 6.88, 6.94, 7.2, 7.34, 7.57, 7.79, 7.97, 8.21,
+            8.3, 8.54, 8.66
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Y ese es el verdadero suspense.",
+          "starts": [8.93, 9.71, 9.87, 9.98, 10.13, 10.51]
+        }
+      ]
+    },
+    {
+      "title": "movie:26893",
+      "context": "Sobre la partida de cartas.",
+      "clip": "depths-rodrigo-cartas",
+      "startsAtSeconds": 7207,
+      "loudness": "8997745798750007855498797648868997967766798850026789687889300076697666985655483697998765466656289997888988866777887766",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "Muy percutiva. Uno hace un ruido, otro hace otro,",
+          "starts": [0.02, 0.32, 1.54, 1.7, 1.84, 2.03, 2.69, 2.9, 3.12]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "siguen jugando y se convierte en una cosa preciosa de montaje, de escenografía, de puro ritmo. Uno se quedaría a vivir ahí.",
+          "starts": [
+            3.52, 3.87, 4.78, 4.84, 4.95, 5.33, 5.39, 5.51, 6.23, 7.01, 7.31,
+            8.19, 8.87, 9.83, 9.94, 10.26, 10.48, 10.85, 11.0, 11.32, 11.38,
+            11.61
+          ]
+        }
+      ]
+    }
+  ]
+}

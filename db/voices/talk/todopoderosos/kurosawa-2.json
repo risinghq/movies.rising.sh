@@ -1,0 +1,764 @@
+{
+  "durationSeconds": 7302,
+  "hosts": [
+    "arturo-gonzalez-campos",
+    "rodrigo-cortes",
+    "juan-gomez-jurado",
+    "javier-cansado"
+  ],
+  "quotes": [
+    {
+      "title": "movie:45967",
+      "clip": "sunday-rodrigo-pareja",
+      "startsAtSeconds": 971,
+      "loudness": "887896599947995852000079861799898888654667740000000787997575437875457645300000078787188396577887778887279795300110389988699487788873989985121007979679887999978768789877998996787657775775994",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "En este caso es una pareja que queda un domingo para hacer algo. ¿Y qué pueden hacer? Pues cosas baratas. Pueden ir al parque, pueden dar de comer a los patos. Si van a un café tienen que tener cuidado de si hay suplemento o no, compartir probablemente uno, la galleta no se la podrán permitir.",
+          "starts": [
+            0.02, 0.14, 0.33, 0.58, 0.69, 1.17, 2.23, 2.71, 2.99, 3.31, 3.85,
+            3.94, 4.15, 5.12, 5.2, 5.32, 5.6, 6.04, 6.14, 6.78, 7.93, 8.13,
+            8.24, 8.53, 9.07, 9.34, 9.62, 9.69, 9.93, 10.0, 10.35, 11.41, 11.62,
+            11.74, 11.8, 11.9, 12.3, 12.82, 12.92, 13.08, 14.38, 14.45, 14.62,
+            14.69, 15.37, 15.48, 15.76, 16.23, 16.85, 17.21, 17.34, 17.7, 17.78,
+            17.89, 17.98, 18.26
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:45967",
+      "context": "Sobre lo que se parece al neorrealismo italiano.",
+      "clip": "sunday-rodrigo-posguerra",
+      "startsAtSeconds": 684,
+      "loudness": "8698278898975578888999994877959883788878998860026886155879774886875788888876775799562111106786888888769988689876088876377799520000000",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Están narrando la enorme tristeza del final de un periodo. La pobreza absoluta de gente que trata de reconstruirse después de una guerra que esquilma un país.",
+          "starts": [
+            0.02, 0.49, 1.35, 1.62, 2.5, 3.18, 3.31, 3.69, 3.75, 3.87, 4.86,
+            5.51, 5.96, 6.51, 6.6, 6.84, 6.93, 7.25, 7.55, 9.06, 9.37, 9.43,
+            10.16, 10.64, 11.07, 11.93, 12.08
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:45967",
+      "context": "Sobre rodar entre la gente.",
+      "clip": "sunday-rodrigo-camara",
+      "startsAtSeconds": 848,
+      "loudness": "2877778799971188888779987754122598894999876785898788688699889887766777677987982000",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Están rodando en la calle, esconden la cámara, la meten en cajas o la tapan con mantas y dejan solamente la lente.",
+          "starts": [
+            0.02, 0.23, 0.56, 0.63, 0.73, 1.44, 1.9, 2.01, 3.16, 3.41, 3.94,
+            4.34, 4.94, 5.05, 5.22, 5.54, 5.95, 6.33, 6.46, 6.65, 7.13, 7.26
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:45967",
+      "context": "Sobre el final.",
+      "clip": "sunday-arturo-final",
+      "startsAtSeconds": 1111,
+      "loudness": "67598875888887689897978886997767863688766856697788861003766789988789889876567876364741",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Una peli como muy anclada en la realidad, o en ese realismo supuesto y demás. Y de repente se va a un sitio.",
+          "starts": [
+            0.02, 0.23, 0.47, 0.72, 1.19, 1.88, 2.0, 2.21, 2.8, 2.91, 2.99,
+            3.59, 4.21, 4.8, 4.88, 5.57, 5.68, 5.77, 7.49, 7.66, 7.76, 7.82,
+            8.01
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:45967",
+      "context": "La protagonista mira a cámara y le pide al público que aplauda.",
+      "clip": "sunday-rodrigo-aplausos",
+      "startsAtSeconds": 1259,
+      "loudness": "569975552688867849978777787829868898355854679874757787874576568710012186897555888888775566687999996766777597871110787458788878737477640000077717887787510",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "Aplaudan. Y sus aplausos nos llenarán de esperanza y luz. En fin,",
+          "starts": [
+            0.02, 0.92, 1.31, 1.53, 2.14, 2.29, 2.69, 2.75, 3.28, 3.34, 3.71,
+            3.81
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "algo que en la cabeza de Kurosawa tenía sentido. Y de ahí emergían las notas de Schubert y completaban la escena. Y claro, lo que sucedió es que nadie hizo nada, porque en el cine no haces nada.",
+          "starts": [
+            4.21, 4.46, 4.56, 4.64, 4.73, 5.01, 5.38, 5.74, 5.95, 7.01, 7.12,
+            7.18, 7.38, 8.23, 8.75, 9.13, 9.41, 9.69, 9.81, 10.38, 10.45, 10.9,
+            11.39, 11.55, 11.62, 11.69, 12.02, 12.11, 12.22, 12.83, 13.03,
+            13.87, 14.04, 14.1, 14.2, 14.5, 14.59, 14.79
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:45967",
+      "context": "Sobre pedirle al público que aplauda.",
+      "clip": "sunday-cansado-cantinflas",
+      "startsAtSeconds": 1301,
+      "loudness": "9864958899995879947644431005820121883322248689879989588978506774479987278888779988979998868798885787788757777689886778656655",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "text": "He visto cómo Cantinflas lanzaba una perorata a cámara",
+          "starts": [0.02, 0.1, 0.52, 1.26, 4.46, 5.01, 5.71, 6.4, 6.48]
+        },
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "y he visto cómo la gente del patio de butacas, mucha gente, no toda, se levantaba y le aplaudía a Cantinflas.",
+          "starts": [
+            7.4, 7.49, 7.57, 7.77, 7.97, 8.06, 8.55, 9.04, 9.23, 9.29, 9.73,
+            10.04, 10.31, 10.4, 10.59, 10.7, 11.13, 11.27, 11.34, 11.84, 11.9
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:25858",
+      "context": "Kurosawa ve por primera vez a Toshiro Mifune, en una prueba.",
+      "clip": "angel-rodrigo-furioso",
+      "startsAtSeconds": 2204,
+      "loudness": "667699978999665578211745786761000000055773887673667784000",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "A un tío que había perdido el control, que estaba furioso, y un poco después se da cuenta que está interpretando.",
+          "starts": [
+            0.02, 0.23, 0.34, 0.49, 0.57, 0.71, 1.26, 1.37, 1.93, 2.01, 2.23,
+            2.82, 3.75, 3.86, 4.04, 4.27, 4.36, 4.42, 4.64, 4.7, 4.83
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:25858",
+      "clip": "angel-rodrigo-magnetismo",
+      "startsAtSeconds": 2954,
+      "loudness": "99989988868885102877767778976799988777679979521058998979788875378899488777897678776314",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "No hay manera de empatar la interpretación de Mifune, porque es una máquina de la naturaleza, con un magnetismo animal que inevitablemente lo desequilibra todo.",
+          "starts": [
+            0.02, 0.11, 0.18, 0.55, 0.74, 1.7, 1.77, 2.28, 2.35, 2.75, 2.92,
+            3.02, 3.15, 3.6, 3.66, 3.75, 4.83, 4.99, 5.14, 6.29, 6.85, 6.94,
+            7.5, 7.57, 8.06
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:25858",
+      "context": "Sobre el médico y el yakuza.",
+      "clip": "angel-juan-amigos",
+      "startsAtSeconds": 3015,
+      "loudness": "6878797985302200087878887757872089773669975886765132363000079851058777865772044966877400566666672553277377878774400000003825984994199798997850000298887588646998677736643353",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Son dos hombres que sienten una atracción indiscutible el uno por el otro. Es muy bonito ver cómo son dos personas que se están haciendo amigos. Que los dos piensan del otro que es una persona que quiere tener en su vida.",
+          "starts": [
+            0.02, 0.28, 0.5, 1.71, 1.83, 2.2, 2.35, 3.26, 4.25, 4.35, 4.52,
+            4.67, 4.78, 5.68, 6.58, 7.01, 7.89, 8.07, 8.82, 9.07, 9.2, 9.66,
+            9.81, 9.93, 10.26, 10.7, 12.04, 12.37, 12.69, 13.08, 13.54, 13.67,
+            14.54, 14.72, 14.86, 15.0, 15.4, 15.53, 15.99, 16.28, 16.41, 16.62
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:25858",
+      "clip": "angel-arturo-nobleza",
+      "startsAtSeconds": 3041,
+      "loudness": "66759887778878547966778899777798879966656797898776777788978777776998576888841",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Les atrae la nobleza de los dos, cada uno en su mundo. Reconocen esa nobleza y es lo que les enamora al uno del otro.",
+          "starts": [
+            0.02, 0.2, 0.54, 0.64, 1.01, 1.07, 1.25, 1.39, 1.62, 1.76, 1.84,
+            2.27, 4.2, 4.83, 5.02, 5.43, 5.55, 5.63, 5.72, 5.84, 6.16, 6.85,
+            7.02, 7.21, 7.31
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:25858",
+      "context": "Sobre lo que costó escribir al médico.",
+      "clip": "angel-rodrigo-contradiccion",
+      "startsAtSeconds": 2920,
+      "loudness": "86988779998499873777679998575655652011105689897887588755657857667777566625630",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Personajes que simplemente responden a la necesidad de un guionista no funcionan. Funcionan desde la ambivalencia, desde la contradicción, que es cuando empiezan a tener carnalidad.",
+          "starts": [
+            0.02, 0.5, 0.6, 1.0, 1.68, 1.77, 1.87, 2.23, 2.29, 2.37, 2.91, 3.01,
+            3.97, 4.34, 4.52, 4.58, 5.17, 5.33, 5.41, 5.92, 5.98, 6.05, 6.18,
+            6.45, 6.51, 6.7
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:25858",
+      "context": "Sobre el título.",
+      "clip": "angel-rodrigo-coco",
+      "startsAtSeconds": 3287,
+      "loudness": "88888897887787565477477988785887843113868989740001688999877761000987872968423786697868688799876666898889799877286978398688788897974",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "En realidad hace referencia al médico. El médico es el ángel ebrio. Y sin embargo, del mismo modo que cuando piensas en Coco crees que Coco es el niño, porque si le llamas así a la peli y el prota es este, pues será el niño Coco.",
+          "starts": [
+            0.02, 0.13, 0.46, 0.61, 0.98, 1.09, 2.1, 2.22, 2.54, 2.65, 2.71,
+            3.0, 3.78, 3.85, 4.0, 5.07, 5.16, 5.36, 5.62, 5.7, 6.49, 6.83, 7.09,
+            7.69, 7.99, 8.25, 8.57, 8.68, 8.93, 9.39, 9.65, 9.79, 9.87, 10.13,
+            10.29, 10.35, 10.44, 10.78, 10.9, 10.99, 11.37, 11.48, 11.76, 11.95,
+            12.14, 12.26, 12.57
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:25858",
+      "context": "Sobre si es cine negro.",
+      "clip": "angel-juan-western",
+      "startsAtSeconds": 4123,
+      "loudness": "6678994742004889898887798748777978",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Es más un wéstern. Como wéstern sí que se entiende mucho más la película.",
+          "starts": [
+            0.02, 0.13, 0.34, 0.78, 1.23, 1.55, 1.87, 2.02, 2.12, 2.21, 2.49,
+            2.73, 2.88, 2.98
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:37513",
+      "clip": "quiet-cansado-accidente",
+      "startsAtSeconds": 3433,
+      "loudness": "89968989898862789878867740077798967875488777788588877688898200584067743073887545489627078987878876978597859",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "Tiene un accidente operando a un soldado. Un accidente que le inocula la espiroqueta. ¿Vale? La sífilis. Se hace un cortecito.",
+          "starts": [
+            0.02, 0.17, 0.26, 0.72, 1.87, 1.93, 2.08, 2.73, 2.81, 3.29, 3.41,
+            5.41, 6.27, 6.38, 8.11, 9.15, 9.3, 9.77, 9.87, 10.02, 10.14
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:37513",
+      "context": "El médico no le cuenta a su novia por qué la deja.",
+      "clip": "quiet-rodrigo-coche",
+      "startsAtSeconds": 3649,
+      "loudness": "8873889857898888873688854155687518830000000169753322358879798421820697637799496986987768989998787687875899999888687865977988876124320067787767788899878966659986888897898988748310320255654556565443873",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "En el fondo son como dramas de los Serrano, que es, pues, esta cosa del chaval que llega tarde donde su novia",
+          "starts": [
+            0.02, 0.12, 0.26, 0.8, 1.0, 1.27, 1.99, 2.08, 2.56, 3.26, 3.37,
+            4.47, 5.38, 5.63, 6.8, 7.16, 7.6, 7.81, 8.12, 8.48, 8.54, 8.71
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "y la novia dice: «Me has fallado». Y en lugar de decir: «Ya, pero es que me atropelló un coche», no dice nada y se lo traga para sí. Dices: «Dile que te atropella un coche».",
+          "starts": [
+            9.13, 9.19, 9.34, 9.65, 9.92, 10.07, 10.22, 10.67, 10.76, 10.89,
+            11.06, 11.22, 11.39, 11.56, 11.64, 11.72, 11.81, 12.0, 12.2, 12.31,
+            15.7, 15.85, 16.07, 16.39, 16.51, 16.69, 16.79, 17.08, 17.28, 18.17,
+            18.44, 18.62, 18.74, 18.83, 19.25, 19.37
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:37513",
+      "context": "Toshiro Mifune le confiesa a la enfermera lo que desea a su novia.",
+      "clip": "quiet-cansado-escena",
+      "startsAtSeconds": 3773,
+      "loudness": "8958779999986787399879793589489379789997789878578888788788688878775896622",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "Son como tres minutos de escena, absolutamente él y solo él, moviéndose agitado y con una interpretación que te quedas loco.",
+          "starts": [
+            0.02, 0.23, 0.51, 0.71, 1.51, 1.57, 1.92, 3.24, 3.37, 3.43, 3.72,
+            3.91, 4.55, 5.1, 5.19, 5.34, 5.72, 6.19, 6.27, 6.37, 6.69
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:37513",
+      "context": "Sobre Toshiro Mifune, después de «El ángel ebrio».",
+      "clip": "quiet-rodrigo-contenido",
+      "startsAtSeconds": 3829,
+      "loudness": "9775869772876776749984566898862000477887999820000578886548889898610148778996988987475777667796447774766787766626688721000798535365575896631642545520686997988879689578978311056995759888987786430",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Y de repente hace un papel contenido, elegante, educado. Me refiero a que se manifiesta su educación, su educación formal, y te parece un ser no solo diferente, sino opuesto al otro, sin forzar absolutamente nada.",
+          "starts": [
+            0.02, 0.13, 0.22, 0.78, 1.24, 1.63, 2.2, 3.48, 5.7, 7.32, 7.43,
+            7.75, 8.3, 8.41, 8.57, 9.04, 9.25, 9.89, 10.03, 11.01, 12.15, 12.82,
+            12.9, 13.16, 13.24, 14.8, 15.02, 15.23, 15.6, 15.98, 16.49, 16.6,
+            17.3, 17.7, 18.1, 18.7
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:37513",
+      "clip": "quiet-arturo-almodovar",
+      "startsAtSeconds": 3862,
+      "loudness": "6878998879952252568787788411667869699876798767778674579768721078889768667884689978887997469859424879888546685785666766566787776487841",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Que a mí me recordaba, a posteriori, por supuesto, a cosas que he visto luego en Almodóvar, ¿no? Hay momentos así, con la música subida muy a tope, muy estridente, un drama absolutamente desgarrado, gente llorando, gritando.",
+          "starts": [
+            0.02, 0.15, 0.21, 0.34, 0.55, 1.25, 1.41, 1.94, 2.06, 2.83, 2.9,
+            3.22, 3.31, 3.38, 3.59, 3.76, 3.84, 4.42, 4.56, 4.66, 5.12, 6.22,
+            6.4, 6.5, 7.01, 7.55, 7.96, 8.04, 8.33, 8.71, 9.67, 9.9, 10.33,
+            11.01, 11.68, 12.04, 12.58
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:37513",
+      "context": "Sobre lo que Kurosawa pensaba de ella.",
+      "clip": "quiet-juan-fallida",
+      "startsAtSeconds": 3799,
+      "loudness": "99986674650786865545977999999998589987417789887777675997368865759751176651642011006988977487654068688776764575999999866757887699977777488878667730",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Odiaba esta película. Decía que lo único bueno era los primeros diez minutos, cuando es la operación, ahí con los paipáis y medio a oscuras.",
+          "starts": [
+            0.02, 1.32, 1.49, 2.16, 2.36, 2.46, 2.52, 2.79, 3.0, 3.07, 3.21,
+            4.04, 4.18, 4.59, 4.85, 4.93, 5.0, 5.75, 5.85, 5.98, 6.43, 6.88,
+            6.99, 7.1, 7.21
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Yo no estoy tan de acuerdo con Kurosawa. Él la considera una película fallida. A mí me emociona mucho, mucho esta historia.",
+          "starts": [
+            8.19, 8.37, 8.45, 8.96, 9.72, 9.79, 10.26, 10.7, 11.13, 11.2, 11.26,
+            11.6, 11.69, 12.02, 12.48, 12.54, 12.72, 13.19, 13.59, 13.82, 13.98,
+            14.12
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:30368",
+      "context": "Un policía novato pierde el arma en un autobús.",
+      "clip": "stray-arturo-pistola",
+      "startsAtSeconds": 4236,
+      "loudness": "86878878983115798988777316789999656498577778995758765675733578",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Por culpa del calor. La pistola, su pistola, y a partir de ahí él quiere recuperar esa pistola.",
+          "starts": [
+            0.02, 0.17, 0.51, 0.65, 2.55, 2.65, 3.25, 3.38, 3.93, 4.0, 4.06,
+            4.37, 4.43, 4.68, 4.81, 5.11, 5.52, 5.86
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:30368",
+      "context": "¿Qué sale en todas las películas de Kurosawa de esta etapa?",
+      "clip": "stray-juan-sudando",
+      "startsAtSeconds": 4194,
+      "loudness": "8979996988996878858788889775657",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Gente sudando muchísimo.",
+          "starts": [1.71, 2.03, 2.5]
+        }
+      ]
+    },
+    {
+      "title": "movie:30368",
+      "context": "Sobre lo que tiene de Hitchcock.",
+      "clip": "stray-rodrigo-atmosfera",
+      "startsAtSeconds": 4349,
+      "loudness": "688488999626999899882787888856767747768788500068767461778598771000687878499855985787478987862",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "No del cine negro puro de Chandler y Hammett y Marlowe, no nos estamos refiriendo tanto a eso, como esa atmósfera densa, sudorosa.",
+          "starts": [
+            0.02, 0.17, 0.29, 0.59, 1.15, 1.59, 2.05, 2.61, 2.84, 3.5, 3.69,
+            4.62, 4.73, 4.81, 5.18, 5.56, 5.87, 5.94, 6.6, 6.8, 6.94, 7.79, 8.37
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:30368",
+      "context": "Sobre lo que Kurosawa hace de vez en cuando.",
+      "clip": "stray-arturo-lluvia",
+      "startsAtSeconds": 4453,
+      "loudness": "5894755199872100969899784957377789717989647868752889989984785188778885767895610465888989387686477869886767720000557889867786788769523",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Hace dos cosas. Una es que",
+          "starts": [0.02, 0.2, 0.35, 0.82, 1.06, 1.57]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "empieza a llover muy fuerte. Siempre. Que es una excusa para parar la película, porque necesita eso. Necesita que los personajes se metan en un sitio y se pongan a reflexionar sobre lo que ha pasado.",
+          "starts": [
+            1.67, 1.97, 2.03, 2.27, 2.41, 2.88, 3.64, 3.71, 3.83, 3.97, 4.43,
+            4.94, 5.32, 5.47, 6.22, 6.53, 7.36, 7.96, 8.35, 8.6, 8.85, 9.52,
+            9.64, 10.02, 10.13, 10.24, 11.24, 11.31, 11.45, 11.71, 11.81, 12.35,
+            12.53, 12.64, 12.71, 12.77
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:30368",
+      "context": "Sobre el policía y el ladrón.",
+      "clip": "stray-cansado-petate",
+      "startsAtSeconds": 5007,
+      "loudness": "7889996368688898989888787368887877998979699878765657785477",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "Les han robado el petate, vienen de la guerra ambos, y a uno le ha robado el petate, y uno se hace policía, y el otro es un delincuente.",
+          "starts": [
+            0.02, 0.14, 0.28, 0.82, 1.03, 1.5, 1.68, 1.75, 1.84, 2.11, 2.62,
+            2.68, 2.75, 2.92, 2.98, 3.04, 3.18, 3.24, 3.55, 3.64, 3.7, 3.76,
+            3.83, 4.24, 4.31, 4.4, 4.59, 5.26, 5.34
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:30368",
+      "context": "Sobre el policía y el ladrón.",
+      "clip": "stray-juan-caras",
+      "startsAtSeconds": 4994,
+      "loudness": "977888886987767677638888988884978895778798822488786787777669874013999699988785967786830088898999388886679887979899999863",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Representan las dos caras del mismo problema. Te das cuenta de que en ese final son prácticamente intercambiables. De haber sido otras sus circunstancias, cada uno de ellos podría haber ocupado el lugar del otro.",
+          "starts": [
+            0.02, 0.54, 0.72, 0.87, 1.15, 1.24, 1.51, 2.01, 2.08, 2.22, 3.03,
+            3.11, 3.62, 3.74, 3.88, 4.58, 4.84, 5.47, 6.63, 6.71, 6.89, 7.2,
+            7.58, 7.74, 8.83, 9.06, 9.32, 9.38, 9.63, 9.92, 10.06, 10.64, 11.21,
+            11.53, 11.66
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:32690",
+      "clip": "scandal-juan-mezcla",
+      "startsAtSeconds": 5261,
+      "loudness": "8849849989859999869969959888898578878667650028885756489",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Mezcla entre «Sucedió una noche» y «Ace in the Hole», que no me acuerdo cómo se llamaba. «El gran carnaval».",
+          "starts": [
+            0.02, 0.59, 1.11, 1.46, 1.58, 2.08, 2.37, 2.57, 2.67, 2.74, 3.21,
+            3.32, 3.39, 3.46, 3.69, 3.8, 3.88, 4.49, 4.67, 4.86
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:32690",
+      "context": "Una revista se inventa un romance y acaba en los tribunales.",
+      "clip": "scandal-rodrigo-prensa",
+      "startsAtSeconds": 5430,
+      "loudness": "889888884878888785989665005356676666400000077897777399988688887877657769",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Un falso debate sobre la libertad de prensa. Fijaos la actualidad que tiene, que tiene todo, cómo al final hablamos de lo mismo todo el rato.",
+          "starts": [
+            0.02, 0.16, 0.54, 0.95, 1.19, 1.29, 1.64, 1.71, 2.09, 2.64, 2.71,
+            3.17, 3.27, 4.45, 4.54, 5.18, 5.4, 5.62, 5.68, 5.94, 6.28, 6.34,
+            6.42, 6.74, 6.94, 7.04
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:32690",
+      "clip": "scandal-arturo-generacion",
+      "startsAtSeconds": 5471,
+      "loudness": "4988997972226763787768979994988458677778996995668729772100769968768686476574695478",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Cada generación resetea todos los temas, y cada generación se cree que esos son los temas que solo están pasando en su época.",
+          "starts": [
+            0.02, 0.25, 1.63, 2.35, 2.6, 2.75, 3.17, 3.24, 3.44, 3.85, 3.99,
+            4.22, 4.46, 4.71, 4.9, 5.05, 5.77, 5.87, 6.18, 6.43, 6.85, 6.96,
+            7.73
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:32690",
+      "clip": "scandal-arturo-tonto",
+      "startsAtSeconds": 5534,
+      "loudness": "67964797697998869958977876788988984899998888876678883568775676518652686554",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Te sientes súper tonto de pensar: «Ah, no, no, los temas de ahora son solo de ahora». No, en 1950 esta película está hablando de lo mismo.",
+          "starts": [
+            0.02, 0.12, 0.42, 0.78, 1.21, 1.28, 1.9, 2.09, 2.26, 2.44, 2.63,
+            2.9, 2.96, 3.15, 3.41, 3.76, 3.85, 4.09, 4.2, 4.3, 5.37, 5.56, 5.84,
+            5.98, 6.42, 6.52, 6.72
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:32690",
+      "context": "Sobre Toshiro Mifune.",
+      "clip": "scandal-juan-meryl",
+      "startsAtSeconds": 5348,
+      "loudness": "688897876679647305675600869998798878854876200",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Me recuerda tanto a Meryl Streep este hombre. O sea, cada vez es una persona distinta.",
+          "starts": [
+            0.02, 0.18, 0.52, 0.89, 0.95, 1.23, 1.73, 1.92, 2.35, 2.41, 2.51,
+            2.8, 2.97, 3.1, 3.27, 3.64
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:32690",
+      "context": "Por qué lleva todo el programa llamándole Tofune.",
+      "clip": "scandal-cansado-tofune",
+      "startsAtSeconds": 5456,
+      "loudness": "66789979998467568486779788889978",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "Toshiro Mifune, si lo apocopas, es Tofune.",
+          "starts": [0.24, 0.49, 1.16, 1.3, 1.37, 2.02, 2.14]
+        }
+      ]
+    },
+    {
+      "title": "movie:548",
+      "context": "Sobre lo difícil que es explicar su impacto.",
+      "clip": "rashomon-juan-impacto",
+      "startsAtSeconds": 5721,
+      "loudness": "4899988827100005599987798300884579599668856965778862986488727976785777981068589688",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Si no la has visto, pero has visto las cincuenta veces en las que se homenajea esta película en la historia del cine.",
+          "starts": [
+            0.02, 0.26, 0.39, 0.49, 0.63, 1.73, 1.96, 2.12, 2.84, 3.57, 4.3,
+            4.77, 4.92, 5.12, 5.44, 6.0, 6.58, 6.78, 7.45, 7.52, 7.58, 7.86,
+            7.94
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:548",
+      "clip": "rashomon-rodrigo-deberes",
+      "startsAtSeconds": 6335,
+      "loudness": "86897889949885997415798444755668677640676787300000",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "La película te obliga a hacer muchos deberes, porque las cosas no están nada claras.",
+          "starts": [
+            0.02, 0.12, 0.39, 0.52, 0.85, 0.91, 1.13, 1.99, 2.41, 2.65, 2.81,
+            3.09, 3.2, 3.82, 4.08
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:548",
+      "clip": "rashomon-rodrigo-mintiendo",
+      "startsAtSeconds": 6356,
+      "loudness": "78999787578788772078648878787386435698657899587888607668998510007779987500008848867664983000069775887588641000",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "No sabemos si nos están mintiendo o nos están contando su perspectiva, su punto de vista, como les conviene a cada uno pensar o sentir que han sucedido las cosas.",
+          "starts": [
+            0.02, 0.15, 0.53, 0.68, 0.82, 1.05, 1.8, 1.91, 2.09, 2.33, 2.85,
+            3.08, 3.78, 3.93, 4.2, 4.3, 4.59, 4.86, 5.1, 6.39, 6.47, 6.75, 7.65,
+            8.13, 8.25, 9.33, 9.44, 9.55, 10.02, 10.19
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:548",
+      "context": "Sobre las cuatro versiones.",
+      "clip": "rashomon-juan-ciertas",
+      "startsAtSeconds": 6479,
+      "loudness": "8864997773997444596756661000040057941239844299699539874666889978308973010079730008947958586786776534550000037996959994888868688655666876367566672000",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Que las cuatro son ciertas, ojo aquí, ¿eh? O sea, sí, creo que los cuatro están contando algo que es cierto, no porque haya cambiado la perspectiva, sino porque no tienen otra cosa que contar más que esa verdad.",
+          "starts": [
+            0.02, 0.14, 0.35, 0.72, 0.92, 1.71, 2.0, 2.22, 3.22, 3.29, 3.83,
+            4.37, 4.6, 4.74, 4.98, 5.38, 5.59, 6.08, 6.53, 6.72, 8.08, 8.48,
+            8.62, 9.13, 9.31, 9.59, 9.67, 10.69, 11.09, 11.45, 11.7, 12.13,
+            12.45, 12.84, 12.97, 13.44, 13.66, 13.83, 14.09
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:548",
+      "context": "Una médium presta su voz al marido muerto.",
+      "clip": "rashomon-arturo-muerto",
+      "startsAtSeconds": 6548,
+      "loudness": "58888998587866354569896879877777631465554588527676896620",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Que el muerto puede mentir también. Y dices: «No, no, ahora es cuando me darán la versión buena, si habla el muerto».",
+          "starts": [
+            0.02, 0.13, 0.2, 0.44, 0.68, 1.05, 1.52, 1.65, 1.84, 2.03, 2.27,
+            2.41, 2.5, 2.69, 2.82, 3.14, 3.89, 4.21, 4.44, 4.65, 4.88, 4.99
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:548",
+      "clip": "rashomon-juan-figurita",
+      "startsAtSeconds": 6855,
+      "loudness": "399888878768776897532000000057767756865353000",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Figurita de porcelana se ha caído al suelo y se ha roto. En eso estamos todos de acuerdo.",
+          "starts": [
+            0.02, 0.48, 0.55, 1.04, 1.14, 1.2, 1.4, 1.47, 1.71, 1.77, 1.86,
+            1.92, 2.85, 2.98, 3.11, 3.49, 3.81, 3.87
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:548",
+      "clip": "rashomon-arturo-abeja",
+      "startsAtSeconds": 6941,
+      "loudness": "7898987769899998657868887757897777977568879311099984887496323730476788894748978995988959858",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "A cada uno esta película le va a llevar a un sitio completamente distinto y a conclusiones completamente… Y nadie tendrá la razón. Y en realidad es de eso de lo que va la película.",
+          "starts": [
+            0.02, 0.08, 0.29, 0.52, 0.71, 1.07, 1.18, 1.24, 1.3, 1.5, 1.56,
+            1.65, 1.89, 2.51, 2.88, 2.95, 3.01, 3.52, 3.77, 3.93, 4.7, 5.18,
+            5.41, 6.08, 6.45, 6.77, 7.33, 7.51, 7.63, 7.88, 7.96, 8.12, 8.35,
+            8.46, 8.61
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:548",
+      "context": "Sobre el bandido de Toshiro Mifune.",
+      "clip": "rashomon-arturo-inigo",
+      "startsAtSeconds": 7249,
+      "loudness": "698798979778389888756568889999877756686776",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Me recuerda mucho al personaje de «La princesa prometida».",
+          "starts": [0.02, 0.25, 0.69, 1.3, 1.95, 3.23, 3.32, 3.42, 3.8]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,577 @@
+{
+  "durationSeconds": 7288,
+  "hosts": [
+    "arturo-gonzalez-campos",
+    "rodrigo-cortes",
+    "juan-gomez-jurado",
+    "javier-cansado"
+  ],
+  "quotes": [
+    {
+      "title": "movie:35022",
+      "context": "Sobre la novela que Kurosawa quería adaptar.",
+      "clip": "sugata-rodrigo-ofertas",
+      "startsAtSeconds": 4584,
+      "loudness": "9995868721105987985598652088898878888576789877898200",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Ya tiene ofertas de otros dos estudios, todo el mundo queriendo comprar la famosa novela que no han leído.",
+          "starts": [
+            0.02, 0.11, 0.28, 1.26, 1.32, 1.58, 1.75, 2.59, 2.68, 2.74, 2.84,
+            3.13, 3.48, 3.72, 4.03, 4.32, 4.4, 4.5, 4.6
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:35022",
+      "context": "Sobre su primera vez como director.",
+      "clip": "sugata-rodrigo-miedo",
+      "startsAtSeconds": 4620,
+      "loudness": "79999988888866679788777787211100389967789686498874885847377898775778",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Jamás sintió el menor miedo, que él se sentía completamente formado, que él dormía perfectamente todas las noches, que sabía lo que tenía que hacer.",
+          "starts": [
+            0.02, 0.26, 0.56, 0.71, 0.94, 1.25, 1.33, 1.39, 1.45, 1.68, 2.17,
+            3.32, 3.42, 3.74, 4.12, 4.93, 5.12, 5.29, 5.63, 5.73, 6.02, 6.1,
+            6.19, 6.43, 6.52
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:35022",
+      "context": "Sobre filmar el judo.",
+      "clip": "sugata-rodrigo-judo",
+      "startsAtSeconds": 4666,
+      "loudness": "88988898588978977758778427877888878577689959887630628748951066875111104777568885778689988887710008959859699779977799998987699",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "Es la menos espectacular cinematográficamente desde un punto de vista occidental, al menos. Porque",
+          "starts": [
+            0.02, 0.23, 0.37, 0.73, 2.49, 3.58, 3.76, 3.86, 4.08, 4.14, 5.0,
+            6.0, 6.12, 7.04
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "la gente no se parte la cara, ni está a distancia dándose mandobles, ni patadas.",
+          "starts": [
+            7.28, 7.38, 7.66, 7.76, 7.91, 8.22, 8.35, 8.81, 9.85, 10.04, 10.11,
+            10.61, 11.11, 11.84, 12.05
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:35022",
+      "clip": "sugata-cansado-pendiente",
+      "startsAtSeconds": 4917,
+      "loudness": "6578998645789988889997796100577567537987888759997888786869316888979583200067787567789989897433188988897511222188877987998986556787972103886235",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "text": "La escena final es el combate este tremendo y es, en vez de ser en un tatami, en fin, en un sitio, en un gimnasio, es en",
+          "starts": [
+            0.02, 0.1, 0.37, 0.84, 1.01, 1.09, 1.51, 1.71, 2.16, 2.34, 3.58,
+            3.73, 3.81, 3.87, 4.02, 4.16, 4.34, 4.8, 4.87, 5.2, 5.34, 5.43,
+            6.02, 6.13, 6.26, 6.78, 7.42
+          ]
+        },
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "la falda de una montaña, y es en pendiente. Que digo: «Pero chico, pero ponte tú arriba, vas a perder, chico».",
+          "starts": [
+            7.54, 8.27, 8.53, 8.59, 8.68, 9.5, 9.6, 9.72, 9.83, 10.96, 11.04,
+            11.18, 11.35, 11.57, 11.69, 11.9, 11.99, 12.65, 12.76, 12.82, 13.54
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:35022",
+      "context": "Kurosawa tenía tres días para rodar el combate final con viento.",
+      "clip": "sugata-rodrigo-viento",
+      "startsAtSeconds": 4991,
+      "loudness": "766477986767698443538789966669875078899898861122787578867465388875996777777895889998888778997778578784887788877887798522288847778688741210077878888744656885666656765789",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "En esos tres días se pasan dos esperando a ver si sopla algo de brisa, y el tercero, cuando por fin llega, y además con un ímpetu enorme, y todos están bien cocidos de cervezas desde la mañana, reaccionan como pueden y son capaces de rodarlas, con esas imágenes tan bellas.",
+          "starts": [
+            0.02, 0.09, 0.33, 0.58, 0.79, 0.86, 1.32, 1.8, 2.27, 2.34, 2.53,
+            2.75, 3.41, 3.72, 3.92, 4.85, 4.92, 5.0, 5.36, 5.72, 5.97, 6.58,
+            6.92, 7.0, 7.28, 7.43, 7.53, 8.89, 9.31, 9.38, 9.64, 9.83, 9.98,
+            10.41, 10.48, 10.96, 11.19, 11.31, 12.14, 12.74, 12.94, 13.89,
+            13.95, 14.11, 14.54, 15.14, 15.59, 15.72, 15.91, 16.43, 16.64
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:35022",
+      "context": "Sobre la censura durante la guerra y después.",
+      "clip": "sugata-juan-censores",
+      "startsAtSeconds": 5305,
+      "loudness": "8883788741000008998673967778898431100000022009888695879984077795620885598666676797888897977687989687743220049842889479887878795663000",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Hay escenas que le rechazan a la vez primero los censores japoneses y después los norteamericanos, la misma escena, por los motivos opuestos.",
+          "starts": [
+            0.02, 0.24, 1.53, 1.69, 1.97, 2.61, 2.71, 2.91, 4.49, 4.98, 5.16,
+            5.89, 6.72, 6.83, 7.96, 8.19, 9.17, 9.31, 9.68, 10.74, 11.67, 11.9,
+            12.32
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:17988",
+      "clip": "beautiful-arturo-lentes",
+      "startsAtSeconds": 5758,
+      "loudness": "88899698998799754517756977676797466787997988843898889687598494110699982149878978876413421547658637775778557784238776999832388849887988978858999688998858841077689868784",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Hay planos fabulosos del proceso de creación de lentes, que volvemos a lo del judo, ¿no? Parece que eso no puede ser muy cinematográfico y, de verdad, que a veces consigue en esos planos, en los que va recorriendo a las trabajadoras, de una manera casi soviética.",
+          "starts": [
+            0.02, 0.17, 0.57, 1.66, 1.95, 2.37, 2.44, 2.88, 2.94, 3.24, 3.44,
+            3.79, 3.85, 3.93, 4.08, 4.37, 4.73, 5.09, 5.27, 5.46, 5.6, 5.91,
+            6.54, 7.23, 7.99, 9.08, 9.17, 9.65, 9.82, 9.94, 10.21, 11.18, 11.27,
+            11.5, 12.28, 12.51, 12.66, 12.81, 12.95, 13.42, 13.48, 13.6, 14.37,
+            14.43, 14.55, 14.85, 16.24
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:17988",
+      "clip": "beautiful-juan-entrega",
+      "startsAtSeconds": 5528,
+      "loudness": "798575888484000073899616988888798623455876730000057757898865856588612579798425146589945687777664796457887976501078789889620000000779995100577888",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Me sorprende mucho es cómo él tiene tanta entrega a su trabajo que",
+          "starts": [
+            0.02, 0.31, 0.76, 1.61, 1.73, 1.99, 2.35, 2.57, 2.89, 3.53, 3.6,
+            3.76, 4.95
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "consigue contagiar esa entrega a todo el mundo y meter a todas las actrices en la fábrica, a vivir en la fábrica y a comer arroz hervido, sin nada más.",
+          "starts": [
+            5.05, 5.62, 6.12, 6.25, 6.86, 6.98, 7.14, 7.21, 7.68, 7.95, 8.34,
+            8.69, 8.86, 8.99, 9.42, 9.48, 9.55, 9.98, 10.08, 10.28, 10.35,
+            10.43, 11.23, 11.32, 11.39, 11.66, 12.95, 13.79, 14.05, 14.22
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:17988",
+      "context": "Sobre lo que comían las actrices en el rodaje.",
+      "clip": "beautiful-juan-boniatos",
+      "startsAtSeconds": 5552,
+      "loudness": "99879879636979574217888869898898867775578878789978486578788863678787100",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "De vez en cuando hacen caja para poder comprarle boniatos, para que las mujeres no coman solo arroz envuelto en alga, en alga nori.",
+          "starts": [
+            0.02, 0.12, 0.25, 0.37, 0.97, 1.25, 1.94, 2.09, 2.28, 2.78, 3.4,
+            3.55, 3.64, 3.77, 4.1, 4.21, 4.46, 4.74, 5.35, 5.72, 5.81, 6.24,
+            6.35, 6.56
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:17988",
+      "context": "Cansado lleva la cuenta de las nucas que salen en el cine de Kurosawa.",
+      "clip": "beautiful-cansado-nucas",
+      "startsAtSeconds": 5608,
+      "loudness": "8995887889799889868748887898887878776785898887788946556798872213688746798204576987486899289787399678779975889874",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "Todas las chicas que están trabajando están con los microscopios, mirando las lentes, analizando las lentes para ver cuál es su capacidad y tal, y todo ello hace planos de todas las chicas mirando, y todo son nucas.",
+          "starts": [
+            0.02, 0.17, 0.37, 0.63, 0.7, 0.83, 1.32, 1.74, 1.85, 2.34, 2.84,
+            3.13, 3.3, 3.65, 4.13, 4.23, 4.49, 4.68, 4.78, 4.95, 5.01, 5.22,
+            5.72, 5.79, 6.37, 6.44, 6.55, 6.71, 6.97, 8.31, 9.49, 9.63, 9.74,
+            10.05, 10.49, 10.56, 10.7, 10.86
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:17988",
+      "context": "Sobre el racionamiento en la guerra.",
+      "clip": "beautiful-rodrigo-creditos",
+      "startsAtSeconds": 5587,
+      "loudness": "7996768997688200111000778898689840058954444368887526579998487977885329687556489865569988757565799787667698696988587467776677776959",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Películas sin títulos de crédito, precisamente para salvar metros, nada más. Piensan: «Esto no es indispensable, saber quién ha hecho esto. Lo ponemos en el cartel en la puerta».",
+          "starts": [
+            0.02, 0.35, 0.54, 0.94, 1.02, 2.25, 2.64, 2.77, 3.65, 4.42, 4.68,
+            6.9, 9.35, 9.56, 9.67, 9.8, 10.61, 10.85, 11.05, 11.14, 11.38,
+            11.57, 11.66, 11.97, 12.05, 12.15, 12.46, 12.53, 12.61
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:17988",
+      "clip": "beautiful-rodrigo-mujer",
+      "startsAtSeconds": 5623,
+      "loudness": "88899764875833286788988778899863577398477789577999975828987788757859999888765727610456668984222210688796711100",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Aquí conoció a su mujer, que es la líder del grupo de mujeres, con la que se casaría después, hasta la muerte de ella, ya el 85. O sea, que se mantuvieron juntos siempre.",
+          "starts": [
+            0.02, 0.27, 0.51, 0.61, 0.67, 1.5, 1.58, 1.76, 1.9, 2.22, 2.39,
+            2.67, 3.27, 3.87, 3.99, 4.07, 4.15, 4.42, 5.29, 5.79, 6.01, 6.35,
+            6.77, 6.85, 7.1, 7.27, 7.39, 8.23, 8.29, 8.44, 8.53, 8.63, 9.8,
+            10.08
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:45965",
+      "context": "Sobre lo que Kurosawa cuenta en su autobiografía.",
+      "clip": "sugata2-juan-refrito",
+      "startsAtSeconds": 5827,
+      "loudness": "458899875576776879799499810029499863853887618866472798647646577798858799831200775777765376889778847676778320587772787663650",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Dice que no deja de ser un refrito y que infectar a los espectadores con ese material pútrido, pues que no es algo que un director que se precie debería hacer en ningún caso.",
+          "starts": [
+            0.02, 0.26, 0.89, 1.06, 1.3, 1.36, 1.55, 1.7, 2.88, 3.01, 3.33,
+            4.37, 4.49, 4.75, 5.87, 6.01, 6.14, 6.72, 7.83, 8.02, 8.77, 8.89,
+            9.01, 9.28, 9.4, 9.54, 9.9, 10.0, 10.13, 10.91, 11.25, 11.49, 11.62,
+            11.92
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:45965",
+      "clip": "sugata2-rodrigo-rocky",
+      "startsAtSeconds": 5909,
+      "loudness": "787898777799843688888999857636789988798898888888998886669865878697969",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Como si fuera «Rocky 3» en lugar de «Rocky 1», pues ahora de repente ya no es el jiu-jitsu contra el judo, sino el boxeo contra el jiu-jitsu.",
+          "starts": [
+            0.02, 0.16, 0.27, 0.85, 1.06, 1.5, 1.59, 1.85, 1.98, 2.21, 3.05,
+            3.18, 3.3, 3.38, 3.68, 3.74, 3.85, 3.93, 4.21, 4.5, 4.7, 4.78, 5.04,
+            5.24, 5.32, 6.0, 6.27, 6.62
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:45965",
+      "clip": "sugata2-rodrigo-popeye",
+      "startsAtSeconds": 5931,
+      "loudness": "887898788998888778878699689883333210098868888899966656678666888888888865788763",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "El boxeo con este americano que parece Popeye. Y por fin ya es el judo que sí que consigue salvar la cara por Japón.",
+          "starts": [
+            0.02, 0.14, 0.64, 0.76, 1.16, 1.78, 1.88, 2.4, 3.71, 3.85, 4.0,
+            4.25, 4.35, 4.46, 4.62, 4.91, 5.32, 5.54, 5.68, 6.15, 6.45, 6.57,
+            6.78, 7.05
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:45965",
+      "context": "Sobre el hermano loco del villano.",
+      "clip": "sugata2-rodrigo-espectro",
+      "startsAtSeconds": 5991,
+      "loudness": "98988776874578876851221296999994767899889999957689577852100007978788108878748588876508798848787888484788",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "Incluso en el maquillaje, con una presencia casi fantasmal, muy andrógina.",
+          "starts": [
+            0.02, 0.37, 0.43, 0.5, 1.15, 1.23, 1.35, 2.37, 3.09, 3.87, 4.56
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "No parece tener casi ni sexo ni edad, es casi una especie de espectro.",
+          "starts": [
+            6.15, 6.32, 6.57, 7.02, 7.31, 7.47, 7.86, 8.52, 8.91, 9.04, 9.27,
+            9.36, 9.69, 9.76
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:45965",
+      "clip": "sugata2-cansado-tablas",
+      "startsAtSeconds": 6020,
+      "loudness": "7899988899899773478997897788298987889797788878766610",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "Rompe el gimnasio de un golpe. Rompe unas tablas, las rompe y pide disculpas: «Ay, perdón, ¿qué me ha pasado?».",
+          "starts": [
+            0.02, 0.21, 0.27, 1.02, 1.08, 1.2, 1.69, 2.63, 2.83, 3.18, 3.35,
+            3.6, 3.71, 3.88, 4.17, 4.26, 4.57, 4.64, 4.73, 4.81
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:45965",
+      "clip": "sugata2-arturo-derrota",
+      "startsAtSeconds": 6042,
+      "loudness": "788988863788888787899788886107887764586887786887777877776875776375868657510003884983024688998747999986769866486898887510000078889997389899878988679848577789725418789888977",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Hay una maravilla en ese final y es que el",
+          "starts": [0.02, 0.21, 0.87, 1.41, 1.49, 1.68, 2.02, 2.08, 2.18, 2.91]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "«hemos perdido» o el «hemos ganado» no se pronuncia en el combate en sí, sino que deriva, y esto es algo que veremos mucho en Kurosawa, de la manera en que cada uno de ellos acaba procesando la victoria o la derrota.",
+          "starts": [
+            3.65, 3.9, 4.49, 4.59, 4.7, 4.96, 5.32, 5.46, 5.59, 6.12, 6.22,
+            6.33, 6.83, 6.96, 7.64, 8.01, 8.77, 9.23, 9.37, 9.51, 9.59, 9.78,
+            9.86, 10.18, 10.47, 10.89, 11.31, 11.41, 12.45, 13.05, 13.3, 13.56,
+            13.82, 14.1, 14.16, 14.49, 14.78, 15.83, 15.95, 16.42, 16.54, 16.68
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:43487",
+      "clip": "youth-rodrigo-personal",
+      "startsAtSeconds": 6250,
+      "loudness": "89998898789972988797866776748688999951788988979657688985100006789998755663571087766554445544568887869888979988999676001100",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Probablemente esa es su primera película personal, o su primer camino decidido hacia lo personal y a conferirse determinada libertad.",
+          "starts": [
+            0.02, 0.5, 0.6, 0.66, 0.84, 1.43, 1.94, 2.6, 2.69, 2.87, 3.84, 4.58,
+            6.15, 6.48, 6.75, 7.41, 10.06, 10.12, 10.7, 11.08
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:43487",
+      "context": "Sobre la protagonista.",
+      "clip": "youth-cansado-vestuario",
+      "startsAtSeconds": 7000,
+      "loudness": "69989988767448949988777884898889868545688898899999778878968679842237888978878476",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "Cómo va cambiando el vestuario, cómo se va vistiendo, cómo va cambiando. Bueno, obviamente, vive en la ciudad y luego vive en el campo, lo cual es obvio. Pero cómo se va convirtiendo en una mártir.",
+          "starts": [
+            0.02, 0.21, 0.29, 1.28, 1.4, 2.11, 2.22, 2.31, 2.39, 2.83, 2.93,
+            3.0, 3.36, 3.86, 4.13, 4.25, 4.31, 4.39, 4.57, 4.63, 4.85, 4.99,
+            5.05, 5.11, 5.4, 5.48, 5.63, 6.07, 6.66, 6.78, 6.94, 7.02, 7.08,
+            7.36, 7.48, 7.54
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:43487",
+      "clip": "youth-rodrigo-deseo",
+      "startsAtSeconds": 7056,
+      "loudness": "8889976986289678788788866777888867777100005788998968869896748865000788788888899978887597111000279999983786888599888986535789987648578776779640107889997798989997486784000",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "Hay una energía que hay en esa reunión de ambos en la que no se muestra nada y, sin embargo,",
+          "starts": [
+            0.02, 0.18, 0.34, 1.12, 1.2, 1.42, 1.54, 1.78, 2.16, 2.23, 2.53,
+            2.59, 2.69, 2.79, 2.89, 3.02, 3.39, 4.28, 4.34, 4.5
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "hay una sensación de deseo. De deseo entre un hombre y una mujer, completamente callado, sin nada explícito en ningún sentido, en que el aire prácticamente lo puedes cortar.",
+          "starts": [
+            4.73, 4.83, 4.99, 5.57, 5.8, 6.84, 6.96, 7.22, 7.41, 7.53, 8.08,
+            8.19, 8.36, 10.3, 11.32, 11.96, 12.32, 12.64, 13.17, 13.23, 13.47,
+            14.45, 14.58, 14.69, 14.76, 15.0, 15.46, 15.56, 16.04
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:43487",
+      "clip": "youth-arturo-prodigio",
+      "startsAtSeconds": 7099,
+      "loudness": "88897577698987877778886796775576787869888898878874998321208989886288532764756976897986769968877777786787674688888597889993102554698768876545232662225767451",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Lo que tú dices, esos últimos treinta minutos en los que ya Kurosawa dice: «Yo voy a hacer esta película, pero voy a demostrar en estos treinta últimos minutos de lo que yo soy capaz», ¿no? Yo creo que aquí es la primera",
+          "starts": [
+            0.02, 0.12, 0.2, 0.31, 0.61, 0.89, 1.27, 1.66, 2.06, 2.16, 2.29,
+            2.57, 2.97, 3.38, 3.61, 4.18, 4.33, 4.39, 4.52, 4.7, 5.83, 6.06,
+            6.21, 6.28, 7.11, 7.25, 7.67, 8.1, 8.5, 9.11, 9.17, 9.27, 9.35,
+            9.47, 9.65, 10.08, 10.24, 10.35, 10.47, 10.58, 10.78, 10.84, 10.95
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "vez que ves algo que te hace estallar la cabeza, que dices: «Bueno, esto es un prodigio».",
+          "starts": [
+            11.22, 11.35, 11.47, 11.62, 11.89, 12.56, 12.65, 12.83, 13.08,
+            13.19, 13.54, 13.62, 13.84, 14.0, 14.68, 14.8, 14.89
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:43487",
+      "context": "La junta de censura estadounidense ve el final.",
+      "clip": "youth-rodrigo-junta",
+      "startsAtSeconds": 7143,
+      "loudness": "5888799984011007777898797887767677110011169987877889833787899898768777638887878787667665410000",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Hablaban entre ellos, y cuando llegó a esa parte, todo el mundo se calló. No dijo ni una palabra, con la boca abierta, viendo esos últimos veinte, treinta minutos, y por fin le dieron la mano.",
+          "starts": [
+            0.02, 0.35, 0.61, 1.51, 1.58, 1.8, 2.02, 2.08, 2.23, 2.55, 2.66,
+            2.72, 2.9, 3.52, 4.14, 4.29, 4.51, 4.6, 4.77, 5.46, 5.57, 5.66,
+            5.86, 6.28, 6.46, 6.62, 7.19, 7.42, 7.71, 8.09, 8.15, 8.25, 8.38,
+            8.49, 8.7, 8.79
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:36916",
+      "clip": "tiger-arturo-entrar",
+      "startsAtSeconds": 6875,
+      "loudness": "8889999988868975468877468878788887877664376454887777267577459876757300",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Me parece una buena peli para entrar en este mundo y en el mundo de Kurosawa. O sea, que me ha flipado muy fuerte.",
+          "starts": [
+            0.02, 0.12, 0.4, 0.56, 0.84, 1.17, 1.49, 1.99, 2.15, 2.59, 2.95,
+            3.04, 3.11, 3.22, 3.5, 4.12, 4.75, 4.81, 5.61, 5.68, 5.76, 5.82,
+            6.11, 6.28
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:36916",
+      "context": "Sobre lo que dijo el censor japonés.",
+      "clip": "tiger-juan-kabuki",
+      "startsAtSeconds": 6716,
+      "loudness": "587999969979989896897977788978894999827889888989899886887899988878989747878976677766555567",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Se burla del teatro kabuki porque pone al cómico Enoken a hacer un papel cómico, y dice que eso se burla del teatro.",
+          "starts": [
+            0.02, 0.22, 0.57, 0.73, 1.43, 2.03, 2.36, 2.68, 2.84, 3.66, 4.48,
+            5.21, 5.52, 5.65, 6.48, 6.83, 6.93, 7.16, 7.28, 7.66, 7.84, 8.12,
+            8.25
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:36916",
+      "clip": "tiger-rodrigo-sombrero",
+      "startsAtSeconds": 6848,
+      "loudness": "89979999778889799998555522445678888777767776889978657667976401108798889588897999611104647789962576888667778744568996867684996977687877557978777788878678598998",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "Unos samuráis que se hacen pasar por religiosos, como por monjes, para poder pasar determinada frontera, pues",
+          "starts": [
+            0.02, 0.36, 0.82, 0.91, 0.99, 1.15, 1.46, 4.34, 5.31, 5.43, 5.55,
+            6.4, 6.54, 6.77, 7.19, 7.6, 8.54
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "este señor está siempre con uno de esos sombreros de paja anchos, así que lo que vemos es su nuca, para no revelar cuál es su identidad.",
+          "starts": [
+            8.65, 8.89, 9.5, 9.72, 10.11, 10.24, 10.37, 10.43, 11.01, 11.61,
+            11.7, 12.19, 12.69, 12.88, 12.96, 13.05, 13.13, 13.35, 13.47, 13.64,
+            14.0, 14.21, 14.4, 14.76, 14.91, 14.97, 15.09
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:36916",
+      "clip": "tiger-rodrigo-pequenita",
+      "startsAtSeconds": 6778,
+      "loudness": "48887998887721110389998766897998542308755668996435665798788788755468766689624799621086866888969887573400102887773069878738999975766666785867899776887678987640864875",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Es una película muy pequeñita, de una hora, que se rueda prácticamente entera, o que sucede en exteriores entera, pero está prácticamente entera rodada en plató, con algunos planos exteriores que hay en un bosque imperial en la puerta trasera del estudio.",
+          "starts": [
+            0.02, 0.12, 0.22, 0.44, 0.65, 1.78, 2.79, 2.86, 3.7, 4.15, 5.24,
+            5.58, 5.99, 6.23, 6.29, 6.41, 6.81, 6.99, 7.61, 8.43, 8.5, 8.69,
+            9.25, 9.54, 9.75, 10.2, 10.64, 10.8, 11.46, 11.94, 12.73, 12.82,
+            12.92, 13.02, 13.44, 13.85, 14.36, 14.45, 14.54, 14.79, 15.27, 15.95
+          ]
+        }
+      ]
+    }
+  ]
+}
