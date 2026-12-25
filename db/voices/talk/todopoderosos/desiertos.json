@@ -1,0 +1,687 @@
+{
+  "durationSeconds": 7278,
+  "hosts": ["arturo-gonzalez-campos", "rodrigo-cortes", "juan-gomez-jurado"],
+  "quotes": [
+    {
+      "title": "movie:1405",
+      "clip": "avaricia-rodrigo-esconderos",
+      "startsAtSeconds": 1675,
+      "loudness": "77896887596788765969734766987999600007878588899777888775789732211098796889787578779997777888758831121100977750",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Trazar la horizontal que nos decía Juan y colocar ahí a dos personajes y decir: «No tenéis dónde esconderos, y vais a mostrar vuestra miseria sin ningún tipo de maquillaje».",
+          "starts": [
+            0.02, 0.5, 0.87, 1.33, 1.42, 1.55, 1.81, 2.34, 2.45, 2.98, 3.72,
+            3.84, 3.97, 4.53, 4.61, 4.85, 4.96, 5.2, 5.42, 6.62, 6.7, 6.87,
+            6.93, 7.27, 7.83, 8.51, 8.64, 8.88, 9.11, 9.17
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:1405",
+      "clip": "avaricia-juan-principito",
+      "startsAtSeconds": 1822,
+      "loudness": "888898899738597867888896758984086898997878658758996087488978855011222",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "text": "¿Creéis que",
+          "starts": [0.02, 0.31]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "cuando decía el Principito «lo esencial es invisible a los ojos» se refería a los pozos petrolíferos?",
+          "starts": [
+            0.52, 1.14, 1.37, 1.44, 2.13, 2.28, 3.11, 3.29, 3.71, 3.77, 3.93,
+            4.34, 4.52, 4.86, 4.92, 5.1, 5.46
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:1405",
+      "clip": "avaricia-juan-debajo",
+      "startsAtSeconds": 1841,
+      "loudness": "78995678999987985877863886826698887887788887888660003988589975310008978605988887505867987169997200005",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Lo que hay en el desierto, lo que lo hace extraordinariamente hermoso, es que no sabes lo que hay debajo. Puede ser un tesoro. Puede ser un pozo de agua.",
+          "starts": [
+            0.02, 0.42, 0.66, 0.97, 1.13, 1.27, 1.92, 2.25, 2.35, 2.44, 2.81,
+            3.41, 3.79, 3.88, 3.99, 4.1, 4.27, 4.34, 4.46, 4.52, 5.27, 5.43,
+            5.51, 5.63, 6.71, 6.92, 7.35, 8.48, 9.08, 9.17
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:6415",
+      "clip": "reyes-rodrigo-sarten",
+      "startsAtSeconds": 2068,
+      "loudness": "7877677789888698876688897993000066762998668878777699540000098998899777886786788779988760177887656279787957888988867888878489895122089789797988987748897988601110897752",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "Cuando se meten en ese desierto iraquí, tienen que aceptar esa luz.",
+          "starts": [
+            0.02, 0.43, 0.76, 1.14, 1.24, 1.87, 2.29, 3.68, 3.91, 3.97, 4.34,
+            5.07
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Y todo se convierte en una sartén blanca que además refleja y rebota con las peores condiciones posibles la dureza de ese sol implacable.",
+          "starts": [
+            5.89, 5.96, 6.2, 6.32, 6.8, 6.88, 7.27, 8.08, 8.84, 8.95, 9.59,
+            10.32, 10.5, 11.08, 11.25, 11.38, 11.68, 12.15, 13.15, 13.39, 13.76,
+            13.82, 14.05, 14.73
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:6415",
+      "clip": "reyes-juan-juez",
+      "startsAtSeconds": 2168,
+      "loudness": "8988889888878889593000003989988987878677788887988810785868788988999541869988376510100896189899998877887578977879888976777432",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "El desierto es a la vez villano, cronómetro y juez. Si tú pones a tres personas andando por el desierto, esas personas tienen un reloj encima de la espalda, que es cuánta agua llevan encima y cuánto van a tardar en morirse.",
+          "starts": [
+            0.02, 0.12, 0.45, 0.53, 0.59, 0.68, 0.82, 1.16, 1.54, 1.6, 2.44,
+            2.59, 2.7, 2.96, 3.05, 3.3, 3.81, 4.19, 4.33, 4.46, 5.23, 5.45,
+            5.87, 6.13, 6.42, 6.99, 7.41, 7.47, 7.56, 8.49, 8.63, 8.9, 9.27,
+            9.48, 9.79, 10.35, 10.46, 10.91, 11.0, 11.06, 11.3, 11.44
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:6415",
+      "clip": "reyes-juan-villano",
+      "startsAtSeconds": 2221,
+      "loudness": "78977788898600077679619976997301454554867779981030898798798973686678611088882887789717887758888589985867788882878798578998350621",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Tú para pintar un villano necesitas un montón de cosas. Necesitas el casco de Darth Vader y un sable láser, o necesitas ponerle a un señor un caballo negro y un sombrero negro, y es el villano y es el malo.",
+          "starts": [
+            0.02, 0.16, 0.34, 0.64, 0.78, 1.53, 2.2, 2.28, 2.52, 2.59, 3.26,
+            3.62, 3.77, 4.09, 4.16, 4.28, 5.01, 5.1, 5.28, 5.69, 6.25, 6.35,
+            7.18, 7.7, 7.8, 7.97, 8.54, 9.09, 9.61, 10.05, 10.14, 10.24, 10.59,
+            10.99, 11.09, 11.19, 11.3, 11.67, 11.73, 11.82, 11.9
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Las cejas picudas.",
+          "starts": [12.28, 12.44, 12.77]
+        }
+      ]
+    },
+    {
+      "title": "movie:10243",
+      "clip": "fenix-juan-avion",
+      "startsAtSeconds": 2806,
+      "loudness": "7877888865788647778899960008879897388889668600008989838988834300002008929787869786887679755889998567779847758864306550111576100",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Cuando se dan cuenta de que no va a venir nadie, empiezan a medirse contra el desierto. Y lo empiezan a hacer con la ayuda de un señor que es ingeniero, que dice: «Vamos a reconstruir el avión».",
+          "starts": [
+            0.02, 0.33, 0.46, 0.61, 0.87, 0.94, 1.05, 1.48, 1.64, 1.7, 1.94,
+            2.72, 3.47, 3.6, 4.8, 5.44, 5.61, 6.91, 7.19, 7.31, 7.64, 7.7, 7.94,
+            8.05, 8.12, 8.34, 8.4, 8.48, 8.8, 8.87, 8.98, 9.51, 9.6, 9.93,
+            10.21, 10.47, 10.89, 10.96
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:10243",
+      "clip": "fenix-arturo-saliva",
+      "startsAtSeconds": 2822,
+      "loudness": "89999878627657798789888877687300047888978788876778967879986759677787876654599969978311468831088687789982184587888687999942100898885426787637785899998837998886898896107788898788888650",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Es una película tan física, hablando de esa realidad que nombraba Rodrigo, que te da el desierto. Es una película, como casi todas las de Aldrich,",
+          "starts": [
+            0.02, 0.09, 0.2, 0.56, 0.88, 1.61, 2.43, 2.53, 3.46, 3.89, 3.98,
+            4.58, 5.1, 5.23, 5.48, 5.68, 5.88, 6.33, 6.43, 6.55, 7.05, 7.2,
+            7.45, 7.72, 7.88, 8.81
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "especialmente física, ¿no? Donde estás viendo la saliva, los callos de las manos de cada uno de ellos.",
+          "starts": [
+            9.75, 10.35, 10.95, 11.09, 11.29, 11.62, 13.91, 14.19, 14.82, 15.05,
+            15.51, 15.57, 15.75, 16.16, 16.74, 17.0, 17.33, 17.4
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:10243",
+      "clip": "fenix-juan-ala",
+      "startsAtSeconds": 2876,
+      "loudness": "78878886598603989777766887898876678610659997898878875000789986008966876650877982009888879840478677688678988887877640016566687888999988558775206997737453",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "En el momento que has estado dentro de ese lugar, debajo del ala de ese avión, es como haber estado dentro de la cabina en «Los odiosos ocho» o a bordo del camión de «Mad Max». Es decir, nunca olvidas ese lugar fílmico.",
+          "starts": [
+            0.02, 0.1, 0.18, 0.48, 0.59, 0.75, 1.41, 1.68, 1.74, 2.1, 2.41,
+            2.74, 2.85, 3.06, 3.12, 3.26, 3.86, 3.96, 4.11, 4.27, 4.69, 5.0,
+            5.07, 5.59, 6.41, 6.54, 7.09, 7.63, 8.18, 8.36, 8.48, 9.95, 10.16,
+            10.67, 10.95, 11.13, 11.79, 11.98, 12.87, 13.16, 13.47, 13.65, 14.12
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:10243",
+      "context": "Sobre un reparto casi sin mujeres.",
+      "clip": "fenix-rodrigo-trincheras",
+      "startsAtSeconds": 3007,
+      "loudness": "68897467857995322687879566577997988749788888987601222106989897985377475545554456356678888899753468874988888888777799683787678768886400088998997620557888784757768888994979977668868888996011110899999898530007652",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Si ves «Senderos de gloria» y alguien piensa: «Pues podrían meter algunas actrices en las trincheras»… Pues si hablamos de trincheras de la Primera Guerra Mundial, probablemente lo que vas a tener es hombres muriéndose. Y cuanto más realista sea, pues más jóvenes serán los hombres y menos durarán vivos.",
+          "starts": [
+            0.02, 0.29, 0.57, 0.96, 1.05, 1.74, 1.85, 2.13, 2.45, 2.66, 3.02,
+            3.25, 3.55, 5.53, 5.81, 5.93, 6.82, 7.78, 8.73, 9.69, 9.77, 10.42,
+            10.51, 10.69, 11.0, 11.18, 11.85, 12.38, 12.47, 12.53, 12.6, 12.66,
+            12.87, 13.53, 13.86, 15.71, 15.78, 16.05, 16.33, 16.79, 17.09,
+            17.22, 17.4, 17.8, 18.0, 18.15, 19.15, 19.22, 19.5, 19.86
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:24016",
+      "clip": "cielo-arturo-pareja",
+      "startsAtSeconds": 3484,
+      "loudness": "867868952115148768768876888887878889867688977574542666687789756775888998410067667697467779987532",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "El desierto contaminante de alguna manera de tu vida, y lo que decía Rodrigo, de que te pone enfrente, en este caso, de tu pareja.",
+          "starts": [
+            0.02, 0.18, 1.4, 2.82, 2.88, 3.17, 3.59, 3.74, 4.02, 5.08, 5.18,
+            5.3, 5.4, 5.66, 5.97, 6.03, 6.09, 6.18, 6.39, 7.65, 7.81, 8.01,
+            8.25, 8.32, 8.42
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:24016",
+      "clip": "cielo-juan-umbral",
+      "startsAtSeconds": 3553,
+      "loudness": "79323977989930877887758765000898788972108878888888889856865888777870006777898200002899888877776489989986378864003640",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Tú cruzas el umbral y entonces te transformas. Lo utilizas de la misma forma. ¿Cómo se llamaba el sitio que cruzaba Lawrence de Arabia? La sartén. El culo del demonio, ¿cómo se llama?",
+          "starts": [
+            0.02, 0.47, 0.78, 0.85, 1.41, 1.48, 1.81, 1.9, 2.92, 3.07, 4.04,
+            4.11, 4.24, 4.55, 4.89, 5.0, 5.1, 5.35, 5.41, 5.64, 5.71, 6.02,
+            6.33, 6.39, 7.04, 7.15, 8.29, 9.6, 9.8, 9.92, 10.49, 10.63, 10.72
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:24016",
+      "clip": "cielo-rodrigo-matrimonio",
+      "startsAtSeconds": 7133,
+      "loudness": "47528998500030798899989798766764266568632248658689989879974221222111103566866999878898996586630569788787885777877889878667776888777200365640",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Se explora el desierto del matrimonio también, ¿no? ¿Qué sucede con estas historias de miradas que tratan de encontrarse y que en realidad ya no se encontrarán?",
+          "starts": [
+            0.02, 0.19, 1.91, 2.06, 2.46, 2.58, 3.23, 3.67, 4.28, 4.39, 5.12,
+            5.29, 7.39, 8.14, 8.32, 8.93, 9.65, 10.04, 10.1, 10.8, 10.89, 11.01,
+            11.22, 11.57, 11.73, 11.94, 12.09
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:16672",
+      "clip": "arena-rodrigo-escalera",
+      "startsAtSeconds": 3994,
+      "loudness": "7896961368685869987698873122102979999878747300000221000989988889886398762689853002757597898799488898247678748998737740002898899979868487558888322210889550",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Ahí baja, está con esta mujer, le retiran la escalera y ahí empieza todo. Casi como si fuera una especie de maldición griega. Esta mujer todos los días tiene que retirar la arena que va entrando dentro de su casa cada día.",
+          "starts": [
+            0.02, 0.15, 0.79, 1.03, 1.17, 1.35, 1.7, 1.84, 3.08, 3.14, 3.51,
+            3.6, 3.72, 4.11, 5.48, 5.7, 5.86, 5.95, 6.11, 6.17, 6.42, 6.5, 7.4,
+            8.2, 8.43, 8.76, 9.02, 9.18, 9.47, 9.75, 10.18, 10.79, 10.89, 11.31,
+            12.12, 12.25, 12.71, 12.97, 13.06, 13.39, 13.72, 14.0
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:16672",
+      "clip": "arena-rodrigo-agua",
+      "startsAtSeconds": 4032,
+      "loudness": "887779978588889678844599888867887888988988987878889879799611068788999753487878988875",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "La arena se mete porque la arena se mete. Porque la arena es algo así como agua lenta y tiende a meterse en cualquier recoveco.",
+          "starts": [
+            0.02, 0.16, 0.4, 0.55, 0.89, 1.15, 1.24, 1.5, 1.67, 2.02, 2.23,
+            2.29, 2.69, 2.96, 3.16, 3.34, 3.73, 4.14, 4.69, 4.78, 5.07, 5.13,
+            6.16, 6.3, 7.39
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:16672",
+      "context": "Sobre lo que hace su perro en el pasillo.",
+      "clip": "arena-juan-perro",
+      "startsAtSeconds": 4066,
+      "loudness": "889998876888687984896779677000009875799857885998479789689117878668321877878998787767647779967667566776666666556444335509889999968888864116995985618678888878968939887309878865993864300",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Yo me asomo al pasillo, lo recojo, los tiro a la basura y me hago un café.",
+          "starts": [
+            0.02, 0.62, 0.73, 1.04, 1.11, 1.84, 2.1, 3.34, 3.59, 4.11, 4.22,
+            4.33, 4.94, 5.13, 5.22, 5.34, 5.41
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Pero te lavas las manos antes.",
+          "starts": [7.63, 7.85, 7.94, 8.32, 8.56, 8.87]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Lo que no hago es enfadarme con el perro, porque tú no te puedes enfadar con el perro ni con el desierto.",
+          "starts": [
+            11.9, 12.06, 12.19, 12.34, 12.52, 12.62, 13.75, 13.89, 14.03, 14.62,
+            14.84, 14.97, 15.06, 15.16, 15.35, 15.74, 15.89, 16.01, 16.69,
+            16.89, 17.08, 17.23
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:16672",
+      "clip": "arena-rodrigo-flujo",
+      "startsAtSeconds": 4143,
+      "loudness": "8986555579973699388898678977776588887878777898878874889889877896888987111111099773999864778888977878878899888886897986267897630",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Ver ese flujo de la arena cayendo, a veces rápido, en desmoronamientos, a veces de forma lenta, como una pequeña maldición, que se va empapando además de erotismo.",
+          "starts": [
+            0.02, 0.9, 1.14, 1.81, 1.87, 1.93, 2.29, 2.82, 2.89, 3.2, 3.57,
+            3.69, 4.73, 4.81, 5.03, 5.11, 5.58, 6.03, 6.22, 6.32, 7.69, 8.75,
+            8.83, 9.03, 9.35, 9.94, 10.37, 10.87
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:9659",
+      "clip": "max-rodrigo-leyendas",
+      "startsAtSeconds": 4640,
+      "loudness": "98889878959840798888985000000020007997998885298884883872886743777882988899878757789888623035788987878668999772047887774012220798664",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "En realidad las películas de Mad Max no mantienen una cronología precisa, sino que",
+          "starts": [
+            0.02, 0.16, 0.46, 0.62, 1.0, 1.45, 1.69, 1.95, 3.46, 4.14, 4.46,
+            5.21, 6.13, 6.48
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "tienen algo que ver con contar leyendas, contar leyendas de un mundo determinado.",
+          "starts": [
+            6.77, 6.99, 7.16, 7.33, 7.5, 7.91, 8.2, 9.05, 9.36, 9.93, 10.0,
+            10.27, 11.25
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:9659",
+      "clip": "max-arturo-chuflis",
+      "startsAtSeconds": 4719,
+      "loudness": "87778996878777749687798885897975444999968879987789989886697643322126730",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Con que sepáis que allí se pagan chuflis, creo que ya tenéis toda la información necesaria de Australia.",
+          "starts": [
+            0.02, 0.2, 0.3, 0.74, 0.87, 1.07, 1.21, 1.53, 2.0, 2.22, 2.33, 2.52,
+            3.5, 3.73, 3.84, 4.55, 5.17, 5.42
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:9659",
+      "clip": "max-rodrigo-infierno",
+      "startsAtSeconds": 4771,
+      "loudness": "72998599585067997303103989888877598696996861872898743011048889799888788525794753",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Aquí empieza la nada. Es algo así como: a partir de aquí todo esto es infierno. A partir de aquí ya no hay nada.",
+          "starts": [
+            0.02, 0.34, 1.22, 1.37, 2.28, 2.46, 2.64, 2.8, 2.94, 3.0, 3.41,
+            3.48, 3.73, 3.98, 4.16, 4.39, 5.77, 5.85, 6.14, 6.2, 6.38, 6.53,
+            6.7, 6.82
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:9659",
+      "clip": "max-juan-clavos",
+      "startsAtSeconds": 4849,
+      "loudness": "7698889887857888886970588888707688996000788988878888787778898766787488997879868789964000699976109986300000000039989789955000000",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Hace una cosa muy bonita que es inventarse el páramo. Y no solo se inventa el páramo, sino se inventa que",
+          "starts": [
+            0.02, 0.23, 0.36, 0.53, 0.69, 1.12, 1.24, 1.35, 2.99, 3.16, 3.99,
+            4.1, 4.25, 4.42, 4.52, 4.82, 4.89, 5.23, 5.48, 5.59, 6.07
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "si tú coges material deportivo y le pones clavos, ya es retrofuturista.",
+          "starts": [
+            6.19, 6.33, 6.44, 6.77, 7.16, 7.59, 7.65, 7.72, 8.0, 8.83, 9.11,
+            11.14
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:9659",
+      "clip": "max-juan-siglo",
+      "startsAtSeconds": 4913,
+      "loudness": "55796897155889788555997776778974476773365787898998687678888867779669797777738976778653666177688788999829983000655",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Si este siglo tiene dos grandes películas, o sea, si en 26 años me obligaran a coger dos, una sería «Pozos de ambición» y otra sería esta.",
+          "starts": [
+            0.02, 0.36, 0.88, 1.44, 2.01, 2.26, 2.57, 3.24, 3.3, 3.44, 4.05,
+            4.19, 4.69, 5.42, 5.53, 5.96, 6.03, 6.36, 6.65, 6.8, 7.02, 7.31,
+            7.37, 7.69, 7.76, 7.92, 8.23
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Me parece una catedral inaudita.",
+          "starts": [8.99, 9.12, 9.36, 9.52, 10.28]
+        }
+      ]
+    },
+    {
+      "title": "movie:9659",
+      "clip": "max-juan-urgencias",
+      "startsAtSeconds": 4983,
+      "loudness": "897898888999868888489987000020997188998688786595888988787789885888629860001108998897876868599838888788887888898861218958873886899836687899699988896958797771000000",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "George Miller era un médico de urgencias australiano que no tenía formación cinematográfica, pero tenía la cabeza llena de cine. Y además era un señor que estaba curtido en accidentes de tráfico, se había comido muchos y sabía cómo funcionaba la sangre y el cuerpo y la física.",
+          "starts": [
+            0.02, 0.25, 0.56, 0.7, 0.87, 1.17, 1.23, 1.72, 3.01, 3.41, 3.95,
+            4.18, 4.73, 5.56, 5.71, 5.96, 6.05, 6.35, 6.57, 6.68, 7.71, 7.83,
+            8.12, 8.19, 8.28, 8.56, 8.63, 8.83, 9.25, 9.34, 9.83, 9.91, 10.38,
+            10.47, 10.6, 10.86, 11.88, 12.5, 13.24, 13.38, 13.76, 13.84, 14.3,
+            14.38, 14.47, 14.9, 14.97, 15.08
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:9659",
+      "clip": "max-rodrigo-pasado",
+      "startsAtSeconds": 5389,
+      "loudness": "89687988679987788761378873389985128897978881887767576999538489871123206598887829888768888888897679967657777777753210987600",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "El desierto es tanto pasado como futuro, porque el desierto no cambia. Así que si te vas al futuro, basta con que pongas a una persona que diga «vengo del futuro», sin necesidad de cambiar nada más.",
+          "starts": [
+            0.02, 0.35, 0.78, 0.95, 1.3, 2.1, 2.57, 3.37, 3.53, 3.67, 4.1, 4.4,
+            4.91, 5.13, 5.21, 5.3, 5.36, 5.48, 5.62, 7.25, 7.49, 7.66, 7.8,
+            8.13, 8.19, 8.31, 8.68, 8.83, 9.05, 9.36, 9.47, 9.92, 10.04, 10.39,
+            10.45, 10.81, 11.09
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:438631",
+      "clip": "dune-arturo-duna",
+      "startsAtSeconds": 5429,
+      "loudness": "98977997489776998657999889497897983865898677888887877877867887565486763",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Yo creía que Dune venía por duna y luego, ya viendo las películas, he dicho: «Ah, no, pues no tiene tanto que ver con el desierto como yo pensaba».",
+          "starts": [
+            0.02, 0.11, 0.32, 0.44, 0.89, 1.15, 1.41, 1.86, 1.95, 2.18, 2.32,
+            2.54, 2.65, 3.51, 3.6, 3.84, 3.93, 4.09, 4.24, 4.36, 4.53, 4.75,
+            4.84, 4.92, 5.06, 5.19, 5.74, 5.98, 6.07
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:438631",
+      "context": "Sobre Frank Herbert.",
+      "clip": "dune-juan-jesucristo",
+      "startsAtSeconds": 5525,
+      "loudness": "997786988777770000899848961777758589898871004981887277668688599640000999865169957651000989710007988756268979987896000300679948988877763000030",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "«Voy a coger la historia de Jesucristo, la voy a mezclar con el ecologismo moderno, voy a coger estas dos cosas y voy a hacer algo». ¿Por qué nos hace esto? Porque él nos quiere avisar de los mesías.",
+          "starts": [
+            0.02, 0.13, 0.19, 0.42, 0.5, 0.71, 0.81, 1.82, 1.98, 2.05, 2.11,
+            2.72, 2.88, 3.08, 3.64, 5.29, 5.38, 5.45, 5.68, 5.94, 6.06, 7.66,
+            7.76, 7.86, 7.92, 8.07, 8.73, 8.86, 9.54, 9.78, 9.98, 10.3, 10.49,
+            10.55, 10.68, 10.88, 12.18, 12.55, 12.85
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:438631",
+      "clip": "dune-juan-mesias",
+      "startsAtSeconds": 5551,
+      "loudness": "6987976959677787789778888687343209889975545577634577889777467889837658852688677974888414899687879888689898761077877878596898876776887564610100",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Si el mesías acierta es mucho más peligroso todavía, claro. O sea, un mesías que te lo han matado, pues dices: «Bueno, pues nada, seguimos, otro jueves a la oficina y ya está». Pero si el mesías ha acertado, entonces tenemos un problema todos.",
+          "starts": [
+            0.02, 0.14, 0.23, 0.57, 0.95, 1.04, 1.43, 1.57, 2.08, 2.5, 4.9,
+            4.96, 5.08, 5.25, 5.58, 5.93, 5.99, 6.06, 6.14, 6.51, 6.68, 6.92,
+            7.28, 7.4, 8.12, 9.17, 9.46, 9.83, 9.89, 9.97, 10.4, 10.46, 10.57,
+            11.04, 11.16, 11.28, 11.36, 11.73, 11.79, 12.31, 12.62, 12.88,
+            12.96, 13.3
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:438631",
+      "clip": "dune-arturo-cunado",
+      "startsAtSeconds": 5613,
+      "loudness": "78788998987466545559899833236675868578678878838489995969977687975987788425995465656645559999988877887785776641858661",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Mi cuñado sería el líder de Dune. ¿Por qué? Bueno, porque conserva todo el líquido que saca, está en la camiseta. Pues en esa camiseta tienes melange de sobra.",
+          "starts": [
+            0.02, 0.09, 0.36, 0.67, 0.84, 1.21, 1.32, 1.9, 2.07, 2.84, 3.02,
+            3.3, 4.84, 5.01, 5.12, 5.43, 5.92, 6.28, 6.56, 6.64, 6.72, 8.97,
+            9.13, 9.44, 9.54, 9.86, 10.09, 10.53, 10.59
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:438631",
+      "clip": "dune-rodrigo-escupir",
+      "startsAtSeconds": 5694,
+      "loudness": "996989889777479688350000099678987168386953058989799720121132087579888778968766999871749942002010",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Una señal de respeto era precisamente escupir en un momento dado. Precisamente porque era como «te estoy dando lo más precioso».",
+          "starts": [
+            0.02, 0.15, 0.75, 1.05, 2.52, 2.71, 3.47, 4.36, 4.48, 4.56, 4.96,
+            6.12, 6.9, 7.18, 7.32, 7.57, 7.67, 7.83, 8.0, 8.1, 8.3
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:438631",
+      "clip": "dune-juan-tempano",
+      "startsAtSeconds": 5970,
+      "loudness": "79898667874897787798857786877946857886786210177997697794981089686579860015956998787787567777995676564",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Tiene una de las fotografías más bellas que hemos visto en los últimos años. O sea, es una belleza incomparable. Es fría como un témpano la película.",
+          "starts": [
+            0.02, 0.23, 0.36, 0.43, 0.61, 1.38, 1.76, 2.17, 2.29, 2.62, 3.15,
+            3.23, 3.41, 3.82, 4.47, 4.53, 4.59, 4.7, 5.1, 6.01, 7.38, 7.59,
+            7.99, 8.15, 8.33, 8.85, 8.97
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:36040",
+      "clip": "walkabout-rodrigo-rito",
+      "startsAtSeconds": 6268,
+      "loudness": "397999997310985203346288985167977878759698873000000066888887398788337677767757998524000776995400478786699573730697777875586767877776798877666576747999964432210028779974108888879887798207762739852013897530131019889996278888863011000",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Cuando un chaval aborigen llega a los dieciséis, se le hace vagar durante varias semanas en el bush. No en el Outback, no se pasan tanto. Hay que hacerse adulto, pero no superhéroe. En el bush, y tiene que sobrevivir por sus propios medios, y el que vuelva será un adulto.",
+          "starts": [
+            0.02, 1.2, 2.19, 2.8, 3.33, 3.49, 3.55, 3.8, 5.19, 5.58, 5.84, 6.21,
+            6.79, 7.4, 7.65, 8.74, 8.85, 8.94, 9.7, 9.89, 9.98, 10.25, 11.45,
+            11.52, 11.66, 12.05, 12.79, 12.89, 12.96, 13.21, 13.6, 13.87, 14.49,
+            16.1, 16.24, 16.4, 17.0, 17.07, 17.29, 17.43, 18.54, 18.64, 18.86,
+            19.83, 20.85, 20.95, 21.04, 21.16, 21.66, 21.91, 22.04
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:36040",
+      "clip": "walkabout-rodrigo-temible",
+      "startsAtSeconds": 6552,
+      "loudness": "6888998778788588412320797999878797688568864368778899889978899998741028898986897898888868899587678869852220200",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "Eso te devuelve precisamente una visión de la vida y de la muerte muy especiales y",
+          "starts": [
+            0.02, 0.17, 0.3, 0.62, 1.11, 1.21, 2.28, 2.35, 2.49, 2.66, 2.72,
+            2.79, 2.89, 3.44, 3.63, 4.95
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "del mundo como un lugar temible, que no es bueno ni es malo, sino que simplemente es.",
+          "starts": [
+            5.1, 5.25, 5.62, 5.84, 5.93, 6.95, 7.52, 7.64, 7.78, 7.9, 8.28,
+            8.48, 8.7, 9.11, 9.33, 9.43, 10.0
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:655",
+      "clip": "paris-rodrigo-odiseo",
+      "startsAtSeconds": 7104,
+      "loudness": "587888618869888875740006998789868830068877761664887999987777778778988786799988688711111000899989989888788760000052",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "Harry Dean Stanton emerge del desierto con un episodio de amnesia. Nos da la impresión realmente",
+          "starts": [
+            0.02, 0.32, 0.62, 1.25, 2.43, 2.65, 4.74, 4.83, 4.91, 5.38, 5.52,
+            6.05, 6.17, 6.23, 6.29, 6.57
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "de que es una especie de Odiseo que lo ha olvidado todo.",
+          "starts": [
+            6.71, 6.86, 6.93, 7.01, 7.13, 7.43, 7.55, 9.03, 9.18, 9.39, 9.55,
+            10.24
+          ]
+        }
+      ]
+    }
+  ]
+}
