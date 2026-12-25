@@ -10,16 +10,24 @@
     {
       "title": "movie:284",
       "clip": "apartamento-arturo-tristes",
-      "startsAtSeconds": 4069,
-      "loudness": "8756576886888899578736738899787899899787887888",
+      "startsAtSeconds": 4064,
+      "loudness": "7777788852499600007898887999699988876401498777789889998875675786868799738773756999887699789787888787877765",
       "lines": [
+        {
+          "host": "javier-cansado",
+          "text": "La Navidad chunga, esa parte negativa. Eso me gusta muchísimo. No entiendo la Navidad, obviamente.",
+          "starts": [
+            0.02, 0.24, 1.01, 1.78, 1.93, 2.16, 2.41, 2.55, 2.66, 3.41, 4.08,
+            4.32, 4.41, 4.58, 4.89
+          ]
+        },
         {
           "host": "arturo-gonzalez-campos",
           "main": true,
           "text": "El apartamento tiene alguna de las escenas más tristes de la Navidad, yo creo, que se han rodado nunca.",
           "starts": [
-            0.02, 0.08, 0.57, 1.12, 1.43, 1.5, 1.65, 1.92, 2.07, 2.58, 2.65,
-            2.81, 3.22, 3.38, 3.59, 3.69, 3.83, 3.96, 4.27
+            5.46, 5.52, 6.01, 6.56, 6.87, 6.94, 7.09, 7.36, 7.51, 8.02, 8.09,
+            8.25, 8.66, 8.82, 9.03, 9.13, 9.27, 9.4, 9.71
           ]
         }
       ]
@@ -28,7 +36,7 @@
       "title": "movie:927",
       "clip": "gremlins-juan-espiritu",
       "startsAtSeconds": 4122,
-      "loudness": "8788879825984686988868895688883898766464997789825987886086759565569953188666677889888",
+      "loudness": "8788879825994687988879895688883898876464998899825998986187759665579953288776677899888879999878467984568789878999688689898589998679742008988779848886588777887879888889785678777668877642",
       "lines": [
         {
           "host": "juan-gomez-jurado",
@@ -39,23 +47,41 @@
             3.26, 3.39, 3.71, 3.93, 4.13, 4.26, 4.9, 5.13, 5.59, 5.72, 6.31,
             7.09, 7.18, 7.3, 7.38, 7.59, 7.89, 8.0
           ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Es que no quiere celebrar la Navidad. Es que su padre murió atascado en la chimenea. Y eso, quieras que no, pues...",
+          "starts": [
+            8.6, 8.66, 8.81, 8.96, 9.15, 9.5, 9.58, 9.97, 10.11, 10.26, 10.39,
+            10.63, 11.3, 11.8, 11.97, 12.08, 13.54, 13.69, 13.94, 14.35, 14.5,
+            14.88
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Se quedó atascado y encendieron la chimenea por la mañana.",
+          "starts": [
+            15.24, 15.32, 15.59, 16.02, 16.12, 16.71, 16.81, 17.25, 17.38, 17.48
+          ]
         }
       ]
     },
     {
       "title": "movie:927",
       "clip": "gremlins-rodrigo-amor",
-      "startsAtSeconds": 4324,
-      "loudness": "58989866978884873498788897989888887999783788899888984897899888988877688646553",
+      "startsAtSeconds": 4318,
+      "loudness": "7999984100897799877888958867779988435999888899987688730005699758989866978884873388787897989888887889773788888887884887898887888876688646553878670",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Solo puede existir una película antinavidad como Gremlins desde un amor profundo a la Navidad y desde un respeto absoluto de todos y cada uno de sus elementos.",
+          "text": "Es una película navideña que podríamos decir que es antinavideña, solo porque es muy, muy navideña. Solo puede existir una película antinavidad como Gremlins desde un amor profundo a la Navidad y desde un respeto absoluto de todos y cada uno de sus elementos.",
           "starts": [
-            0.02, 0.27, 0.5, 0.92, 1.09, 1.78, 2.5, 2.77, 3.25, 3.46, 3.57,
-            3.86, 4.25, 4.31, 4.37, 4.76, 4.85, 4.99, 5.08, 5.42, 5.78, 5.85,
-            6.11, 6.17, 6.31, 6.48, 6.54, 6.71
+            0.02, 0.12, 0.24, 1.0, 1.69, 1.76, 2.16, 2.34, 2.44, 2.53, 3.56,
+            3.85, 4.09, 4.21, 4.5, 4.7, 6.22, 6.47, 6.7, 7.12, 7.29, 7.98, 8.7,
+            8.97, 9.45, 9.66, 9.77, 10.06, 10.45, 10.51, 10.57, 10.96, 11.05,
+            11.19, 11.28, 11.62, 11.98, 12.05, 12.31, 12.37, 12.51, 12.68,
+            12.74, 12.91
           ]
         }
       ]
@@ -65,16 +91,17 @@
       "context": "Sobre Joe Dante.",
       "clip": "gremlins-rodrigo-pajaros",
       "startsAtSeconds": 4451,
-      "loudness": "887899397343998888992079975777764320100788999966678997784899964288886887787888868886961220867768999611077556789997000",
+      "loudness": "987899397343998888992079975777764320100788999966678997784899964288886887787888868886961220867768999611077556789997100877875768983994077675978888889977789522210777750",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Él había intentado hacer Qué bello es vivir más Los pájaros, y de alguna manera la suma de estos dos elementos, aparentemente antitéticos, es esta fábula muy cruel.",
+          "text": "Él había intentado hacer Qué bello es vivir más Los pájaros, y de alguna manera la suma de estos dos elementos, aparentemente antitéticos, es esta fábula muy cruel. Pero muy divertida, porque no está hecha con ninguna seriedad.",
           "starts": [
             0.02, 0.08, 0.2, 0.56, 1.19, 1.34, 1.48, 1.63, 2.24, 2.74, 2.91,
             3.95, 4.06, 4.12, 4.35, 4.74, 4.88, 5.51, 5.57, 5.82, 6.38, 7.15,
-            7.78, 9.0, 9.12, 9.35, 10.84, 10.95
+            7.78, 9.0, 9.12, 9.35, 10.84, 10.95, 12.26, 12.38, 12.61, 13.29,
+            13.52, 13.66, 13.87, 14.07, 14.21, 14.82
           ]
         }
       ]
@@ -83,7 +110,7 @@
       "title": "movie:1585",
       "clip": "vivir-cansado-olvidarla",
       "startsAtSeconds": 4537,
-      "loudness": "789188889867177898111088999787857879999788788764010688989988877786000",
+      "loudness": "789188789867177898111088999787757879999688788764000688979988877786000276879878999898508983889961010128557406778899989685275662",
       "lines": [
         {
           "host": "javier-cansado",
@@ -93,23 +120,41 @@
             0.02, 0.12, 0.39, 0.69, 1.05, 1.19, 1.52, 2.31, 2.97, 3.07, 3.58,
             3.64, 4.32, 5.08, 5.15, 5.23, 5.31, 5.45, 5.88, 6.0, 6.09, 6.15
           ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Que te sorprenda cada vez.",
+          "starts": [6.95, 7.05, 7.15, 7.64, 7.81]
+        },
+        {
+          "host": "javier-cansado",
+          "text": "Que te sorprenda. Pero si el dinero lo tira el otro...",
+          "starts": [
+            7.87, 7.99, 8.12, 10.73, 10.87, 10.99, 11.08, 11.28, 11.4, 11.58,
+            11.67
+          ]
         }
       ]
     },
     {
       "title": "movie:1585",
       "clip": "vivir-rodrigo-tradicion",
-      "startsAtSeconds": 4612,
-      "loudness": "79889878967796897888503778687677843200965798686978988877417999786211104599899899978872857775573000",
+      "startsAtSeconds": 4609,
+      "loudness": "698662099899967645500210398998778717886988887035688887777631207865997838688879684368996873211134889799898878757667573761000654",
       "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "Que es «la veo todos los años».",
+          "starts": [0.02, 0.24, 0.69, 0.82, 0.95, 1.2, 1.38]
+        },
         {
           "host": "rodrigo-cortes",
           "main": true,
           "text": "Una película de Navidad es una película de Navidad si se ve todos los años. Y por eso muchas de ellas se van convirtiendo en clásicos después, no en su estreno.",
           "starts": [
-            0.02, 0.2, 0.49, 0.57, 1.05, 1.17, 1.31, 1.59, 1.66, 2.18, 2.39,
-            2.53, 2.61, 2.84, 3.0, 4.66, 4.94, 5.09, 5.27, 5.9, 6.0, 6.99, 7.32,
-            7.48, 7.92, 8.0, 8.41, 8.78, 8.9, 8.97, 9.09
+            2.46, 2.64, 2.93, 3.01, 3.49, 3.61, 3.75, 4.03, 4.1, 4.62, 4.83,
+            4.97, 5.05, 5.28, 5.44, 7.1, 7.38, 7.53, 7.71, 8.34, 8.44, 9.43,
+            9.76, 9.92, 10.36, 10.44, 10.85, 11.22, 11.34, 11.41, 11.53
           ]
         }
       ]
@@ -117,18 +162,19 @@
     {
       "title": "movie:1585",
       "clip": "vivir-rodrigo-mitad",
-      "startsAtSeconds": 5010,
-      "loudness": "5997988888486777768928777587988997787998875766899988677778867756",
+      "startsAtSeconds": 5009,
+      "loudness": "88986988996087655996988788386777768818787588988997787998876746899888677878867658797760",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Es muy difícil que alguien haya visto Qué bello es vivir una vez. Todo el mundo ha visto Qué bello es vivir nueve veces sin darse cuenta, o la segunda mitad, o la primera mitad.",
+          "text": "Una película que todo el mundo quiere ver cada año. Es muy difícil que alguien haya visto Qué bello es vivir una vez. Todo el mundo ha visto Qué bello es vivir nueve veces sin darse cuenta, o la segunda mitad, o la primera mitad.",
           "starts": [
-            0.02, 0.11, 0.22, 0.48, 0.56, 0.78, 0.93, 1.08, 1.23, 1.38, 1.53,
-            1.74, 1.87, 2.05, 2.16, 2.22, 2.36, 2.43, 2.73, 3.03, 3.33, 3.63,
-            3.71, 3.99, 4.22, 4.35, 4.58, 5.07, 5.13, 5.22, 5.58, 5.78, 5.84,
-            5.93, 6.19
+            0.02, 0.12, 0.34, 0.42, 0.53, 0.59, 0.77, 0.94, 1.19, 1.45, 1.61,
+            1.7, 1.81, 2.07, 2.15, 2.37, 2.52, 2.67, 2.82, 2.97, 3.12, 3.33,
+            3.46, 3.64, 3.75, 3.81, 3.95, 4.02, 4.32, 4.62, 4.92, 5.22, 5.3,
+            5.58, 5.81, 5.94, 6.17, 6.66, 6.72, 6.81, 7.17, 7.37, 7.43, 7.52,
+            7.78
           ]
         }
       ]
@@ -137,7 +183,7 @@
       "title": "movie:562",
       "clip": "jungla-arturo-navidena",
       "startsAtSeconds": 4681,
-      "loudness": "6554447556688786887799798588768977888887874887799767765447677346798",
+      "loudness": "6554437556688776887799798587767977888887874887799767765447677346798765400089788999598887587887868788789751788776688965698322108829997996578876650100788550",
       "lines": [
         {
           "host": "arturo-gonzalez-campos",
@@ -148,6 +194,15 @@
             3.02, 3.38, 3.56, 3.68, 3.79, 3.88, 4.1, 4.17, 4.46, 4.54, 4.9,
             5.68, 5.96, 6.04, 6.23
           ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Como pasa con el Ben-Hur que decíamos antes, que se veía en las Semanas Santas. Pues Qué bello es vivir se ve en Navidad.",
+          "starts": [
+            6.94, 7.65, 8.29, 8.46, 8.65, 8.84, 8.97, 9.39, 9.74, 9.83, 10.01,
+            10.59, 11.18, 11.24, 11.67, 12.63, 12.8, 12.95, 13.11, 13.26, 13.65,
+            13.84, 13.9, 14.0
+          ]
         }
       ]
     },
@@ -155,7 +210,7 @@
       "title": "movie:771",
       "clip": "casa-juan-epoca",
       "startsAtSeconds": 5775,
-      "loudness": "799787977989976973088775779898877679878789787644313",
+      "loudness": "7997879779898769730887757788988786798787897876444147688522424323678977893100047999676998897689687986279527997989737888889888887487664",
       "lines": [
         {
           "host": "juan-gomez-jurado",
@@ -165,23 +220,37 @@
             0.02, 0.3, 0.38, 0.85, 1.06, 1.29, 1.94, 2.43, 2.68, 2.96, 3.05,
             3.14, 3.3, 3.63, 3.93, 4.12, 4.18, 4.47, 4.6
           ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Sí, pero no crees tensión, Juan.",
+          "starts": [8.24, 8.49, 8.8, 9.17, 9.48, 10.16]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Pues ya está, ¿no? O sea, ya he probado mi punto.",
+          "starts": [
+            10.6, 10.72, 10.83, 11.06, 11.51, 11.59, 11.75, 11.83, 11.89, 12.15,
+            12.29
+          ]
         }
       ]
     },
     {
       "title": "movie:771",
       "clip": "casa-rodrigo-taquillazo",
-      "startsAtSeconds": 5992,
-      "loudness": "699997788787898787888971111379868398788868975000086788975899886697488889587988749858988879787897111089888978747422100",
+      "startsAtSeconds": 5988,
+      "loudness": "8979821698630987638888888974058992996766566645699995888585896777788860110579678798688848971000087887964999787793687888484987678878888888767886111088887977727312000001",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Esta película fue un taquillazo desde el día uno, se repuso sin parar. Y no necesitó rodaje televisivo, como han necesitado casi todas, para convertirse en costumbre.",
+          "text": "Esta es una de las pocas películas de Navidad que son clásicos instantáneos. Esta película fue un taquillazo desde el día uno, se repuso sin parar. Y no necesitó rodaje televisivo, como han necesitado casi todas, para convertirse en costumbre.",
           "starts": [
-            0.02, 0.2, 0.54, 0.74, 0.97, 1.61, 1.79, 1.87, 2.04, 2.76, 3.17,
-            3.64, 4.11, 4.92, 5.7, 5.85, 6.73, 7.42, 8.21, 8.45, 8.59, 9.04,
-            9.28, 10.03, 10.2, 10.73, 10.8
+            0.02, 0.18, 0.3, 0.81, 0.89, 1.32, 1.82, 2.26, 2.34, 2.99, 3.08,
+            3.4, 3.91, 4.59, 4.77, 5.11, 5.31, 5.54, 6.18, 6.36, 6.44, 6.61,
+            7.33, 7.74, 8.21, 8.68, 9.49, 10.27, 10.42, 11.3, 11.99, 12.78,
+            13.02, 13.16, 13.61, 13.85, 14.6, 14.77, 15.3, 15.37
           ]
         }
       ]
@@ -190,7 +259,7 @@
       "title": "movie:771",
       "clip": "casa-arturo-williams",
       "startsAtSeconds": 6004,
-      "loudness": "8889798888999875663536765687679987688747887676678998110099987775388998786898876877877999",
+      "loudness": "888979888899987566353676568767998768874788767667899811009998777538899878689877687787799967988786888766778889988979784376744",
       "lines": [
         {
           "host": "arturo-gonzalez-campos",
@@ -201,22 +270,43 @@
             4.3, 4.55, 4.65, 5.62, 5.99, 6.13, 6.34, 6.75, 6.86, 7.01, 7.1,
             7.41, 7.54, 8.05, 8.14
           ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Y luego te enteras que es la banda sonora de... ¿Puedo silbarlo?",
+          "starts": [
+            8.85, 8.95, 9.14, 9.21, 9.52, 9.63, 9.73, 9.83, 10.13, 10.66, 10.74,
+            10.92
+          ]
         }
       ]
     },
     {
       "title": "movie:161791",
       "clip": "familia-arturo-chencho",
-      "startsAtSeconds": 6078,
-      "loudness": "98873488788898856788995678887646899788893139898733779642599975768475868598744795",
+      "startsAtSeconds": 6081,
+      "loudness": "678876357998786952078987436688422999767686767586887742976558797998688777579843455478998889889789620001888740000997868678867789974788789837867357988770059979787734322679738999978876214336851087899987788687888687676687878787887868888857676867643",
       "lines": [
         {
           "host": "arturo-gonzalez-campos",
           "main": true,
-          "text": "Ver La gran familia y ver al señor afónico gritando: «Chencho, Chencho, ¿dónde está Chencho?».",
+          "text": "Ver al señor afónico gritando: «Chencho, Chencho, ¿dónde está Chencho?».",
+          "starts": [0.02, 0.42, 0.63, 1.12, 3.65, 4.12, 4.52, 4.96, 5.11, 5.3]
+        },
+        {
+          "host": "javier-cansado",
+          "text": "El otro día pasé por aquí, por Lavapiés. Hay una casa en la que vivió dos o tres años Picasso y tiene una placa.",
           "starts": [
-            0.02, 1.12, 1.31, 1.57, 2.28, 2.38, 2.55, 2.99, 3.48, 6.01, 6.48,
-            6.88, 7.32, 7.47, 7.66
+            8.25, 8.31, 8.45, 8.56, 8.8, 8.91, 9.06, 9.16, 11.1, 11.22, 11.36,
+            11.82, 12.0, 12.12, 12.26, 12.95, 13.09, 13.15, 13.32, 13.67, 14.27,
+            14.34, 14.44, 14.56
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Pensé que iba a poner: «Aquí encontraron a Chencho».",
+          "starts": [
+            19.03, 19.27, 19.35, 19.42, 19.48, 19.75, 20.02, 20.66, 20.73
           ]
         }
       ]
@@ -224,16 +314,25 @@
     {
       "title": "movie:51317",
       "clip": "placido-cansado-noche",
-      "startsAtSeconds": 6195,
-      "loudness": "77798789877897588289885789869976718689789988878689888798888876012989987788",
+      "startsAtSeconds": 6190,
+      "loudness": "7788986889888886867788899898777988688899988661176798889877897588289895688869985718789789998878779888798888877010999997789867520",
       "lines": [
+        {
+          "host": "javier-cansado",
+          "text": "Es una especie de pesadilla. Me recuerda un poco a ¡Jo, qué noche!, fíjate.",
+          "starts": [
+            0.02, 0.18, 0.3, 0.46, 0.52, 0.84, 0.94, 1.23, 1.29, 1.35, 1.44,
+            1.52, 1.61, 1.87
+          ]
+        },
         {
           "host": "javier-cansado",
           "main": true,
           "text": "Esa parte de peripecia durante una noche, de estar sometido a una tensión todo el tiempo y que nunca acaba de arreglarlo.",
           "starts": [
-            0.02, 0.23, 1.04, 1.14, 2.0, 2.31, 2.48, 3.17, 3.25, 3.54, 4.12,
-            4.22, 4.52, 5.06, 5.21, 5.3, 5.54, 5.65, 5.73, 6.61, 6.86, 6.94
+            4.73, 4.94, 5.75, 5.85, 6.71, 7.02, 7.19, 7.88, 7.96, 8.25, 8.83,
+            8.93, 9.23, 9.77, 9.92, 10.01, 10.25, 10.36, 10.44, 11.32, 11.57,
+            11.65
           ]
         }
       ]
@@ -242,7 +341,7 @@
       "title": "movie:51317",
       "clip": "placido-arturo-antinavidad",
       "startsAtSeconds": 6238,
-      "loudness": "65789787995205883655728985978689799668486776657756677879797986788687699720387787767879899893245554497879936",
+      "loudness": "657887879952058836557289759786887996684867766467566768797979767876876997203877877678798998932455544978799378899998478376269769898698867895767630",
       "lines": [
         {
           "host": "arturo-gonzalez-campos",
@@ -253,6 +352,13 @@
             4.21, 4.95, 5.44, 5.58, 5.97, 6.08, 6.26, 6.4, 6.74, 7.42, 7.64,
             7.86, 8.07, 8.44, 8.58, 8.89, 9.37, 9.63, 9.72, 10.04
           ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Es una Navidad nuestra. Siente un pobre en su mesa.",
+          "starts": [
+            10.71, 10.87, 10.98, 11.48, 12.13, 12.78, 12.96, 13.21, 13.31, 13.5
+          ]
         }
       ]
     },
@@ -260,7 +366,7 @@
       "title": "movie:10722",
       "clip": "bestia-rodrigo-nuestro",
       "startsAtSeconds": 6340,
-      "loudness": "8999978992576417767879999987689899850578899798998768788886899988888864987987978997432200887688999829710067688601088799997888898899866888688988488887665655",
+      "loudness": "8999978992576417767879899987689899850578899798998768788886898988888864987987978997432200887688999829710067687601088799997888898899866888688988488887665655898463",
       "lines": [
         {
           "host": "rodrigo-cortes",
@@ -280,7 +386,7 @@
       "title": "movie:11881",
       "clip": "milagro-rodrigo-juicio",
       "startsAtSeconds": 6542,
-      "loudness": "8868798766787899841378899867699985323456777779887988876688867668657998887677797869869887768778677767999995223138888866997977877668767899",
+      "loudness": "8868798766787899841378899867699985323456777779887988876688867668657998887677797869869887768778677767999995223138888866997977876668667899787572",
       "lines": [
         {
           "host": "rodrigo-cortes",
@@ -299,16 +405,24 @@
     {
       "title": "movie:9647",
       "clip": "fantasmas-rodrigo-tuerca",
-      "startsAtSeconds": 6567,
-      "loudness": "87466598878888798789997725465577378879873322108976789999854079988785976",
+      "startsAtSeconds": 6561,
+      "loudness": "79678686986467689765689755896778225866455869978898781747899698656688877777878748997761516477667784986322103887388888874248987877885898464",
       "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "Sobre seguir creyendo, como casi todas las de Navidad al final, porque Scrooge va de eso.",
+          "starts": [
+            0.02, 0.19, 0.53, 1.12, 1.29, 1.5, 1.71, 1.85, 1.93, 2.37, 2.46,
+            2.85, 4.14, 5.57, 5.71, 5.84
+          ]
+        },
         {
           "host": "rodrigo-cortes",
           "main": true,
           "text": "Los fantasmas atacan al jefe, de Richard Donner, que en el fondo y en la forma es una nueva vuelta de tuerca.",
           "starts": [
-            0.02, 0.23, 0.89, 1.2, 1.3, 1.56, 1.64, 1.91, 2.7, 2.96, 3.11, 3.2,
-            3.44, 3.51, 3.58, 3.64, 4.62, 5.03, 5.99, 6.34, 6.63, 6.71
+            6.08, 6.29, 6.95, 7.26, 7.36, 7.62, 7.7, 7.97, 8.76, 9.02, 9.17,
+            9.26, 9.5, 9.57, 9.64, 9.7, 10.68, 11.09, 12.05, 12.4, 12.69, 12.77
           ]
         }
       ]
@@ -317,7 +431,7 @@
       "title": "movie:508965",
       "clip": "klaus-rodrigo-espanola",
       "startsAtSeconds": 6600,
-      "loudness": "8994885786882789575277668897318885768768885565202131078989987577766778779761000086778378987888988787",
+      "loudness": "89948857868827895752776688973188857687688855652021310789899875777667787797610000867783789878889887878786888898566886325766557367834674799985871002899851010798985386689970100642",
       "lines": [
         {
           "host": "rodrigo-cortes",
@@ -328,6 +442,14 @@
             3.51, 3.78, 4.09, 4.16, 5.35, 5.41, 5.48, 5.58, 5.83, 5.9, 6.34,
             6.43, 6.63, 6.88, 7.04, 7.98, 8.1, 8.43, 8.92, 9.0, 9.1, 9.85
           ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "¡Qué preciosidad, Klaus! Klaus, con K, en este caso de Sergio Pablos, un director español.",
+          "starts": [
+            10.08, 10.17, 10.68, 12.34, 12.55, 12.72, 13.16, 13.26, 13.45,
+            13.71, 13.78, 14.6, 15.54, 15.63, 16.24
+          ]
         }
       ]
     },
@@ -335,15 +457,20 @@
       "title": "movie:508965",
       "clip": "klaus-juan-condescendiente",
       "startsAtSeconds": 6718,
-      "loudness": "778888693888740877767887888777888875488699864888466569788899865",
+      "loudness": "789999793889740877778987888777888875488699865888476579798899975454400399108798765235799944478959678888876887779888786878777788666766411799987897996878882887868888705888788888878877888878888679887688889886899678852587761",
       "lines": [
         {
           "host": "juan-gomez-jurado",
           "main": true,
-          "text": "Es preciosa porque no es condescendiente ni tontorrona, en absoluto, aunque sea para niños.",
+          "text": "Es preciosa porque no es condescendiente ni tontorrona, en absoluto, aunque sea para niños. Una delicia. Esto es una cosa en la que a veces caen las películas navideñas, sobre todo las que se hacen con plantilla: soy un chico que tiene un accidente en una gasolinera, conozco a una chica, me quedo atrapado en un pueblo que me enseña el verdadero significado de la Navidad.",
           "starts": [
             0.02, 0.11, 0.6, 0.98, 1.17, 1.49, 2.44, 2.57, 3.34, 3.45, 5.05,
-            5.25, 5.42, 5.7
+            5.25, 5.42, 5.7, 6.33, 6.49, 9.35, 9.55, 9.69, 9.9, 9.97, 10.04,
+            10.11, 10.19, 10.25, 10.47, 10.65, 10.78, 11.19, 11.66, 11.82,
+            11.96, 12.11, 12.2, 12.29, 12.48, 12.62, 13.47, 13.85, 14.05, 14.62,
+            14.87, 15.05, 15.15, 16.5, 16.58, 16.75, 17.37, 17.68, 17.74, 17.86,
+            18.31, 18.41, 18.53, 18.79, 18.87, 19.0, 19.32, 19.4, 19.46, 19.75,
+            19.86, 20.15, 20.51, 20.57, 20.74
           ]
         }
       ]
@@ -352,7 +479,7 @@
       "title": "movie:10437",
       "clip": "telenecos-arturo-loco",
       "startsAtSeconds": 7123,
-      "loudness": "878695788877755676567999897788899732177777577877895679979",
+      "loudness": "8786957888777556765679998977888997321788775778778956799799997324788686998966888885988988889978587462675717898669999998863889778988996777999888764375897879989998787984262",
       "lines": [
         {
           "host": "arturo-gonzalez-campos",
@@ -361,6 +488,19 @@
           "starts": [
             0.02, 2.36, 2.63, 2.89, 2.96, 3.7, 3.81, 3.93, 4.22, 4.77, 4.96,
             5.02, 5.22, 5.35, 5.43, 5.53
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Juan. Bueno, pero desarróllala tú si quieres, Javi... eh, Juan.",
+          "starts": [5.78, 8.0, 8.17, 8.7, 9.23, 9.37, 9.48, 9.72, 10.05, 10.27]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Arturo es como una madre. Arturo confunde los nombres de sus hijos.",
+          "starts": [
+            12.99, 13.36, 13.5, 13.7, 14.03, 14.57, 15.02, 15.42, 15.55, 15.85,
+            15.93, 16.14
           ]
         }
       ]
