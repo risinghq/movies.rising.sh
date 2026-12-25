@@ -11,7 +11,7 @@
       "title": "movie:626",
       "clip": "perro-juan-minutos",
       "startsAtSeconds": 3482,
-      "loudness": "898779898777787878775678898986546998998744699899888788888776868699998756688798442297588798599633553899877564436538989788797697877444",
+      "loudness": "888779898777787878775678898986546998998744699799888788888776867699998756688798442297588797599633553899877564436538989788797697877444797845",
       "lines": [
         {
           "host": "juan-gomez-jurado",
@@ -28,18 +28,20 @@
     },
     {
       "title": "movie:626",
-      "context": "Comparada con La edad de oro.",
+      "context": "Sobre La edad de oro, comparada con El perro andaluz.",
       "clip": "perro-rodrigo-fuerza",
-      "startsAtSeconds": 3636,
-      "loudness": "788889889959788688888788899698767449999788877887888885534342",
+      "startsAtSeconds": 3632,
+      "loudness": "68888889888888986354469994888998898788889889858788688888788899688767449898788877787888885433332762",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Me parece que tiene menos fuerza que El perro andaluz, que hay una fuerza destructiva inmediata que tiene El perro andaluz.",
+          "text": "Llega más lejos, según en qué sentido. Y a la vez, por ejemplo, a mí en lo personal me parece que tiene menos fuerza que El perro andaluz, que hay una fuerza destructiva inmediata que tiene El perro andaluz.",
           "starts": [
-            0.02, 0.14, 0.3, 0.38, 0.76, 1.05, 1.39, 1.47, 1.53, 1.74, 2.12,
-            2.21, 2.32, 2.48, 2.92, 3.84, 4.46, 4.56, 4.71, 4.77, 4.98
+            0.02, 0.31, 0.54, 0.85, 0.95, 1.04, 1.12, 2.17, 2.24, 2.3, 2.39,
+            2.53, 2.65, 2.82, 2.88, 2.98, 3.08, 3.17, 3.52, 3.64, 3.8, 3.88,
+            4.26, 4.55, 4.89, 4.97, 5.03, 5.24, 5.62, 5.71, 5.82, 5.98, 6.42,
+            7.34, 7.96, 8.06, 8.21, 8.27, 8.48
           ]
         }
       ]
@@ -47,17 +49,19 @@
     {
       "title": "movie:5729",
       "clip": "oro-rodrigo-escopeta",
-      "startsAtSeconds": 3658,
-      "loudness": "8968988799888878779969888888698869998988888866589989899988555459869998788888697889588476888989588764432",
+      "startsAtSeconds": 3655,
+      "loudness": "788765567999889898888885885998888888887878988988888888878898988888875669988899988854537984989786997879878877847588988868866444799867887977875989989989976969997899888675544252",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Un padre está bromeando con su hijo hasta que el hijo le tira el cigarro que está liando, y el padre, en justa proporción, coge una escopeta y lo mata.",
+          "text": "Como ese momento en que un padre está bromeando con su hijo hasta que el hijo le tira el cigarro que está liando, y el padre, en justa proporción, coge una escopeta y lo mata. Pero eso es comprensible. Y lo muestra de esta manera y sigue adelante.",
           "starts": [
-            0.02, 0.31, 0.63, 0.87, 1.42, 1.66, 1.88, 2.27, 2.52, 2.62, 2.71,
-            2.95, 3.18, 3.85, 4.72, 5.05, 5.13, 5.32, 6.27, 6.4, 6.51, 6.87,
-            6.97, 7.3, 7.85, 8.06, 8.64, 9.08, 9.14, 9.24
+            0.8, 1.02, 1.2, 1.83, 1.98, 2.39, 2.68, 3.0, 3.24, 3.79, 4.03, 4.25,
+            4.64, 4.89, 4.99, 5.08, 5.32, 5.55, 6.22, 7.09, 7.42, 7.5, 7.69,
+            8.64, 8.77, 8.88, 9.24, 9.34, 9.67, 10.22, 10.43, 11.01, 11.45,
+            11.51, 11.61, 13.14, 13.26, 13.38, 13.45, 14.26, 14.35, 14.5, 15.31,
+            15.37, 15.55, 15.75, 15.83, 16.13
           ]
         }
       ]
@@ -65,17 +69,24 @@
     {
       "title": "movie:5729",
       "clip": "oro-juan-papa",
-      "startsAtSeconds": 3745,
-      "loudness": "68999857999888997557989999864596898886978887998876778978788777888877787877775437989688877787",
+      "startsAtSeconds": 3743,
+      "loudness": "6876788697985975447689988489997889865489799988545977988859788888988767798787887688788876878777733489886878677879999876543543779997776456543231",
       "lines": [
         {
           "host": "juan-gomez-jurado",
           "main": true,
-          "text": "Su madre, muy asustada, viajó a Roma y pidió entrevistarse con el Papa para intentar detener esa excomunión, porque ya no podía entender que un hijo suyo fuera excomulgado.",
+          "text": "Cuando empezó a escucharse esto, su madre, muy asustada, viajó a Roma y pidió entrevistarse con el Papa para intentar detener esa excomunión, porque ya no podía entender que un hijo suyo fuera excomulgado.",
           "starts": [
-            0.02, 0.19, 0.74, 1.11, 2.03, 2.32, 2.44, 3.01, 3.1, 3.42, 4.06,
-            4.18, 4.29, 4.62, 4.82, 5.48, 5.81, 6.01, 6.49, 6.68, 6.74, 6.87,
-            7.21, 7.94, 8.03, 8.09, 8.29, 8.6, 8.91
+            0.02, 0.26, 0.5, 0.56, 1.1, 1.9, 2.07, 2.62, 2.99, 3.91, 4.2, 4.32,
+            4.89, 4.98, 5.3, 5.94, 6.06, 6.17, 6.5, 6.7, 7.36, 7.69, 7.89, 8.37,
+            8.56, 8.62, 8.75, 9.09, 9.82, 9.91, 9.97, 10.17, 10.48, 10.78
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "¿Fue con el notario? Eso ya no lo sabemos.",
+          "starts": [
+            11.09, 11.16, 11.29, 11.39, 12.46, 12.66, 12.78, 12.88, 12.96
           ]
         }
       ]
@@ -83,18 +94,27 @@
     {
       "title": "movie:91",
       "clip": "hurdes-cansado-tesis",
-      "startsAtSeconds": 3913,
-      "loudness": "788899979965868869866686888798778779888867778588898886588877989888776866465545599885688999897979889955789989678",
+      "startsAtSeconds": 3910,
+      "loudness": "66989988998488878887898998988888898877788988798578688687567777877986777798788677774788987755888779888877757655655456998857789998959798898457899787786589879988998788898774",
       "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "Es una obra que no dice una verdad desde el primer fotograma hasta el último.",
+          "starts": [
+            0.02, 0.19, 0.41, 1.17, 1.28, 1.45, 1.64, 1.83, 2.27, 2.47, 2.54,
+            2.79, 3.2, 3.36, 3.45
+          ]
+        },
         {
           "host": "javier-cansado",
           "main": true,
-          "text": "El conflicto con los documentales es pensar que es una hipótesis, y los documentales no son hipótesis, son tesis. O sea, dice: «Bueno, vamos a ver qué ocurre». No, no, no. Tú sabes lo que quieres contar.",
+          "text": "El conflicto con los documentales es pensar que es una hipótesis, y los documentales no son hipótesis, son tesis. O sea, dice: «Bueno, vamos a ver qué ocurre». No, no, no. Tú sabes lo que quieres contar. O sea, a priori sabes lo que quieres contar.",
           "starts": [
-            0.02, 0.16, 0.39, 0.47, 0.55, 0.96, 1.08, 2.16, 2.49, 4.74, 4.85,
-            5.49, 5.6, 5.76, 6.14, 6.24, 6.3, 6.69, 6.84, 7.89, 7.95, 8.48,
-            8.67, 8.85, 9.07, 9.13, 9.23, 9.36, 9.69, 9.79, 9.88, 10.23, 10.3,
-            10.5, 10.58, 10.68, 10.89
+            3.7, 3.84, 4.07, 4.15, 4.23, 4.64, 4.76, 5.84, 6.17, 8.42, 8.53,
+            9.17, 9.28, 9.44, 9.82, 9.92, 9.98, 10.37, 10.52, 11.57, 11.63,
+            12.16, 12.35, 12.53, 12.75, 12.81, 12.91, 13.04, 13.37, 13.47,
+            13.56, 13.91, 13.98, 14.18, 14.26, 14.36, 14.57, 14.83, 15.04,
+            15.21, 15.3, 15.68, 15.86, 15.92, 15.98, 16.15
           ]
         }
       ]
@@ -103,17 +123,18 @@
       "title": "movie:91",
       "context": "Sobre la voz en off de los reportajes.",
       "clip": "hurdes-rodrigo-coche",
-      "startsAtSeconds": 3989,
-      "loudness": "775869798988886887755997897898554343498887789887868656888786645356",
+      "startsAtSeconds": 3986,
+      "loudness": "8987898888858888888888878898886889976788767889898978886888556978888898544244895987699788777658888877445465660",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "He visto un coche de lejos y unas cabezas. La voz en off te ha convencido de que has visto según qué cosas.",
+          "text": "La gente juraba que había visto cómo en un coche hacían un intercambio de pruebas por dinero, y dice: «No, he visto un coche de lejos y unas cabezas». La voz en off te ha convencido de que has visto según qué cosas.",
           "starts": [
-            0.02, 0.11, 0.33, 0.44, 0.82, 0.9, 1.25, 1.31, 1.46, 2.35, 2.5,
-            2.69, 2.75, 3.7, 3.79, 3.86, 4.51, 4.58, 4.66, 4.79, 5.27, 5.61,
-            5.72
+            0.02, 0.1, 0.35, 0.72, 0.79, 1.0, 1.25, 1.42, 1.49, 1.61, 1.84,
+            2.05, 2.16, 2.66, 2.73, 3.06, 3.24, 3.51, 3.59, 3.76, 3.97, 4.06,
+            4.28, 4.39, 4.77, 4.85, 5.2, 5.26, 5.41, 6.3, 6.45, 6.64, 6.7, 7.65,
+            7.74, 7.81, 8.46, 8.53, 8.61, 8.74, 9.22, 9.56, 9.67
           ]
         }
       ]
@@ -121,16 +142,18 @@
     {
       "title": "movie:800",
       "clip": "olvidados-rodrigo-sueno",
-      "startsAtSeconds": 5258,
-      "loudness": "58699889796688888988888687",
+      "startsAtSeconds": 5255,
+      "loudness": "79867765988888888889876688888989675988788856878788888877769856869989989897444449898957678889779885877640",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Si nos queda la peli corta, no pasa nada, porque metemos un sueño.",
+          "text": "Solo que tiene ese sueño a cámara lenta. Y además él siempre decía: «Si nos queda la peli corta, no pasa nada, porque metemos un sueño». Él siempre quería... o tambores. Él siempre quería meter sueño.",
           "starts": [
-            0.02, 0.14, 0.26, 0.41, 0.49, 0.65, 1.14, 1.36, 1.6, 1.74, 1.88,
-            2.19, 2.29
+            0.02, 0.25, 0.34, 0.54, 0.69, 1.24, 1.3, 1.68, 2.42, 2.48, 2.7,
+            2.77, 3.03, 3.2, 3.32, 3.44, 3.59, 3.67, 3.83, 4.32, 4.54, 4.78,
+            4.92, 5.06, 5.37, 5.47, 6.15, 6.29, 6.61, 6.75, 6.84, 7.91, 8.06,
+            8.86, 9.1, 9.37
           ]
         }
       ]
@@ -138,17 +161,19 @@
     {
       "title": "movie:800",
       "clip": "olvidados-rodrigo-orquesta",
-      "startsAtSeconds": 5184,
-      "loudness": "888999968868999876888868784779979985778888888779777864546788677989996869796897",
+      "startsAtSeconds": 5178,
+      "loudness": "78888778998879759998544444987888988869887886686788689799785555469887889987885999878788887878578988897677889988868868775546577877998999688978789788679883448998999997979698978988898897864",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Cruzando un solar en el que se ve un edificio en construcción al fondo, y él dice que le hubiera gustado poner 150 músicos en silencio.",
+          "text": "Hay un momento en que se ve a dos de estos desposeídos de todo cruzando un solar en el que se ve un edificio en construcción al fondo, y él dice que le hubiera gustado poner 150 músicos en silencio interpretando para ese momento, al fondo, en una panorámica.",
           "starts": [
-            0.02, 0.77, 1.02, 1.41, 1.51, 1.61, 1.7, 1.86, 1.95, 2.09, 2.4,
-            2.47, 3.03, 3.1, 3.74, 3.81, 3.91, 4.09, 4.16, 4.22, 4.48, 4.85,
-            5.58, 6.58, 7.29, 7.38
+            0.02, 0.11, 0.27, 0.48, 0.55, 0.63, 0.78, 0.9, 1.05, 1.26, 1.38,
+            2.74, 3.54, 3.61, 6.59, 7.34, 7.59, 7.98, 8.08, 8.18, 8.27, 8.43,
+            8.52, 8.66, 8.97, 9.04, 9.6, 9.67, 10.31, 10.38, 10.48, 10.66,
+            10.73, 10.79, 11.05, 11.42, 12.15, 13.15, 13.86, 13.95, 14.42,
+            15.45, 15.61, 15.83, 16.55, 16.71, 17.1, 17.22, 17.38
           ]
         }
       ]
@@ -156,17 +181,18 @@
     {
       "title": "movie:800",
       "clip": "olvidados-arturo-neorrealismo",
-      "startsAtSeconds": 5243,
-      "loudness": "8899698988987888788999888788786988887898579889999987878894448688888798888686799687898",
+      "startsAtSeconds": 5240,
+      "loudness": "7788699844798869987549998879857899797988888888788899988798876988868799659988999987878895447778887887888586788887888888897799789955797868878889888762",
       "lines": [
         {
           "host": "arturo-gonzalez-campos",
           "main": true,
-          "text": "Mucho más cerca del neorrealismo italiano, porque a él le impresionó muchísimo Ladrón de bicicletas, por ejemplo, y mucho más cerca que de su propio surrealismo.",
+          "text": "Cuenta la historia de unos chavales, mucho más cerca del neorrealismo italiano, porque a él le impresionó muchísimo Ladrón de bicicletas, por ejemplo, y mucho más cerca que de su propio surrealismo. Yo creo que la película le quedó más bien neorrealista.",
           "starts": [
-            0.02, 0.28, 0.44, 0.78, 0.97, 1.82, 2.39, 2.52, 2.62, 2.73, 2.8,
-            3.3, 4.21, 4.54, 4.61, 5.15, 5.3, 5.98, 6.26, 6.48, 6.61, 6.89,
-            7.06, 7.49, 7.65, 7.92
+            0.02, 0.29, 0.36, 1.07, 1.18, 1.43, 3.05, 3.31, 3.47, 3.81, 4.0,
+            4.85, 5.42, 5.55, 5.65, 5.76, 5.83, 6.33, 7.24, 7.57, 7.64, 8.18,
+            8.33, 9.01, 9.29, 9.51, 9.64, 9.92, 10.09, 10.52, 10.68, 10.95,
+            11.61, 11.7, 11.79, 12.03, 12.12, 12.37, 12.46, 13.05, 13.27, 13.5
           ]
         }
       ]
@@ -174,16 +200,19 @@
     {
       "title": "movie:29264",
       "clip": "angel-rodrigo-porque",
-      "startsAtSeconds": 6255,
-      "loudness": "98898796989888987434365466979779888999787778898745424",
+      "startsAtSeconds": 6252,
+      "loudness": "989978898858898755344427998897987999789985333564469898689989998878686988655338897985788879887655596689887479978755553886999987995898888876877979888433466666879879847889788877877969866779875879788758587768886878788868588878844544883540",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "¿Las razones por las que ellos están encerrados? Son, como sucede a menudo, una, que es porque sí.",
+          "text": "Porque es absolutamente fascinante. ¿Y las razones por las que ellos están encerrados? Son, como sucede a menudo, una, que es porque sí. Y nunca se explora, además, haya osos o haya corderos, que pueden ser usados fácilmente como metáforas y que él siempre usa, insisto, con la fuerza de la irracionalidad.",
           "starts": [
-            0.02, 0.18, 0.51, 0.64, 0.74, 0.87, 0.96, 1.09, 2.45, 2.76, 3.05,
-            3.34, 3.4, 3.68, 4.0, 4.11, 4.2, 4.53
+            0.02, 0.24, 0.35, 1.01, 2.36, 2.46, 2.62, 2.95, 3.08, 3.18, 3.31,
+            3.4, 3.53, 4.89, 5.2, 5.49, 5.78, 5.84, 6.12, 6.44, 6.55, 6.64,
+            6.97, 7.75, 7.83, 9.53, 9.76, 10.71, 11.99, 12.26, 12.88, 13.06,
+            14.04, 15.59, 15.7, 16.36, 16.54, 16.87, 17.33, 17.51, 18.26, 18.35,
+            18.63, 18.77, 19.14, 19.92, 20.39, 20.53, 20.6, 21.13, 21.2, 21.3
           ]
         }
       ]
@@ -191,30 +220,45 @@
     {
       "title": "movie:29264",
       "clip": "angel-rodrigo-carpenter",
-      "startsAtSeconds": 6133,
-      "loudness": "8798898899878888898766877",
+      "startsAtSeconds": 6132,
+      "loudness": "899989999677987978987787888887658779887764558975589766567998998998478978878887888788988578796656448698886533577888988678877788789885898879868868787887740",
       "lines": [
         {
           "host": "rodrigo-cortes",
+          "text": "El ángel exterminador",
+          "starts": [0.02, 0.13, 0.58]
+        },
+        {
+          "host": "rodrigo-cortes",
           "main": true,
-          "text": "Es la mejor película de John Carpenter de la historia.",
-          "starts": [0.02, 0.19, 0.28, 0.57, 0.97, 1.1, 1.31, 1.82, 1.89, 1.97]
+          "text": "es la mejor película de John Carpenter de la historia. Sin duda. Es una película que tiene muchísimo que ver con el cine fantástico y que es enormemente influyente en muchos creadores precisamente de este cine.",
+          "starts": [
+            1.03, 1.2, 1.29, 1.58, 1.98, 2.11, 2.32, 2.83, 2.9, 2.98, 3.52,
+            3.69, 4.44, 4.88, 5.75, 6.14, 6.25, 6.81, 7.52, 7.65, 7.78, 7.95,
+            8.15, 8.7, 9.83, 9.93, 10.24, 10.95, 11.59, 12.32, 12.41, 12.67,
+            13.12, 14.03, 14.13, 14.35
+          ]
         }
       ]
     },
     {
       "title": "movie:29264",
       "clip": "angel-arturo-catastrofes",
-      "startsAtSeconds": 6501,
-      "loudness": "8978789998989888879978885677887786887998988798",
+      "startsAtSeconds": 6498,
+      "loudness": "8688898888888989754688896777898886878878789888988779888968875577887776787898978897876479997877866887998748757888857788889888698878877898744788558879877477888974687777888954889996889976752330",
       "lines": [
         {
           "host": "arturo-gonzalez-campos",
           "main": true,
-          "text": "Que lo que quería era rodar una película de catástrofes, y que lo que pasa es que solo tenía una habitación.",
+          "text": "Él se plantea la película como una película de catástrofes. Él dice que lo que quería era rodar una película de catástrofes, y que lo que pasa es que solo tenía una habitación, ¿no? Pero lo que está sacando es que el ser humano, en condiciones extremas, se convierte en un animal y en un salvaje y en un lobo para el hombre.",
           "starts": [
-            0.02, 0.24, 0.38, 0.49, 0.72, 0.9, 1.18, 1.34, 1.68, 1.75, 2.65,
-            2.74, 2.87, 2.99, 3.09, 3.28, 3.35, 3.47, 3.67, 3.93, 4.04
+            0.02, 0.12, 0.26, 0.57, 0.67, 0.98, 1.13, 1.24, 2.02, 2.09, 2.79,
+            2.9, 3.59, 3.81, 3.95, 4.06, 4.29, 4.47, 4.75, 4.91, 5.25, 5.32,
+            6.22, 6.31, 6.44, 6.56, 6.66, 6.85, 6.92, 7.04, 7.24, 7.5, 7.61,
+            8.18, 8.71, 8.91, 9.04, 9.63, 9.83, 10.27, 10.46, 10.58, 10.7,
+            10.91, 11.61, 12.62, 13.17, 14.34, 14.51, 15.18, 15.31, 15.48,
+            16.04, 16.16, 16.26, 16.47, 17.22, 17.29, 17.38, 17.53, 17.74,
+            17.98, 18.08
           ]
         }
       ]
@@ -223,16 +267,19 @@
       "title": "movie:29264",
       "clip": "angel-juan-culebron",
       "startsAtSeconds": 6448,
-      "loudness": "488888587878895787458899888779768886877776789768754898977788875569698879878886788877966443",
+      "loudness": "488888588879895787458899988779769886877776789768754898987788875579698879878896788877966443365588445549997778733369774886776765337978868888679867699886777867767478876775645498778798644668988988775599888874645740",
       "lines": [
         {
           "host": "juan-gomez-jurado",
           "main": true,
-          "text": "Fíjate que los actores son malos, pero malos de solemnidad. O sea, tú los estás viendo y serían malos en un culebrón. En un culebrón llevarían los bocatas.",
+          "text": "Fíjate que los actores son malos, pero malos de solemnidad. O sea, tú los estás viendo y serían malos en un culebrón. En un culebrón llevarían los bocatas. Pero, aun así, lo que están haciendo... O sea, el conjunto de la película, a pesar de los pocos medios con los que lo rueda, está haciendo una película tan abrumadora.",
           "starts": [
             0.02, 0.32, 0.4, 0.55, 0.91, 1.09, 2.0, 2.14, 2.42, 2.48, 3.17,
             3.26, 3.33, 3.42, 3.55, 3.79, 3.94, 5.05, 5.35, 5.63, 5.7, 5.78,
-            6.71, 6.83, 6.98, 7.41, 8.14, 8.27
+            6.71, 6.83, 6.98, 7.41, 8.14, 8.27, 9.58, 10.04, 10.5, 11.28, 11.44,
+            11.56, 11.84, 12.82, 12.92, 12.98, 13.07, 13.66, 13.72, 13.81,
+            14.17, 14.23, 14.72, 14.79, 14.94, 15.22, 15.46, 17.39, 17.5, 17.61,
+            17.76, 18.5, 18.69, 18.91, 19.01, 19.6, 19.73
           ]
         }
       ]
@@ -241,7 +288,7 @@
       "title": "movie:29264",
       "clip": "angel-cansado-brindis",
       "startsAtSeconds": 6324,
-      "loudness": "48889988878678888679999888798958754779999997898999998878886877758987777534388445785354758977786987557977887877887576676799988788898787887999886788",
+      "loudness": "48889988878678888679999888798958754779999997898999998878886877758987777534388445785354758977786987557977887877887576676799988788898787887999886788987452",
       "lines": [
         {
           "host": "javier-cansado",
@@ -260,14 +307,23 @@
     {
       "title": "movie:4497",
       "clip": "viridiana-arturo-santidad",
-      "startsAtSeconds": 6682,
-      "loudness": "88668757997887876998888797997777776",
+      "startsAtSeconds": 6678,
+      "loudness": "78989887579988897799854588978878789966658889689984886779959778789987979889777777776554699989888987889888888877640",
       "lines": [
         {
           "host": "arturo-gonzalez-campos",
           "main": true,
-          "text": "La santidad pervertida por la realidad, de alguna manera.",
-          "starts": [0.02, 0.21, 1.15, 1.94, 2.1, 2.27, 2.82, 2.89, 3.14]
+          "text": "La vuelta de Buñuel a España. Y en el que de repente es también eso, ¿no? La santidad pervertida por la realidad, de alguna manera.",
+          "starts": [
+            0.02, 0.15, 0.54, 0.9, 1.26, 1.62, 2.39, 2.49, 2.58, 2.71, 3.08,
+            3.16, 3.78, 3.97, 4.32, 4.53, 4.66, 4.85, 5.79, 6.58, 6.74, 6.91,
+            7.46, 7.53, 7.78
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Viridiana tiene una especie de precursora, que es Nazarín.",
+          "starts": [8.38, 8.99, 9.12, 9.22, 9.52, 9.59, 10.11, 10.18, 10.26]
         }
       ]
     },
@@ -275,16 +331,34 @@
       "title": "movie:4497",
       "context": "Sobre la escena de la última cena.",
       "clip": "viridiana-rodrigo-pobres",
-      "startsAtSeconds": 6920,
-      "loudness": "8887979988986889889876688696679598884434",
+      "startsAtSeconds": 6916,
+      "loudness": "899997455898989964344488898888988878867598798889698886988998657878674999888644255334898988899988698788743498888977556999799689998888898879879989898888877899888869988887978787888788777987888873334698987768777898986630",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Tenía solamente nueve pobres y fue a mandar a buscar tres pobres más.",
+          "text": "Son improvisadas. Porque se le ocurrió en el último instante, tenía solamente nueve pobres y fue a mandar a buscar tres pobres más.",
           "starts": [
-            0.02, 0.28, 0.64, 0.87, 1.3, 1.36, 1.52, 1.59, 2.23, 2.4, 2.96, 3.1,
-            3.47
+            0.87, 1.07, 2.25, 2.42, 2.55, 2.62, 2.94, 3.02, 3.08, 3.38, 3.97,
+            4.23, 4.59, 4.82, 5.25, 5.31, 5.47, 5.54, 6.18, 6.35, 6.91, 7.05,
+            7.42
+          ]
+        },
+        {
+          "host": "javier-cansado",
+          "text": "«Para tener doce, traedme otros tres». «Anda, si tengo doce».",
+          "starts": [
+            8.45, 8.59, 8.87, 9.06, 9.45, 9.67, 10.59, 10.83, 10.92, 11.12
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Y así como en la película siempre había nueve, sacaron a tres rápidamente que no habían salido en toda la película para poder componer esa última cena envenenada.",
+          "starts": [
+            12.05, 12.18, 12.46, 12.67, 12.75, 12.85, 13.14, 13.33, 13.63,
+            13.95, 14.34, 14.4, 14.65, 15.28, 15.41, 15.51, 15.68, 15.96, 16.05,
+            16.22, 16.31, 16.68, 16.89, 17.17, 17.64, 18.38, 19.56, 20.29
           ]
         }
       ]
@@ -292,17 +366,18 @@
     {
       "title": "movie:4497",
       "clip": "viridiana-rodrigo-soberbia",
-      "startsAtSeconds": 6890,
-      "loudness": "86998754456765579999999887558888978897888787788898698975999888768898996798788877888987889888989888868777877777",
+      "startsAtSeconds": 6889,
+      "loudness": "8998599986887998645457655699998998876669698978988888877788896897969898887688899985988888858989888898879998988788688878887768887533768753",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Deseo de Viridiana de ser Jesucristo, de alguna manera. Y esa soberbia que la anima a la hora de llevar adelante la caridad de una forma absolutamente inútil.",
+          "text": "Con ese deseo de Viridiana de ser Jesucristo, de alguna manera. Y esa soberbia, de alguna manera, que la anima a la hora de llevar adelante la caridad de una forma absolutamente inútil, por otro lado.",
           "starts": [
-            0.02, 1.59, 1.73, 2.86, 2.94, 3.16, 3.9, 3.96, 4.27, 5.07, 5.19,
-            5.44, 7.02, 7.27, 7.39, 7.94, 8.04, 8.14, 8.44, 8.54, 8.81, 9.19,
-            9.29, 9.68, 9.74, 9.89, 10.09, 10.68
+            0.02, 0.23, 1.06, 2.63, 2.77, 3.9, 3.98, 4.2, 4.94, 5.0, 5.31, 6.11,
+            6.23, 6.48, 7.43, 7.49, 7.77, 8.06, 8.31, 8.43, 8.98, 9.08, 9.18,
+            9.48, 9.58, 9.85, 10.23, 10.33, 10.72, 10.78, 10.93, 11.13, 11.72,
+            12.04, 12.18, 12.38
           ]
         }
       ]
@@ -311,16 +386,18 @@
       "title": "movie:35124",
       "clip": "nazarin-rodrigo-precursora",
       "startsAtSeconds": 6712,
-      "loudness": "88979897778989786644453688668867775544855779898869899887888889988869868888",
+      "loudness": "88989897878989786744453689668867875544855779898869899887888889988869868888988888878887876988778689886787344349998878787878887878877541",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Nazarín es una película que sucede en México. Uno la percibe en España. No solo por su protagonista, que es Paco Rabal, sino todo su entorno.",
+          "text": "Nazarín es una película que sucede en México. Uno la percibe en España. No solo por su protagonista, que es Paco Rabal, sino todo su entorno, de alguna manera uno lo lleva, da igual si es a Castilla o a Toledo. Pero ahí es donde parece que está sucediendo todo.",
           "starts": [
             0.02, 0.31, 0.39, 0.48, 0.75, 0.83, 1.18, 1.31, 2.37, 2.53, 2.63,
             2.91, 2.99, 4.31, 4.41, 4.64, 4.78, 5.04, 5.66, 5.72, 5.81, 6.08,
-            6.36, 6.61, 6.88, 7.02
+            6.36, 6.61, 6.88, 7.02, 7.41, 7.47, 7.74, 8.12, 8.34, 8.45, 8.88,
+            8.95, 9.16, 9.25, 9.33, 9.39, 9.82, 9.95, 10.01, 10.88, 11.02,
+            11.11, 11.21, 11.38, 11.74, 11.82, 12.01, 12.58
           ]
         }
       ]
@@ -328,16 +405,19 @@
     {
       "title": "movie:35124",
       "clip": "nazarin-juan-brazo",
-      "startsAtSeconds": 6956,
-      "loudness": "9788988879986779998888898987887886899699868988898888888887898",
+      "startsAtSeconds": 6951,
+      "loudness": "799999986788888887887688887887454888868998899756458987898888887488998878888988797887789869976896988688888887888776746698878787578889968978766578987888766877666886420",
       "lines": [
         {
           "host": "juan-gomez-jurado",
           "main": true,
-          "text": "Del personaje Nazarín, que no da nunca su brazo a torcer, y del que al final tú acabas teniendo terribles dudas.",
+          "text": "Esa soberbia de Viridiana, que es, digamos, la evolución de esa soberbia del personaje Nazarín, que no da nunca su brazo a torcer, y del que al final tú acabas teniendo terribles dudas, porque sí que es una película, Nazarín, mucho más sutil en sus planteamientos.",
           "starts": [
-            0.02, 0.14, 0.71, 1.29, 1.41, 1.66, 1.76, 2.09, 2.25, 2.51, 2.57,
-            3.39, 3.54, 3.74, 3.92, 4.09, 4.49, 4.61, 4.91, 5.26, 5.79
+            0.02, 0.15, 1.04, 1.17, 1.69, 1.79, 1.87, 2.24, 2.35, 3.37, 3.44,
+            3.65, 5.07, 5.19, 5.76, 6.34, 6.46, 6.71, 6.81, 7.14, 7.3, 7.56,
+            7.62, 8.44, 8.59, 8.79, 8.97, 9.14, 9.54, 9.66, 9.96, 10.31, 10.84,
+            11.2, 11.78, 11.9, 11.96, 12.02, 12.13, 12.73, 13.22, 13.49, 14.61,
+            15.01, 15.1, 15.26
           ]
         }
       ]
@@ -345,16 +425,30 @@
     {
       "title": "movie:4593",
       "clip": "burguesia-arturo-cenar",
-      "startsAtSeconds": 7151,
-      "loudness": "78988789888798889886899989888798879887888889779887788855",
+      "startsAtSeconds": 7145,
+      "loudness": "889997999788798768688888787564875436969999755543459999988898979988879889978689998988879887987788788977978778885559969878885798888876978787553",
       "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "Tratando de hacer algo que no puede hacer, en este caso cenar.",
+          "starts": [
+            0.02, 0.42, 0.48, 0.68, 0.92, 1.07, 1.22, 1.53, 1.91, 1.99, 2.15,
+            2.37
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Gente que",
+          "starts": [5.0, 5.3]
+        },
         {
           "host": "arturo-gonzalez-campos",
           "main": true,
-          "text": "Intenta cenar junta y no lo consigue porque siempre pasa algo. Van al restaurante y se ha muerto el dueño del restaurante.",
+          "text": "intenta cenar junta y no lo consigue porque siempre pasa algo. Van al restaurante y se ha muerto el dueño del restaurante. Y es la inquietud, algo muy de los sueños.",
           "starts": [
-            0.02, 0.51, 0.86, 1.31, 1.44, 1.66, 1.76, 2.15, 2.39, 2.77, 3.05,
-            3.38, 3.52, 3.67, 4.05, 4.11, 4.19, 4.25, 4.51, 4.61, 4.86, 4.93
+            5.61, 6.1, 6.45, 6.9, 7.03, 7.25, 7.35, 7.74, 7.98, 8.36, 8.64,
+            8.97, 9.11, 9.26, 9.64, 9.7, 9.78, 9.84, 10.1, 10.2, 10.45, 10.52,
+            11.28, 11.41, 11.58, 11.72, 12.38, 12.61, 12.88, 12.94, 13.1
           ]
         }
       ]
@@ -362,16 +456,18 @@
     {
       "title": "movie:4593",
       "clip": "burguesia-rodrigo-comedia",
-      "startsAtSeconds": 7187,
-      "loudness": "9988986785886987567488869857787888777898975898986767799898888889876632",
+      "startsAtSeconds": 7185,
+      "loudness": "8888688768989988888653898999878788799865758987987668688988798899589998587859989897898997764219998887559878878886788988757885478888986797676",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Tiene tal imaginación, tal evocación y tal sentido del humor. La película se puede ver perfectamente como una comedia.",
+          "text": "El discreto encanto de la burguesía. Tiene tal imaginación, tal evocación y tal sentido del humor. La película se puede ver perfectamente como una comedia. Que para mí es como la gran despedida en la obra de Buñuel.",
           "starts": [
-            0.02, 0.18, 0.45, 1.24, 1.99, 2.72, 2.79, 2.98, 3.17, 3.37, 3.65,
-            3.78, 4.21, 4.37, 4.61, 4.87, 5.54, 5.73, 5.89
+            0.49, 0.73, 1.02, 1.22, 1.28, 1.37, 2.25, 2.41, 2.68, 3.47, 4.22,
+            4.95, 5.02, 5.21, 5.4, 5.6, 5.88, 6.01, 6.44, 6.6, 6.84, 7.1, 7.77,
+            7.96, 8.12, 9.29, 10.44, 10.59, 10.68, 10.78, 11.23, 11.44, 11.73,
+            12.49, 12.6, 12.68, 12.86, 13.43
           ]
         }
       ]

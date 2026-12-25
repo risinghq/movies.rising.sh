@@ -10,16 +10,31 @@
     {
       "title": "movie:578",
       "clip": "jaws-cansado-ingles",
-      "startsAtSeconds": 513,
-      "loudness": "9948648568886999756864658804874536797815",
+      "startsAtSeconds": 511,
+      "loudness": "5989876870069789486075678868897468635578148745367968258788864771489899969899857376899878899837587763107889978877889988989987778989864268854",
       "lines": [
         {
           "host": "javier-cansado",
           "main": true,
-          "text": "Yo decía: pero ¿por qué dicen Tiburón, si se llama Jaws la película?",
+          "text": "Y yo no sé inglés, ¿vale? Entonces yo decía: pero ¿por qué dicen Tiburón, si se llama Jaws la película?",
           "starts": [
-            0.02, 0.13, 0.48, 0.72, 0.9, 0.99, 1.24, 1.7, 2.28, 2.42, 2.83,
-            3.25, 3.39
+            0.02, 0.09, 0.18, 0.26, 0.35, 0.65, 1.1, 1.43, 1.54, 1.89, 2.13,
+            2.31, 2.4, 2.65, 3.11, 3.69, 3.83, 4.25, 4.66, 4.8
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Mandíbulas.",
+          "starts": [5.44]
+        },
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "Claro, Mandíbulas, pero yo pensaba, digo: ¿por qué me han puesto Tiburón? Porque para mí Jaws era la... Ah, vale, por favor. Al no saber inglés...",
+          "starts": [
+            6.53, 6.67, 7.14, 7.25, 7.33, 7.51, 8.07, 8.17, 8.25, 8.32, 8.4,
+            8.82, 9.23, 9.41, 9.51, 9.86, 10.21, 10.33, 10.53, 10.74, 11.01,
+            11.18, 11.65, 12.45, 12.54, 12.76
           ]
         }
       ]
@@ -27,16 +42,20 @@
     {
       "title": "movie:578",
       "clip": "jaws-rodrigo-encierras",
-      "startsAtSeconds": 783,
-      "loudness": "2976898898888789898798897646530100885066989957966",
+      "startsAtSeconds": 778,
+      "loudness": "63989898888799869769877886872967697777477978961220984897875998998888879888898997656421105883268989968966896899978888772111008598886885976769963346776798776207687687133320388755",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Cuando encierras a la gente en un sitio, inevitablemente la desnudas y la obligas a definirse.",
+          "text": "Los puedes encerrar en una diligencia, los puedes encerrar en un barco, los puedes encerrar en una caja de madera. Pero al final, cuando encierras a la gente en un sitio, inevitablemente la desnudas y la obligas a definirse. Y más cuando hay varios personajes que tienen que desvelar quiénes son por comparación y por oposición.",
           "starts": [
-            0.02, 0.28, 0.75, 0.81, 0.88, 1.14, 1.21, 1.29, 1.63, 2.32, 2.48,
-            3.38, 3.46, 3.79, 4.23, 4.31
+            0.02, 0.14, 0.41, 0.69, 0.78, 0.94, 1.4, 1.52, 1.72, 2.04, 2.15,
+            2.34, 2.67, 2.82, 3.1, 3.41, 3.49, 3.81, 4.14, 4.22, 5.0, 5.11,
+            5.19, 5.5, 5.76, 6.23, 6.29, 6.36, 6.62, 6.69, 6.77, 7.11, 7.8,
+            7.96, 8.86, 8.94, 9.27, 9.71, 9.79, 10.38, 10.46, 10.65, 10.88,
+            10.94, 11.19, 12.39, 12.49, 12.78, 12.92, 13.31, 13.61, 13.85,
+            14.53, 15.1, 15.16, 15.71
           ]
         }
       ]
@@ -45,16 +64,19 @@
       "title": "movie:578",
       "clip": "jaws-cansado-guerra",
       "startsAtSeconds": 1035,
-      "loudness": "5766167688877510077289565898884457758530565368837777762047987499955389999574897876488478786",
+      "loudness": "67662677888776100773996658999954577686305663788477887620479874999553899995848978765884787875558747996951068489998686986476685898845666778866578688637978436647978654154466568797831076699856654067975000",
       "lines": [
         {
           "host": "javier-cansado",
           "main": true,
-          "text": "Los personajes van a la guerra. O sea, los tres varones van a la guerra. Van a cazar el tiburón, pero es una escena de guerra.",
+          "text": "Los personajes van a la guerra. O sea, los tres varones van a la guerra. Van a cazar el tiburón, pero es una escena de guerra. O sea, cuando va la mujer a despedir a Roy Scheider, que se va a coger el barco para cazar al tiburón, es una escena de despedida de cuando se van al frente los varones a pelear.",
           "starts": [
             0.02, 0.45, 0.9, 1.0, 1.06, 1.12, 1.64, 1.7, 1.79, 1.94, 2.63, 3.28,
             3.41, 3.47, 3.55, 5.68, 5.79, 5.96, 7.35, 7.52, 7.85, 8.2, 8.33,
-            8.5, 8.76, 8.83
+            8.5, 8.76, 8.83, 9.1, 9.16, 9.32, 9.71, 9.8, 9.89, 10.51, 10.62,
+            11.06, 11.68, 12.3, 12.92, 13.02, 13.13, 13.19, 13.25, 13.45, 13.51,
+            13.8, 13.99, 14.23, 14.33, 14.76, 14.88, 14.95, 15.44, 15.55, 15.96,
+            16.89, 17.04, 17.16, 17.23, 17.29, 18.0, 18.18, 18.94, 19.11
           ]
         }
       ]
@@ -64,7 +86,7 @@
       "context": "Sobre los tres hombres del barco.",
       "clip": "jaws-juan-mar",
       "startsAtSeconds": 1275,
-      "loudness": "89898999610006898799774000067878665588985100000889776659788985000000000000677789740054649973265758985500066898374655468988387099983000067788687587617565578878765676758452000",
+      "loudness": "89898999610006898799774000067878665588985100000889776659788985000000000000677789740054649973265758985500066898374655468988387099983000067788687587617565578878765676758553000000",
       "lines": [
         {
           "host": "juan-gomez-jurado",
@@ -84,15 +106,19 @@
       "title": "movie:578",
       "clip": "jaws-rodrigo-bicho",
       "startsAtSeconds": 1535,
-      "loudness": "8767499899858888888779767866545",
+      "loudness": "7767498899858878788679767866545588367866768898769850111006996877699878789888701588986356782006469988865000379887888870766718688778976134377797888897796300044498677887899610006765774998977656398861002855300",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Cuando se puede enseñar el bicho, de hecho, a menudo se enseña demasiado pronto.",
+          "text": "Cuando se puede enseñar el bicho, de hecho, a menudo se enseña demasiado pronto. Se enseña desde el principio, desconociendo precisamente cuáles son los resortes del espectador, que quiere ver algo. Lo cual no significa que deba complacérsele de inmediato. Hay que jugar precisamente con eso. Hay que jugar con ese deseo, para subvertirlo, para aplazarlo.",
           "starts": [
             0.02, 0.27, 0.41, 0.62, 0.86, 0.97, 1.29, 1.35, 1.47, 1.53, 1.83,
-            1.92, 2.17, 2.57
+            1.92, 2.17, 2.57, 3.9, 4.01, 4.37, 4.5, 4.57, 5.82, 6.69, 7.15,
+            7.38, 7.48, 7.6, 8.31, 8.41, 9.31, 9.43, 9.8, 9.92, 10.67, 10.75,
+            10.87, 10.94, 11.35, 11.56, 11.8, 12.67, 12.73, 13.67, 13.77, 13.87,
+            14.16, 14.7, 14.89, 15.56, 15.62, 15.72, 15.99, 16.17, 16.44, 17.44,
+            17.67, 18.52, 18.77
           ]
         }
       ]
@@ -101,7 +127,7 @@
       "title": "movie:578",
       "clip": "jaws-juan-villano",
       "startsAtSeconds": 1663,
-      "loudness": "9999881886988859611099787689888876778877688750007999798899685877758769721598573185207667973576698977970000000",
+      "loudness": "999988188688885860009878767878886677886768875000788979788868577775776971159857318520665797246668897787000000036765650058566624999889997964119787998888400",
       "lines": [
         {
           "host": "juan-gomez-jurado",
@@ -112,24 +138,38 @@
             3.72, 3.93, 4.85, 4.98, 5.27, 5.38, 5.56, 5.77, 5.96, 6.24, 6.39,
             6.51, 7.32, 7.61, 8.54, 8.67, 9.16, 9.27, 9.39, 9.6, 9.76, 9.87
           ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Es un empecinado.",
+          "starts": [10.97, 11.1, 11.18]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Un empecinado. Que es la gran evolución de Duel.",
+          "starts": [
+            11.86, 11.97, 12.55, 12.65, 12.75, 12.87, 13.09, 14.24, 14.34
+          ]
         }
       ]
     },
     {
       "title": "movie:578",
       "clip": "jaws-juan-comedia",
-      "startsAtSeconds": 1681,
-      "loudness": "9899787789886679950000000888899878775888987855678698988860000048877558887899488996762788977788850000465777778668300",
+      "startsAtSeconds": 1679,
+      "loudness": "8788997198866620998665560099986787998856798400000009788996887848989687356788989888600000487765488869983889867557899777897400006667777886783007776677856851466777786565887677575334",
       "lines": [
         {
           "host": "juan-gomez-jurado",
           "main": true,
-          "text": "Él veía en su cabeza, veía una comedia. Y se dio cuenta poco a poco, a medida que iba rodando, de que las partes que había rodado como comedia las tenía que convertir en terror.",
+          "text": "Cuando Spielberg quiere hacer esta película, él veía en su cabeza, veía una comedia. Y se dio cuenta poco a poco, a medida que iba rodando, de que las partes que había rodado como comedia las tenía que convertir en terror. Y muchas veces al revés. Eso fue gracias al montaje de Verna Fields.",
           "starts": [
-            0.02, 0.17, 0.36, 0.46, 0.6, 0.92, 1.1, 1.24, 2.53, 2.62, 2.85,
-            3.14, 3.62, 3.91, 3.97, 4.52, 4.6, 4.91, 5.01, 5.14, 6.36, 6.46,
-            6.64, 6.86, 7.29, 8.54, 8.71, 8.92, 9.1, 10.06, 10.22, 10.42, 10.48,
-            10.81, 10.91
+            0.02, 0.24, 1.61, 1.76, 1.88, 2.05, 2.6, 2.75, 2.94, 3.04, 3.18,
+            3.5, 3.68, 3.82, 5.11, 5.2, 5.43, 5.72, 6.2, 6.49, 6.55, 7.1, 7.18,
+            7.49, 7.59, 7.72, 8.94, 9.04, 9.22, 9.44, 9.87, 11.12, 11.29, 11.5,
+            11.68, 12.64, 12.8, 13.0, 13.06, 13.39, 13.49, 14.13, 14.22, 14.58,
+            14.81, 14.98, 15.44, 15.59, 15.76, 16.11, 16.22, 16.7, 17.09, 17.47
           ]
         }
       ]
@@ -139,7 +179,7 @@
       "context": "Cuenta, en la voz de Spielberg, cómo le ofreció el papel a Steve McQueen.",
       "clip": "encuentros-juan-cervezas",
       "startsAtSeconds": 2822,
-      "loudness": "69899978788788898567010000004688965699788872898878976766667660029749972107969748756785767689777878741773865010002999888698764009999778767756886777556960000477768686599876510000000006799799970666478987788577766666841056958998633688754500000",
+      "loudness": "698999787887888985670100000046889756997888728988789767666676600297499721079697487567857676897778787417738650100029998886987640099997787677568867775569600004777686866998765100000000067997999706664789877885777666668410569589986336887545000000000",
       "lines": [
         {
           "host": "juan-gomez-jurado",
@@ -161,16 +201,20 @@
       "title": "movie:840",
       "clip": "encuentros-rodrigo-pure",
       "startsAtSeconds": 3284,
-      "loudness": "688789987877576306657758863778860576458744778987357688779975897765344",
+      "loudness": "68878998787757630665775886377896058645874477898735768777997589676534456489976755132259977858776775500004959889978988999766665576534565865688885888678721422258976676786000768868977784577879868286887846665463577540",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Tenemos la historia de alguien que abandona a su familia sin mirar atrás, sin dudarlo ni un segundo. Por un puré de patatas.",
+          "text": "Tenemos la historia de alguien que abandona a su familia sin mirar atrás, sin dudarlo ni un segundo. Por un puré de patatas. Un puré de patatas. Y no se arrepiente en absoluto. Y finalmente dice, además: «Me voy a Marte, a donde sea. Me dejéis en paz». Y eso es jodido. El propio Spielberg dice: «Si lo hubiera hecho después, no habría escrito a ese personaje».",
           "starts": [
             0.02, 0.22, 0.29, 0.59, 0.66, 0.87, 0.99, 1.69, 1.76, 1.89, 2.63,
             2.9, 3.29, 4.13, 4.37, 4.93, 5.05, 5.16, 5.56, 5.73, 5.91, 6.18,
-            6.25
+            6.25, 6.97, 7.12, 7.36, 7.46, 8.46, 8.59, 8.74, 8.85, 9.28, 9.35,
+            10.39, 10.51, 11.05, 11.21, 11.45, 11.6, 12.11, 12.61, 13.04, 13.12,
+            13.33, 13.79, 14.07, 14.55, 14.65, 15.66, 15.73, 15.89, 16.26,
+            17.02, 17.14, 17.41, 17.78, 18.14, 18.43, 18.53, 18.85, 19.03,
+            19.36, 19.53, 19.77, 20.05, 20.11, 20.19
           ]
         }
       ]
@@ -178,17 +222,30 @@
     {
       "title": "movie:840",
       "clip": "encuentros-rodrigo-dedos",
-      "startsAtSeconds": 3430,
-      "loudness": "79987988999888977720886888897988878684898988977653669989798887678787996100167455520",
+      "startsAtSeconds": 3423,
+      "loudness": "579998878886878757786565957898889987200777886500038687565000078899989899998998685029878899889888887769997988765526899888986777887859840006765554016878985640000687765",
       "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "text": "¿Y de dónde venía el sonido? Y todos señalan hacia arriba.",
+          "starts": [
+            0.02, 0.14, 0.23, 0.52, 0.69, 0.75, 1.09, 1.26, 1.42, 1.59, 1.75
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Eso es comedia. Eso es comedia. O sea,",
+          "starts": [3.89, 4.03, 4.12, 4.99, 5.1, 5.18, 6.09, 6.15]
+        },
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Tener a un tío arriba de un monte y decir «¿de dónde viene el mensaje?», y ver un montón de dedos en primer término, de repente, señalando al cielo. Eso es comedia.",
+          "text": "tener a un tío arriba de un monte y decir «¿de dónde viene el mensaje?», y ver un montón de dedos en primer término, de repente, señalando al cielo. Eso es comedia, sin cambiar el plano.",
           "starts": [
-            0.02, 0.23, 0.29, 0.46, 0.64, 1.0, 1.07, 1.36, 2.03, 2.12, 2.39,
-            2.51, 2.79, 3.25, 3.34, 3.81, 3.89, 3.98, 4.05, 4.42, 4.53, 5.04,
-            5.15, 5.44, 5.78, 5.89, 6.21, 6.67, 6.76, 7.49, 7.64, 7.72
+            6.28, 6.49, 6.55, 6.72, 6.9, 7.26, 7.33, 7.62, 8.29, 8.38, 8.65,
+            8.77, 9.05, 9.51, 9.6, 10.07, 10.15, 10.24, 10.31, 10.68, 10.79,
+            11.3, 11.41, 11.7, 12.04, 12.15, 12.47, 12.93, 13.02, 13.75, 13.9,
+            13.98, 14.58, 14.8, 15.09, 15.2
           ]
         }
       ]
@@ -196,14 +253,32 @@
     {
       "title": "movie:840",
       "clip": "encuentros-cansado-peor",
-      "startsAtSeconds": 3610,
-      "loudness": "89667988889968876101647878",
+      "startsAtSeconds": 3609,
+      "loudness": "998887897669888899688762005467787676969899989878454466655875969889899779986799799898985787885887888886741",
       "lines": [
         {
           "host": "javier-cansado",
+          "text": "Yo voy a decir una cosa:",
+          "starts": [0.02, 0.09, 0.15, 0.21, 0.35, 0.43]
+        },
+        {
+          "host": "javier-cansado",
           "main": true,
-          "text": "Yo, cuando llegué al programa, estaba malo. Ahora estoy peor.",
-          "starts": [0.02, 0.42, 0.66, 0.89, 0.96, 1.17, 1.43, 2.13, 2.25, 2.43]
+          "text": "yo, cuando llegué al programa, estaba malo. Ahora estoy peor.",
+          "starts": [0.63, 1.03, 1.27, 1.5, 1.57, 1.78, 2.04, 2.74, 2.86, 3.04]
+        },
+        {
+          "host": "javier-cansado",
+          "text": "¿Eh? No sé por qué.",
+          "starts": [3.28, 3.41, 3.51, 3.63, 3.72]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "No sé a qué es debido. No me extraña, Javi. Si yo estaba bien y me estoy poniendo malo.",
+          "starts": [
+            5.72, 5.82, 6.08, 6.14, 6.26, 6.35, 6.66, 6.78, 6.91, 7.45, 7.82,
+            7.93, 8.03, 8.38, 8.76, 9.39, 9.45, 9.51, 9.63
+          ]
         }
       ]
     },
@@ -211,7 +286,7 @@
       "title": "movie:840",
       "clip": "encuentros-juan-sombra",
       "startsAtSeconds": 4016,
-      "loudness": "56899674038789873000086889798987642000898787649877206968684605610999988788878878872200159799899987757986637310696764768756100",
+      "loudness": "56899674038789873000086889798987642000898787649877206968684605610999988788878878872200159799899987757986637310696764768756100286454",
       "lines": [
         {
           "host": "juan-gomez-jurado",
@@ -228,51 +303,73 @@
     },
     {
       "title": "movie:840",
-      "context": "Sobre la caja que Spielberg escondía en el rodaje para asustar al niño.",
+      "context": "Sobre las cajas que Spielberg escondía en el rodaje para sorprender al niño.",
       "clip": "encuentros-juan-gorila",
-      "startsAtSeconds": 4453,
-      "loudness": "65513443468778994207979878665458764464000000699978886746989577888620009750387047974000",
+      "startsAtSeconds": 4448,
+      "loudness": "794349988788500666768984589479720008878867888798454402332357667993106878767664447754353000000699878886746989577888620009750387047974000000999899850888874667989677610000005998499786789989860886556985000000274",
       "lines": [
         {
           "host": "juan-gomez-jurado",
           "main": true,
-          "text": "La levanta Spielberg y dentro hay un señor disfrazado de gorila. Y tú ves que la reacción del niño ¡es de pavor!",
+          "text": "Y luego se gira en la otra dirección, y en la otra caja de regalo, la levanta Spielberg y dentro hay un señor disfrazado de gorila. Y tú ves que la reacción del niño ¡es de pavor! Pero enseguida el gorila se quita la máscara. Y ve que es su amigo Gary, el maquillador.",
           "starts": [
-            0.02, 0.88, 1.23, 1.9, 2.0, 2.22, 2.29, 2.36, 2.67, 3.28, 3.39,
-            4.38, 4.47, 4.64, 4.88, 5.13, 5.27, 6.03, 6.18, 7.0, 7.55, 7.82
+            0.02, 0.47, 0.71, 0.87, 1.49, 1.65, 1.81, 2.5, 3.51, 3.6, 3.69,
+            3.78, 4.02, 4.32, 4.41, 4.92, 5.78, 6.13, 6.8, 6.9, 7.12, 7.19,
+            7.26, 7.57, 8.18, 8.29, 9.28, 9.37, 9.54, 9.78, 10.03, 10.17, 10.93,
+            11.08, 11.9, 12.45, 12.72, 13.79, 14.03, 14.72, 14.86, 15.19, 15.38,
+            15.67, 15.77, 17.08, 17.51, 17.68, 17.81, 17.97, 18.12, 18.46,
+            18.92, 19.1
           ]
         }
       ]
     },
     {
       "title": "movie:840",
+      "context": "El gorila resulta ser un amigo del niño.",
       "clip": "encuentros-rodrigo-valores",
-      "startsAtSeconds": 4474,
-      "loudness": "79978998999788897987768974379988388636879",
+      "startsAtSeconds": 4468,
+      "loudness": "8996877878889888987578998103899879788489887899989944269988898999788888897768885378988478644969899949888879889899965386868898987898998887776766656555541333",
       "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Que le quiere muchísimo porque es un niño de Navidad.",
+          "starts": [0.02, 0.17, 0.3, 0.56, 1.12, 1.25, 1.35, 1.47, 1.85, 1.94]
+        },
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Su sistema de valores se va al carajo en cinco minutos.",
+          "text": "Terrible, de ser niño. O sea, confusísimo ya. Su sistema de valores se va al carajo en cinco minutos.",
           "starts": [
-            0.02, 0.16, 0.62, 0.72, 1.12, 1.21, 1.29, 1.37, 1.8, 2.15, 2.69
+            2.77, 3.13, 3.21, 3.41, 3.83, 3.93, 4.0, 4.83, 5.34, 5.48, 5.94,
+            6.04, 6.44, 6.53, 6.61, 6.69, 7.12, 7.47, 8.01
+          ]
+        },
+        {
+          "host": "javier-cansado",
+          "text": "En una escena de una vida, ¿eh? «¿Que por qué soy yonqui?, me pregunta».",
+          "starts": [
+            9.5, 9.59, 9.74, 10.17, 10.49, 10.77, 11.06, 11.38, 11.7, 11.89,
+            12.07, 12.41, 12.75, 12.86
           ]
         }
       ]
     },
     {
       "title": "movie:55457",
+      "context": "Sobre Spielberg como productor.",
       "clip": "locos-rodrigo-beatles",
-      "startsAtSeconds": 4808,
-      "loudness": "6774269994546649998865563576366665799995110",
+      "startsAtSeconds": 4799,
+      "loudness": "98888995873658777467687516654166569854467866777776677758766787638397667888956430006775368995556658999866564477376676799996210657565",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Hace Locos por ellos, que es aquella historia de las fans que van a ver a los Beatles.",
+          "text": "Usa su poder para ayudar a gente que tiene talento afín. Está claro que Zemeckis es un hijo de Spielberg en muchos aspectos, también narrativos. Hace Locos por ellos, que es aquella historia de las fans que van a ver a los Beatles.",
           "starts": [
-            0.02, 0.22, 0.45, 0.62, 0.94, 1.03, 1.11, 1.36, 1.9, 2.26, 2.47,
-            2.82, 2.93, 3.05, 3.11, 3.2, 3.27, 3.46
+            0.02, 0.23, 0.39, 0.72, 1.07, 1.63, 1.71, 2.46, 2.54, 2.97, 3.31,
+            3.74, 3.98, 4.21, 4.52, 4.83, 4.94, 5.08, 5.31, 5.37, 5.68, 5.78,
+            6.23, 6.7, 6.96, 8.23, 8.43, 8.66, 8.83, 9.15, 9.24, 9.32, 9.57,
+            10.11, 10.47, 10.68, 11.03, 11.14, 11.26, 11.32, 11.41, 11.48, 11.67
           ]
         }
       ]
@@ -281,16 +378,19 @@
       "title": "movie:11519",
       "context": "Sobre lo que Spielberg creía de sí mismo entonces.",
       "clip": "1941-rodrigo-teflon",
-      "startsAtSeconds": 4791,
-      "loudness": "59698879735888688778988666655400",
+      "startsAtSeconds": 4787,
+      "loudness": "9974998677798500003798969679899875969688961787886887998876656340066776796887777737688768576877666666677677678842103006663",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Está hecho de teflón y cualquier cosa que él haga va a tener éxito.",
+          "text": "Él tiene la sensación, como él dice, literalmente, de que está hecho de teflón y que cualquier cosa que él haga va a tener éxito. Porque, en fin, es lo que le está diciendo la vida, que es una de las razones por las que decide hacer 1941.",
           "starts": [
-            0.02, 0.18, 0.39, 0.46, 1.06, 1.25, 1.58, 1.85, 1.95, 2.04, 2.21,
-            2.27, 2.33, 2.58
+            0.02, 0.42, 0.62, 0.73, 1.86, 2.09, 2.22, 2.65, 2.93, 3.21, 3.29,
+            3.45, 3.66, 3.73, 4.33, 4.41, 4.52, 4.85, 5.12, 5.22, 5.31, 5.48,
+            5.54, 5.6, 5.85, 6.49, 6.65, 6.72, 6.91, 6.99, 7.07, 7.15, 7.21,
+            7.39, 7.69, 7.83, 8.11, 8.18, 8.26, 8.35, 8.41, 8.54, 8.86, 8.98,
+            9.08, 9.2, 9.43, 10.14
           ]
         }
       ]
@@ -299,7 +399,7 @@
       "title": "movie:11519",
       "clip": "1941-juan-dios",
       "startsAtSeconds": 4948,
-      "loudness": "67563478879878872778988650057877985795002568877799998789977796974001",
+      "loudness": "77563478889878872779998650057877986795002668878799998789877796974002887785878899859858888871066787888666587766640",
       "lines": [
         {
           "host": "juan-gomez-jurado",
@@ -310,22 +410,33 @@
             2.78, 2.94, 3.03, 3.43, 3.56, 4.08, 4.19, 4.25, 4.51, 4.71, 4.84,
             5.13, 5.27, 5.36, 5.52, 5.68, 5.87, 6.05
           ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Bueno, él mismo lo ha dicho y yo le voy a llevar la contraria.",
+          "starts": [
+            6.83, 7.13, 7.56, 7.87, 7.96, 8.02, 9.31, 9.51, 9.66, 9.77, 9.88,
+            9.94, 10.14, 10.27
+          ]
         }
       ]
     },
     {
       "title": "movie:11519",
       "clip": "1941-cansado-belushi",
-      "startsAtSeconds": 5095,
-      "loudness": "79987997879858989876676788777788666786678721104398988989899688866301110759",
+      "startsAtSeconds": 5092,
+      "loudness": "8978987858888776530089896788879978787489898766767877677885656766787211043888879888986888663001107597878788999988898999786697856766789866740011897542",
       "lines": [
         {
           "host": "javier-cansado",
           "main": true,
-          "text": "En un reparto en el que está John Belushi, que estaba en su momento cenital en su carrera, esperas una película desternillante.",
+          "text": "Yo creo que esta película está lastrada por John Belushi. Yo creo que en un reparto en el que está John Belushi, que estaba en su momento cenital en su carrera, esperas una película desternillante. Tienes una expectativa muy determinada que no se cumple, que no se cumple en absoluto.",
           "starts": [
-            0.02, 0.53, 0.63, 1.0, 1.06, 1.12, 1.18, 1.36, 1.61, 1.86, 1.94,
-            2.12, 2.18, 2.31, 2.64, 3.25, 3.69, 3.82, 4.63, 5.03, 5.45, 5.86
+            0.02, 0.11, 0.17, 0.33, 0.55, 0.68, 0.74, 1.05, 1.18, 1.58, 1.99,
+            2.08, 2.22, 2.52, 3.03, 3.13, 3.5, 3.56, 3.62, 3.68, 3.86, 4.11,
+            4.36, 4.44, 4.62, 4.68, 4.81, 5.14, 5.75, 6.19, 6.32, 7.13, 7.72,
+            7.95, 8.36, 9.97, 10.15, 10.24, 11.22, 11.33, 11.84, 11.96, 12.05,
+            12.16, 12.49, 12.61, 12.92, 13.03, 13.28, 13.35
           ]
         }
       ]
@@ -333,17 +444,20 @@
     {
       "title": "movie:11519",
       "clip": "1941-arturo-mala",
-      "startsAtSeconds": 5176,
-      "loudness": "98689898679899788614988969892878829978869869865839821008899899888788866866",
+      "startsAtSeconds": 5171,
+      "loudness": "799677977876889400578766886896103962000000000089679972029778988868889948750688888788587866986786977875571961004889979878876886686667568985866887559787400774889610088487858886600446541",
       "lines": [
         {
           "host": "arturo-gonzalez-campos",
           "main": true,
-          "text": "Cuando ves una película mala, es seguramente de la que más puedes sacar, de un gran director, es seguramente de la que más enseñanza puedes sacar.",
+          "text": "Una de las cosas que yo he aprendido con vosotros, que me habéis enseñado vosotros, es que cuando ves una película mala, es seguramente de la que más puedes sacar, de un gran director, es seguramente de la que más enseñanza puedes sacar. O sea, aquí hay un montón de cosas que veremos en Spielberg y este tío está probando.",
           "starts": [
-            0.02, 0.4, 0.56, 0.7, 1.11, 1.54, 1.9, 2.6, 2.67, 2.8, 2.98, 3.31,
-            3.65, 3.99, 4.06, 4.27, 4.67, 5.5, 5.61, 6.1, 6.16, 6.27, 6.36,
-            6.57, 7.03, 7.22
+            0.02, 0.18, 0.24, 0.34, 0.53, 0.61, 0.68, 0.74, 0.99, 1.11, 1.84,
+            1.94, 2.05, 2.24, 2.54, 3.28, 4.62, 5.59, 5.97, 6.13, 6.27, 6.68,
+            7.11, 7.47, 8.17, 8.24, 8.37, 8.55, 8.88, 9.22, 9.56, 9.63, 9.84,
+            10.24, 11.07, 11.18, 11.67, 11.73, 11.84, 11.93, 12.14, 12.6, 12.79,
+            13.04, 13.1, 13.28, 13.53, 13.65, 13.79, 14.21, 14.27, 14.55, 14.7,
+            15.33, 15.51, 16.31, 16.4, 16.59, 16.72, 16.91
           ]
         }
       ]
@@ -351,18 +465,20 @@
     {
       "title": "movie:11519",
       "clip": "1941-rodrigo-casa",
-      "startsAtSeconds": 5345,
-      "loudness": "959799578798786889889887969788879887777599775877758899886777697875899",
+      "startsAtSeconds": 5341,
+      "loudness": "989877976595663798627610997689269788886768887777788888769687787888757765887567677568878867676887756999981000098998857777897776520102887877888600983543000000898561",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Detrás de una explosión de una casa va a venir la de otra casa. Y cuando la casa ya parece que no se puede destrozar más, va a deslizarse hasta el barranco y va a caer.",
+          "text": "Todo lo que se puede destruir se destruye. Todo. Y detrás de una explosión de una casa va a venir la de otra casa. Y cuando la casa ya parece que no se puede destrozar más, va a deslizarse hasta el barranco y va a caer. Y todo a lo grande. Como si fueran dibujos animados. Solo que los dibujos animados no cuestan.",
           "starts": [
-            0.02, 0.35, 0.41, 0.68, 1.04, 1.1, 1.25, 1.53, 1.59, 1.65, 1.82,
-            2.01, 2.08, 2.31, 2.64, 2.7, 2.91, 3.0, 3.22, 3.35, 3.6, 3.69, 3.77,
-            3.89, 4.18, 4.63, 5.05, 5.11, 5.18, 5.72, 5.88, 6.12, 6.35, 6.41,
-            6.47, 6.53
+            0.02, 0.23, 0.32, 0.39, 0.51, 0.77, 1.12, 1.31, 2.0, 3.14, 3.25,
+            3.58, 3.64, 3.91, 4.27, 4.33, 4.48, 4.76, 4.82, 4.88, 5.05, 5.24,
+            5.31, 5.54, 5.87, 5.93, 6.14, 6.23, 6.45, 6.58, 6.83, 6.92, 7.0,
+            7.12, 7.41, 7.86, 8.28, 8.34, 8.41, 8.95, 9.11, 9.34, 9.58, 9.64,
+            9.7, 9.76, 10.21, 10.92, 11.04, 11.16, 11.33, 11.58, 11.74, 11.85,
+            12.1, 12.36, 13.13, 13.36, 13.43, 13.54, 13.72, 14.02, 14.37
           ]
         }
       ]
@@ -370,16 +486,23 @@
     {
       "title": "movie:11519",
       "clip": "1941-cansado-patatas",
-      "startsAtSeconds": 5734,
-      "loudness": "899989976888688998888775336367997897577788653130",
+      "startsAtSeconds": 5732,
+      "loudness": "787767988898898598989998998688868799888877532636799889867779876423057788988887767475743662688897489786678887556440",
       "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "La destrucción no te ha gustado nunca.",
+          "starts": [0.02, 0.14, 1.12, 1.24, 1.32, 1.4, 1.72]
+        },
         {
           "host": "javier-cansado",
           "main": true,
-          "text": "La destrucción me amarga un poco la vida. Sin embargo, en esta peli me la como con patatas.",
+          "text": "La destrucción me amarga un poco la vida. Sin embargo, en esta peli me la como con patatas. En esta peli me la como con patatas. Y me parece que destruyen poco, fíjate lo que te digo.",
           "starts": [
-            0.02, 0.11, 1.24, 1.35, 1.68, 1.77, 1.97, 2.08, 2.75, 2.91, 3.14,
-            3.2, 3.38, 3.66, 3.8, 3.9, 4.09, 4.22
+            1.93, 2.02, 3.15, 3.26, 3.59, 3.68, 3.88, 3.99, 4.66, 4.82, 5.05,
+            5.11, 5.29, 5.57, 5.71, 5.81, 6.0, 6.13, 6.72, 6.8, 6.87, 7.18,
+            7.27, 7.36, 7.55, 7.68, 9.04, 9.16, 9.25, 9.44, 9.52, 9.98, 10.26,
+            10.44, 10.51, 10.59, 10.7
           ]
         }
       ]
@@ -387,16 +510,17 @@
     {
       "title": "movie:11519",
       "clip": "1941-rodrigo-tren",
-      "startsAtSeconds": 5792,
-      "loudness": "9799968999999939597757808221048788968886797883",
+      "startsAtSeconds": 5786,
+      "loudness": "79798788789896457997987500089775877622089998973097988889978887678568589848988899728687628618120068788867887887681464440",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Una especie de tren eléctrico perfecto en el que haces explotar absolutamente todo.",
+          "text": "«Construyamos cosas enormes, muy caras, y reventémoslas». Pero nunca tanto como en 1941, que es una especie de tren eléctrico perfecto en el que haces explotar absolutamente todo.",
           "starts": [
-            0.02, 0.1, 0.43, 0.54, 1.15, 1.78, 2.97, 3.08, 3.17, 3.26, 3.46,
-            3.82, 4.34
+            0.02, 0.57, 0.84, 1.66, 1.93, 2.75, 2.86, 3.93, 4.12, 4.77, 5.1,
+            5.3, 5.94, 6.56, 6.63, 6.7, 6.78, 7.11, 7.22, 7.83, 8.46, 9.65,
+            9.76, 9.85, 9.94, 10.14, 10.5, 11.02
           ]
         }
       ]
@@ -405,35 +529,70 @@
       "title": "movie:85",
       "context": "Sobre la conversación de Spielberg y George Lucas.",
       "clip": "raiders-juan-arqueologo",
-      "startsAtSeconds": 6037,
-      "loudness": "79988988988875677788750001667559720000000024676868987688875974000",
+      "startsAtSeconds": 6030,
+      "loudness": "6777887888875596777776337899987788974789985105477778989998777366550009888797988886467777864000466645950000000003577785986768785895300002213654540445556889986833554663444565443379747648576689789755846959864695989978869896889998997782579574",
       "lines": [
         {
           "host": "juan-gomez-jurado",
           "main": true,
-          "text": "«Yo quiero hacer un James Bond». Y el otro responde: «Yo tengo una idea mejor. Tengo un James Bond que además es arqueólogo».",
+          "text": "Esta famosa anécdota que está tan sobada y tan contada, que están los dos en la playa y uno le dice al otro: «Yo quiero hacer un James Bond». Y el otro responde: «Yo tengo una idea mejor. Tengo un James Bond que además es arqueólogo».",
           "starts": [
-            0.02, 0.14, 0.24, 0.38, 0.49, 0.73, 0.93, 0.99, 1.05, 1.24, 1.58,
-            1.64, 2.58, 2.68, 2.9, 4.37, 4.54, 4.65, 4.94, 5.18, 5.29, 5.57,
-            5.67
+            0.02, 0.34, 0.73, 1.18, 1.26, 1.53, 2.35, 2.89, 2.98, 3.15, 4.51,
+            4.59, 4.82, 4.97, 5.12, 5.19, 5.31, 5.67, 5.75, 5.92, 6.02, 6.22,
+            6.32, 6.89, 7.01, 7.11, 7.25, 7.36, 7.6, 7.8, 7.86, 7.92, 8.11,
+            8.45, 8.51, 9.45, 9.55, 9.77, 11.24, 11.41, 11.52, 11.81, 12.05,
+            12.16, 12.44, 12.54
           ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Y así se escribe. «Que además es notario».",
+          "starts": [13.89, 13.98, 14.49, 14.77, 15.05, 15.13, 15.39, 15.52]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "«Y es de fincas».",
+          "starts": [17.64, 17.76, 19.87, 20.0]
+        },
+        {
+          "host": "javier-cansado",
+          "text": "Registrador de la propiedad.",
+          "starts": [21.59, 22.29, 22.43, 23.14]
         }
       ]
     },
     {
       "title": "movie:85",
       "clip": "raiders-juan-euripides",
-      "startsAtSeconds": 6142,
-      "loudness": "6567999886598897866406888988689699989876866678788879868876202",
+      "startsAtSeconds": 6135,
+      "loudness": "7897778888789787135788888777787858888776679986987888878866776665300064647899888589879886600888988689929994977786776889498968887510532289889889799977588988853",
       "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Esta película no se podría hacer hoy. A pesar de que se sigue haciendo.",
+          "starts": [
+            0.01, 0.02, 0.36, 0.45, 0.58, 0.93, 1.17, 2.07, 2.14, 2.44, 2.51,
+            2.59, 2.71, 2.93
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Pero cuando se estrenó",
+          "starts": [3.31, 3.47, 3.69, 3.81]
+        },
         {
           "host": "juan-gomez-jurado",
           "main": true,
-          "text": "La primera obra de Eurípides, que alguien dijo: «Esto en tiempos de Sófocles no».",
+          "text": "la primera obra de Eurípides, que alguien dijo: «Esto en tiempos de Sófocles no».",
           "starts": [
-            0.02, 0.16, 0.55, 1.04, 1.17, 2.13, 2.31, 2.67, 2.97, 4.19, 4.35,
-            4.65, 4.71, 5.34
+            6.98, 7.12, 7.51, 8.0, 8.13, 9.09, 9.27, 9.63, 9.93, 11.15, 11.31,
+            11.61, 11.67, 12.3
           ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Ojo, que él no hubiera permitido eso.",
+          "starts": [13.43, 13.75, 13.84, 14.27, 14.37, 14.62, 15.07]
         }
       ]
     },
@@ -441,16 +600,18 @@
       "title": "movie:85",
       "clip": "raiders-rodrigo-fungible",
       "startsAtSeconds": 6234,
-      "loudness": "8881999985625548665788778776577878777756620110789889786104876796107989777599841025996973",
+      "loudness": "899199998562554866578877877657787877775662011078988978610487679610798977759984102599697666620089998995077657575747996988665444841000598958679889868969579868777986600027698979156686385676600004755871048561",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Cuando toma material fungible, una película que debería ser una simple película de aventuras, de repente se convierte en la mejor película de aventuras de todos los tiempos.",
+          "text": "Cuando toma material fungible, una película que debería ser una simple película de aventuras, de repente se convierte en la mejor película de aventuras de todos los tiempos. Eso es. Y una vez más, por su capacidad como narrador. Esa facilidad casi insultante, absolutamente acomplejante de narrar.",
           "starts": [
             0.02, 0.39, 0.59, 0.87, 1.83, 1.97, 2.17, 2.28, 2.54, 2.86, 2.99,
             3.37, 3.71, 3.77, 4.59, 4.65, 4.88, 4.98, 5.78, 5.89, 5.97, 6.58,
-            7.15, 7.21, 8.11, 8.17, 8.37, 8.5
+            7.15, 7.21, 8.11, 8.17, 8.37, 8.5, 8.8, 9.0, 9.44, 9.53, 9.73, 9.87,
+            10.34, 10.49, 10.83, 11.6, 12.02, 13.29, 13.61, 14.63, 15.12, 16.68,
+            17.49, 19.2, 19.3
           ]
         }
       ]
@@ -459,7 +620,7 @@
       "title": "movie:85",
       "clip": "raiders-juan-jungla",
       "startsAtSeconds": 6351,
-      "loudness": "688998674278689866630877878756748998799600569989600056545654530000036659868789687442120776613217886898981000877897899867488866888797877297078858998888899887979400",
+      "loudness": "68899867427868986663087787875674899879960056998960005654565453000003665986878968744212077661321788689898100087789789986748886688879787729707885899888889988797940066240",
       "lines": [
         {
           "host": "juan-gomez-jurado",
@@ -479,17 +640,20 @@
       "title": "movie:85",
       "clip": "raiders-juan-camion",
       "startsAtSeconds": 6490,
-      "loudness": "568756788878623069998720498542000005988878987750867877889995998970058388877686677688677577872376615651250777686764531",
+      "loudness": "568756788878623069998720498542000005988878988750867877889995998970058388877686677688777577883376616651350777686774541785952588989878168788578999787766740065898857876878774656557643320",
       "lines": [
         {
           "host": "juan-gomez-jurado",
           "main": true,
-          "text": "Indy le agarra del brazo y le dice: «¿Un camión? ¡Qué camión!». Y lo siguiente que vemos es a él subiéndose a un caballo y haciendo la set piece que sea probablemente más grande de acción de la historia del cine.",
+          "text": "Indy le agarra del brazo y le dice: «¿Un camión? ¡Qué camión!». Y lo siguiente que vemos es a él subiéndose a un caballo y haciendo la set piece que sea probablemente más grande de acción de la historia del cine. O sea, arranca la música, vemos cómo la gente se va levantando a su paso y tú también te estás levantando en tu interior.",
           "starts": [
             0.02, 0.24, 0.32, 0.76, 0.88, 1.15, 1.21, 1.27, 1.66, 1.78, 2.48,
             2.59, 3.56, 3.65, 3.76, 4.14, 4.27, 4.82, 4.99, 5.06, 5.19, 5.68,
             5.76, 5.95, 6.72, 6.84, 7.19, 7.28, 7.55, 7.79, 7.93, 8.12, 8.56,
-            8.79, 9.86, 10.26, 10.61, 10.67, 10.73, 10.98, 11.05
+            8.79, 9.86, 10.26, 10.61, 10.67, 10.73, 10.98, 11.05, 11.72, 11.79,
+            12.24, 12.64, 12.75, 13.34, 13.54, 13.73, 13.81, 14.06, 14.18,
+            14.26, 14.61, 14.67, 14.79, 15.42, 15.51, 15.64, 15.87, 15.96, 16.2,
+            16.71, 16.82, 17.31
           ]
         }
       ]
