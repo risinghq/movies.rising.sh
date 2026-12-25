@@ -1,20 +1,22 @@
 {
   "durationSeconds": 7576,
-  "hosts": ["rodrigo-cortes", "juan-gomez-jurado"],
+  "hosts": ["rodrigo-cortes", "juan-gomez-jurado", "javier-cansado"],
   "quotes": [
     {
       "title": "movie:609",
       "clip": "poltergeist-rodrigo-persona",
       "startsAtSeconds": 2003,
-      "loudness": "539798899969946547877667777897200007888565666320013",
+      "loudness": "5397988999699475478877677878972000178885656663300138981000069869987998640888878778787877866886201646776666777674100",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "El poltergeist en realidad está asociado, como decíamos el otro día, a una persona, no a un lugar.",
+          "text": "El poltergeist en realidad está asociado, como decíamos el otro día, a una persona, no a un lugar. Entonces, teóricamente, algo que no sucede en la película, es esto asociado a una niña. En la película sería Carol Anne.",
           "starts": [
             0.02, 0.21, 0.61, 0.72, 0.98, 1.41, 1.96, 2.16, 2.46, 2.52, 2.78,
-            3.48, 3.57, 3.77, 4.18, 4.26, 4.32, 4.4
+            3.48, 3.57, 3.77, 4.18, 4.26, 4.32, 4.4, 5.15, 6.22, 7.28, 7.45,
+            7.53, 7.61, 7.86, 7.93, 8.04, 8.37, 8.48, 8.57, 8.93, 9.0, 9.06,
+            9.67, 9.73, 9.83, 10.12, 10.38, 10.97
           ]
         }
       ]
@@ -22,16 +24,17 @@
     {
       "title": "movie:609",
       "clip": "poltergeist-rodrigo-cocina",
-      "startsAtSeconds": 2207,
-      "loudness": "67788985759998888888677887685876556666559999",
+      "startsAtSeconds": 2204,
+      "loudness": "655676897776569997652099978879876778898574899888888877778767677755666555899997887688862210787750",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Se van de la cocina y nada más volver la cámara, de repente, forma de una pirámide.",
+          "text": "La parte divertida, por otro lado, de la película. Cuando de repente se van de la cocina y nada más volver la cámara, de repente, forma de una pirámide, se mueve la taza.",
           "starts": [
-            0.02, 0.24, 0.45, 0.53, 0.71, 1.2, 1.27, 1.51, 1.68, 1.94, 2.07,
-            2.48, 2.6, 3.34, 3.62, 3.69, 3.84
+            0.02, 0.1, 0.37, 0.79, 0.89, 1.04, 1.11, 1.17, 1.27, 2.2, 2.43, 2.5,
+            2.78, 3.45, 3.66, 3.74, 3.92, 4.41, 4.48, 4.72, 4.89, 5.15, 5.28,
+            5.69, 5.81, 6.55, 6.83, 6.9, 7.05, 7.61, 7.76, 8.03, 8.15
           ]
         }
       ]
@@ -40,7 +43,7 @@
       "title": "movie:609",
       "clip": "poltergeist-rodrigo-chalet",
       "startsAtSeconds": 2288,
-      "loudness": "6999989786789740008978777555403110097979879898624884578898995885987778777654766787756566787775000006998689997987764656760000000979987776518865543467200686676798877777788677577852768987645",
+      "loudness": "6999989786789740008978777555403110097979879898624884578898995885987778777654766786756566787775000006998689997987764656760000000979987776518865543467200686676798877777788677577852768987645977740",
       "lines": [
         {
           "host": "rodrigo-cortes",
@@ -61,34 +64,37 @@
       "title": "movie:16372",
       "context": "Sobre Otra vuelta de tuerca, la novela de Henry James.",
       "clip": "inocentes-juan-cubos",
-      "startsAtSeconds": 5098,
-      "loudness": "7868888588349865276987888857861012141992000110997976878878760008777786787666721000",
+      "startsAtSeconds": 5096,
+      "loudness": "99999497997888676555400007858888987896098954089888889738740121259971000209969977888968740088784867986767610000000",
       "lines": [
         {
           "host": "juan-gomez-jurado",
           "main": true,
-          "text": "Le empieza a arrojar cubos y cubos de maldad encima, pero lo brillante de esa historia es su increíble sutileza.",
+          "text": "Ahora con esto lo vamos a llevar hacia la maldad, y le empieza a arrojar cubos y cubos de maldad encima, pero lo brillante de esa historia es su increíble sutileza.",
           "starts": [
-            0.02, 0.16, 0.5, 0.56, 1.15, 1.75, 1.83, 2.18, 2.24, 2.56, 3.68,
-            4.6, 5.04, 5.47, 5.53, 5.6, 6.31, 6.47, 6.74, 7.29
+            0.02, 0.19, 0.37, 0.81, 0.92, 1.15, 1.21, 1.38, 1.6, 1.72, 2.49,
+            2.76, 2.9, 3.24, 3.3, 3.89, 4.49, 4.57, 4.92, 4.98, 5.3, 6.42, 7.34,
+            7.78, 8.21, 8.27, 8.34, 9.05, 9.21, 9.48, 10.03
           ]
         }
       ]
     },
     {
       "title": "movie:16372",
+      "context": "Sobre el fantasma de Peter Quint.",
       "clip": "inocentes-rodrigo-bidon",
-      "startsAtSeconds": 5152,
-      "loudness": "589999711110697387998896988885003888988858830007887887787864765647763055655332230010",
+      "startsAtSeconds": 5150,
+      "loudness": "9989684976984878656526787476589999711110498587999797898886100887997778840007787888786873765657763036555333120010000",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Del mismo modo que el tiburón mejor hecho del mundo no puede competir contra el bidón amarillo que de repente emerge en la superficie.",
+          "text": "Ese otro Quint que uno tiene que inventarse. A eso me refiero. Del mismo modo que el tiburón mejor hecho del mundo no puede competir contra el bidón amarillo que de repente emerge en la superficie.",
           "starts": [
-            0.02, 0.11, 0.36, 1.24, 1.35, 1.51, 1.99, 2.25, 2.48, 2.6, 3.29,
-            3.44, 3.76, 4.69, 4.92, 5.05, 5.28, 5.95, 6.05, 6.17, 7.06, 7.36,
-            7.42, 7.51
+            0.02, 0.3, 0.61, 0.93, 1.04, 1.22, 1.43, 1.55, 2.13, 2.21, 2.33,
+            2.44, 2.84, 2.93, 3.18, 4.06, 4.17, 4.33, 4.81, 5.07, 5.3, 5.42,
+            6.11, 6.26, 6.58, 7.51, 7.74, 7.87, 8.1, 8.77, 8.87, 8.99, 9.88,
+            10.18, 10.24, 10.33
           ]
         }
       ]
@@ -98,7 +104,7 @@
       "context": "Sobre lo que un libro deja a la imaginación.",
       "clip": "inocentes-juan-mitad",
       "startsAtSeconds": 5213,
-      "loudness": "596997899969988797878978610667988988976674103864987865788988610377768957577886667977689986774128777789631314251468888377766898737632886998779711087998899998888878996873127574776699756010",
+      "loudness": "596997899969988797878978610667988988976674103864987865788988610377768957577886667977689986774128777789731314251468888377766898737632886998779711087999899998888879996873127574776699756110857620",
       "lines": [
         {
           "host": "juan-gomez-jurado",
@@ -118,16 +124,18 @@
     {
       "title": "movie:16372",
       "clip": "inocentes-rodrigo-evocacion",
-      "startsAtSeconds": 5284,
-      "loudness": "8999887766666771576555666598878300007797698865758977676515799875679862110485589889997948757799831678765076542874121",
+      "startsAtSeconds": 5278,
+      "loudness": "677277876686665295265521199987778988687896841106999939999888777777781687666667598868400007798798865768977776635699976669972210085689889998948757799942678765086642875122797605",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Todas esas resonancias psicológicas se mantienen absolutamente inaccesibles e intocadas porque juega precisamente por la vía de la evocación.",
+          "text": "Una vuelta de tuerca, posiblemente la mejor que se ha rodado, la de Jack Clayton. Sin embargo, todas esas resonancias psicológicas se mantienen absolutamente inaccesibles e intocadas, porque juega precisamente por la vía de la evocación.",
           "starts": [
-            0.02, 0.33, 1.63, 2.38, 3.6, 3.85, 4.62, 5.42, 6.21, 6.27, 7.35,
-            7.62, 7.95, 8.6, 8.96, 9.14, 9.86, 9.97, 10.42
+            0.02, 0.14, 0.48, 0.65, 0.82, 1.3, 1.4, 2.48, 2.58, 2.7, 3.0, 3.3,
+            3.46, 3.66, 4.18, 4.69, 4.85, 5.33, 5.64, 6.94, 7.69, 8.91, 9.16,
+            9.93, 10.72, 11.52, 11.58, 12.66, 12.93, 13.26, 13.91, 14.27, 14.45,
+            15.17, 15.28, 15.73
           ]
         }
       ]
@@ -136,15 +144,16 @@
       "title": "movie:1933",
       "clip": "otros-rodrigo-elegante",
       "startsAtSeconds": 6677,
-      "loudness": "7787887876699961010004999888788610888556787653276677677777775767664000788767458989953200",
+      "loudness": "7787887876699961010004999888788610888556787653276677677777775767664000788766448989852100578999751005667788746784635665667878430",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Es una aventura elegantísima, muy muy bien hecha y que funciona maravillosamente bien también la creación de suspense.",
+          "text": "Es una aventura elegantísima, muy muy bien hecha y que funciona maravillosamente bien también la creación de suspense. Y también es, en mi opinión, muy bonita.",
           "starts": [
             0.02, 0.08, 0.27, 0.64, 2.18, 2.42, 2.58, 2.75, 3.43, 3.56, 3.69,
-            4.68, 5.38, 5.54, 5.76, 5.85, 6.29, 7.58
+            4.68, 5.38, 5.54, 5.76, 5.85, 6.29, 7.58, 8.88, 8.94, 9.21, 9.59,
+            9.96, 10.07, 10.38, 10.84
           ]
         }
       ]
@@ -152,18 +161,26 @@
     {
       "title": "movie:1933",
       "clip": "otros-juan-peliculon",
-      "startsAtSeconds": 6733,
-      "loudness": "6778985589765788578889999998568967568888986879887798558848786987878588785768",
+      "startsAtSeconds": 6729,
+      "loudness": "879988688999788167567766556665200784879798679976589668899998979847987666868988698987789757877877896787748867577888862",
       "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "Está en Los otros y además, en mi opinión, de la mejor manera.",
+          "starts": [
+            0.02, 0.35, 0.51, 0.71, 1.08, 1.15, 1.65, 1.71, 1.78, 2.11, 2.18,
+            2.4, 2.71
+          ]
+        },
         {
           "host": "juan-gomez-jurado",
           "main": true,
           "text": "Es un peliculón, Los otros, ¿eh? Si alguien no lo ha visto, por favor, corred a poneros Los otros de Amenábar, que es una de las pelis más elegantes de la historia del cine español.",
           "starts": [
-            0.02, 0.23, 0.37, 1.15, 1.34, 1.71, 1.82, 1.97, 2.22, 2.31, 2.37,
-            2.43, 2.7, 2.83, 3.26, 3.69, 3.75, 4.15, 4.35, 4.66, 4.72, 5.18,
-            5.29, 5.39, 5.49, 5.55, 5.62, 5.88, 6.1, 6.57, 6.63, 6.69, 6.97,
-            7.04, 7.17
+            3.32, 3.79, 3.93, 4.71, 4.9, 5.27, 5.38, 5.53, 5.78, 5.87, 5.93,
+            5.99, 6.26, 6.39, 6.82, 7.25, 7.31, 7.71, 7.91, 8.22, 8.28, 8.74,
+            8.85, 8.95, 9.05, 9.11, 9.18, 9.44, 9.66, 10.13, 10.19, 10.25,
+            10.53, 10.6, 10.73
           ]
         }
       ]
@@ -171,34 +188,37 @@
     {
       "title": "movie:1933",
       "clip": "otros-rodrigo-hermano",
-      "startsAtSeconds": 6768,
-      "loudness": "878983678889889985000898879876668787777787",
+      "startsAtSeconds": 6762,
+      "loudness": "67889766789989888688547887897822099889897988842217889976892877993678889889985100898879876668786777786987587667675655308667531011053",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Perder a un hermano y ese fantasma, aunque no se te aparezca por las noches…",
+          "text": "Muchas veces el fantasma de algo es eso, es esa resonancia o esa presencia inquietante. Alguien puede, por ejemplo, perder a un hermano y ese fantasma, aunque no se te aparezca por las noches, se mantiene. La familia por siempre.",
           "starts": [
-            0.02, 0.61, 0.72, 1.05, 2.11, 2.19, 2.33, 3.0, 3.21, 3.28, 3.38,
-            3.46, 3.78, 3.88, 3.99
+            0.02, 0.29, 0.48, 0.56, 1.16, 1.27, 1.64, 1.84, 2.14, 2.24, 2.47,
+            3.3, 3.39, 3.55, 3.93, 4.9, 5.16, 5.38, 5.51, 5.93, 6.52, 6.63,
+            6.96, 8.02, 8.1, 8.24, 8.91, 9.12, 9.19, 9.29, 9.37, 9.69, 9.79,
+            9.9, 10.17, 10.26, 10.64, 10.77, 11.78, 11.97
           ]
         }
       ]
     },
     {
       "title": "movie:694",
-      "context": "Sobre la novela de Stephen King.",
+      "context": "Sobre Un saco de huesos, de Stephen King.",
       "clip": "resplandor-juan-hacha",
-      "startsAtSeconds": 5496,
-      "loudness": "59997765776989876865876523333687678765424543597455",
+      "startsAtSeconds": 5491,
+      "loudness": "98399899998677676545420001130008999600000008847557998897589987657779898758657765404336787778655235533884560540420",
       "lines": [
         {
           "host": "juan-gomez-jurado",
           "main": true,
-          "text": "Es una novela sobre una psicosis y un tío que acaba encerrado con un hacha en un hotel.",
+          "text": "Es mejor novela de fantasmas que El resplandor. Es porque El resplandor es una novela sobre una psicosis y un tío que acaba encerrado con un hacha en un hotel.",
           "starts": [
-            0.02, 0.13, 0.22, 0.43, 0.77, 0.91, 1.48, 1.54, 1.63, 1.79, 1.88,
-            2.29, 2.7, 3.11, 3.27, 3.58, 3.64, 4.63
+            0.02, 0.3, 0.7, 1.03, 1.1, 1.61, 1.7, 1.78, 4.31, 4.5, 4.62, 4.75,
+            5.65, 5.76, 5.85, 6.06, 6.4, 6.54, 7.11, 7.17, 7.26, 7.42, 7.51,
+            7.92, 8.33, 8.74, 8.9, 9.21, 9.27, 10.26
           ]
         }
       ]
@@ -207,34 +227,57 @@
       "title": "movie:694",
       "context": "Sobre las teorías en torno a la película.",
       "clip": "resplandor-juan-teoria",
-      "startsAtSeconds": 6820,
-      "loudness": "899979888836679997788664310000008279986777576887622888988867897786543212",
+      "startsAtSeconds": 6817,
+      "loudness": "998987677995777797556577675777777998999898888666779986887754200000075799967586778886307888888688887776433120897999888856773502348976785878858317797998878487620645427565443764530",
       "lines": [
+        {
+          "host": "javier-cansado",
+          "text": "Hay dos documentales. Uno es el 237, o sea, la habitación, y otro que es el…",
+          "starts": [
+            0.02, 0.13, 0.29, 0.75, 0.85, 0.98, 1.41, 1.83, 1.89, 1.95, 2.03,
+            2.48, 2.56, 2.77, 2.87, 2.98
+          ]
+        },
         {
           "host": "juan-gomez-jurado",
           "main": true,
-          "text": "Teoría loquísima que dice que si tú lees Reina roja, solo las páginas impares, ahí te encuentras los capítulos que quedan de Dragones.",
+          "text": "Hay una teoría loquísima que dice que si tú lees Reina roja, solo las páginas impares, ahí te encuentras los capítulos que quedan de Dragones.",
           "starts": [
-            0.02, 0.31, 0.79, 0.91, 1.16, 1.24, 1.38, 1.55, 1.84, 2.17, 3.38,
-            3.68, 3.84, 4.31, 5.07, 5.22, 5.31, 5.69, 5.83, 6.04, 6.24, 6.45,
-            6.51
+            3.25, 3.43, 3.55, 3.84, 4.32, 4.44, 4.69, 4.77, 4.91, 5.08, 5.37,
+            5.7, 6.91, 7.21, 7.37, 7.84, 8.6, 8.75, 8.84, 9.22, 9.36, 9.57,
+            9.77, 9.98, 10.04
           ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "A lo que yo iba, por fin, era a que me gustaría…",
+          "starts": [
+            10.79, 10.92, 11.03, 11.17, 11.35, 11.66, 11.82, 12.81, 13.15,
+            13.26, 13.7, 13.81
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "¿Has vuelto a oír risas en tu mente?",
+          "starts": [14.34, 14.49, 14.72, 14.88, 14.94, 15.2, 15.31, 15.38]
         }
       ]
     },
     {
       "title": "movie:6537",
       "clip": "orfanato-juan-huerfanos",
-      "startsAtSeconds": 7012,
-      "loudness": "89968899886797888777764432210010697986456420689865443100",
+      "startsAtSeconds": 7009,
+      "loudness": "8997878848877676765766567721079978889886697887677764431220010688987456430688865443101851076089997857638964000",
       "lines": [
         {
           "host": "juan-gomez-jurado",
           "main": true,
-          "text": "En El orfanato de Bayona salen fantasmas, pero no salen orfanatos. Lo siento muchísimo. O sea, ahí no hay huérfanos.",
+          "text": "Rodrigo se ha quejado de las películas de fantasmas en las que no salen fantasmas. En El orfanato de Bayona salen fantasmas, pero no salen orfanatos. Lo siento muchísimo. O sea, ahí no hay huérfanos. Y hablo desde la experiencia.",
           "starts": [
-            0.02, 0.14, 0.25, 0.67, 0.74, 1.1, 1.34, 1.74, 1.89, 1.97, 2.17,
-            3.34, 3.42, 3.72, 4.42, 4.48, 4.59, 4.68, 4.76, 4.85
+            0.02, 0.31, 0.4, 0.46, 0.68, 0.74, 0.85, 1.22, 1.3, 1.67, 1.74,
+            1.83, 1.91, 2.0, 2.24, 2.93, 3.05, 3.16, 3.58, 3.65, 4.01, 4.25,
+            4.65, 4.8, 4.88, 5.08, 6.25, 6.33, 6.63, 7.33, 7.39, 7.5, 7.59,
+            7.67, 7.76, 9.2, 9.31, 9.54, 9.74, 9.81
           ]
         }
       ]
