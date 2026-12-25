@@ -93,5 +93,29 @@ const when = (ms: number) => new Date(ms).toISOString().slice(0, 16).replace("T"
         </li>
       </ul>
     </section>
+
+    <section class="flex flex-col gap-2">
+      <h2 class="text-xs font-mono uppercase tracking-wider text-fg-subtle">
+        quotes, last {{ props.usageDays }} days
+      </h2>
+      <table class="w-full font-mono text-xs">
+        <thead class="text-fg-subtle">
+          <tr>
+            <th scope="col" class="py-1.5 text-left font-normal">page</th>
+            <th scope="col" class="py-1.5 text-right font-normal">played</th>
+            <th scope="col" class="py-1.5 text-right font-normal">finished</th>
+            <th scope="col" class="py-1.5 text-right font-normal">film added after</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-border tabular-nums">
+          <tr v-for="row in props.usage" :key="row.place">
+            <th scope="row" class="py-1.5 text-left font-normal">{{ row.place }}</th>
+            <td class="py-1.5 text-right">{{ row.quote_played }}</td>
+            <td class="py-1.5 text-right">{{ row.quote_finished }}</td>
+            <td class="py-1.5 text-right">{{ row.film_added }}</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
   </main>
 </template>

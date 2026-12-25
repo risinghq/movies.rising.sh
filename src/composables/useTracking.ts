@@ -2,6 +2,7 @@ import { computed, ref, unref, type Ref } from "vue";
 import type { MediaType } from "@/domain/catalog/media";
 import { toDisplayScore, scoreMax, toScore100, type RatingSystem } from "@/domain/rating";
 import { failureKind, reportTrackingError } from "@/composables/trackingError";
+import { countFilmAdded } from "@/composables/usageCounts";
 import type { TrackedEntryDto } from "@/shared/tracking";
 import { resolveStatus, type LibraryStatus } from "@/shared/library-status";
 
@@ -146,6 +147,7 @@ export function useTracking(options: Options) {
       } else {
         if (!payload.entry) throw new Error(payload.error?.kind ?? "request failed");
         sync(readEntry(payload, prev?.watchedEpisodeCount ?? 0));
+        if (!prev) countFilmAdded();
       }
       return true;
     } catch (caught) {

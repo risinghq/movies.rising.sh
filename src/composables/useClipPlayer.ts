@@ -1,4 +1,5 @@
 import { reactive, readonly } from "vue";
+import { countQuoteFinished, countQuotePlayed } from "@/composables/usageCounts";
 
 export type ClipState = "idle" | "loading" | "playing" | "paused" | "ended" | "failed";
 
@@ -10,6 +11,9 @@ export const player = readonly(now);
 // One element for every clip, so starting one stops the other. It also keeps
 // the permission to play that a phone gives after the first tap.
 let element: HTMLAudioElement | undefined;
+
+// `playing` also fires after a pause or a wait for data. Only a start counts.
+let startsOver = false;
 
 /** Reads the time on every frame. `timeupdate` comes too rarely to follow words. */
 function followTime() {
@@ -23,6 +27,9 @@ function createElement(): HTMLAudioElement {
   audio.addEventListener("playing", () => {
     now.state = "playing";
     followTime();
+
+    if (startsOver) countQuotePlayed();
+    startsOver = false;
   });
   audio.addEventListener("waiting", () => (now.state = "loading"));
   audio.addEventListener("pause", () => {
@@ -32,7 +39,11 @@ function createElement(): HTMLAudioElement {
   audio.addEventListener("error", () => {
     if (now.src) now.state = "failed";
   });
-  audio.addEventListener("ended", () => (now.state = "ended"));
+  audio.addEventListener("ended", () => {
+    now.state = "ended";
+    startsOver = true;
+    countQuoteFinished();
+  });
   return audio;
 }
 
@@ -42,6 +53,7 @@ export function playClip(src: string) {
   if (now.src !== src || now.state === "failed") {
     element.src = src;
     now.src = src;
+    startsOver = true;
   }
   now.state = "loading";
   now.seconds = element.ended ? 0 : element.currentTime;
