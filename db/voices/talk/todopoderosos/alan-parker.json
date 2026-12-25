@@ -11,16 +11,31 @@
       "title": "movie:8446",
       "context": "Alan Parker propone su primera película",
       "clip": "bugsy-cansado-cortometraje",
-      "startsAtSeconds": 1870,
-      "loudness": "879899899978788786766888787948989877750",
+      "startsAtSeconds": 1863,
+      "loudness": "56688988278889986877369999898998979687876888767777439998946969989798998999787887867668987879489898877519889499688828510779984069887788987847376584420000000",
       "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "Al final alguien va a decir: «No, pero ahora en serio».",
+          "starts": [
+            0.02, 0.14, 0.39, 0.63, 0.7, 0.76, 1.01, 1.15, 1.32, 1.49, 1.61
+          ]
+        },
         {
           "host": "javier-cansado",
           "main": true,
           "text": "¿Por qué no hacemos primero un cortometraje? Y luego, si acaso, ya la película.",
           "starts": [
-            0.02, 0.16, 0.23, 0.3, 0.58, 0.95, 1.08, 2.05, 2.15, 2.34, 2.44,
-            2.83, 3.23, 3.32
+            6.42, 6.56, 6.63, 6.7, 6.98, 7.35, 7.48, 8.45, 8.55, 8.74, 8.84,
+            9.23, 9.63, 9.72
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Porque, claro, todo esto parte de recorridos en coche con sus hijos.",
+          "starts": [
+            10.29, 10.51, 10.72, 10.94, 11.16, 12.12, 13.07, 13.57, 13.67,
+            14.09, 14.22, 14.4
           ]
         }
       ]
@@ -29,16 +44,28 @@
       "title": "movie:8446",
       "context": "Las historias que se cuentan a los hijos",
       "clip": "bugsy-cansado-cuarenta",
-      "startsAtSeconds": 2058,
-      "loudness": "988888689710078765327465565646356966568484897874473489887958999878946421115",
+      "startsAtSeconds": 2055,
+      "loudness": "687788765778998678988869975689789798888858971006875531626556664645696654958479878447447988795899987896653112559998986878779998741344688888875056088885765888674421",
       "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Nada de las sagas menos parroquiales que yo he visto.",
+          "starts": [0.02, 0.12, 0.19, 0.29, 0.55, 0.85, 1.62, 1.73, 1.93, 2.03]
+        },
         {
           "host": "javier-cansado",
           "main": true,
           "text": "Llevo contando una historia cuarenta años. La misma. Bueno, pero la adapto.",
           "starts": [
-            0.02, 0.17, 0.49, 0.57, 1.33, 1.7, 4.24, 4.47, 5.26, 6.18, 6.49,
-            6.56
+            3.43, 3.58, 3.9, 3.98, 4.74, 5.11, 7.65, 7.88, 8.67, 9.59, 9.9, 9.97
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Pero es verdad que cuando tú te dedicas a esto de crear historias...",
+          "starts": [
+            10.99, 11.13, 11.25, 11.49, 11.62, 11.99, 12.13, 12.29, 12.92,
+            13.06, 13.41, 14.91, 15.18
           ]
         }
       ]
@@ -47,7 +74,7 @@
       "title": "movie:8446",
       "clip": "bugsy-juan-spiderman",
       "startsAtSeconds": 2124,
-      "loudness": "79887899768859866878876786776089887627489748988885755788899579997862998763478887776610598977985885",
+      "loudness": "797778997677598668687767866750887776274887388877757557878994798878628877634778876766005978769858844665436679989989789997589988989889878787996998686957789787267986999986366520",
       "lines": [
         {
           "host": "juan-gomez-jurado",
@@ -59,6 +86,14 @@
             5.96, 6.07, 6.33, 6.64, 7.36, 7.64, 7.83, 7.93, 8.67, 8.75, 8.95,
             9.29
           ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Dice, claro, que los niños se metían debajo de la cama porque no podían soportar la imagen de su héroe.",
+          "starts": [
+            10.75, 10.94, 11.21, 11.3, 11.54, 12.03, 12.25, 12.78, 13.12, 13.18,
+            13.28, 13.53, 13.83, 14.01, 14.44, 15.01, 15.12, 15.99, 16.06, 16.35
+          ]
         }
       ]
     },
@@ -66,17 +101,30 @@
       "title": "movie:8446",
       "context": "El cuento de Stephen King",
       "clip": "bugsy-arturo-dormir",
-      "startsAtSeconds": 2146,
-      "loudness": "67878898587599888877877999889878799777798977546655779888998666873121",
+      "startsAtSeconds": 2142,
+      "loudness": "497799899698779888799986588899987658999989415575767656647776776776788877876768876668795644564477878788756576212087947868788889899998842567899888778779766377896776889787855304026976",
       "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Sufriendo aquella ignominia delante de toda Nueva York.",
+          "starts": [0.02, 0.85, 1.68, 2.51, 2.93, 3.44, 3.76, 4.04]
+        },
         {
           "host": "arturo-gonzalez-campos",
           "main": true,
           "text": "No sé si es buena estrategia para dormir a un niño hablarle de eso, sinceramente, con el respeto que le tengo a Stephen King.",
           "starts": [
-            0.02, 0.15, 0.33, 0.48, 0.58, 0.76, 1.29, 1.44, 1.72, 1.8, 1.94,
-            2.3, 2.73, 3.4, 3.63, 4.53, 4.71, 4.89, 5.24, 5.31, 5.38, 5.66,
-            5.85, 6.15
+            4.41, 4.54, 4.72, 4.87, 4.97, 5.15, 5.68, 5.83, 6.11, 6.19, 6.33,
+            6.69, 7.12, 7.79, 8.02, 8.92, 9.1, 9.28, 9.63, 9.7, 9.77, 10.05,
+            10.24, 10.54
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Entonces, Bugsy Malone, nieto de Al Capone, lo voy a repetir cada vez porque es que me vuelve loco.",
+          "starts": [
+            11.24, 11.98, 12.72, 13.72, 14.22, 14.4, 14.59, 14.77, 14.88, 14.96,
+            15.02, 15.39, 15.68, 15.87, 16.09, 16.18, 16.31, 16.52, 16.82
           ]
         }
       ]
@@ -85,18 +133,28 @@
       "title": "movie:8446",
       "context": "Parker compone unas canciones",
       "clip": "bugsy-rodrigo-compositor",
-      "startsAtSeconds": 2185,
-      "loudness": "497389983167774678764688888987667620000009998997868860895769999878746206887787857999899967778899895959789765484342030",
+      "startsAtSeconds": 2181,
+      "loudness": "57988779210000003974759886465668621000078747988414666561876467786888756774000000889799858887059627898987775450649778586589979997776798989697885975638533303039888988788898537156557630763343",
       "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "El propio Parker compone unas cancioncitas.",
+          "starts": [0.02, 0.08, 0.35, 1.94, 2.39, 2.61]
+        },
         {
           "host": "rodrigo-cortes",
           "main": true,
           "text": "Se las canta en la cocina, supongo, a Puttnam y compañía. Y le dicen algo así como: «¿Sabes qué sería muy buena idea? Contratar a un compositor profesional».",
           "starts": [
-            0.02, 0.15, 0.35, 1.02, 1.19, 1.41, 2.01, 2.4, 2.59, 2.79, 2.85,
-            4.09, 4.18, 4.31, 4.53, 4.72, 4.92, 5.37, 5.68, 5.81, 6.05, 6.3,
-            6.49, 7.22, 8.03, 8.14, 8.41, 8.8
+            3.95, 4.08, 4.28, 4.95, 5.12, 5.34, 5.94, 6.33, 6.53, 6.72, 6.78,
+            8.02, 8.11, 8.24, 8.46, 8.65, 8.85, 9.3, 9.61, 9.74, 9.98, 10.23,
+            10.42, 11.15, 11.96, 12.07, 12.34, 12.73
           ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Y efectivamente llaman a Paul Williams.",
+          "starts": [15.68, 15.77, 16.16, 16.38, 16.45, 16.7]
         }
       ]
     },
@@ -105,7 +163,7 @@
       "context": "Una película solo con niños",
       "clip": "bugsy-rodrigo-infierno",
       "startsAtSeconds": 2283,
-      "loudness": "8999859866878878767778862220899952878786899877678778742112598879899517899988730969873965331104899978789988888868887635",
+      "loudness": "8999859866878878777778862220899952878786899877678778742112598879899527899988730969873965341104899978789988888868887636997977798776563688761000787578787768779876567676277766663000007666997215998988778487869999899889898877776678797999797848999596898641",
       "lines": [
         {
           "host": "rodrigo-cortes",
@@ -117,23 +175,52 @@
             5.06, 5.75, 6.07, 6.32, 6.93, 7.91, 8.1, 8.22, 9.3, 9.47, 9.66,
             10.04, 10.46, 10.82, 11.02, 11.19
           ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Ya entonces se podía trabajar muy pocas horas con ellos. Ahora está todavía más vigilado, ahora es todavía más infernal. Además, tiene que proseguir su educación.",
+          "starts": [
+            11.82, 11.93, 12.34, 12.42, 12.6, 12.87, 12.99, 14.42, 14.56, 14.68,
+            14.85, 14.98, 15.15, 15.73, 15.96, 16.47, 16.57, 16.65, 17.01,
+            18.04, 18.97, 19.26, 19.46, 19.55, 19.87, 20.04
+          ]
+        },
+        {
+          "host": "javier-cansado",
+          "text": "Tiene que estar a veinticinco grados, además, un niño.",
+          "starts": [
+            20.58, 20.7, 20.77, 20.97, 21.25, 21.53, 21.83, 22.37, 22.49
+          ]
         }
       ]
     },
     {
       "title": "movie:8446",
       "clip": "bugsy-juan-cerebros",
-      "startsAtSeconds": 2637,
-      "loudness": "877884888897997687841054988677774343452001566455669425877778868977788898655776999",
+      "startsAtSeconds": 2630,
+      "loudness": "88887985737587710085889960000068898568972999987543078875300034320028588798498889899778784005798868776434445100256515467921775768877796878888755676799889888688889887868999986974998768886888866565533343000",
       "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "text": "La voz de Fat Sam diciendo: «Este hombre...».",
+          "starts": [0.02, 0.22, 0.47, 0.93, 1.38, 1.84, 3.87, 5.15]
+        },
         {
           "host": "juan-gomez-jurado",
           "main": true,
           "text": "«Dicen que, si un día llovieran cerebros, este hombre ni siquiera se mojaría». Es una frase que parece sacada directamente de un diálogo de Raymond Chandler.",
           "starts": [
-            0.02, 0.27, 0.49, 0.72, 0.94, 1.12, 1.48, 2.25, 2.42, 2.59, 2.69,
-            2.97, 3.41, 4.25, 4.61, 4.77, 5.35, 5.44, 5.7, 5.95, 6.54, 6.6,
-            6.73, 7.36, 7.44, 7.7
+            6.89, 7.14, 7.36, 7.59, 7.81, 7.99, 8.35, 9.12, 9.29, 9.46, 9.56,
+            9.84, 10.28, 11.12, 11.48, 11.64, 12.22, 12.31, 12.57, 12.82, 13.41,
+            13.47, 13.6, 14.23, 14.31, 14.57
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Está lleno, está lleno. Eso podría salir perfectamente en Cosecha roja.",
+          "starts": [
+            15.01, 15.16, 15.44, 15.55, 15.87, 17.56, 18.06, 18.31, 18.73,
+            18.93, 19.33
           ]
         }
       ]
@@ -142,17 +229,34 @@
       "title": "movie:8446",
       "context": "El asesino saca el arma del estuche de violín",
       "clip": "bugsy-juan-barberia",
-      "startsAtSeconds": 2803,
-      "loudness": "7788789787598898666796116897899987988877988765534426565540689979988898988899898",
+      "startsAtSeconds": 2797,
+      "loudness": "654998879999976467786642344267888986876556676872135897887677688776387788666686003787798887888777888655433415555540668978978788988789887764553997889964771799889897269889887767511796651",
       "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "text": "El estuche de violín, donde está el arma que él empieza a montar.",
+          "starts": [
+            0.02, 0.16, 0.65, 0.74, 2.47, 2.66, 2.94, 3.05, 3.51, 3.67, 3.94,
+            4.25, 4.31
+          ]
+        },
         {
           "host": "juan-gomez-jurado",
           "main": true,
           "text": "Empieza a montarla con una seriedad y una precisión que eso parece que lo haya rodado Brian De Palma para Los intocables. Y tú estás sintiendo que ahí va a morir alguien.",
           "starts": [
-            0.02, 0.22, 0.28, 0.73, 0.83, 0.97, 1.44, 1.5, 1.61, 2.45, 2.52,
-            2.63, 2.86, 2.93, 3.01, 3.29, 3.56, 3.88, 3.95, 4.29, 4.42, 4.63,
-            5.83, 5.91, 6.02, 6.26, 6.85, 6.94, 7.12, 7.23, 7.3, 7.61
+            5.63, 5.83, 5.89, 6.34, 6.44, 6.58, 7.05, 7.11, 7.22, 8.06, 8.13,
+            8.24, 8.47, 8.54, 8.62, 8.9, 9.17, 9.49, 9.56, 9.9, 10.03, 10.24,
+            11.44, 11.52, 11.63, 11.87, 12.46, 12.55, 12.73, 12.84, 12.91, 13.22
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "No, no, que va a morir. O sea, tienes muy claro que ahí alguien no va a salir con vida.",
+          "starts": [
+            13.54, 14.08, 14.22, 14.33, 14.45, 14.54, 14.96, 15.04, 15.33,
+            15.56, 15.71, 15.95, 16.04, 16.36, 16.68, 16.79, 16.86, 16.94,
+            17.06, 17.29
           ]
         }
       ]
@@ -161,16 +265,31 @@
       "title": "movie:8446",
       "context": "Scott Baio, con doce años",
       "clip": "bugsy-rodrigo-hastio",
-      "startsAtSeconds": 2830,
-      "loudness": "69989546898768697508998777798740110785878789898998888875779988886867477663",
+      "startsAtSeconds": 2827,
+      "loudness": "578878987678877997421000106699795467987686985089987777987401106838686898889988888747789878867674785646650010786888888400002787889977669887788878877787730997665676079899988400058889897400048898555311899999987478875675646468757897888828666646430",
       "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "Cuando ves a Scott Baio interpretando a Bugsy Malone.",
+          "starts": [0.02, 0.16, 0.22, 0.32, 0.53, 0.73, 1.15, 1.22, 1.44]
+        },
         {
           "host": "rodrigo-cortes",
           "main": true,
           "text": "Tiene ese cinismo y ese hastío por la vida, y esa cosa del hombre común que ha visto muchas cosas.",
           "starts": [
-            0.02, 0.23, 0.49, 1.26, 1.35, 1.61, 2.27, 2.47, 2.64, 3.49, 3.63,
-            3.87, 4.29, 4.47, 5.54, 6.11, 6.2, 6.26, 6.5, 6.87
+            2.73, 2.94, 3.2, 3.97, 4.06, 4.32, 4.98, 5.18, 5.35, 6.2, 6.34,
+            6.58, 7.0, 7.18, 8.25, 8.82, 8.91, 8.97, 9.21, 9.58
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Y esa forma de hablar tan estadounidense, y además precisamente tan de los años treinta, en que todo se dice de un modo florido, de un modo interesante, como sucedía en las películas de Capra.",
+          "starts": [
+            10.85, 10.91, 11.03, 11.29, 11.35, 12.34, 12.49, 13.36, 13.46,
+            13.79, 14.2, 14.39, 14.46, 14.61, 15.29, 15.85, 16.01, 16.36, 16.58,
+            16.74, 17.62, 17.7, 17.84, 18.68, 19.86, 19.92, 20.01, 20.84, 21.73,
+            21.9, 22.16, 22.22, 22.34, 22.8, 23.27
           ]
         }
       ]
@@ -179,17 +298,34 @@
       "title": "movie:8446",
       "context": "Un diálogo de la película",
       "clip": "bugsy-juan-dieta",
-      "startsAtSeconds": 2864,
-      "loudness": "74999868983998767898878877776557544533200000",
+      "startsAtSeconds": 2859,
+      "loudness": "788876377658824008988899978687878778468762877665346666503578998749835986676888738776765365435432000003977787979998987786888856178999898869889886650",
       "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "A punto de emborracharse con whisky.",
+          "starts": [0.02, 0.08, 0.28, 0.34, 0.9, 1.1]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Hay una frase muy bonita acerca de eso, es cuando dice:",
+          "starts": [
+            1.7, 1.82, 1.94, 2.18, 2.33, 2.67, 3.03, 3.09, 3.22, 3.32, 3.55
+          ]
+        },
         {
           "host": "juan-gomez-jurado",
           "main": true,
           "text": "«¿Has comido?». «No, es que estoy a dieta». «Yo, cuando estoy arruinado, también estoy a dieta todo el rato».",
           "starts": [
-            0.02, 0.14, 0.57, 0.74, 0.9, 0.99, 1.18, 1.24, 1.8, 1.91, 2.12,
-            2.36, 2.75, 2.96, 3.13, 3.19, 3.4, 3.61, 3.69
+            5.76, 5.88, 6.31, 6.48, 6.64, 6.73, 6.92, 6.98, 7.54, 7.65, 7.86,
+            8.1, 8.49, 8.7, 8.87, 8.93, 9.14, 9.35, 9.43
           ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Y es ese tiempo. Están hablando así constantemente.",
+          "starts": [10.16, 10.56, 10.69, 12.14, 12.71, 12.96, 13.23, 13.42]
         }
       ]
     },
@@ -198,7 +334,7 @@
       "context": "Jodie Foster en el rodaje",
       "clip": "bugsy-rodrigo-jodie",
       "startsAtSeconds": 2988,
-      "loudness": "89997789777896786747887742132588988898875639463766684578783896200000775966872989810004577899979879987988778786676576885697327877628787876768867763873110",
+      "loudness": "89997789777896786747887742132588988898875639463766684578783896200000775966872989810004577899979879988988778786676576885697327877628787876778867763873110785640",
       "lines": [
         {
           "host": "rodrigo-cortes",
@@ -218,14 +354,35 @@
       "title": "movie:8446",
       "context": "Rodrigo lee en alto su mensaje del chat",
       "clip": "bugsy-rodrigo-minuto",
-      "startsAtSeconds": 3286,
-      "loudness": "8889998869998873086779899988689795",
+      "startsAtSeconds": 3280,
+      "loudness": "8999898689997887787877878986887888798889897989988996401878998777999787208768989997768888667526545747999996300028888787469632013445557798517998274788778899888846744245972443",
       "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Ahora lo miramos. Da igual, llevamos cincuenta y cinco, así que vamos palmando seguro.",
+          "starts": [
+            0.02, 0.25, 0.39, 0.9, 0.99, 1.32, 1.55, 1.79, 2.02, 2.26, 2.42,
+            2.8, 3.06, 3.58
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "¿Y os lo preguntaré?",
+          "starts": [3.96, 4.02, 4.28, 4.41]
+        },
         {
           "host": "rodrigo-cortes",
           "main": true,
           "text": "«Cuando llevemos cuarenta y se siga hablando de Bugsy Malone».",
-          "starts": [0.02, 0.26, 0.98, 1.7, 1.8, 1.94, 2.2, 2.55, 2.83, 3.12]
+          "starts": [5.5, 5.74, 6.46, 7.18, 7.28, 7.42, 7.68, 8.03, 8.31, 8.6]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Vale. Llevamos cincuenta y seis minutos. Pero escuchad. Y nos ha callado la boquita.",
+          "starts": [
+            8.97, 9.96, 10.74, 11.53, 12.31, 13.09, 14.01, 14.3, 14.8, 14.87,
+            15.04, 15.1, 15.33, 15.43
+          ]
         }
       ]
     },
@@ -233,17 +390,43 @@
       "title": "movie:11327",
       "context": "Los programas dobles",
       "clip": "expreso-cansado-entrar",
-      "startsAtSeconds": 3438,
-      "loudness": "899998799998999697777778",
+      "startsAtSeconds": 3433,
+      "loudness": "77876777887978348989989996939887587698788897688888789888889787767767765518876876889898289997999488678776475989779664673762455565565365856899999399884799778833",
       "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Cuando había programas dobles, tú ibas a la hora de entrar. Ese concepto no existía, efectivamente.",
+          "starts": [
+            0.02, 0.21, 0.37, 0.8, 1.09, 1.18, 1.56, 1.73, 1.86, 2.08, 2.14,
+            2.2, 2.37, 2.88, 3.01, 3.45
+          ]
+        },
         {
           "host": "javier-cansado",
           "main": true,
           "text": "No había hora de entrar. Tú entrabas al cine cuando llegabas al cine.",
           "starts": [
-            0.02, 0.12, 0.34, 0.49, 0.55, 0.87, 0.94, 1.2, 1.29, 1.51, 1.8,
-            2.09, 2.19
+            4.45, 4.55, 4.77, 4.92, 4.98, 5.3, 5.37, 5.63, 5.72, 5.94, 6.23,
+            6.52, 6.62
           ]
+        },
+        {
+          "host": "javier-cansado",
+          "text": "Ya está. Aunque estuviera empezada la película.",
+          "starts": [6.92, 6.99, 7.3, 7.55, 7.78, 8.05, 8.11]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Aunque fuera la cabeza de cartel, para seguir dándole la razón.",
+          "starts": [
+            8.73, 9.13, 10.45, 10.62, 10.93, 11.0, 11.37, 11.51, 12.78, 13.02,
+            13.12
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "O sea, era el protostreaming.",
+          "starts": [13.76, 13.82, 13.99, 14.15, 14.4]
         }
       ]
     },
@@ -251,7 +434,7 @@
       "title": "movie:11327",
       "clip": "expreso-cansado-guionistas",
       "startsAtSeconds": 3453,
-      "loudness": "778997987778887887877663677577879787769730076888879997717600749789877787546207778688689998998587056756758999723767788877655788988",
+      "loudness": "778997987778887887877663677577879787769730076878879997717600749789877787546207778688689998998587056756758999723767788877655788988899702",
       "lines": [
         {
           "host": "javier-cansado",
@@ -272,7 +455,7 @@
       "context": "El precio de los regalos",
       "clip": "expreso-cansado-digito",
       "startsAtSeconds": 3615,
-      "loudness": "47883688677603577500454978998978787776655544435998889998978369997798889999885898879988888888977787366767668569599987968768659333",
+      "loudness": "47883688677603577500454979998978787776655544445998889998988369997798899999885898979988888888977787366767668569599987968768658334886640",
       "lines": [
         {
           "host": "javier-cansado",
@@ -289,17 +472,37 @@
       "title": "movie:11327",
       "context": "El precio de los regalos",
       "clip": "expreso-rodrigo-precio",
-      "startsAtSeconds": 3628,
-      "loudness": "89899877784895988897878246788999588899986879787968878885874",
+      "startsAtSeconds": 3623,
+      "loudness": "8989899888998889877874668786695695999889687696693448979987778489598889787824678899958889998697979796887988597488789898878889877666654388352644766666544689899988997999737988899778877797874987867630",
       "lines": [
+        {
+          "host": "javier-cansado",
+          "text": "Que lo comprueben, pero ese ratito no me lo quita nadie.",
+          "starts": [
+            0.02, 0.13, 0.23, 0.79, 0.9, 1.08, 1.4, 1.48, 1.56, 1.63, 1.84
+          ]
+        },
         {
           "host": "rodrigo-cortes",
           "main": true,
           "text": "Yo lo que hago es que quito el precio, lo envuelvo en papel de regalo, pero le hago una foto al precio y la mando al chat.",
           "starts": [
-            0.02, 0.13, 0.23, 0.35, 0.75, 0.88, 1.01, 1.24, 1.31, 1.59, 1.7,
-            2.12, 2.55, 2.79, 2.86, 3.31, 3.5, 3.65, 3.74, 4.0, 4.33, 4.43,
-            4.91, 5.0, 5.13, 5.4, 5.52
+            5.12, 5.23, 5.33, 5.45, 5.85, 5.98, 6.11, 6.34, 6.41, 6.69, 6.8,
+            7.22, 7.65, 7.89, 7.96, 8.41, 8.6, 8.75, 8.84, 9.1, 9.43, 9.53,
+            10.01, 10.1, 10.23, 10.5, 10.62
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Del puente.",
+          "starts": [11.05, 11.22]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Cuando menos te lo esperas. Bueno, creo que nos hemos insultado ya los cuatro.",
+          "starts": [
+            15.19, 15.58, 15.92, 16.03, 16.16, 17.0, 17.2, 17.37, 17.45, 17.63,
+            17.86, 18.35, 18.49, 18.64
           ]
         }
       ]
@@ -309,7 +512,7 @@
       "context": "El precio de los regalos",
       "clip": "expreso-arturo-precio",
       "startsAtSeconds": 3599,
-      "loudness": "6987768667887828998957478665897684688746748999989888996248675945885959858999731687789897983186774838999898988858878999833997776787977868896",
+      "loudness": "6987768667887828998957478665897684688746748999989988997248675945885959858999731687789897983186774838999898988858878999833997776787977868896477652",
       "lines": [
         {
           "host": "arturo-gonzalez-campos",
@@ -329,7 +532,7 @@
       "context": "El doblaje",
       "clip": "expreso-cansado-estimulante",
       "startsAtSeconds": 3940,
-      "loudness": "77999887799888607746789978778678944747886758776886574256206956898688864005688157898288988788867887727888535585579537233333",
+      "loudness": "67999887799888507746789978778678944747886758776886574256206956898688864005688157898288988788867887727888535585579537233333898410",
       "lines": [
         {
           "host": "javier-cansado",
@@ -346,7 +549,7 @@
       "title": "movie:11327",
       "clip": "expreso-juan-guion",
       "startsAtSeconds": 3958,
-      "loudness": "476888855667899998677867787587657665515369955663165664757767675435565675111088766655204689997466750889899997988873588899994688868998887868889987778566988689588",
+      "loudness": "476888855667899998677867787587657665515369955663165664757767675435565675111088766655204689997466750889899997988873588899994688868998877868889987778566988689588887653",
       "lines": [
         {
           "host": "juan-gomez-jurado",
@@ -365,36 +568,71 @@
     {
       "title": "movie:11327",
       "clip": "expreso-rodrigo-tiburon",
-      "startsAtSeconds": 4032,
-      "loudness": "858989996336567886886997677999446655883866778788787668786768778366555834454",
+      "startsAtSeconds": 4027,
+      "loudness": "879878699586799788851248869799689929864887866568968868979996136467876875996677999345645872856777788677658777668778276564845455677998755774350000",
       "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "text": "De hecho, era el subtítulo de la película: «A True Story of Triumph».",
+          "starts": [
+            0.02, 0.08, 0.64, 0.83, 0.92, 1.36, 1.42, 1.53, 2.55, 2.74, 3.01,
+            3.32, 3.47
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Y además, así como la gente...",
+          "starts": [3.94, 4.03, 4.44, 4.65, 4.84, 4.93]
+        },
         {
           "host": "rodrigo-cortes",
           "main": true,
           "text": "Después de ver Tiburón, muchísima gente no volvía a acercarse al agua. Pues después de ver El expreso de medianoche, mucha gente decidía no ir jamás a Turquía.",
           "starts": [
-            0.02, 0.29, 0.36, 0.45, 1.08, 1.49, 1.72, 2.09, 2.29, 2.35, 2.7,
-            2.79, 3.25, 3.39, 3.61, 3.67, 3.74, 3.81, 4.43, 4.49, 4.99, 5.23,
-            5.67, 6.04, 6.23, 6.3, 6.62, 6.68
+            5.11, 5.38, 5.45, 5.54, 6.17, 6.58, 6.81, 7.18, 7.38, 7.44, 7.79,
+            7.88, 8.34, 8.48, 8.7, 8.76, 8.83, 8.9, 9.52, 9.58, 10.08, 10.32,
+            10.76, 11.13, 11.32, 11.39, 11.71, 11.77
           ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Entonces tuvo consecuencias reales.",
+          "starts": [12.6, 12.76, 12.96, 13.5]
         }
       ]
     },
     {
       "title": "movie:11327",
       "clip": "expreso-juan-carcel",
-      "startsAtSeconds": 4224,
-      "loudness": "778879877877773987656098788897786838887776757677487665554545533277778798999899999997898567",
+      "startsAtSeconds": 4218,
+      "loudness": "47687400006100397999999977688895966539920027689540000899488789987976875798766389789898886868987486766776676865645354643257777786989899989988889657656496887777778965799978997898673406657899988588899987988687877897686888863777794760076531",
       "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Un disclaimer. No quedó otro remedio que rodar la película, pero, ¡oh, sorpresa!",
+          "starts": [
+            0.02, 0.1, 1.67, 1.78, 1.92, 2.09, 2.46, 2.63, 2.8, 2.92, 3.35,
+            3.68, 4.25
+          ]
+        },
         {
           "host": "juan-gomez-jurado",
           "main": true,
           "text": "Cuando tú te llegas a Turquía y les dices: «Hola, venía a rodar la historia de Billy Hayes, ¿me dejáis una cárcel turca?», te dicen: «Pues es que no... Te dejamos una, pero desde dentro».",
           "starts": [
-            0.02, 0.28, 0.41, 0.85, 1.16, 1.24, 1.63, 1.69, 1.86, 2.19, 2.38,
-            2.62, 2.68, 2.92, 3.34, 3.61, 3.67, 3.85, 4.12, 4.28, 4.54, 4.68,
-            4.99, 5.3, 5.4, 5.69, 5.97, 6.36, 6.52, 7.1, 7.21, 7.61, 7.84, 8.21,
-            8.53
+            5.66, 5.92, 6.05, 6.49, 6.8, 6.88, 7.27, 7.33, 7.5, 7.83, 8.02,
+            8.26, 8.32, 8.56, 8.98, 9.25, 9.31, 9.49, 9.76, 9.92, 10.18, 10.32,
+            10.63, 10.94, 11.04, 11.33, 11.61, 12.0, 12.16, 12.74, 12.85, 13.25,
+            13.48, 13.85, 14.17
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Es que no va a poder ser. No pasa. Así que se tuvieron que ir a rodar la película a La Valeta.",
+          "starts": [
+            16.04, 16.36, 16.52, 16.67, 16.77, 16.83, 17.36, 17.51, 17.6, 18.43,
+            18.77, 19.21, 19.45, 19.94, 20.07, 20.53, 20.74, 21.25, 21.42,
+            22.06, 22.18, 22.35
           ]
         }
       ]
@@ -402,17 +640,39 @@
     {
       "title": "movie:11327",
       "clip": "expreso-juan-anuncio",
-      "startsAtSeconds": 4309,
-      "loudness": "89999899962897689987430020005976897648788887861755883896",
+      "startsAtSeconds": 4305,
+      "loudness": "89889997999986754567645455546788998999887977899688897468773898853100100078669775587888778457459679836869888876535558512675968999998787389899976553578684740",
       "lines": [
+        {
+          "host": "javier-cansado",
+          "text": "Que no es una isla, pero me ha venido Petra.",
+          "starts": [0.02, 0.11, 0.21, 0.32, 0.48, 0.72, 0.9, 0.98, 1.05, 1.36]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Así que rodaron allí la película.",
+          "starts": [2.83, 3.04, 3.15, 3.51, 3.7, 3.79]
+        },
         {
           "host": "juan-gomez-jurado",
           "main": true,
           "text": "Cuando hubo que rodar los exteriores, fingieron que estaban rodando un anuncio en el Bósforo.",
           "starts": [
-            0.02, 0.23, 0.37, 0.52, 1.1, 1.38, 2.76, 3.55, 3.61, 3.89, 4.2, 4.3,
-            4.8, 4.89, 5.01
+            4.38, 4.59, 4.73, 4.88, 5.46, 5.74, 7.12, 7.91, 7.97, 8.25, 8.56,
+            8.66, 9.16, 9.25, 9.37
           ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "A ver si adivinas dónde está el Bósforo, Javi.",
+          "starts": [
+            10.01, 10.1, 10.22, 10.36, 10.67, 10.74, 10.89, 10.96, 11.4
+          ]
+        },
+        {
+          "host": "javier-cansado",
+          "text": "El Bósforo es el Cuerno de África.",
+          "starts": [11.94, 12.16, 12.72, 13.17, 13.43, 13.89, 14.03]
         }
       ]
     },
@@ -420,7 +680,7 @@
       "title": "movie:11327",
       "clip": "expreso-juan-malos",
       "startsAtSeconds": 4416,
-      "loudness": "5877878967587998258986678798997667878959898759869696999311598699547999998488779978887386438878778387",
+      "loudness": "58778789675879982589866787989976678789598987598696969993115986995479999984887799788873864488887783877658840088577766567836777766656668766432",
       "lines": [
         {
           "host": "juan-gomez-jurado",
@@ -431,6 +691,18 @@
             2.82, 3.47, 3.62, 3.96, 4.29, 4.39, 4.7, 5.24, 5.78, 5.99, 7.67,
             7.92, 7.98, 8.57, 9.0, 9.25, 9.4
           ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Es así.",
+          "starts": [10.04, 10.17]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "La cuestión moral, en la que no vamos a entrar.",
+          "starts": [
+            10.82, 11.58, 12.09, 12.57, 12.66, 12.75, 12.86, 12.96, 13.18, 13.24
+          ]
         }
       ]
     },
@@ -439,7 +711,7 @@
       "context": "Lo que busca Parker",
       "clip": "expreso-rodrigo-comodo",
       "startsAtSeconds": 4475,
-      "loudness": "56299883000008759867977748857778818678176565566250520000058667889757752200727987647656768857878967000010099933999999889669961000",
+      "loudness": "56299883000008759867977748857778818778176565566250520000058667889757752200727987647656768857878967000010099933999999889669961000001",
       "lines": [
         {
           "host": "rodrigo-cortes",
@@ -458,36 +730,80 @@
       "title": "movie:11327",
       "context": "John Hurt prepara su papel",
       "clip": "expreso-rodrigo-hurt",
-      "startsAtSeconds": 4619,
-      "loudness": "758989888798877767999702230879998888788886011",
+      "startsAtSeconds": 4613,
+      "loudness": "6793983998988756678657866666667655177533245168755867676788279887786877666667887211316788987887688860010554776664666689996100018999797889989987777105452045344434999998579889783988856569998889999988887899777889889786034",
       "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "Resulta perturbadora la cercanía física y de comportamiento del actor al original. John Hurt, por otro lado,",
+          "starts": [
+            0.02, 0.57, 1.13, 1.27, 1.89, 2.21, 2.27, 2.34, 3.04, 3.31, 3.65,
+            4.19, 4.88, 5.06, 5.25, 5.37, 5.57
+          ]
+        },
         {
           "host": "rodrigo-cortes",
           "main": true,
           "text": "Estuvo sin lavarse durante cincuenta y pico días. La gente del equipo se alejaba de él.",
           "starts": [
-            0.02, 0.34, 0.59, 1.04, 1.29, 1.57, 1.63, 1.91, 2.72, 2.82, 3.09,
-            3.17, 3.41, 3.51, 3.95, 4.02
+            5.75, 6.07, 6.32, 6.77, 7.02, 7.3, 7.36, 7.64, 8.45, 8.55, 8.82,
+            8.9, 9.14, 9.24, 9.68, 9.75
           ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Hace un papel magnífico, por otro lado.",
+          "starts": [10.3, 10.45, 10.53, 10.8, 11.38, 11.5, 11.7]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "¿Pero era actor del método John Hurt?",
+          "starts": [12.65, 12.79, 13.19, 13.48, 13.6, 14.08, 14.44]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Sí, sí, era... Bueno, por otro lado, es que eso del método...",
+          "starts": [
+            14.8, 15.19, 15.47, 15.96, 16.11, 16.23, 16.36, 16.54, 16.62, 16.72,
+            17.06, 17.23
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Son un poco pesados los actores del método.",
+          "starts": [19.07, 19.31, 19.4, 19.66, 20.25, 20.39, 20.72, 20.83]
         }
       ]
     },
     {
       "title": "movie:11327",
       "clip": "expreso-arturo-terror",
-      "startsAtSeconds": 4737,
-      "loudness": "86898499982006788768987988887779989720007889789866887899888785578798869699478735365686896789838778768883888586100",
+      "startsAtSeconds": 4733,
+      "loudness": "7721488888778987297982466787799899877898767974998720067787579778788877789886200077897888567878898886855777988686994787342556868957898387787688838885861007887997778996865776677663",
       "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Es un manejo del terror. Y volvemos a lo mismo que los musicales.",
+          "starts": [
+            0.02, 0.46, 0.75, 1.27, 1.67, 2.25, 2.53, 2.92, 2.98, 3.06, 3.26,
+            3.34, 3.49
+          ]
+        },
         {
           "host": "arturo-gonzalez-campos",
           "main": true,
           "text": "La gente entiende como cine musical una cosa, y Alan Parker hacía otra. Y la gente entiende como cine de terror una cosa y, sin embargo, Alan Parker hace muchas veces películas de terror que nunca...",
           "starts": [
-            0.02, 0.12, 0.38, 1.27, 1.47, 1.71, 2.07, 2.25, 2.41, 2.57, 2.73,
-            2.99, 3.24, 4.0, 4.06, 4.15, 4.38, 4.77, 4.96, 5.19, 5.26, 5.59,
-            5.77, 6.13, 6.19, 6.35, 6.71, 6.94, 8.15, 8.45, 9.04, 9.34, 9.86,
-            9.93, 10.39, 10.49
+            4.02, 4.12, 4.38, 5.27, 5.47, 5.71, 6.07, 6.25, 6.41, 6.57, 6.73,
+            6.99, 7.24, 8.0, 8.06, 8.15, 8.38, 8.77, 8.96, 9.19, 9.26, 9.59,
+            9.77, 10.13, 10.19, 10.35, 10.71, 10.94, 12.15, 12.45, 13.04, 13.34,
+            13.86, 13.93, 14.39, 14.49
           ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Las meterías en ese género, ¿no?",
+          "starts": [15.33, 15.51, 16.02, 16.11, 16.86, 17.26]
         }
       ]
     },
@@ -495,17 +811,34 @@
       "title": "movie:11327",
       "context": "La música de sintetizador",
       "clip": "expreso-rodrigo-carpenter",
-      "startsAtSeconds": 4901,
-      "loudness": "988878897756577869862898720009999886677430000099788878787789698867897977667865524450998",
+      "startsAtSeconds": 4898,
+      "loudness": "66787988888777567877748888897489877878775657787886288872000999978666743000009988887877778959885789597766786553445189966667968831108867867299867678688987767998775668878777637886787740",
       "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Te falta un tío haciéndole una banda sonora un poquito más... Bueno.",
+          "starts": [
+            0.02, 0.09, 0.33, 0.43, 0.59, 1.03, 1.21, 1.42, 1.83, 1.93, 2.29,
+            2.68
+          ]
+        },
         {
           "host": "rodrigo-cortes",
           "main": true,
           "text": "Tú escuchas una peli de Carpenter, incluso Halloween, y no te parece antigua. Y de hecho esa música se recrea y se recrea y se recrea en Stranger Things.",
           "starts": [
-            0.02, 0.1, 0.46, 0.57, 0.79, 0.85, 1.4, 1.98, 2.89, 3.01, 3.17, 3.3,
-            3.58, 4.59, 4.67, 4.74, 4.93, 5.07, 5.41, 5.65, 5.93, 5.99, 6.36,
-            6.73, 6.79, 7.26, 7.73, 7.84, 8.42
+            3.03, 3.11, 3.47, 3.58, 3.8, 3.86, 4.41, 4.99, 5.9, 6.02, 6.18,
+            6.31, 6.59, 7.6, 7.68, 7.75, 7.94, 8.08, 8.42, 8.66, 8.94, 9.0,
+            9.37, 9.74, 9.8, 10.27, 10.74, 10.85, 11.43
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Sin ir más lejos, o cuando se hizo It Follows, que en el fondo es como una nueva revisitación de Carpenter.",
+          "starts": [
+            11.73, 11.84, 11.95, 12.17, 12.98, 13.06, 13.23, 13.32, 13.56, 13.7,
+            14.16, 14.25, 14.31, 14.37, 14.56, 14.64, 14.84, 15.38, 15.85,
+            16.58, 17.21
           ]
         }
       ]
@@ -514,19 +847,32 @@
       "title": "movie:3537",
       "context": "La primera vez que la vio",
       "clip": "fama-arturo-katapum",
-      "startsAtSeconds": 4986,
-      "loudness": "7899888488688988684878997320586989488738788988889978777745897778788687962059798787776578288558",
+      "startsAtSeconds": 4981,
+      "loudness": "56787796767888888899989989623897988978894868487698788877548687868782768897510477878578757678888789986876752797868687677872108498687687448588658685100005899849521677999565621",
       "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Soy incapaz de ser objetivo con esta película. La película lo tiene, porque es perfecto. La vez que vi esta película,",
+          "starts": [
+            0.02, 0.13, 0.44, 0.5, 0.66, 1.15, 1.31, 1.52, 1.98, 2.06, 2.15,
+            2.22, 2.87, 3.07, 3.17, 3.64, 3.86, 4.08, 4.22, 4.36, 4.57
+          ]
+        },
         {
           "host": "arturo-gonzalez-campos",
           "main": true,
           "text": "A mí algo me hizo en la cabeza, me hizo catapum, y yo salí del cine diciendo: no sé lo que acabo de ver, pero a partir de este momento yo no quiero otra cosa que escuchar esta música.",
           "starts": [
-            0.02, 0.08, 0.27, 0.5, 0.61, 0.92, 1.09, 1.2, 1.52, 1.58, 2.2, 2.81,
-            2.87, 3.0, 3.26, 3.42, 3.73, 4.12, 4.24, 4.38, 4.46, 4.54, 4.84,
-            4.91, 5.03, 5.96, 6.03, 6.28, 6.34, 6.5, 6.88, 7.45, 7.58, 7.83,
-            8.07, 8.33, 8.41, 8.76, 8.97
+            4.95, 5.01, 5.2, 5.43, 5.54, 5.85, 6.02, 6.13, 6.45, 6.51, 7.12,
+            7.74, 7.8, 7.93, 8.19, 8.35, 8.66, 9.05, 9.17, 9.31, 9.39, 9.47,
+            9.77, 9.84, 9.96, 10.89, 10.96, 11.21, 11.27, 11.43, 11.81, 12.38,
+            12.51, 12.76, 13.0, 13.26, 13.34, 13.69, 13.9
           ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Me da mucha rabia.",
+          "starts": [15.19, 15.28, 15.39, 16.37]
         }
       ]
     },
@@ -534,30 +880,75 @@
       "title": "movie:3537",
       "context": "¿Es un musical?",
       "clip": "fama-rodrigo-fnac",
-      "startsAtSeconds": 5125,
-      "loudness": "988979889995889999798888",
+      "startsAtSeconds": 5118,
+      "loudness": "59828899889610699989887897677789878767888878898797778871364358985879788798799877899977878888996989898889888775784688564477898987767989999999868899998778897866565599969798967655342877540",
       "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Pero de bailar no va. Ni de bailar ni de canciones.",
+          "starts": [
+            0.02, 0.45, 0.53, 0.84, 0.97, 1.45, 1.61, 1.69, 1.88, 2.01, 2.1
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Pero recuerda un poquito, no sé... ¿Es un musical?",
+          "starts": [2.68, 2.93, 3.13, 3.19, 3.5, 3.59, 3.77, 4.1, 4.21]
+        },
         {
           "host": "rodrigo-cortes",
           "main": true,
           "text": "En la Fnac estaría en la estantería de cine musical.",
-          "starts": [0.02, 0.27, 0.38, 0.73, 0.98, 1.04, 1.11, 1.69, 1.78, 1.98]
+          "starts": [6.68, 6.93, 7.04, 7.39, 7.64, 7.7, 7.77, 8.35, 8.44, 8.64]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "En cualquier lugar lo colocarían en musical. Y no es un musical. De verdad que no es un musical.",
+          "starts": [
+            9.15, 9.25, 9.7, 10.11, 10.21, 10.71, 10.81, 11.27, 11.37, 11.54,
+            11.67, 11.73, 12.26, 12.34, 12.6, 12.7, 12.79, 12.85, 12.92
+          ]
+        },
+        {
+          "host": "javier-cansado",
+          "text": "No, no, no. En cualquier lugar no. Por ejemplo, en mi casa está colocado...",
+          "starts": [
+            13.2, 13.38, 13.51, 14.16, 14.24, 14.5, 14.73, 14.88, 15.0, 15.21,
+            15.35, 15.46, 16.06, 16.3
+          ]
         }
       ]
     },
     {
       "title": "movie:3537",
       "clip": "fama-juan-dificil",
-      "startsAtSeconds": 5279,
-      "loudness": "99997738597779865100009877772984986567886753",
+      "startsAtSeconds": 5272,
+      "loudness": "77777606631000005742049698798998876798972066479898358979878897878606999866476866886640000095767669758765677737448788987787530277546875466420435899777794556600487621069601108798989877988898889887784558875",
       "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Con un antiguo compañero. Y ya está. Y eso es el mensaje. Y da igual. Pero de eso no va la película.",
+          "starts": [
+            0.02, 0.1, 0.2, 0.74, 1.66, 1.72, 1.81, 2.65, 2.74, 2.84, 2.92,
+            3.01, 3.53, 3.63, 3.72, 5.23, 5.53, 5.64, 5.85, 5.98, 6.06, 6.16
+          ]
+        },
         {
           "host": "juan-gomez-jurado",
           "main": true,
           "text": "Va de lo difícil que es ser humano. Y tener sueños y tener ambiciones.",
           "starts": [
-            0.02, 0.14, 0.21, 0.46, 1.03, 1.12, 1.18, 1.35, 2.23, 2.88, 3.08,
-            3.56, 3.62, 3.82
+            6.8, 6.92, 6.99, 7.24, 7.81, 7.9, 7.96, 8.13, 9.01, 9.66, 9.86,
+            10.34, 10.4, 10.6
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "De hecho, es una película sin guion. Es decir, es una película con guion, efectivamente, y sin protagonistas también. Claro, es una película que es casi impresionista.",
+          "starts": [
+            11.18, 11.24, 11.35, 11.43, 11.55, 11.76, 12.17, 12.58, 12.7, 12.89,
+            12.99, 13.05, 13.25, 13.64, 14.03, 14.26, 14.49, 14.61, 15.35,
+            16.54, 17.21, 17.37, 17.51, 17.9, 18.01, 18.33, 19.07
           ]
         }
       ]
@@ -567,7 +958,7 @@
       "context": "Lo que la película les dice a los alumnos",
       "clip": "fama-rodrigo-improbabilidad",
       "startsAtSeconds": 5309,
-      "loudness": "887534588899977789998697400000889698688587958888977894120076889898845683067877968998666600000898987967658677566681006868666610013",
+      "loudness": "887534588899977789998697400000889698788587958888977894120076889898845683067877968998666600000898987967658677566681006868666610013330",
       "lines": [
         {
           "host": "rodrigo-cortes",
@@ -587,17 +978,33 @@
       "title": "movie:3537",
       "context": "La infancia de Alan Parker en Londres",
       "clip": "fama-juan-escombros",
-      "startsAtSeconds": 5519,
-      "loudness": "685798788879898377877999886998589789789698688888857879654875888877555543578",
+      "startsAtSeconds": 5515,
+      "loudness": "899888778998389875387999877814000002648676500058656868885868699851886889997889967987988878848888687778885277778887765555444887877189764466875798979858899667000110000588767887984104675888799888899988899978620",
       "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Tuvieron a un niño mientras estaba haciendo el London Blitz. O sea, ojo, ¿eh?",
+          "starts": [
+            0.02, 0.4, 0.5, 0.72, 1.32, 1.77, 1.99, 2.21, 2.29, 2.62, 3.54,
+            3.63, 3.81, 4.17
+          ]
+        },
         {
           "host": "juan-gomez-jurado",
           "main": true,
           "text": "Este chico nació entre escombros y, cuando luego veamos que habla de Las cenizas de Ángela, habla de una infancia que él entendía de manera muy natural.",
           "starts": [
-            0.02, 0.22, 0.5, 0.79, 1.08, 1.64, 1.73, 2.04, 2.31, 2.65, 2.75,
-            2.91, 3.06, 3.4, 3.78, 3.85, 4.23, 4.48, 4.69, 4.83, 5.22, 5.32,
-            5.66, 6.18, 6.26, 6.75, 7.02
+            4.96, 5.16, 5.44, 5.73, 6.02, 6.58, 6.67, 6.98, 7.25, 7.59, 7.69,
+            7.85, 8.0, 8.34, 8.72, 8.79, 9.17, 9.42, 9.63, 9.77, 10.16, 10.26,
+            10.6, 11.12, 11.2, 11.69, 11.96
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Claro, eso sí. Que pertenezca a la clase propietaria no obliga. Amigo mío, el Blitz bombardeaba a todos.",
+          "starts": [
+            12.72, 12.99, 13.21, 13.74, 14.06, 14.34, 14.44, 14.52, 14.79,
+            16.03, 17.27, 17.95, 18.27, 18.52, 18.92, 19.32, 19.72, 19.8
           ]
         }
       ]
@@ -605,18 +1012,28 @@
     {
       "title": "movie:3537",
       "clip": "fama-arturo-churchill",
-      "startsAtSeconds": 5570,
-      "loudness": "68698789998987987777776576798999999996668769989898899889988685988889888899777888788731479999998874",
+      "startsAtSeconds": 5566,
+      "loudness": "49896698769897400365576089963122699999878698778998987987667776566698999998986668759988788898789988575878888888889777778778631378999998874788788787768988699986588768771641036620",
       "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "text": "¿Te irías a jugar a los escombros? Yo sí. ¿Ves?",
+          "starts": [0.02, 0.15, 0.48, 0.54, 0.71, 0.77, 0.89, 1.8, 1.89, 2.46]
+        },
         {
           "host": "arturo-gonzalez-campos",
           "main": true,
           "text": "Si Churchill fuera de Carabanchel, no sabemos lo que hubiera pasado. ¿Y si Churchill tuviera siete años? Es que estás montando una historia, porque te parece a ti, muy rara.",
           "starts": [
-            0.02, 0.22, 0.68, 0.95, 1.02, 1.58, 1.69, 2.11, 2.72, 2.96, 3.17,
-            3.85, 4.53, 4.69, 5.03, 5.3, 5.55, 5.85, 5.96, 6.06, 6.31, 6.7,
-            6.81, 7.54, 7.86, 8.01, 8.28, 8.34, 9.11, 9.46
+            3.92, 4.12, 4.58, 4.85, 4.92, 5.48, 5.59, 6.01, 6.62, 6.86, 7.07,
+            7.75, 8.43, 8.59, 8.93, 9.2, 9.45, 9.75, 9.86, 9.96, 10.21, 10.6,
+            10.71, 11.44, 11.76, 11.91, 12.18, 12.24, 13.01, 13.36
           ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Muy rara. Aparte, ¿en qué año nació Parker?",
+          "starts": [13.7, 13.91, 14.17, 14.65, 14.76, 15.97, 16.11, 16.36]
         }
       ]
     },
@@ -624,16 +1041,42 @@
       "title": "movie:3537",
       "context": "La escuela de verdad no quiso salir",
       "clip": "fama-rodrigo-escuela",
-      "startsAtSeconds": 5657,
-      "loudness": "6768885984166399977877756995002",
+      "startsAtSeconds": 5651,
+      "loudness": "545668777504768984006889899858775099972000456898779886400044557788869941565999878767668971021334334988986757996997435678889789878767878695797897388788983356678887850868886757667858840000776256579860000110",
       "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "Que pretendían recrear, estaba muy bonito. Los de la escuela le dijeron:",
+          "starts": [
+            0.02, 0.13, 1.15, 2.01, 2.25, 2.4, 2.69, 2.91, 3.02, 3.13, 4.74,
+            4.83
+          ]
+        },
         {
           "host": "rodrigo-cortes",
           "main": true,
           "text": "«A ver si vas a hacer con la escuela lo que hiciste con Turquía».",
           "starts": [
-            0.02, 0.15, 0.26, 0.39, 0.52, 0.58, 1.06, 1.19, 1.26, 1.82, 1.93,
-            1.99, 2.22, 2.34
+            6.14, 6.27, 6.38, 6.51, 6.64, 6.7, 7.18, 7.31, 7.38, 7.94, 8.05,
+            8.11, 8.34, 8.46
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Y entonces, de forma bastante literal...",
+          "starts": [10.75, 10.91, 11.89, 11.97, 12.22, 12.35]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Que te conocemos, Parker. Que te vemos venir.",
+          "starts": [12.47, 12.59, 12.74, 13.3, 15.5, 15.61, 15.75, 16.04]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Así que dijeron: «¿Te buscas otra escuela?». Y se buscó otra escuela.",
+          "starts": [
+            16.49, 16.81, 16.93, 17.25, 17.34, 17.63, 17.77, 18.67, 18.73,
+            18.85, 19.07, 19.22
           ]
         }
       ]
@@ -643,7 +1086,7 @@
       "context": "El cine de Alan Parker",
       "clip": "fama-juan-verdad",
       "startsAtSeconds": 5693,
-      "loudness": "8767888876535788888997777658810004997879989971587677775678688568877898769689576118817888587439978776446666837776455414543000568789899989758779888557898789877997687665523",
+      "loudness": "8767888876535788888997777658810004997879989971587677775678688568877898769689576118817888587439978776446666837776455414543000568789899989758779888557898789877997687665523487740",
       "lines": [
         {
           "host": "juan-gomez-jurado",
@@ -663,7 +1106,7 @@
       "title": "movie:3537",
       "clip": "fama-arturo-exito",
       "startsAtSeconds": 5817,
-      "loudness": "788777789787588897200597999477956366763998788268999756665444176773878896878586557787657776678620000898876669988999979879447",
+      "loudness": "788777789787588897200597999477956366763998788268999756665444176773878896878586557787657776678620000898876669988999979879448640552",
       "lines": [
         {
           "host": "arturo-gonzalez-campos",
@@ -682,7 +1125,7 @@
       "context": "Un plano de El expreso de medianoche",
       "clip": "fama-juan-muro",
       "startsAtSeconds": 6100,
-      "loudness": "8678898877987886116989999820853665527897655641103866898896484039574889986124000110888879687877678976778888855554332221179889899887998997786999986888986989888859737621889885867768787168997668868786",
+      "loudness": "8678898877987886116989999820853665527897655641103866898896484039574889986124000110888879687877678976778888855554332221179889899887998997786999986888986989888859737621889885867768787168997668868786695642",
       "lines": [
         {
           "host": "juan-gomez-jurado",
@@ -702,18 +1145,35 @@
       "title": "movie:3537",
       "context": "Cómo se juzga a un director por su pasado",
       "clip": "fama-rodrigo-critica",
-      "startsAtSeconds": 6138,
-      "loudness": "889999998996407678888873898587756567666776545676798889988888788778578897874888677777999767876776720007798998877525",
+      "startsAtSeconds": 6133,
+      "loudness": "57499899988897234887567787897756888998777789899999699752767798877578847875556765667654467768888899786887867767888878578867777779984688667764000779899887763448877999849998994999578767685666884878875847760110667762",
       "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "Se sabe que viene de la publicidad, se le atribuye. Inmediatamente se dice.",
+          "starts": [
+            0.02, 0.18, 0.5, 0.59, 0.74, 0.81, 0.88, 1.52, 1.77, 1.9, 2.5, 3.15,
+            3.29
+          ]
+        },
         {
           "host": "rodrigo-cortes",
           "main": true,
           "text": "Si viene de la ópera, pues se le diría que es operístico y exuberante. Y si viene de Telefónica, porque resulta que trabajaba poniendo conectores, pues le dirán: «No, mira, es que comunica muy bien».",
           "starts": [
-            0.02, 0.15, 0.47, 0.55, 0.7, 1.37, 1.49, 1.6, 1.68, 1.86, 1.92,
-            2.02, 2.53, 2.62, 3.75, 3.84, 4.8, 5.29, 5.56, 6.29, 6.55, 6.87,
-            7.14, 7.79, 8.12, 8.79, 8.94, 9.03, 9.23, 9.43, 9.68, 10.24, 10.37,
-            10.74, 10.93
+            4.25, 4.38, 4.7, 4.78, 4.93, 5.6, 5.72, 5.83, 5.91, 6.09, 6.15,
+            6.25, 6.76, 6.85, 7.98, 8.07, 9.03, 9.52, 9.79, 10.52, 10.78, 11.1,
+            11.37, 12.02, 12.35, 13.02, 13.17, 13.26, 13.46, 13.66, 13.91,
+            14.47, 14.6, 14.97, 15.16
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Claro, si tú sabes que Kubrick juega al ajedrez, pues entonces dices: «Ah, sí, es que sus películas son una partida de ajedrez».",
+          "starts": [
+            15.7, 15.94, 16.06, 16.17, 16.4, 16.63, 16.87, 17.06, 17.14, 17.66,
+            17.81, 17.93, 18.15, 18.22, 18.36, 18.5, 18.6, 18.8, 19.22, 19.37,
+            19.46, 19.75, 19.81
           ]
         }
       ]
@@ -721,16 +1181,39 @@
     {
       "title": "movie:3537",
       "clip": "fama-arturo-chispas",
-      "startsAtSeconds": 6417,
-      "loudness": "4764788678853863888883899820575799738665986389820465000589771086320000667398248968678862899610",
+      "startsAtSeconds": 6413,
+      "loudness": "8798998887797568886766688862666786100146537874787366638868728896106666896476579853897215640006887602833100007575972689585788558985128899899988888999899964668999979999838779729844777984878868888876576677777531",
       "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "Compuestas por el mismo tío.",
+          "starts": [0.02, 0.48, 0.65, 0.78, 1.04]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Si queréis flipar, escuchad.",
+          "starts": [1.37, 1.49, 2.2, 2.85]
+        },
         {
           "host": "arturo-gonzalez-campos",
           "main": true,
           "text": "La banda sonora de la película Fama, y escucharéis la canción de la colonia Chispas, porque está en esta banda sonora.",
           "starts": [
-            0.02, 0.46, 0.73, 1.28, 1.36, 1.6, 2.17, 2.83, 2.93, 3.59, 3.71,
-            4.45, 4.9, 5.55, 6.16, 7.02, 7.25, 7.75, 7.94, 8.36, 8.66
+            3.8, 4.24, 4.51, 5.06, 5.14, 5.38, 5.95, 6.61, 6.71, 7.37, 7.49,
+            8.23, 8.68, 9.33, 9.94, 10.8, 11.03, 11.53, 11.72, 12.14, 12.44
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Eso es un tema de dragones, ¿sabes?",
+          "starts": [13.18, 13.34, 13.43, 13.53, 13.76, 13.87, 14.17]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "«Mi primer amigo, mi primera colonia, Chispas» es una canción que está en la banda sonora.",
+          "starts": [
+            14.48, 14.58, 14.77, 15.33, 15.51, 16.15, 16.78, 17.42, 17.74,
+            17.92, 18.42, 18.51, 18.93, 19.13, 19.68, 19.87
           ]
         }
       ]
@@ -739,17 +1222,26 @@
       "title": "movie:3537",
       "context": "Cómo se pronuncian los nombres ingleses",
       "clip": "fama-cansado-ingleses",
-      "startsAtSeconds": 6526,
-      "loudness": "674898755998479982879996996577577688889877788877997220878879888887899898610",
+      "startsAtSeconds": 6520,
+      "loudness": "66778879768878786898878887988688889888797678899406888577876577759987559984799728799969955775776887898677887779962208688798788878998985108851",
       "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "Se pronuncia así, aunque todos decíamos «Bofos», porque es que con los ingleses o te lo dice uno antes o no sabes cómo lo dice. Es...",
+          "starts": [
+            0.02, 0.15, 0.53, 0.74, 0.92, 1.13, 1.51, 1.94, 2.09, 2.15, 2.24,
+            2.35, 2.52, 2.96, 3.06, 3.15, 3.27, 3.47, 3.68, 4.15, 4.23, 4.36,
+            5.35, 5.6, 5.73, 5.96
+          ]
+        },
         {
           "host": "javier-cansado",
           "main": true,
           "text": "Que Sean es «Shon» y Bean es «Bin». ¿Cómo me estáis contando, si es lo mismo? ¿Qué me estáis contando? ¿Cómo vamos a aprender vuestros nombres?",
           "starts": [
-            0.02, 0.17, 0.63, 1.21, 1.8, 2.0, 2.21, 2.37, 2.7, 2.92, 2.99, 3.21,
-            3.48, 3.55, 3.61, 3.69, 4.18, 4.3, 4.37, 4.59, 5.82, 5.95, 6.08,
-            6.14, 6.39, 6.66
+            6.11, 6.26, 6.72, 7.3, 7.89, 8.1, 8.3, 8.46, 8.79, 9.01, 9.08, 9.3,
+            9.57, 9.64, 9.7, 9.78, 10.27, 10.39, 10.46, 10.68, 11.91, 12.04,
+            12.17, 12.23, 12.48, 12.75
           ]
         }
       ]
@@ -758,7 +1250,7 @@
       "title": "movie:3537",
       "clip": "fama-arturo-ritmo",
       "startsAtSeconds": 6564,
-      "loudness": "677788799476877587869956316368587367577777778793006684877747988888479520668789777778888989877599959999620528538787776975792006577788787777768787777100",
+      "loudness": "677798799476877587869956316368587367577777778793106684887747988888479520668789777778888989877599959999620528538787776975792006577788787777768787777100887340",
       "lines": [
         {
           "host": "arturo-gonzalez-campos",
@@ -777,18 +1269,39 @@
     {
       "title": "movie:3537",
       "clip": "fama-arturo-cancion",
-      "startsAtSeconds": 6599,
-      "loudness": "788998868498569777687868798688878668889877888987778788887687688999988887999887777778678",
+      "startsAtSeconds": 6595,
+      "loudness": "39868977888937400078898997998987788988888899988875973896875887787987887877878997878799767788798857786888999887789998877778786788998888776888889974896998688535567876665767665030",
       "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "¿Qué les pasa a los protagonistas? ¿Y me estás haciendo una peli o un documental?",
+          "starts": [
+            0.02, 0.14, 0.27, 0.53, 0.59, 0.68, 1.83, 1.91, 2.0, 2.19, 2.38,
+            2.53, 2.73, 2.79, 2.88
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "¿Y por qué de repente...?",
+          "starts": [3.31, 3.39, 3.58, 3.66, 3.76]
+        },
         {
           "host": "arturo-gonzalez-campos",
           "main": true,
           "text": "En mitad de una canción cortan, y dejan la canción sin terminar, y no acaban todos así, mirando a cámara. Eso fue lo que me hizo estallar la cabeza a mí cuando la vi.",
           "starts": [
-            0.02, 0.09, 0.38, 0.47, 0.71, 1.35, 1.89, 2.64, 2.89, 2.96, 3.27,
-            3.45, 3.95, 4.02, 4.1, 4.39, 4.7, 4.93, 5.22, 5.28, 6.32, 6.49,
-            6.63, 6.71, 6.82, 6.9, 7.11, 7.42, 7.53, 7.81, 7.87, 7.95, 8.15,
-            8.28
+            3.99, 4.06, 4.35, 4.44, 4.68, 5.32, 5.86, 6.61, 6.86, 6.93, 7.24,
+            7.42, 7.92, 7.99, 8.07, 8.36, 8.67, 8.9, 9.19, 9.25, 10.29, 10.46,
+            10.6, 10.68, 10.79, 10.87, 11.08, 11.39, 11.5, 11.78, 11.84, 11.92,
+            12.12, 12.25
+          ]
+        },
+        {
+          "host": "javier-cansado",
+          "text": "Pero si lo pensamos, es raro que diera pie a una serie, porque no tuvo éxito la película.",
+          "starts": [
+            12.73, 13.09, 13.38, 13.46, 13.86, 13.96, 14.58, 14.67, 14.82,
+            14.99, 15.05, 15.17, 15.57, 15.88, 15.99, 16.22, 16.51, 16.6
           ]
         }
       ]
@@ -798,7 +1311,7 @@
       "context": "Por qué no gustó en su día",
       "clip": "fama-rodrigo-documental",
       "startsAtSeconds": 6583,
-      "loudness": "7689898898320978887889668988986898949986300008988578498828600000788968678873410000098597562000789898689875760000008598689777889274000788988879989877",
+      "loudness": "7689898898320978887889668988986898949986300008988578498828600000788968678873410000198598562000789898689875760000008598689777889374000788988979989877878640",
       "lines": [
         {
           "host": "rodrigo-cortes",
@@ -819,7 +1332,7 @@
       "context": "Una entrevista a Alan Parker",
       "clip": "luna-juan-multitalentoso",
       "startsAtSeconds": 6745,
-      "loudness": "89987897878488778643179887768887739768581998865430000000097983788899988898978777888601554345",
+      "loudness": "8998789787848877864317988776888773976858199886543000000009798378889998889897877788860155434569883300118888767932312064428886658899987886768785788688787988997299765545515558769497844",
       "lines": [
         {
           "host": "juan-gomez-jurado",
@@ -829,6 +1342,21 @@
             0.02, 0.11, 0.32, 0.44, 0.52, 0.71, 1.17, 2.84, 3.2, 3.74, 4.13,
             4.42, 4.56, 5.69, 5.82, 6.24, 7.24
           ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Que no digo que no. Que no lo descarto.",
+          "starts": [
+            10.16, 10.31, 10.47, 10.68, 10.82, 12.01, 12.09, 12.26, 12.37
+          ]
+        },
+        {
+          "host": "javier-cansado",
+          "text": "Eso siempre gusta. «Soy supertalentoso». Yo carezco. ¿A quién no le gusta?",
+          "starts": [
+            12.74, 12.8, 13.52, 13.91, 14.63, 15.35, 15.42, 16.79, 17.03, 17.14,
+            17.26, 17.34
+          ]
         }
       ]
     },
@@ -836,17 +1364,35 @@
       "title": "movie:52772",
       "context": "Parker termina su respuesta",
       "clip": "luna-juan-foco",
-      "startsAtSeconds": 6763,
-      "loudness": "898995898899889888717689796658297984187597646898878765551432",
+      "startsAtSeconds": 6759,
+      "loudness": "685798788798988998399766645515638769598979848887987898787076897865682979832875976568988697655514213888999969975520776646817888787688986833268984557644425769989987877771076795724",
       "lines": [
+        {
+          "host": "javier-cansado",
+          "text": "«Soy supertalentoso». Yo carezco. ¿A quién no le gusta?",
+          "starts": [0.02, 0.74, 1.46, 1.53, 2.9, 3.14, 3.25, 3.37, 3.45]
+        },
         {
           "host": "juan-gomez-jurado",
           "main": true,
           "text": "«... carecido durante toda mi carrera por completo de foco creativo. Así que elija usted lo que más le gusta».",
           "starts": [
-            0.01, 0.02, 0.65, 0.93, 1.12, 1.24, 1.6, 2.01, 2.89, 2.98, 3.66,
-            4.35, 4.44, 4.53, 4.87, 5.05, 5.12, 5.2, 5.35, 5.44
+            3.63, 3.81, 4.44, 4.72, 4.91, 5.03, 5.39, 5.8, 6.68, 6.77, 7.45,
+            8.14, 8.23, 8.32, 8.66, 8.84, 8.91, 8.99, 9.14, 9.23
           ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Y se lo tiró ahí al periodista. Y se marchó. Y dijo el periodista: «Por lo del foco».",
+          "starts": [
+            9.87, 9.96, 10.06, 10.16, 10.4, 10.52, 10.62, 11.42, 11.57, 11.7,
+            12.24, 12.35, 12.55, 12.61, 12.93, 13.15, 13.26, 13.38
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Que me mola bastante más.",
+          "starts": [15.45, 15.56, 15.71, 15.96, 16.42]
         }
       ]
     },
@@ -855,7 +1401,7 @@
       "context": "El cine y las series",
       "clip": "luna-rodrigo-escenas",
       "startsAtSeconds": 6951,
-      "loudness": "59998179988846777655406888555553015430058998988886664377731298688698896279867678886675312000078887499988774000598379521200000",
+      "loudness": "59998179988846777755406888555563015430058998988887664377731299688698896279867678886676312000078887499988774000598479522300000897771",
       "lines": [
         {
           "host": "rodrigo-cortes",
@@ -875,7 +1421,7 @@
       "context": "El cine y las series",
       "clip": "luna-arturo-coherencia",
       "startsAtSeconds": 7011,
-      "loudness": "73777576678499899788757775688839577865877879982009896888785998410076686798777388864636479997497357333455686307958777878878787889678665",
+      "loudness": "73777576678499899788757775688839577866877879982009896888785998410076686798777388865636479997497357333455686307958777878878787899678665640003",
       "lines": [
         {
           "host": "arturo-gonzalez-campos",
@@ -893,17 +1439,31 @@
       "title": "movie:52772",
       "context": "La ruptura entre Albert Finney y Diane Keaton",
       "clip": "luna-rodrigo-violencia",
-      "startsAtSeconds": 7041,
-      "loudness": "599878878884776848887519868987773266899968778777768988888899976866477510110",
+      "startsAtSeconds": 7039,
+      "loudness": "88888899989992589898654000107699888888883777768887439848987873266899969778777778988888899987866477510110499877364489520000007888899876300003677784469877885988762000057999884999898877799989876987989889888798877969886378883120378664",
       "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "Incluso momentos de verdadera violencia.",
+          "starts": [0.02, 0.35, 0.74, 0.82, 1.55]
+        },
         {
           "host": "rodrigo-cortes",
           "main": true,
           "text": "Son momentos de violencia física en los que nos cuesta ponernos a favor o en contra de nada, porque lo entendemos muy bien en términos humanos.",
           "starts": [
-            0.02, 0.17, 0.6, 0.68, 1.11, 1.68, 1.78, 1.88, 1.99, 2.22, 2.53,
-            3.46, 3.54, 3.88, 3.96, 4.08, 4.51, 4.6, 4.9, 5.21, 5.31, 5.81,
-            5.99, 6.12, 6.25, 6.64
+            2.91, 3.06, 3.49, 3.57, 4.0, 4.57, 4.67, 4.77, 4.88, 5.11, 5.42,
+            6.35, 6.43, 6.77, 6.85, 6.97, 7.4, 7.49, 7.79, 8.1, 8.2, 8.7, 8.88,
+            9.01, 9.14, 9.53
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Ya no somos concejales. Ya no somos políticos de turno dando un marchamo moral definitivo a un acto humano y determinando si es tolerable o no es tolerable.",
+          "starts": [
+            10.48, 10.57, 10.67, 11.07, 12.46, 12.55, 12.68, 14.78, 15.31,
+            15.39, 16.72, 16.98, 17.07, 17.54, 17.87, 18.62, 18.69, 18.86,
+            19.39, 19.89, 20.05, 20.73, 20.91, 21.01, 21.36, 21.42, 21.49, 21.56
           ]
         }
       ]
