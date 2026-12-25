@@ -11,14 +11,38 @@
       "title": "movie:9552",
       "context": "Después de verla con once años.",
       "clip": "exorcista-juan-luz",
-      "startsAtSeconds": 4810,
-      "loudness": "889946967696459898898765779653210",
+      "startsAtSeconds": 4809,
+      "loudness": "69989888742998886877885586668744888788875666865220058794777997544008861598776689878888587437601579877986500004998779768778867585598875877875645533233335337598989888673343333379999975799699997469788699688743220253",
       "lines": [
         {
           "host": "juan-gomez-jurado",
+          "text": "Yo creo que el tema es que yo",
+          "starts": [0.02, 0.18, 0.33, 1.1, 1.32, 1.52, 1.61, 1.71]
+        },
+        {
+          "host": "juan-gomez-jurado",
           "main": true,
-          "text": "Me tiré dos meses durmiendo con la luz encendida.",
-          "starts": [0.02, 0.14, 0.58, 0.78, 1.42, 1.9, 1.99, 2.08, 2.27]
+          "text": "me tiré dos meses durmiendo con la luz encendida",
+          "starts": [1.84, 1.96, 2.4, 2.6, 3.24, 3.72, 3.81, 3.9, 4.09]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "y que además yo me levantaba en mitad de la noche, salía del salón, iba a mi habitación, la que ocupaba el exorcista.",
+          "starts": [
+            5.16, 5.29, 5.61, 7.11, 7.39, 7.53, 7.99, 8.07, 8.31, 8.37, 8.47,
+            9.44, 9.85, 9.95, 10.98, 11.33, 11.42, 11.74, 12.38, 12.51, 12.63,
+            13.14, 13.26
+          ]
+        },
+        {
+          "host": "javier-cansado",
+          "text": "¿Estás ahí? ¡Ayuda!",
+          "starts": [15.51, 15.67, 17.47]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Golpeaba la puerta.",
+          "starts": [18.28, 19.27, 19.71]
         }
       ]
     },
@@ -27,16 +51,16 @@
       "context": "Sobre las tres pruebas que la Iglesia pide para hablar de posesión.",
       "clip": "exorcista-rodrigo-fuerza",
       "startsAtSeconds": 4986,
-      "loudness": "9986987577578798696298787656778764688998785779888859687820498871039968689999888879999986868696677798688788868898275997200",
+      "loudness": "99869875775787986962987877567787646889987857798888596878204988710399686899998888799999868686966777986887888688982759972002630",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Una es el sansonismo, es decir, fuerza sobrehumana que no es justificable según tu complexión física o tu estado de salud o tu edad.",
+          "text": "Una es el sansonismo, es decir, fuerza sobrehumana que no es justificable. ¿El qué? Que no es justificable según tu complexión física o tu estado de salud o tu edad.",
           "starts": [
-            0.02, 0.25, 0.41, 0.94, 1.47, 1.55, 1.85, 2.54, 6.57, 6.68, 6.78,
-            6.87, 7.63, 8.06, 8.79, 9.36, 10.06, 10.15, 10.29, 10.64, 10.71,
-            11.33, 11.42, 11.57
+            0.02, 0.25, 0.41, 0.94, 1.47, 1.55, 1.85, 2.54, 3.42, 3.56, 3.87,
+            3.99, 5.31, 5.42, 6.57, 6.68, 6.78, 6.87, 7.63, 8.06, 8.79, 9.36,
+            10.06, 10.15, 10.29, 10.64, 10.71, 11.33, 11.42, 11.57
           ]
         }
       ]
@@ -46,7 +70,7 @@
       "context": "La segunda prueba.",
       "clip": "exorcista-rodrigo-lenguas",
       "startsAtSeconds": 5005,
-      "loudness": "7898578889962675888864320979733759899678978889986110088897696787785998788969958746397",
+      "loudness": "78985778788626758888643208796337588896789778889851100878976867777849877888698477453977886465479889964008888988967720000007878989764578798952746887545433344597998986431008660",
       "lines": [
         {
           "host": "rodrigo-cortes",
@@ -57,6 +81,24 @@
             4.53, 5.3, 5.53, 5.9, 6.18, 6.31, 6.4, 6.53, 7.0, 7.19, 7.26, 7.38,
             7.8, 7.91
           ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Irreconocible.",
+          "starts": [8.5]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Y además, no sabértela tú. O sea, si tú hablas alemán, pero sabes alemán, no puntúa.",
+          "starts": [
+            9.36, 9.47, 10.3, 10.64, 11.24, 12.13, 12.2, 12.31, 12.4, 12.51,
+            12.68, 13.16, 13.27, 13.49, 13.99, 14.16
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "No te vale, claro.",
+          "starts": [14.34, 14.4, 14.52, 14.75]
         }
       ]
     },
@@ -65,7 +107,7 @@
       "context": "Su padre le dio un susto en el pasillo, de noche.",
       "clip": "exorcista-juan-nariz",
       "startsAtSeconds": 5366,
-      "loudness": "898898899769888987301998789677868973685898720899877641115",
+      "loudness": "8888878996588789863008886795767679736758987208987776311154678745599789998787787889578698888875889998868827772248857889998888651165778886258999878767898755698888985300088899859848788877899988786764530",
       "lines": [
         {
           "host": "juan-gomez-jurado",
@@ -83,6 +125,29 @@
           "main": true,
           "text": "A la cara. Y le rompí la nariz.",
           "starts": [3.65, 3.78, 3.88, 4.52, 4.65, 4.79, 5.03, 5.15]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "¿Pero tu padre era bajito o tú pegaste un salto?",
+          "starts": [6.48, 6.69, 6.81, 6.98, 7.26, 7.67, 7.84, 7.98, 8.33, 8.52]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Porque tú, para asustar a un niño, a un niño especialmente bajito como era yo, tú te agachas.",
+          "starts": [
+            9.8, 10.13, 11.07, 11.42, 11.83, 11.89, 12.02, 13.13, 13.21, 13.29,
+            13.52, 14.17, 14.55, 14.74, 14.87, 15.49, 15.61, 15.72
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Ah, él se agachó.",
+          "starts": [17.05, 17.24, 17.32, 17.44]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Y en el pecado llevó la penitencia.",
+          "starts": [17.93, 18.02, 18.11, 18.21, 18.55, 18.76, 18.84]
         }
       ]
     },
@@ -90,17 +155,20 @@
       "title": "movie:9552",
       "clip": "exorcista-rodrigo-inutiles",
       "startsAtSeconds": 5683,
-      "loudness": "989988878689875666536576465288989867640000007998599898877868888877657764311102876669889987897697787776776466864200000",
+      "loudness": "989988878689775666536576465288889867640000007998589888877858888777657764311002876569889887897697777776776466864200000449897784200027767788976877978977648796878686977672011100998899624757777536879778648866664888764354797750",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "La película que hace inútiles todas las demás películas de exorcismo. Eso sucede con un puñado de películas que tratan determinadas temáticas. Es la misma razón por la que es muy difícil hacer una película con tiburones.",
+          "text": "La película que hace inútiles todas las demás películas de exorcismo. Eso sucede con un puñado de películas que tratan determinadas temáticas. Es la misma razón por la que es muy difícil hacer una película con tiburones. Es como que ya está hecha. Se han hecho y se siguen haciendo, y algunas están bien y otras estarán bien también. Pero da igual, porque estás combatiendo con la música.",
           "starts": [
             0.02, 0.11, 0.38, 0.44, 0.59, 0.97, 1.14, 1.31, 1.49, 1.84, 1.9,
             2.84, 3.05, 3.44, 4.48, 4.86, 5.42, 5.5, 5.85, 5.94, 6.21, 6.71,
             7.83, 8.26, 8.43, 8.7, 8.96, 9.09, 9.19, 9.28, 9.38, 9.54, 9.8,
-            9.96, 10.09, 10.36, 10.55
+            9.96, 10.09, 10.36, 10.55, 11.76, 11.85, 12.02, 12.1, 12.21, 12.41,
+            13.3, 13.46, 13.57, 13.84, 13.91, 14.01, 14.27, 14.66, 14.73, 15.06,
+            15.38, 15.57, 15.64, 15.85, 16.21, 16.4, 17.38, 17.74, 17.81, 18.27,
+            18.47, 18.68, 19.65, 19.97, 20.73
           ]
         }
       ]
@@ -108,17 +176,22 @@
     {
       "title": "movie:9552",
       "clip": "exorcista-rodrigo-padres",
-      "startsAtSeconds": 5778,
-      "loudness": "78678678988886828996998400000030787766679688887677788763797897748976199762213368699999983100698675731132",
+      "startsAtSeconds": 5776,
+      "loudness": "6788899699973000776685788878868488879973000000307777666796887876777887637978977589661998622133687899999821007987767211325987888895299988443588888666530011100788462",
       "lines": [
         {
           "host": "rodrigo-cortes",
+          "text": "Del mismo modo que",
+          "starts": [0.02, 0.12, 0.39, 0.7]
+        },
+        {
+          "host": "rodrigo-cortes",
           "main": true,
-          "text": "La gente dejó de bañarse después de ver Tiburón. La gente empezó a reaccionar como Juan y a esquivar a sus padres después de ver El exorcista.",
+          "text": "la gente dejó de bañarse después de ver Tiburón, la gente empezó a reaccionar como Juan y a esquivar a sus padres después de ver El exorcista, que congregaba colas interminables.",
           "starts": [
-            0.02, 0.16, 0.48, 0.72, 0.93, 1.43, 1.72, 1.8, 1.91, 3.99, 4.11,
-            4.33, 4.55, 4.62, 4.91, 5.47, 5.93, 6.05, 6.2, 6.57, 6.63, 6.84,
-            7.89, 8.23, 8.35, 9.27, 9.41
+            1.61, 1.75, 2.07, 2.31, 2.52, 3.02, 3.31, 3.39, 3.5, 5.58, 5.7,
+            5.92, 6.14, 6.21, 6.5, 7.06, 7.52, 7.64, 7.79, 8.16, 8.22, 8.43,
+            9.48, 9.82, 9.94, 10.86, 11.0, 12.06, 12.17, 13.09, 13.96
           ]
         }
       ]
@@ -126,16 +199,22 @@
     {
       "title": "movie:9552",
       "clip": "exorcista-rodrigo-fotograma",
-      "startsAtSeconds": 5848,
-      "loudness": "677887578711009979598988776568789855777765962669889898698775",
+      "startsAtSeconds": 5846,
+      "loudness": "76878669987300048788985787210089795989987766687898567777749726698898986987763688848760000578888897898988688995747477898741167737655898763",
       "lines": [
         {
           "host": "rodrigo-cortes",
+          "text": "Por ejemplo, un frame",
+          "starts": [0.02, 0.13, 0.42, 0.54]
+        },
+        {
+          "host": "rodrigo-cortes",
           "main": true,
-          "text": "Un fotograma, perdón, insertado en una secuencia es perfectamente visible, no tiene nada de subliminal.",
+          "text": "o un fotograma, perdón, insertado en una secuencia es perfectamente visible, no tiene nada de subliminal. Una imagen con un veinticuatroavo de segundo es perfectamente perceptible.",
           "starts": [
-            0.02, 0.09, 0.6, 1.44, 2.21, 2.85, 2.99, 3.31, 3.44, 4.01, 4.52,
-            4.63, 4.86, 5.16, 5.36
+            1.57, 1.63, 1.7, 2.21, 3.05, 3.82, 4.46, 4.6, 4.92, 5.05, 5.62,
+            6.13, 6.24, 6.47, 6.77, 6.97, 7.68, 7.87, 8.93, 9.06, 9.69, 10.31,
+            10.43, 10.86, 10.97, 12.35
           ]
         }
       ]
@@ -143,16 +222,32 @@
     {
       "title": "movie:9552",
       "clip": "exorcista-rodrigo-frio",
-      "startsAtSeconds": 5883,
-      "loudness": "777679828847999857882000006998777765348788877878885778576646676666667686",
+      "startsAtSeconds": 5877,
+      "loudness": "6995888337886888888687756678879898799868211100979888778777659878878983885799996799310000799888777644988898888898487868765677777667778787797568768787778767767767576167088878788777877887289621211009999889987750",
       "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "Sigue siendo la mejor película sobre exorcismos. Además de ser la única, es también la mejor.",
+          "starts": [
+            0.02, 0.27, 0.92, 1.07, 1.45, 1.89, 2.39, 3.0, 3.28, 3.34, 3.47,
+            3.61, 4.62, 4.76, 5.32, 5.74
+          ]
+        },
         {
           "host": "rodrigo-cortes",
           "main": true,
           "text": "Tuvieron que construir el set de la habitación en una cámara frigorífica, precisamente para conseguir el vaho.",
           "starts": [
-            0.02, 0.38, 0.8, 1.42, 1.61, 2.68, 2.81, 3.78, 4.32, 4.41, 4.58,
-            4.98, 5.84, 6.3, 6.45, 6.79, 7.02
+            6.23, 6.59, 7.01, 7.63, 7.82, 8.89, 9.02, 9.99, 10.53, 10.62, 10.79,
+            11.19, 12.05, 12.51, 12.66, 13.0, 13.22
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Ahora se haría recreándolo digitalmente. En ese momento invocaron de verdad el frío con una cámara.",
+          "starts": [
+            13.45, 13.57, 13.96, 14.21, 14.7, 15.34, 15.43, 15.6, 17.53, 18.02,
+            18.15, 18.31, 18.4, 19.49, 19.6, 19.81
           ]
         }
       ]
@@ -161,33 +256,67 @@
       "title": "movie:9552",
       "clip": "exorcista-rodrigo-cuello",
       "startsAtSeconds": 5973,
-      "loudness": "677631299985996457767517977367897987783997358798887778677768948",
+      "loudness": "677631299995996557768518977467897987783997358798887778777768948873999897897997978889797598879587987878787787765897889863785644265530",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Si un cuello gira 360 grados y se vuelve a colocar donde estaba, pues las cervicales se van al carajo.",
+          "text": "Si un cuello gira 360 grados y se vuelve a colocar donde estaba, pues las cervicales se van al carajo, el cuello, los tejidos blandos.",
           "starts": [
             0.02, 0.2, 0.64, 1.07, 1.41, 2.31, 2.82, 2.88, 3.01, 3.17, 3.23,
-            3.57, 3.77, 4.57, 4.7, 4.89, 5.47, 5.56, 5.69, 5.81
+            3.57, 3.77, 4.57, 4.7, 4.89, 5.47, 5.56, 5.69, 5.81, 6.36, 6.51,
+            6.89, 7.01, 7.51
           ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Lo que tú dices es que no paga las consecuencias.",
+          "starts": [8.01, 8.14, 8.24, 8.35, 8.64, 8.74, 8.86, 9.32, 9.65, 9.8]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Eso es, incluso dentro de sus propias reglas.",
+          "starts": [10.66, 10.87, 11.07, 11.46, 11.71, 11.77, 11.92, 12.27]
         }
       ]
     },
     {
       "title": "movie:9552",
       "clip": "exorcista-cansado-madre",
-      "startsAtSeconds": 6004,
-      "loudness": "989979997888878689886872568979988776643877678889999972078877887400456426988777321",
+      "startsAtSeconds": 6001,
+      "loudness": "567777759569988756468787789989798898838887786897778515788899776765368767788899988410787777762004654378887763147963346677765998999988959988989999776",
       "lines": [
         {
           "host": "javier-cansado",
+          "text": "Es impresionante. El exorcismo no me interesa nada.",
+          "starts": [0.02, 0.14, 0.74, 0.85, 1.31, 1.41, 1.49, 1.85]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Ah, ¿no? ¿Qué te interesa?",
+          "starts": [1.95, 2.01, 2.16, 2.28, 2.38]
+        },
+        {
+          "host": "javier-cansado",
           "main": true,
-          "text": "Interesa la madre cuando tiene una hija enferma. Eso es que me vuelve loco de la película. O sea, la peripecia, ver la madre con una hija enferma, que se vuelve loca.",
+          "text": "A mí me interesa la madre cuando tiene una hija enferma. Eso es que me vuelve loco de la película. O sea, la peripecia, ver la madre con una hija enferma, que se vuelve loca.",
           "starts": [
-            0.02, 0.27, 0.42, 0.85, 1.63, 1.75, 1.82, 1.98, 2.43, 2.55, 2.63,
-            2.72, 2.78, 3.07, 3.23, 3.29, 3.36, 3.72, 3.82, 3.97, 4.36, 4.75,
-            4.83, 4.91, 5.51, 5.6, 5.72, 5.9, 6.68, 6.91, 7.16, 7.41
+            2.58, 2.69, 2.78, 2.88, 3.13, 3.28, 3.71, 4.14, 4.61, 4.68, 4.84,
+            5.29, 5.41, 5.49, 5.58, 5.64, 5.93, 6.09, 6.15, 6.22, 6.58, 6.68,
+            6.83, 7.22, 7.61, 7.69, 7.77, 8.37, 8.46, 8.58, 8.76, 9.54, 9.77,
+            10.02, 10.27
+          ]
+        },
+        {
+          "host": "javier-cansado",
+          "text": "Luego, obviamente, es malo.",
+          "starts": [10.96, 11.55, 11.93, 12.0]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Para ti es más un telefilme de Antena 3, ¿no?",
+          "starts": [
+            12.42, 12.52, 12.62, 12.76, 12.97, 13.25, 13.54, 13.6, 13.91, 14.18
           ]
         }
       ]
@@ -196,16 +325,19 @@
       "title": "movie:9552",
       "clip": "exorcista-arturo-quince",
       "startsAtSeconds": 6046,
-      "loudness": "7988985668887868831044454447786799979777873277767788588838488785211089999957886528985765877665889878889",
+      "loudness": "7989985668887868842044455547786899979777874277767788589938488795211089999957886528986765878665889878989888988877788878676799822778777655762788678831200363556998787585848776965406866676777747657640",
       "lines": [
         {
           "host": "arturo-gonzalez-campos",
           "main": true,
-          "text": "Es una película dirigida por un director magnífico, que es William Friedkin, solo hay que fijarse en esos primeros 15 minutos, que ni siquiera ha aparecido todavía la niña, la madre.",
+          "text": "Es una película dirigida por un director magnífico, que es William Friedkin, solo hay que fijarse en esos primeros 15 minutos, que ni siquiera ha aparecido todavía la niña, la madre, tal, con el Max von Sydow andando por esas excavaciones y demás. Y solo en ese montaje de 15 minutos que tarda en arrancar la película...",
           "starts": [
             0.02, 0.11, 0.23, 0.66, 1.01, 1.12, 1.26, 2.67, 3.33, 3.41, 3.53,
             3.95, 4.37, 4.5, 4.56, 4.66, 4.98, 5.05, 5.25, 5.61, 5.97, 7.47,
-            7.57, 7.84, 8.45, 8.52, 8.9, 9.2, 9.34, 9.72, 9.84
+            7.57, 7.84, 8.45, 8.52, 8.9, 9.2, 9.34, 9.72, 9.84, 10.33, 10.98,
+            11.15, 11.53, 11.91, 12.3, 12.68, 13.12, 13.22, 13.52, 14.31, 14.38,
+            15.37, 15.45, 15.81, 15.9, 16.06, 16.43, 16.51, 16.89, 17.38, 17.63,
+            17.89, 18.14, 18.53, 18.64
           ]
         }
       ]
@@ -215,7 +347,7 @@
       "context": "Sobre Dios, Cristo y el anticristo.",
       "clip": "profecia-juan-furia",
       "startsAtSeconds": 6162,
-      "loudness": "6869978738948886100079899688675331000000179941006696972568844556898886579975443200",
+      "loudness": "68688787379488861000798986886753310000001798310066969725578445558988865799753432007952989894898858721100000048996288997545008788875409889832000000",
       "lines": [
         {
           "host": "juan-gomez-jurado",
@@ -226,23 +358,37 @@
             4.86, 4.92, 4.98, 5.54, 5.99, 6.18, 6.48, 6.79, 6.85, 6.91, 7.15,
             7.41, 7.57
           ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Vale, en el otro lado, ¿vale?, tendríamos a Thanos y a Loki.",
+          "starts": [
+            8.27, 8.6, 8.81, 9.0, 9.37, 10.93, 11.43, 12.4, 12.57, 13.32, 13.53,
+            13.63
+          ]
         }
       ]
     },
     {
       "title": "movie:794",
       "clip": "profecia-rodrigo-nombres",
-      "startsAtSeconds": 6240,
-      "loudness": "67699876766788766666767888699987666777675566444100110",
+      "startsAtSeconds": 6233,
+      "loudness": "88999641378997642100035597898865686688641000000976586679774100067899876766888477667777888799987767777675665524001110887860",
       "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "En términos modernos se considera una sinonimia todo eso. Entonces,",
+          "starts": [0.02, 0.1, 0.88, 2.12, 2.47, 2.86, 3.0, 4.7, 4.98, 5.39]
+        },
         {
           "host": "rodrigo-cortes",
           "main": true,
           "text": "Lucifer es lo mismo que Satanás, que es lo mismo que Belcebú, que es lo mismo que el diablo, que es lo mismo que el demonio, que es lo mismo que el anticristo.",
           "starts": [
-            0.02, 0.51, 0.6, 0.68, 0.9, 0.98, 1.48, 1.55, 1.61, 1.68, 1.9, 1.99,
-            2.35, 2.41, 2.47, 2.58, 2.65, 2.73, 2.82, 3.06, 3.12, 3.18, 3.24,
-            3.41, 3.49, 3.56, 3.84, 3.93, 4.01, 4.12, 4.23, 4.3, 4.36
+            6.29, 6.78, 6.87, 6.95, 7.17, 7.25, 7.75, 7.82, 7.88, 7.95, 8.17,
+            8.26, 8.62, 8.68, 8.74, 8.85, 8.92, 9.0, 9.09, 9.33, 9.39, 9.45,
+            9.51, 9.68, 9.76, 9.83, 10.11, 10.2, 10.28, 10.39, 10.5, 10.57,
+            10.63
           ]
         }
       ]
@@ -251,7 +397,7 @@
       "title": "movie:794",
       "clip": "profecia-rodrigo-donner",
       "startsAtSeconds": 6602,
-      "loudness": "7978978978668777778874577508861778876400006998987667898851388686656665678999832110085877777577777666510046699987689898786",
+      "loudness": "7978978978668777778874577508861778876400006998987667898851388686656665678999832110085877777577777766510046699988789898787887640",
       "lines": [
         {
           "host": "rodrigo-cortes",
@@ -270,16 +416,17 @@
       "title": "movie:10728",
       "clip": "fausto-rodrigo-expresionista",
       "startsAtSeconds": 7102,
-      "loudness": "7988962077897987740007666664000558988688738978666500100299888864666776206888688899766555233555664",
+      "loudness": "798896208789798774000766666400055898868873897866650010029988886466777620688868889976655523356566478774567577400008964287667798466256688765442",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Es una película absolutamente sensacional. Siempre se mete, no sé por qué, en la rama del expresionismo. En mi opinión, no es una película expresionista.",
+          "text": "Es una película absolutamente sensacional. Siempre se mete, no sé por qué, en la rama del expresionismo. En mi opinión, no es una película expresionista. Una película expresionista es El gabinete del doctor Caligari.",
           "starts": [
             0.02, 0.14, 0.22, 0.83, 2.04, 3.08, 3.7, 3.87, 4.2, 4.42, 4.59,
             4.78, 5.59, 5.72, 5.87, 6.09, 6.2, 7.21, 7.43, 7.54, 7.92, 8.17,
-            8.3, 8.46, 8.77
+            8.3, 8.46, 8.77, 9.72, 9.86, 10.09, 11.34, 11.81, 11.93, 12.42,
+            12.53, 13.01
           ]
         }
       ]
@@ -288,7 +435,7 @@
       "title": "movie:10728",
       "clip": "fausto-rodrigo-plastica",
       "startsAtSeconds": 7127,
-      "loudness": "8888722534333388959963762899994887746756996799852110776961498489852000057563443000003698796978989978767656326467",
+      "loudness": "8888722534333388959963762899994887746756996799852110776961498489852000057563443000003698796978988977767656326467766630",
       "lines": [
         {
           "host": "rodrigo-cortes",
