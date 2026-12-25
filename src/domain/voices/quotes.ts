@@ -27,10 +27,22 @@ export function speakerOf(voice: HostedVoice, hostSlug: string | null): Speaker 
   };
 }
 
+/** A short text that changes with the content. */
+function fingerprint(content: string): string {
+  let hash = 0;
+  for (const character of content) {
+    hash = (Math.imul(hash, 31) + character.charCodeAt(0)) >>> 0;
+  }
+  return hash.toString(36);
+}
+
 function clipOf({ quote, postSlug, voice }: QuoteRow): Clip | null {
   if (!quote.clip || !quote.loudness || !postSlug) return null;
+  // A clip that is cut again keeps its file name, and a browser keeps the old
+  // sound for a day. A new address keeps the sound and the words together.
+  const file = `${quote.clip}.m4a?v=${fingerprint(quote.loudness)}`;
   return {
-    src: voiceFileUrl(voice.slug, postSlug, `${quote.clip}.m4a`),
+    src: voiceFileUrl(voice.slug, postSlug, file),
     loudness: quote.loudness,
   };
 }

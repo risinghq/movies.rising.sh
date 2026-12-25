@@ -6,7 +6,8 @@ const CONTENT_TYPES = new Map([
   ["m4a", "audio/mp4"],
   ["jpg", "image/jpeg"],
 ]);
-// A clip that is cut again keeps its name, so the copy may be a day old.
+// A clip that is cut again gets a new `v` in its address. A face keeps its
+// address, so its copy may be a day old.
 const CACHE_SECONDS = 24 * 60 * 60;
 
 // Safari plays no audio from a server that ignores Range requests. The edge

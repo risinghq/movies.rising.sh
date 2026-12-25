@@ -204,8 +204,8 @@ describe("loadOpinions", () => {
     expect(filmsOf(opinions)).toEqual(["Film 1", "Film 2"]);
     expect(opinions[0]).toMatchObject({
       quotes: [
-        { clip: { src: "/voice-files/show/post-1/late.m4a" } },
-        { clip: { src: "/voice-files/show/post-1/early.m4a" } },
+        { clip: { src: expect.stringContaining("/voice-files/show/post-1/late.m4a") } },
+        { clip: { src: expect.stringContaining("/voice-files/show/post-1/early.m4a") } },
       ],
       post: { slug: "post-1" },
       voice: { slug: "show" },
@@ -227,14 +227,14 @@ describe("loadPostPage", () => {
     expect(page.titles.map((title) => title.talkSeconds)).toEqual([500, 400]);
     expect(page.titles[0].quotes).toMatchObject([
       {
-        clip: { src: "/voice-files/show/post-1/late.m4a", loudness: "59" },
+        clip: { src: "/voice-files/show/post-1/late.m4a?v=1b8", loudness: "59" },
         lines: [
           { speaker: leo, main: false, text: "and this one?" },
           { speaker: ana, main: true, text: "plays first", starts: [1, 1.5] },
           { speaker: null, main: false, text: "right" },
         ],
       },
-      { clip: { src: "/voice-files/show/post-1/early.m4a" } },
+      { clip: { src: expect.stringContaining("/voice-files/show/post-1/early.m4a?v=") } },
     ]);
     expect(page.titles[1].quotes).toMatchObject([{ lines: [{ text: "another film" }] }]);
   });
