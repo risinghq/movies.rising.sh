@@ -17,7 +17,7 @@ export async function countUsage({ event, place }: Usage, now: number): Promise<
     });
 }
 
-export type PlaceUsage = { place: UsagePlace } & Record<UsageEvent, number>;
+type PlaceUsage = { place: UsagePlace } & Record<UsageEvent, number>;
 
 /** The totals of each kind of page over the last days, today included. */
 export async function listUsage(days: number, now: number): Promise<PlaceUsage[]> {

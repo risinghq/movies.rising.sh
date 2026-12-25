@@ -41,6 +41,7 @@ function createElement(): HTMLAudioElement {
   });
   audio.addEventListener("ended", () => {
     now.state = "ended";
+    startsOver = true;
     countQuoteFinished();
   });
   return audio;
@@ -54,7 +55,6 @@ export function playClip(src: string) {
     now.src = src;
     startsOver = true;
   }
-  if (element.ended) startsOver = true;
   now.state = "loading";
   now.seconds = element.ended ? 0 : element.currentTime;
 

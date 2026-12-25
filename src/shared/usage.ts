@@ -1,4 +1,4 @@
-export const USAGE_EVENTS = ["quote_played", "quote_finished", "film_added"] as const;
+const USAGE_EVENTS = ["quote_played", "quote_finished", "film_added"] as const;
 export type UsageEvent = (typeof USAGE_EVENTS)[number];
 
 export const USAGE_PLACES = ["explore", "voice", "post", "film", "other"] as const;
