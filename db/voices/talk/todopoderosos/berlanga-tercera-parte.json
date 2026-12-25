@@ -12,7 +12,7 @@
       "context": "El origen de la película",
       "clip": "escopeta-rodrigo-fraga",
       "startsAtSeconds": 476,
-      "loudness": "9849999987756756767675885788879689798988888868789688961110000799796899894105239999467476761014888788565100000006998998699898898589778987987889774787645521668886788676776667767510111",
+      "loudness": "9849999987756756767675885788879689798988888868789688961110000799796899894105239999467476861014888788565100000006998998699998898589778987987889774787645521668886788676776677777610111098866",
       "lines": [
         {
           "host": "rodrigo-cortes",
@@ -32,16 +32,33 @@
       "title": "movie:116312",
       "context": "El disparo de Fraga a la hija de Franco",
       "clip": "escopeta-juan-culo",
-      "startsAtSeconds": 494,
-      "loudness": "8887998278887979987788998646508785895100008889878768608876993000",
+      "startsAtSeconds": 488,
+      "loudness": "589897888578778987887888774787645521668886788676776677777610111098889971889789799887899976365588669821000588897886782587789720036464200002879887997468888987679982013687699867777898888888668886858642007540",
       "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "Franco se lo tomó con bastante deportividad, porque consideraba que era un accidente de cazadores y que entre cazadores esas cosas no se recriminaban.",
+          "starts": [
+            0.02, 0.29, 0.4, 0.48, 0.68, 0.83, 1.17, 1.7, 1.87, 2.31, 2.38,
+            2.45, 2.67, 2.89, 2.95, 3.64, 3.72, 3.83, 4.03, 4.56, 4.72, 4.96,
+            5.04, 5.16
+          ]
+        },
         {
           "host": "juan-gomez-jurado",
           "main": true,
           "text": "Pero hay que aclarar en qué punto de la anatomía disparó. En el culo.",
           "starts": [
-            0.02, 0.12, 0.18, 0.27, 0.83, 1.01, 1.16, 1.64, 1.72, 1.81, 3.16,
-            5.41, 5.56, 5.7
+            6.39, 6.49, 6.55, 6.64, 7.2, 7.38, 7.53, 8.01, 8.09, 8.18, 9.53,
+            11.78, 11.93, 12.07
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "O sea, Fraga le da en el culo un disparo, un perdigonazo, a la hija de Franco.",
+          "starts": [
+            13.88, 14.09, 14.78, 15.11, 15.25, 15.41, 15.52, 15.65, 16.53,
+            16.69, 17.05, 17.21, 18.76, 18.86, 18.98, 19.24, 19.31
           ]
         }
       ]
@@ -51,7 +68,7 @@
       "context": "Los planos secuencia de Berlanga",
       "clip": "escopeta-juan-natural",
       "startsAtSeconds": 1030,
-      "loudness": "59896877887859648598879996658838873000888788310003925969698750036988988796999977968878888971000087848768883988760973202420",
+      "loudness": "59896877887859648598879996658838873000888788310003925969698750036988988796999977968878888971000087848768883988760973202420876533",
       "lines": [
         {
           "host": "juan-gomez-jurado",
@@ -71,7 +88,7 @@
       "context": "Por qué Berlanga movía tanto la cámara",
       "clip": "escopeta-rodrigo-camara",
       "startsAtSeconds": 986,
-      "loudness": "689898888779858652010698948575778969989879876799878576886578766675100889568756456668961121008779894779983568897787650110",
+      "loudness": "689898888779858652010698948575778969989879876799878576886578766675100889568756456668961121008779794779983568897787650110098705",
       "lines": [
         {
           "host": "rodrigo-cortes",
@@ -91,14 +108,36 @@
       "title": "movie:116312",
       "context": "Berlanga según Cansado",
       "clip": "escopeta-cansado-desazona",
-      "startsAtSeconds": 1113,
-      "loudness": "59999857104888568",
+      "startsAtSeconds": 1108,
+      "loudness": "897985587775315687477784779887676746898989557767885478664899997750249875885765776667778988798755545676689699964287676764885899798778598956988899787887797799676877747787647876387798888654888200676663",
       "lines": [
+        {
+          "host": "javier-cansado",
+          "text": "A veces ahí no. Luego me pasa, sobre todo en Patrimonio nacional, me pasa.",
+          "starts": [
+            0.02, 0.08, 0.31, 0.64, 1.56, 1.85, 1.99, 2.37, 2.54, 3.02, 3.46,
+            3.77, 4.1, 4.2
+          ]
+        },
         {
           "host": "javier-cansado",
           "main": true,
           "text": "Es la que más me gusta, pero me desazona.",
-          "starts": [0.02, 0.09, 0.19, 0.25, 0.37, 0.48, 1.12, 1.24, 1.35]
+          "starts": [5.68, 5.75, 5.85, 5.91, 6.03, 6.14, 6.78, 6.9, 7.01]
+        },
+        {
+          "host": "javier-cansado",
+          "text": "Eso me tranquiliza un poco.",
+          "starts": [8.63, 8.73, 8.82, 9.3, 9.4]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "De hecho, a los productores y a su equipo les agobiaban mucho estas escenas corales, tan complejas, tan largas y narrativamente tan exigentes.",
+          "starts": [
+            10.34, 10.43, 11.18, 11.69, 11.94, 12.69, 12.91, 13.0, 13.15, 13.76,
+            14.04, 14.42, 14.71, 14.94, 15.29, 15.7, 15.85, 16.33, 16.52, 16.97,
+            17.48, 18.16, 18.3
+          ]
         }
       ]
     },
@@ -106,7 +145,7 @@
       "title": "movie:116312",
       "clip": "escopeta-cansado-egoismo",
       "startsAtSeconds": 1339,
-      "loudness": "7997988782887765575987996775687957989710004999888898878272799688976999988993589689993699797778768839889883758998958869898748886788767785000",
+      "loudness": "7997988782887765575987996775687957989710004999888898878272799688976999988993589689993699797778768839889883758998958869898748886788767785000786030",
       "lines": [
         {
           "host": "javier-cansado",
@@ -125,18 +164,32 @@
       "title": "movie:116312",
       "context": "El marqués de Leguineche",
       "clip": "escopeta-juan-huevo",
-      "startsAtSeconds": 1408,
-      "loudness": "89878987987989997877888968877751069868988978987867970000",
+      "startsAtSeconds": 1401,
+      "loudness": "9678787898860899987678778668860039597888588889887989782767667971198888959888899977777889878777620088829969888887868830000899878997883010024",
       "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "text": "De tomarse su huevo, que es el huevo que desayuna por las mañanas. Le podían haber puesto cualquier otro tipo de característica, pero tú,",
+          "starts": [
+            0.02, 0.12, 0.55, 0.74, 1.28, 1.34, 1.44, 1.53, 1.81, 1.9, 2.25,
+            2.36, 2.53, 3.47, 3.62, 3.87, 4.01, 4.3, 4.61, 4.83, 5.14, 5.21,
+            5.91, 6.07
+          ]
+        },
         {
           "host": "juan-gomez-jurado",
           "main": true,
           "text": "Cuando ves a un anciano que lo único que quiere es comerse su huevo por las mañanas, por él solo puedes sentir ternura.",
           "starts": [
-            0.02, 0.25, 0.39, 0.45, 0.54, 1.03, 1.13, 1.2, 1.37, 1.45, 1.6,
-            1.67, 1.97, 2.09, 2.42, 2.54, 2.72, 3.72, 3.85, 3.97, 4.18, 4.39,
-            4.64
+            6.46, 6.69, 6.83, 6.89, 6.98, 7.47, 7.57, 7.64, 7.81, 7.89, 8.04,
+            8.11, 8.41, 8.53, 8.86, 8.98, 9.16, 10.16, 10.29, 10.41, 10.62,
+            10.83, 11.08
           ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Es verdad que ese egoísmo...",
+          "starts": [12.09, 12.2, 12.41, 12.49, 12.62]
         }
       ]
     },
@@ -144,17 +197,34 @@
       "title": "movie:116312",
       "context": "Los personajes de Berlanga",
       "clip": "escopeta-rodrigo-divierten",
-      "startsAtSeconds": 1480,
-      "loudness": "489879958988878797311008966868858776998611108788874778889999968878889899989698860015877789875877576521",
+      "startsAtSeconds": 1477,
+      "loudness": "99977898887875858588626676765898799688878598863110688767787486779884111087897727889799998588777889899887988500178767896868776865109898987998894899871000089398997789958589878767883898862788997976867797940000043",
       "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "Pero no es que tú sientas ternura por los personajes, es otra cosa.",
+          "starts": [
+            0.02, 0.17, 0.26, 0.33, 0.43, 0.55, 0.88, 1.24, 1.38, 1.57, 2.22,
+            2.33, 2.56
+          ]
+        },
         {
           "host": "rodrigo-cortes",
           "main": true,
           "text": "Es que te divierten a tu pesar, y a tu pesar los entiendes, porque te reconoces en ellos y porque reconoces a todo tu entorno en el entorno de quien tienes enfrente.",
           "starts": [
-            0.02, 0.09, 0.2, 0.32, 0.93, 1.17, 1.34, 2.28, 2.45, 2.51, 2.63,
-            3.2, 3.41, 4.42, 4.66, 4.91, 5.59, 5.74, 6.2, 6.28, 6.59, 7.01,
-            7.08, 7.28, 7.43, 8.36, 8.49, 8.6, 8.96, 9.04, 9.21, 9.5
+            2.8, 2.87, 2.98, 3.1, 3.71, 3.95, 4.12, 5.06, 5.23, 5.29, 5.41,
+            5.98, 6.19, 7.2, 7.44, 7.69, 8.37, 8.52, 8.98, 9.06, 9.37, 9.79,
+            9.86, 10.06, 10.21, 11.14, 11.27, 11.38, 11.74, 11.82, 11.99, 12.28
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Es verdad que esa mezquindad nos produce desazón porque es muy reconocible, os pregunto. Porque dices: es que esto soy yo.",
+          "starts": [
+            13.02, 13.16, 13.38, 13.61, 14.05, 15.34, 15.53, 15.93, 16.61,
+            16.82, 16.89, 17.06, 17.73, 17.84, 18.64, 18.94, 19.23, 19.34,
+            19.46, 19.73, 19.9
           ]
         }
       ]
@@ -162,17 +232,31 @@
     {
       "title": "movie:116312",
       "clip": "escopeta-arturo-trascendente",
-      "startsAtSeconds": 1554,
-      "loudness": "6478626178879987939988668899878879822448785868887888889755679998588204067758977889888997869468",
+      "startsAtSeconds": 1551,
+      "loudness": "6888869942563539879988696799967668826468888988888998773899888886931336878787978598989846659998578614257777897687988998888838689786898877667898778877779777667867993299997787730",
       "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Que Berlanga sea un director trascendente, porque...",
+          "starts": [0.02, 0.16, 0.52, 1.74, 1.89, 2.23, 2.86]
+        },
         {
           "host": "arturo-gonzalez-campos",
           "main": true,
           "text": "Al final lo de menos es la historia de la cacería, lo de más es ver reflejado al ser humano y sus miserias, y lo que podrías estar viendo en una obra de Shakespeare.",
           "starts": [
-            0.02, 0.1, 0.79, 1.05, 1.14, 1.46, 1.57, 1.64, 2.04, 2.1, 2.21,
-            2.75, 2.97, 3.04, 3.33, 3.91, 4.14, 4.75, 4.84, 5.02, 5.48, 5.56,
-            5.76, 6.48, 7.16, 7.27, 7.4, 7.82, 8.1, 8.38, 8.45, 8.63, 8.85, 8.92
+            3.07, 3.15, 3.84, 4.1, 4.19, 4.51, 4.62, 4.69, 5.09, 5.15, 5.26,
+            5.8, 6.02, 6.09, 6.38, 6.96, 7.19, 7.8, 7.89, 8.07, 8.53, 8.61,
+            8.81, 9.53, 10.21, 10.32, 10.45, 10.87, 11.15, 11.43, 11.5, 11.68,
+            11.9, 11.97
+          ]
+        },
+        {
+          "host": "javier-cansado",
+          "text": "Esta peli fue un éxito de público, ya un éxito grande.",
+          "starts": [
+            12.47, 12.56, 12.71, 12.82, 12.88, 13.21, 14.01, 14.58, 14.73,
+            14.85, 15.12
           ]
         }
       ]
@@ -181,16 +265,32 @@
       "title": "movie:116312",
       "context": "Los últimos años de Berlanga",
       "clip": "escopeta-rodrigo-censura",
-      "startsAtSeconds": 1577,
-      "loudness": "7888879985000898999888977788869729897982658678987861000",
+      "startsAtSeconds": 1571,
+      "loudness": "8999988984884767897886320000008978996667476798204888866788888678787798710028889787887677887793598688655677698867500021100988998660507498697879896899879597400000088848985687888997882587769566285764983100007740",
       "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "Hablando de cosas de las que no se había hablado. Y es curioso, porque el propio Berlanga, en sus últimos años,",
+          "starts": [
+            0.02, 0.43, 0.5, 1.04, 1.1, 1.27, 1.4, 1.52, 1.62, 1.83, 3.03, 3.16,
+            3.27, 3.75, 4.09, 4.19, 4.87, 5.28, 5.34, 5.5, 5.86
+          ]
+        },
         {
           "host": "rodrigo-cortes",
           "main": true,
           "text": "Cuando le preguntaban: «¿Vas a hacer una película tan buena como las de antes?». Y él decía: «Sin censura no creo».",
           "starts": [
-            0.02, 0.19, 0.28, 1.33, 1.39, 1.47, 1.61, 1.75, 1.95, 2.16, 2.38,
-            2.58, 2.76, 2.83, 3.31, 3.39, 3.5, 4.01, 4.3, 4.72, 4.84
+            6.18, 6.35, 6.44, 7.49, 7.55, 7.63, 7.77, 7.91, 8.11, 8.32, 8.54,
+            8.74, 8.92, 8.99, 9.47, 9.55, 9.66, 10.17, 10.46, 10.88, 11.0
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Porque es verdad que es muy difícil trabajar de forma inventiva sin censura, en cierto sentido.",
+          "starts": [
+            12.1, 13.92, 14.1, 14.44, 14.54, 14.61, 14.81, 16.13, 17.01, 17.08,
+            17.47, 18.09, 18.32, 18.83, 18.99, 19.35
           ]
         }
       ]
@@ -199,14 +299,30 @@
       "title": "movie:116312",
       "context": "Luis Escobar, el marqués de Leguineche",
       "clip": "escopeta-cansado-escobar",
-      "startsAtSeconds": 2051,
-      "loudness": "5888978998899777116999863",
+      "startsAtSeconds": 2046,
+      "loudness": "8988788656887874996278986664660786677987969788895667878688887886760059898646658853789956656564985667667886767786677751006786747768757888999997685423",
       "lines": [
+        {
+          "host": "javier-cansado",
+          "text": "Yo viví esa época. Es que Luis Escobar fue un aldabonazo, tío. O sea, Luis Escobar fue algo... Bueno,",
+          "starts": [
+            0.02, 0.11, 0.26, 0.36, 0.84, 0.92, 1.03, 1.15, 1.93, 2.13, 2.25,
+            2.79, 3.11, 3.21, 3.96, 4.08, 4.36, 4.56, 4.9
+          ]
+        },
         {
           "host": "javier-cansado",
           "main": true,
           "text": "Aparecía en todos los programas, entrevistas, o sea, era alguien.",
-          "starts": [0.02, 0.29, 0.36, 0.45, 0.52, 0.94, 1.41, 1.47, 1.86, 2.01]
+          "starts": [5.02, 5.29, 5.36, 5.45, 5.52, 5.94, 6.41, 6.47, 6.86, 7.01]
+        },
+        {
+          "host": "javier-cansado",
+          "text": "No sé si era desconocido, en algún ámbito sí que tendría su fin. Él era marqués.",
+          "starts": [
+            7.51, 7.58, 7.69, 9.02, 9.08, 9.97, 10.1, 10.75, 11.07, 11.26, 12.0,
+            12.28, 12.87, 13.33, 13.44, 13.58
+          ]
         }
       ]
     },
@@ -215,7 +331,7 @@
       "context": "Berlanga y la música",
       "clip": "patrimonio-rodrigo-musica",
       "startsAtSeconds": 2228,
-      "loudness": "889899998877889676888897860000001999988876315888986867669898976489852387788898878678527630000067997888566635487777699987548878997887555677679975777756864101110",
+      "loudness": "889899998877889676888897860000001999988876315888986867669898976489852387788898878678527630000067997888566635487777699987548878997887555677679975777756864101110988762",
       "lines": [
         {
           "host": "rodrigo-cortes",
@@ -235,7 +351,7 @@
       "context": "Berlanga busca un palacio donde rodar",
       "clip": "patrimonio-juan-palacios",
       "startsAtSeconds": 2450,
-      "loudness": "75589787879998998886677830057886877798669487100009997889976778889989787798874778888881277866736076588501000118986898847887758896986576988676988656789768",
+      "loudness": "75589787879998998886677830057886877798669487100009997889976778889989787798874778888881277866736076588501000118986898847887758896986576988676988656789768888753",
       "lines": [
         {
           "host": "juan-gomez-jurado",
@@ -257,7 +373,7 @@
       "context": "Berlanga prepara un plano secuencia",
       "clip": "patrimonio-rodrigo-pared",
       "startsAtSeconds": 2633,
-      "loudness": "637678899999889666879998361788839882986887688786575777675766464634",
+      "loudness": "536677788998878655879987361778839872985877588686475777575766464634578778788876786776530200380006899899996877998610000689666676999681756379999600008886766898984100888777688979291788742",
       "lines": [
         {
           "host": "rodrigo-cortes",
@@ -268,23 +384,49 @@
             1.81, 1.93, 2.53, 2.6, 2.89, 3.02, 3.25, 3.31, 3.75, 3.94, 4.13,
             4.21, 4.37, 4.87, 4.99, 5.2, 5.32, 5.4, 5.61, 5.85
           ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Y yo estoy diciendo: a ver cómo nos apañamos para hacer eso. Día y medio dedicado a ver cómo hacemos todo eso, orquestarlo, armonizarlo, crear una coreografía perfecta.",
+          "starts": [
+            6.26, 6.68, 6.74, 6.84, 7.03, 7.1, 7.24, 7.53, 7.67, 8.07, 8.24,
+            8.42, 9.65, 9.88, 9.98, 10.53, 11.71, 11.85, 12.05, 12.25, 12.53,
+            12.82, 13.18, 14.91, 16.21, 16.38, 16.55, 17.05
+          ]
         }
       ]
     },
     {
       "title": "movie:98609",
       "clip": "patrimonio-arturo-woody",
-      "startsAtSeconds": 2841,
-      "loudness": "76678775788888984778738978200388778739968785779897107776888876777989876451777478863568997446",
+      "startsAtSeconds": 2835,
+      "loudness": "778867798879798687689867757777787897636882044547787755788775578773778877985777747978200387779749968786769897206776888777786989786551777578863568997457999898887888899979824887588877961005772555387751122679876874467752",
       "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Hay que mirar la película diciendo: voy a ver qué está haciendo este tío con la cámara. Porque, si no, lo decíamos en programas anteriores,",
+          "starts": [
+            0.02, 0.15, 0.37, 0.87, 1.01, 1.44, 1.83, 2.05, 2.12, 2.25, 2.35,
+            2.5, 2.76, 2.93, 3.12, 3.18, 3.25, 3.5, 3.72, 3.85, 4.35, 4.54,
+            4.89, 5.0, 5.32
+          ]
+        },
         {
           "host": "arturo-gonzalez-campos",
           "main": true,
           "text": "Te pasa como con las películas de Woody Allen, que no te das cuenta de lo complejo que es lo que está haciendo porque te están arrastrando el diálogo, los personajes.",
           "starts": [
-            0.02, 0.11, 0.31, 0.5, 0.63, 0.74, 1.12, 1.2, 1.55, 1.62, 1.75,
-            1.87, 2.01, 2.2, 3.01, 3.1, 3.27, 4.08, 4.21, 5.96, 6.03, 6.13,
-            6.32, 6.78, 7.12, 7.31, 7.51, 8.27, 8.39, 8.79, 8.92
+            5.83, 5.92, 6.12, 6.31, 6.44, 6.55, 6.93, 7.01, 7.36, 7.43, 7.56,
+            7.68, 7.82, 8.01, 8.82, 8.91, 9.08, 9.89, 10.02, 11.77, 11.84,
+            11.94, 12.13, 12.59, 12.93, 13.12, 13.32, 14.08, 14.2, 14.6, 14.73
+          ]
+        },
+        {
+          "host": "javier-cansado",
+          "text": "Muy sorprendente eso, Arturo, ¿verdad? Muy sorprendente que una puesta en escena tan compleja pase desapercibida.",
+          "starts": [
+            15.01, 15.12, 15.63, 15.73, 16.03, 16.16, 16.24, 16.63, 17.46,
+            17.63, 17.77, 17.9, 18.55, 19.08, 19.94, 20.81
           ]
         }
       ]
@@ -292,19 +434,32 @@
     {
       "title": "movie:98609",
       "clip": "patrimonio-cansado-celuloide",
-      "startsAtSeconds": 2886,
-      "loudness": "897998799699969876857999776300518887998847787931097989979988888989988886895520007788958889988798982",
+      "startsAtSeconds": 2881,
+      "loudness": "2777887767888769868728897947747674889883898878748519869988987998898738388985762025578879887476888107889797798889689798888878853100077878788899778889837655377674787158500399699998969888641",
       "lines": [
+        {
+          "host": "javier-cansado",
+          "text": "Cuando te equivocas, tienes que volver a repetir y tal, te entra un mosqueo de narices. Claro, claro.",
+          "starts": [
+            0.02, 0.24, 0.3, 0.81, 0.99, 1.15, 1.24, 1.34, 1.66, 1.73, 2.37,
+            3.02, 3.67, 3.78, 4.18, 4.31, 4.45, 4.66
+          ]
+        },
         {
           "host": "javier-cansado",
           "main": true,
           "text": "Imaginad una escena de siete minutos, que estás ya acabando, y de pronto... No me refiero a que salga mal por algún problema, sino que te equivoques. O sea, que tienes que volver a empezar otra vez.",
           "starts": [
-            0.02, 0.99, 1.23, 1.59, 1.97, 2.24, 2.97, 3.05, 3.35, 3.48, 4.09,
-            4.19, 4.27, 4.89, 5.14, 5.2, 5.26, 5.47, 5.55, 5.81, 6.14, 6.28,
-            6.47, 6.71, 6.9, 7.0, 7.09, 7.98, 8.08, 8.15, 8.5, 8.85, 8.92, 9.07,
-            9.13, 9.43, 9.64
+            5.09, 6.06, 6.3, 6.66, 7.04, 7.31, 8.04, 8.12, 8.42, 8.55, 9.16,
+            9.26, 9.34, 9.96, 10.21, 10.27, 10.33, 10.54, 10.62, 10.88, 11.21,
+            11.35, 11.54, 11.78, 11.97, 12.07, 12.16, 13.05, 13.15, 13.22,
+            13.57, 13.92, 13.99, 14.14, 14.2, 14.5, 14.71
           ]
+        },
+        {
+          "host": "javier-cansado",
+          "text": "Venga, otra vez. Con celuloide.",
+          "starts": [15.5, 15.69, 15.87, 16.97, 17.3]
         }
       ]
     },
@@ -312,7 +467,7 @@
       "title": "movie:98609",
       "clip": "patrimonio-rodrigo-enfadar",
       "startsAtSeconds": 3110,
-      "loudness": "8968889778859773488998898468989778889973888987887678778798388421100818568370879986387397776998400089974000698997988879898787889996868998999888788766899868867797400000",
+      "loudness": "8968889778859773488998898468989778889973888987887678778798388421100818568370879986387397776998400089974000698997988879898787889996868998999888788766899868867797400000265444",
       "lines": [
         {
           "host": "rodrigo-cortes",
@@ -333,7 +488,7 @@
       "context": "Un plano secuencia",
       "clip": "patrimonio-juan-duelo",
       "startsAtSeconds": 2781,
-      "loudness": "878988998898868767887650987568577976778860089879876875100000089788607887968599687889999849988877555389828888488889977488788677786000049820879878988777320000858989987999868320088889877987886788868658978789963",
+      "loudness": "878988998898868767887650987568577976778860089879876875100000089788607887968599687889999849988877555389828888488889977488788677786000049820879878988777320000858989987999868320088889877987886788868658978789963274764",
       "lines": [
         {
           "host": "juan-gomez-jurado",
@@ -353,17 +508,25 @@
       "title": "movie:98609",
       "context": "Los Leguineche vuelven a Madrid con la monarquía",
       "clip": "patrimonio-arturo-corte",
-      "startsAtSeconds": 3078,
-      "loudness": "87683987214889979789798989888665997999995678678769786867688676777788672",
+      "startsAtSeconds": 3074,
+      "loudness": "8999998588889958873727289998487896978856749772007888487796978888875538878899856686587497768775786657767684720696653",
       "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Vuelven a Madrid, a ver si se crea una especie de corte.",
+          "starts": [
+            0.02, 0.76, 1.06, 1.49, 1.61, 1.72, 1.98, 2.2, 2.58, 2.78, 3.23,
+            3.31
+          ]
+        },
         {
           "host": "arturo-gonzalez-campos",
           "main": true,
           "text": "Está esa escena en la que el político le está diciendo al marqués de Leguineche que no quieren corte. «No, pero ¿cómo no van a querer una corte?».",
           "starts": [
-            0.02, 0.2, 0.38, 1.07, 1.17, 1.28, 1.38, 1.49, 1.92, 1.98, 2.15,
-            3.15, 3.3, 3.63, 3.69, 3.93, 4.17, 4.46, 4.82, 5.21, 5.43, 5.58,
-            5.84, 5.94, 6.05, 6.11, 6.37, 6.56
+            3.74, 3.92, 4.1, 4.79, 4.89, 5.0, 5.1, 5.21, 5.64, 5.7, 5.87, 6.87,
+            7.02, 7.35, 7.41, 7.65, 7.89, 8.18, 8.54, 8.93, 9.15, 9.3, 9.56,
+            9.66, 9.77, 9.83, 10.09, 10.28
           ]
         }
       ]
@@ -372,7 +535,7 @@
       "title": "movie:97272",
       "clip": "nacional-rodrigo-lourdes",
       "startsAtSeconds": 3518,
-      "loudness": "7998779898899899855999978887887888687799899798897988577885579968512108898886889878888998899534787838856819988888789767748895879887988997110089985652788899998110089989997139899588878874788998883677877",
+      "loudness": "7998779898899899855999978887887888687799899798897988577885579968512108898886889878888998899534787838856819988888789767748895879887988997110089985652788899998110089989997139899588878874788998883677877776754",
       "lines": [
         {
           "host": "rodrigo-cortes",
@@ -392,34 +555,64 @@
     {
       "title": "movie:97272",
       "clip": "nacional-arturo-hacha",
-      "startsAtSeconds": 3550,
-      "loudness": "879989986689776988957687988979778785987645469577639998977",
+      "startsAtSeconds": 3543,
+      "loudness": "18989898984878779877782887788876897887987221586889989987894878956888897998988668977697895768788897867858387765447857665898887697889699799995860",
       "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "El tren de Lourdes, que no tiene por qué declarar nada y no para en frontera. En fin, nuevamente se enfadan todos con él. Saca...",
+          "starts": [
+            0.01, 0.02, 0.38, 0.46, 1.05, 1.21, 1.44, 1.81, 1.97, 2.12, 2.6,
+            2.94, 3.0, 3.13, 3.34, 3.43, 4.47, 4.59, 4.84, 5.38, 5.48, 5.96,
+            6.29, 6.41, 6.52
+          ]
+        },
         {
           "host": "arturo-gonzalez-campos",
           "main": true,
           "text": "Saca de nuevo el hacha, el mandoble, y allí caen la Iglesia, los socialistas, absolutamente todo el mundo.",
           "starts": [
-            0.01, 0.02, 0.12, 0.55, 0.75, 1.05, 1.18, 1.96, 2.08, 2.33, 2.57,
-            2.72, 3.23, 3.38, 4.23, 4.89, 5.21, 5.29
+            6.64, 6.91, 7.01, 7.44, 7.64, 7.94, 8.07, 8.85, 8.97, 9.21, 9.46,
+            9.61, 10.12, 10.27, 11.12, 11.78, 12.1, 12.18
           ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "La nobleza de Cádiz.",
+          "starts": [12.61, 12.75, 13.33, 13.43]
         }
       ]
     },
     {
       "title": "movie:97272",
       "clip": "nacional-rodrigo-planetas",
-      "startsAtSeconds": 3690,
-      "loudness": "799797779998188885888859885979971000858898999987779897888887547787737750002077988897994777587788698898664002330",
+      "startsAtSeconds": 3686,
+      "loudness": "77899499888668885677652887885887852743010089898977999968888879788898889899500038688989998877889887888874667775577300020788888789848672858867888875510133008989999869745587754411568773457838768686787865777887740578885332",
       "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "Que salga todo bien es muy complicado. En fin, en literatura, en cada cosa.",
+          "starts": [
+            0.02, 0.12, 0.5, 0.84, 1.24, 1.34, 1.47, 2.07, 2.19, 2.46, 2.58,
+            3.04, 3.15, 3.41
+          ]
+        },
         {
           "host": "rodrigo-cortes",
           "main": true,
           "text": "A veces se alinean los planetas de forma absoluta y a veces no. Y sin embargo, los mimbres son muy similares, pero esa magia extra, esa inspiración extra, llega o no llega.",
           "starts": [
-            0.02, 0.09, 0.35, 0.45, 1.06, 1.22, 1.65, 1.72, 1.9, 2.34, 2.45,
-            2.51, 2.88, 3.63, 3.7, 3.88, 4.42, 4.97, 5.32, 5.61, 6.03, 6.75,
-            7.64, 8.11, 8.52, 8.83, 8.96, 9.48, 9.79, 10.04, 10.1, 10.25
+            4.28, 4.35, 4.61, 4.71, 5.32, 5.48, 5.91, 5.98, 6.16, 6.6, 6.71,
+            6.77, 7.14, 7.89, 7.96, 8.14, 8.69, 9.23, 9.58, 9.87, 10.29, 11.01,
+            11.9, 12.37, 12.78, 13.09, 13.22, 13.74, 14.05, 14.3, 14.36, 14.51
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Es una película, de hecho, que machacó la crítica. La crítica habló de forma prácticamente unánime mal.",
+          "starts": [
+            15.42, 15.48, 15.62, 15.96, 16.03, 16.21, 16.35, 16.83, 16.94,
+            17.58, 17.69, 18.23, 18.52, 18.6, 18.84, 19.96, 20.95
           ]
         }
       ]
@@ -429,7 +622,7 @@
       "context": "Qué es el esperpento",
       "clip": "nacional-juan-esperpento",
       "startsAtSeconds": 3867,
-      "loudness": "77888787869967883769688978869766649973000997868898787689605379974000678959984866747996960005986886879676777557688655420003",
+      "loudness": "77888787869967883769688978869766649973000997868898787689605379974000678969984866747996960005986886879676777557688755420003767562",
       "lines": [
         {
           "host": "juan-gomez-jurado",
@@ -447,16 +640,39 @@
       "title": "movie:97272",
       "context": "El guionista Rafael Azcona y el astracán",
       "clip": "nacional-juan-astracan",
-      "startsAtSeconds": 3964,
-      "loudness": "797898889982998858899898877644662008899987684632000",
+      "startsAtSeconds": 3958,
+      "loudness": "2778888789879988888888884739779598899948787898889888977462788798887992799862889898877753564007899986686553000000199899999972787899666497668587752989898998999861377887678984456998572",
       "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Pasando de la crítica y de la reflexión, ¿no?",
+          "starts": [0.02, 0.55, 0.64, 0.75, 1.39, 1.51, 1.7, 2.3, 2.89]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Que puede estar o no.",
+          "starts": [3.05, 3.12, 3.36, 3.58, 3.66]
+        },
         {
           "host": "juan-gomez-jurado",
           "main": true,
           "text": "Según va desapareciendo Azcona del cine de Berlanga, va caminando más hacia el astracán.",
           "starts": [
-            0.02, 0.36, 0.46, 1.01, 1.53, 1.64, 1.91, 2.02, 3.02, 3.5, 3.93,
-            4.15, 4.47, 4.8
+            5.86, 6.2, 6.3, 6.85, 7.37, 7.48, 7.75, 7.86, 8.86, 9.34, 9.77,
+            9.99, 10.43, 10.86
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "¿Lo hemos entendido ahora?",
+          "starts": [11.3, 11.4, 11.61, 12.02]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Vale, yo sí. Lo dices como un profesor, ¿eh? «Lo hemos entendido. Esto va a caer, ¿eh? Esto cae».",
+          "starts": [
+            12.45, 13.15, 13.3, 13.52, 13.69, 13.93, 14.09, 14.16, 14.66, 14.81,
+            14.98, 15.22, 15.99, 16.14, 16.2, 16.26, 16.51, 16.73, 16.87
           ]
         }
       ]
@@ -465,16 +681,39 @@
       "title": "movie:97272",
       "context": "La crítica se quejó de que hubiera una trilogía",
       "clip": "nacional-cansado-trilogia",
-      "startsAtSeconds": 3805,
-      "loudness": "499889797985451411842678999512899978579976787897657",
+      "startsAtSeconds": 3800,
+      "loudness": "889598788677898899987988979796787888886889769788988859978989897444232684277899921389997967987688899756789998998686879889877667899775468766368876776575553",
       "lines": [
+        {
+          "host": "javier-cansado",
+          "text": "Yo, trilogía, me parece bien. ¿Cómo sería?",
+          "starts": [0.02, 0.14, 0.92, 1.06, 1.31, 1.49, 1.71]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "¿«Trilojez» o «trilogismo»?",
+          "starts": [1.99, 2.43, 2.49]
+        },
+        {
+          "host": "javier-cansado",
+          "text": "Trilogía, trilogía.",
+          "starts": [3.06, 3.41]
+        },
         {
           "host": "javier-cansado",
           "main": true,
           "text": "Si tú quieres hacer trilogía, pues me parece bien. Si no la quieres hacer, también me parece bien, Juan. Yo estoy contigo.",
           "starts": [
-            0.02, 0.19, 0.36, 0.54, 0.63, 1.78, 2.26, 2.34, 2.55, 2.93, 3.07,
-            3.16, 3.26, 3.44, 3.62, 3.88, 3.98, 4.26, 4.39, 4.6, 4.66, 4.82
+            5.2, 5.37, 5.54, 5.72, 5.81, 6.96, 7.44, 7.52, 7.73, 8.11, 8.25,
+            8.34, 8.44, 8.62, 8.8, 9.06, 9.16, 9.44, 9.57, 9.78, 9.84, 10.0
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Si os mete un lío, pues no pasa nada. Me decís: pues no, no tengo ni idea.",
+          "starts": [
+            12.28, 12.4, 12.47, 12.63, 12.75, 12.94, 13.05, 13.14, 13.34, 13.54,
+            13.64, 13.82, 13.98, 14.19, 14.32, 14.52, 14.6
           ]
         }
       ]
@@ -484,7 +723,7 @@
       "context": "Berlanga y la censura",
       "clip": "vaquilla-arturo-titulos",
       "startsAtSeconds": 4276,
-      "loudness": "898889899876888600099978989996688998455395863348988997327798997888898898835888710269789787887758887888778788888788888787110",
+      "loudness": "898989899876888600099988989996688998455395863349988997327898997888898898835888810269789787887768887888778788888788888787110887451",
       "lines": [
         {
           "host": "arturo-gonzalez-campos",
@@ -502,17 +741,38 @@
     {
       "title": "movie:71799",
       "clip": "vaquilla-cansado-muertos",
-      "startsAtSeconds": 4917,
-      "loudness": "68886678885535767837997988799985886785898788999999",
+      "startsAtSeconds": 4912,
+      "loudness": "785785966999989837489697871218999466653889898989987674788776888755577785789899879998778678589888889999975675678689978618668596878897887976361837886877677766587764",
       "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "De una forma mágica, una vez más, consigue que eso cale en el espejo.",
+          "starts": [
+            0.02, 0.08, 0.2, 0.57, 0.96, 1.2, 1.37, 1.64, 2.11, 2.28, 2.94,
+            3.42, 3.57, 3.68
+          ]
+        },
+        {
+          "host": "javier-cansado",
+          "text": "Una película de ambiente bélico, perdón, Juan.",
+          "starts": [3.93, 4.03, 4.39, 4.45, 4.72, 4.94, 5.12]
+        },
         {
           "host": "javier-cansado",
           "main": true,
           "text": "Una película en la que no hay muertos, no hay ningún muerto. Incluso disparos. No hay disparos, no hay muertos. Es una película bélica.",
           "starts": [
-            0.02, 0.18, 0.32, 0.46, 0.6, 0.69, 0.78, 0.84, 1.33, 1.39, 1.47,
-            1.64, 2.13, 2.46, 2.85, 2.95, 3.04, 3.87, 3.95, 4.01, 4.38, 4.48,
-            4.57, 4.8
+            5.35, 5.51, 5.65, 5.79, 5.93, 6.02, 6.11, 6.17, 6.66, 6.72, 6.8,
+            6.97, 7.46, 7.79, 8.18, 8.28, 8.37, 9.2, 9.28, 9.34, 9.71, 9.81,
+            9.9, 10.13
+          ]
+        },
+        {
+          "host": "javier-cansado",
+          "text": "O sea, hay collejas. Hay collejas y cortes de pelo con máquinas.",
+          "starts": [
+            10.42, 10.49, 11.17, 11.25, 12.9, 12.99, 14.59, 14.65, 14.91, 14.98,
+            15.2, 15.32
           ]
         }
       ]
@@ -521,7 +781,7 @@
       "title": "movie:71799",
       "clip": "vaquilla-rodrigo-novia",
       "startsAtSeconds": 4563,
-      "loudness": "8869898899887789888855135577763007988887679998523658888988876889789785788756543524446889876787874865000266677889879899887798889832239",
+      "loudness": "8879898899887789888855135577763007988887679998523658888988876889789785788756543524446889876787874865000267677889879899887788889832239865642",
       "lines": [
         {
           "host": "rodrigo-cortes",
@@ -542,17 +802,32 @@
       "title": "movie:71799",
       "context": "Los dos bandos se bañan juntos y habla Alfredo Landa",
       "clip": "vaquilla-arturo-landa",
-      "startsAtSeconds": 4812,
-      "loudness": "8888888776985676888778778798689720278876885666755659965899548989899857778889979979999873",
+      "startsAtSeconds": 4808,
+      "loudness": "8888899877898978733383668857787567763538624888888876698567688878877879868972027887688566675565996589954898999985887888997997999986388885497899723887410579647998878789999662",
       "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Para decirlo de una manera de lo más cachazuda. O sea, no hace una reflexión,",
+          "starts": [
+            0.02, 0.29, 0.69, 0.76, 0.86, 1.21, 1.31, 1.42, 2.0, 2.56, 2.62,
+            2.78, 3.06, 3.3, 3.53
+          ]
+        },
         {
           "host": "arturo-gonzalez-campos",
           "main": true,
           "text": "No pone a un tío tocando la guitarra, mirando al río, diciendo: «Todos somos iguales». No, dice: «Hay que ver, ¿eh? En pelotillas somos todos lo mismo».",
           "starts": [
-            0.02, 0.17, 0.53, 0.64, 0.9, 1.22, 1.67, 1.78, 2.25, 2.68, 2.9,
-            3.49, 3.93, 4.21, 4.47, 5.06, 5.34, 5.97, 6.11, 6.25, 6.42, 6.95,
-            7.34, 7.73, 8.01, 8.22, 8.31
+            4.32, 4.47, 4.83, 4.94, 5.2, 5.52, 5.97, 6.08, 6.55, 6.98, 7.2,
+            7.79, 8.23, 8.51, 8.77, 9.36, 9.64, 10.27, 10.41, 10.55, 10.72,
+            11.25, 11.64, 12.03, 12.31, 12.52, 12.61
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Ya está. O sea, no, no. No sienta nada.",
+          "starts": [
+            13.15, 13.25, 13.54, 13.62, 13.86, 14.48, 14.77, 15.42, 16.12
           ]
         }
       ]
@@ -561,34 +836,71 @@
       "title": "movie:71799",
       "context": "El teniente de José Sacristán",
       "clip": "vaquilla-cansado-peluquero",
-      "startsAtSeconds": 4600,
-      "loudness": "77798798997888777877663785797000010577898968864889877888747871858989989898971",
+      "startsAtSeconds": 4593,
+      "loudness": "688887889788898989986168998887777988875774886667887876777777886777310386897899988987778776637876981000102877989788747898977888478738689899898989926787997898688762",
       "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "«Roba la vaquilla, nos hacemos una carta».",
+          "starts": [0.02, 0.33, 0.43, 0.8, 0.95, 1.27, 1.34]
+        },
+        {
+          "host": "javier-cansado",
+          "text": "Es maravilloso que el teniente, Sacristán, José Sacristán, no recuerdo el nombre del personaje,",
+          "starts": [
+            1.42, 1.6, 2.7, 2.8, 3.18, 3.81, 4.51, 4.77, 5.46, 5.55, 5.92, 6.02,
+            6.21, 6.28
+          ]
+        },
         {
           "host": "javier-cansado",
           "main": true,
           "text": "Que era peluquero en la vida civil, sus castigos eran peladas. Cuando alguien se portaba mal, pelarles, cortarles, porque era peluquero.",
           "starts": [
-            0.02, 0.42, 0.56, 1.48, 1.55, 1.65, 2.52, 3.48, 3.68, 4.07, 4.21,
-            4.65, 4.83, 5.0, 5.13, 5.47, 5.78, 6.17, 6.91, 7.07, 7.14
+            6.95, 7.35, 7.49, 7.9, 7.97, 8.06, 9.45, 10.41, 10.61, 11.0, 11.14,
+            11.58, 11.76, 11.93, 12.06, 12.4, 12.71, 13.1, 13.84, 14.0, 14.07
           ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Les cortaba el pelo.",
+          "starts": [14.65, 14.79, 15.14, 15.69]
         }
       ]
     },
     {
       "title": "movie:71799",
       "clip": "vaquilla-juan-adelantada",
-      "startsAtSeconds": 5018,
-      "loudness": "5987888950869888878789878759988968989978778556786867888888768450",
+      "startsAtSeconds": 5014,
+      "loudness": "88888889898889898657798698999999898898998899797858878889607798888787898787599889689889887786657879677898987686504789967864765665552245356866200797330",
       "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Te van a dar collejas por todos lados.",
+          "starts": [0.02, 0.16, 0.33, 0.43, 0.72, 1.01, 1.15, 1.43]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Pero tú decías antes que es una película fuera de tiempo.",
+          "starts": [
+            2.42, 2.57, 2.73, 2.97, 3.42, 3.5, 3.62, 3.76, 4.1, 4.33, 4.4
+          ]
+        },
         {
           "host": "juan-gomez-jurado",
           "main": true,
           "text": "Yo creo que es una película hiperadelantada a su tiempo y que hoy en día es más bonita que nunca. A mí me parece una delicia absoluta.",
           "starts": [
-            0.02, 0.08, 0.17, 0.27, 0.37, 0.48, 0.96, 1.43, 1.91, 2.07, 2.53,
-            2.62, 2.75, 2.87, 3.01, 3.17, 3.32, 3.65, 4.01, 4.11, 4.44, 4.5,
-            4.64, 5.0, 5.3, 5.44, 5.8
+            4.83, 4.89, 4.98, 5.08, 5.18, 5.29, 5.77, 6.24, 6.72, 6.88, 7.34,
+            7.43, 7.56, 7.68, 7.82, 7.98, 8.13, 8.46, 8.82, 8.92, 9.25, 9.31,
+            9.45, 9.81, 10.11, 10.25, 10.61
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "La película es una maravilla, no te la acabas.",
+          "starts": [
+            11.26, 11.38, 11.68, 11.77, 12.62, 13.07, 13.18, 13.25, 13.79
           ]
         }
       ]
@@ -597,17 +909,39 @@
       "title": "movie:71799",
       "context": "Sacristán se quejaba de que Landa le robaba los planos",
       "clip": "vaquilla-rodrigo-morder",
-      "startsAtSeconds": 5040,
-      "loudness": "789873789999887499878462172689872877366616522077563430011100",
+      "startsAtSeconds": 5034,
+      "loudness": "788767987774779978888870387877856476775000000898797888998988378976578999777589787664064559876587554656542017765142001000099986750768875988787677898478874898986667788578899989878861343229788989999465598878998975676687878789988888757678988440",
       "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "Llegaba quejándose de cómo le quería robar siempre el plano Alfredo Landa. Y decía Berlanga que...",
+          "starts": [
+            0.02, 0.27, 1.24, 1.31, 1.53, 1.62, 1.93, 2.37, 2.7, 2.77, 3.53,
+            3.59, 4.54, 4.67, 5.12, 5.64
+          ]
+        },
         {
           "host": "rodrigo-cortes",
           "main": true,
           "text": "Landa era de la escuela de Pepe Isbert, que es: cuando oigas «acción», a por todas, cómetelo todo.",
           "starts": [
-            0.02, 0.6, 0.87, 1.16, 1.4, 1.72, 1.79, 2.12, 2.44, 2.53, 2.63,
-            2.88, 3.14, 3.66, 3.77, 4.0, 4.61, 5.04
+            6.07, 6.65, 6.92, 7.21, 7.45, 7.77, 7.84, 8.16, 8.49, 8.58, 8.68,
+            8.93, 9.19, 9.71, 9.82, 10.05, 10.66, 11.09
           ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Y Pepe Sacristán esperaba que le respetaran su sitio, pero Landa no respetaba absolutamente nada. Así que entraron en una guerra. Berlanga no le defendió en absoluto.",
+          "starts": [
+            12.1, 12.77, 13.43, 14.1, 14.46, 14.54, 14.63, 15.07, 15.2, 15.55,
+            15.89, 16.18, 16.41, 16.91, 17.6, 18.48, 18.68, 18.76, 18.95, 19.06,
+            19.17, 20.3, 20.61, 20.72, 20.83, 21.11, 21.18
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Esa fue la verdadera guerra civil.",
+          "starts": [21.92, 22.08, 22.22, 22.31, 22.7, 22.91]
         }
       ]
     },
@@ -615,14 +949,42 @@
       "title": "movie:71799",
       "context": "Los tanques del rodaje no tenían motor",
       "clip": "vaquilla-juan-tanques",
-      "startsAtSeconds": 4951,
-      "loudness": "99857777978947789787988888",
+      "startsAtSeconds": 4945,
+      "loudness": "87889998688883768587768778678565000488720689765013299999798846776878846678776978878779788889988687889786266607779886989857868888888700037565662101109879796939988979968989588889712120859849998889889987786799899888998788899775797044",
       "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Los tanques rusos que aparecen, los «Pillachi», si no recuerdo mal.",
+          "starts": [
+            0.02, 0.2, 0.36, 0.84, 0.93, 1.24, 1.36, 1.62, 1.88, 2.03, 2.4
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Los «Pillachi».",
+          "starts": [2.57, 2.68]
+        },
         {
           "host": "juan-gomez-jurado",
           "main": true,
           "text": "Los empujaban, señores, que eso me parece maravilloso.",
-          "starts": [0.02, 0.24, 0.74, 1.26, 1.37, 1.55, 1.7, 2.04]
+          "starts": [5.72, 5.94, 6.44, 6.96, 7.07, 7.25, 7.4, 7.74]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Me parece maravilloso. Bueno, da igual. Lo que a mí me parece delicioso de esta película es que...",
+          "starts": [
+            8.29, 8.64, 8.95, 13.75, 13.94, 14.01, 15.24, 15.41, 15.68, 15.77,
+            15.84, 15.9, 16.33, 16.93, 16.99, 17.17, 18.22, 18.36
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Te has venido abajo tú mismo, ¿eh? Nadie te ha hundido.",
+          "starts": [
+            18.68, 18.74, 18.82, 19.0, 19.27, 19.39, 19.73, 20.36, 21.8, 21.89,
+            21.95
+          ]
         }
       ]
     },
@@ -630,7 +992,7 @@
       "title": "movie:116314",
       "clip": "moros-rodrigo-foto",
       "startsAtSeconds": 6000,
-      "loudness": "777897877779988896887989887877879899867788988886998820000145656986889785201111099998999857775536776777657877898687775988840000777998310100087888712577787858888876888687788888774011000",
+      "loudness": "767897877769988896887989887776879899867788988886998820000145656986889784201111089998999857775536776777657877898687775988840000777997310100087888712577787858888876888687788888774011000994750",
       "lines": [
         {
           "host": "rodrigo-cortes",
@@ -651,16 +1013,39 @@
       "title": "movie:116314",
       "context": "Los cómicos del reparto y Faemino y Cansado",
       "clip": "moros-cansado-llamaron",
-      "startsAtSeconds": 5758,
-      "loudness": "8999989998889588789889732799987979888546676",
+      "startsAtSeconds": 5752,
+      "loudness": "7789678719899975699898999997100038996644357999788776995899988999879968868989962489998796988844677688888767686631232442999966766778677397737851887799866652010020888651",
       "lines": [
+        {
+          "host": "javier-cansado",
+          "text": "Está todo el mundo, todo el mundo.",
+          "starts": [0.5, 0.89, 1.12, 1.21, 1.66, 1.85, 1.94]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "¿Os llamaron?",
+          "starts": [2.09, 2.19]
+        },
+        {
+          "host": "javier-cansado",
+          "text": "No voy a entrar ahí, por favor.",
+          "starts": [3.34, 3.48, 3.55, 3.7, 3.76, 3.91, 4.03]
+        },
         {
           "host": "javier-cansado",
           "main": true,
           "text": "Que no nos llamaron y lo llevamos muy mal. Yo luego al ver la película digo: «Bueno, tampoco pasa nada».",
           "starts": [
-            0.02, 0.14, 0.3, 0.4, 0.81, 0.88, 0.97, 1.37, 1.56, 2.05, 2.56,
-            2.75, 2.85, 2.93, 3.04, 3.42, 3.6, 3.87, 4.16, 4.24
+            5.5, 5.62, 5.78, 5.88, 6.29, 6.36, 6.45, 6.85, 7.04, 7.53, 8.04,
+            8.23, 8.33, 8.41, 8.52, 8.9, 9.08, 9.35, 9.64, 9.72
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "A mí no me gusta mucho Moros y cristianos, por varias razones.",
+          "starts": [
+            11.78, 11.85, 11.94, 12.02, 12.21, 12.4, 12.8, 13.08, 13.14, 13.77,
+            14.57, 14.84
           ]
         }
       ]
@@ -669,7 +1054,7 @@
       "title": "movie:116314",
       "clip": "moros-arturo-turron",
       "startsAtSeconds": 6177,
-      "loudness": "5569979858789612000767889977898730769878976777778507787998411856399887676888510065555566775728868887698898848885106972767368787758",
+      "loudness": "5569979858789612000767889977898730769878976777778507787998411856399887676888510065555566775728868887698898848885106972767368787758855330",
       "lines": [
         {
           "host": "arturo-gonzalez-campos",
@@ -686,17 +1071,43 @@
     {
       "title": "movie:116314",
       "clip": "moros-arturo-supermercado",
-      "startsAtSeconds": 6229,
-      "loudness": "889988999889622227454999978998978899887768879979961",
+      "startsAtSeconds": 6223,
+      "loudness": "988998688988899897998897379785987898784988877897888851658888688888898888851121745699988899897889888776887998985178985006679987896598688877588886879921000235438999866789999998897889788897899888996788874",
       "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "text": "El poder económico de la industria turronera a lo mejor no son Coca-Cola, a lo mejor...",
+          "starts": [
+            0.02, 0.15, 0.54, 1.14, 1.21, 1.28, 1.72, 2.51, 2.61, 2.75, 3.89,
+            4.02, 4.18, 4.76, 4.82, 4.92
+          ]
+        },
         {
           "host": "arturo-gonzalez-campos",
           "main": true,
           "text": "Turrones hay todo el año, ¿eh? Turrones hay todo el año. Tú vas ahora mismo a cualquier supermercado y hay turrón.",
           "starts": [
-            0.02, 0.45, 0.54, 0.74, 0.8, 1.05, 2.09, 2.59, 2.68, 2.82, 2.88,
-            3.11, 3.21, 3.31, 3.45, 3.65, 3.71, 3.98, 4.54, 4.61, 4.72
+            6.1, 6.53, 6.62, 6.82, 6.88, 7.13, 8.17, 8.67, 8.76, 8.9, 8.96,
+            9.19, 9.29, 9.39, 9.53, 9.73, 9.79, 10.06, 10.62, 10.69, 10.8
           ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Se está comiendo turrón por encima de las posibilidades en Madrid.",
+          "starts": [
+            11.84, 11.96, 12.15, 12.5, 12.97, 13.09, 13.47, 13.53, 13.68, 14.34,
+            14.48
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Claro, hombre, nos aprovechamos de decir:",
+          "starts": [15.79, 15.99, 16.56, 16.74, 17.12, 17.28]
+        },
+        {
+          "host": "javier-cansado",
+          "text": "«Con estos dientes comemos turrón del duro».",
+          "starts": [17.36, 17.51, 17.83, 18.22, 18.59, 19.0, 19.23]
         }
       ]
     },
@@ -705,7 +1116,7 @@
       "context": "Berlanga trabajaba para el ministerio",
       "clip": "carcel-arturo-miro",
       "startsAtSeconds": 6843,
-      "loudness": "87994996788777775688997656787777477678998756587898789730003787888377677777988698878766767887676867877657646535898866789310777778878885451618240044196989889989999",
+      "loudness": "87994996788777775688997656787777477678998756587898789730003787888377677777988698878766767887676867877657646535898866789310777778878885451618240044196989889989999978440",
       "lines": [
         {
           "host": "arturo-gonzalez-campos",
@@ -726,7 +1137,7 @@
       "context": "El personaje de Juan Luis Galiardo",
       "clip": "carcel-rodrigo-galiardo",
       "startsAtSeconds": 6886,
-      "loudness": "8588889989982006887886888875566455665899988897497258899897699878899899998885898789977788968885789888787889868889888787678877674",
+      "loudness": "8588889989982006887886888875566455665899988897497258899897699878899899998885898789977888968885789888787889868889888787678777675755020",
       "lines": [
         {
           "host": "rodrigo-cortes",
@@ -745,17 +1156,25 @@
       "title": "movie:99902",
       "context": "El mismo personaje",
       "clip": "carcel-rodrigo-reglas",
-      "startsAtSeconds": 6949,
-      "loudness": "97899731968967967887516769988899788525666777488889819798888586776620994879799985211",
+      "startsAtSeconds": 6943,
+      "loudness": "989787689885867994688766787898779799999883978586657899988998508788779688876107789798898786256628774888898298888887777767309977698998952210877630",
       "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Él es un fontanero, es un fontanero del poder, de las cloacas, que se mueve por las esquinas.",
+          "starts": [
+            0.02, 0.1, 0.23, 0.35, 0.95, 1.04, 1.12, 1.59, 1.7, 2.13, 2.19,
+            2.34, 2.71, 3.35, 3.51, 4.19, 4.66, 4.86
+          ]
+        },
         {
           "host": "rodrigo-cortes",
           "main": true,
           "text": "Él sabe que los impuestos son para otros, que las reglas son para otros y que determinadas puertas son para que las crucen otros. Él lo tiene todo abierto.",
           "starts": [
-            0.02, 0.14, 0.77, 0.86, 1.01, 1.35, 1.51, 1.74, 2.24, 2.33, 2.48,
-            2.75, 2.87, 3.1, 3.75, 3.97, 4.47, 5.07, 5.55, 5.64, 5.78, 5.85,
-            5.96, 6.32, 6.79, 7.09, 7.2, 7.41, 7.66
+            5.45, 5.57, 6.2, 6.29, 6.44, 6.78, 6.94, 7.17, 7.67, 7.76, 7.91,
+            8.18, 8.3, 8.53, 9.18, 9.4, 9.9, 10.5, 10.98, 11.07, 11.21, 11.28,
+            11.39, 11.75, 12.22, 12.52, 12.63, 12.84, 13.09
           ]
         }
       ]
@@ -764,18 +1183,32 @@
       "title": "movie:99902",
       "context": "Faemino y Cansado actúan en el Parque de Atracciones de Madrid",
       "clip": "carcel-cansado-contrato",
-      "startsAtSeconds": 6499,
-      "loudness": "78899889988888644100005888737998666100798997368688999956888777378855886888999997788567769889984667899887676",
+      "startsAtSeconds": 6496,
+      "loudness": "6788710000588999798771885598378788879787877542000007787658997565000889987177788999866887866688747875978999998695648489799972778898986736889567987899878687578987872655766777898676557778798226887677977872118997489987769774675540",
       "lines": [
+        {
+          "host": "javier-cansado",
+          "text": "Nos contrataron. Entonces es muy divertido, porque...",
+          "starts": [0.02, 0.1, 1.0, 1.15, 1.23, 1.35, 1.93]
+        },
         {
           "host": "javier-cansado",
           "main": true,
           "text": "Teníamos un contrato de cuarenta y cinco minutos, y nos pagaban muy bien, ¿vale? Cuarenta y cinco minutos. Por cada minuto que nos pasáramos, nos restaban dinero. De modo que si actuabas una hora, casi perdías dinero.",
           "starts": [
-            0.02, 0.31, 0.39, 0.81, 0.94, 1.06, 1.19, 1.32, 2.26, 2.64, 2.72,
-            2.98, 3.18, 3.33, 3.55, 3.77, 3.99, 4.21, 4.54, 4.72, 4.94, 5.25,
-            5.32, 5.43, 5.95, 6.12, 6.8, 7.62, 7.7, 7.91, 8.03, 8.6, 9.04, 9.18,
-            9.54, 9.74, 10.11
+            2.88, 3.17, 3.25, 3.67, 3.8, 3.92, 4.05, 4.18, 5.12, 5.5, 5.58,
+            5.84, 6.04, 6.19, 6.41, 6.63, 6.85, 7.07, 7.4, 7.58, 7.8, 8.11,
+            8.18, 8.29, 8.81, 8.98, 9.66, 10.48, 10.56, 10.77, 10.89, 11.46,
+            11.9, 12.04, 12.4, 12.6, 12.97
+          ]
+        },
+        {
+          "host": "javier-cansado",
+          "text": "Entonces estuvo Torrebruno con nosotros, contándonos cómo era. Porque, claro, te lo tenían planteado: si tú estabas en el auditorio viendo la actuación, no estabas subiendo a los cacharritos.",
+          "starts": [
+            13.64, 14.02, 14.54, 15.05, 15.19, 15.43, 15.89, 16.0, 16.28, 16.5,
+            16.71, 16.78, 16.91, 17.04, 17.47, 17.57, 17.69, 18.12, 18.22,
+            18.28, 18.94, 19.24, 19.31, 19.66, 19.98, 20.29, 20.77, 21.26, 21.37
           ]
         }
       ]
@@ -783,17 +1216,33 @@
     {
       "title": "movie:99902",
       "clip": "carcel-juan-amargura",
-      "startsAtSeconds": 6746,
-      "loudness": "789877829956847666659985185876988557764777767772006887799998875753100",
+      "startsAtSeconds": 6741,
+      "loudness": "77766789898657756647776420210089896999897765865108588986877898377665655998627778499865677567766577500086878998888576330008859677577769998979767686886774760000198684878300000088610199717976048888799898974987776798887887864016679775499756600",
       "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Es maravillosa y hay que verla. Pero me produce un enorme desasosiego.",
+          "starts": [
+            0.02, 0.33, 1.0, 1.88, 2.0, 2.15, 3.05, 3.17, 3.27, 3.53, 3.6, 3.98
+          ]
+        },
         {
           "host": "juan-gomez-jurado",
           "main": true,
           "text": "Me da la sensación de que la amargura que ha estado siempre presente en el cine berlanguiano, en este caso no da ninguna tregua.",
           "starts": [
-            0.02, 0.17, 0.28, 0.38, 1.23, 1.31, 1.46, 1.6, 2.49, 2.57, 2.63,
-            2.86, 3.29, 3.7, 3.77, 3.84, 4.09, 5.05, 5.14, 5.32, 5.54, 5.68,
-            5.79, 6.2
+            5.16, 5.31, 5.42, 5.52, 6.37, 6.45, 6.6, 6.74, 7.63, 7.71, 7.77,
+            8.0, 8.43, 8.84, 8.91, 8.98, 9.23, 10.19, 10.28, 10.46, 10.68,
+            10.82, 10.93, 11.34
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Quiero decir, la conclusión de la película, desde un punto de vista filosófico, es que esa ansiedad de libertad que nosotros habíamos visto en otros segmentos de su cine...",
+          "starts": [
+            12.33, 12.48, 12.66, 12.79, 13.43, 13.49, 13.6, 14.06, 14.23, 14.32,
+            14.89, 14.99, 15.83, 17.44, 17.97, 18.97, 19.17, 19.87, 19.95, 20.5,
+            20.6, 20.95, 21.36, 21.59, 21.68, 22.24, 22.84, 22.9, 23.03
           ]
         }
       ]
@@ -801,17 +1250,25 @@
     {
       "title": "movie:99902",
       "clip": "carcel-rodrigo-localizacion",
-      "startsAtSeconds": 6320,
-      "loudness": "8888997106998889998999987767666598998997777760775746754630007967788789787868569685000769793",
+      "startsAtSeconds": 6314,
+      "loudness": "7668987688688698731098888888619576757787799888578999822430989989510899888989799897757767669598898857774177665665361000886677777967867757858100077888668761",
       "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "Así como en Moros y cristianos pudo contar lo que quiso, y por lo tanto tal vez no quedó muy bien,",
+          "starts": [
+            0.02, 0.23, 0.52, 0.77, 1.11, 1.17, 1.97, 2.16, 2.45, 2.58, 2.94,
+            3.35, 3.53, 3.68, 3.78, 4.03, 4.23, 4.35, 4.72, 4.93, 5.11
+          ]
+        },
         {
           "host": "rodrigo-cortes",
           "main": true,
           "text": "En este caso le recomendaron que eligiera una única localización, una peli que pueda hacerse en una única localización. Y le pareció interesante que esa localización pudiera ser la cárcel.",
           "starts": [
-            0.02, 0.12, 0.31, 0.97, 1.14, 1.68, 1.76, 2.02, 2.19, 2.49, 3.18,
-            3.34, 3.57, 3.68, 3.87, 4.15, 4.21, 4.61, 4.94, 6.07, 6.13, 6.22,
-            6.5, 6.96, 7.03, 7.21, 7.57, 7.93, 8.53, 8.64
+            5.79, 5.89, 6.08, 6.74, 6.91, 7.45, 7.53, 7.79, 7.96, 8.26, 8.95,
+            9.11, 9.34, 9.45, 9.64, 9.92, 9.98, 10.38, 10.71, 11.84, 11.9,
+            11.99, 12.27, 12.73, 12.8, 12.98, 13.34, 13.7, 14.3, 14.41
           ]
         }
       ]
@@ -820,18 +1277,30 @@
       "title": "movie:71793",
       "context": "La última película de Berlanga",
       "clip": "tombuctu-juan-hits",
-      "startsAtSeconds": 7190,
-      "loudness": "99886685986787525479969899748652000299889586887879988898787688776688500008985978877857788987888967999978689972875000",
+      "startsAtSeconds": 7187,
+      "loudness": "787889798569777666997697308865258987668598678752547996989874865100029988958688787998889878768877668850000898597887785778898788896689997868997287500000000089787961000488881778878897877698520000643",
       "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "text": "En esta película lo que pretende hacer es:",
+          "starts": [0.02, 0.13, 0.35, 1.05, 1.25, 1.47, 2.0, 2.6]
+        },
         {
           "host": "juan-gomez-jurado",
           "main": true,
           "text": "«Voy a repasar toda mi carrera, voy a hacer un greatest hits. Y vamos a ir pasando por todos los lugares por los que yo he transitado, y encontrar de alguna forma mi resumen, mi colofón, mi despedida».",
           "starts": [
-            0.02, 0.19, 0.29, 0.74, 0.91, 1.03, 1.92, 2.06, 2.12, 2.26, 2.4,
-            2.82, 3.59, 3.69, 3.96, 4.02, 4.12, 4.62, 4.78, 5.06, 5.23, 5.6,
-            5.76, 5.92, 6.02, 6.13, 6.19, 7.32, 7.49, 8.73, 8.81, 9.08, 9.45,
-            9.66, 10.13, 10.22, 10.69, 10.8
+            3.22, 3.39, 3.49, 3.94, 4.11, 4.23, 5.12, 5.26, 5.32, 5.46, 5.6,
+            6.02, 6.79, 6.89, 7.16, 7.22, 7.32, 7.82, 7.98, 8.26, 8.43, 8.8,
+            8.96, 9.12, 9.22, 9.33, 9.39, 10.52, 10.69, 11.93, 12.01, 12.28,
+            12.65, 12.86, 13.33, 13.42, 13.89, 14.0
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Y él pasa por esas ansias de libertad de Calabuch.",
+          "starts": [
+            15.44, 15.56, 15.64, 17.12, 17.21, 17.44, 17.73, 17.79, 18.1, 18.81
           ]
         }
       ]
@@ -840,34 +1309,63 @@
       "title": "movie:71793",
       "context": "Concha Velasco",
       "clip": "tombuctu-rodrigo-velasco",
-      "startsAtSeconds": 7280,
-      "loudness": "699976687788978499787676675668789887878687897478645522110",
+      "startsAtSeconds": 7277,
+      "loudness": "89998988799869877758556898788797487069987568778896849988766657666778988687868699767866553201068857577779787248477777255663056899843333226999987653898864",
       "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "Lo incorpora la energía de la propia actriz. No solo el personaje, sino que...",
+          "starts": [
+            0.53, 0.59, 1.0, 1.09, 1.37, 1.43, 1.49, 1.76, 2.15, 2.26, 2.43,
+            2.49, 2.93, 3.21
+          ]
+        },
         {
           "host": "rodrigo-cortes",
           "main": true,
           "text": "Ella es deslumbrante. Y está deslumbrante en la película, y esa luz que tienen los ojos la incorpora el personaje.",
           "starts": [
-            0.02, 0.55, 0.68, 1.34, 1.45, 1.73, 2.24, 2.31, 2.4, 2.85, 2.97,
-            3.15, 3.39, 3.5, 3.79, 4.01, 4.29, 4.35, 4.75, 4.81
+            3.64, 4.17, 4.3, 4.96, 5.07, 5.35, 5.86, 5.93, 6.02, 6.47, 6.59,
+            6.77, 7.01, 7.12, 7.41, 7.63, 7.91, 7.97, 8.37, 8.43
           ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Ella está maravillosa, Juan Diego está increíble.",
+          "starts": [9.37, 9.57, 9.9, 10.99, 11.25, 11.69, 12.32]
         }
       ]
     },
     {
       "title": "movie:71793",
       "clip": "tombuctu-rodrigo-libertad",
-      "startsAtSeconds": 7343,
-      "loudness": "99869997777989788989867898747897887677787887577789877668778422108888898887787894",
+      "startsAtSeconds": 7339,
+      "loudness": "788857889968840999711100986896987678620007987299757797978797885779875588777766767677755677986763877762110787788888767678646767764877982677798899987788677887687666676133799888878878700000",
       "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "Un hombre que huye de todo, pero que no tiene salida.",
+          "starts": [
+            0.02, 0.18, 0.42, 0.59, 1.12, 1.48, 2.42, 2.59, 2.74, 2.89, 3.23
+          ]
+        },
         {
           "host": "rodrigo-cortes",
           "main": true,
           "text": "Tombuctú se convierte en esa meta soñada, esa meta más simbólica que real, a la que al final se da cuenta de que no va a llegar.",
           "starts": [
-            0.02, 0.75, 0.91, 1.29, 1.36, 1.6, 2.04, 3.48, 3.85, 4.15, 4.49,
-            5.38, 5.62, 6.39, 6.47, 6.55, 6.62, 6.68, 6.83, 6.93, 7.0, 7.11,
-            7.21, 7.29, 7.48, 7.54, 7.6
+            4.15, 4.88, 5.04, 5.42, 5.49, 5.73, 6.17, 7.61, 7.98, 8.28, 8.62,
+            9.51, 9.75, 10.52, 10.6, 10.68, 10.75, 10.81, 10.96, 11.06, 11.13,
+            11.23, 11.34, 11.42, 11.61, 11.67, 11.73
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Incluso cuando por fin él se queda atrapado. Él busca la libertad, pero al final acaba atrapado en la farmacia, igual que estaba atrapado en París.",
+          "starts": [
+            12.17, 12.51, 12.71, 12.82, 12.99, 13.05, 13.17, 13.5, 14.08, 14.17,
+            14.38, 14.46, 14.88, 14.96, 15.02, 15.22, 15.42, 15.8, 15.88, 15.95,
+            16.86, 17.07, 17.14, 17.33, 17.71, 17.79
           ]
         }
       ]
@@ -876,16 +1374,32 @@
       "title": "movie:71793",
       "context": "Balance de Berlanga",
       "clip": "tombuctu-arturo-pais",
-      "startsAtSeconds": 7445,
-      "loudness": "4478997983100645996999898888838988788578888647856899410",
+      "startsAtSeconds": 7438,
+      "loudness": "6989997888989987788798789887676778897863358978499648378999885768898995277988795210555898899889697958998788778988756877789720455568824577577876677644458887778788752",
       "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Yo, por lo menos, cuando he llegado a París-Tombuctú, he entendido muchas cosas. Aunque solo sea por repasar momentos magníficos,",
+          "starts": [
+            0.02, 0.19, 0.32, 0.42, 0.67, 1.07, 1.14, 1.41, 1.75, 2.1, 2.16,
+            2.56, 2.88, 3.1, 3.25, 3.46, 3.64, 4.18, 5.5, 6.24
+          ]
+        },
         {
           "host": "arturo-gonzalez-campos",
           "main": true,
           "text": "Este tío ha hecho y ha contado un montón de historias, y ha contado la historia de este país.",
           "starts": [
-            0.02, 0.24, 0.46, 0.55, 1.3, 1.47, 1.54, 2.11, 2.24, 2.74, 2.8,
-            3.24, 3.32, 3.38, 3.63, 3.71, 4.1, 4.66, 4.86
+            6.96, 7.18, 7.4, 7.49, 8.24, 8.41, 8.48, 9.05, 9.18, 9.68, 9.74,
+            10.18, 10.26, 10.32, 10.57, 10.65, 11.04, 11.6, 11.8
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "O sea que, si no queréis escuchar a Berlanga, pues escuchad a «Bardencito».",
+          "starts": [
+            12.45, 12.53, 12.64, 12.74, 12.86, 13.37, 13.61, 13.95, 14.04,
+            14.46, 14.77, 15.07, 15.15
           ]
         }
       ]
