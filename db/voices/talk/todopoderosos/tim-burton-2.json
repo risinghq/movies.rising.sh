@@ -11,7 +11,7 @@
       "title": "movie:162",
       "clip": "eduardo-rodrigo-doblaje",
       "startsAtSeconds": 860,
-      "loudness": "68999832669889998789986656686657773598898478777697887368887",
+      "loudness": "68999832669889998789986656686657773598898478877697898378887179873005798887377898511798788407888899887785406666376861568852",
       "lines": [
         {
           "host": "rodrigo-cortes",
@@ -21,6 +21,14 @@
             0.02, 0.15, 0.34, 0.8, 0.89, 1.03, 1.23, 1.29, 1.37, 1.75, 2.3,
             2.86, 2.95, 3.31, 3.66, 4.2, 4.28, 4.34, 4.43, 5.0, 5.4
           ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Eduardo, ven aquí. ¿Y no dicen en el doblaje eso? No, dicen Eduardo.",
+          "starts": [
+            5.99, 7.53, 7.63, 9.1, 9.24, 9.39, 9.68, 9.78, 9.9, 10.09, 10.61,
+            10.96, 11.23
+          ]
         }
       ]
     },
@@ -28,17 +36,40 @@
       "title": "movie:162",
       "context": "Sobre la primera escena en la que Eduardo corta el pelo.",
       "clip": "eduardo-cansado-tramposo",
-      "startsAtSeconds": 1041,
-      "loudness": "47893188668371067887884977759866788615566879989879712677600000189795799899951089899389",
+      "startsAtSeconds": 1036,
+      "loudness": "898867698666898878778788695786379877378777898410004578951685685730668788759877698767887355668889998898204867000000898955997999710797895888999996974889678816576978796599876243",
       "lines": [
+        {
+          "host": "javier-cansado",
+          "text": "Eres muy tramposo.",
+          "starts": [0.02, 0.22, 0.31]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "¿Tú te vas a encarar con Tim Burton?",
+          "starts": [0.71, 0.8, 0.91, 1.04, 1.1, 1.41, 1.59, 1.72]
+        },
+        {
+          "host": "javier-cansado",
+          "text": "Es que eres muy tramposo.",
+          "starts": [2.02, 2.2, 2.28, 2.38, 2.48]
+        },
         {
           "host": "javier-cansado",
           "main": true,
           "text": "Se le ve con las tijeritas, empieza a cortar los mechones o lo que sea. En ese momento, Tim Burton sube la cámara y no se ve.",
           "starts": [
-            0.02, 0.14, 0.23, 0.62, 0.71, 0.82, 1.67, 2.03, 2.09, 2.42, 2.63,
-            3.06, 3.12, 3.2, 3.29, 4.09, 4.2, 4.36, 4.58, 4.73, 6.79, 7.01,
-            7.11, 7.79, 7.89, 8.0, 8.13
+            5.14, 5.26, 5.35, 5.74, 5.83, 5.94, 6.79, 7.15, 7.21, 7.54, 7.75,
+            8.18, 8.24, 8.32, 8.41, 9.21, 9.32, 9.48, 9.7, 9.85, 11.91, 12.13,
+            12.23, 12.91, 13.01, 13.12, 13.25
+          ]
+        },
+        {
+          "host": "javier-cansado",
+          "text": "Y luego la baja, y ya dices: «Tim Burton, qué tramposo».",
+          "starts": [
+            13.8, 13.88, 14.08, 14.18, 14.69, 14.79, 15.06, 15.44, 15.77, 16.1,
+            16.77
           ]
         }
       ]
@@ -47,16 +78,18 @@
       "title": "movie:162",
       "context": "Sobre el barrio real en el que se rodó.",
       "clip": "eduardo-rodrigo-motel",
-      "startsAtSeconds": 1472,
-      "loudness": "67798879857877998679898984267779688999731676466478798688856789896201",
+      "startsAtSeconds": 1467,
+      "loudness": "6568999620000787288768887856795767677466565696711007588888983876799848888987257686879797961176556368698886875768987501078866768855766789720",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "A todos los vecinos, para que se vayan a un motel durante tres meses. ¡Qué maravilla! Vacían el sitio, lo pintan.",
+          "text": "Llega al barrio. Les pagan, no mucho, porque la película no tiene demasiado presupuesto, a todos los vecinos, para que se vayan a un motel durante tres meses. ¡Qué maravilla! Vacían el sitio, lo pintan. Y luego a los tres meses vuelven.",
           "starts": [
-            0.02, 0.15, 0.41, 0.56, 0.97, 1.16, 1.25, 1.4, 1.84, 1.91, 2.07,
-            2.73, 3.2, 3.48, 4.13, 4.21, 4.72, 5.24, 5.33, 5.81, 5.98
+            0.02, 0.2, 0.31, 1.34, 1.61, 2.66, 2.81, 3.15, 3.35, 3.42, 3.66,
+            3.74, 3.91, 4.21, 5.08, 5.21, 5.47, 5.62, 6.03, 6.22, 6.31, 6.46,
+            6.9, 6.97, 7.13, 7.79, 8.26, 8.54, 9.19, 9.27, 9.79, 10.3, 10.39,
+            10.87, 11.04, 11.89, 11.95, 12.11, 12.17, 12.29, 12.51, 12.97
           ]
         }
       ]
@@ -65,50 +98,79 @@
       "title": "movie:162",
       "context": "Sobre las casas del barrio.",
       "clip": "eduardo-juan-ventanas",
-      "startsAtSeconds": 1484,
-      "loudness": "88988846985986853877887886579998863568886487767772347897699987",
+      "startsAtSeconds": 1481,
+      "loudness": "69985874000788688975975110899788279749758378769777855898888526788755876688724659948997876664000186789977798878622535555553",
       "lines": [
         {
           "host": "juan-gomez-jurado",
+          "text": "Hicieron otra cosa. Que esto me parece precioso.",
+          "starts": [0.02, 0.25, 0.44, 1.2, 1.34, 1.53, 1.62, 1.8]
+        },
+        {
+          "host": "juan-gomez-jurado",
           "main": true,
-          "text": "Como le parecía que las ventanas eran demasiado grandes y que daba demasiada sensación hacia afuera, ¿qué es lo que hicieron?",
+          "text": "Como le parecía que las ventanas eran demasiado grandes y que daba demasiada sensación hacia afuera, ¿qué es lo que hicieron,",
           "starts": [
-            0.02, 0.26, 0.36, 1.67, 1.75, 1.88, 2.25, 2.46, 3.02, 3.55, 3.62,
-            3.73, 3.9, 4.33, 5.0, 5.23, 5.64, 5.71, 5.77, 5.85, 5.92
+            2.59, 2.83, 2.93, 4.24, 4.32, 4.45, 4.82, 5.03, 5.59, 6.12, 6.19,
+            6.3, 6.47, 6.9, 7.57, 7.8, 8.21, 8.28, 8.34, 8.42, 8.49
           ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Rodrigo?",
+          "starts": [8.79]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Las hicieron más pequeñas, Juan.",
+          "starts": [9.6, 9.81, 10.08, 10.28, 10.83]
         }
       ]
     },
     {
       "title": "movie:162",
       "clip": "eduardo-rodrigo-libertad",
-      "startsAtSeconds": 1627,
-      "loudness": "49798995999884858767887767776266763897776666",
+      "startsAtSeconds": 1623,
+      "loudness": "67788799833323278988889998979766889787444442099896979789998738685769574677756767549868666669998778788887497687588599887885888885647658588787848998966120868687768977588620777686768898695630",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Cuanto más cara es una película, en general, menos libertad va a tener el creador.",
+          "text": "Porque muchas veces esa libertad se podría usar para tener libertad. Pero cuanto más cara es una película, en general, menos libertad va a tener el creador.",
           "starts": [
-            0.02, 0.45, 0.73, 1.42, 1.58, 1.73, 2.25, 2.34, 2.98, 3.51, 3.87,
-            3.93, 3.99, 4.12, 4.23
+            0.02, 0.28, 0.59, 1.49, 1.67, 2.02, 2.13, 2.4, 2.71, 3.14, 3.37,
+            4.49, 4.68, 5.11, 5.39, 6.08, 6.24, 6.39, 6.91, 7.0, 7.64, 8.17,
+            8.53, 8.59, 8.65, 8.78, 8.89
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Bueno, ya veremos cómo Tim Burton sí que intenta agarrarse a su fuerza de autor en películas posteriores, que sabe que no van a ser tan taquilleras.",
+          "starts": [
+            9.1, 9.24, 9.35, 9.6, 9.78, 9.95, 10.25, 10.41, 10.56, 11.64, 12.78,
+            12.87, 13.17, 13.81, 13.95, 15.22, 15.36, 15.77, 16.26, 16.37,
+            17.01, 17.11, 17.2, 17.31, 17.37, 17.55, 17.76
           ]
         }
       ]
     },
     {
       "title": "movie:162",
-      "context": "Sobre Tim Burton.",
       "clip": "eduardo-rodrigo-artista",
-      "startsAtSeconds": 1655,
-      "loudness": "59888988837664102010089788865611000",
+      "startsAtSeconds": 1649,
+      "loudness": "79998878886863058879766556456546688876456565655430111088998898984877510311007988887672100010089699958797764546577775683200101299889899698527888686698851189677567656427777755776747658876788886847888650010588973987500000898600",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Probablemente no sea un gran cineasta, pero es un gran artista.",
+          "text": "Probablemente Tim Burton, no sé, otros no estarán de acuerdo con ello y no pretendo sentar cátedra, pero probablemente no sea un gran cineasta, pero es un gran artista. Y esta película es una demostración de ello. Cinematográficamente no tiene particular fuerza en su planificación y en su estructuración a la hora de vertebrar algo por medio de planos.",
           "starts": [
-            0.02, 0.34, 0.42, 0.53, 0.7, 0.9, 2.13, 2.27, 2.41, 2.51, 2.71
+            0.02, 0.61, 0.82, 1.55, 1.75, 2.07, 2.45, 2.55, 2.82, 2.88, 3.16,
+            3.33, 3.84, 3.9, 3.99, 4.29, 4.56, 5.4, 5.54, 5.86, 5.94, 6.05,
+            6.22, 6.42, 7.65, 7.79, 7.93, 8.03, 8.23, 9.32, 9.45, 9.89, 10.25,
+            10.36, 10.52, 11.12, 11.66, 12.43, 13.92, 14.06, 14.33, 15.18,
+            15.71, 15.8, 15.95, 16.97, 17.07, 17.17, 17.49, 18.5, 18.59, 18.67,
+            18.87, 19.11, 19.54, 20.35, 20.48, 20.74, 20.81
           ]
         }
       ]
@@ -116,17 +178,20 @@
     {
       "title": "movie:162",
       "clip": "eduardo-cansado-manzana",
-      "startsAtSeconds": 1808,
-      "loudness": "87896994767887868754778978864256776596579848799797868557777720",
+      "startsAtSeconds": 1801,
+      "loudness": "6879999976886886788887879784786687687877861488646876688878548873078788499466688775875477897885424677658746983879979875865776773059998798779999997775665102887868998868979987645574786757467732188778987666542986552",
       "lines": [
         {
           "host": "javier-cansado",
           "main": true,
-          "text": "De pronto está pelando una manzana, entonces se le ve como que no lo puede hacer, o cómo se da cortes con las tijeras.",
+          "text": "Me gusta mucho esa concatenación de irrealidad y de realidad. Que de pronto está pelando una manzana, entonces se le ve como que no lo puede hacer, o cómo se da cortes con las tijeras, o sea, como partes realistas, al lado de cosas absolutamente superfluas, locas y reales. Eso me encanta de la película.",
           "starts": [
-            0.02, 0.09, 0.35, 1.02, 1.27, 1.37, 1.99, 2.13, 2.25, 2.33, 2.43,
-            2.71, 3.22, 3.32, 3.4, 3.5, 3.67, 4.26, 4.43, 4.65, 4.76, 5.13,
-            5.25, 5.37
+            0.02, 0.14, 0.37, 1.51, 2.02, 3.45, 3.56, 5.25, 5.36, 5.48, 6.53,
+            6.63, 6.7, 6.96, 7.63, 7.88, 7.98, 8.6, 8.74, 8.86, 8.94, 9.04,
+            9.32, 9.83, 9.93, 10.01, 10.11, 10.28, 10.87, 11.04, 11.26, 11.37,
+            11.74, 11.86, 11.98, 12.83, 12.97, 13.07, 13.85, 14.14, 15.4, 15.79,
+            16.17, 16.24, 16.48, 17.27, 18.07, 18.49, 18.57, 19.44, 19.59,
+            19.66, 19.96, 20.02, 20.08
           ]
         }
       ]
@@ -136,16 +201,20 @@
       "context": "Sobre lo que se le pedía al personaje.",
       "clip": "eduardo-juan-dean",
       "startsAtSeconds": 2028,
-      "loudness": "8889989778778889777778678779878877788778697265998786638965123987884775667554099423788888878882010",
+      "loudness": "888998977877889988878867977987887778888869836599878663896522398888477566755409942378899887889211095998888888989789868877776788853336678634078838567777976765874546468988787532767688999686685962107778977686677753005776653666264665000",
       "lines": [
         {
           "host": "juan-gomez-jurado",
           "main": true,
-          "text": "Tenía que ser E.T., tenía que ser Chaplin, tenía que ser Frankenstein y tenía que ser James Dean. Y todo al mismo tiempo. Y es una cosa que parecía absolutamente imposible.",
+          "text": "Tenía que ser E.T., tenía que ser Chaplin, tenía que ser Frankenstein y tenía que ser James Dean. Y todo al mismo tiempo. Y es una cosa que parecía absolutamente imposible, y todo además sin mover demasiado la cara, porque recuerdo que el maquillaje que tenía era extraordinariamente limitante, y sin embargo, ahí tenemos esa expresividad y esos ojos que se mueven detrás de ese maquillaje.",
           "starts": [
             0.02, 0.2, 0.27, 0.4, 0.75, 0.94, 1.0, 1.15, 1.66, 1.88, 1.97, 2.58,
             3.33, 3.41, 3.61, 3.67, 3.79, 4.1, 4.41, 4.53, 4.8, 4.9, 5.34, 6.07,
-            6.19, 6.36, 6.94, 7.19, 7.32, 8.17, 8.7
+            6.19, 6.71, 6.94, 7.19, 7.32, 8.17, 8.7, 9.71, 9.8, 10.06, 10.38,
+            10.62, 10.98, 11.43, 11.56, 11.82, 12.09, 12.34, 12.54, 12.64,
+            13.17, 13.24, 13.9, 14.33, 15.34, 15.93, 15.99, 16.19, 16.51, 16.6,
+            16.91, 17.42, 18.4, 18.49, 18.73, 19.38, 19.47, 19.59, 19.99, 20.45,
+            21.96, 22.1
           ]
         }
       ]
@@ -153,17 +222,25 @@
     {
       "title": "movie:162",
       "clip": "eduardo-juan-escuchan",
-      "startsAtSeconds": 2614,
-      "loudness": "968887989876489987847563000",
+      "startsAtSeconds": 2611,
+      "loudness": "6567888977788610000488899688879888764899878476620009998687788866767836857887795100058774668755657663566477771006896998888779689998888889875888969756282105788777368877777576563",
       "lines": [
         {
           "host": "juan-gomez-jurado",
           "main": true,
-          "text": "El problema que tienen ellos es que hablan y no se escuchan.",
+          "text": "La familia se llevará como el culo. Sin embargo, el problema que tienen ellos es que hablan y no se escuchan. Simplemente pasan cosas a su alrededor, y al final esto es de lo que va, entre otras cosas, la película. De que la bondad y la incomunicación pueden coexistir en una familia.",
           "starts": [
-            0.02, 0.08, 0.48, 0.55, 0.82, 1.12, 1.23, 1.35, 1.6, 1.67, 1.77,
-            1.86
+            0.02, 0.14, 0.5, 0.64, 0.83, 1.03, 1.09, 1.91, 2.12, 2.41, 2.47,
+            2.87, 2.94, 3.21, 3.51, 3.62, 3.74, 3.99, 4.06, 4.16, 4.25, 5.08,
+            5.53, 5.9, 6.27, 6.33, 6.45, 6.94, 7.05, 7.15, 7.51, 7.75, 8.4,
+            8.54, 8.72, 8.96, 9.34, 9.65, 9.92, 10.23, 10.33, 11.26, 11.37,
+            11.68, 12.01, 12.52, 12.61, 13.06, 14.07, 14.34, 15.35, 15.52, 16.0
           ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Eso es hermoso.",
+          "starts": [16.37, 16.48, 16.58]
         }
       ]
     },
@@ -172,29 +249,44 @@
       "context": "Sobre el dinosaurio de seto de Vigo.",
       "clip": "eduardo-arturo-vigo",
       "startsAtSeconds": 2652,
-      "loudness": "35455666657994210777589845764977200",
+      "loudness": "355556766579942108775899457649772000020323357888743227877968566597759899888888898999789988885446777665778766575777576777789988898768797766757876586210786620",
       "lines": [
         {
           "host": "arturo-gonzalez-campos",
           "main": true,
-          "text": "Sin Eduardo Manostijeras no existiría Dinoseto.",
-          "starts": [0.02, 0.34, 1.03, 1.72, 1.81, 2.7]
+          "text": "Sin Eduardo Manostijeras no existiría Dinoseto. No sé si conocéis a Dinoseto. Yo tampoco. He estado en Vigo porque he estado en el festival que se hizo en homenaje a Matocrítico y demás, y he estado en Vigo y me contaron la historia de Dinoseto.",
+          "starts": [
+            0.02, 0.34, 1.03, 1.72, 1.81, 3.57, 5.33, 5.45, 5.59, 5.66, 6.08,
+            6.81, 7.54, 7.65, 7.82, 7.95, 8.03, 8.11, 9.16, 9.26, 9.42, 9.67,
+            9.77, 9.99, 10.71, 10.81, 10.94, 11.11, 11.17, 11.51, 11.57, 12.39,
+            12.58, 12.84, 12.9, 12.96, 13.15, 13.24, 13.35, 13.41, 13.5, 13.8,
+            13.86, 14.23, 14.95
+          ]
         }
       ]
     },
     {
       "title": "movie:364",
+      "context": "Le dan el guion a Michael Keaton.",
       "clip": "vuelve-juan-tacho",
-      "startsAtSeconds": 3509,
-      "loudness": "878961676678857968538977105989679674597770079",
+      "startsAtSeconds": 3504,
+      "loudness": "78878886000086432534418998787999720778887997100000777961576678856958608977103989679674598771059752",
       "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Le hiciera así. Aquí lo tienes, este es el guion. ¿Y sabes lo que hizo él?",
+          "starts": [
+            0.02, 0.35, 0.62, 1.68, 1.75, 1.82, 2.78, 2.94, 3.02, 3.29, 3.55,
+            3.63, 3.86, 3.94, 4.02, 4.22
+          ]
+        },
         {
           "host": "juan-gomez-jurado",
           "main": true,
           "text": "Tachó la mitad de las frases y dijo: «Y por estos once voy a trabajar».",
           "starts": [
-            0.02, 0.65, 0.84, 1.15, 1.22, 1.38, 1.99, 2.09, 2.67, 2.77, 2.95,
-            3.22, 3.69, 3.78, 3.84
+            5.03, 5.66, 5.85, 6.16, 6.23, 6.39, 7.0, 7.1, 7.68, 7.78, 7.96,
+            8.23, 8.7, 8.79, 8.85
           ]
         }
       ]
@@ -203,16 +295,19 @@
       "title": "movie:364",
       "clip": "vuelve-cansado-coca",
       "startsAtSeconds": 3537,
-      "loudness": "7998977525876510689972078878885430110377989789852055877899788884046794567788767879867687667546444188",
+      "loudness": "7998978526876510689972078878885430110377999789952055877899798884046794567788767879867687667556544188659669899888535877668999999787487886788985699688785112688988777669979887598978787652887540",
       "lines": [
         {
           "host": "javier-cansado",
           "main": true,
-          "text": "Es una película en coca. Es de coca, de cocaína. Una película de cocaína. En esos años se reunían personas, tomaban cocaína y hacían proyectos.",
+          "text": "Es una película en coca. Es de coca, de cocaína. Una película de cocaína. En esos años se reunían personas, tomaban cocaína y hacían proyectos. Este proyecto me parece que es de ese estilo. Se han reunido, se han tomado cosas muy exuberantes y dicen: «Vamos a hacer esta película, vamos a hacer que Danny DeVito sea un pingüino».",
           "starts": [
             0.02, 0.11, 0.21, 0.54, 0.67, 0.96, 1.05, 1.11, 1.61, 1.67, 2.29,
             2.36, 2.49, 2.55, 3.78, 4.21, 4.57, 6.94, 7.09, 7.29, 7.69, 7.94,
-            8.39, 8.49, 8.92
+            8.39, 8.49, 8.92, 10.05, 10.33, 10.69, 10.75, 10.93, 11.02, 11.08,
+            11.14, 11.23, 12.07, 12.17, 12.29, 13.02, 13.14, 13.27, 13.54,
+            14.22, 14.46, 15.43, 15.49, 15.69, 15.85, 15.92, 15.98, 16.14,
+            16.46, 16.67, 16.73, 16.9, 17.19, 17.47, 17.76, 17.86, 17.95
           ]
         }
       ]
@@ -222,7 +317,7 @@
       "context": "Sobre cómo baja Bruce Wayne a la cueva.",
       "clip": "vuelve-cansado-ole",
       "startsAtSeconds": 3645,
-      "loudness": "88747787888888897888746776777997978678868778777599885102888848887777575848766767678831278735747863888768785218978898776888686887587777589788897561000456777568853556577566255787799999998999868865545989999687957744759984",
+      "loudness": "88747787889888897888746776777997978678868778777599885102888848887777575848766767678831278835747863888768785218978898776888686887587777589788897561000456777568853556577566256788799999998999868875545989999687957744759984377720",
       "lines": [
         {
           "host": "javier-cansado",
@@ -244,17 +339,26 @@
     {
       "title": "movie:364",
       "clip": "vuelve-rodrigo-empeorable",
-      "startsAtSeconds": 3687,
-      "loudness": "89977958998866788887687465555887274000000099998988878988777677985129887887400",
+      "startsAtSeconds": 3684,
+      "loudness": "88743566797787787888875986686209859997895999886678888768737555588618300000009999998877898887767798416988788740268655675774847376662765756656899989999879989987659858989865420657883877885177987100668897675895786465",
       "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Y aun así se forró, con lo cual me parece muy bien.",
+          "starts": [
+            0.02, 0.2, 0.38, 0.55, 0.67, 0.99, 1.1, 1.18, 1.35, 1.45, 2.5, 2.65
+          ]
+        },
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Yo vi el primer Batman, me acuerdo muy bien, y pensé: «Pues no me ha gustado». Y luego recuerdo cuando salí de ver esta que pensé: «Ah, mira, todo es empeorable».",
+          "text": "Yo vi el primer Batman, me acuerdo muy bien, y pensé: «Pues no me ha gustado». Y luego recuerdo cuando salí de ver esta que pensé: «Ah, mira, todo es empeorable». Seguramente ahora mi visión sea algo más optimista. Es una película estupenda de muchas cosas.",
           "starts": [
-            0.02, 0.14, 0.47, 0.59, 0.91, 1.33, 1.41, 1.64, 1.78, 1.98, 2.04,
-            2.32, 2.87, 3.0, 3.07, 3.13, 4.23, 4.32, 4.51, 4.83, 5.07, 5.31,
-            5.41, 5.51, 5.7, 5.78, 6.12, 6.19, 6.66, 6.83, 6.93
+            3.41, 3.53, 3.86, 3.98, 4.3, 4.72, 4.8, 5.03, 5.17, 5.37, 5.43,
+            5.71, 6.26, 6.39, 6.46, 6.52, 7.62, 7.71, 7.9, 8.22, 8.46, 8.7, 8.8,
+            8.9, 9.09, 9.17, 9.51, 9.58, 10.05, 10.22, 10.32, 13.93, 14.54,
+            15.04, 15.22, 15.87, 16.3, 16.55, 17.32, 18.09, 18.23, 18.59, 19.42,
+            19.86, 19.93, 20.24
           ]
         }
       ]
@@ -262,16 +366,24 @@
     {
       "title": "movie:364",
       "clip": "vuelve-juan-corazon",
-      "startsAtSeconds": 3705,
-      "loudness": "8899689788778988718899788898787888989999798669698698589851000",
+      "startsAtSeconds": 3698,
+      "loudness": "5899979898778878877559748889854420657873766874177986100668887676894786688996897887789897188997888987888889899997987697986985898510000000",
       "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "Seguramente ahora mi visión sea algo más optimista. Es una película estupenda de muchas cosas.",
+          "starts": [
+            0.02, 0.63, 1.13, 1.31, 1.96, 2.39, 2.64, 3.41, 4.18, 4.32, 4.68,
+            5.51, 5.95, 6.02, 6.33
+          ]
+        },
         {
           "host": "juan-gomez-jurado",
           "main": true,
           "text": "Rodrigo es como «Batman vuelve», ¿no? O sea, tiene el corazón muy negro, pero lleno de luz apuntando hacia el interior.",
           "starts": [
-            0.02, 0.36, 0.45, 0.77, 1.13, 1.41, 1.82, 1.88, 2.49, 2.64, 2.71,
-            3.07, 3.21, 3.5, 3.68, 3.92, 4.01, 4.36, 4.87, 5.04, 5.14
+            7.12, 7.46, 7.55, 7.87, 8.23, 8.51, 8.92, 8.98, 9.59, 9.74, 9.81,
+            10.17, 10.31, 10.6, 10.78, 11.02, 11.11, 11.46, 11.97, 12.14, 12.24
           ]
         }
       ]
@@ -280,15 +392,16 @@
       "title": "movie:364",
       "clip": "vuelve-rodrigo-menos",
       "startsAtSeconds": 3712,
-      "loudness": "89788788688976899733233222221997788477988898766675640011433444",
+      "loudness": "897887886889868997332332322219977884789888997666756400114334444569693886998797334572008999862967475957895877687877775877575678776895650000000",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Hay muchas cosas en esta película que están bien. Está bien prácticamente todo menos la película.",
+          "text": "Hay muchas cosas en esta película que están bien. Está bien prácticamente todo menos la película. Porque, efectivamente, por ejemplo, llega mucho más lejos en su definición de Gotham.",
           "starts": [
             0.02, 0.25, 0.54, 0.7, 0.77, 0.95, 1.2, 1.34, 1.48, 3.18, 3.38,
-            3.66, 4.06, 4.29, 4.55, 4.68
+            3.66, 4.06, 4.29, 4.55, 4.68, 6.49, 6.91, 10.08, 10.15, 10.46, 10.7,
+            10.94, 11.13, 11.47, 11.57, 11.96, 12.44, 12.94
           ]
         }
       ]
@@ -296,17 +409,45 @@
     {
       "title": "movie:364",
       "clip": "vuelve-arturo-cohete",
-      "startsAtSeconds": 3904,
-      "loudness": "797799887898884899778497897888883618999878879661",
+      "startsAtSeconds": 3898,
+      "loudness": "889998678777668766676654899898588899888988688958998998988999786898876888783888677686887878775408988778868656877997877885612598313799989889847798764678867975683999869998798685474885799998988998988963376654689898988878888742",
       "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Los pingüinos con bombas en la espalda, que para mí es lo más gracioso. Y los payasos.",
+          "starts": [
+            0.11, 0.2, 0.67, 0.84, 1.11, 1.19, 1.25, 1.59, 1.67, 1.79, 1.91,
+            1.98, 2.06, 2.2, 3.41, 3.52, 3.65
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "36 pingüinos.",
+          "starts": [4.84, 5.47]
+        },
         {
           "host": "arturo-gonzalez-campos",
           "main": true,
           "text": "El pingüino con bomba en la espalda, con un cohete en la espalda, ¿puede haber una cosa más graciosa?",
           "starts": [
-            0.02, 0.13, 0.6, 0.94, 1.22, 1.31, 1.38, 2.16, 2.29, 2.38, 2.7,
-            2.77, 2.85, 3.51, 3.6, 3.75, 3.89, 4.08, 4.2
+            6.0, 6.11, 6.58, 6.92, 7.2, 7.29, 7.36, 8.14, 8.27, 8.36, 8.68,
+            8.75, 8.83, 9.49, 9.58, 9.73, 9.87, 10.06, 10.18
           ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "¿Y los payasos asesinos qué?",
+          "starts": [10.77, 10.84, 10.96, 11.45, 11.91]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "36 pingüinos animatrónicos. Y 36 pingüinos de verdad.",
+          "starts": [14.71, 15.09, 16.54, 18.05, 18.17, 18.68, 19.19, 19.34]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "No hay nada más gracioso que los animatrónicos.",
+          "starts": [19.75, 19.81, 19.87, 20.07, 20.19, 20.59, 20.81, 20.99]
         }
       ]
     },
@@ -315,17 +456,29 @@
       "context": "Sobre el nacimiento de Catwoman.",
       "clip": "vuelve-juan-gatos",
       "startsAtSeconds": 4176,
-      "loudness": "78988599896699689899887778788887888588888599877757777787877789520",
+      "loudness": "789885898966996898998877787888878885888885998777577787888777895218989888889987876632889857899988998698877887689888999778786200031",
       "lines": [
         {
           "host": "juan-gomez-jurado",
           "main": true,
-          "text": "Con ese plano cenital en el que empiezan a aparecer gatos, le chupan la cara, los dedos, la reaniman, la devuelven a la vida.",
+          "text": "Con ese plano cenital en el que empiezan a aparecer gatos, le chupan la cara, los dedos, la reaniman, la devuelven a la vida de una forma completamente...",
           "starts": [
             0.02, 0.31, 0.52, 0.84, 1.52, 1.64, 1.73, 1.82, 2.15, 2.21, 2.63,
             2.99, 3.09, 3.41, 3.51, 3.92, 4.19, 4.53, 4.71, 5.2, 5.41, 5.78,
-            5.85, 5.95
+            5.85, 5.95, 6.51, 6.58, 6.67, 6.94
           ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Eso es mejor visto. Eso es mejor. Gana mucho más visto.",
+          "starts": [
+            7.43, 7.61, 7.67, 7.94, 8.41, 8.54, 8.69, 9.99, 10.26, 10.53, 10.77
+          ]
+        },
+        {
+          "host": "javier-cansado",
+          "text": "En la pantalla es mejor.",
+          "starts": [11.0, 11.09, 11.18, 11.84, 11.96]
         }
       ]
     },
@@ -333,51 +486,74 @@
       "title": "movie:364",
       "context": "Sobre Michelle Pfeiffer y los maniquíes.",
       "clip": "vuelve-juan-latigo",
-      "startsAtSeconds": 4264,
-      "loudness": "5899886986108895899871001432068860056698979877899888774773888527779873077759997888",
+      "startsAtSeconds": 4257,
+      "loudness": "8679987888889978957599888897998677887576678788775889789765676768787645898788875108986798750003321088750073897998978999988766772998418699862077779997898666776789510076678898887876665777776776886678677887999968996986540",
       "lines": [
         {
           "host": "juan-gomez-jurado",
           "main": true,
-          "text": "Se hizo una toma y se los quitó ella. O sea, era capaz en aquella época de descabezar personas con ese látigo.",
+          "text": "Entrenó durante meses con el látigo, y quiero recordaros que cuando le quita la cabeza a los tres maniquíes, se hizo una toma y se los quitó ella. O sea, era capaz en aquella época de descabezar personas con ese látigo. Si eso no es cine...",
           "starts": [
-            0.02, 0.15, 0.29, 0.62, 1.23, 1.3, 1.41, 1.54, 1.84, 2.96, 3.02,
-            3.75, 3.96, 4.36, 4.44, 4.83, 5.17, 5.27, 6.35, 7.11, 7.28, 7.88
+            0.02, 0.4, 0.72, 0.99, 1.15, 1.28, 1.84, 1.95, 2.43, 3.1, 3.21,
+            3.48, 3.98, 4.25, 4.34, 4.53, 4.71, 4.85, 5.87, 6.89, 7.02, 7.16,
+            7.49, 8.1, 8.17, 8.28, 8.41, 8.71, 9.83, 9.89, 10.62, 10.83, 11.23,
+            11.31, 11.7, 12.04, 12.14, 13.22, 13.98, 14.15, 14.75, 15.15, 15.29,
+            15.47, 15.58, 15.7
           ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Y echándose el líquido de una lata de anchoas a la vez.",
+          "starts": [
+            16.38, 16.5, 17.74, 17.94, 18.24, 18.3, 18.47, 18.73, 19.01, 19.29,
+            19.36, 19.48
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Es que si eso no es circo...",
+          "starts": [19.88, 19.99, 20.07, 20.22, 20.41, 20.52, 20.84]
         }
       ]
     },
     {
       "title": "movie:9479",
       "clip": "pesadilla-rodrigo-sobre",
-      "startsAtSeconds": 4338,
-      "loudness": "8886889999898988575210487677765320100799899998978987478948642100",
+      "startsAtSeconds": 4333,
+      "loudness": "6978862999767986888778677787758897677763758886200088766788988787775652100777657463111000898899998779775668776431008699310697899899931088897487678899354699877667688887967757387400100008999989885777778988677887674886642",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Para que la gente vaya a ver una película de Tim Burton que es de Henry Selick y que de alguna manera es una película sobre Tim Burton.",
+          "text": "La productora pide que sea «Pesadilla antes de Navidad, de Tim Burton» como título. Para que la gente vaya a ver una película de Tim Burton que es de Henry Selick y que de alguna manera es una película sobre Tim Burton. Y que de algún modo también demuestra, o tal vez prueba, al menos parcialmente, esa tesis que llevo defendiendo un tiempo, que es un gran artista.",
           "starts": [
-            0.02, 0.17, 0.26, 0.34, 0.57, 0.72, 0.78, 0.86, 1.01, 1.25, 1.36,
-            1.44, 2.26, 2.35, 2.45, 2.53, 3.13, 3.74, 3.84, 3.91, 3.99, 4.23,
-            4.49, 4.59, 4.69, 4.95, 5.22, 5.44
+            0.02, 0.23, 1.15, 1.39, 1.5, 1.75, 2.18, 2.39, 2.45, 2.78, 2.88,
+            3.17, 3.61, 3.91, 5.07, 5.22, 5.31, 5.39, 5.62, 5.77, 5.83, 5.91,
+            6.06, 6.3, 6.41, 6.49, 7.31, 7.4, 7.5, 7.58, 8.18, 8.79, 8.89, 8.96,
+            9.04, 9.28, 9.54, 9.64, 9.74, 10.0, 10.27, 10.49, 11.43, 11.54,
+            12.19, 12.26, 12.53, 12.74, 13.46, 14.27, 14.37, 14.59, 15.11,
+            15.53, 15.63, 15.89, 16.68, 16.87, 17.24, 18.91, 19.12, 19.64, 19.8,
+            20.26, 20.33, 20.44, 20.53, 20.75
           ]
         }
       ]
     },
     {
       "title": "movie:9479",
+      "context": "Sobre quien cree que la animación en 3D supera a la tradicional.",
       "clip": "pesadilla-rodrigo-pintura",
-      "startsAtSeconds": 4555,
-      "loudness": "99998888885887368958788676788566974004620879875988977537410000",
+      "startsAtSeconds": 4549,
+      "loudness": "86698887789988868568877678777621100699887879730000399975988878587768751798586877637866478610054048887679797654563100011002897878699987640003089879678741110598651",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "La fotografía nace para corregir a la pintura. O para demostrar que era insuficiente.",
+          "text": "El siguiente paso o el avance de la animación tradicional sería como pensar que la fotografía nace para corregir a la pintura. O para demostrar que era insuficiente. No, no funciona. En ese sentido, para nada.",
           "starts": [
-            0.02, 0.65, 1.54, 2.03, 2.3, 2.73, 2.8, 2.88, 4.12, 4.23, 4.44,
-            4.87, 4.97, 5.05
+            0.02, 0.14, 0.55, 0.95, 1.08, 1.19, 1.88, 1.95, 2.07, 2.46, 3.48,
+            3.82, 4.02, 5.07, 5.57, 6.2, 7.09, 7.58, 7.85, 8.28, 8.35, 8.43,
+            9.67, 9.78, 9.99, 10.42, 10.52, 10.6, 12.2, 12.52, 12.63, 14.11,
+            14.21, 14.34, 14.62, 14.84
           ]
         }
       ]
@@ -386,16 +562,22 @@
       "title": "movie:9479",
       "context": "Lo que Guillermo del Toro pidió a los animadores de «Pinocho».",
       "clip": "pesadilla-juan-huella",
-      "startsAtSeconds": 4685,
-      "loudness": "46996679899985788876787987400000699775675456541005787542034442",
+      "startsAtSeconds": 4683,
+      "loudness": "7889998996888887410479864788899737887667788872000027987637655565410068975420455416988786856289630046689887630000389999996797587738499878868778633975754",
       "lines": [
         {
           "host": "juan-gomez-jurado",
+          "text": "Le dijo Guillermo a los animadores:",
+          "starts": [0.02, 0.16, 0.37, 0.73, 0.79, 1.0]
+        },
+        {
+          "host": "juan-gomez-jurado",
           "main": true,
-          "text": "«Si os dejáis la huella dactilar en un fotograma, no la corrijáis digitalmente. Que se vea la huella».",
+          "text": "«Si os dejáis la huella dactilar en un fotograma, no la corrijáis digitalmente. Que se vea la huella». Me parece precioso. Me parece una manera de reforzar lo que Rodrigo estaba diciendo.",
           "starts": [
-            0.02, 0.3, 0.47, 0.86, 0.96, 1.23, 1.77, 1.88, 1.98, 3.23, 3.39,
-            3.5, 4.04, 4.92, 4.99, 5.13, 5.28, 5.36
+            1.9, 2.18, 2.35, 2.74, 2.84, 3.11, 3.65, 3.76, 3.86, 5.11, 5.27,
+            5.38, 5.92, 6.8, 6.87, 7.01, 7.16, 7.24, 8.16, 8.52, 8.86, 9.87,
+            9.95, 11.3, 11.47, 12.54, 12.72, 13.2, 13.31, 13.45, 13.72, 13.97
           ]
         }
       ]
@@ -405,7 +587,7 @@
       "context": "Sobre retocar el cine antiguo con técnicas nuevas.",
       "clip": "pesadilla-rodrigo-mono",
       "startsAtSeconds": 4705,
-      "loudness": "69989888885586209987776751010006897775404532234999987899778730000299888765164888398620008998787957898877778787676677655000010",
+      "loudness": "69989888885586209997776751010006897775404532234999987899778730000299888765164888398620008998787957898877778787676677655000010565410",
       "lines": [
         {
           "host": "rodrigo-cortes",
@@ -424,15 +606,20 @@
       "title": "movie:9479",
       "clip": "pesadilla-arturo-color",
       "startsAtSeconds": 5299,
-      "loudness": "3997687588798878779779679879887756799420089884266698959588879879898313",
+      "loudness": "398668757779886877867967987988765679942008988426669885858877986989831236788788986688839999846265899956874666419984100798898757536554768878788959983108899885263898987769856665888668986887847798898875278766848986989888865399896857640",
       "lines": [
         {
           "host": "arturo-gonzalez-campos",
           "main": true,
-          "text": "Piensas en «Pesadilla antes de Navidad» y piensas en una película que es en color. Pero la visualizas en un blanco y negro.",
+          "text": "Piensas en «Pesadilla antes de Navidad» y piensas en una película que es en color. Pero la visualizas en un blanco y negro, empieza a conseguir una serie de colores apagados que, sin embargo, están. En esta película se ve muy claro cuando vemos las escenas de la Navidad, de la Navidad real, digamos, de Papá Noel, en contraste con el mundo de Jack Skellington.",
           "starts": [
             0.02, 0.53, 0.62, 1.19, 1.47, 1.56, 1.96, 2.03, 2.36, 2.42, 2.51,
-            2.85, 3.15, 3.31, 3.41, 4.16, 4.31, 4.74, 5.59, 5.7, 5.94, 6.34, 6.4
+            2.85, 3.15, 3.31, 3.41, 4.16, 4.31, 4.74, 5.59, 5.7, 5.94, 6.34,
+            6.4, 7.07, 7.35, 7.41, 7.86, 8.04, 8.38, 8.57, 9.24, 10.09, 10.37,
+            10.57, 10.85, 13.17, 13.3, 13.49, 13.76, 13.93, 14.02, 14.22, 14.92,
+            15.13, 15.4, 15.71, 16.16, 16.24, 16.38, 16.97, 17.04, 17.17, 17.86,
+            18.24, 18.61, 18.7, 19.08, 19.94, 20.1, 20.65, 20.8, 20.93, 21.29,
+            21.57, 22.35
           ]
         }
       ]
@@ -440,16 +627,32 @@
     {
       "title": "movie:522",
       "clip": "edwood-arturo-peor",
-      "startsAtSeconds": 5552,
-      "loudness": "8688989599788876557776589999973",
+      "startsAtSeconds": 5548,
+      "loudness": "87787849988988775578887566872107899583000869898959978887656778659999997378879777878525875877544566775887876376657424630587720",
       "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Me parece, le hizo una película a Meryl Streep, a una de ellas, a la peor. Ya quiero decir...",
+          "starts": [
+            0.02, 0.11, 0.42, 0.53, 0.76, 0.93, 1.18, 1.39, 1.61, 1.82, 1.89,
+            2.08, 2.15, 2.36, 2.42, 2.51, 3.12, 3.25, 3.47
+          ]
+        },
         {
           "host": "arturo-gonzalez-campos",
           "main": true,
           "text": "Que te llamen el peor de algo me parece que está guay, has conseguido algo.",
           "starts": [
-            0.02, 0.11, 0.23, 0.62, 0.73, 1.07, 1.16, 1.36, 1.47, 1.68, 1.75,
-            1.93, 2.22, 2.3, 2.7
+            4.12, 4.21, 4.33, 4.72, 4.83, 5.17, 5.26, 5.46, 5.57, 5.78, 5.85,
+            6.03, 6.32, 6.4, 6.8
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Un título como ese siempre es gozoso y siempre es desde la celebración.",
+          "starts": [
+            7.26, 7.38, 7.72, 8.0, 8.82, 9.17, 9.33, 9.94, 10.01, 10.27, 10.39,
+            10.61, 10.71
           ]
         }
       ]
@@ -457,17 +660,20 @@
     {
       "title": "movie:522",
       "clip": "edwood-rodrigo-culto",
-      "startsAtSeconds": 5566,
-      "loudness": "8878989998486788510078887678984856568988978787675899589877885789777778796978532209887899899887648798400011",
+      "startsAtSeconds": 5560,
+      "loudness": "88983089879789999699726665946554354536668897842008788667620101989998998778689720008888668997876558996987886875889879887888789877788887897822218897699989988738789620002888765888879985400",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Para que a alguien se le llame el peor, tiene que haber hecho películas que por alguna razón mucha gente esté celebrando, esté convirtiendo en películas de culto, aunque las esté viendo con ironía.",
+          "text": "Porque al peor de la historia, que no existe, porque cómo se cuantifica eso, no se le llama nada. Para que a alguien se le llame el peor, tiene que haber hecho películas que por alguna razón mucha gente esté celebrando, esté convirtiendo en películas de culto, aunque las esté viendo con ironía. Pero las tiene que encontrar.",
           "starts": [
-            0.02, 0.11, 0.2, 0.3, 0.51, 0.62, 0.71, 1.1, 1.24, 2.03, 2.22, 2.3,
-            2.43, 2.62, 3.01, 3.18, 3.39, 3.76, 4.19, 4.48, 4.74, 5.2, 5.95,
-            6.14, 6.6, 6.68, 7.1, 7.19, 8.08, 8.28, 8.42, 8.61, 8.83, 9.57
+            0.02, 0.94, 1.16, 1.51, 1.58, 1.65, 2.23, 2.32, 2.43, 2.95, 3.2,
+            3.44, 3.6, 4.25, 4.89, 5.01, 5.12, 5.21, 5.45, 6.17, 6.26, 6.35,
+            6.45, 6.66, 6.77, 6.86, 7.25, 7.39, 8.18, 8.37, 8.45, 8.58, 8.77,
+            9.16, 9.33, 9.54, 9.91, 10.34, 10.63, 10.89, 11.35, 12.1, 12.29,
+            12.75, 12.83, 13.25, 13.34, 14.23, 14.43, 14.57, 14.76, 14.98,
+            15.72, 16.75, 16.91, 17.23, 17.42, 17.49
           ]
         }
       ]
@@ -475,14 +681,19 @@
     {
       "title": "movie:522",
       "clip": "edwood-juan-inexistencia",
-      "startsAtSeconds": 5812,
-      "loudness": "5647899958959989989898871008788687687676874500",
+      "startsAtSeconds": 5808,
+      "loudness": "65898978987998516776876777664888750000878476789997997998998999897300788868688868598362005877964697540888774658768989985867887788857876677727557664656356553434564365467644",
       "lines": [
         {
           "host": "juan-gomez-jurado",
           "main": true,
-          "text": "La peor película del mundo es mejor que su inexistencia.",
-          "starts": [0.02, 0.23, 0.81, 1.42, 1.7, 2.71, 2.9, 3.29, 3.41, 3.51]
+          "text": "Verdad incontrovertible que deberían aprender muchos críticos, que es que la peor película del mundo es mejor que su inexistencia. O sea, eso es como un monolito para mí dentro de mi cabeza. Y, sin embargo, mucha gente que sigue sin comprenderlo.",
+          "starts": [
+            0.02, 0.32, 1.6, 1.81, 2.15, 2.49, 2.84, 3.78, 3.86, 3.93, 4.15,
+            4.36, 4.94, 5.55, 5.83, 6.84, 7.03, 7.42, 7.54, 7.64, 8.8, 8.86,
+            9.04, 9.26, 11.17, 11.32, 11.45, 11.97, 12.18, 12.36, 13.05, 13.42,
+            13.57, 13.92, 13.98, 14.09, 14.29, 14.52, 14.74, 14.89, 15.19, 15.42
+          ]
         }
       ]
     },
@@ -490,7 +701,7 @@
       "title": "movie:522",
       "clip": "edwood-arturo-canto",
       "startsAtSeconds": 6051,
-      "loudness": "3353637744463455200799899998999974165887478877467988767877878637664777485841077898575999730003449975866304288988978668497320",
+      "loudness": "3353637744463455200799899998999974165887478877467988767877878637664777485841077898575999730003449975866304288988978668497320598773",
       "lines": [
         {
           "host": "arturo-gonzalez-campos",
@@ -508,14 +719,41 @@
     {
       "title": "movie:522",
       "clip": "edwood-juan-inadaptados",
-      "startsAtSeconds": 6093,
-      "loudness": "7689598997898797889876985",
+      "startsAtSeconds": 6089,
+      "loudness": "8999999879878998887789984200489878863989997676788989986995887888868875443365124565478889976787565566645520565412368899999867955766876785876576655744655655537679678989999789899733352113210",
       "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Son un poco como nosotros también, ¿no? Sí, son cuatro inadaptados.",
+          "starts": [
+            0.02, 0.22, 0.33, 0.52, 0.73, 1.18, 1.54, 2.79, 3.2, 3.68, 3.93
+          ]
+        },
         {
           "host": "juan-gomez-jurado",
           "main": true,
           "text": "Nosotros somos cuatro inadaptados que tenemos mucha pasión.",
-          "starts": [0.02, 0.27, 0.46, 0.71, 1.31, 1.6, 1.85, 2.05]
+          "starts": [4.45, 4.7, 4.89, 5.14, 5.74, 6.03, 6.28, 6.48]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Habla por ti. Inadaptado.",
+          "starts": [6.95, 7.16, 7.27, 7.82]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Yo tengo pasión...",
+          "starts": [11.31, 11.39, 12.74]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "La pondrás tú. Habla por ti.",
+          "starts": [13.11, 13.19, 13.55, 15.6, 15.84, 16.02]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Nosotros venimos por el dinero.",
+          "starts": [16.23, 16.65, 16.96, 17.14, 17.27]
         }
       ]
     },
@@ -523,16 +761,18 @@
       "title": "movie:522",
       "context": "Sobre cómo trata la película los gustos de Ed Wood.",
       "clip": "edwood-cansado-naturalidad",
-      "startsAtSeconds": 6077,
-      "loudness": "5888868798887578876510017867969676886676467887899674899767687877987998878777777777676755267744998778838",
+      "startsAtSeconds": 6075,
+      "loudness": "8799987676567622799975777767787786477765400007757879576775666467877799673898767586868986997868677677777676755367646998778829898997987760",
       "lines": [
         {
           "host": "javier-cansado",
           "main": true,
-          "text": "Le guste vestirse de mujer y dirige vestida de mujer, y nadie opina, no pasa nada, es así, pues es así. Sigamos, sigamos.",
+          "text": "Naturalidad de todo, o sea, que a él le guste vestirse de mujer y dirige vestida de mujer, y nadie opina, no pasa nada, es así, pues es así. Sigamos, sigamos. Vamos a querernos.",
           "starts": [
-            0.02, 0.17, 0.66, 1.4, 1.62, 2.4, 2.69, 3.2, 3.49, 3.56, 4.06, 4.22,
-            6.59, 7.44, 7.54, 7.74, 7.91, 8.0, 8.24, 8.41, 8.53, 9.33, 9.77
+            0.02, 0.59, 0.67, 0.94, 1.0, 1.15, 1.46, 1.76, 2.11, 2.26, 2.75,
+            3.49, 3.71, 4.49, 4.78, 5.29, 5.58, 5.65, 6.15, 6.31, 8.68, 9.53,
+            9.63, 9.83, 10.0, 10.09, 10.33, 10.5, 10.62, 11.42, 11.86, 12.41,
+            12.63, 12.71
           ]
         }
       ]
@@ -540,17 +780,23 @@
     {
       "title": "movie:522",
       "clip": "edwood-arturo-lugosi",
-      "startsAtSeconds": 6333,
-      "loudness": "566777788465886677789998996832576767689977789998521086889986645768889995213837898989687788888789799",
+      "startsAtSeconds": 6331,
+      "loudness": "899888887877883858766586655577587655676564768898896862367737578986788997721087849987552668788998310756789889687688887779789788888889899979889899989864110775430",
       "lines": [
         {
           "host": "arturo-gonzalez-campos",
+          "text": "Es el único momento en que rueda terror realmente,",
+          "starts": [0.02, 0.12, 0.23, 0.47, 0.83, 0.89, 1.02, 1.38, 1.95]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
           "main": true,
-          "text": "Cuando vemos las entradas a la casa de Bela Lugosi, en la que intuimos, aunque no lo vemos, que se está metiendo droga, está rodada de verdad como una película de terror.",
+          "text": "cuando vemos las entradas a la casa de Bela Lugosi, en la que intuimos, aunque no lo vemos, que se está metiendo droga, está rodada de verdad como una película de terror. En ese momento se pone seria.",
           "starts": [
-            0.02, 0.33, 0.67, 1.01, 1.53, 1.59, 1.69, 2.01, 2.1, 2.32, 3.03,
-            3.12, 3.21, 3.44, 4.11, 4.34, 4.44, 4.57, 5.17, 5.28, 5.42, 6.32,
-            6.76, 7.47, 7.83, 8.48, 8.57, 8.85, 9.02, 9.16, 9.53, 9.6
+            2.46, 2.77, 3.11, 3.45, 3.97, 4.03, 4.13, 4.45, 4.54, 4.76, 5.47,
+            5.56, 5.65, 5.88, 6.55, 6.78, 6.88, 7.01, 7.61, 7.72, 7.86, 8.76,
+            9.2, 9.91, 10.27, 10.92, 11.01, 11.29, 11.46, 11.6, 11.97, 12.04,
+            12.35, 12.48, 12.69, 13.04, 13.94, 14.54
           ]
         }
       ]
@@ -558,18 +804,20 @@
     {
       "title": "movie:522",
       "clip": "edwood-arturo-welles",
-      "startsAtSeconds": 6405,
-      "loudness": "3558868649998858886894898658876777579867872000789636985887759958867539888786768788777989999999883288988467632",
+      "startsAtSeconds": 6398,
+      "loudness": "89888688878875536575688869766567739621556563978787857894887659720000558878639998878898796899668877878779976983100599746894878769968777559887777778587786989999999893288988567642988640",
       "lines": [
         {
           "host": "arturo-gonzalez-campos",
           "main": true,
-          "text": "Se supone que el peor director de la historia del cine y el mejor director de la historia del cine tienen una conversación en la que, y por eso me gusta tanto esta película, están hablando de amor al cine.",
+          "text": "Hay un momento mágico, evidentemente creado por un guionista, que es cuando se encuentra con Orson Welles, y de repente se supone que el peor director de la historia del cine y el mejor director de la historia del cine tienen una conversación en la que, y por eso me gusta tanto esta película, están hablando de amor al cine.",
           "starts": [
-            0.02, 0.14, 0.53, 0.64, 0.79, 1.27, 1.66, 1.73, 1.8, 2.06, 2.16,
-            2.28, 2.4, 2.52, 2.89, 3.27, 3.33, 3.41, 3.77, 3.85, 4.65, 5.12,
-            5.38, 6.31, 6.44, 6.53, 6.74, 6.81, 7.0, 7.19, 7.35, 7.73, 8.02,
-            8.22, 8.94, 9.15, 9.82, 9.89, 10.15, 10.31
+            0.02, 0.18, 0.3, 0.74, 1.2, 2.0, 2.39, 2.59, 3.0, 3.81, 3.87, 3.95,
+            4.13, 4.25, 4.69, 4.97, 5.3, 5.58, 5.68, 5.81, 6.74, 6.86, 7.25,
+            7.36, 7.51, 7.99, 8.38, 8.45, 8.52, 8.78, 8.88, 9.0, 9.12, 9.24,
+            9.61, 9.99, 10.05, 10.13, 10.49, 10.57, 11.37, 11.84, 12.1, 13.03,
+            13.16, 13.25, 13.46, 13.53, 13.72, 13.91, 14.07, 14.45, 14.74,
+            14.94, 15.66, 15.87, 16.54, 16.61, 16.87, 17.03
           ]
         }
       ]
@@ -578,17 +826,18 @@
       "title": "movie:522",
       "context": "Cansado estaba en otra fiesta cuando supo que Tim Burton estaba en casa de su cuñada.",
       "clip": "edwood-cansado-tim",
-      "startsAtSeconds": 6728,
-      "loudness": "7998979988888986846798610023364489787564527575754553888535687978576",
+      "startsAtSeconds": 6724,
+      "loudness": "789988884868863668799322229999877787998732028998989988889975856898510023463499486565427665852655978436688968475298751",
       "lines": [
         {
           "host": "javier-cansado",
           "main": true,
-          "text": "Me llama mi cuñada y me dice: «Oye, que está aquí Tim». Digo: «¿Tim Burton?». Dice: «Sí, sí, está Tim en casa». Digo: «Pues dejo la fiesta».",
+          "text": "Llamó a diferentes artistas, entre ellos a mí, y fuimos allí. Entonces... Me llama mi cuñada y me dice: «Oye, que está aquí Tim». Digo: «¿Tim Burton?». Dice: «Sí, está Tim en casa». Digo: «Pues dejo la fiesta».",
           "starts": [
-            0.02, 0.2, 0.42, 0.53, 0.94, 1.01, 1.1, 1.29, 1.43, 1.51, 1.67,
-            1.89, 2.87, 3.13, 3.38, 3.64, 3.77, 3.83, 3.89, 4.18, 4.47, 4.58,
-            5.19, 5.34, 5.92, 6.14, 6.22
+            0.02, 0.27, 0.33, 0.71, 1.49, 1.69, 1.86, 1.93, 2.58, 2.79, 3.05,
+            3.24, 4.4, 4.58, 4.8, 4.91, 5.32, 5.39, 5.48, 5.67, 5.81, 5.89,
+            6.05, 6.27, 7.25, 7.51, 7.76, 8.02, 8.15, 8.27, 8.56, 8.85, 8.96,
+            9.57, 9.72, 10.3, 10.52, 10.6
           ]
         }
       ]
@@ -597,16 +846,19 @@
       "title": "movie:75",
       "clip": "marte-rodrigo-digital",
       "startsAtSeconds": 6998,
-      "loudness": "89999888888787997789885486777888777977310076399865665787",
+      "loudness": "89988888878787897789875476777887767977310076399866665788897777594276797869999698843889996898764449978872745878246752765877997211000888876887889887400000278986774699730000035",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Esos ovnis que vemos al principio, que ahora ya no son de lata, sino que son digitales en esos créditos, pues ya no tienen ninguna gracia.",
+          "text": "Esos ovnis que vemos al principio, que ahora ya no son de lata, sino que son digitales en esos créditos, pues ya no tienen ninguna gracia ni tienen ninguna poesía. Los propios marcianos, que él quería que hubieran sido animados por Selick, que estaba, por lo que fuera, liado con la animación tradicional, acabaron siendo digitales.",
           "starts": [
             0.02, 0.25, 0.5, 0.6, 0.78, 0.85, 1.28, 1.37, 1.47, 1.58, 1.66,
             1.85, 1.92, 2.29, 2.52, 2.58, 2.72, 3.14, 3.22, 3.41, 4.21, 4.49,
-            4.58, 4.68, 4.9, 5.32
+            4.58, 4.68, 4.9, 5.32, 5.59, 5.66, 5.81, 6.07, 7.15, 7.27, 7.57,
+            8.32, 8.39, 8.46, 8.83, 8.94, 9.57, 9.82, 10.34, 10.75, 11.16,
+            11.22, 11.57, 11.65, 11.72, 11.82, 12.16, 13.25, 13.41, 13.47,
+            14.07, 15.34, 15.69, 15.94
           ]
         }
       ]
@@ -615,16 +867,19 @@
       "title": "movie:75",
       "context": "Sobre Tim Burton.",
       "clip": "marte-rodrigo-nicholson",
-      "startsAtSeconds": 7049,
-      "loudness": "9787897998977776756487899842858777789765899887787663878850010187989",
+      "startsAtSeconds": 7045,
+      "loudness": "8849798887798888897861016998620000008889978789699896778675558889985185877788986689988778766287885001008699999988877576898778776667766774867776875056665998772121677563",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Le hace mucha gracia ver a Jack Nicholson haciendo de tejano millonario y a Jack Nicholson haciendo de presidente.",
+          "text": "Hay cosas que parece que le hacen mucha gracia a él. Y parece que le hace mucha gracia ver a Jack Nicholson haciendo de tejano millonario y a Jack Nicholson haciendo de presidente. Luego no hay ninguna conexión entre ellos, simplemente los interpreta el mismo actor porque le divertía a Jack Nicholson.",
           "starts": [
-            0.02, 0.08, 0.22, 0.49, 0.76, 0.85, 0.92, 1.19, 1.83, 2.31, 2.78,
-            3.2, 4.03, 4.23, 4.3, 4.51, 5.02, 5.48, 6.17
+            0.28, 0.38, 0.72, 0.82, 1.05, 1.14, 1.2, 1.38, 1.68, 2.43, 2.54,
+            3.62, 3.69, 3.95, 4.03, 4.09, 4.23, 4.5, 4.77, 4.86, 4.93, 5.2,
+            5.84, 6.32, 6.79, 7.21, 8.04, 8.24, 8.31, 8.52, 9.03, 9.49, 10.18,
+            10.75, 10.97, 11.03, 11.09, 11.34, 11.67, 11.9, 12.15, 12.58, 12.71,
+            13.07, 13.13, 13.46, 13.7, 13.9, 14.05, 14.66, 14.82, 15.08
           ]
         }
       ]
@@ -633,16 +888,25 @@
       "title": "movie:75",
       "clip": "marte-arturo-cromos",
       "startsAtSeconds": 7099,
-      "loudness": "68859988789788857797765677778787788413169988599899",
+      "loudness": "688599887897888577977656777787877884131689785998988999998989778768769977986100788775997315879765356767767875467558864655568997548899987988999877553796768867776666636666520775550",
       "lines": [
         {
           "host": "arturo-gonzalez-campos",
           "main": true,
-          "text": "Está inspirado en una cole de cromos y es la imagen que tienes, ¿no? Como de que vas viendo cromos.",
+          "text": "Está inspirado en una cole de cromos y es la imagen que tienes, ¿no? Como de que vas viendo cromos, ¿no? Porque era una colección de cromos que hacía Tim Burton de joven, y es la imagen que te da la película, ¿no? De que vas viendo cromos, eso, aparecen personajes, y no realmente trascendente casi ninguno.",
           "starts": [
             0.02, 0.21, 0.64, 0.72, 0.84, 1.06, 1.14, 1.55, 1.67, 1.77, 1.86,
-            2.26, 2.36, 2.71, 2.83, 3.07, 3.16, 3.31, 3.97, 4.36
+            2.26, 2.36, 2.71, 2.83, 3.07, 3.16, 3.31, 3.97, 4.36, 5.01, 5.24,
+            5.36, 5.54, 5.83, 6.3, 6.37, 6.72, 6.95, 7.79, 7.93, 8.26, 8.33,
+            8.95, 9.05, 9.16, 9.29, 9.65, 9.75, 9.88, 9.96, 10.05, 10.47, 10.64,
+            10.72, 10.85, 11.03, 11.26, 11.61, 12.04, 12.48, 12.91, 12.98,
+            13.17, 13.6, 14.25, 14.49
           ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Hace envejecer muchísimo la película.",
+          "starts": [15.05, 15.26, 15.72, 16.22, 16.32]
         }
       ]
     },
@@ -651,7 +915,7 @@
       "context": "Compara la película con «Pesadilla antes de Navidad».",
       "clip": "marte-rodrigo-vigencia",
       "startsAtSeconds": 7118,
-      "loudness": "598985878765888877661000009969947789987647597375588789867618727211105896797988433006994578866678877877795558797656776887655200014",
+      "loudness": "598985878765888877661000009969947789987647597385588789867618727211105896797988433006994578866678877877795558797656776887655200014588550",
       "lines": [
         {
           "host": "rodrigo-cortes",

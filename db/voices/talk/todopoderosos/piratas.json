@@ -11,15 +11,19 @@
       "title": "movie:11483",
       "clip": "polanski-rodrigo-cielos",
       "startsAtSeconds": 6291,
-      "loudness": "99587299875677998988887779851112588749998877888687767887875778887866766685169899999898896",
+      "loudness": "99587299875677998988887779851112588749998877888687767887875778887867766685168899899898786998999978989999876210796767889887766666789897876766665455679874478645786757855667746787787672788522110098677897888787777676764534",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Pero cada cuadro, el sentido de la luz, esos cielos maravillosos en decorado, pero que tienen una belleza plástica prácticamente poética.",
+          "text": "Pero cada cuadro, el sentido de la luz, esos cielos maravillosos en decorado, pero que tienen una belleza plástica prácticamente poética. La música es impresionante, sí. Es absolutamente maravillosa y pasa un poco como con El baile de los vampiros, que es otra de esas películas que no son necesariamente divertidas, pero que podrías quitar el volumen de la televisión.",
           "starts": [
             0.02, 0.2, 0.5, 0.92, 1.01, 1.69, 2.24, 2.44, 3.26, 3.64, 4.0, 4.79,
-            5.0, 5.55, 5.72, 5.81, 5.99, 6.29, 6.75, 7.63, 8.28
+            5.0, 5.55, 5.72, 5.81, 5.99, 6.29, 6.75, 7.63, 8.27, 8.91, 9.02,
+            9.88, 9.97, 10.54, 11.06, 11.33, 12.08, 12.74, 12.82, 13.04, 13.1,
+            13.33, 13.57, 14.31, 14.63, 14.86, 14.93, 15.16, 15.64, 15.7, 15.77,
+            16.05, 16.12, 16.26, 16.58, 16.7, 16.82, 17.03, 17.89, 19.22, 19.42,
+            19.55, 19.98, 20.27, 20.38, 20.72, 20.79, 20.88
           ]
         }
       ]
@@ -27,16 +31,28 @@
     {
       "title": "movie:29882",
       "clip": "cisne-arturo-loco",
-      "startsAtSeconds": 6658,
-      "loudness": "889968998999889988977788989987787798966638",
+      "startsAtSeconds": 6654,
+      "loudness": "778895698887765664353256563288678877688879757788577888887777778666778788766766878555287899958979789999786177376878876547766788631",
       "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "¿Qué películas os traen un bonito recuerdo?",
+          "starts": [0.02, 0.13, 1.53, 2.79, 3.08, 3.21, 3.55]
+        },
         {
           "host": "arturo-gonzalez-campos",
           "main": true,
           "text": "Por ejemplo, El cisne negro, la película de Henry King, me vuelve completamente loco.",
           "starts": [
-            0.02, 0.12, 0.26, 0.39, 0.74, 1.51, 1.62, 1.92, 2.07, 2.22, 2.37,
-            2.48, 2.84, 3.41
+            4.42, 4.52, 4.65, 4.79, 5.14, 5.91, 6.02, 6.32, 6.47, 6.62, 6.77,
+            6.88, 7.24, 7.81
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Esa es una. A mí particularmente, mi favorita de la historia...",
+          "starts": [
+            8.62, 8.69, 8.81, 9.17, 9.26, 9.43, 10.61, 10.79, 11.4, 11.57, 12.12
           ]
         }
       ]
@@ -45,21 +61,21 @@
       "title": "movie:11570",
       "clip": "burlon-rodrigo-kitsch",
       "startsAtSeconds": 6480,
-      "loudness": "89888877658741009798787838766856677756626458799987899976765799865888895952178787786757758768777745787878677878978997889875776667998887887577878998767787687877777788759877678776676654546456788978442227878898989899898887777577775776646778887665223",
+      "loudness": "89888877658740009798787838766846577656626458799986899976765799865888895951178787786757758768777745787878677878978997889875775667998887887577878998767787687877777788759877678776676554546456788978442227878898989899998986540",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Pero es infinitamente más kitsch. A mí, por ejemplo, en esa vena aventurera con Lancaster, me gusta mucho más El halcón y la flecha, personalmente, de Jacques Tourneur. Es una película de aventuras absolutamente ejemplar y por alguna razón para mí tiene un cuerpo superior al de El temible burlón, que es una película que me divierte mucho, pero que se toma tan poco en serio a sí misma que también es difícil tomársela en serio tú.",
+          "text": "Pero es infinitamente más kitsch. Es una película muy kitsch, de hecho, El temible burlón. A mí, por ejemplo, en esa vena aventurera con Lancaster, me gusta mucho más El halcón y la flecha, personalmente, de Jacques Tourneur. Es una película de aventuras absolutamente ejemplar y por alguna razón para mí tiene un cuerpo superior al de El temible burlón, que es una película que me divierte mucho, pero que se toma tan poco en serio a sí misma.",
           "starts": [
-            0.02, 0.16, 0.28, 0.75, 0.95, 4.26, 4.33, 4.44, 4.57, 4.92, 5.03,
-            5.24, 5.53, 6.44, 6.71, 7.52, 7.62, 7.86, 8.09, 8.27, 8.34, 8.58,
-            8.66, 8.75, 9.08, 9.82, 10.55, 11.29, 12.02, 12.2, 12.44, 13.06,
-            13.12, 13.6, 14.59, 15.14, 15.21, 15.35, 15.6, 15.83, 16.0, 16.11,
-            16.32, 16.56, 16.9, 17.3, 17.46, 17.61, 17.77, 17.92, 18.08, 18.15,
-            18.22, 18.31, 18.51, 18.62, 18.72, 19.11, 19.95, 20.02, 20.11,
-            20.19, 20.37, 20.57, 20.82, 20.9, 21.11, 21.17, 21.35, 21.53, 21.69,
-            21.93, 22.04, 22.38, 23.21, 23.31, 24.02
+            0.02, 0.16, 0.28, 0.75, 0.95, 1.62, 1.79, 1.89, 2.18, 2.41, 2.87,
+            2.93, 3.16, 3.53, 3.89, 4.26, 4.33, 4.44, 4.57, 4.92, 5.03, 5.24,
+            5.53, 6.44, 6.71, 7.52, 7.62, 7.86, 8.09, 8.27, 8.34, 8.58, 8.66,
+            8.75, 9.08, 9.82, 10.55, 11.29, 12.02, 12.2, 12.44, 13.06, 13.12,
+            13.6, 14.59, 15.14, 15.21, 15.35, 15.6, 15.83, 16.0, 16.11, 16.32,
+            16.56, 16.9, 17.3, 17.46, 17.61, 17.77, 17.92, 18.08, 18.15, 18.22,
+            18.31, 18.51, 18.62, 18.72, 19.11, 19.95, 20.02, 20.11, 20.19,
+            20.37, 20.57, 20.82, 20.9, 21.11, 21.17, 21.66
           ]
         }
       ]
@@ -67,18 +83,20 @@
     {
       "title": "movie:11570",
       "clip": "burlon-juan-favorita",
-      "startsAtSeconds": 6666,
-      "loudness": "79986986876776766688766985110787679899597899897998489887777476335487877668867676587564224545565757410",
+      "startsAtSeconds": 6662,
+      "loudness": "679994797977998968616737676887654766678986876766665765678754886110587668999787999798999689978777677426287877638877677486665234555475778621668767888879853877999863105631",
       "lines": [
         {
           "host": "juan-gomez-jurado",
           "main": true,
-          "text": "Es una de mis películas favoritas de la vida, es El temible burlón. Que sé que esta pareja que hicieron Nick Cravat y Burt Lancaster, hay gente que prefiere El halcón y la flecha, que es efectivamente mejor película.",
+          "text": "Esa es una. A mí particularmente, mi favorita de la historia, es una de mis películas favoritas de la vida, es El temible burlón. Que sé que esta pareja que hicieron Nick Cravat y Burt Lancaster, hay gente que prefiere El halcón y la flecha, que es efectivamente mejor película. Hay gente que se viene más hacia mi lado.",
           "starts": [
-            0.02, 0.12, 0.21, 0.27, 0.42, 0.76, 1.22, 1.28, 1.4, 1.55, 1.67,
-            1.89, 2.11, 2.94, 3.3, 3.54, 3.87, 4.14, 4.5, 4.56, 4.89, 5.15,
-            5.42, 5.52, 5.61, 6.56, 6.69, 6.96, 7.04, 7.5, 7.6, 7.83, 7.89,
-            7.98, 8.31, 8.4, 8.61, 9.09, 9.37
+            0.02, 0.09, 0.21, 0.57, 0.66, 0.83, 2.01, 2.19, 3.31, 3.43, 3.52,
+            3.75, 3.85, 3.94, 4.0, 4.15, 4.49, 4.95, 5.01, 5.13, 5.28, 5.4,
+            5.62, 5.84, 6.67, 7.03, 7.27, 7.6, 7.87, 8.23, 8.29, 8.62, 8.88,
+            9.15, 9.25, 9.34, 10.29, 10.42, 10.69, 10.77, 11.23, 11.33, 11.56,
+            11.62, 11.71, 12.04, 12.13, 12.34, 12.82, 13.1, 13.83, 13.93, 14.18,
+            14.27, 14.42, 14.62, 15.36, 15.42, 15.56
           ]
         }
       ]
@@ -86,16 +104,46 @@
     {
       "title": "movie:11570",
       "clip": "burlon-cansado-tontos",
-      "startsAtSeconds": 6691,
-      "loudness": "893897427987776652787788779989799857656788676877633106",
+      "startsAtSeconds": 6685,
+      "loudness": "999977553001177433333229996998888779787799995899777776649975876788628841378766565156766776798877886365466867477755220467857787789779899988989677787857566666888788897956377778887687886657899988869777777456433",
       "lines": [
         {
           "host": "javier-cansado",
+          "text": "Yo no la soporto.",
+          "starts": [0.02, 0.18, 0.28, 0.4]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Pero porque dan volteretas.",
+          "starts": [2.32, 2.47, 2.78, 3.48]
+        },
+        {
+          "host": "javier-cansado",
+          "text": "No, claro, no, no. Es que, ¿sabes qué pasa?",
+          "starts": [3.99, 4.48, 4.91, 5.04, 5.42, 5.53, 5.92, 6.18, 6.27]
+        },
+        {
+          "host": "javier-cansado",
           "main": true,
-          "text": "Que los malos son españoles, que me daría igual, pero es que son tontos.",
+          "text": "Que los malos son españoles, que me daría igual, pero es que son tontos. Me sabe mal que sean...",
           "starts": [
-            0.02, 2.45, 2.56, 2.82, 2.95, 3.48, 3.6, 3.72, 3.95, 4.2, 4.32,
-            4.39, 4.46, 4.61
+            6.47, 8.9, 9.01, 9.27, 9.4, 9.93, 10.05, 10.17, 10.4, 10.65, 10.77,
+            10.84, 10.91, 11.06, 12.42, 12.58, 12.78, 12.95, 13.03
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Todos los malos de las películas de piratas son idiotas.",
+          "starts": [
+            13.26, 13.47, 13.7, 13.99, 14.06, 14.18, 14.72, 14.82, 15.19, 15.46
+          ]
+        },
+        {
+          "host": "javier-cansado",
+          "text": "Ya, pero son muy tontos, o sea, muy tontos. Entonces no puedo, no puedo con ellos.",
+          "starts": [
+            15.82, 15.93, 16.09, 16.3, 16.42, 17.79, 17.88, 17.94, 18.07, 18.47,
+            19.12, 19.3, 19.6, 19.69, 19.86, 19.98
           ]
         }
       ]
@@ -103,17 +151,40 @@
     {
       "title": "movie:11570",
       "clip": "burlon-cansado-nino",
-      "startsAtSeconds": 6705,
-      "loudness": "699999788788787566787758666546366412226877863288899868885",
+      "startsAtSeconds": 6699,
+      "loudness": "7988777587777656666888888997976377778887787887647899987869877777557669999978878888856678775876764626652222688886328889987888698889998889999975786631",
       "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "text": "...malos de las películas de piratas son idiotas.",
+          "starts": [0.02, 0.31, 0.38, 0.5, 1.04, 1.14, 1.51, 1.78]
+        },
+        {
+          "host": "javier-cansado",
+          "text": "Ya, pero son muy tontos, son muy tontos, muy tontos, o sea, muy tontos. Entonces no puedo, no puedo con ellos. O sea,",
+          "starts": [
+            2.14, 2.25, 2.41, 2.62, 2.74, 3.16, 3.33, 3.42, 3.69, 3.78, 4.11,
+            4.2, 4.26, 4.39, 4.79, 5.44, 5.62, 5.92, 6.01, 6.18, 6.3, 6.47, 6.64
+          ]
+        },
         {
           "host": "javier-cansado",
           "main": true,
-          "text": "Ya de niño, fíjate cómo era yo, qué bien adoctrinado estaba, de español, que ya no me gustaba.",
+          "text": "ya de niño, fíjate cómo era yo, qué bien adoctrinado estaba, de español, que ya no me gustaba.",
           "starts": [
-            0.02, 0.21, 0.27, 0.57, 0.89, 1.08, 1.21, 1.5, 1.83, 1.98, 2.43,
-            2.88, 2.94, 3.82, 5.29, 5.4, 5.47, 5.55
+            6.83, 7.02, 7.08, 7.38, 7.7, 7.89, 8.02, 8.31, 8.64, 8.79, 9.24,
+            9.69, 9.75, 10.63, 12.1, 12.21, 12.28, 12.36
           ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "¿Ya te sentaba mal de pequeño?",
+          "starts": [12.51, 12.6, 12.7, 13.08, 13.26, 13.34]
+        },
+        {
+          "host": "javier-cansado",
+          "text": "Ya me sentaba mal.",
+          "starts": [13.53, 13.59, 13.68, 13.99]
         }
       ]
     },
@@ -121,7 +192,7 @@
       "title": "movie:1408",
       "clip": "cabezas-rodrigo-mctiernan",
       "startsAtSeconds": 6921,
-      "loudness": "78898869998587878776575647688734677777687477736777367776677762653155420004979888983176598798884555147797996998995677799621106887985102898978889318767655778999988428848492279899679857677746876687427786766465431222189999999986544445478",
+      "loudness": "78898869998587878786576647688734677777787478736777367776677762653155420004979888983176598798884555147897997998995677799631106987985102898978889328768655778999998428848493279899679857677746876687427786766465431211189999999986444444478676762",
       "lines": [
         {
           "host": "rodrigo-cortes",
@@ -141,16 +212,21 @@
     {
       "title": "movie:1408",
       "clip": "cabezas-rodrigo-mono",
-      "startsAtSeconds": 6944,
-      "loudness": "677889988889887978889998887787876100000687898987768987220",
+      "startsAtSeconds": 6938,
+      "loudness": "9999975983767774777678735777575666543122108998998887643434447867788997888987797888989888778777610000068789888775888722026879877767877889899799958779888668866376776467476655876778766655546536477666557677577766777767822244788979778997472",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "El único margen que se da es eliminar a un loro y meter a un mono. Con lo cual la película gana.",
+          "text": "Todo lo que debe contener una película canónica de piratas. El único margen que se da es eliminar a un loro y meter a un mono. Con lo cual la película gana. Siempre con monos. Evidentemente, con monos. Por otro lado, el mono era el otro animal pirata clásico, o sea que tampoco es que decida ponerle encima a un perro labrador.",
           "starts": [
-            0.02, 0.32, 0.57, 0.85, 0.96, 1.15, 1.33, 1.54, 1.97, 2.03, 2.17,
-            2.51, 2.6, 2.83, 2.89, 3.02, 4.24, 4.36, 4.44, 4.62, 4.7, 5.11
+            0.02, 0.32, 0.48, 0.68, 0.9, 1.58, 1.76, 2.43, 3.11, 3.18, 6.23,
+            6.53, 6.78, 7.06, 7.17, 7.36, 7.54, 7.75, 8.18, 8.24, 8.38, 8.72,
+            8.81, 9.04, 9.1, 9.23, 10.45, 10.57, 10.65, 10.83, 10.91, 11.32,
+            11.98, 12.35, 12.48, 12.67, 13.27, 13.46, 13.63, 13.83, 14.05,
+            14.39, 14.57, 14.88, 15.04, 15.33, 15.75, 16.36, 17.16, 17.76,
+            17.82, 17.96, 18.05, 18.45, 18.53, 18.94, 19.7, 20.11, 20.53, 20.59,
+            20.84, 21.05
           ]
         }
       ]
@@ -159,7 +235,7 @@
       "title": "movie:1408",
       "clip": "cabezas-rodrigo-real",
       "startsAtSeconds": 7065,
-      "loudness": "9998868888788868877888886200014989768788887763007668777753777665668776566651104699877765666667777677522276997877741177998789877758857566388876456776617477654776751111",
+      "loudness": "9998868888788868877888886200014989768788887763007668777753777665668776566651104699877765666667777677522276997877741177998789877758857566388876466777617577654776751111785543",
       "lines": [
         {
           "host": "rodrigo-cortes",
@@ -179,16 +255,24 @@
     {
       "title": "movie:22",
       "clip": "caribe-juan-condensacion",
-      "startsAtSeconds": 7208,
-      "loudness": "689979989586877746285556846757676656875100",
+      "startsAtSeconds": 7201,
+      "loudness": "6799879988767877886657575876574666666777877987720798656555555678755776799979988687868766386557727738776648874100002",
       "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Primera estoy hablando, las otras luego ya, pues, hicieron cosas los muchachos, porque hay que ganar dinero.",
+          "starts": [
+            0.02, 0.42, 0.62, 1.0, 1.19, 1.44, 1.65, 1.78, 1.95, 2.25, 2.63,
+            2.73, 3.17, 3.44, 3.53, 3.66, 3.91
+          ]
+        },
         {
           "host": "juan-gomez-jurado",
           "main": true,
           "text": "Sea mejor o peor película, a mí me flipa porque es la condensación.",
           "starts": [
-            0.02, 0.26, 0.66, 0.72, 0.92, 1.33, 1.4, 1.66, 1.79, 2.16, 2.41,
-            2.64, 2.83
+            7.0, 7.24, 7.64, 7.7, 7.9, 8.31, 8.38, 8.64, 8.77, 9.14, 9.39, 9.62,
+            9.81
           ]
         }
       ]
@@ -197,17 +281,35 @@
       "title": "movie:22",
       "context": "El oro maldito",
       "clip": "caribe-cansado-fabrica",
-      "startsAtSeconds": 7266,
-      "loudness": "688897888899987647842677877888867442",
+      "startsAtSeconds": 7265,
+      "loudness": "6879788875774797987988999876648721787868888776532588997544767888778888899887247678877574531033997322773225786699588999886671589876763",
       "lines": [
+        {
+          "host": "javier-cansado",
+          "text": "Es el dinero que Cortés...",
+          "starts": [0.02, 0.11, 0.19, 0.39, 0.48]
+        },
         {
           "host": "javier-cansado",
           "main": true,
           "text": "Es la moneda que Cortés se ha llevado de México. Vale, pero no para parar las matanzas.",
           "starts": [
-            0.02, 0.14, 0.25, 0.52, 0.62, 0.88, 0.97, 1.03, 1.21, 1.27, 1.73,
-            2.14, 2.26, 2.35, 2.56, 2.8, 2.96
+            1.27, 1.39, 1.5, 1.77, 1.87, 2.13, 2.22, 2.28, 2.46, 2.52, 2.98,
+            3.39, 3.51, 3.6, 3.81, 4.05, 4.21
           ]
+        },
+        {
+          "host": "javier-cansado",
+          "text": "Eso es lo que no me gusta. En una película de Disney, para parar las matanzas.",
+          "starts": [
+            4.89, 5.0, 5.06, 5.14, 5.23, 5.32, 5.43, 6.79, 6.86, 6.94, 7.24,
+            7.3, 7.76, 7.85, 7.93, 8.18
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Matanzas españolas.",
+          "starts": [8.44, 12.21]
         }
       ]
     }
