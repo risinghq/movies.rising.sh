@@ -1,0 +1,539 @@
+{
+  "durationSeconds": 7433,
+  "hosts": [
+    "arturo-gonzalez-campos",
+    "rodrigo-cortes",
+    "juan-gomez-jurado",
+    "javier-cansado"
+  ],
+  "quotes": [
+    {
+      "title": "movie:32085",
+      "clip": "vincent-rodrigo-imagineria",
+      "startsAtSeconds": 2902,
+      "loudness": "7785949872656899997884998898677987677688322221078999",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Es un corto estupendo en el que se ve toda esa imaginería que después va a seguir usando.",
+          "starts": [
+            0.02, 0.14, 0.33, 1.03, 1.54, 1.61, 1.7, 1.78, 1.95, 2.17, 2.39,
+            2.58, 3.23, 3.33, 3.59, 3.66, 3.73, 4.7
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:33914",
+      "context": "Sobre la oferta de Disney al joven Tim Burton.",
+      "clip": "frankenweenie-juan-pinocho",
+      "startsAtSeconds": 3409,
+      "loudness": "8899987511177698998652453069699887837687998399985487765057998787541107988898689653689866874100987887788866687210898889688855777997745100",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Te voy a dar 100.000 pavos de aquella época. O sea, 100.000 dólares de los antiguos dólares. Y vas a rodarte 45 minutitos y los vamos a estrenar en cines y los vamos a poner delante de Pinocho.",
+          "starts": [
+            0.02, 0.13, 0.32, 0.41, 0.96, 1.55, 2.69, 2.77, 3.12, 3.59, 3.73,
+            3.98, 4.4, 4.99, 5.09, 5.62, 6.01, 6.96, 7.08, 7.26, 7.34, 7.75,
+            8.39, 9.39, 9.46, 9.65, 9.87, 9.93, 10.3, 10.44, 11.22, 11.34,
+            11.45, 11.73, 11.82, 12.43, 12.78, 12.87
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:33914",
+      "context": "Burton se había arrancado las muelas del juicio cuando trabajaba en Disney.",
+      "clip": "frankenweenie-juan-dientes",
+      "startsAtSeconds": 3436,
+      "loudness": "4786999897531000588959897999764377697786",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "«¿Sabéis el de los dientes? Dadle 100.000 dólares. Y que se calle».",
+          "starts": [
+            0.02, 0.4, 0.54, 0.61, 0.76, 1.74, 2.02, 2.49, 3.05, 3.17, 3.25,
+            3.42
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:33914",
+      "clip": "frankenweenie-rodrigo-padres",
+      "startsAtSeconds": 3555,
+      "loudness": "89787698745888799788868984001687763899888689885545565765437899988887987567898",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Resultaba demasiado terrorífico. Para los padres de los niños. No para los niños.",
+          "starts": [
+            0.02, 1.11, 1.7, 2.96, 3.22, 3.43, 3.92, 3.99, 4.21, 5.86, 6.26,
+            6.51, 6.75
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:33914",
+      "context": "Sobre los pases de prueba.",
+      "clip": "frankenweenie-arturo-hijo",
+      "startsAtSeconds": 3565,
+      "loudness": "749878985996998886998789888987878787768777846428977898799786677756776385777",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Hacían entrevistas entre los niños y los niños decían: «Bueno, pues sí, pues yo estoy bien con esto». Y eran los padres los que decían: «¿Cómo va a ver esto mi hijo?».",
+          "starts": [
+            0.02, 0.39, 1.62, 1.92, 2.11, 2.48, 2.54, 2.67, 2.83, 3.15, 3.35,
+            3.47, 3.74, 3.8, 3.92, 4.08, 4.65, 4.81, 5.07, 5.15, 5.29, 5.41,
+            5.65, 5.75, 5.83, 6.05, 6.27, 6.49, 6.65, 6.81, 7.18, 7.25
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:33914",
+      "context": "Burton pregunta en la oficina de calificaciones qué tiene que quitar.",
+      "clip": "frankenweenie-juan-color",
+      "startsAtSeconds": 3622,
+      "loudness": "8999989995753989998686867477599768889978998421009998789997885889758899788879957976776779858635221",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Y le dijeron: «Es que no. Es que es el tono general». Y dijo: «O sea, ¿porque es en blanco y negro, no?». Y dijeron: «En parte».",
+          "starts": [
+            0.02, 0.2, 0.35, 2.65, 2.83, 2.96, 3.18, 3.28, 3.37, 3.47, 3.58,
+            3.81, 4.81, 5.12, 6.06, 6.14, 6.45, 6.75, 6.83, 6.91, 7.12, 7.18,
+            7.44, 7.61, 8.28, 8.59, 8.69
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:33914",
+      "context": "Sobre su única emisión.",
+      "clip": "frankenweenie-juan-halloween",
+      "startsAtSeconds": 3646,
+      "loudness": "876889987378798789999687887879999852878798879838667656666659789967687877897478777542043",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Las pusieron a las diez y media de la noche en una noche de Halloween, que es el equivalente para nuestros días de hoy a ponerlo en Telecinco a las cinco y media de la mañana.",
+          "starts": [
+            0.02, 0.31, 0.98, 1.13, 1.32, 1.49, 1.55, 1.76, 1.82, 1.91, 2.24,
+            2.36, 2.54, 2.77, 2.83, 3.55, 3.66, 3.79, 3.88, 4.94, 5.44, 5.88,
+            6.1, 6.16, 6.33, 6.4, 6.76, 6.87, 7.31, 7.37, 7.52, 7.74, 7.8, 7.98,
+            8.04, 8.13
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:5683",
+      "clip": "peewee-juan-horroriza",
+      "startsAtSeconds": 3889,
+      "loudness": "899999995898867645106374100868886733545169988866599967899999887968888675885398888757656762899777737765788666746557678936658988778877668731000387776697778886877667865330000",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Yo voy a hablar lo menos posible de esta película. ¿Por qué? Porque me horroriza. ¿Vale? Pero no me horroriza la película por su dirección, ni por su fotografía, ni por el guion, ni por nada, sino porque es que soy absoluta y totalmente incapaz de aguantar cinco segundos viendo a ese señor en pantalla.",
+          "starts": [
+            0.02, 0.08, 0.21, 0.3, 0.48, 0.6, 0.83, 1.21, 1.27, 1.44, 2.02,
+            2.11, 2.74, 2.99, 3.12, 3.63, 4.9, 5.08, 5.67, 5.81, 6.33, 6.44,
+            6.93, 7.1, 7.27, 8.11, 8.22, 8.36, 8.5, 9.51, 9.7, 9.92, 10.18,
+            10.45, 10.54, 10.71, 10.94, 11.14, 11.35, 11.43, 11.53, 11.91, 12.5,
+            12.59, 13.13, 14.24, 14.3, 14.64, 15.07, 15.6, 15.79, 15.85, 15.97,
+            16.28, 16.38
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:5683",
+      "context": "Hay varias versiones de quién lo eligió como director.",
+      "clip": "peewee-juan-descubria",
+      "startsAtSeconds": 3990,
+      "loudness": "9989968978979888889",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Todo el mundo descubría a Tim Burton, menos Tim Burton.",
+          "starts": [0.02, 0.16, 0.22, 0.44, 0.63, 0.82, 1.02, 1.4, 1.62, 1.72]
+        }
+      ]
+    },
+    {
+      "title": "movie:5683",
+      "context": "Sobre cómo se cuentan después las carreras.",
+      "clip": "peewee-rodrigo-derecha",
+      "startsAtSeconds": 4025,
+      "loudness": "888887895899989999851000007888777665778599988776787588779989588879888999845986898321",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Tratamos de escribir el mundo de derecha a izquierda, cuando el mundo se escribe de izquierda a derecha. Excepto en Arabia y en Israel.",
+          "starts": [
+            0.02, 0.66, 0.75, 1.23, 1.34, 1.68, 3.63, 3.86, 3.92, 4.39, 4.68,
+            4.75, 4.99, 5.07, 5.36, 5.42, 5.74, 5.8, 6.31, 6.8, 6.87, 7.47,
+            7.55, 7.64
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:5683",
+      "context": "Sobre Pee-wee Herman.",
+      "clip": "peewee-rodrigo-perturbado",
+      "startsAtSeconds": 4128,
+      "loudness": "8988896789989889869987979688988742110889689889855698865",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Nunca sé si estoy viendo a alguien divertido o un perturbado o alguien simplemente raro.",
+          "starts": [
+            0.02, 0.35, 0.58, 0.71, 0.97, 1.18, 1.24, 1.47, 2.15, 2.22, 2.36,
+            3.74, 3.8, 4.0, 4.97
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:5683",
+      "clip": "peewee-cansado-risas",
+      "startsAtSeconds": 4143,
+      "loudness": "879999854984157899788787517758878887",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "¿No echáis de menos que pusieran unas cuantas risas en algunas películas?",
+          "starts": [
+            0.02, 0.11, 0.3, 0.38, 0.78, 1.47, 1.75, 1.86, 2.17, 2.83, 2.91,
+            3.16
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:5683",
+      "context": "Sobre Tim Burton y Danny Elfman.",
+      "clip": "peewee-arturo-elfman",
+      "startsAtSeconds": 4472,
+      "loudness": "7899985478888688977885211598758997776699988966888879878788589542896767668",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Otro de los matrimonios musicales y visuales más importantes de la historia del cine nace en esta película.",
+          "starts": [
+            0.14, 0.28, 0.35, 1.05, 2.56, 3.42, 3.5, 4.18, 4.45, 5.08, 5.36,
+            5.44, 5.72, 5.81, 6.42, 6.71, 6.8, 6.98
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:5683",
+      "context": "Sobre la música de Danny Elfman.",
+      "clip": "peewee-cansado-compases",
+      "startsAtSeconds": 4575,
+      "loudness": "7799878887898766356397786767988879873106789976886414476847776999767888878867787778766499997766998",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "De esos momentos así paradisíacos o muy emotivos a momentos de terror, pero pasa en 12 compases, 16 compases, es algo inaudito.",
+          "starts": [
+            0.02, 0.08, 0.19, 0.51, 1.67, 2.49, 2.95, 3.12, 3.92, 3.99, 4.32,
+            4.39, 5.46, 5.88, 6.53, 7.19, 7.38, 7.72, 7.93, 8.52, 8.62, 8.89
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:4011",
+      "context": "Sobre Tim Burton.",
+      "clip": "beetlejuice-rodrigo-soledad",
+      "startsAtSeconds": 4803,
+      "loudness": "8796999999699888899621000699859868974178739873110059868784898498998657788898849998477777897222",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Él conecta con el monstruo, no porque ame el mal o el destrozo, sino porque conecta con su soledad o con su incomprensión.",
+          "starts": [
+            0.02, 0.11, 0.5, 0.64, 0.77, 1.28, 1.42, 2.55, 2.97, 3.24, 3.78,
+            3.89, 4.01, 4.99, 5.24, 5.46, 5.87, 6.07, 6.77, 7.39, 7.5, 7.67,
+            8.29
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:4011",
+      "context": "Lee una frase que atribuye al crítico Roger Ebert.",
+      "clip": "beetlejuice-juan-tarta",
+      "startsAtSeconds": 5051,
+      "loudness": "76999897787989798663",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Es una tarta de existencialismo en toda la cara.",
+          "starts": [0.02, 0.2, 0.38, 0.63, 0.69, 1.38, 1.46, 1.6, 1.71]
+        }
+      ]
+    },
+    {
+      "title": "movie:4011",
+      "clip": "beetlejuice-arturo-espera",
+      "startsAtSeconds": 5080,
+      "loudness": "77889867879888732108648878788776756879898875320776997998797",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Esa idea de la sala de espera, que es de mis cosas favoritas de Beetlejuice, ¿no? Esa sala de espera de la muerte.",
+          "starts": [
+            0.02, 0.24, 0.48, 0.54, 0.64, 0.82, 0.88, 1.09, 1.17, 1.24, 1.3,
+            1.88, 2.14, 2.67, 3.16, 3.65, 4.69, 4.88, 5.16, 5.22, 5.48, 5.55,
+            5.65
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:4011",
+      "clip": "beetlejuice-rodrigo-critico",
+      "startsAtSeconds": 5125,
+      "loudness": "99848689899599898877899888888863588966",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Las críticas hablan mucho más del crítico que de la obra que analizan.",
+          "starts": [
+            0.02, 0.35, 0.85, 1.2, 1.51, 1.7, 1.81, 2.16, 2.27, 2.34, 2.43,
+            2.66, 3.26
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:4011",
+      "clip": "beetlejuice-cansado-juego",
+      "startsAtSeconds": 5158,
+      "loudness": "79987889999878422048976778686674657799",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "Es un juego de mesa y es muy gracioso, con fantasmas.",
+          "starts": [
+            0.02, 0.29, 0.55, 0.87, 1.11, 1.87, 2.28, 2.4, 2.52, 3.12, 3.33
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:4011",
+      "context": "Sobre los personajes extrovertidos de Burton.",
+      "clip": "beetlejuice-juan-ciegamente",
+      "startsAtSeconds": 5783,
+      "loudness": "99877898868878766755530000069875687977768975288888787777576333100",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "No es que estén encantados de haberse conocido, sino que simplemente creen ciegamente en ellos mismos.",
+          "starts": [
+            0.02, 0.21, 0.31, 0.42, 0.67, 1.28, 1.34, 1.63, 2.7, 2.97, 3.11,
+            3.93, 4.36, 5.18, 5.35, 5.66
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:4011",
+      "clip": "beetlejuice-rodrigo-keaton",
+      "startsAtSeconds": 5660,
+      "loudness": "9988787687978569877757777388877767887878988389997787969872102698999999887311199778888889685886488876210097789778851000699979958998898544544409787698888768799977678898668858588688779852110888987858684866786787",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Tiene un personaje absolutamente genial, con Michael Keaton haciendo una interpretación carismática, llena de fuerza, llena de desinhibición, peligrosa, divertida pero poco agradable a la vez, y sin embargo consigue ser carismática dentro del poco esfuerzo que hace por llevarse el cariño.",
+          "starts": [
+            0.02, 0.17, 0.26, 0.69, 1.28, 1.77, 1.9, 2.16, 2.44, 2.82, 3.35,
+            4.43, 6.11, 6.51, 7.53, 8.31, 8.61, 8.87, 10.39, 12.28, 12.95,
+            14.09, 14.31, 15.25, 15.35, 15.5, 15.92, 15.98, 16.12, 16.59, 17.01,
+            17.22, 18.72, 19.0, 19.1, 19.32, 19.86, 19.96, 20.12, 20.23, 20.5,
+            20.56
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:268",
+      "context": "El joven Burton ve en la Comic-Con unas escenas de Superman, y un espectador se pone en pie.",
+      "clip": "batman-juan-cornisa",
+      "startsAtSeconds": 6201,
+      "loudness": "6788599569878887987886227998788889897978798999778759779878852279874886787878586686999897327798788889689778878721797874979996889768",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "«¡Habéis traicionado la leyenda! Superman jamás se cambiaría en una cornisa. Esto es absolutamente insultante. Y voy a pedirle a todo el mundo que boicotee esta película».",
+          "starts": [
+            0.02, 0.42, 1.26, 1.38, 2.38, 3.17, 3.68, 3.81, 4.6, 4.71, 5.03,
+            6.25, 6.75, 6.86, 7.72, 9.0, 9.16, 9.36, 9.45, 9.95, 10.02, 10.28,
+            10.38, 11.24, 11.74, 12.24, 12.5
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:268",
+      "clip": "batman-juan-cartas",
+      "startsAtSeconds": 6291,
+      "loudness": "8984987676897289857478988779876401798867987989687773868683215898618876975689538978203332969889788669877419987311688778998400885789998887787488866200096987887896777553000",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "50.000 cartas llegaron a la Warner. Había una sala solo para guardar las cartas de «no», o sea, Stop the Bat Movie. Las tiendas de cómics se organizaron para impedir que el tarado de Michael Keaton fuera Batman. Ellos querían que fuera Clint Eastwood, no es broma.",
+          "starts": [
+            0.02, 1.41, 2.01, 2.4, 2.48, 2.61, 3.42, 3.67, 3.84, 4.17, 4.45,
+            4.63, 4.93, 5.14, 5.58, 6.06, 6.63, 6.83, 6.89, 7.37, 7.44, 7.78,
+            8.79, 8.97, 9.3, 9.38, 9.8, 9.97, 11.26, 11.43, 12.38, 12.5, 12.65,
+            13.12, 13.2, 13.53, 13.89, 14.17, 14.9, 15.06, 15.3, 15.37, 15.66,
+            15.94, 16.23, 16.33, 16.39
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:268",
+      "clip": "batman-juan-wayne",
+      "startsAtSeconds": 6564,
+      "loudness": "8878898978887889867877777988797",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Interpretar a Batman es muy fácil. Lo difícil es interpretar a Bruce Wayne.",
+          "starts": [
+            0.02, 0.53, 0.66, 1.03, 1.13, 1.24, 1.53, 1.63, 1.95, 2.06, 2.56,
+            2.64, 2.89
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:268",
+      "context": "Sobre Gotham City.",
+      "clip": "batman-rodrigo-nieve",
+      "startsAtSeconds": 6617,
+      "loudness": "86888677476888421129988999853789898865796887354167858986221",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Él trata de hacer una especie de Nueva York de nieve sucia, radiactiva.",
+          "starts": [
+            0.02, 0.14, 0.44, 0.5, 0.67, 0.8, 1.21, 1.92, 2.2, 2.91, 2.98, 3.73,
+            4.86
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:268",
+      "context": "Sobre los carteles que solo llevaban el símbolo.",
+      "clip": "batman-arturo-collar",
+      "startsAtSeconds": 6823,
+      "loudness": "977898789589888987798889798679488977889874474799986767698797776347599868667577678765687575211037878731899987979888798999743",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Me contaban cómo alguien de repente en un autobús, una chica que llevaba ese simbolito en un collar, de repente pasó por la marquesina y dijo: «Ah, mira, es de lo mismo que me he comprado yo».",
+          "starts": [
+            0.02, 0.12, 0.57, 1.03, 1.54, 1.61, 1.97, 2.05, 2.25, 2.82, 2.98,
+            3.42, 3.53, 4.25, 5.25, 6.46, 6.57, 6.67, 7.07, 7.16, 7.48, 7.82,
+            7.97, 8.06, 8.57, 8.66, 9.47, 9.57, 10.2, 10.35, 10.42, 10.54,
+            10.93, 11.06, 11.14, 11.2, 11.74
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:268",
+      "context": "Ha vuelto a ver casi todas las películas.",
+      "clip": "batman-cansado-frivola",
+      "startsAtSeconds": 6976,
+      "loudness": "689988989687566898775378667599866763678776316784889887776",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "Tenía una idea un poco equivocada, un poco frívola sobre Tim Burton. Y me ha encantado lo que he visto.",
+          "starts": [
+            0.02, 0.11, 0.23, 0.41, 0.51, 0.69, 1.2, 1.29, 2.71, 3.5, 3.74,
+            3.88, 4.45, 4.79, 4.93, 4.99, 5.4, 5.47, 5.53, 5.59
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:268",
+      "context": "Sobre el verano de sus 13 años.",
+      "clip": "batman-juan-historias",
+      "startsAtSeconds": 7077,
+      "loudness": "799999869979977878777775886448388878979998488766729888896767898973",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Es el año en que decido que lo que yo quiero hacer es contar historias. Y de repente cae encima de mí esta película.",
+          "starts": [
+            0.02, 0.15, 0.25, 0.43, 0.5, 0.6, 1.0, 1.2, 1.34, 1.47, 1.62, 1.77,
+            1.94, 2.01, 2.26, 2.88, 3.27, 3.36, 3.74, 4.74, 5.25, 5.34, 5.71,
+            5.95
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:268",
+      "context": "Sobre las películas de aquellos años.",
+      "clip": "batman-rodrigo-deberes",
+      "startsAtSeconds": 6949,
+      "loudness": "556683986886645679877959899988997896",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Son películas pensadas de principio a fin, con alguien haciendo los deberes.",
+          "starts": [
+            0.02, 0.17, 0.6, 1.68, 1.76, 2.16, 2.22, 2.44, 2.58, 2.78, 3.05,
+            3.26
+          ]
+        }
+      ]
+    }
+  ]
+}
