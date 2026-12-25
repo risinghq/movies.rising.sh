@@ -4,191 +4,705 @@
   "quotes": [
     {
       "title": "movie:9764",
-      "host": "rodrigo-cortes",
-      "text": "Hay un puñado de películas a la altura de esta. Es de una belleza infinita.",
       "clip": "dersu-rodrigo-milagrosa",
-      "startsAtSeconds": 1836
-    },
-    {
-      "title": "movie:9764",
-      "host": "arturo-gonzalez-campos",
-      "text": "Yo estoy condicionado por algo que es más grande que yo, que es esta película, y me va moviendo a donde la película quiera.",
-      "context": "En la película, la naturaleza es más grande que los personajes. A quien la ve le pasa lo mismo.",
-      "clip": "dersu-arturo-mas-grande",
-      "startsAtSeconds": 2018
-    },
-    {
-      "title": "movie:9764",
-      "host": "rodrigo-cortes",
-      "text": "La naturaleza está hecha a la medida de la naturaleza, no a la medida del hombre. Y por lo tanto, para el hombre va a ser implacable. Eso no significa que sea cruel. Significa que es implacable porque es impersonal.",
-      "clip": "dersu-rodrigo-naturaleza",
-      "startsAtSeconds": 2038,
-      "after": [
+      "startsAtSeconds": 1836,
+      "loudness": "898999866898998897964101208986399998500002369998875958876679878988879986869888861897688998789786186787760123210899998997885898889685899820000008986898",
+      "lines": [
         {
-          "host": "arturo-gonzalez-campos",
-          "text": "Porque una ventisca no te quiere destruir, pero es una ventisca."
+          "host": "rodrigo-cortes",
+          "text": "Es una película milagrosa, de las que simplemente no existen.",
+          "starts": [0.86, 0.95, 1.06, 1.3, 2.69, 2.78, 3.02, 4.31, 4.79, 4.91]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "O sea, hay un puñado de películas a la altura de esta. Es de una belleza infinita.",
+          "starts": [
+            5.58, 5.66, 5.82, 5.94, 6.09, 6.59, 6.67, 7.16, 7.22, 7.28, 7.64,
+            8.28, 8.61, 8.75, 8.81, 9.07, 9.71
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Rodada con una transparencia y con una sencillez máxima.",
+          "starts": [
+            11.14, 11.65, 11.82, 11.91, 12.66, 12.72, 12.81, 12.92, 14.33
+          ]
         }
       ]
     },
     {
       "title": "movie:9764",
-      "host": "juan-gomez-jurado",
-      "text": "Cuando ocurría la escena de la tormenta de nieve, el silencio en la sala era abrumador.",
       "context": "Los tres proyectaron la película en un cine.",
       "clip": "dersu-juan-silencio",
-      "startsAtSeconds": 2143
+      "startsAtSeconds": 2143,
+      "loudness": "298878779846979733287888888398983011009869989887117778977999877525766653788999995000008778798799970000000878986998668887979999886086665756887798996254451544678898488988778868876889952208896895568521",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Fuimos nosotros tres los que la pusimos.",
+          "starts": [0.02, 0.36, 0.77, 1.91, 2.07, 2.18, 2.77]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Y recuerdo que cuando ocurría la escena de la tormenta de nieve, el silencio en la sala era abrumador.",
+          "starts": [
+            3.81, 3.92, 4.28, 4.34, 4.97, 5.41, 5.52, 6.59, 6.72, 7.19, 7.58,
+            7.65, 8.63, 8.72, 9.11, 9.17, 9.25, 9.54, 10.5
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Porque hay momentos también en que la película está callada y te deja oír a tu alrededor la gente respirando. La gente no hablaba.",
+          "starts": [
+            11.33, 11.58, 11.64, 12.15, 12.46, 13.43, 13.52, 13.62, 13.94,
+            14.13, 15.54, 15.6, 15.76, 16.27, 16.57, 16.68, 16.79, 17.09, 17.16,
+            17.45, 18.5, 18.58, 19.22, 19.3
+          ]
+        }
+      ]
     },
     {
       "title": "movie:9764",
-      "host": "rodrigo-cortes",
-      "text": "En un lado del cuadro está el sol y en el otro lado del cuadro está la luna. Eso significa que ahí estaba el sol y ahí estaba la luna, compartiendo cuadro.",
+      "clip": "dersu-rodrigo-naturaleza",
+      "startsAtSeconds": 2038,
+      "loudness": "88524698959998998887884006887887977886889987588789311199998988830529887988999767836876885021999989778983000057898877789971769620696858875588349988888868878885799666578546866986400",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "Dices: vamos a descubrir la bondad de la naturaleza, ¿no? No, no, no.",
+          "starts": [
+            0.02, 0.56, 0.8, 0.86, 1.17, 1.28, 1.49, 1.55, 1.61, 2.03, 2.52,
+            2.64, 2.78
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "La naturaleza está hecha a la medida de la naturaleza, no a la medida del hombre. Y por lo tanto, para el hombre va a ser implacable. Eso no significa que sea cruel. Significa que es implacable porque es impersonal.",
+          "starts": [
+            2.92, 3.01, 3.4, 3.53, 3.76, 3.85, 3.95, 4.46, 4.54, 4.61, 5.41,
+            5.55, 5.61, 5.69, 6.01, 6.11, 6.69, 6.78, 6.94, 7.02, 7.24, 7.4,
+            7.48, 7.84, 7.91, 8.01, 8.26, 9.19, 9.36, 9.44, 9.77, 9.83, 9.98,
+            10.81, 11.2, 11.3, 11.47, 12.21, 12.45, 12.87
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Porque una ventisca no te quiere destruir, pero es una ventisca.",
+          "starts": [
+            13.52, 14.6, 14.74, 15.19, 15.29, 15.39, 15.64, 16.14, 16.54, 16.95,
+            17.15
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:9764",
+      "clip": "dersu-arturo-mas-grande",
+      "startsAtSeconds": 2018,
+      "loudness": "88767978898521058889978697984110089979638898886355785786877399988888887789942100879898788878878878878987585788699832298888989878787866687887687968998768689888789899899899782100",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "La naturaleza es algo más grande que nosotros. Y es un poco lo que… por lo menos, mi sensación viendo la película es eso.",
+          "starts": [
+            0.13, 0.23, 0.73, 0.84, 1.59, 1.88, 2.13, 2.24, 3.32, 3.5, 3.68,
+            3.95, 4.22, 4.35, 4.76, 4.87, 4.97, 5.33, 5.51, 6.2, 6.46, 6.56,
+            6.93, 7.06
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Yo estoy condicionado por algo que es más grande que yo, que es esta película, y me va moviendo a donde la película quiera.",
+          "starts": [
+            7.29, 8.11, 8.34, 8.99, 9.13, 9.32, 9.41, 9.51, 9.66, 9.93, 10.05,
+            10.26, 10.36, 10.5, 10.75, 11.68, 11.77, 11.95, 12.06, 13.29, 13.49,
+            13.83, 13.96, 14.42
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Es más grande que yo y yo no le importo.",
+          "starts": [
+            15.93, 16.04, 16.18, 16.39, 16.49, 16.65, 16.71, 16.84, 16.91, 16.98
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:9764",
       "context": "Sobre rodar sin trucos.",
       "clip": "dersu-rodrigo-sol-luna",
-      "startsAtSeconds": 2228
+      "startsAtSeconds": 2228,
+      "loudness": "99499889897898831767211117898899888688889889876884000998599988688887687798887888878867888831110108899979968868988688888776688876210000099999",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "Pero todo lo que vemos en esta película sucede. Y cuando lo vemos con su aparato de agrimensor,",
+          "starts": [
+            0.02, 0.2, 0.46, 0.55, 0.7, 0.9, 0.96, 1.13, 1.65, 2.56, 2.65, 2.88,
+            2.99, 3.23, 3.33, 3.45, 4.01, 4.1
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "y vemos que en un lado del cuadro está el sol y en el otro lado del cuadro está la luna, eso significa que ahí estaba el sol y ahí estaba la luna, compartiendo cuadro.",
+          "starts": [
+            5.32, 5.41, 5.65, 5.73, 5.8, 5.92, 6.13, 6.19, 6.81, 6.98, 7.05,
+            7.34, 7.42, 7.49, 7.57, 7.76, 7.99, 8.11, 8.41, 8.6, 8.71, 9.7,
+            9.86, 10.24, 10.33, 10.48, 10.76, 10.83, 11.05, 11.14, 11.28, 11.53,
+            11.65, 11.97, 13.5
+          ]
+        }
+      ]
     },
     {
       "title": "movie:11953",
-      "host": "juan-gomez-jurado",
-      "text": "Lo que necesita el poder para existir no es ni siquiera que exista el señor, sino que alguien se crea que existe el señor.",
-      "context": "Un ladrón ocupa el lugar de un señor de la guerra que ha muerto.",
-      "clip": "kagemusha-juan-poder",
-      "startsAtSeconds": 3159
-    },
-    {
-      "title": "movie:11953",
-      "host": "arturo-gonzalez-campos",
-      "text": "Puedes ver cómo él va creyéndose al personaje, hasta que el personaje se lo come a sí mismo.",
-      "context": "Sobre el doble.",
-      "clip": "kagemusha-arturo-personaje",
-      "startsAtSeconds": 3295
-    },
-    {
-      "title": "movie:11953",
-      "host": "juan-gomez-jurado",
-      "text": "Va sobre un puesto de trabajo que se come al trabajador.",
       "context": "Javier Cansado no estaba. Juan lee lo que mandó por WhatsApp.",
       "clip": "kagemusha-juan-cansado",
-      "startsAtSeconds": 3533
+      "startsAtSeconds": 3533,
+      "loudness": "98899888986984100000979971688789798879820026999201599798438989988888888976676321478883654253342218999997884222564999958984120000789969897697988888888887968996324748589766453344",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "text": "«Esta es una película que yo, en esa época, vi desde mi militancia en el Partido Comunista».",
+          "starts": [
+            0.02, 0.41, 0.58, 0.74, 1.99, 2.13, 2.66, 3.16, 3.4, 4.25, 5.11,
+            5.77, 6.05, 6.57, 6.63, 6.69, 6.95
+          ]
+        },
+        {
+          "host": null,
+          "text": "Eso sí que suena a Javi.",
+          "starts": [9.71, 9.91, 9.98, 10.08, 10.49, 10.9]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Y dice: «Va sobre un puesto de trabajo que se come al trabajador».",
+          "starts": [
+            11.31, 11.5, 12.96, 13.21, 13.54, 13.71, 14.03, 14.09, 14.55, 14.64,
+            14.78, 15.02, 15.12
+          ]
+        }
+      ]
     },
     {
       "title": "movie:11953",
-      "host": "rodrigo-cortes",
-      "text": "No cuenta la trama ni acompaña las acciones, sino que genera una especie de bloques emocionales, casi filosóficos.",
+      "context": "Sobre el doble.",
+      "clip": "kagemusha-arturo-personaje",
+      "startsAtSeconds": 3295,
+      "loudness": "774226878899887777997210679899748676689698521678688998731000000787898879586776567575678589689867898887766783211688888898878998865200458667656",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Entonces, esa profundidad que dices que tiene, que son millones de capas, la puedes ver.",
+          "starts": [
+            0.02, 0.56, 0.73, 1.27, 1.37, 1.61, 2.01, 2.41, 2.5, 2.68, 3.02,
+            3.1, 3.54, 3.64, 3.99
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Puedes ver cómo él va creyéndose al personaje, hasta que el personaje se lo come a sí mismo.",
+          "starts": [
+            4.5, 4.7, 4.84, 5.1, 5.26, 6.31, 7.1, 7.22, 7.82, 7.98, 8.07, 8.14,
+            8.69, 8.87, 9.03, 9.39, 9.45, 9.63
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Cómo va perdiendo la seguridad. Bueno, es un viajazo.",
+          "starts": [
+            10.49, 11.35, 11.46, 12.05, 12.14, 12.55, 12.65, 13.4, 13.62
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:11953",
+      "context": "Un ladrón ocupa el lugar de un señor de la guerra que ha muerto.",
+      "clip": "kagemusha-juan-poder",
+      "startsAtSeconds": 3159,
+      "loudness": "776999998896320000078889999587785488888758977720899878678785887856488047667899767867558798888665859811111089999876687546575799787897889956577677601210999979986987877987985587871877979598877489889612200",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Porque está hablando de algo muy complejo y muy inasible, como qué es lo que necesita el poder para existir.",
+          "starts": [
+            0.02, 0.19, 0.33, 0.7, 0.8, 1.94, 2.8, 3.51, 3.58, 3.81, 4.33, 4.77,
+            4.96, 5.14, 5.24, 5.35, 5.81, 5.89, 6.23, 6.41
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Y en realidad, lo que necesita el poder para existir no es ni siquiera que exista el señor, sino que alguien se crea que existe el señor.",
+          "starts": [
+            7.06, 7.16, 7.26, 8.04, 8.24, 8.35, 8.67, 8.74, 8.98, 9.44, 10.61,
+            10.98, 11.14, 11.23, 11.7, 11.8, 12.15, 12.22, 12.58, 12.82, 12.92,
+            13.12, 13.29, 13.63, 13.74, 14.09, 14.15
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "No es tan importante que la historia sea verdad como que otros piensen que la historia es verdad.",
+          "starts": [
+            15.01, 15.33, 15.42, 15.58, 16.13, 16.24, 16.32, 16.68, 17.19,
+            17.63, 17.88, 18.02, 18.35, 18.71, 18.8, 18.87, 19.18, 19.36
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:11953",
       "context": "Sobre la banda sonora, de Shin'ichirō Ikebe.",
       "clip": "kagemusha-rodrigo-musica",
-      "startsAtSeconds": 3749
+      "startsAtSeconds": 3749,
+      "loudness": "88998377784899898853898877887100022100499999520000008998878861008987168998620000030998686999866399874101106786998777888487896699982884288688985877598678483861012210048596889978989767589858988587778985897728986000",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "Es una película sorprendentemente occidental,",
+          "starts": [0.02, 0.16, 0.26, 0.58, 1.77]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "que no cuenta la trama ni acompaña las acciones, sino que genera una especie de bloques emocionales, casi filosóficos,",
+          "starts": [
+            3.85, 4.03, 5.76, 6.42, 6.95, 8.32, 8.57, 9.15, 9.37, 11.0, 11.34,
+            11.47, 11.77, 11.87, 12.29, 12.61, 13.5, 14.23, 14.55
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "que te hablan mucho más de la tragedia de fondo o el significado emocional o profundo.",
+          "starts": [
+            16.77, 17.03, 17.1, 17.34, 17.57, 17.77, 17.85, 17.98, 18.53, 18.61,
+            18.93, 19.0, 19.06, 19.74, 20.19, 20.26
+          ]
+        }
+      ]
     },
     {
       "title": "movie:11645",
-      "host": "juan-gomez-jurado",
-      "text": "En pantalla está todo ordenadísimo. Los ejércitos están codificados por colores, como si fueran Pokémons.",
-      "context": "El título significa «caos».",
+      "clip": "ran-rodrigo-lucidez",
+      "startsAtSeconds": 4538,
+      "loudness": "75888898889759760077872868989875079879869771110009699898887994100165979898768767989879997777779887756788988996222129999788867589553510898998497974875785787988897896100002886988898828998786577699839885776988888886688869877566882899985110078864102",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Es que a Kurosawa le pasa lo que a Kubrick, que su pesimismo antropológico es producto de su lucidez.",
+          "starts": [
+            0.02, 0.14, 0.21, 0.44, 0.67, 0.77, 1.01, 1.08, 1.18, 1.24, 1.82,
+            1.92, 2.27, 3.33, 4.92, 5.05, 5.47, 5.53, 5.68
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Es producto de su inteligencia, es producto de su observación desapasionada del mundo, que no le permite ser optimista. No es alguien que fuerce las cosas para acabar mal, sino que se da cuenta de que la única consecuencia posible de según qué causas pasadas por el hombre es esa.",
+          "starts": [
+            6.65, 6.76, 7.07, 7.14, 7.22, 7.81, 7.89, 8.25, 8.34, 8.77, 9.66,
+            10.46, 10.6, 11.45, 11.59, 11.75, 11.87, 12.26, 12.4, 13.42, 13.55,
+            13.67, 13.9, 14.0, 14.35, 14.53, 14.85, 15.07, 15.45, 15.74, 16.07,
+            16.92, 17.13, 17.23, 17.41, 17.59, 18.11, 18.21, 18.53, 20.02,
+            20.74, 21.15, 21.48, 21.61, 22.12, 22.61, 22.78, 22.9, 23.76, 23.93
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:11645",
       "clip": "ran-juan-ordenadisimo",
-      "startsAtSeconds": 4357
+      "startsAtSeconds": 4357,
+      "loudness": "871899789989878978858992788668978798985878957640000988879987896898879848699978878878999410000307989998831018899988889888888882887479359897987889968866658897656600",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Es curiosísimo cómo la película se llama «Caos», pero en pantalla está todo ordenadísimo. Los ejércitos están codificados por colores, como si fueran Pokémons.",
+          "starts": [
+            0.02, 0.19, 0.99, 1.21, 1.3, 1.59, 1.88, 2.16, 2.45, 2.6, 2.72,
+            3.12, 3.33, 3.62, 5.1, 5.32, 5.88, 6.24, 7.03, 7.21, 7.67, 7.85,
+            7.92, 8.18
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "O el Team Rocket, que también van cada uno de un color para que tú los puedas distinguir. Bueno, uno es un chico y otro una chica, pero ya me entendéis.",
+          "starts": [
+            8.93, 9.68, 9.76, 9.98, 10.67, 10.76, 11.08, 11.3, 11.46, 11.62,
+            11.68, 11.77, 11.99, 12.11, 12.18, 12.35, 12.55, 12.83, 13.36,
+            13.52, 13.68, 13.79, 14.1, 14.35, 14.43, 14.66, 14.85, 15.13, 15.28,
+            15.37, 15.45
+          ]
+        }
+      ]
     },
     {
       "title": "movie:11645",
-      "host": "arturo-gonzalez-campos",
-      "text": "El único hijo de los tres que le anuncia al padre: «Esto no es buena idea, papá», es el que peor lo va a pasar a lo largo de toda la película.",
       "context": "Un rey reparte su reino entre sus tres hijos.",
       "clip": "ran-arturo-lucido",
-      "startsAtSeconds": 4428
-    },
-    {
-      "title": "movie:11645",
-      "host": "rodrigo-cortes",
-      "text": "A Kurosawa le pasa lo que a Kubrick, que su pesimismo antropológico es producto de su lucidez.",
-      "clip": "ran-rodrigo-lucidez",
-      "startsAtSeconds": 4538
+      "startsAtSeconds": 4428,
+      "loudness": "595839788879788877861108987989983201668779898987785687499831100878968967999899877756875888878978879874489878888877796310177839848887787877488898978788779599999989861000225289947788877847698788678764895",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Creo que aquí es donde mejor contado está, que es de qué manera se desprecia al lúcido.",
+          "starts": [
+            0.02, 0.21, 0.34, 0.58, 0.68, 0.86, 1.21, 1.61, 2.3, 2.43, 2.55,
+            2.62, 2.73, 3.66, 3.86, 4.2, 4.53
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "De hecho, el único hijo de los tres que le anuncia al padre: «Esto no es buena idea, papá», es el que peor lo va a pasar a lo largo de toda la película.",
+          "starts": [
+            6.34, 6.4, 7.12, 7.29, 7.69, 8.05, 8.12, 8.31, 8.61, 8.77, 9.06,
+            9.6, 9.71, 10.16, 10.4, 10.51, 10.64, 10.83, 11.24, 12.1, 12.28,
+            12.4, 12.78, 13.17, 13.46, 13.6, 13.66, 14.18, 14.26, 14.36, 14.67,
+            14.74, 14.98, 15.08
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Ese es el lúcido.",
+          "starts": [15.57, 15.64, 15.76, 15.92]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Sí, porque luego se va cumpliendo todo lo que él ha anunciado.",
+          "starts": [
+            17.15, 17.56, 17.85, 18.14, 18.29, 18.41, 18.92, 19.15, 19.24,
+            19.37, 19.43, 19.54
+          ]
+        }
+      ]
     },
     {
       "title": "movie:12516",
-      "host": "juan-gomez-jurado",
-      "text": "Viendo Dreams me di cuenta de que el túnel que saca Garland en Men es el mismo.",
-      "context": "Sobre Men, de Alex Garland.",
-      "clip": "dreams-juan-tunel",
-      "startsAtSeconds": 4874
+      "context": "En el primer sueño, un niño espía a los zorros.",
+      "clip": "dreams-rodrigo-zorros",
+      "startsAtSeconds": 5047,
+      "loudness": "779986999989778975100065999999722100020898499876108998588986777618888787898888777007677788788997388888883022104898999999971016797898999858888888769871110098718998773078998889859777451000",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "Y su madre, sin ninguna blandura, le explica cómo los zorros muy pocas veces perdonan y probablemente le van a matar. Así que coge este cuchillo y vete a verlos.",
+          "starts": [
+            0.02, 0.08, 0.22, 2.31, 2.42, 2.67, 3.94, 4.08, 5.0, 5.28, 5.43,
+            5.69, 5.84, 6.16, 6.43, 7.01, 7.07, 7.48, 7.57, 7.69, 7.75, 8.29,
+            8.54, 8.65, 8.86, 9.01, 9.67, 9.78, 9.98, 10.06
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Y te das cuenta de que la madre se está despidiendo del niño, que probablemente no va a volver nunca.",
+          "starts": [
+            11.05, 11.11, 11.19, 11.38, 11.5, 11.61, 11.7, 11.81, 12.45, 12.6,
+            12.76, 13.15, 13.25, 13.51, 13.61, 14.05, 14.15, 14.22, 14.29, 14.58
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Y eso te deja tratando de colocar qué has visto.",
+          "starts": [
+            15.39, 15.46, 15.83, 16.03, 16.63, 17.06, 17.15, 17.52, 17.9, 18.07
+          ]
+        }
+      ]
     },
     {
       "title": "movie:12516",
-      "host": "rodrigo-cortes",
-      "text": "Es como si dices: voy a hacer una película sobre que el pescado no es muy bueno y que la carne es lo que hay que comer. ¿Y de qué va? Pues va a salir alguien que se va a comer un pescado y va a decir «qué malo es», y luego va a comer carne y va a decir «esto es mejor, me va mejor».",
+      "clip": "dreams-arturo-belleza",
+      "startsAtSeconds": 4959,
+      "loudness": "7899699888777566578886888888757878896888838699899787888789988579877735667953116998988987999987578589999999898867985888687886689576867676664668988",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Es verdad que hay un bache en la película, pero es verdad que, a mí por lo menos, sí que está compensado a nivel visual, porque es una película eminentemente visual.",
+          "starts": [
+            0.02, 0.08, 0.79, 1.69, 1.86, 1.96, 3.01, 3.14, 3.25, 3.59, 3.76,
+            3.83, 3.99, 4.31, 4.4, 4.55, 4.65, 4.75, 4.91, 5.04, 5.12, 5.28,
+            5.73, 5.79, 6.03, 6.46, 6.73, 6.94, 7.02, 8.18, 9.35
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Del corto de Van Gogh, ¿no? Que yo creo que es el más recordado.",
+          "starts": [
+            11.5, 11.68, 12.04, 12.29, 12.74, 12.82, 12.93, 13.04, 13.15, 13.27,
+            13.33, 13.41, 13.48, 13.73
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:12516",
       "context": "Sobre los sueños que tratan de la energía nuclear.",
       "clip": "dreams-rodrigo-pescado",
-      "startsAtSeconds": 4942
+      "startsAtSeconds": 4942,
+      "loudness": "989889989968979961000003879710963688739978998989898970000058888999987667478999979887789876977787478897464325677899968997787998567499876989996201108998978998878476783188977622",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "Y cuando empieza con los de la energía nuclear… Pero es que estás diciéndolo.",
+          "starts": [
+            0.02, 0.09, 0.32, 0.55, 0.66, 0.77, 0.83, 0.89, 1.21, 3.01, 3.1,
+            3.23, 3.33, 3.63
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Es como si dices: voy a hacer una película sobre que el pescado no es muy bueno y que la carne es lo que hay que comer. ¿Y de qué va? Pues va a salir alguien que se va a comer un pescado y va a decir «qué malo es», y luego va a comer carne y va a decir «esto es mejor, me va mejor».",
+          "starts": [
+            4.05, 4.12, 4.27, 4.35, 4.52, 4.6, 4.67, 4.74, 4.86, 5.84, 6.18,
+            6.96, 7.06, 7.59, 7.73, 7.8, 7.95, 8.13, 8.19, 8.28, 8.37, 8.74,
+            8.84, 8.94, 9.04, 9.13, 9.25, 9.73, 9.83, 9.91, 10.06, 10.27, 10.84,
+            11.08, 11.16, 11.59, 11.92, 12.0, 12.11, 12.21, 12.32, 12.67, 12.76,
+            13.08, 13.14, 13.21, 13.27, 13.42, 13.55, 13.9, 14.62, 14.68, 14.82,
+            14.88, 14.94, 15.17, 15.35, 15.41, 15.47, 15.53, 15.63, 15.82,
+            16.04, 16.59, 16.71, 16.83
+          ]
+        }
+      ]
     },
     {
       "title": "movie:12516",
-      "host": "arturo-gonzalez-campos",
-      "text": "Hay un bache en la película, pero es verdad que, a mí por lo menos, sí que está compensado a nivel visual, porque es una película eminentemente visual.",
-      "clip": "dreams-arturo-belleza",
-      "startsAtSeconds": 4959
-    },
-    {
-      "title": "movie:12516",
-      "host": "rodrigo-cortes",
-      "text": "Te das cuenta que la madre se está despidiendo del niño, que probablemente no va a volver nunca.",
-      "context": "En el primer sueño, un niño espía a los zorros. Su madre le da un cuchillo y lo manda a verlos.",
-      "clip": "dreams-rodrigo-zorros",
-      "startsAtSeconds": 5047
+      "context": "Sobre Men, de Alex Garland.",
+      "clip": "dreams-juan-tunel",
+      "startsAtSeconds": 4874,
+      "loudness": "0877579888886721215999972130998996998859889710588889995998864887798887797884000089688982788899999486683889987898600048888899883177767999965287788888896204788887760112778876789851878498898776307879961001",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Quiero decir que esa sensación de que cuando no hay nada debajo de la imagen, sucede. ¿Por qué estoy mencionando esto?",
+          "starts": [
+            1.97, 2.04, 2.21, 2.79, 2.98, 3.57, 3.65, 3.79, 5.0, 5.12, 5.49,
+            6.13, 6.63, 6.78, 6.95, 8.21, 8.81, 8.92, 9.01, 9.16, 9.64
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Porque viendo Dreams me di cuenta de que el túnel que saca Garland en Men es el mismo que saca, ¿os acordáis?, Kurosawa en Dreams.",
+          "starts": [
+            9.88, 10.35, 10.93, 11.66, 11.89, 11.98, 12.3, 12.38, 12.79, 13.24,
+            13.97, 14.08, 14.39, 14.7, 14.85, 15.36, 15.52, 15.62, 15.94, 16.57,
+            17.12, 17.22, 18.14, 18.74, 19.5
+          ]
+        }
+      ]
     },
     {
       "title": "movie:20645",
-      "host": "arturo-gonzalez-campos",
-      "text": "Aparece Richard Gere. Y dices: «Perdóname, Akira, empieza por aquí».",
       "clip": "rhapsody-arturo-gere",
       "startsAtSeconds": 5658,
-      "before": [
+      "loudness": "76788978775347556999976577688778779967857877768689877788888789732100012787997687778868797311787767988876897887797223",
+      "lines": [
         {
           "host": "rodrigo-cortes",
-          "text": "En esta película hay partes que están hechas en inglés, porque el hijo de este… Aparece Richard Gere."
+          "text": "En esta película hay partes que están hechas en inglés, porque el hijo de este…",
+          "starts": [
+            0.02, 0.1, 0.29, 0.72, 0.83, 1.14, 1.21, 1.4, 1.66, 1.73, 2.17,
+            2.65, 2.81, 3.14, 3.2
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Claro, es que cuando parece que la película no tiene nada que darte…",
+          "starts": [
+            3.61, 3.88, 3.95, 4.06, 4.32, 4.56, 4.63, 4.71, 5.08, 5.17, 5.41,
+            5.62, 5.73
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Aparece Richard Gere.",
+          "starts": [7.08, 7.45, 7.73]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Aparece Richard Gere. Y dices: «Perdóname, Akira, empieza por aquí».",
+          "starts": [
+            7.93, 8.33, 8.64, 9.25, 9.38, 9.6, 10.27, 10.62, 10.91, 11.02
+          ]
         }
       ]
     },
     {
       "title": "movie:20645",
-      "host": "juan-gomez-jurado",
-      "text": "Qué guapo es Richard Gere, por cierto. Es que a lo mejor no lo hemos dicho lo suficiente en este programa.",
       "clip": "rhapsody-juan-gere",
       "startsAtSeconds": 5703,
-      "after": [
+      "loudness": "889798887786868777963786899975877687777789888894998858777116985788878799520685768787676557998889998778888886774899498997968763000017959993860199899887668987899989988788388684024898799997200",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Qué guapo es Richard Gere, por cierto. Es que a lo mejor no lo hemos dicho lo suficiente en este programa,",
+          "starts": [
+            0.02, 0.17, 0.47, 0.59, 0.9, 1.11, 1.27, 1.61, 1.69, 2.11, 2.21,
+            2.27, 2.48, 2.59, 2.66, 2.84, 3.05, 3.13, 3.59, 3.66, 3.82
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "porque no hemos tenido oportunidad de hablar de películas en las que salga Richard Gere.",
+          "starts": [
+            4.21, 4.44, 4.54, 4.74, 5.02, 5.98, 6.3, 6.66, 6.73, 7.55, 7.63,
+            7.77, 7.89, 8.3, 8.62
+          ]
+        },
         {
           "host": "rodrigo-cortes",
-          "text": "No, pero es un momento, Juan. Adelante, Juan. Nos parece guapísimo. No es un momento para que hagas preguntas, es un momento para que te hagas fuerte en tu opinión."
+          "main": true,
+          "text": "No, pero es un momento, Juan. Adelante, Juan. Nos parece guapísimo. O sea, quiero decir, Juan, no es un momento para que hagas preguntas, es un momento para que te hagas fuerte en tu opinión.",
+          "starts": [
+            8.99, 9.19, 9.33, 9.49, 9.56, 9.96, 10.24, 10.75, 11.15, 11.43,
+            11.79, 13.15, 13.21, 13.31, 13.62, 14.12, 14.32, 14.39, 14.47,
+            14.53, 14.75, 14.88, 14.97, 15.1, 15.6, 15.67, 16.09, 16.36, 16.48,
+            16.55, 16.63, 16.83, 17.74, 17.88, 17.99
+          ]
         }
       ]
     },
     {
       "title": "movie:20645",
-      "host": "rodrigo-cortes",
-      "text": "Las películas no deberían telegrafiarse y las ideas no deberían telegrafiarse, sino rodarse.",
       "context": "Sobre la escena final, la del tifón, comparada con las que explican su mensaje.",
       "clip": "rhapsody-rodrigo-telegrafiarse",
-      "startsAtSeconds": 5964
+      "startsAtSeconds": 5964,
+      "loudness": "99878978978996773088897877500000000888788889887789949873396889996743100000879989826968988852986640200889988972009553244210097998847584799772979484830998977548735288888988688773888478753788889877758767111105997887310",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "Una escena como esta, ¿qué significa? Significa lo que cada uno quiera, significa mil cosas. Y tiene muchísima más fuerza que cuando una escena es precisa y significa exactamente aquello que se telegrafía.",
+          "starts": [
+            0.45, 0.59, 0.91, 1.22, 1.82, 1.93, 3.79, 4.34, 4.46, 4.58, 4.86,
+            5.1, 5.58, 6.09, 6.43, 7.4, 7.48, 7.77, 8.8, 9.1, 10.12, 10.2,
+            10.62, 11.04, 11.46, 11.88, 12.3, 12.4, 12.98, 13.83, 14.31, 14.46,
+            14.9
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Las películas no deberían telegrafiarse y las ideas no deberían telegrafiarse, sino rodarse.",
+          "starts": [
+            15.99, 16.15, 16.51, 16.65, 17.06, 18.13, 18.19, 18.53, 18.82,
+            18.91, 19.2, 20.49, 20.86
+          ]
+        }
+      ]
     },
     {
       "title": "movie:13889",
-      "host": "juan-gomez-jurado",
-      "text": "El mundo se acaba, pero hoy cenamos igual.",
-      "context": "El título significa «todavía no».",
-      "clip": "madadayo-juan-cenamos",
-      "startsAtSeconds": 6492
+      "clip": "madadayo-arturo-legado",
+      "startsAtSeconds": 6928,
+      "loudness": "7775689788895889778858688689988886213878789888321789973100000007888999998458988768998410167889889975178868741067898797995761000888879889778885887898647889768786997220",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Las reflexiones sobre la muerte que tiene Kurosawa, creo, es la del legado, ¿no? La de:",
+          "starts": [
+            0.02, 0.2, 0.74, 0.95, 1.04, 1.39, 1.77, 2.01, 2.51, 2.86, 3.67,
+            3.79, 4.0, 4.41, 4.91, 5.04
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "«Mira, pasa por el mundo, intenta no hacer daño y deja algo bonito para los demás, aunque sea un parque de columpios».",
+          "starts": [
+            5.13, 6.34, 6.57, 6.7, 6.83, 7.36, 7.74, 7.85, 8.1, 8.92, 9.06, 9.3,
+            9.52, 10.09, 10.3, 10.49, 11.01, 11.17, 11.31, 11.4, 11.66, 11.73
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Pero deja algo bonito para los demás, aunque sea algo muy pequeño.",
+          "starts": [
+            12.73, 13.0, 13.22, 13.39, 13.71, 14.33, 14.5, 14.82, 14.98, 15.15,
+            15.5, 15.76
+          ]
+        }
+      ]
     },
     {
       "title": "movie:13889",
-      "host": "rodrigo-cortes",
-      "text": "Es una especie de «club de los poetas muertos», no occidentalizado, y en el que los alumnos tienen 50 años en lugar de tener 14.",
       "context": "Un profesor jubilado y los antiguos alumnos que lo homenajean cada año.",
       "clip": "madadayo-rodrigo-club",
-      "startsAtSeconds": 6870
+      "startsAtSeconds": 6870,
+      "loudness": "89988888898849776767887887899488997369787895760756479999589786888888779983986788888740000799889978896758837610021008899999879778895896788868841240000899899896786675757659967888788886872100896888",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "Hay momentos en que entendemos a todo ese alumnado.",
+          "starts": [0.02, 0.11, 0.49, 0.57, 0.65, 1.12, 1.42, 1.72, 1.84]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Es una especie de «club de los poetas muertos», no occidentalizado, y en el que los alumnos tienen 50 años en lugar de tener 14.",
+          "starts": [
+            2.22, 2.32, 2.44, 2.74, 2.9, 3.24, 3.31, 3.57, 4.06, 5.14, 5.55,
+            6.43, 6.52, 6.6, 6.67, 6.76, 6.91, 7.35, 7.56, 8.07, 8.94, 9.07,
+            9.39, 9.64, 10.05
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Pero llega un momento en que este profesor hasta nos puede resultar irritante. Hay un momento en que podemos pensar: bueno, ya cállate, o ya deja de dar esa chapa.",
+          "starts": [
+            11.53, 11.69, 11.87, 11.93, 12.19, 12.25, 12.31, 12.43, 12.72, 12.9,
+            13.07, 13.3, 13.57, 14.92, 14.99, 15.06, 15.33, 15.4, 15.49, 15.77,
+            16.15, 16.44, 16.54, 17.21, 17.31, 17.49, 17.74, 17.85, 18.0, 18.78
+          ]
+        }
+      ]
     },
     {
       "title": "movie:13889",
-      "host": "arturo-gonzalez-campos",
-      "text": "Pasa por el mundo, intenta no hacer daño y deja algo bonito para los demás, aunque sea un parque de columpios.",
-      "context": "Sobre lo que Kurosawa piensa de la muerte.",
-      "clip": "madadayo-arturo-legado",
-      "startsAtSeconds": 6928
+      "context": "El título significa «todavía no».",
+      "clip": "madadayo-juan-cenamos",
+      "startsAtSeconds": 6492,
+      "loudness": "87982996998500098846988796993479960003698147889876598998889988978688878886983778798799984898899886207424333127862979989898989888950079839874097878698788998599888789968799810",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Esta película tiene un mensaje de: todavía no ha llegado el momento, esperad un momento.",
+          "starts": [
+            0.02, 0.49, 1.5, 1.96, 2.13, 3.13, 5.09, 5.49, 5.59, 5.65, 5.94,
+            6.01, 6.45, 6.88, 6.97
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "El mundo se acaba, pero hoy cenamos igual.",
+          "starts": [7.7, 7.83, 8.17, 8.3, 8.87, 9.0, 9.15, 9.52]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Y creo que esto tiene que ver con la mayor producción, la producción más bonita de la historia del cine español en este siglo.",
+          "starts": [
+            11.29, 11.4, 11.64, 11.71, 11.9, 12.1, 12.23, 12.37, 12.52, 12.61,
+            13.27, 14.3, 14.47, 14.81, 14.99, 15.29, 15.35, 15.43, 15.79, 15.87,
+            16.02, 16.4, 16.51, 16.68
+          ]
+        }
+      ]
     }
   ]
 }

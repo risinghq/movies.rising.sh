@@ -9,12 +9,10 @@ type VoicePost = VoicePage["posts"][number];
 
 const props = defineProps<{
   post: Pick<VoicePost, "title" | "url">;
-  mention: VoicePost["titles"][number];
+  mention: Omit<VoicePost["titles"][number], "quote"> & { quote?: string | null };
   /** Names the post under the title, where no heading above the card does. */
   captioned?: boolean;
 }>();
-
-const quote = computed(() => props.mention.quotes[0]?.text);
 
 const linkText = computed(() => {
   const { title, startsAtSeconds } = props.mention;
@@ -36,9 +34,9 @@ const linkText = computed(() => {
     :tracked="mention.status !== null"
     :tracked-label="trackedText(mention.status)"
   >
-    <template v-if="quote || linkText" #note>
-      <blockquote v-if="quote" class="text-xs leading-relaxed text-fg-muted">
-        “{{ quote }}”
+    <template v-if="mention.quote || linkText" #note>
+      <blockquote v-if="mention.quote" class="text-xs leading-relaxed text-fg-muted">
+        “{{ mention.quote }}”
       </blockquote>
       <a
         v-if="linkText"

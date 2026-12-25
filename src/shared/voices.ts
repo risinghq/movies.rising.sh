@@ -1,10 +1,17 @@
 export type VoiceKind = "show" | "person";
 
 /** Someone who speaks on a show. `face` is the image's file name. */
-export type Host = { slug: string; name: string; face: string };
+export type Host = { slug: string; name: string; face: string; personTmdbId: number };
 
-/** What someone else says in a quote's clip. No host when the voice is unclear. */
-export type QuoteLine = { host: string | null; text: string };
+/** What one person says in a quote. No host when the voice is unclear or is the author's. */
+export type QuoteLine = {
+  host: string | null;
+  /** The part that is quoted. The other lines are what is said around it. */
+  main: boolean;
+  text: string;
+  /** The second of the clip at which each word starts. Empty without a clip. */
+  starts: number[];
+};
 
 /** The filter a member can put on a voice's posts. */
 export type PostFilter = "all" | "ready";

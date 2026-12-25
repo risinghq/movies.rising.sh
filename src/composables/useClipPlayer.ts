@@ -1,61 +1,65 @@
-import { computed, reactive } from "vue";
+import { reactive, readonly } from "vue";
 
-export type ClipState = "idle" | "loading" | "playing" | "paused" | "failed";
+export type ClipState = "idle" | "loading" | "playing" | "paused" | "ended" | "failed";
 
-const player = reactive({ src: "", state: "idle" as ClipState, progress: 0 });
+const now = reactive({ src: "", state: "idle" as ClipState, seconds: 0 });
 
-// One element for every clip, so starting one stops the other.
+/** The clip being heard. There is one for the whole page. */
+export const player = readonly(now);
+
+// One element for every clip, so starting one stops the other. It also keeps
+// the permission to play that a phone gives after the first tap.
 let element: HTMLAudioElement | undefined;
+
+/** Reads the time on every frame. `timeupdate` comes too rarely to follow words. */
+function followTime() {
+  if (!element || now.state !== "playing") return;
+  now.seconds = element.currentTime;
+  requestAnimationFrame(followTime);
+}
 
 function createElement(): HTMLAudioElement {
   const audio = new Audio();
-  audio.addEventListener("playing", () => (player.state = "playing"));
-  audio.addEventListener("waiting", () => (player.state = "loading"));
-  audio.addEventListener("pause", () => (player.state = "paused"));
-  audio.addEventListener("error", () => (player.state = "failed"));
-  audio.addEventListener("timeupdate", () => {
-    player.progress = audio.duration ? audio.currentTime / audio.duration : 0;
+  audio.addEventListener("playing", () => {
+    now.state = "playing";
+    followTime();
   });
-  audio.addEventListener("ended", () => {
-    player.state = "idle";
-    player.progress = 0;
+  audio.addEventListener("waiting", () => (now.state = "loading"));
+  audio.addEventListener("pause", () => {
+    // The event comes late: the clip may be stopped or playing again by then.
+    if (now.src && audio.paused) now.state = "paused";
   });
+  audio.addEventListener("error", () => {
+    if (now.src) now.state = "failed";
+  });
+  audio.addEventListener("ended", () => (now.state = "ended"));
   return audio;
 }
 
-function start(src: string) {
+/** Plays a clip, or goes on with it where it was paused. Call it from a click. */
+export function playClip(src: string) {
   element ??= createElement();
-  if (player.src !== src || player.state === "failed") {
+  if (now.src !== src || now.state === "failed") {
     element.src = src;
-    player.src = src;
-    player.progress = 0;
+    now.src = src;
   }
-  player.state = "loading";
+  now.state = "loading";
+  now.seconds = element.ended ? 0 : element.currentTime;
+
   element.play().catch((error: DOMException) => {
     // A pause or another clip interrupts the promise. That is not a failure.
-    if (error.name !== "AbortError" && player.src === src) player.state = "failed";
+    if (error.name !== "AbortError" && now.src === src) now.state = "failed";
   });
 }
 
-/** Plays a clip from a click. Browsers refuse sound that no one asked for. */
-export function playClip(src: string) {
-  const active = player.src === src && ["loading", "playing"].includes(player.state);
-  if (!active) start(src);
+export function pauseClip() {
+  element?.pause();
 }
 
-export function useClip(src: string) {
-  const state = computed<ClipState>(() => (player.src === src ? player.state : "idle"));
-  const progress = computed(() => (player.src === src ? player.progress : 0));
-  const active = computed(() => state.value === "loading" || state.value === "playing");
-
-  function pause() {
-    if (active.value) element?.pause();
-  }
-
-  function toggle() {
-    if (active.value) pause();
-    else start(src);
-  }
-
-  return { state, progress, active, toggle, pause };
+/** Ends the clip, so nothing on the page is playing or paused. */
+export function stopClip() {
+  element?.pause();
+  now.src = "";
+  now.state = "idle";
+  now.seconds = 0;
 }

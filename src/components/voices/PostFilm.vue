@@ -1,18 +1,25 @@
 <script setup lang="ts">
-import { computed } from "vue";
+import { computed, ref } from "vue";
 import type { Props as PostPage } from "../../../pages/voices/[slug]/[post].server";
 import MediaLink from "@/components/media/MediaLink.vue";
 import { yearOf } from "@/shared/format-media";
 import { tmdbImage } from "@/shared/tmdb-image";
 import { minutesText } from "@/shared/voices";
-import QuoteCard from "./QuoteCard.vue";
+import { isHeard } from "@/shared/spoken-words";
+import QuoteStage from "./QuoteStage.vue";
 import WatchedButton from "./WatchedButton.vue";
 
 const props = defineProps<{
   title: PostPage["titles"][number];
   postUrl: string;
   language: string;
+  /** The film to offer once this one's quotes end. */
+  nextFilm?: string;
 }>();
+const emit = defineEmits<{ next: [] }>();
+
+const stage = ref<InstanceType<typeof QuoteStage> | null>(null);
+const heardQuotes = computed(() => props.title.quotes.filter(isHeard));
 
 const details = computed(() =>
   [
@@ -22,6 +29,8 @@ const details = computed(() =>
     .filter(Boolean)
     .join(" · "),
 );
+
+defineExpose({ play: () => stage.value?.play() });
 </script>
 
 <template>
@@ -56,15 +65,17 @@ const details = computed(() =>
       <WatchedButton :media="title.mediaId" :media-type="title.mediaType" :status="title.status" />
     </header>
 
-    <div v-if="title.quotes.length" class="quotes">
-      <QuoteCard
-        v-for="quote in title.quotes"
-        :key="quote.id"
-        :quote="quote"
-        :post-url="postUrl"
-        :language="language"
-      />
-    </div>
+    <QuoteStage
+      v-if="heardQuotes.length"
+      ref="stage"
+      class="quotes"
+      :quotes="heardQuotes"
+      :film="title"
+      :post-url="postUrl"
+      :language="language"
+      :next-film="nextFilm"
+      @next="emit('next')"
+    />
   </section>
 </template>
 
@@ -78,10 +89,7 @@ const details = computed(() =>
 }
 
 .quotes {
-  display: flex;
-  flex-direction: column;
   grid-column: 1 / -1;
-  gap: 2.25rem;
 }
 
 @media (width >= 48rem) {
