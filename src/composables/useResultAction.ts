@@ -3,6 +3,7 @@ import { computed, ref } from "vue";
 import { addToPlan, logWatch, removeFromLibrary } from "@/composables/useMediaActions";
 import { useToast } from "@/composables/useToast";
 import { reportTrackingError } from "@/composables/trackingError";
+import { countFilmAdded } from "@/composables/usageCounts";
 import type { MediaRef } from "@/shared/tracking";
 
 const LOG = {
@@ -54,6 +55,7 @@ export function useResultAction(args: {
     if (result.ok) {
       state.value = "done";
       doneLabel.value = chosen.done;
+      countFilmAdded();
       toast.success(chosen.success, { label: "undo", run: undo });
       return;
     }

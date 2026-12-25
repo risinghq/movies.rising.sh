@@ -4,6 +4,7 @@ import type { IngestRunKind } from "@/domain/catalog/ingest-runs";
 import type { MediaStatus } from "@/shared/media-status";
 import type { LibraryStatus } from "@/shared/library-status";
 import type { ImportSource, ImportState } from "@/shared/import";
+import type { UsageEvent, UsagePlace } from "@/shared/usage";
 import type { Host, QuoteLine, VoiceKind } from "@/shared/voices";
 
 export const media = sqliteTable(
@@ -343,6 +344,19 @@ export const ingestRuns = sqliteTable(
     createdAt: integer("created_at").notNull(),
   },
   (t) => [index("idx_ingest_runs_created").on(t.createdAt)],
+);
+
+// How often visitors do a few things, as one total per day and kind of page. It
+// must never say who did it or which film it was. The day is YYYY-MM-DD in UTC.
+export const usageCounts = sqliteTable(
+  "usage_counts",
+  {
+    day: text("day").notNull(),
+    event: text("event").$type<UsageEvent>().notNull(),
+    place: text("place").$type<UsagePlace>().notNull(),
+    count: integer("count").notNull(),
+  },
+  (t) => [primaryKey({ columns: [t.day, t.event, t.place] })],
 );
 
 // People and shows with something to say about films. The files in db/voices are
