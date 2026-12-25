@@ -1,0 +1,77 @@
+{
+  "durationSeconds": 7403,
+  "hosts": ["arturo-gonzalez-campos", "juan-gomez-jurado"],
+  "quotes": [
+    {
+      "title": "show:12662",
+      "context": "Sobre la muerte de George Reeves, el actor de la serie.",
+      "clip": "reeves-arturo-muerto",
+      "startsAtSeconds": 7060,
+      "loudness": "86899989998878898837886666796100585767889899847657888879688687884678732575100",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Los periódicos de todo el mundo, como titulan es: «Ha muerto Superman». Porque realmente había la sensación de que ya no podía haber un Superman.",
+          "starts": [
+            0.02, 0.14, 0.54, 0.61, 0.77, 0.83, 1.03, 1.24, 1.67, 1.92, 1.99,
+            2.3, 3.27, 3.74, 4.21, 4.44, 4.52, 5.07, 5.13, 5.25, 5.45, 5.73,
+            6.19, 6.31, 6.43
+          ]
+        }
+      ]
+    },
+    {
+      "title": "show:12662",
+      "clip": "reeves-arturo-perros",
+      "startsAtSeconds": 7100,
+      "loudness": "7788979978972867978997212189596978479887962",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Nadie se va a creer que sea alguien que no sea George Reeves, sea Superman.",
+          "starts": [
+            0.02, 0.27, 0.42, 0.48, 0.54, 1.29, 1.45, 1.81, 2.59, 2.68, 2.81,
+            3.01, 3.24, 3.47, 3.67
+          ]
+        }
+      ]
+    },
+    {
+      "title": "show:12662",
+      "context": "Sobre el piloto que se rodó tras la muerte de George Reeves.",
+      "clip": "reeves-juan-ejecutivos",
+      "startsAtSeconds": 7135,
+      "loudness": "89888759867799896213877887898778753776188888775997469888731386789998200749778872398999949698698852000",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "La idea que tienen brillante los ejecutivos del cine y la televisión es decir: «Sustituyamos a Superman por enanos dentro de perros».",
+          "starts": [
+            0.02, 0.13, 0.46, 0.59, 1.01, 1.99, 2.16, 3.53, 3.78, 4.12, 4.19,
+            4.3, 5.17, 5.37, 5.92, 7.1, 7.2, 8.07, 8.23, 8.79, 9.12, 9.2
+          ]
+        }
+      ]
+    },
+    {
+      "title": "show:12662",
+      "context": "Sobre el mismo piloto.",
+      "clip": "reeves-juan-enanos",
+      "startsAtSeconds": 7118,
+      "loudness": "886298996879989786559869988897",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Eran enanos metidos dentro de perros. O sea, era todavía peor.",
+          "starts": [
+            0.02, 0.39, 0.85, 1.23, 1.45, 1.52, 1.87, 1.93, 2.06, 2.22, 2.67
+          ]
+        }
+      ]
+    }
+  ]
+}

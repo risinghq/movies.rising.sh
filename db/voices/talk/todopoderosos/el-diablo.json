@@ -1,0 +1,305 @@
+{
+  "durationSeconds": 7261,
+  "hosts": [
+    "arturo-gonzalez-campos",
+    "rodrigo-cortes",
+    "juan-gomez-jurado",
+    "javier-cansado"
+  ],
+  "quotes": [
+    {
+      "title": "movie:9552",
+      "context": "Después de verla con once años.",
+      "clip": "exorcista-juan-luz",
+      "startsAtSeconds": 4810,
+      "loudness": "889946967696459898898765779653210",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Me tiré dos meses durmiendo con la luz encendida.",
+          "starts": [0.02, 0.14, 0.58, 0.78, 1.42, 1.9, 1.99, 2.08, 2.27]
+        }
+      ]
+    },
+    {
+      "title": "movie:9552",
+      "context": "Sobre las tres pruebas que la Iglesia pide para hablar de posesión.",
+      "clip": "exorcista-rodrigo-fuerza",
+      "startsAtSeconds": 4986,
+      "loudness": "9986987577578798696298787656778764688998785779888859687820498871039968689999888879999986868696677798688788868898275997200",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Una es el sansonismo, es decir, fuerza sobrehumana que no es justificable según tu complexión física o tu estado de salud o tu edad.",
+          "starts": [
+            0.02, 0.25, 0.41, 0.94, 1.47, 1.55, 1.85, 2.54, 6.57, 6.68, 6.78,
+            6.87, 7.63, 8.06, 8.79, 9.36, 10.06, 10.15, 10.29, 10.64, 10.71,
+            11.33, 11.42, 11.57
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:9552",
+      "context": "La segunda prueba.",
+      "clip": "exorcista-rodrigo-lenguas",
+      "startsAtSeconds": 5005,
+      "loudness": "7898578889962675888864320979733759899678978889986110088897696787785998788969958746397",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Hablar en lenguas extrañas. Esta es difícil de identificar, en primer lugar, porque no basta con que sea extraña, tiene que ser extraña y existir.",
+          "starts": [
+            0.02, 0.55, 0.71, 1.36, 2.54, 2.78, 3.13, 3.55, 3.61, 4.18, 4.27,
+            4.53, 5.3, 5.53, 5.9, 6.18, 6.31, 6.4, 6.53, 7.0, 7.19, 7.26, 7.38,
+            7.8, 7.91
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:9552",
+      "context": "Su padre le dio un susto en el pasillo, de noche.",
+      "clip": "exorcista-juan-nariz",
+      "startsAtSeconds": 5366,
+      "loudness": "898898899769888987301998789677868973685898720899877641115",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Que le golpeé con el codo. En la cabeza.",
+          "starts": [0.02, 0.16, 0.3, 1.05, 1.22, 1.38, 2.11, 2.32, 2.45]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "¿A tu padre?",
+          "starts": [2.97, 3.05, 3.17]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "A la cara. Y le rompí la nariz.",
+          "starts": [3.65, 3.78, 3.88, 4.52, 4.65, 4.79, 5.03, 5.15]
+        }
+      ]
+    },
+    {
+      "title": "movie:9552",
+      "clip": "exorcista-rodrigo-inutiles",
+      "startsAtSeconds": 5683,
+      "loudness": "989988878689875666536576465288989867640000007998599898877868888877657764311102876669889987897697787776776466864200000",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "La película que hace inútiles todas las demás películas de exorcismo. Eso sucede con un puñado de películas que tratan determinadas temáticas. Es la misma razón por la que es muy difícil hacer una película con tiburones.",
+          "starts": [
+            0.02, 0.11, 0.38, 0.44, 0.59, 0.97, 1.14, 1.31, 1.49, 1.84, 1.9,
+            2.84, 3.05, 3.44, 4.48, 4.86, 5.42, 5.5, 5.85, 5.94, 6.21, 6.71,
+            7.83, 8.26, 8.43, 8.7, 8.96, 9.09, 9.19, 9.28, 9.38, 9.54, 9.8,
+            9.96, 10.09, 10.36, 10.55
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:9552",
+      "clip": "exorcista-rodrigo-padres",
+      "startsAtSeconds": 5778,
+      "loudness": "78678678988886828996998400000030787766679688887677788763797897748976199762213368699999983100698675731132",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "La gente dejó de bañarse después de ver Tiburón. La gente empezó a reaccionar como Juan y a esquivar a sus padres después de ver El exorcista.",
+          "starts": [
+            0.02, 0.16, 0.48, 0.72, 0.93, 1.43, 1.72, 1.8, 1.91, 3.99, 4.11,
+            4.33, 4.55, 4.62, 4.91, 5.47, 5.93, 6.05, 6.2, 6.57, 6.63, 6.84,
+            7.89, 8.23, 8.35, 9.27, 9.41
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:9552",
+      "clip": "exorcista-rodrigo-fotograma",
+      "startsAtSeconds": 5848,
+      "loudness": "677887578711009979598988776568789855777765962669889898698775",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Un fotograma, perdón, insertado en una secuencia es perfectamente visible, no tiene nada de subliminal.",
+          "starts": [
+            0.02, 0.09, 0.6, 1.44, 2.21, 2.85, 2.99, 3.31, 3.44, 4.01, 4.52,
+            4.63, 4.86, 5.16, 5.36
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:9552",
+      "clip": "exorcista-rodrigo-frio",
+      "startsAtSeconds": 5883,
+      "loudness": "777679828847999857882000006998777765348788877878885778576646676666667686",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Tuvieron que construir el set de la habitación en una cámara frigorífica, precisamente para conseguir el vaho.",
+          "starts": [
+            0.02, 0.38, 0.8, 1.42, 1.61, 2.68, 2.81, 3.78, 4.32, 4.41, 4.58,
+            4.98, 5.84, 6.3, 6.45, 6.79, 7.02
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:9552",
+      "clip": "exorcista-rodrigo-cuello",
+      "startsAtSeconds": 5973,
+      "loudness": "677631299985996457767517977367897987783997358798887778677768948",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Si un cuello gira 360 grados y se vuelve a colocar donde estaba, pues las cervicales se van al carajo.",
+          "starts": [
+            0.02, 0.2, 0.64, 1.07, 1.41, 2.31, 2.82, 2.88, 3.01, 3.17, 3.23,
+            3.57, 3.77, 4.57, 4.7, 4.89, 5.47, 5.56, 5.69, 5.81
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:9552",
+      "clip": "exorcista-cansado-madre",
+      "startsAtSeconds": 6004,
+      "loudness": "989979997888878689886872568979988776643877678889999972078877887400456426988777321",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "Interesa la madre cuando tiene una hija enferma. Eso es que me vuelve loco de la película. O sea, la peripecia, ver la madre con una hija enferma, que se vuelve loca.",
+          "starts": [
+            0.02, 0.27, 0.42, 0.85, 1.63, 1.75, 1.82, 1.98, 2.43, 2.55, 2.63,
+            2.72, 2.78, 3.07, 3.23, 3.29, 3.36, 3.72, 3.82, 3.97, 4.36, 4.75,
+            4.83, 4.91, 5.51, 5.6, 5.72, 5.9, 6.68, 6.91, 7.16, 7.41
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:9552",
+      "clip": "exorcista-arturo-quince",
+      "startsAtSeconds": 6046,
+      "loudness": "7988985668887868831044454447786799979777873277767788588838488785211089999957886528985765877665889878889",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Es una película dirigida por un director magnífico, que es William Friedkin, solo hay que fijarse en esos primeros 15 minutos, que ni siquiera ha aparecido todavía la niña, la madre.",
+          "starts": [
+            0.02, 0.11, 0.23, 0.66, 1.01, 1.12, 1.26, 2.67, 3.33, 3.41, 3.53,
+            3.95, 4.37, 4.5, 4.56, 4.66, 4.98, 5.05, 5.25, 5.61, 5.97, 7.47,
+            7.57, 7.84, 8.45, 8.52, 8.9, 9.2, 9.34, 9.72, 9.84
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:794",
+      "context": "Sobre Dios, Cristo y el anticristo.",
+      "clip": "profecia-juan-furia",
+      "startsAtSeconds": 6162,
+      "loudness": "6869978738948886100079899688675331000000179941006696972568844556898886579975443200",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "En nuestro canon, Nick Furia envía al Capitán América. ¿Vale? O sea, el jefe manda al Capitán América y el Capitán América hace cosas.",
+          "starts": [
+            0.02, 0.12, 0.37, 0.92, 1.14, 2.06, 2.61, 2.7, 3.0, 4.17, 4.76,
+            4.86, 4.92, 4.98, 5.54, 5.99, 6.18, 6.48, 6.79, 6.85, 6.91, 7.15,
+            7.41, 7.57
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:794",
+      "clip": "profecia-rodrigo-nombres",
+      "startsAtSeconds": 6240,
+      "loudness": "67699876766788766666767888699987666777675566444100110",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Lucifer es lo mismo que Satanás, que es lo mismo que Belcebú, que es lo mismo que el diablo, que es lo mismo que el demonio, que es lo mismo que el anticristo.",
+          "starts": [
+            0.02, 0.51, 0.6, 0.68, 0.9, 0.98, 1.48, 1.55, 1.61, 1.68, 1.9, 1.99,
+            2.35, 2.41, 2.47, 2.58, 2.65, 2.73, 2.82, 3.06, 3.12, 3.18, 3.24,
+            3.41, 3.49, 3.56, 3.84, 3.93, 4.01, 4.12, 4.23, 4.3, 4.36
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:794",
+      "clip": "profecia-rodrigo-donner",
+      "startsAtSeconds": 6602,
+      "loudness": "7978978978668777778874577508861778876400006998987667898851388686656665678999832110085877777577777666510046699987689898786",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Es la primera película de Richard Donner, nada menos, una gran primera película, después sería famoso por películas como Superman o como la saga de Arma letal y tantas otras, un director especial.",
+          "starts": [
+            0.02, 0.15, 0.25, 0.5, 0.82, 0.88, 1.18, 1.47, 1.74, 2.25, 2.69,
+            3.11, 4.25, 4.88, 5.19, 5.79, 6.29, 6.44, 6.78, 6.95, 8.3, 8.41,
+            8.95, 9.11, 9.42, 9.95, 10.47, 10.97, 11.03, 11.37, 11.62, 11.7,
+            11.95
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:10728",
+      "clip": "fausto-rodrigo-expresionista",
+      "startsAtSeconds": 7102,
+      "loudness": "7988962077897987740007666664000558988688738978666500100299888864666776206888688899766555233555664",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Es una película absolutamente sensacional. Siempre se mete, no sé por qué, en la rama del expresionismo. En mi opinión, no es una película expresionista.",
+          "starts": [
+            0.02, 0.14, 0.22, 0.83, 2.04, 3.08, 3.7, 3.87, 4.2, 4.42, 4.59,
+            4.78, 5.59, 5.72, 5.87, 6.09, 6.2, 7.21, 7.43, 7.54, 7.92, 8.17,
+            8.3, 8.46, 8.77
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:10728",
+      "clip": "fausto-rodrigo-plastica",
+      "startsAtSeconds": 7127,
+      "loudness": "8888722534333388959963762899994887746756996799852110776961498489852000057563443000003698796978989978767656326467",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "La película Fausto tiene muy poco de eso. Lo que tiene es una vocación plástica poderosísima. Está desarrolladísimo el lenguaje del cine.",
+          "starts": [
+            0.02, 1.39, 1.7, 2.5, 2.73, 3.0, 3.31, 3.45, 3.67, 3.8, 3.9, 4.13,
+            4.35, 5.22, 5.86, 7.15, 8.47, 8.86, 9.99, 10.05, 10.83, 10.93
+          ]
+        }
+      ]
+    }
+  ]
+}
