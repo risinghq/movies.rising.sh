@@ -199,6 +199,11 @@ lines are what the quote is about; the rest is what others say around them. A
 line whose speaker is unknown has no host, and the page shows it without a name.
 A host with a `personTmdbId` links to their person page.
 
+`/explore` and a hosted show's first page open with opinions: one film and one
+quote each, taken in turn from the newest posts that hold quotes.
+[`loadOpinions`](../src/read-models/opinions.ts) picks them. Under them, a show
+with hosts lists its posts as rows that open the post's page.
+
 Each file in `db/voices/` holds one voice and is the source of its rows. The
 quotes of a post with a page are in `db/voices/talk/<voice>/<post>.json`.
 [`scripts/voice-file.ts`](../scripts/voice-file.ts) defines both formats.

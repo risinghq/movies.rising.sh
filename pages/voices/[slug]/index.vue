@@ -4,7 +4,10 @@ import { Link } from "@void/vue";
 import type { Props } from "./index.server";
 import MediaCollection from "@/components/media/MediaCollection.vue";
 import ChipGroup from "@/components/ui/ChipGroup.vue";
+import EpisodeRow from "@/components/voices/EpisodeRow.vue";
+import HostList from "@/components/voices/HostList.vue";
 import MentionCard from "@/components/voices/MentionCard.vue";
+import OpinionList from "@/components/voices/OpinionList.vue";
 import PostTitles from "@/components/voices/PostTitles.vue";
 import VoicePager from "@/components/voices/VoicePager.vue";
 import { slugify } from "@/shared/slug";
@@ -26,7 +29,7 @@ const origin = computed(() => {
 
 function pageHref(filter: PostFilter, page: number) {
   const query = new URLSearchParams();
-  if (filter === "ready") query.set("show", "ready");
+  if (filter !== "all") query.set("show", filter);
   if (page > 1) query.set("page", String(page));
   const path = `/voices/${props.voice.slug}`;
   return query.size ? `${path}?${query}` : path;
@@ -38,16 +41,27 @@ const progressText = computed(() => {
 });
 
 const filters = computed(() => {
-  if (!isShow.value || !props.progress) return [];
-  return [
-    { value: "all" as const, label: "all episodes", href: pageHref("all", 1) },
+  if (!isShow.value) return [];
+  const { quotedCount, progress } = props;
+  const narrower = [
+    {
+      value: "quoted" as const,
+      label: "with quotes",
+      count: quotedCount,
+      isOffered: quotedCount > 0,
+    },
     {
       value: "ready" as const,
       label: "seen every title",
-      count: props.progress.readyCount,
-      href: pageHref("ready", 1),
+      count: progress?.readyCount,
+      isOffered: progress !== null,
     },
-  ];
+  ].filter((option) => option.isOffered);
+  if (narrower.length === 0) return [];
+  return [{ value: "all" as const, label: "all episodes" }, ...narrower].map((option) => ({
+    ...option,
+    href: pageHref(option.value, 1),
+  }));
 });
 </script>
 
@@ -66,14 +80,21 @@ const filters = computed(() => {
           {{ origin.label }}
         </a>
       </p>
-      <ChipGroup
-        v-if="filters.length"
-        :model-value="filter"
-        label="episodes"
-        :options="filters"
-        class="mt-2 -ml-2.5"
-      />
+      <HostList v-if="hosts.length" :hosts="hosts" label="hosts" class="mt-1" />
     </header>
+
+    <section v-if="opinions.length" class="flex flex-col gap-6">
+      <h2 class="text-sm text-fg-muted">what they say</h2>
+      <OpinionList :opinions="opinions" />
+    </section>
+
+    <ChipGroup
+      v-if="filters.length"
+      :model-value="filter"
+      label="episodes"
+      :options="filters"
+      class="-ml-2.5 flex-wrap"
+    />
 
     <p v-if="posts.length === 0" class="text-sm text-fg-muted">
       no episode yet whose titles you have all seen.
@@ -91,6 +112,12 @@ const filters = computed(() => {
         />
       </template>
     </MediaCollection>
+
+    <ul v-else-if="hosts.length" class="-mt-4 flex flex-col divide-y divide-border">
+      <li v-for="post in posts" :key="post.id">
+        <EpisodeRow :voice-slug="voice.slug" :post="post" />
+      </li>
+    </ul>
 
     <template v-else>
       <PostTitles v-for="post in posts" :key="post.id" :post="post" />

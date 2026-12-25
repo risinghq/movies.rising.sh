@@ -1,7 +1,9 @@
 import {
+  countQuotedPosts,
   listPosts,
   listPostsByIds,
   listPostTitles,
+  listQuotedPosts,
   listVoiceProgress,
   type Post,
   type Voice,
@@ -51,8 +53,12 @@ async function quotedTitles(postIds: readonly string[], statusesOf: StatusLookup
   }));
 }
 
+function hostsOf(voice: Voice, hostSlugs: readonly string[]) {
+  return hostSlugs.flatMap((slug) => speakerOf(voice, slug) ?? []);
+}
+
 /** Posts for a list, where a title shows the text of its first quote. */
-async function withTitles(pagePosts: Post[], statusesOf: StatusLookup) {
+async function withTitles(voice: Voice, pagePosts: Post[], statusesOf: StatusLookup) {
   const titles = await quotedTitles(
     pagePosts.map((post) => post.id),
     statusesOf,
@@ -63,6 +69,7 @@ async function withTitles(pagePosts: Post[], statusesOf: StatusLookup) {
   }));
   return pagePosts.map((post) => ({
     ...post,
+    hosts: hostsOf(voice, post.hostSlugs),
     titles: listed.filter((title) => title.postId === post.id),
   }));
 }
@@ -78,45 +85,53 @@ export async function loadPostPage(voice: Voice, post: Post, userId: string | nu
     post.durationSeconds,
   );
   return {
-    hosts: post.hostSlugs.flatMap((slug) => speakerOf(voice, slug) ?? []),
+    hosts: hostsOf(voice, post.hostSlugs),
     titles: titles.map((title, index) => ({ ...title, talkSeconds: talkSeconds[index] })),
   };
 }
 
 const pageCountOf = (postCount: number) => Math.max(1, Math.ceil(postCount / POSTS_PER_PAGE));
 
-/** A guest sees every post and no progress, whatever filter the URL asks for. */
-async function loadGuestPage(voice: Voice, offset: number) {
-  const pagePosts = await listPosts(voice.slug, { limit: POSTS_PER_PAGE, offset });
-  return {
-    posts: await withTitles(pagePosts, guestStatuses),
-    pageCount: pageCountOf(voice.postCount),
-    filter: "all" as PostFilter,
-    progress: null,
-  };
+type Viewer = { userId: string | null; filter: PostFilter; page: number };
+
+async function loadProgress(voice: Voice, userId: string) {
+  const progress = memberProgress(await listVoiceProgress(voice.slug, userId));
+  return { ...progress, statusesOf: memberStatuses(userId, progress.seenIds) };
 }
 
-async function loadMemberPage(voice: Voice, userId: string, filter: PostFilter, offset: number) {
-  const { seenIds, readyPostIds } = memberProgress(await listVoiceProgress(voice.slug, userId));
-  const pagePosts =
-    filter === "ready"
-      ? await listPostsByIds(readyPostIds.slice(offset, offset + POSTS_PER_PAGE))
-      : await listPosts(voice.slug, { limit: POSTS_PER_PAGE, offset });
+/** A guest has no progress, so for them `ready` lists every post. */
+export async function loadVoicePage(voice: Voice, viewer: Viewer) {
+  const [member, quotedCount] = await Promise.all([
+    viewer.userId ? loadProgress(voice, viewer.userId) : null,
+    countQuotedPosts(voice.slug),
+  ]);
+  const readyPostIds = member?.readyPostIds ?? [];
+  const filter = viewer.filter === "ready" && !member ? "all" : viewer.filter;
 
-  return {
-    posts: await withTitles(pagePosts, memberStatuses(userId, seenIds)),
-    pageCount: pageCountOf(filter === "ready" ? readyPostIds.length : voice.postCount),
-    filter,
-    progress: { seenCount: seenIds.size, readyCount: readyPostIds.length },
-  };
-}
-
-export async function loadVoicePage(
-  voice: Voice,
-  viewer: { userId: string | null; filter: PostFilter; page: number },
-) {
   const offset = (viewer.page - 1) * POSTS_PER_PAGE;
-  return viewer.userId
-    ? loadMemberPage(voice, viewer.userId, viewer.filter, offset)
-    : loadGuestPage(voice, offset);
+  const slice = { voiceSlug: voice.slug, limit: POSTS_PER_PAGE, offset };
+  const lists: Record<PostFilter, { count: number; load: () => Promise<Post[]> }> = {
+    all: { count: voice.postCount, load: () => listPosts(voice.slug, slice) },
+    quoted: {
+      count: quotedCount,
+      load: async () => (await listQuotedPosts(slice)).map(({ post }) => post),
+    },
+    ready: {
+      count: readyPostIds.length,
+      load: () => listPostsByIds(readyPostIds.slice(offset, offset + POSTS_PER_PAGE)),
+    },
+  };
+  const { count, load } = lists[filter];
+
+  return {
+    hosts: hostsOf(
+      voice,
+      voice.hosts.map((host) => host.slug),
+    ),
+    posts: await withTitles(voice, await load(), member?.statusesOf ?? guestStatuses),
+    pageCount: pageCountOf(count),
+    filter,
+    quotedCount,
+    progress: member && { seenCount: member.seenIds.size, readyCount: readyPostIds.length },
+  };
 }

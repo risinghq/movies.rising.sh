@@ -12,8 +12,8 @@ const props = defineProps<{
   /** At least one, in the order they play. */
   quotes: readonly HeardQuote[];
   film: { title: string; posterPath: string | null };
-  /** The post on its own site, which a quote's time links to. */
-  postUrl: string;
+  /** The post on its own site. With it, a quote links to its moment there. */
+  postUrl?: string;
   language: string;
   /** The film to offer once the last quote ends. */
   nextFilm?: string;
@@ -66,7 +66,7 @@ defineExpose({ play });
         {{ sequence.index + 1 }} of {{ sequence.count }}
       </span>
       <a
-        v-if="sequence.current.startsAtSeconds !== null"
+        v-if="postUrl && sequence.current.startsAtSeconds !== null"
         :href="postUrlAt(postUrl, sequence.current.startsAtSeconds)"
         class="inline-flex min-h-11 items-center rounded transition-colors hover:text-accent focus-ring"
       >
