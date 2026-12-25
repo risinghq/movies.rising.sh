@@ -4,8 +4,9 @@ import type { HeardQuote } from "@/domain/voices/quotes";
 import { useQuoteSequence } from "@/composables/useQuoteSequence";
 import { postUrlAt, timestampText } from "@/shared/voices";
 import ListeningRoom from "./ListeningRoom.vue";
-import QuoteControls from "./QuoteControls.vue";
+import PlayButton from "./PlayButton.vue";
 import QuoteSegments from "./QuoteSegments.vue";
+import QuoteStep from "./QuoteStep.vue";
 import SpokenQuote from "./SpokenQuote.vue";
 
 const props = defineProps<{
@@ -28,7 +29,7 @@ const PHONE = "(width < 48rem)";
 
 const sequence = useQuoteSequence(() => props.quotes);
 const stage = ref<HTMLElement | null>(null);
-const controls = ref<InstanceType<typeof QuoteControls> | null>(null);
+const playButton = ref<InstanceType<typeof PlayButton> | null>(null);
 const isRoomOpen = ref(false);
 
 function toggle() {
@@ -45,7 +46,7 @@ function closeRoom() {
 function play() {
   const isStill = matchMedia("(prefers-reduced-motion: reduce)").matches;
   stage.value?.scrollIntoView({ block: "center", behavior: isStill ? "auto" : "smooth" });
-  controls.value?.focus();
+  playButton.value?.focus();
   if (!sequence.isPlaying) toggle();
 }
 
@@ -59,37 +60,43 @@ defineExpose({ play });
         <slot name="rest" :quote="quote" />
       </template>
     </SpokenQuote>
-    <QuoteSegments :sequence="sequence" />
 
-    <div
-      class="flex flex-wrap items-center gap-x-5 gap-y-2 text-xs text-fg-muted md:flex-nowrap md:whitespace-nowrap"
-    >
-      <QuoteControls
-        ref="controls"
+    <div class="flex items-center gap-1 font-mono">
+      <PlayButton
+        ref="playButton"
         :sequence="sequence"
         :film-title="film.title"
-        @toggle="toggle"
+        class="title-button min-w-24 shrink-0"
+        @click="toggle"
       />
-      <span v-if="sequence.count > 1" class="sr-only">
-        {{ sequence.index + 1 }} of {{ sequence.count }}
-      </span>
-      <a
-        v-if="postUrl && sequence.current.startsAtSeconds !== null"
-        :href="postUrlAt(postUrl, sequence.current.startsAtSeconds)"
-        class="inline-flex min-h-11 items-center rounded transition-colors hover:text-accent focus-ring"
-      >
-        in the episode at {{ timestampText(sequence.current.startsAtSeconds) }}
-      </a>
-      <button
-        v-if="sequence.isDone && nextFilm"
-        type="button"
-        class="inline-flex min-h-11 min-w-0 items-center rounded text-fg transition-colors hover:text-accent focus-ring"
-        @click="emit('next')"
-      >
-        <span class="truncate">next: {{ nextFilm }}</span>
-      </button>
-      <p role="status">{{ sequence.state === "failed" ? "the clip did not load" : "" }}</p>
+      <div class="flex min-w-0 flex-1 items-center px-3 text-xs">
+        <button
+          v-if="sequence.isDone && nextFilm"
+          type="button"
+          class="min-h-11 min-w-0 truncate rounded text-accent hover:underline underline-offset-3 focus-ring sm:min-h-8.5"
+          @click="emit('next')"
+        >
+          next: {{ nextFilm }}
+        </button>
+        <QuoteSegments v-else-if="sequence.state !== 'failed'" :sequence="sequence" />
+        <p role="status" class="text-fg-muted">
+          {{ sequence.state === "failed" ? "the clip did not load" : "" }}
+        </p>
+      </div>
+      <template v-if="sequence.count > 1">
+        <QuoteStep :sequence="sequence" to="previous" />
+        <QuoteStep :sequence="sequence" to="next" />
+        <span class="sr-only">{{ sequence.index + 1 }} of {{ sequence.count }}</span>
+      </template>
     </div>
+
+    <a
+      v-if="postUrl && sequence.current.startsAtSeconds !== null"
+      :href="postUrlAt(postUrl, sequence.current.startsAtSeconds)"
+      class="inline-flex min-h-11 items-center self-start rounded font-mono text-xs quiet-link sm:min-h-6"
+    >
+      in the episode at {{ timestampText(sequence.current.startsAtSeconds) }}
+    </a>
 
     <ListeningRoom
       v-if="isRoomOpen"

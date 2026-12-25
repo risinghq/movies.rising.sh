@@ -1,7 +1,7 @@
 import { hostsOf } from "@/domain/voices/quotes";
 import { listNewestTitles, listVoices, type Voice } from "@/domain/voices/voices";
 
-const FILMS = 8;
+const FILMS = 6;
 
 async function toRow(voice: Voice) {
   const { slug, name, kind, about, titleCount, postCount } = voice;

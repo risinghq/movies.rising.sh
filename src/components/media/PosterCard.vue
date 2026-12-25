@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { Link } from "@void/vue";
-import { tmdbImage } from "@/shared/tmdb-image";
+import Poster from "./Poster.vue";
 
 defineProps<{
   title: string;
@@ -14,7 +14,7 @@ defineProps<{
 
 <template>
   <Link :href="`/media/${slug}`" class="group flex flex-col gap-2 focus-ring rounded-lg">
-    <div class="poster-wrap relative rounded-lg overflow-hidden bg-bg-elevated">
+    <Poster :path="posterPath" :title="title">
       <span
         v-if="seen"
         class="absolute top-1.5 left-1.5 z-10 inline-flex items-center justify-center size-5 rounded-full bg-bg/80 backdrop-blur-sm border border-border/50 text-accent"
@@ -23,21 +23,7 @@ defineProps<{
         <span class="i-lucide:check w-3 h-3" aria-hidden="true" />
         <span class="sr-only">seen</span>
       </span>
-      <img
-        v-if="posterPath"
-        :src="tmdbImage(posterPath, 'w342')"
-        :alt="title"
-        loading="lazy"
-        decoding="async"
-        class="w-full h-full object-cover"
-      />
-      <div
-        v-else
-        class="w-full h-full flex items-center justify-center p-2 text-center text-fg-subtle text-xs font-mono"
-      >
-        {{ title }}
-      </div>
-    </div>
+    </Poster>
     <div class="flex flex-col gap-0.5 min-w-0">
       <span
         class="font-mono text-xs leading-snug line-clamp-2 text-fg group-hover:text-accent transition-colors"

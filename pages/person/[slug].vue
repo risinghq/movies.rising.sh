@@ -14,6 +14,7 @@ import FavoriteButton from "@/components/FavoriteButton.vue";
 import FilmographyFilters from "@/components/person/FilmographyFilters.vue";
 import FilmographySection from "@/components/person/FilmographySection.vue";
 import PersonBio from "@/components/person/PersonBio.vue";
+import PageTitle from "@/components/ui/PageTitle.vue";
 import { lifespanText } from "@/shared/lifespan";
 import { tmdbImage } from "@/shared/tmdb-image";
 import { countText } from "@/shared/voices";
@@ -103,11 +104,7 @@ function clearFilters() {
 
       <div class="flex items-start justify-between gap-3 min-w-0">
         <div class="flex flex-col gap-1.5 sm:gap-2 min-w-0">
-          <h1
-            class="font-mono text-[1.375rem] sm:text-[2rem] font-semibold leading-[1.15] sm:leading-[1.1] sm:tracking-[-0.01em] break-words"
-          >
-            {{ person.name }}
-          </h1>
+          <PageTitle>{{ person.name }}</PageTitle>
           <p v-if="meta" class="font-mono text-xs sm:text-[0.8125rem] text-fg-muted">
             {{ meta }}
           </p>

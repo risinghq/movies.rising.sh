@@ -46,6 +46,7 @@ export async function listNewestTitles(voiceSlug: string, limit: number) {
       slug: media.slug,
       title: media.title,
       posterPath: media.posterPath,
+      releaseDate: media.releaseDate,
     })
     .from(posts)
     .innerJoin(mentions, eq(mentions.postId, posts.id))

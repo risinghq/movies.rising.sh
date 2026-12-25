@@ -5,7 +5,6 @@ import type { QuoteSequence } from "@/composables/useQuoteSequence";
 import { lastStarted, loudnessAt, phrasesOf } from "@/shared/spoken-words";
 import QuoteAtRest from "./QuoteAtRest.vue";
 import SpeakerFaces from "./SpeakerFaces.vue";
-import SpeakerName from "./SpeakerName.vue";
 import SpokenPhrase from "./SpokenPhrase.vue";
 
 const props = defineProps<{
@@ -55,15 +54,13 @@ const loudness = computed(() =>
           <QuoteAtRest :quote="resting" :language="language" />
         </slot>
       </div>
-      <div v-if="spokenLine" class="spoken">
-        <SpeakerName :speaker="spokenLine.speaker" />
-        <SpokenPhrase
-          :key="`${quote.id}:${phraseIndex}`"
-          :phrase="phrase"
-          :word-index="wordIndex"
-          :language="language"
-        />
-      </div>
+      <SpokenPhrase
+        v-if="spokenLine"
+        :key="`${quote.id}:${phraseIndex}`"
+        :phrase="phrase"
+        :word-index="wordIndex"
+        :language="language"
+      />
     </div>
   </div>
 </template>
@@ -71,19 +68,12 @@ const loudness = computed(() =>
 <style scoped>
 .words {
   display: grid;
-  /* The name and the most lines that a phrase takes. */
-  min-block-size: calc(1.75rem + var(--phrase-lines, 2) * 1.3 * var(--phrase-size, 1.5rem));
+  /* The most lines that a phrase takes. */
+  min-block-size: calc(var(--phrase-lines, 2) * 1.3 * var(--phrase-size, 1.5rem));
 }
 
 .words > * {
   grid-area: 1 / 1;
   min-inline-size: 0;
-}
-
-.spoken {
-  display: flex;
-  flex-direction: column;
-  align-items: start;
-  gap: 0.25rem;
 }
 </style>

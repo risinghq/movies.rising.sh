@@ -59,7 +59,6 @@ defineProps<{
 
 <style scoped>
 .film-talk {
-  --face-size: 3.5rem;
   --phrase-size: 1.25rem;
 
   display: flex;
