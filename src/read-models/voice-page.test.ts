@@ -48,30 +48,37 @@ function talkShow(): VoiceSource {
     hosts: ["ana"],
     quotes: [
       {
-        title: movieKey(2),
-        host: "ana",
-        text: "second",
-        clip: "two",
-        startsAtSeconds: 700,
-        before: [{ host: "leo", text: "and this one?" }],
-        after: [{ host: null, text: "right" }],
+        title: movieKey(1),
+        clip: "late",
+        startsAtSeconds: 300,
+        loudness: "59",
+        lines: [
+          { host: "leo", main: false, text: "and this one?", starts: [0, 0.2, 0.4] },
+          { host: "ana", main: true, text: "plays first", starts: [1, 1.5] },
+          { host: null, main: false, text: "right", starts: [2] },
+        ],
       },
       {
         title: movieKey(1),
-        host: "leo",
-        text: "first",
-        clip: "one",
+        clip: "early",
         startsAtSeconds: 150,
-        before: [],
-        after: [],
+        loudness: "5",
+        lines: [{ host: "leo", main: true, text: "plays second", starts: [0, 0.5] }],
+      },
+      {
+        title: movieKey(2),
+        clip: "other",
+        startsAtSeconds: 700,
+        loudness: "5",
+        lines: [{ host: "ana", main: true, text: "another film", starts: [0, 0.5] }],
       },
     ],
   };
   return {
     ...show,
     hosts: [
-      { slug: "ana", name: "Ana", face: "ana.jpg" },
-      { slug: "leo", name: "Leo", face: "leo.jpg" },
+      { slug: "ana", name: "Ana", face: "ana.jpg", personTmdbId: 7 },
+      { slug: "leo", name: "Leo", face: "leo.jpg", personTmdbId: 8 },
     ],
     posts: [
       {
@@ -112,7 +119,7 @@ describe("loading a voice", () => {
     expect(post.titles[0]).toMatchObject({
       title: "Catalogue title",
       posterPath: "/1.jpg",
-      quotes: [{ text: "it's great", speaker: null, audio: null }],
+      quote: "it's great",
     });
   });
 
@@ -169,26 +176,29 @@ describe("loadVoicePage", () => {
 });
 
 describe("loadPostPage", () => {
-  it("gives each title its quotes, its speakers and its share of the talk", async () => {
+  it("gives each title its share of the talk and its quotes in the order of the file", async () => {
     const voice = await load(talkShow());
     const post = await findPost("show", "post-1");
     if (!post) throw new Error("the post has no page");
 
     const page = await loadPostPage(voice, post, null);
 
-    const leo = { name: "Leo", face: "/voice-files/show/faces/leo.jpg" };
-    const ana = { name: "Ana", face: "/voice-files/show/faces/ana.jpg" };
+    const leo = { name: "Leo", face: "/voice-files/show/faces/leo.jpg", href: "/person/leo-8" };
+    const ana = { name: "Ana", face: "/voice-files/show/faces/ana.jpg", href: "/person/ana-7" };
     expect(page.hosts).toEqual([ana]);
     expect(page.titles.map((title) => title.talkSeconds)).toEqual([500, 400]);
-    expect(page.titles[0].quotes).toMatchObject([{ text: "first", speaker: leo }]);
-    expect(page.titles[1].quotes).toMatchObject([
+    expect(page.titles[0].quotes).toMatchObject([
       {
-        speaker: ana,
-        audio: "/voice-files/show/post-1/two.m4a",
-        before: [{ speaker: leo, text: "and this one?" }],
-        after: [{ speaker: null, text: "right" }],
+        clip: { src: "/voice-files/show/post-1/late.m4a", loudness: "59" },
+        lines: [
+          { speaker: leo, main: false, text: "and this one?" },
+          { speaker: ana, main: true, text: "plays first", starts: [1, 1.5] },
+          { speaker: null, main: false, text: "right" },
+        ],
       },
+      { clip: { src: "/voice-files/show/post-1/early.m4a" } },
     ]);
+    expect(page.titles[1].quotes).toMatchObject([{ lines: [{ text: "another film" }] }]);
   });
 });
 

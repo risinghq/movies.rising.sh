@@ -194,8 +194,10 @@ link to each other.
 
 A show can name its hosts. Each post of such a show has a page at
 `/voices/<voice>/<post>`, whose address comes from the post's title. A quote
-there has a host, an audio clip, and what others say around it. A line whose
-speaker is unknown has no host, and the page shows it without a name.
+there has an audio clip and the lines heard in it, in spoken order. The main
+lines are what the quote is about; the rest is what others say around them. A
+line whose speaker is unknown has no host, and the page shows it without a name.
+A host with a `personTmdbId` links to their person page.
 
 Each file in `db/voices/` holds one voice and is the source of its rows. The
 quotes of a post with a page are in `db/voices/talk/<voice>/<post>.json`.
@@ -212,6 +214,15 @@ Clips and hosts' faces are in the `STORAGE` bucket under
 [`routes/voice-files/`](../routes/voice-files/[voice]/[folder]/[file].ts) serves
 them. [`useClipPlayer`](../src/composables/useClipPlayer.ts) plays every clip
 through one audio element, so starting one stops the other.
+[`useQuoteSequence`](../src/composables/useQuoteSequence.ts) plays the quotes of
+one film in a row. They play in the order of the talk file, which is chosen by
+hand and need not follow the episode. `QuoteStage` shows the sequence in the
+page, and on a phone it opens `ListeningRoom` over it.
+
+Each word of a line has the second of the clip at which it starts, so the page
+can colour it as it is said. A clip's `loudness` is a row of digits, one for
+each tenth of a second, which moves the ring around the speaker's face. Reading
+both from the row keeps the audio out of the page until someone presses play.
 
 A title counts as seen when it has a play or its filed status is completed. An
 episode is ready when every title it mentions is seen.

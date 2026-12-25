@@ -19,7 +19,7 @@ const hasActivity = computed(() => props.timeline.viewers > 0 || props.stats.tra
     <MediaHeader :media="media" page="talk" />
 
     <div class="container w-full flex flex-col gap-10 pt-4 pb-10 font-mono sm:(pt-6 pb-16)">
-      <VoiceTalk v-for="voice in talk" :key="voice.slug" :voice="voice" />
+      <VoiceTalk v-for="voice in talk" :key="voice.slug" :voice="voice" :film="media" />
 
       <section class="flex flex-col gap-6 sm:gap-7">
         <h2 class="text-[0.9375rem] font-medium text-fg">watched on track</h2>

@@ -1,10 +1,15 @@
 <script setup lang="ts">
 import { Link } from "@void/vue";
 import type { TalkingVoice } from "@/domain/voices/voices";
+import { isHeard, mainText } from "@/shared/spoken-words";
 import { postUrlAt, timestampText } from "@/shared/voices";
-import QuoteCard from "./QuoteCard.vue";
+import QuoteStage from "./QuoteStage.vue";
 
-const props = defineProps<{ voice: TalkingVoice }>();
+const props = defineProps<{
+  voice: TalkingVoice;
+  /** What they talk about. */
+  film: { title: string; posterPath: string | null };
+}>();
 
 type Mention = TalkingVoice["mentions"][number];
 
@@ -52,13 +57,22 @@ function detailsText(mention: Mention) {
             {{ detailsText(mention) }}
           </p>
         </div>
-        <QuoteCard
-          v-for="quote in mention.quotes"
-          :key="quote.id"
-          :quote="quote"
+        <QuoteStage
+          v-if="mention.quotes.some(isHeard)"
+          :quotes="mention.quotes.filter(isHeard)"
+          :film="film"
           :post-url="mention.url"
           :language="voice.language"
         />
+        <template v-for="quote in mention.quotes" :key="quote.id">
+          <blockquote
+            v-if="!isHeard(quote)"
+            :lang="voice.language"
+            class="max-w-prose text-pretty font-sans text-lg leading-snug text-fg"
+          >
+            “{{ mainText(quote.lines) }}”
+          </blockquote>
+        </template>
       </li>
     </ul>
   </section>

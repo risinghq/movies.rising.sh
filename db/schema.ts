@@ -420,21 +420,18 @@ export const quotes = sqliteTable(
     postId: text("post_id")
       .notNull()
       .references(() => posts.id, { onDelete: "cascade" }),
-    // Counts over the whole post, in the order it was said.
+    // Counts over the whole post, in the order the quotes play.
     position: integer("position").notNull(),
     mediaId: text("media_id")
       .notNull()
       .references(() => media.id, { onDelete: "cascade" }),
-    // One of the voice's hosts. A person's own quote names none.
-    hostSlug: text("host_slug"),
-    text: text("text").notNull(),
     context: text("context"),
     // The audio file's name, without its extension.
     clip: text("clip"),
     startsAtSeconds: integer("starts_at_seconds"),
-    // What the others say in the same clip.
-    before: text("before", { mode: "json" }).$type<QuoteLine[]>().notNull(),
-    after: text("after", { mode: "json" }).$type<QuoteLine[]>().notNull(),
+    // A digit for each tenth of a second of the clip.
+    loudness: text("loudness"),
+    lines: text("lines", { mode: "json" }).$type<QuoteLine[]>().notNull(),
   },
   (t) => [primaryKey({ columns: [t.postId, t.position] }), index("idx_quotes_media").on(t.mediaId)],
 );

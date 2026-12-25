@@ -53,15 +53,14 @@ function coverPosters(voice: VoiceSource): string[] {
   return [...keys].flatMap((key) => voice.titles[key]?.posterPath ?? []).slice(0, COVER_POSTERS);
 }
 
-type QuoteSource = Pick<Talk["quotes"][number], "title" | "text"> & Partial<Talk["quotes"][number]>;
+type TalkQuote = Talk["quotes"][number];
+type QuoteSource = Pick<TalkQuote, "title" | "lines"> & Partial<TalkQuote>;
 
+/** What a person says in their own post. It has no audio, so its words have no times. */
 function ownQuotes(post: Post): QuoteSource[] {
-  return post.mentions.flatMap(({ title, quote }) => (quote ? [{ title, text: quote }] : []));
-}
-
-function quotesInOrder(post: Post, talk: Talk | undefined): QuoteSource[] {
-  if (!talk) return ownQuotes(post);
-  return talk.quotes.toSorted((a, b) => a.startsAtSeconds - b.startsAtSeconds);
+  return post.mentions.flatMap(({ title, quote }) =>
+    quote ? [{ title, lines: [{ host: null, main: true, text: quote, starts: [] }] }] : [],
+  );
 }
 
 function quoteRow(quote: QuoteSource, postId: string, position: number) {
@@ -69,13 +68,11 @@ function quoteRow(quote: QuoteSource, postId: string, position: number) {
     post_id: postId,
     position,
     media_id: mediaIdOf(quote.title),
-    host_slug: quote.host,
-    text: quote.text,
     context: quote.context,
     clip: quote.clip,
     starts_at_seconds: quote.startsAtSeconds,
-    before: JSON.stringify(quote.before ?? []),
-    after: JSON.stringify(quote.after ?? []),
+    loudness: quote.loudness,
+    lines: JSON.stringify(quote.lines),
   };
 }
 
@@ -110,7 +107,7 @@ export function voiceStatements(voice: VoiceSource, now: number): string[] {
   const posts = voice.posts.map((post, index) => postRow(voice, post, index, talkOf(post)));
   const mentions = voice.posts.flatMap((post, index) => mentionRows(post, posts[index].id));
   const quotes = voice.posts.flatMap((post, index) =>
-    quotesInOrder(post, talkOf(post)).map((quote, position) =>
+    (talkOf(post)?.quotes ?? ownQuotes(post)).map((quote, position) =>
       quoteRow(quote, posts[index].id, position),
     ),
   );

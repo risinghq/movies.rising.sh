@@ -10,8 +10,25 @@ function literal(value: SqlValue): string {
   return `'${value.replaceAll("'", "''")}'`;
 }
 
-// D1 rejects a statement over 100 KB, so a long insert is split.
-const ROWS_PER_INSERT = 100;
+// D1 rejects a statement over 100 KB, so a long insert is split. The rest is
+// room for the statement's own words.
+const VALUES_BYTES_PER_INSERT = 90_000;
+
+/** Joins values into lists that each fit one statement. */
+function valueLists(values: readonly string[]): string[] {
+  const lists: string[][] = [];
+  let bytes = Infinity;
+  for (const value of values) {
+    const added = Buffer.byteLength(value) + 2;
+    if (bytes + added > VALUES_BYTES_PER_INSERT) {
+      lists.push([]);
+      bytes = 0;
+    }
+    lists[lists.length - 1].push(value);
+    bytes += added;
+  }
+  return lists.map((list) => list.join(", "));
+}
 
 /** Multi-row inserts. The keys of the first row name the columns. */
 export function insertRows(
@@ -21,16 +38,10 @@ export function insertRows(
 ): string[] {
   if (rows.length === 0) return [];
   const columns = Object.keys(rows[0]);
-  const statements: string[] = [];
-  for (let start = 0; start < rows.length; start += ROWS_PER_INSERT) {
-    const values = rows
-      .slice(start, start + ROWS_PER_INSERT)
-      .map((row) => `(${columns.map((column) => literal(row[column])).join(", ")})`);
-    statements.push(
-      `INSERT INTO ${table} (${columns.join(", ")}) VALUES ${values.join(", ")} ${onConflict}`.trim(),
-    );
-  }
-  return statements;
+  const values = rows.map((row) => `(${columns.map((column) => literal(row[column])).join(", ")})`);
+  return valueLists(values).map((list) =>
+    `INSERT INTO ${table} (${columns.join(", ")}) VALUES ${list} ${onConflict}`.trim(),
+  );
 }
 
 export function deleteWhere(table: string, column: string, value: string): string {

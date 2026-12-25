@@ -9,6 +9,7 @@ import {
 import { listPostQuotes, speakerOf } from "@/domain/voices/quotes";
 import { filedStatuses } from "@/domain/tracking/library-entries";
 import type { LibraryStatus } from "@/shared/library-status";
+import { mainText } from "@/shared/spoken-words";
 import { secondsOnEach, type PostFilter } from "@/shared/voices";
 
 export const POSTS_PER_PAGE = 12;
@@ -37,21 +38,32 @@ function memberStatuses(userId: string, seenIds: ReadonlySet<string>): StatusLoo
   };
 }
 
-async function withTitles(pagePosts: Post[], statusesOf: StatusLookup) {
-  const postIds = pagePosts.map((post) => post.id);
+/** The titles of these posts, each with what the voice says about it there. */
+async function quotedTitles(postIds: readonly string[], statusesOf: StatusLookup) {
   const [titles, quotes] = await Promise.all([listPostTitles(postIds), listPostQuotes(postIds)]);
   const statuses = await statusesOf(titles.map((title) => title.mediaId));
+  return titles.map((title) => ({
+    ...title,
+    status: statuses.get(title.mediaId) ?? null,
+    quotes: quotes.filter(
+      (quote) => quote.postId === title.postId && quote.mediaId === title.mediaId,
+    ),
+  }));
+}
+
+/** Posts for a list, where a title shows the text of its first quote. */
+async function withTitles(pagePosts: Post[], statusesOf: StatusLookup) {
+  const titles = await quotedTitles(
+    pagePosts.map((post) => post.id),
+    statusesOf,
+  );
+  const listed = titles.map(({ quotes, ...title }) => ({
+    ...title,
+    quote: quotes.length > 0 ? mainText(quotes[0].lines) : null,
+  }));
   return pagePosts.map((post) => ({
     ...post,
-    titles: titles
-      .filter((title) => title.postId === post.id)
-      .map((title) => ({
-        ...title,
-        status: statuses.get(title.mediaId) ?? null,
-        quotes: quotes.filter(
-          (quote) => quote.postId === post.id && quote.mediaId === title.mediaId,
-        ),
-      })),
+    titles: listed.filter((title) => title.postId === post.id),
   }));
 }
 
@@ -60,7 +72,7 @@ export async function loadPostPage(voice: Voice, post: Post, userId: string | nu
   const statusesOf = userId
     ? memberStatuses(userId, memberProgress(await listVoiceProgress(voice.slug, userId)).seenIds)
     : guestStatuses;
-  const [{ titles }] = await withTitles([post], statusesOf);
+  const titles = await quotedTitles([post.id], statusesOf);
   const talkSeconds = secondsOnEach(
     titles.map((title) => title.startsAtSeconds),
     post.durationSeconds,

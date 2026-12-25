@@ -8,241 +8,774 @@
   ],
   "quotes": [
     {
-      "title": "movie:81",
-      "host": "juan-gomez-jurado",
-      "text": "Es una gran película para mí, a mí me gusta mucho. Pero es imperfecta. Es imperfecta, entre otras cosas, porque ni siquiera sabía a dónde iba a llevar ese manga que iba escribiendo.",
-      "context": "Miyazaki empezó la película sin haber terminado el manga.",
-      "clip": "nausicaa-juan-imperfecta",
-      "startsAtSeconds": 2369
-    },
-    {
-      "title": "movie:81",
-      "host": "arturo-gonzalez-campos",
-      "text": "Yo he querido crear a mujeres que puedan tener un compañero, pero que no necesiten un salvador.",
-      "context": "Sobre las heroínas de Miyazaki, citando al director.",
-      "clip": "nausicaa-arturo-salvador",
-      "startsAtSeconds": 2673
-    },
-    {
       "title": "movie:10515",
-      "host": "arturo-gonzalez-campos",
-      "text": "He reconocido algunas escenas prácticamente iguales, filmadas iguales.",
-      "context": "La compara con el Tintín de Steven Spielberg, que para él es una obra maestra.",
+      "context": "La compara con el Tintín de Steven Spielberg.",
       "clip": "castle-arturo-tintin",
       "startsAtSeconds": 3068,
-      "after": [
-        {
-          "host": "rodrigo-cortes",
-          "text": "Spielberg es un gran admirador de Miyazaki, efectivamente."
-        }
-      ]
-    },
-    {
-      "title": "movie:10515",
-      "host": "rodrigo-cortes",
-      "text": "Técnicamente muestra un salto enorme de calidad, pero aún no llega a la profundidad que después desarrollará Miyazaki con obras ulteriores.",
-      "context": "Comparada con las películas posteriores de Miyazaki.",
-      "clip": "castle-rodrigo-salto",
-      "startsAtSeconds": 3318
-    },
-    {
-      "title": "movie:12477",
-      "host": "arturo-gonzalez-campos",
-      "text": "No te lo voy a perdonar jamás. No se puede hacer una película de animación… ¡De animación! Yo soy un niño.",
-      "context": "A Takahata, el director.",
-      "clip": "fireflies-arturo-perdonar",
-      "startsAtSeconds": 3360
-    },
-    {
-      "title": "movie:12477",
-      "host": "rodrigo-cortes",
-      "text": "Literalmente la película más triste que he visto nunca.",
-      "context": "Arturo cuenta que, ya de mayor, le sigue dejando hecho polvo.",
-      "clip": "fireflies-rodrigo-triste",
-      "startsAtSeconds": 3398,
-      "before": [
+      "loudness": "68897688793895411586699966677887777786786921789887876978883574799314588668889988788779897758768578668675973127769888887876978667826249978314769764748999779753118895888799889588676201569988788777678877887985235799886876687772110",
+      "lines": [
         {
           "host": "arturo-gonzalez-campos",
-          "text": "Ahora la veo de mayor, y yo ya he superado lo de la madre de Dumbo y yo ya estoy bien."
+          "text": "En algunas escenas de acción, y ahora me decís si me he vuelto yo completamente loco, pero he reconocido muchísimo de una obra que a mí me parece una obra maestra de Steven Spielberg, que es el Tintín.",
+          "starts": [
+            0.02, 0.13, 0.47, 0.86, 0.94, 2.02, 2.12, 2.27, 2.36, 2.56, 2.8,
+            2.91, 2.97, 3.21, 3.31, 3.91, 4.45, 4.68, 4.83, 5.42, 6.91, 7.22,
+            7.55, 7.84, 7.99, 8.05, 8.17, 8.23, 8.44, 8.53, 8.81, 9.17, 9.24,
+            9.48, 9.84, 9.91, 10.02, 10.11
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "He reconocido algunas escenas prácticamente iguales, filmadas iguales.",
+          "starts": [10.96, 11.8, 12.26, 12.61, 12.93, 13.97, 14.77, 15.26]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Como, me imagino, homenaje a esta peli.",
+          "starts": [16.03, 16.38, 16.49, 16.93, 17.42, 17.48, 17.62]
         },
         {
           "host": "rodrigo-cortes",
-          "text": "Pues yo no, Arturo."
+          "text": "Spielberg es un enorme, un gran admirador de Miyazaki, efectivamente.",
+          "starts": [
+            18.09, 18.55, 18.67, 18.94, 19.45, 19.62, 19.75, 20.28, 21.18, 21.68
+          ]
         }
-      ],
-      "after": [
+      ]
+    },
+    {
+      "title": "movie:10515",
+      "context": "Comparada con las películas posteriores de Miyazaki.",
+      "clip": "castle-rodrigo-salto",
+      "startsAtSeconds": 3318,
+      "loudness": "89999898209867758877777741104799977787767678888853326979897987688776678877467766777765100077785776878776478776410",
+      "lines": [
         {
-          "host": "arturo-gonzalez-campos",
-          "text": "Jamás, efectivamente."
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Es una película que, insisto, técnicamente muestra un salto enorme de calidad, pero que aún no llega a la profundidad que después desarrollará Miyazaki con obras ulteriores.",
+          "starts": [
+            0.02, 0.16, 0.32, 0.98, 1.11, 1.52, 3.07, 3.4, 3.48, 3.78, 4.26,
+            4.39, 5.26, 5.42, 5.52, 5.68, 5.81, 6.24, 6.35, 6.56, 7.22, 7.34,
+            7.72, 8.72, 9.72, 10.05, 10.35
+          ]
         }
       ]
     },
     {
       "title": "movie:12477",
-      "host": "rodrigo-cortes",
-      "text": "Los últimos minutos simplemente te rompen el alma en pedazos. Y al día siguiente, después de ver la película, estás duchándote y diciendo: «¿Y yo por qué estoy llorando?».",
-      "context": "Un niño cuida de su hermana pequeña durante los bombardeos de Kobe.",
-      "clip": "fireflies-rodrigo-llorando",
-      "startsAtSeconds": 3536
+      "clip": "fireflies-rodrigo-triste",
+      "startsAtSeconds": 3398,
+      "loudness": "898887779996567846978955777589876877777971368869874286488999986798655768759779777444777857877878988977687677989387778576587588787345748986457587899310878865877577777898747488788",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Ahora la veo de mayor, y yo ya he superado lo de la madre de Dumbo y yo ya estoy bien.",
+          "starts": [
+            0.02, 0.34, 0.47, 0.69, 0.76, 2.3, 2.37, 2.53, 2.62, 2.68, 3.08,
+            3.21, 3.28, 3.39, 3.66, 3.75, 4.27, 4.34, 4.48, 4.56, 4.8
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Pues yo no, Arturo.",
+          "starts": [5.22, 5.67, 5.74, 6.06]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Pero me sigue dejando… O sea, me sigue dejando hecho polvo.",
+          "starts": [
+            6.39, 6.59, 6.72, 7.2, 8.19, 8.25, 8.43, 8.78, 8.99, 9.27, 9.43
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Es literalmente la película más triste que he visto nunca.",
+          "starts": [
+            9.58, 9.65, 10.54, 10.63, 10.93, 11.15, 11.52, 11.6, 11.66, 12.06
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Jamás, efectivamente. O sea, es una película… Vamos a lanzar un mensaje a la gente que no haya visto esta película.",
+          "starts": [
+            12.44, 13.07, 13.85, 13.97, 14.08, 14.19, 14.3, 15.01, 15.24, 15.4,
+            15.7, 15.82, 16.1, 16.16, 16.23, 16.41, 16.49, 16.62, 16.8, 17.06,
+            17.26
+          ]
+        }
+      ]
     },
     {
       "title": "movie:12477",
-      "host": "arturo-gonzalez-campos",
-      "text": "«…fue el día en que yo morí». Y te estoy diciendo que la película acaba de empezar.",
+      "context": "Un niño cuida de su hermana pequeña durante los bombardeos de Kobe.",
+      "clip": "fireflies-rodrigo-llorando",
+      "startsAtSeconds": 3536,
+      "loudness": "7699840789998788888775789889889788688725542099936854898798988888587688889644459999984021089968788789799675458867898896989898688489878677787847400498879886898987889773977877858887577788754447777899877",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "Este niño tiene que cuidar de su hermanita, no vamos a decir mucho más. Pero las cosas se van descomponiendo de una forma terrible.",
+          "starts": [
+            0.02, 0.72, 1.31, 1.53, 1.65, 2.01, 2.08, 2.23, 2.63, 2.73, 2.94,
+            3.02, 3.29, 3.57, 4.44, 4.82, 5.18, 5.53, 5.63, 5.8, 6.79, 6.85,
+            6.96, 7.83
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Y los últimos minutos simplemente te rompen el alma en pedazos. Y al día siguiente, después de ver la película, estás duchándote y diciendo: «¿Y yo por qué estoy llorando?».",
+          "starts": [
+            8.94, 9.05, 9.29, 9.76, 11.07, 11.71, 11.95, 12.46, 12.95, 13.43,
+            13.73, 14.58, 14.66, 14.76, 14.87, 15.23, 15.49, 15.56, 15.65,
+            15.78, 16.11, 16.39, 17.14, 17.23, 17.41, 17.58, 17.71, 17.84,
+            17.94, 18.14
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:12477",
+      "context": "A Takahata, el director.",
+      "clip": "fireflies-arturo-perdonar",
+      "startsAtSeconds": 3360,
+      "loudness": "87989898766667887787766787579788545555445556647878965768785879488589889787538997532389677696767767687988688687666687987212889996879798686587788357287610968877697424",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "¡Takahata!",
+          "starts": [0.64]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "No te lo voy a perdonar jamás. No se puede hacer una película de animación… ¡De animación! Yo soy un niño.",
+          "starts": [
+            1.28, 1.39, 1.52, 1.68, 1.88, 1.95, 2.76, 4.79, 5.14, 5.38, 5.73,
+            5.99, 6.21, 6.88, 7.0, 8.43, 8.53, 9.18, 9.28, 9.51, 9.67
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Mira, ponte esta de dibujos animados, como La tumba de las luciérnagas, que te destroza la vida.",
+          "starts": [
+            10.0, 10.24, 10.63, 10.89, 11.0, 11.4, 12.24, 12.52, 12.67, 13.12,
+            13.2, 13.45, 14.39, 14.6, 14.85, 15.57, 15.78
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:12477",
       "context": "Le cuenta a Cansado, que no la ha visto, cómo empieza.",
       "clip": "fireflies-arturo-primera-frase",
-      "startsAtSeconds": 3569
-    },
-    {
-      "title": "movie:8392",
-      "host": "arturo-gonzalez-campos",
-      "text": "Yo con Totoro siento una sensación muy absurda, que es lo largos que me parecían los veranos cuando yo era niño.",
-      "context": "Para él, la película transmite sensaciones más que contar una historia.",
-      "clip": "totoro-arturo-veranos",
-      "startsAtSeconds": 4505
-    },
-    {
-      "title": "movie:8392",
-      "host": "juan-gomez-jurado",
-      "text": "Una de las mejores escenas de la historia del cine para mí: el momento de la parada de autobús.",
-      "context": "Satsuki espera el autobús con su hermana dormida y aparece Totoro.",
-      "clip": "totoro-juan-parada",
-      "startsAtSeconds": 4574
+      "startsAtSeconds": 3569,
+      "loudness": "688776797799587464088799673678688667867686998637728978677324477596100474988840011138789949977698676966877867788653000000000000100897578787888897798887787567967998888799878566359977832516299889799988866",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Te voy a decir la primera frase de la película. La primera frase de la película es este chavalillo diciendo:",
+          "starts": [
+            0.02, 0.15, 0.3, 0.38, 0.66, 0.77, 1.22, 2.18, 2.28, 2.4, 2.88,
+            2.98, 3.29, 3.57, 3.63, 3.73, 4.05, 4.17, 4.9, 7.01
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "«El día tal de tal de tal fue el día en que yo morí». ¿Vale? Y te estoy diciendo que la película acaba de empezar.",
+          "starts": [
+            8.29, 8.51, 8.79, 9.23, 9.33, 9.7, 9.79, 10.05, 10.25, 10.4, 10.54,
+            10.66, 10.77, 10.94, 12.97, 13.28, 13.35, 13.45, 13.69, 14.08,
+            14.18, 14.28, 14.62, 14.86, 14.92
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "O sea, está en momento buen rollo, todavía. Vale, pues de ahí va para abajo.",
+          "starts": [
+            15.25, 15.32, 15.44, 16.04, 16.26, 16.7, 16.92, 17.58, 18.73, 18.98,
+            19.25, 19.33, 19.56, 19.66, 19.75
+          ]
+        }
+      ]
     },
     {
       "title": "movie:11621",
-      "host": "arturo-gonzalez-campos",
-      "text": "«Si eres un cerdo y no vuelas, solo eres un cerdo». Esa frase me parece tan prodigiosa, me parece tan maravillosa, me parece tan gloriosa.",
+      "clip": "porco-rodrigo-favorita",
+      "startsAtSeconds": 4938,
+      "loudness": "79979978887785434446788878886688878878779767777888643566776200457767766775000989988877868867776654477665446654200767797889968987767778778837899889987450110289978999829899989987869888866978873588878",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "Esto de los favoritismos, muchas veces, no están relacionados directamente con la calidad. Esta película es una película de una calidad extraordinaria.",
+          "starts": [
+            0.19, 0.44, 0.52, 0.7, 2.03, 2.34, 2.97, 3.27, 3.47, 3.88, 4.23,
+            4.38, 4.47, 5.37, 6.27, 6.32, 6.36, 6.41, 6.45, 6.5, 6.62, 6.82
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Pero probablemente sea mi película favorita de Ghibli. La película que más me gustó cuando la vi, que me descubrió un mundo único. No había visto una animación tan bella nunca.",
+          "starts": [
+            7.72, 7.84, 8.19, 8.32, 8.42, 8.72, 10.6, 10.68, 11.31, 11.44,
+            11.83, 12.0, 12.4, 12.73, 13.06, 13.27, 13.36, 13.49, 13.6, 13.71,
+            14.23, 14.44, 14.68, 15.61, 16.15, 16.36, 16.67, 17.14, 17.74,
+            18.48, 19.16
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:11621",
       "context": "Cita la frase más conocida de la película.",
       "clip": "porco-arturo-cerdo",
-      "startsAtSeconds": 4754
+      "startsAtSeconds": 4754,
+      "loudness": "775766267777884455540110999999887788777765666565767587767676898867777666666667688879898889958887667486756676677557767678775886866656665986646699977979986779999999885376787778664",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Obra maestra que se llama Porco Rosso.",
+          "starts": [0.02, 0.42, 0.78, 0.87, 0.98, 1.16, 1.76]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "«Si eres un cerdo y no vuelas, solo eres un cerdo». Esa frase me parece tan prodigiosa, me parece tan maravillosa, me parece tan, tan, tan gloriosa.",
+          "starts": [
+            7.86, 8.02, 8.14, 8.27, 8.57, 8.64, 8.79, 9.07, 9.47, 9.74, 9.89,
+            10.29, 10.47, 10.81, 10.91, 11.25, 11.85, 14.16, 14.28, 14.63,
+            14.88, 15.62, 15.72, 16.04, 16.6, 16.93, 17.16
+          ]
+        }
+      ]
     },
     {
       "title": "movie:11621",
-      "host": "rodrigo-cortes",
-      "text": "Probablemente sea mi película favorita de Ghibli. La película que más me gustó cuando la vi, que me descubrió un mundo único. No había visto una animación tan bella nunca.",
-      "clip": "porco-rodrigo-favorita",
-      "startsAtSeconds": 4938
-    },
-    {
-      "title": "movie:11621",
-      "host": "juan-gomez-jurado",
-      "text": "Lo que de verdad importa es que Porco se ve a sí mismo como una persona que no merece compartir el mundo de los humanos.",
       "context": "Por qué el protagonista se convirtió en cerdo.",
       "clip": "porco-juan-levedad",
-      "startsAtSeconds": 5307
+      "startsAtSeconds": 5307,
+      "loudness": "9998866898898799857889888878888558878698988887798547599715747897376699288587889876688886400089588788887978628748817875995835779788772008898778688988767778888866884769675479884879688776740",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "text": "La película no tiene un conflicto real en ningún momento, es leve. Simplemente no está ocurriendo nada que pueda trascender o que pueda tener algún tipo de peso. No importa.",
+          "starts": [
+            0.02, 0.74, 1.22, 1.34, 1.49, 1.57, 2.02, 2.2, 2.27, 2.45, 2.74,
+            2.84, 3.18, 3.61, 3.7, 3.83, 4.2, 5.09, 5.2, 5.75, 6.48, 6.57, 6.68,
+            6.99, 7.4, 7.68, 7.92, 7.98, 8.27, 8.41
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Porque lo que de verdad importa es que Porco se ve a sí mismo como una persona que no merece compartir el mundo de los humanos.",
+          "starts": [
+            9.25, 9.59, 9.71, 9.85, 9.94, 10.15, 10.82, 11.04, 11.81, 12.3,
+            12.54, 12.63, 12.69, 12.83, 13.48, 13.69, 13.85, 14.24, 14.38,
+            14.58, 14.92, 15.36, 15.46, 15.71, 15.77, 15.93
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Por eso es ese autohechizo del que hablaba Rodrigo.",
+          "starts": [
+            16.24, 16.38, 16.73, 16.98, 17.16, 17.75, 17.84, 17.93, 18.21
+          ]
+        }
+      ]
     },
     {
       "title": "movie:15283",
-      "host": "rodrigo-cortes",
-      "text": "No diré que funcione particularmente como comedia, pero es de las más delirantes que he visto jamás.",
       "clip": "pompoko-rodrigo-delirante",
-      "startsAtSeconds": 5395
+      "startsAtSeconds": 5395,
+      "loudness": "89899698867797759889857771002232798857777788776778887888686988999610898272147874899898889887775879999887778888884002",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "Cuando pone en marcha Pom Poko hace una de las historias…",
+          "starts": [
+            0.02, 0.23, 0.45, 0.61, 0.93, 1.26, 1.58, 1.78, 1.91, 1.97, 2.13
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "No diré que funcione particularmente como comedia, pero es de las más delirantes que he visto jamás.",
+          "starts": [
+            3.23, 3.4, 3.56, 3.79, 4.01, 4.58, 4.8, 5.2, 5.35, 5.44, 5.51, 5.67,
+            5.9, 6.82, 6.91, 6.97, 7.43
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Es un falso documental, casi, ¿no?",
+          "starts": [8.0, 8.11, 8.18, 8.42, 8.92, 9.24]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "No sé si es un falso documental. No sé qué coño es.",
+          "starts": [
+            9.49, 9.6, 9.72, 9.78, 9.87, 9.97, 10.21, 10.49, 10.55, 10.66,
+            10.77, 11.14
+          ]
+        }
+      ]
     },
     {
       "title": "movie:15283",
-      "host": "rodrigo-cortes",
-      "text": "No es tan fácil poner para un niño de siete años de Wisconsin… la madre: «Mira, Juanito, mira esta película, que está muy bien, porque vas a ver que con las pelotas de los animales hacen unas cosas, unas transformaciones».",
       "context": "Los mapaches de la película se transforman usando los testículos.",
       "clip": "pompoko-rodrigo-wisconsin",
       "startsAtSeconds": 5541,
-      "before": [
+      "loudness": "899987788857868888476610558757677758885300059899868695899788487320009988979698999987976545889888774386999897787899997898897786887877778975676876764287888779897888885078888897885787988899868",
+      "lines": [
         {
           "host": "juan-gomez-jurado",
-          "text": "No ha conseguido trascender fronteras como otras películas del estudio Ghibli."
-        }
-      ],
-      "after": [
+          "text": "No ha conseguido trascender fronteras como otras películas del estudio Ghibli.",
+          "starts": [
+            0.02, 0.33, 0.47, 0.86, 1.33, 1.86, 2.61, 2.87, 3.28, 3.35, 3.64
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Es que no es tan fácil poner para un niño de siete años de Wisconsin… La madre: «Mira, Juanito, mira esta película, que está muy bien, porque vas a ver que con las pelotas de los animales hacen unas cosas, unas transformaciones».",
+          "starts": [
+            5.32, 5.41, 5.49, 5.56, 5.62, 5.78, 6.03, 6.84, 6.93, 7.05, 7.25,
+            7.31, 7.72, 7.97, 8.05, 9.01, 9.13, 9.36, 9.95, 10.26, 10.48, 10.68,
+            11.03, 11.11, 11.27, 11.48, 11.7, 11.92, 11.99, 12.05, 12.21, 12.32,
+            12.45, 12.58, 13.01, 13.08, 13.21, 14.82, 15.07, 15.29, 15.5, 15.64
+          ]
+        },
         {
           "host": "arturo-gonzalez-campos",
-          "text": "Te digo que es de las películas que mejor estamos vendiendo."
+          "text": "Te digo que es de las películas que mejor estamos vendiendo.",
+          "starts": [
+            16.6, 16.7, 16.88, 16.97, 17.14, 17.21, 17.31, 17.66, 17.78, 18.06,
+            18.41
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:81",
+      "context": "Sobre las heroínas de Miyazaki, citando al director.",
+      "clip": "nausicaa-arturo-salvador",
+      "startsAtSeconds": 2673,
+      "loudness": "99888886876868577887799932128576999323228975888763837987888787989850018878788767878889957501478997997678878779868868877998688768797886779898986757865275869887878713887896775787952563869777986006",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Yo le he leído frases de:",
+          "starts": [0.02, 0.15, 0.25, 0.31, 0.67, 1.09]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "«Yo he querido crear a mujeres que puedan tener un compañero, pero que no necesiten un salvador».",
+          "starts": [
+            1.21, 1.51, 1.59, 1.95, 2.79, 2.98, 3.98, 5.21, 5.53, 5.77, 5.97,
+            7.03, 7.26, 7.4, 7.56, 8.06, 8.17
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Eso lo comparas con La Bella Durmiente, o lo comparas con Blancanieves, o lo comparas con la animación que sí estábamos viendo en Occidente, y el cambio es brutal.",
+          "starts": [
+            9.28, 9.49, 9.59, 10.1, 10.33, 10.46, 10.72, 11.51, 11.64, 11.73,
+            12.2, 12.7, 13.35, 13.41, 13.47, 13.79, 13.96, 14.13, 14.98, 15.07,
+            15.28, 15.8, 16.42, 17.11, 17.94, 18.05, 18.14, 18.49, 18.64
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:81",
+      "context": "Miyazaki empezó la película sin haber terminado el manga.",
+      "clip": "nausicaa-juan-imperfecta",
+      "startsAtSeconds": 2369,
+      "loudness": "577775498878889998868856896589883689877788612430897799888845797988881565732747758776886768858898877586108996768889542210007986999899789867657788788898978988877876876820289977653699889886784877589789978988987889977847887207868877999778865",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Es un hombre que ha llevado la animación a niveles de expresividad alucinantes. Pero que, sin embargo, donde acaba fallando es en conseguir que sus historias estén acabadas de engarzar completamente. Y de hecho, esta es una de las que más se nota.",
+          "starts": [
+            0.02, 0.15, 0.67, 0.96, 1.11, 1.25, 1.61, 1.69, 2.33, 2.74, 3.09,
+            3.15, 3.58, 4.85, 4.99, 5.09, 5.24, 5.57, 5.91, 6.21, 6.94, 7.2,
+            7.45, 7.9, 8.05, 8.25, 8.7, 9.02, 9.59, 9.65, 10.81, 12.28, 12.4,
+            12.47, 12.88, 13.11, 13.25, 13.42, 13.48, 13.66, 13.85, 14.18, 14.29
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Es una gran película para mí, a mí me gusta mucho. Pero es imperfecta. Es imperfecta, entre otras cosas, porque ni siquiera sabía a dónde iba a llevar ese manga que iba escribiendo de una forma periódica.",
+          "starts": [
+            14.54, 14.64, 14.77, 14.96, 15.38, 15.54, 15.74, 15.8, 15.9, 16.03,
+            16.28, 16.94, 17.04, 17.12, 17.74, 17.82, 18.22, 18.36, 18.57,
+            18.85, 19.03, 19.14, 19.5, 19.86, 19.93, 20.16, 20.26, 20.32, 20.55,
+            20.73, 21.07, 21.28, 21.39, 22.17, 22.25, 22.36, 22.68
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:8392",
+      "clip": "totoro-arturo-veranos",
+      "startsAtSeconds": 4505,
+      "loudness": "8887898899498696589620026765357633878755777799421288767748665697547888787996210399788200588738888473988759778868956797737889885588884898689849879888761000977864139878999634788887796995856987982257869887888897888996688887768767789",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "La película no va tanto a buscar la historia que te quiere contar, sino a transmitirte sensaciones.",
+          "starts": [
+            0.02, 0.15, 0.61, 0.84, 1.0, 1.44, 1.54, 2.88, 3.13, 3.76, 3.87,
+            3.99, 4.2, 4.9, 5.13, 5.19, 5.77
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "O sea, yo con Totoro siento una sensación muy absurda, que es lo largos que me parecían los veranos cuando yo era niño.",
+          "starts": [
+            6.53, 6.59, 6.73, 6.85, 7.07, 7.87, 9.98, 10.14, 11.05, 11.25,
+            11.68, 11.8, 12.02, 12.28, 12.68, 12.87, 13.0, 13.53, 13.69, 14.03,
+            14.31, 14.46, 14.62
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Cuando tú te ibas del colegio y volvías, y en realidad había pasado un mes nada más, o dos meses, tres meses, lo que fuera.",
+          "starts": [
+            16.2, 16.39, 16.5, 16.62, 17.85, 18.01, 18.56, 18.69, 19.43, 19.52,
+            19.61, 19.87, 20.06, 20.39, 20.57, 20.8, 21.02, 21.36, 21.65, 21.81,
+            22.1, 22.3, 22.43, 22.56, 22.65
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:8392",
+      "clip": "totoro-juan-parada",
+      "startsAtSeconds": 4574,
+      "loudness": "48774898995488779986787799727776684477798679985685000168498984655795485348767888898107868766996656785820678398877779667668960128667888410779878897998840639887738979977876887677788778759783229306557794",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "O sea, hay una de las mejores escenas de la historia del cine para mí: el momento de la parada de autobús.",
+          "starts": [
+            0.02, 0.16, 0.52, 0.73, 1.23, 1.29, 1.44, 1.86, 2.23, 2.29, 2.35,
+            2.63, 2.72, 2.98, 3.2, 3.55, 3.65, 3.97, 4.04, 4.15, 4.45, 4.52
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Ese instante en el que Satsuki está sosteniendo a Mei, Mei se le resbala, aparece ese espíritu del bosque, aparece Totoro. Y de repente ella le alarga un paraguas, y cómo interactúa ese espíritu del bosque con ese regalo que acaba de recibir es asombroso.",
+          "starts": [
+            5.39, 5.55, 6.17, 6.28, 6.39, 6.5, 7.16, 7.37, 7.92, 8.18, 8.45,
+            8.71, 8.85, 8.97, 9.51, 10.47, 10.65, 11.08, 11.24, 11.56, 11.92,
+            12.69, 12.79, 12.9, 13.72, 13.99, 14.1, 14.47, 14.58, 15.22, 15.31,
+            15.59, 16.19, 16.33, 16.72, 16.85, 17.12, 17.26, 17.46, 17.82,
+            17.92, 18.18, 18.25, 18.98, 19.29
+          ]
         }
       ]
     },
     {
       "title": "movie:128",
-      "host": "rodrigo-cortes",
-      "text": "Esta es la película más perfecta y la que lleva más lejos el arte de la animación en toda la etapa Ghibli. De alguna manera, la que demuestra a dónde quería llegar Miyazaki.",
-      "clip": "mononoke-rodrigo-perfecta",
-      "startsAtSeconds": 5786
-    },
-    {
-      "title": "movie:4935",
-      "host": "rodrigo-cortes",
-      "text": "Es una película que tira bastante de ordenador. Eso se nota mucho, por ejemplo, en el movimiento del castillo ambulante, lo cual no es particularmente expresivo, no funciona muy bien.",
-      "context": "Sobre la animación por ordenador en el estudio.",
-      "clip": "howl-rodrigo-movimiento",
-      "startsAtSeconds": 5896
+      "context": "Sobre los personajes enfrentados de la película.",
+      "clip": "mononoke-juan-bandos",
+      "startsAtSeconds": 6064,
+      "loudness": "8979898268887688976778677757768696277772898773788987677797875861187998888878887430079777730100069898688687888876785358998787768898889729894077586753977999978887577950",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Lo lleva más lejos que nunca por una razón.",
+          "starts": [4.6, 4.77, 4.99, 5.16, 5.38, 5.48, 5.67, 5.78, 5.94]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Porque ninguno de los bandos tiene razón. Ninguno de los bandos consigue su propósito. Y todos los bandos estaban justificados. Y eso es precioso.",
+          "starts": [
+            6.5, 6.74, 7.26, 7.33, 7.54, 8.36, 8.66, 9.57, 9.9, 9.96, 10.09,
+            10.36, 10.75, 10.86, 11.68, 11.76, 12.03, 12.21, 12.51, 12.79,
+            13.49, 13.59, 13.74, 14.01
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Todos están equivocados. Muy difícil de conseguir.",
+          "starts": [14.45, 14.67, 14.92, 15.35, 15.46, 15.83, 15.9]
+        }
+      ]
     },
     {
       "title": "movie:128",
-      "host": "juan-gomez-jurado",
-      "text": "Ninguno de los bandos tiene razón. Ninguno de los bandos consigue su propósito. Y todos los bandos estaban justificados. Y eso es precioso.",
-      "context": "Sobre los personajes enfrentados de la película.",
-      "clip": "mononoke-juan-bandos",
-      "startsAtSeconds": 6064
+      "clip": "mononoke-rodrigo-perfecta",
+      "startsAtSeconds": 5786,
+      "loudness": "888795998404698499600798528848275100028888999989778848887748777988784988857466788899688784857788577869977857467501007777375600008738779898848775997667777276665000179867999887888886886320588766887888277667552",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Yo diría que esta es la película más perfecta y la que lleva más lejos el arte de la animación en toda la etapa Ghibli. De alguna manera, la que demuestra a dónde quería llegar Miyazaki en los ochenta.",
+          "starts": [
+            0.02, 0.11, 0.26, 0.33, 0.44, 0.6, 1.28, 2.14, 2.63, 3.87, 3.94,
+            4.04, 4.15, 4.39, 4.66, 5.03, 5.12, 5.39, 5.46, 5.52, 6.08, 6.2,
+            6.41, 6.59, 7.17, 7.76, 7.83, 8.06, 8.3, 8.41, 8.56, 9.17, 9.36,
+            9.62, 10.01, 10.36, 11.63, 11.76, 11.93
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Es absolutamente prodigiosa en términos técnicos. Si Nausicaä le había llevado nueve meses de realización, esta llevó tres años.",
+          "starts": [
+            12.83, 13.13, 13.9, 14.84, 14.94, 15.35, 16.27, 16.55, 16.83, 16.89,
+            17.04, 17.35, 17.7, 18.71, 18.79, 19.38, 19.58, 19.94, 20.26
+          ]
+        }
+      ]
     },
     {
       "title": "movie:129",
-      "host": "javier-cansado",
-      "text": "Yo pensaba que la película más bella que he visto en mi vida era Días del cielo, de Malick. Pero viendo ayer El viaje de Chihiro me volvió loco.",
       "context": "La vio el día antes de grabar.",
       "clip": "spirited-cansado-bella",
-      "startsAtSeconds": 6214
+      "startsAtSeconds": 6214,
+      "loudness": "36689868888798988577769887886479988788877876776567773878799776666871004666998877999998887777787779897788777985587542767999973888878877778678996887978787877478577987866521198488875997230589898899996888859799",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "Yo pensaba que la película más bella que he visto en mi vida era Días del cielo, de Malick. Pero viendo ayer El viaje de Chihiro me volvió loco.",
+          "starts": [
+            1.8, 1.98, 2.3, 2.38, 2.46, 2.68, 3.03, 3.3, 3.36, 3.42, 3.59, 3.69,
+            3.77, 3.86, 5.31, 5.48, 5.56, 5.93, 6.71, 7.48, 7.96, 8.19, 8.5,
+            9.71, 9.92, 10.12, 10.32, 10.44, 11.07
+          ]
+        },
+        {
+          "host": "javier-cansado",
+          "text": "O sea, me pareció algo… O sea, dura dos horitas, dos y cinco y diez, no me acuerdo. Y me cogió, me atrapó y ya no pude.",
+          "starts": [
+            11.46, 11.52, 11.65, 11.75, 12.01, 12.84, 12.9, 13.84, 14.45, 14.59,
+            14.96, 15.17, 15.62, 15.95, 16.03, 16.19, 16.26, 16.33, 17.42,
+            17.52, 17.68, 18.92, 19.06, 19.64, 19.72, 19.9, 20.06
+          ]
+        }
+      ]
     },
     {
       "title": "movie:129",
-      "host": "javier-cansado",
-      "text": "La sensación que tengo, del refractario que soy a la animación… Quizá empiece a ver Los Simpson a partir de ahora.",
+      "clip": "spirited-juan-imprescindible",
+      "startsAtSeconds": 6356,
+      "loudness": "98798788986977676587688488896126888667897656643663200079738637865874086368860588887998777568887758485989878587311198787766553124205984698979987887899830048879976778687377887775988776587767856",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Aparte de la inmensa belleza que tiene esa película, es una película imprescindible de la historia del cine, que es su estructura.",
+          "starts": [
+            0.02, 0.34, 0.4, 0.47, 1.11, 1.51, 1.59, 1.73, 1.88, 2.3, 2.4, 2.5,
+            3.17, 4.03, 4.1, 4.16, 4.49, 4.57, 5.42, 5.77, 6.05, 6.22
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Es la película donde creo que Miyazaki lleva al máximo toda su intencionalidad.",
+          "starts": [
+            6.9, 7.75, 7.97, 8.54, 9.04, 9.26, 9.38, 9.99, 10.38, 10.53, 11.37,
+            11.56, 11.71
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Él quiere recuperar la idea del sintoísmo, la idea de la antigua tradición japonesa.",
+          "starts": [
+            13.13, 13.41, 14.33, 15.38, 15.57, 15.88, 16.0, 16.78, 16.87, 17.12,
+            17.22, 17.37, 17.87, 18.46
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:129",
       "context": "De niño le daban miedo los dibujos animados.",
       "clip": "spirited-cansado-simpson",
-      "startsAtSeconds": 6328
-    },
-    {
-      "title": "movie:129",
-      "host": "juan-gomez-jurado",
-      "text": "La película donde creo que Miyazaki lleva al máximo toda su intencionalidad.",
-      "context": "Miyazaki recupera el sintoísmo y la antigua tradición japonesa.",
-      "clip": "spirited-juan-imprescindible",
-      "startsAtSeconds": 6356
+      "startsAtSeconds": 6328,
+      "loudness": "79696879777407588898247878855898868865373375666630031069987657888887288888978733837840001158887772739999777777677777666577522322166699899977666998689887645887767776667699665888967878985866576646237998998988888877546569746786786876777689987777",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "text": "Imagen tras imagen es algo sobrecogedoramente bello, o sea, es impresionante. Y, vamos, me ha marcado. De hecho, quizá…",
+          "starts": [
+            0.02, 0.44, 0.66, 1.3, 1.54, 2.51, 3.48, 3.76, 3.83, 3.98, 4.15,
+            6.14, 6.93, 7.24, 7.34, 7.4, 8.0, 8.06, 9.79
+          ]
+        },
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "La sensación que tengo, del refractario que soy a la animación… Quizá empiece a ver Los Simpson a partir de ahora.",
+          "starts": [
+            12.92, 13.02, 13.3, 13.39, 13.68, 14.05, 14.52, 14.61, 16.37, 16.43,
+            16.51, 17.07, 17.46, 18.2, 18.26, 18.32, 18.42, 18.74, 18.8, 19.03,
+            19.09
+          ]
+        }
+      ]
     },
     {
       "title": "movie:12429",
-      "host": "rodrigo-cortes",
-      "text": "Te limpia por dentro, te enfrenta a almas muy puras, y es muy difícil no ver con una sonrisa constante, pero además con una sonrisa realmente bonita.",
       "context": "Una de sus tres favoritas del estudio.",
       "clip": "ponyo-rodrigo-limpia",
-      "startsAtSeconds": 6627
+      "startsAtSeconds": 6627,
+      "loudness": "88989897887477388737787984777665678856133767989878998977884888577898669710079978788667774887776866488879954888989888877769777777581000199869498988667998877687776788888776985010",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Es una película que te limpia por dentro, que te enfrenta a almas muy puras y que es muy difícil no ver con una sonrisa constante, pero además con una sonrisa realmente bonita.",
+          "starts": [
+            0.02, 0.16, 0.28, 1.45, 1.87, 1.95, 2.6, 2.77, 3.2, 3.28, 4.1, 4.87,
+            5.01, 5.52, 5.8, 6.29, 6.36, 6.45, 6.53, 6.7, 7.53, 7.71, 7.84,
+            8.03, 8.31, 9.15, 9.87, 9.98, 10.21, 10.29, 10.6, 11.13, 11.74
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Esas veces que notas que alguien te está tocando en sitios donde hacía tiempo que nadie hurgaba.",
+          "starts": [
+            12.14, 12.37, 12.59, 12.71, 13.46, 13.54, 13.71, 13.79, 14.12,
+            14.53, 14.6, 14.92, 15.38, 15.67, 16.02, 16.14, 16.74
+          ]
+        }
+      ]
     },
     {
       "title": "movie:4935",
-      "host": "arturo-gonzalez-campos",
-      "text": "Es otra maravilla, es una auténtica delicia. Aunque es verdad que, claro, cuando vienes de Chihiro y cuando vienes de Mononoke es muy difícil continuar la burrada que has visto. La burrada visual.",
-      "context": "Vio seguidas las películas del estudio para preparar el programa.",
       "clip": "howl-arturo-dificil",
-      "startsAtSeconds": 6746
+      "startsAtSeconds": 6746,
+      "loudness": "788989878689877668977769775985868978899388647873887876989985516610084978987777859575268775476867897978776000343542569777899877597655896897388447885788884102005888978988788857887878740002778767775777577787884757688887897736667786898778530",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Es otra maravilla, es una auténtica delicia. Aunque es verdad que, claro, cuando vienes de Chihiro y cuando vienes de Mononoke es muy difícil continuar la burrada que has visto, ¿no? La burrada visual.",
+          "starts": [
+            0.02, 0.17, 0.4, 1.41, 1.65, 1.85, 2.41, 2.97, 3.36, 3.53, 3.91,
+            4.79, 5.01, 5.35, 5.7, 6.2, 6.7, 6.82, 7.21, 7.48, 7.54, 8.23, 8.51,
+            8.8, 9.21, 9.83, 11.71, 12.65, 12.76, 12.92, 13.2, 13.31, 13.4,
+            13.72
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Sobre todo si te metes en vena todo el Ghibli así seguido, como por lo menos yo he hecho ahora mismo.",
+          "starts": [
+            14.28, 14.48, 14.66, 14.81, 14.94, 16.24, 16.47, 16.77, 17.07,
+            20.08, 20.7, 20.99, 21.75, 22.11, 22.2, 22.28, 22.46, 22.63, 22.69,
+            22.9, 23.12
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:4935",
+      "context": "Sobre la animación por ordenador en el estudio.",
+      "clip": "howl-rodrigo-movimiento",
+      "startsAtSeconds": 5896,
+      "loudness": "889889985998878689776988747868778999747988972000079999879889978569878766688865267988965898487987676101117578988778878758888889886888898760000889999752098889997858488766898897100",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "Yo creo que eso nunca favoreció particularmente a la Ghibli. Eso se nota más en la siguiente película, El castillo ambulante, por ejemplo,",
+          "starts": [
+            0.02, 0.13, 0.28, 0.37, 0.51, 0.8, 1.32, 2.18, 2.67, 2.76, 3.12,
+            3.72, 3.9, 4.14, 4.96, 5.15, 5.44, 5.78, 6.05, 6.16, 6.58, 7.07,
+            7.22
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "que es una película que tira bastante de ordenador. Eso se nota mucho, por ejemplo, en el movimiento del castillo ambulante, lo cual no es particularmente expresivo, no funciona muy bien.",
+          "starts": [
+            7.91, 7.99, 8.07, 8.19, 8.49, 8.62, 8.88, 9.37, 9.43, 10.58, 10.72,
+            10.79, 11.0, 11.24, 11.35, 11.61, 11.87, 12.11, 12.6, 12.69, 13.12,
+            14.13, 14.24, 14.48, 14.65, 15.1, 15.91, 16.48, 16.57, 16.98, 17.16
+          ]
+        }
+      ]
     },
     {
       "title": "movie:37933",
-      "host": "arturo-gonzalez-campos",
-      "text": "Miyazaki le echa la bronca, porque dice el hijo: «Papá, yo también quiero dirigir». Y hace semejante truño. Y le dice Miyazaki: «La última vez que te dejo el coche».",
       "context": "La dirigió Goro, el hijo de Miyazaki.",
       "clip": "earthsea-arturo-hijo",
       "startsAtSeconds": 6999,
-      "after": [
+      "loudness": "977787798928500992046666956869796886600000001889868747887668798998787755276977779787688866851188878788589997898932578886878500077878787878985786687684611834565689999888257988975995699987887775013076652266",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Por ejemplo, que es la que hace que Miyazaki se enfade con su hijo. Cuidado, o sea,",
+          "starts": [
+            0.02, 0.13, 0.49, 0.58, 0.66, 0.78, 0.93, 1.53, 1.96, 2.65, 2.79,
+            3.08, 3.24, 3.39, 4.49, 4.88, 4.94
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Miyazaki le echa la bronca, porque dice el hijo: «Papá, yo también quiero dirigir». Y hace semejante truño. Y le dice Miyazaki: «La última vez que te dejo el coche».",
+          "starts": [
+            5.69, 6.12, 6.2, 6.4, 6.51, 6.77, 7.32, 7.53, 7.61, 7.82, 8.1, 8.21,
+            8.45, 8.68, 10.94, 11.01, 11.33, 11.9, 12.72, 12.85, 12.98, 13.36,
+            13.74, 13.87, 14.27, 14.35, 14.45, 14.57, 14.7, 14.76
+          ]
+        },
         {
           "host": "juan-gomez-jurado",
-          "text": "Es un poco: si no sabes torear, ¿para qué te metes?"
+          "text": "Es un poco: si no sabes torear, Manolete, ¿para qué te metes?",
+          "starts": [
+            16.06, 16.19, 16.28, 16.53, 17.31, 17.56, 17.97, 18.78, 19.59,
+            19.69, 19.78, 19.9
+          ]
         }
       ]
     },
     {
       "title": "movie:149870",
-      "host": "arturo-gonzalez-campos",
-      "text": "El viento se levanta es una preciosidad, es un bofetón visual y es, sin duda, la vida de Miyazaki. Ahí está todo.",
-      "context": "Miyazaki había anunciado que sería su última película.",
       "clip": "windrises-arturo-vida",
-      "startsAtSeconds": 7132
+      "startsAtSeconds": 7132,
+      "loudness": "77787788699768768667969966276777689301897759641566699848988775759979876569898675789840016877988637850055677888774656567678646755247746046079602668998116735788876988767996698231018788994777777989987859698787898814",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Cuando Miyazaki dijo que El viento se levanta iba a ser su última película… Ahora se habla de que a lo mejor vuelve, no se sabe, está un poco ahí, pero nos deja una obra maestra.",
+          "starts": [
+            0.02, 0.21, 0.68, 1.26, 1.38, 1.56, 1.79, 1.9, 2.25, 2.34, 2.4,
+            2.54, 2.75, 3.04, 5.04, 5.37, 5.58, 5.85, 5.92, 6.0, 6.08, 6.17,
+            6.39, 6.91, 7.06, 7.2, 8.79, 8.99, 9.05, 9.28, 9.72, 10.33, 10.51,
+            10.69, 10.82, 11.06
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "El viento se levanta es una preciosidad, es un bofetón visual y es, sin duda, la vida de Miyazaki. Ahí está todo.",
+          "starts": [
+            11.69, 11.8, 11.97, 12.07, 12.33, 12.45, 13.16, 15.43, 15.57, 15.76,
+            16.45, 17.02, 17.17, 17.71, 18.03, 19.07, 19.2, 19.47, 19.56, 20.17,
+            20.32, 20.55
+          ]
+        }
+      ]
     }
   ]
 }
