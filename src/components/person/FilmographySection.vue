@@ -1,7 +1,8 @@
 <script setup lang="ts">
 import { computed, onBeforeUnmount, ref, watch } from "vue";
 import type { FilmographyView } from "@/shared/types/metadata";
-import FilmographyCard from "@/components/media/FilmographyCard.vue";
+import PosterCard from "@/components/media/PosterCard.vue";
+import SectionTitle from "@/components/ui/SectionTitle.vue";
 
 const props = defineProps<{ department: string; items: FilmographyView[]; clamped: boolean }>();
 
@@ -50,12 +51,12 @@ onBeforeUnmount(() => observer?.disconnect());
 
 <template>
   <section class="flex flex-col gap-4">
-    <h2 class="text-sm font-mono text-fg-muted">{{ heading }}</h2>
+    <SectionTitle>{{ heading }}</SectionTitle>
     <div
       class="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 gap-x-4 gap-y-5"
       :class="{ 'two-rows': folded }"
     >
-      <FilmographyCard v-for="f in visible" :key="f.key" v-bind="f" />
+      <PosterCard v-for="f in visible" :key="f.key" v-bind="f" />
     </div>
     <div v-if="hasMore" ref="sentinel" class="h-px" aria-hidden="true" />
     <button

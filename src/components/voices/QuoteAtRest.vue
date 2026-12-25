@@ -20,7 +20,7 @@ const turns = computed(() => {
 <template>
   <div class="flex flex-col gap-3">
     <div v-for="(turn, index) in turns" :key="index" class="flex flex-col items-start gap-1">
-      <SpeakerName :speaker="turn.speaker" />
+      <SpeakerName v-if="turns.length > 1" :speaker="turn.speaker" />
       <blockquote :lang="language" class="text-pretty font-sans text-lg leading-snug text-fg">
         {{ turn.text }}
       </blockquote>

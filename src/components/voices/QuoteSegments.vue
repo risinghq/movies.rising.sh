@@ -24,7 +24,9 @@ function playedPart(position: number): number {
 <style scoped>
 .segments {
   display: flex;
-  gap: 0.25rem;
+  flex: 1;
+  /* Narrower where the bar is short, so many quotes still read as a line. */
+  gap: min(0.25rem, 1.2%);
 }
 
 .segment {

@@ -1,6 +1,8 @@
 <script setup lang="ts">
 import { computed } from "vue";
 import type { Props } from "./index.server";
+import PageTitle from "@/components/ui/PageTitle.vue";
+import SectionTitle from "@/components/ui/SectionTitle.vue";
 import OpinionList from "@/components/voices/OpinionList.vue";
 import VoiceRows from "@/components/voices/VoiceRows.vue";
 
@@ -15,21 +17,21 @@ const sections = computed(() =>
 </script>
 
 <template>
-  <main class="container w-full flex-1 flex flex-col gap-10 py-8 font-mono sm:py-12">
-    <div class="flex flex-col gap-2">
-      <h1 class="text-lg text-fg">explore</h1>
-      <p class="text-sm text-fg-muted">
+  <main class="container flex flex-1 flex-col gap-10 pt-4 pb-10 sm:pt-8 sm:pb-16">
+    <header class="flex flex-col gap-1.5 sm:gap-2">
+      <PageTitle>explore</PageTitle>
+      <p class="font-mono text-xs text-fg-muted sm:text-[0.8125rem]">
         find your next film through the shows and people who talk about them.
       </p>
-    </div>
+    </header>
 
-    <section v-if="opinions.length" class="flex flex-col gap-6">
-      <h2 class="text-sm text-fg-muted">what they say</h2>
+    <section v-if="opinions.length" class="flex flex-col gap-4">
+      <SectionTitle>what they say</SectionTitle>
       <OpinionList :opinions="opinions" />
     </section>
 
     <section v-for="section in sections" :key="section.name" class="flex flex-col gap-4">
-      <h2 class="text-sm text-fg-muted">{{ section.name }}</h2>
+      <SectionTitle>{{ section.name }}</SectionTitle>
       <VoiceRows :voices="section.voices" />
     </section>
   </main>

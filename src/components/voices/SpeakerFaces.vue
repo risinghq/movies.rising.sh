@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed } from "vue";
 import type { SpokenLine } from "@/domain/voices/quotes";
+import SpeakerName from "./SpeakerName.vue";
 
 const props = defineProps<{
   lines: readonly SpokenLine[];
@@ -18,42 +19,66 @@ const faces = computed(() => {
   const speakers = new Map(props.lines.map((line) => [nameOf(line), line.speaker]));
   return [...speakers].map(([name, speaker]) => ({ name, speaker, isLit: litNames.has(name) }));
 });
+const litFaces = computed(() => faces.value.filter((face) => face.isLit));
 </script>
 
 <template>
-  <!-- The names beside the words link to the same pages. -->
-  <div class="faces" aria-hidden="true">
-    <component
-      :is="face.speaker ? 'a' : 'span'"
-      v-for="face in faces"
-      :key="face.name"
-      :href="face.speaker?.href"
-      :title="face.speaker?.name"
-      tabindex="-1"
-      class="face"
-      :class="{ lit: face.isLit, speaking: face.isLit && spokenLine }"
-      :style="{ '--loudness': face.isLit && spokenLine ? loudness : 0 }"
-    >
-      <img v-if="face.speaker" :src="face.speaker.face" alt="" width="72" height="72" />
-      <span v-else class="unknown"><span class="i-lucide:user-round size-7" /></span>
-    </component>
+  <div class="speakers">
+    <!-- The names link to the same pages. -->
+    <div class="faces" aria-hidden="true">
+      <component
+        :is="face.speaker ? 'a' : 'span'"
+        v-for="face in faces"
+        :key="face.name"
+        :href="face.speaker?.href"
+        :title="face.speaker?.name"
+        tabindex="-1"
+        class="face"
+        :class="{ lit: face.isLit, speaking: face.isLit && spokenLine }"
+        :style="{ '--loudness': face.isLit && spokenLine ? loudness : 0 }"
+      >
+        <img v-if="face.speaker" :src="face.speaker.face" alt="" width="72" height="72" />
+        <span v-else class="unknown"><span class="i-lucide:user-round size-1/2" /></span>
+      </component>
+    </div>
+
+    <div class="names">
+      <SpeakerName v-for="face in litFaces" :key="face.name" :speaker="face.speaker" />
+    </div>
   </div>
 </template>
 
 <style scoped>
+.speakers {
+  display: flex;
+  flex-direction: var(--speakers-direction, row);
+  align-items: var(--speakers-align, center);
+  gap: 0.75rem;
+}
+
 .faces {
   display: flex;
-  gap: 1.25rem;
+  flex: none;
+  gap: 0.625rem;
   /* Room for the ring at its widest, above and below. */
-  padding-block: 0.5rem;
+  padding-block: 0.375rem;
+}
+
+.names {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  min-inline-size: 0;
+  font-family: var(--font-mono, monospace);
+  line-height: 1.4;
 }
 
 .face {
   position: relative;
   isolation: isolate;
   flex: none;
-  inline-size: var(--face-size, 4.5rem);
-  block-size: var(--face-size, 4.5rem);
+  inline-size: var(--face-size, 3rem);
+  block-size: var(--face-size, 3rem);
   border-radius: 50%;
 }
 

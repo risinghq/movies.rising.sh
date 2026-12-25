@@ -3,8 +3,9 @@ import { onMounted, ref, useId } from "vue";
 import type { HeardQuote } from "@/domain/voices/quotes";
 import type { QuoteSequence } from "@/composables/useQuoteSequence";
 import { tmdbImage } from "@/shared/tmdb-image";
-import QuoteControls from "./QuoteControls.vue";
+import PlayButton from "./PlayButton.vue";
 import QuoteSegments from "./QuoteSegments.vue";
+import QuoteStep from "./QuoteStep.vue";
 import SpokenQuote from "./SpokenQuote.vue";
 
 defineProps<{
@@ -17,7 +18,7 @@ defineProps<{
 const emit = defineEmits<{ close: []; next: [] }>();
 
 const dialog = ref<HTMLDialogElement | null>(null);
-const controls = ref<InstanceType<typeof QuoteControls> | null>(null);
+const playButton = ref<InstanceType<typeof PlayButton> | null>(null);
 const titleId = useId();
 
 function close() {
@@ -32,7 +33,7 @@ function goToNextFilm() {
 
 onMounted(() => {
   dialog.value?.showModal();
-  controls.value?.focus();
+  playButton.value?.focus();
 });
 </script>
 
@@ -59,7 +60,7 @@ onMounted(() => {
         <SpokenQuote :sequence="sequence" :quotes="quotes" :language="language" />
       </div>
 
-      <footer class="flex flex-col items-center gap-3">
+      <footer class="flex flex-col items-center gap-3 font-mono">
         <p role="status" class="text-xs text-fg-muted">
           {{ sequence.state === "failed" ? "the clip did not load" : "" }}
         </p>
@@ -71,12 +72,17 @@ onMounted(() => {
         >
           next: {{ nextFilm }}
         </button>
-        <QuoteControls
-          ref="controls"
-          :sequence="sequence"
-          :film-title="film.title"
-          @toggle="sequence.toggle"
-        />
+        <div class="flex items-center gap-2">
+          <QuoteStep v-if="sequence.count > 1" :sequence="sequence" to="previous" />
+          <PlayButton
+            ref="playButton"
+            :sequence="sequence"
+            :film-title="film.title"
+            class="play focus-ring"
+            @click="sequence.toggle"
+          />
+          <QuoteStep v-if="sequence.count > 1" :sequence="sequence" to="next" />
+        </div>
       </footer>
     </div>
   </dialog>
@@ -96,6 +102,8 @@ onMounted(() => {
   --phrase-size: clamp(1.625rem, 1rem + 3.2vw, 2.25rem);
   --phrase-lines: 3;
   --face-size: 5.5rem;
+  --speakers-direction: column;
+  --speakers-align: start;
 
   position: fixed;
   inset: 0;
@@ -140,10 +148,23 @@ onMounted(() => {
   padding-inline: 0.75rem;
 }
 
+.play {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-inline-size: 8.75rem;
+  block-size: 2.75rem;
+  border-radius: 0.375rem;
+  background: var(--fg);
+  color: var(--bg);
+  font-size: 0.8125rem;
+}
+
 .next {
   min-block-size: 2.75rem;
   border: 1px solid oklch(1 0 0 / 0.35);
-  border-radius: 999px;
+  border-radius: 0.375rem;
   padding: 0.5rem 1.25rem;
   font-size: 0.8125rem;
 }

@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed, onMounted, ref } from "vue";
 import { Link } from "@void/vue";
+import PageTitle from "@/components/ui/PageTitle.vue";
 import type { TitleTracker } from "@/composables/useTitleTracker";
 import type { MediaSummary } from "@/shared/catalog";
 import { yearOf } from "@/shared/format-media";
@@ -63,14 +64,12 @@ onMounted(() => {
     </div>
 
     <div class="flex flex-col gap-1.5 sm:gap-2 min-w-0 self-end sm:self-start">
-      <h1
-        class="font-mono text-[1.375rem] sm:text-[2rem] font-semibold leading-[1.15] sm:leading-[1.1] sm:tracking-[-0.01em] break-words"
-      >
+      <PageTitle>
         <Link v-if="page !== 'overview'" :href="`/media/${media.slug}`" class="hover:text-accent">
           {{ media.title }}
         </Link>
         <span v-else>{{ media.title }}</span>
-      </h1>
+      </PageTitle>
       <p v-if="meta.length" class="font-mono text-xs sm:text-[0.8125rem] text-fg-muted">
         {{ meta.join(" · ") }}
       </p>
