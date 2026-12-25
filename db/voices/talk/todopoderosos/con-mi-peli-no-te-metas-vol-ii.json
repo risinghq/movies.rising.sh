@@ -1,0 +1,1724 @@
+{
+  "durationSeconds": 7678,
+  "hosts": [
+    "arturo-gonzalez-campos",
+    "rodrigo-cortes",
+    "juan-gomez-jurado",
+    "javier-cansado"
+  ],
+  "quotes": [
+    {
+      "title": "movie:72899",
+      "clip": "pasion-cansado-titulo",
+      "startsAtSeconds": 670,
+      "loudness": "968983026878789846998877877476667755889877679899898968888888868698997888887888788777777888989958878778887878778688877766641",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "¿Por qué destaco en la… ¿Cómo se llama la película? «La pasión de vivir».",
+          "starts": [
+            0.02, 0.15, 0.93, 1.75, 2.3, 2.8, 2.93, 3.05, 3.11, 3.18, 3.43,
+            3.72, 3.79, 3.98
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "¿Por qué destacas una película de la que no recuerdas el título, Javier Cansado? Que le ha marcado para toda la vida, por otro lado.",
+          "starts": [
+            6.5, 6.56, 6.68, 7.13, 7.29, 7.68, 7.75, 7.85, 7.96, 8.12, 8.53,
+            8.63, 9.41, 9.79, 10.18, 10.27, 10.39, 10.45, 10.95, 11.15, 11.39,
+            11.51, 11.76, 11.89, 12.1
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:72899",
+      "clip": "pasion-arturo-titulo",
+      "startsAtSeconds": 685,
+      "loudness": "8898979879888899989888866877898988898897100588697979887998988888899865487643",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Tengo que decir que el título en español es regulero. O sea, «La pasión de vivir» se podía llamar casi cualquier película del universo.",
+          "starts": [
+            0.02, 0.17, 0.3, 0.54, 0.63, 0.73, 1.06, 1.2, 1.75, 1.91, 2.38,
+            2.44, 2.59, 2.67, 2.94, 3.01, 3.23, 3.36, 3.66, 4.37, 4.63, 5.05,
+            6.36, 6.5
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:72899",
+      "context": "Después de que Cansado imite el acento ruso",
+      "clip": "pasion-rodrigo-petersburgo",
+      "startsAtSeconds": 624,
+      "loudness": "888979898999888888888961868888887888839888898777651",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "A lo mejor tú un poquito más de San Petersburgo, lo que nos has puesto más de Moscú, pero muy bien.",
+          "starts": [
+            0.02, 0.1, 0.16, 0.45, 0.6, 0.67, 0.99, 1.24, 1.3, 1.5, 2.39, 2.54,
+            2.74, 2.89, 2.99, 3.31, 3.49, 3.55, 3.99, 4.2, 4.36
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Es más moscovita.",
+          "starts": [4.56, 4.71, 4.9]
+        }
+      ]
+    },
+    {
+      "title": "movie:72899",
+      "context": "Sobre Ken Russell",
+      "clip": "pasion-rodrigo-esteta",
+      "startsAtSeconds": 1238,
+      "loudness": "777899899898500007988887978889897888999877799987778872887650",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "En general solía ser un esteta muy excesivo y bastante pesado.",
+          "starts": [
+            0.02, 0.13, 0.58, 0.92, 1.76, 2.18, 2.79, 3.17, 3.84, 3.95, 4.77
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:72899",
+      "context": "Sobre Ken Russell",
+      "clip": "pasion-cansado-planos",
+      "startsAtSeconds": 1278,
+      "loudness": "888998888879876733745599799988884279898978999878989789787775202887640",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "Concatenaba planos que decías: ¿pero para qué? O sea, una velocidad, de pronto la cámara se movía, de pronto era un plano estático.",
+          "starts": [
+            0.02, 0.55, 1.02, 1.13, 1.77, 1.91, 2.11, 2.39, 2.46, 2.57, 2.78,
+            3.45, 3.51, 3.71, 3.79, 4.04, 4.16, 4.67, 4.75, 4.99, 5.09, 5.19,
+            5.41
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:72899",
+      "clip": "pasion-arturo-gafapasta",
+      "startsAtSeconds": 1307,
+      "loudness": "897889999888586889882789987898998987888879898888778710788885018999888988888788876899876627618968999788888678666676425996043",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Y a mí no me disgustó. Es verdad que seguramente si la veo ahora ya ha pasado demasiado tiempo y se ha quedado la cosa un poco rara. A mí me pareció que estaba bien, pero también estaba yo en una época como gafapasta.",
+          "starts": [
+            0.02, 0.35, 0.47, 0.64, 0.8, 0.95, 1.48, 1.61, 1.85, 2.1, 2.59,
+            2.68, 2.78, 2.91, 3.22, 3.4, 3.46, 3.73, 4.06, 4.33, 4.39, 4.47,
+            4.53, 4.75, 4.84, 5.42, 5.51, 5.77, 6.93, 6.99, 7.09, 7.15, 7.93,
+            8.01, 8.25, 8.86, 9.17, 9.36, 9.59, 9.69, 9.76, 9.89, 10.16, 10.86
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:72899",
+      "clip": "pasion-rodrigo-opinion",
+      "startsAtSeconds": 1454,
+      "loudness": "8898988996899988889858875778997478794877898999728789888765777000000088879999999997579988699899889999775788799887899598878837730000000",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "La mayor parte de la gente hablamos de cosas sobre las que no sabemos. Así que repetimos la opinión de alguien. Copiamos y pegamos una opinión ajena, nos sentimos confortables porque sabemos que no nos lo estamos jugando.",
+          "starts": [
+            0.02, 0.13, 0.49, 0.75, 0.81, 0.91, 1.15, 1.48, 1.56, 2.06, 2.26,
+            2.42, 2.53, 2.64, 3.19, 3.44, 3.75, 4.28, 4.78, 5.24, 5.33, 7.02,
+            7.53, 7.59, 8.28, 8.71, 9.06, 9.32, 9.41, 10.32, 10.99, 11.2, 11.52,
+            11.63, 11.71, 11.84, 11.91, 12.25
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:72899",
+      "context": "Sobre Bach",
+      "clip": "pasion-rodrigo-bach",
+      "startsAtSeconds": 1501,
+      "loudness": "98898988506878998687788888884777898888888888895000058889887976785878999998887868888777500002187899898789988887769876798898989985887899706867789870000022",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "En su época sí tenía reconocimiento, pero no era considerado uno de los grandes. Y si no lo rescata Mendelssohn, la figura de Bach se habría disuelto. Ahora lo consideramos uno de los tres nombres intocables.",
+          "starts": [
+            0.02, 0.11, 0.36, 1.04, 1.24, 1.66, 2.92, 3.12, 3.34, 3.47, 3.83,
+            4.0, 4.07, 4.26, 5.17, 6.47, 6.69, 6.86, 7.42, 7.98, 9.29, 9.39,
+            9.76, 9.85, 10.12, 10.23, 11.03, 11.6, 11.73, 11.82, 12.36, 12.51,
+            12.58, 12.75, 13.04, 13.66
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:72899",
+      "context": "Sobre los secadores de manos",
+      "clip": "pasion-juan-secadores",
+      "startsAtSeconds": 1569,
+      "loudness": "8889898878798850960689697787720798583899898720100000000898897899887987887998788879989688887898868888878756665551",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Los secadores de los servicios recogen el aire. Y entonces están cogiendo todos los gérmenes del aire y te los están lanzando a las manos.",
+          "starts": [
+            0.02, 0.13, 0.53, 0.6, 0.73, 2.04, 3.72, 3.89, 5.51, 5.63, 6.51,
+            6.83, 7.25, 7.49, 7.63, 8.09, 8.21, 8.57, 8.68, 8.79, 8.97, 9.33,
+            9.92, 9.98, 10.16
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:72899",
+      "context": "Sobre los secadores de manos",
+      "clip": "pasion-rodrigo-record",
+      "startsAtSeconds": 1587,
+      "loudness": "69949987997679789720058899982000000798888899988988584887988988710879896888888787878887888870010687968688998988879850040400",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "El récord mundial de mantenimiento de manos bajo un secador de manos, antes de frotárselas en el pantalón directamente, está en cinco segundos dos décimas.",
+          "starts": [
+            0.76, 1.3, 2.18, 3.61, 3.77, 4.56, 4.65, 5.12, 5.33, 5.4, 5.82, 5.9,
+            6.51, 6.87, 6.98, 7.79, 7.87, 7.97, 8.39, 9.59, 9.98, 10.09, 10.39,
+            10.85, 11.02
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:205321",
+      "clip": "sharknado-rodrigo-prestigio",
+      "startsAtSeconds": 1723,
+      "loudness": "99997899787896978484986108889885887888899886776773303788653",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Pongo mi discutible prestigio en juego. Defiendo que es una película muy bien hecha por muchas razones.",
+          "starts": [
+            0.02, 0.51, 0.72, 1.33, 1.83, 1.92, 2.54, 3.11, 3.22, 3.31, 3.44,
+            3.79, 3.97, 4.13, 4.32, 4.48, 4.78
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:205321",
+      "clip": "sharknado-juan-premisa",
+      "startsAtSeconds": 1823,
+      "loudness": "58889898799898627699888688899869897169878997978979700000008889896598978988898887100089839987877859998485999689988847989855897988788978768888788930098986899656100454",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Contar la historia de lo que ocurriría si un tornado se metiera dentro del mar y arrastrara a todos los tiburones del mar dentro del tornado, y entonces fuera un tornado hecho por tiburones.",
+          "starts": [
+            0.02, 0.55, 0.69, 1.8, 2.03, 2.17, 2.28, 3.06, 5.82, 5.94, 6.57,
+            6.79, 7.24, 7.54, 7.68, 8.44, 9.14, 10.21, 10.32, 10.61, 10.73,
+            11.57, 11.74, 12.25, 12.57, 12.69, 12.95, 13.21, 13.55, 13.77, 13.9,
+            14.73, 15.0, 15.15
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:205321",
+      "context": "Sobre cómo traducir el título",
+      "clip": "sharknado-juan-tiburonado",
+      "startsAtSeconds": 1847,
+      "loudness": "99898994887199999885108899997878998689899697898987798887768879994245967530",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Tornado de tiburones, «Tiburonado» sería. «Tiburonado» es, perdóname, muchísimo mejor que «Sharknado».",
+          "starts": [
+            0.02, 0.91, 1.56, 2.22, 3.0, 3.57, 4.07, 4.15, 4.87, 5.51, 5.73,
+            6.58
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:205321",
+      "clip": "sharknado-arturo-humana",
+      "startsAtSeconds": 1874,
+      "loudness": "9799999987868657645988986288899988798877884860067750",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "La historia humana es estremecedora, la verdad. Sí, sí, sí. Lo que se recuerda, lo que queda al final.",
+          "starts": [
+            0.02, 0.08, 0.39, 0.86, 1.03, 1.71, 1.81, 2.14, 2.57, 2.79, 3.05,
+            3.14, 3.22, 3.34, 3.77, 3.84, 3.95, 4.15, 4.22
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:205321",
+      "context": "Sobre las copias de la productora Asylum",
+      "clip": "sharknado-rodrigo-hacendado",
+      "startsAtSeconds": 1985,
+      "loudness": "88889968888898988778780779988788999867899878789888999998885000007868998958898879830000799899889989877888887957878887689878858876647674888998687765545543310014889989730000689999988876158887434000352",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Que se espera que van a ser un gran éxito, haciendo la versión de Hacendado, la marca blanca, muy, muy, muy rápido. Para poder llegar al videoclub unas semanas antes del estreno de la película y tratar de confundir así a los clientes menos avisados.",
+          "starts": [
+            0.02, 0.13, 0.26, 0.62, 0.78, 0.91, 0.97, 1.17, 1.46, 1.67, 2.31,
+            2.74, 2.88, 3.32, 3.51, 4.14, 4.25, 4.54, 4.86, 5.09, 5.23, 5.43,
+            6.46, 6.63, 6.93, 7.32, 7.51, 8.66, 8.93, 9.36, 9.71, 9.84, 10.19,
+            10.26, 10.36, 10.91, 10.98, 11.29, 11.37, 11.92, 12.37, 12.45, 15.8,
+            17.07, 18.37
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:205321",
+      "context": "Sobre las copias de la productora Asylum",
+      "clip": "sharknado-rodrigo-sirenita",
+      "startsAtSeconds": 2019,
+      "loudness": "888388889989899988989898898887198888786888999868787888999746565366864",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Cuando la madre compraba la sirenita a la niña y la niña decía \"esto es una mierda\", y es porque era una mierda.",
+          "starts": [
+            0.41, 0.6, 0.72, 0.99, 1.45, 1.58, 2.22, 2.28, 2.4, 3.1, 3.2, 3.31,
+            3.54, 3.77, 3.94, 4.03, 4.17, 4.67, 4.77, 4.87, 5.12, 5.21, 5.38
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:205321",
+      "context": "Sobre la productora Asylum",
+      "clip": "sharknado-rodrigo-terremoto",
+      "startsAtSeconds": 2077,
+      "loudness": "798888867668659974000008988898999588989869885766055552688889786789699865788799989999789698998888758888988887687500004743",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Ellos siempre hacían hasta los making-ofs como si fuera en serio. Decían: \"¿Cómo hacemos el terremoto? Pues nos quedamos aquí y nos movemos todos y la cámara la movemos, y entonces parece que hay un terremoto\". Y te lo explicaban como si fuera en serio.",
+          "starts": [
+            0.02, 0.24, 0.43, 0.64, 0.94, 1.11, 2.34, 2.52, 2.65, 2.85, 2.94,
+            3.23, 3.49, 3.65, 3.96, 4.05, 4.92, 5.15, 5.33, 5.72, 6.06, 6.12,
+            6.26, 6.67, 7.24, 7.37, 7.5, 7.83, 7.94, 8.38, 8.5, 8.73, 8.98,
+            9.05, 9.15, 9.23, 9.78, 9.86, 9.98, 10.1, 10.53, 10.72, 10.83,
+            10.99, 11.05
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:205321",
+      "clip": "sharknado-juan-chiste",
+      "startsAtSeconds": 2156,
+      "loudness": "9998999989889789968885397989888888885000088498968887565106977979887999988995879987588899960009988898897995888989721099998988786675474100000",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Digamos que es un chiste compartido por millones de personas que disfrutan mucho. Ya sobrepasa la categoría de placer culpable para situarse directamente en una mierda con la que me río mucho.",
+          "starts": [
+            0.02, 0.3, 0.37, 0.46, 0.59, 0.98, 1.83, 2.42, 2.93, 3.0, 4.38,
+            4.55, 5.16, 6.05, 6.26, 6.88, 6.97, 7.43, 8.11, 8.38, 9.28, 9.8,
+            10.38, 10.99, 11.62, 11.84, 12.21, 12.34, 12.43, 12.54, 12.72, 12.93
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:205321",
+      "clip": "sharknado-rodrigo-duda",
+      "startsAtSeconds": 2192,
+      "loudness": "8988898888787864887878888897889978988985788887868898868788727779999999998787746761060130",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "No existía la duda, créeme. O sea, un tornado cargado de tiburones que cae sobre una gran ciudad. No existía la duda. Sabían muy bien lo que estaban haciendo.",
+          "starts": [
+            0.02, 0.15, 0.59, 0.72, 0.99, 1.57, 1.65, 1.86, 2.06, 2.74, 3.15,
+            3.23, 3.93, 4.06, 4.22, 4.38, 4.53, 4.73, 4.98, 5.12, 5.52, 5.7,
+            6.24, 6.71, 6.86, 7.05, 7.14, 7.23, 7.6
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:205321",
+      "clip": "sharknado-juan-motosierra",
+      "startsAtSeconds": 2324,
+      "loudness": "878588987889872788888999897789898687211179779859987898887888997888889987685887564773117747656489973101666889899888689799989895762",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Utilizando una motosierra al interior de un tiburón blanco. Y mientras se lanza al interior del tiburón blanco, lo destroza para aparecer. Esa escena es una obra maestra.",
+          "starts": [
+            0.02, 0.55, 0.7, 1.55, 1.74, 2.47, 2.53, 2.64, 3.07, 4.07, 4.67,
+            5.24, 5.38, 5.7, 5.78, 6.1, 6.22, 6.57, 6.9, 7.01, 7.6, 7.78, 10.44,
+            10.6, 10.81, 10.91, 11.0, 11.22
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:205321",
+      "clip": "sharknado-cansado-branquias",
+      "startsAtSeconds": 2336,
+      "loudness": "78599888785588888979999789886657776658766887868997844477899899999688988988788888867866766789798747868886768876547799897864",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "Me gustaría mucho que justificasen cómo viven fuera del agua los tiburones. Me gustaría mucho que explicaran una teoría de que han evolucionado de tal modo que sus branquias cogen el oxígeno.",
+          "starts": [
+            0.02, 0.12, 0.45, 0.67, 1.17, 1.86, 2.1, 2.36, 2.59, 2.69, 2.94,
+            3.09, 3.75, 4.44, 4.8, 5.38, 5.45, 5.81, 5.9, 6.42, 6.52, 6.65,
+            6.76, 7.36, 7.43, 7.58, 7.87, 7.95, 8.96, 9.96, 10.21, 10.41
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Espérate a la 7.",
+          "starts": [11.68, 11.94, 12.0, 12.06]
+        }
+      ]
+    },
+    {
+      "title": "movie:205321",
+      "clip": "sharknado-juan-reirnos",
+      "startsAtSeconds": 2373,
+      "loudness": "8999898899867888885878887785788889525788688888898625898788512379888999888773222111999971899985888986542386552225456588999876446389866",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Cada vez se les ocurre una marcianada mayor, cada vez se les ocurre una fricada mayor. Y entonces tú, si te dejas llevar, si entras, sabes que estás viendo una mierda, pero ¿qué vas a…? Aquí hemos venido a reírnos.",
+          "starts": [
+            0.02, 0.25, 0.37, 0.46, 0.63, 0.85, 1.0, 1.49, 1.84, 2.04, 2.1,
+            2.18, 2.34, 2.59, 2.7, 3.08, 3.65, 3.71, 3.89, 4.08, 4.27, 4.42,
+            4.68, 5.14, 5.38, 6.24, 6.51, 6.59, 6.78, 6.95, 7.08, 8.24, 9.39,
+            9.51, 9.73, 11.65, 11.84, 11.97, 12.18, 12.28
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:205321",
+      "context": "Sobre los directores de Asylum",
+      "clip": "sharknado-rodrigo-titanic",
+      "startsAtSeconds": 2482,
+      "loudness": "898888877787774789899978998886796986476561689964785003786888986986000000015878988899897888999488979951004630",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Miran: \"Ah, sí, «Titanic 2». Estamos muy orgullosos de esta película\". \"¿Y de qué va?\". Dice: \"Bueno, pues va de un barco que se llama el Titanic II\".",
+          "starts": [
+            0.02, 0.42, 0.54, 0.76, 1.23, 1.51, 1.87, 2.09, 2.65, 2.71, 2.92,
+            4.34, 6.08, 6.24, 6.4, 7.55, 7.75, 7.94, 8.16, 8.3, 8.37, 8.5, 8.81,
+            8.91, 9.04, 9.22, 9.33, 9.84
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:205321",
+      "context": "Sobre la productora Asylum",
+      "clip": "sharknado-rodrigo-fox",
+      "startsAtSeconds": 2506,
+      "loudness": "789949780078898687403487676088878887786745677775757666569977798889556998989777657989868858788595156655242897550",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "\"La gente de Fox nos ha denunciado\". Entonces nos hicimos evidentemente los indignados, ¿no? \"Esta gente de Fox nunca tiene suficiente, es increíble, estos tiburones\".",
+          "starts": [
+            0.02, 0.09, 0.34, 0.4, 1.02, 1.24, 1.31, 2.08, 2.47, 2.69, 3.02,
+            3.51, 3.7, 4.76, 4.89, 5.08, 5.39, 5.46, 6.04, 6.31, 6.54, 7.55,
+            7.75, 8.46, 8.85
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:205321",
+      "clip": "sharknado-juan-estreno",
+      "startsAtSeconds": 2551,
+      "loudness": "37989889688988878398999888610299587978888866000888888509897477767776333889988998888200898898798975998989999888977898988996888999876789856332541",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Fuimos a verla a una proyección al aire libre con dos mil personas. Todos ellos con ítems de tiburones y aplaudiendo endemoniadamente, aplaudiendo a rabiar cada una de las escenas.",
+          "starts": [
+            0.02, 0.41, 0.51, 0.89, 1.0, 1.47, 1.92, 2.04, 2.27, 2.98, 3.32,
+            3.5, 3.67, 4.68, 4.95, 5.47, 7.14, 7.57, 7.66, 8.65, 8.79, 9.78,
+            11.17, 11.67, 11.78, 12.22, 12.46, 12.74, 12.81, 13.01
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:6171",
+      "clip": "cazador-cansado-martin",
+      "startsAtSeconds": 2703,
+      "loudness": "78979888699958878978510789851785998784898648407886767644000000",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "Cuando era jovencito, un piragüista de Zaragoza que se llamaba Martín, Martín, Martín. Digo: mira, qué maravilla.",
+          "starts": [
+            0.02, 0.18, 0.32, 0.74, 0.87, 1.46, 1.54, 2.27, 2.33, 2.43, 2.93,
+            3.51, 4.06, 4.59, 4.7, 4.85, 4.91
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:6171",
+      "clip": "cazador-rodrigo-amigos",
+      "startsAtSeconds": 2823,
+      "loudness": "77988689999997123300079888988688688997888888898860899886000089988898899987794899979870008998799995899775787798879999883000000",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Estos niños que son amigos como jamás lo volverán a ser nunca. Con esa amargura del punto de vista del mundo adulto, de quien recuerda aquel momento.",
+          "starts": [
+            0.02, 0.61, 2.15, 2.25, 2.55, 2.94, 3.17, 3.75, 3.91, 4.31, 4.38,
+            5.03, 6.02, 6.18, 6.53, 7.49, 7.6, 7.89, 7.98, 8.9, 9.26, 9.76,
+            10.38, 10.45, 10.68, 11.08, 11.29
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:6171",
+      "clip": "cazador-rodrigo-almacen",
+      "startsAtSeconds": 3003,
+      "loudness": "9988889977860769999888598876765540001878869998797899972798750687788898868877655000069996999777988498178874870787988698860000078788999278797477885779987399888888888886877877769878777758785877878873006564",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "El protagonista acude al almacén de su memoria. Y vemos físicamente el almacén de su memoria. Vemos cómo a veces tiene que hacer sitio en según qué zonas para poder meter recuerdos nuevos, cómo decide conservar algunas letras de rock and roll o discos importantes, pero borrar algunos.",
+          "starts": [
+            0.02, 0.22, 1.33, 1.78, 1.9, 2.52, 2.6, 2.76, 3.72, 5.61, 6.07,
+            6.79, 6.86, 7.29, 7.36, 7.5, 8.44, 8.74, 8.97, 9.03, 9.29, 9.57,
+            9.66, 10.12, 10.91, 11.02, 11.35, 11.48, 12.56, 12.74, 13.44, 14.01,
+            14.64, 15.12, 15.38, 15.66, 16.21, 16.58, 16.91, 17.04, 17.2, 17.36,
+            17.57, 17.67, 17.98, 18.63, 18.85, 19.13
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:6171",
+      "clip": "cazador-arturo-secuela",
+      "startsAtSeconds": 3046,
+      "loudness": "889889988897798977898878975877797877778977799987030598789876899894000889979887998789978488677798879887686007788377387668899988888788778985479875000",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Los de «Cuenta conmigo» se hubieran juntado muchos años después. O sea, parece hasta casi una secuela escondida. Y bueno, ¿qué les pasa? Y de repente empieza a pasar todo ese delirio, que es lo que yo creo que a la gente asustó.",
+          "starts": [
+            0.01, 0.02, 0.1, 0.41, 0.86, 0.96, 1.19, 1.54, 1.84, 2.15, 2.61,
+            2.67, 3.05, 3.39, 3.6, 3.89, 4.03, 5.85, 8.31, 8.37, 8.81, 8.93,
+            9.08, 9.47, 9.58, 9.67, 9.92, 10.17, 10.24, 10.73, 10.87, 11.93,
+            12.37, 12.44, 12.5, 12.59, 12.84, 12.94, 13.06, 13.16, 13.23, 13.35,
+            13.6
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:6171",
+      "clip": "cazador-rodrigo-querer",
+      "startsAtSeconds": 3067,
+      "loudness": "779888877888888788787784876888767883056775000000678887777655768689888786730634889989789861056888899878875000000467778868840788985829986699999987777857430000288899786878875664553006663",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Debieron de pensar que todo eso sucedía sin querer o porque alguien no estaba al mando. Estamos hablando de Lawrence Kasdan. Estamos hablando de William Goldman. Estamos hablando de King, estamos hablando de tres muy, muy buenos en lo suyo, que sabían exactamente lo que estaban haciendo.",
+          "starts": [
+            0.02, 0.38, 0.45, 0.76, 0.87, 1.15, 1.35, 1.77, 1.98, 2.4, 2.48,
+            2.75, 3.0, 3.1, 3.69, 3.84, 7.71, 7.96, 8.15, 8.21, 8.68, 9.15,
+            9.49, 9.73, 9.8, 10.11, 11.19, 11.54, 11.75, 11.83, 12.22, 12.49,
+            12.88, 12.99, 13.56, 13.98, 14.22, 14.53, 14.68, 14.8, 15.69, 15.77,
+            16.13, 16.77, 16.86, 16.94, 17.28
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:6171",
+      "context": "Sobre Timothy Olyphant",
+      "clip": "cazador-juan-olyphant",
+      "startsAtSeconds": 3144,
+      "loudness": "8897588856888877988875787788875874122348964998889954447877868788899984999788898886288869953458888876756885588888787654032310",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Uno de los actores más en forma de esta última década. O sea, es alucinante la cantidad de emociones que es capaz de compactar ese tío en la cara, y más en esta película.",
+          "starts": [
+            0.02, 0.18, 0.24, 0.36, 0.94, 1.34, 1.46, 1.93, 2.35, 2.59, 2.95,
+            3.85, 3.93, 4.01, 4.27, 5.99, 6.15, 6.66, 6.72, 7.3, 7.4, 7.49,
+            7.79, 7.87, 8.44, 8.63, 9.28, 10.07, 10.19, 10.67, 10.77, 11.07,
+            11.17, 11.39
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:6171",
+      "clip": "cazador-cansado-bola",
+      "startsAtSeconds": 3175,
+      "loudness": "78999399988898866207887988888888898996798999897208898404798897886998840485764",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "text": "Me dan muchísima gana de verlas. Claro, que es un poco la idea. Es una reivindicación.",
+          "starts": [
+            0.02, 0.13, 0.29, 1.1, 1.34, 1.43, 1.92, 2.57, 2.66, 2.75, 2.83,
+            3.02, 3.11, 3.37, 3.49, 4.04
+          ]
+        },
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "O sea, yo reivindico un poco a mi bola.",
+          "starts": [4.87, 4.96, 5.04, 5.58, 6.2, 6.31, 6.55, 6.61, 6.72]
+        }
+      ]
+    },
+    {
+      "title": "movie:6171",
+      "clip": "cazador-arturo-efecto",
+      "startsAtSeconds": 3191,
+      "loudness": "79699988887849879766799766788960000788899998887778899987886878998898798888988688797211148988999868886419898998889889999888996987858787899496887841217500",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Sufrí el efecto Cortés, que se le llama el efecto Cortés. Porque yo era de los que decía: \"Esa película no merece la pena, la vi en el cine, menuda mierda\". Y un día Rodrigo me dijo: \"Póntela otra vez y mira por aquí, mira por allá\". Y de repente es una de mis pelis favoritas.",
+          "starts": [
+            0.02, 0.83, 1.0, 1.41, 1.8, 1.89, 2.04, 2.11, 2.35, 2.44, 2.69,
+            3.55, 3.84, 4.03, 4.22, 4.29, 4.4, 4.53, 4.73, 4.87, 5.2, 5.6, 5.9,
+            6.0, 6.41, 6.54, 6.68, 6.75, 6.84, 7.14, 7.38, 8.78, 8.85, 8.93,
+            9.1, 9.4, 9.52, 10.28, 10.54, 10.76, 11.05, 11.18, 11.4, 11.53,
+            11.75, 11.95, 12.08, 12.96, 13.04, 13.11, 13.35, 13.44, 13.54, 13.6,
+            13.73, 13.95
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:6171",
+      "clip": "cazador-arturo-palabras",
+      "startsAtSeconds": 3218,
+      "loudness": "889994998679996998878887686339849898988988398999867650",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Todas mis palabras, una encima de otra, me las puse en un cuenco y me las fui comiendo.",
+          "starts": [
+            0.02, 0.38, 0.53, 1.07, 1.3, 1.7, 1.81, 2.88, 3.0, 3.12, 3.38, 3.45,
+            3.58, 3.91, 3.97, 4.07, 4.23, 4.41
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:8874",
+      "clip": "boda-arturo-motivos",
+      "startsAtSeconds": 3300,
+      "loudness": "889879978896899996969889999898987987877779975000000",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Hay mucha gente que adora esta película, pero creo que la adoran por motivos diferentes a los que la adoro yo.",
+          "starts": [
+            0.02, 0.15, 0.43, 0.71, 0.84, 1.08, 1.26, 1.72, 1.93, 2.17, 2.28,
+            2.39, 2.71, 2.84, 3.18, 3.59, 3.68, 3.77, 3.9, 3.99, 4.3
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:8874",
+      "clip": "boda-cansado-momentos",
+      "startsAtSeconds": 3383,
+      "loudness": "8889887989988888873002757967979699887879988999987865458799989978738878889889750376889988998568995699958898476510",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "Yo soy una persona que tengo muy poca memoria. Entonces yo, si después de una película me quedo con dos momentos, me parece que ya es… Vale. Que ya es una película.",
+          "starts": [
+            0.02, 0.17, 0.34, 0.47, 0.83, 0.9, 1.08, 1.21, 1.41, 2.37, 2.75,
+            2.92, 3.05, 3.27, 3.34, 3.43, 3.78, 3.89, 4.07, 4.29, 4.44, 6.65,
+            6.81, 7.09, 7.19, 7.41, 7.96, 8.23, 8.33, 8.57, 8.68, 8.78
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:8874",
+      "clip": "boda-arturo-trampantojo",
+      "startsAtSeconds": 3455,
+      "loudness": "88979785679788687789989979894008889698685999988886998799899697998886968920000009799999878886888869978849997878747500787600",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Un trampantojo, o sea, una película que aparenta una cosa, pero que detrás está el mensaje, no digo contrario, pero muy opuesto al que todo el envoltorio parece mostrar.",
+          "starts": [
+            0.02, 0.11, 0.8, 0.86, 1.0, 1.15, 1.6, 1.7, 2.22, 2.43, 3.14, 3.29,
+            3.41, 3.91, 4.29, 4.58, 5.04, 5.17, 5.34, 5.92, 6.15, 6.39, 6.85,
+            6.96, 7.88, 8.27, 9.29, 9.94, 10.98
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:8874",
+      "context": "Sobre el «Peter Pan» de P. J. Hogan",
+      "clip": "boda-juan-peterpan",
+      "startsAtSeconds": 3538,
+      "loudness": "9886685972178877779853165899955318999899827992878896899898988869887873000019888886778987888688888787778687775088868966887740677762766688867878875000001",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Es una película maravillosa. Una delicia. Es una película extraordinariamente inquietante. Por las sensaciones que produce, que yo creo que están muy cercanas a las del original de J. M. Barrie.",
+          "starts": [
+            0.02, 0.24, 0.39, 1.1, 2.54, 2.69, 3.35, 3.47, 3.59, 4.63, 6.09,
+            7.49, 7.65, 7.91, 8.61, 8.74, 9.27, 9.37, 9.49, 9.63, 9.69, 9.98,
+            10.15, 11.0, 11.13, 11.41, 13.0, 13.56, 13.96, 14.37, 14.77
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:8874",
+      "clip": "boda-rodrigo-genero",
+      "startsAtSeconds": 3596,
+      "loudness": "88889988740737877676698988889878878998889879950002888889888761026898753000886889987600004789877502018787996856778889997888787899695788752",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Una comedia estupenda y que efectivamente de alguna manera negaba el género, que es lo que sucede casi siempre con las buenas comedias románticas. Que las hay. Por razones obvias, no es mi género favorito.",
+          "starts": [
+            0.02, 0.17, 1.09, 1.76, 1.82, 1.91, 2.35, 2.41, 2.62, 2.91, 3.26,
+            3.34, 3.69, 3.79, 3.86, 3.94, 4.06, 4.97, 5.19, 5.47, 5.73, 6.47,
+            7.67, 8.88, 10.1, 10.24, 10.45, 10.95, 11.05, 11.57, 11.87, 11.96,
+            12.06, 12.18, 12.45
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:928",
+      "clip": "gremlins-arturo-secuela",
+      "startsAtSeconds": 3758,
+      "loudness": "5878798687689863987788866887854767777799989987889978886798873",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Yo creo que para que sea secuela oficial se tiene que llamar «Titanic 2». O sea, la secuela oficial la hizo Asylum.",
+          "starts": [
+            0.02, 0.19, 0.34, 0.43, 0.61, 0.71, 0.89, 1.32, 1.76, 1.9, 2.03,
+            2.11, 2.35, 2.75, 2.99, 3.05, 4.06, 4.13, 4.41, 4.83, 4.93, 5.11
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:928",
+      "clip": "gremlins-juan-cuento",
+      "startsAtSeconds": 3915,
+      "loudness": "8797999999874888898698998988887888857878888968710088887878777698778722564200011568745579979699698786998863799774",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Pertenecía más a un terreno del cuento de hadas y de la leyenda que a un mundo moderno que era incapaz de comprenderlo y donde lo que iban a hacer es pervertirlo, convertirlo en un monstruo.",
+          "starts": [
+            0.02, 0.5, 1.28, 1.34, 1.44, 1.79, 1.91, 2.25, 2.35, 2.7, 2.78,
+            2.85, 2.96, 3.59, 3.68, 3.74, 3.87, 4.13, 5.0, 5.13, 5.29, 5.56,
+            5.64, 6.3, 6.38, 8.54, 8.66, 8.76, 8.88, 8.94, 9.04, 9.14, 9.73,
+            10.13, 10.2, 10.31
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:928",
+      "clip": "gremlins-juan-lee",
+      "startsAtSeconds": 3958,
+      "loudness": "8987999688879988768868779705554055777876589760006777476666675688822000879649974999999676100000",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Siendo investigado por un Christopher Lee que había ido allí a robar todo el dinero que pudiera. Porque lo último que hace es actuar.",
+          "starts": [
+            0.02, 0.82, 1.45, 1.58, 1.69, 2.19, 3.23, 3.3, 3.55, 3.9, 4.22,
+            4.83, 5.3, 5.49, 5.59, 5.88, 6.0, 7.02, 7.49, 7.94, 8.16, 8.24,
+            8.39, 8.47
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:928",
+      "clip": "gremlins-juan-mala",
+      "startsAtSeconds": 4086,
+      "loudness": "989799899989988878789775776767765786424213000063",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "La película en sí misma y desde un punto de vista cinematográfico es mala de cojones.",
+          "starts": [
+            0.02, 0.14, 0.61, 0.74, 0.98, 1.4, 1.52, 1.73, 1.83, 1.99, 2.08,
+            2.31, 3.1, 3.23, 3.51, 3.59
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:928",
+      "clip": "gremlins-rodrigo-parodia",
+      "startsAtSeconds": 4154,
+      "loudness": "89999898887998588998866876765150000075881058879988987878888885899979984887688888888839998777678688877887988757868987650",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "No me interesan mucho las películas autoparódicas. Porque me parece que acaban convirtiéndose en una especie de celebración sobreactuada de cosas que le hacen gracia a la gente.",
+          "starts": [
+            0.02, 0.27, 0.38, 0.91, 1.17, 1.43, 2.26, 3.63, 4.28, 4.47, 4.94,
+            5.12, 5.46, 5.96, 6.03, 6.09, 6.41, 7.01, 8.01, 8.86, 8.94, 9.25,
+            9.36, 9.47, 10.07, 10.9, 11.01, 11.11
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:928",
+      "clip": "gremlins-cansado-sintagma",
+      "startsAtSeconds": 4174,
+      "loudness": "6889897689975788646799879999856698899972000688988999987898899948977689956540",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "Ha dicho Juan que es mala de cojones, ha empleado ese sintagma, que me parece horrible. Meter en un sintagma la palabra cojones no me parece bien.",
+          "starts": [
+            0.01, 0.02, 0.16, 0.48, 0.56, 0.77, 1.09, 1.16, 1.81, 1.88, 2.26,
+            2.63, 3.01, 3.07, 3.14, 3.41, 4.36, 4.63, 4.71, 5.02, 5.33, 5.43,
+            5.72, 6.33, 6.41, 6.51, 6.81
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Me parece feísimo.",
+          "starts": [7.05, 7.14, 7.64]
+        }
+      ]
+    },
+    {
+      "title": "movie:928",
+      "clip": "gremlins-arturo-nostalgia",
+      "startsAtSeconds": 4232,
+      "loudness": "887898949999698498877998787987788899972189988999878565079888898887884978840088695032898768775918899869878788883010430",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "A la gente que tiene nostalgia de la primera película de «Gremlins» no le gusta nada esta. Y el que es capaz de quitarse la nostalgia y decir: \"Es que eran unos personajes que podían ampliarse muchísimo\".",
+          "starts": [
+            0.02, 0.12, 0.26, 0.58, 0.7, 1.07, 2.46, 2.52, 2.6, 2.9, 3.25, 3.33,
+            3.99, 4.13, 4.23, 4.53, 5.06, 5.53, 5.62, 5.71, 5.79, 5.87, 6.15,
+            6.22, 6.6, 6.7, 7.6, 7.75, 8.3, 8.41, 8.56, 8.62, 8.74, 9.23, 9.48,
+            9.85, 10.44
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:928",
+      "clip": "gremlins-arturo-reglas",
+      "startsAtSeconds": 4244,
+      "loudness": "68767877775787867699797888896978304778979788899995009989998202986997876989788797878877688878789888877979962496987888687877768959879888878988886899852587763",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Eran unos personajes de los que te puedes reír porque tienen tres reglas muy tontas y se convierten en cosas muy random. A uno lo convierten en travesti, a otro en microondas.",
+          "starts": [
+            0.02, 0.15, 0.31, 0.73, 0.79, 0.89, 0.99, 1.08, 1.32, 1.49, 1.73,
+            2.01, 2.31, 2.6, 2.79, 3.47, 3.54, 3.64, 4.07, 4.16, 5.19, 5.44,
+            9.6, 9.67, 9.84, 9.91, 11.68, 12.31, 13.31, 13.42, 13.92, 14.12
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:928",
+      "clip": "gremlins-juan-cabeza",
+      "startsAtSeconds": 4301,
+      "loudness": "49998409997987988998730000889989999888888971788877666678975765255555440000002",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Creo que si te gustó la primera, podrás odiar o amar la segunda, pero no te puedes meter con ella porque te reviento la cabeza.",
+          "starts": [
+            0.02, 0.68, 0.83, 1.01, 1.18, 1.45, 1.56, 2.6, 2.97, 3.32, 3.4,
+            3.62, 3.74, 4.45, 4.62, 4.74, 4.83, 5.05, 5.31, 5.49, 5.71, 6.26,
+            6.37, 6.69, 6.79
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:5038",
+      "clip": "vicky-juan-vic",
+      "startsAtSeconds": 4408,
+      "loudness": "788998899898506899898770568730467888765438688583506679548886999999889899850220000450",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "En vez de Barcelona, podría haber ido a Vic, por ejemplo. A Vic, donde las longanizas.",
+          "starts": [
+            0.02, 0.15, 0.28, 0.46, 0.89, 1.41, 1.62, 1.82, 2.12, 2.43, 2.5,
+            3.52, 4.86, 6.2, 6.46, 7.44
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:5038",
+      "context": "Sobre ver la película doblada",
+      "clip": "vicky-rodrigo-doblada",
+      "startsAtSeconds": 4451,
+      "loudness": "88999986999998897879979995989998889800003779998988987868998789888878887765768839988299888899955888988400089799776488788989888989688275899688567997888787679997889778641000340",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Películas en las que la diferencia idiomática forma parte consustancial de la trama y del ritmo interno de la película, y cuando todos hablan la misma lengua se pierde mucho de ese salto que es cultural y que es tonal y que es de sentido del humor y de ritmo y de música.",
+          "starts": [
+            0.02, 0.46, 0.57, 0.73, 1.43, 1.68, 2.57, 4.11, 4.65, 4.96, 5.72,
+            5.8, 5.92, 6.19, 6.25, 6.39, 6.58, 6.9, 6.96, 7.07, 7.48, 7.54,
+            7.93, 8.41, 9.47, 9.57, 9.83, 10.5, 10.74, 11.37, 11.84, 11.91,
+            12.29, 12.82, 13.01, 13.12, 13.65, 13.72, 13.9, 14.03, 14.47, 14.53,
+            14.62, 14.7, 14.77, 15.12, 15.22, 15.57, 15.71, 15.84, 16.04, 16.11,
+            16.2
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:5038",
+      "context": "Sobre ver la película doblada",
+      "clip": "vicky-juan-ingles",
+      "startsAtSeconds": 4494,
+      "loudness": "78998878999899999788888787785878787775847776878878876551007996000008887787988889878700888778999998997998605378897543",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Hay un momento especialmente terrible cuando pasa esto, es cuando dice: \"¿Qué pasa? ¿Que no entiendes inglés o qué?\". Y tú dices: pero si estás hablando en castellano.",
+          "starts": [
+            0.02, 0.22, 0.38, 2.17, 2.91, 3.44, 4.19, 4.46, 4.76, 4.86, 5.15,
+            6.71, 6.81, 7.08, 7.17, 7.29, 7.7, 8.08, 8.17, 8.63, 8.71, 8.8,
+            8.99, 9.15, 9.26, 9.51, 9.71, 9.91
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:5038",
+      "clip": "vicky-cansado-bigben",
+      "startsAtSeconds": 4634,
+      "loudness": "47589998489788768889799600775579847878799848688797769688988788988897840888888987104578888888865886062872007766898899987477999999999889783889897999977387762",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "¿Por qué en Londres todo pasa al lado del Big Ben? Bueno, no me lo reflexionaba mucho. Me decía: \"Pero todo pasa en el puente de Londres\". Es que Londres debe ser muy pequeñito. Debe ser muy chiquito.",
+          "starts": [
+            0.02, 0.22, 0.33, 0.45, 0.87, 1.09, 1.52, 1.61, 1.75, 1.88, 2.07,
+            4.77, 5.95, 6.53, 6.61, 7.1, 7.55, 7.76, 7.85, 8.26, 8.36, 8.56,
+            8.76, 8.82, 8.88, 9.18, 9.25, 12.03, 12.13, 12.26, 12.72, 12.85,
+            12.99, 13.1, 13.76, 13.95, 14.08, 14.22
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:5038",
+      "context": "Sobre la noche americana",
+      "clip": "vicky-juan-noche",
+      "startsAtSeconds": 4707,
+      "loudness": "7898899875889989887888787766688601007678988988888799777689967569874561320079678558999988989898999999898998887776431000099989899888886767887637610687642",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Es evidente que es el puto mediodía porque está echando sombras en el suelo. Y que simplemente le han puesto un filtro. Los actores están evidentemente a la luz del día, eso no es de noche, de verdad. Pero simplemente lo asumimos porque es una convención.",
+          "starts": [
+            0.02, 0.17, 0.56, 0.63, 0.76, 0.88, 1.18, 1.65, 1.8, 1.92, 2.22,
+            2.67, 2.77, 2.84, 3.61, 3.7, 3.87, 4.35, 4.42, 4.52, 4.72, 4.79,
+            7.71, 7.91, 8.39, 8.76, 9.51, 9.57, 9.68, 9.85, 10.03, 10.24, 10.36,
+            10.45, 10.56, 10.64, 11.0, 11.09, 11.91, 12.03, 12.56, 12.64, 13.27,
+            13.48, 13.56, 13.68
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:5038",
+      "clip": "vicky-juan-paletismo",
+      "startsAtSeconds": 4726,
+      "loudness": "6869968888976799896997510799689788997488889779967667776576650000",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Ese paletismo del \"me sé una cosa y esa cosa que me sé te la voy a afear porque es lo único que me sé\".",
+          "starts": [
+            0.02, 0.22, 0.98, 1.2, 1.37, 1.6, 1.83, 2.53, 2.64, 2.83, 3.11,
+            3.22, 3.38, 3.83, 3.93, 4.07, 4.23, 4.29, 4.72, 4.96, 5.06, 5.13,
+            5.43, 5.53, 5.63
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:5038",
+      "clip": "vicky-arturo-historia",
+      "startsAtSeconds": 4786,
+      "loudness": "78786987989888879998877999979798988987888589898683871008587898597984005888767776997789889993000054",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Para el resto de la gente, no va de España, ni de Barcelona, ni de Oviedo, ni de nada. Va de la historia de estas dos chicas y su relación con Javier Bardem.",
+          "starts": [
+            0.02, 0.2, 0.32, 0.55, 0.61, 0.7, 0.99, 1.17, 1.3, 1.41, 1.86, 1.98,
+            2.04, 2.62, 2.77, 2.84, 3.24, 3.39, 3.46, 3.74, 3.87, 3.94, 4.03,
+            4.49, 5.59, 5.93, 6.23, 7.44, 7.55, 7.76, 8.21, 8.36, 9.13
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:5902",
+      "clip": "puente-cansado-fracaso",
+      "startsAtSeconds": 4898,
+      "loudness": "8788988989987945999877886156787897876566753",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "Es una película épica, muy épica, sobre un fracaso. Que eso me parece muy chulo.",
+          "starts": [
+            0.02, 0.18, 0.29, 0.5, 0.81, 1.05, 1.5, 1.8, 1.99, 2.63, 2.69, 3.14,
+            3.23, 3.42, 3.56
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:5902",
+      "clip": "puente-cansado-tanques",
+      "startsAtSeconds": 4957,
+      "loudness": "899989876876638988888889788788657657846888797767784028887868775678259810058888688985666878789899787475366566686899961087999876410000764",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "Todos los carros de combate que salen son carros modernos, son prácticamente de la época, no son de la época que reflejan. O sea, eso a los que nos gusta un poco la historia militar nos agobia un poquito.",
+          "starts": [
+            0.02, 1.27, 1.37, 1.6, 1.67, 1.96, 2.03, 2.26, 2.42, 2.64, 3.14,
+            3.78, 4.17, 4.23, 4.35, 4.66, 4.76, 5.02, 5.28, 5.39, 5.66, 5.77,
+            6.17, 6.23, 7.91, 8.14, 8.2, 8.34, 8.43, 8.53, 8.76, 8.83, 8.93,
+            9.01, 9.22, 10.65, 11.98, 12.27, 12.35
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:5902",
+      "clip": "puente-cansado-humano",
+      "startsAtSeconds": 5026,
+      "loudness": "898998476665766413887877885778989748899876675510000059988877209767778678889869976961005637778788977677889797984752420154663797630",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "La humanidad, el comportamiento humano de las personas. Claro, ¿qué va a ser, el comportamiento humano de los animales? Bueno. A lo mejor se podía decir también, pero en este caso de las personas.",
+          "starts": [
+            0.02, 0.12, 1.87, 2.72, 3.53, 3.92, 3.99, 4.12, 6.18, 6.33, 6.54,
+            6.61, 6.7, 6.83, 7.05, 7.27, 7.49, 7.55, 7.64, 8.08, 8.62, 8.68,
+            8.74, 8.95, 9.06, 9.35, 9.51, 9.76, 9.97, 10.07, 10.23, 10.42,
+            10.49, 10.56
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:5902",
+      "clip": "puente-cansado-deber",
+      "startsAtSeconds": 5068,
+      "loudness": "8999847869884108872667688999997766686789862077998878898887997977999898747588889797987675888883000",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "Un soldado que rescata a su capitán y lo lleva a que le operen, porque está medio muerto y le han tirado un balazo en el cráneo.",
+          "starts": [
+            0.02, 0.48, 1.93, 2.06, 3.25, 3.41, 3.58, 5.05, 5.15, 5.27, 5.7,
+            6.04, 6.14, 6.23, 7.15, 7.29, 7.5, 7.77, 7.98, 8.04, 8.1, 8.16,
+            8.25, 8.33, 8.61, 8.68, 8.77
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:5902",
+      "clip": "puente-rodrigo-oleada",
+      "startsAtSeconds": 5144,
+      "loudness": "8888877789499869689998887989897348996008884788897898746878775200000688999496898979859987600008998999889656840879896870068989988977508988999988888788868878878887882885000089878876640000032",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "El grupo al que homenajea la película fue la segunda tentativa. De modo que antes lo hizo, delante de sus ojos, otro grupo. Murieron todos, y aun sabiendo que habían fracasado absolutamente, minutos después lo hicieron ellos.",
+          "starts": [
+            0.02, 0.81, 1.47, 1.66, 2.11, 2.56, 2.66, 3.23, 3.9, 4.33, 5.45,
+            6.85, 6.97, 7.3, 7.64, 8.07, 8.71, 9.36, 9.87, 9.97, 10.23, 10.92,
+            11.23, 11.96, 12.59, 13.19, 13.27, 13.41, 14.07, 14.15, 14.38,
+            14.84, 15.71, 16.09, 17.05, 17.2, 17.64
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:5902",
+      "clip": "puente-rodrigo-siente",
+      "startsAtSeconds": 5228,
+      "loudness": "85979980000098789999798988899989899899899888788779999989879788970000897989979888998958699599785751000041",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Y después puede invocar las experiencias del modo en que las ha sentido, no del modo en que las ha comprendido. El impacto emocional es mucho más profundo que el racional.",
+          "starts": [
+            1.2, 1.29, 1.59, 1.81, 2.28, 2.48, 3.12, 3.24, 3.43, 3.51, 3.64,
+            3.91, 4.14, 4.84, 5.01, 5.12, 5.34, 5.4, 5.5, 5.68, 5.74, 6.83,
+            6.96, 7.33, 7.95, 8.07, 8.3, 8.46, 8.91, 9.12, 9.29
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:5902",
+      "clip": "puente-juan-reloj",
+      "startsAtSeconds": 5372,
+      "loudness": "89997898798887779986968858778987977689727757889887851112000",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "¿Que esté haciendo alusión a que las manos tienen que estar a las diez y diez cuando estás llevando el volante?",
+          "starts": [
+            0.02, 0.11, 0.31, 0.85, 1.44, 1.54, 1.96, 2.19, 2.46, 2.65, 2.72,
+            3.14, 3.23, 3.41, 3.58, 3.66, 3.94, 4.16, 4.41, 4.65, 4.72
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:1911",
+      "clip": "guerrero-arturo-relaciones",
+      "startsAtSeconds": 5414,
+      "loudness": "88979989898634427788988888988896874466738887868897876978714987889971889996989899988696959986970069887999999976788787989888789888777886898888588888888881027650",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Cuando se viene como argumento de \"esta película fue un fracaso\" o \"esta película está muy mal puntuada en no sé qué página\", me pongo de los nervios, porque las relaciones sentimentales que tiene uno con las películas no están en ningún sitio.",
+          "starts": [
+            1.56, 1.77, 1.94, 2.17, 2.39, 2.97, 4.42, 4.65, 4.91, 5.01, 5.08,
+            5.86, 6.02, 6.21, 6.79, 6.99, 7.14, 7.34, 7.9, 8.07, 8.17, 8.32,
+            8.47, 9.81, 9.99, 10.33, 10.39, 10.52, 10.89, 11.15, 11.38, 11.79,
+            12.29, 12.38, 12.53, 12.68, 12.79, 12.9, 13.84, 13.98, 14.27, 14.39,
+            14.67
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:1911",
+      "clip": "guerrero-cansado-stop",
+      "startsAtSeconds": 5507,
+      "loudness": "78788888868765899797986868678898799897977785155688788988857874478889867889986585100356696205666860552007630",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "He intentado verla dos veces y no he podido, tío. Bueno, las he visto en casa, ¿vale? En casa es muy fácil y dices: \"Bueno, hasta aquí\". Le das a una tecla que es un cuadradito, que es stop. ¿Das stop? Y ya está.",
+          "starts": [
+            0.02, 0.08, 0.38, 0.65, 0.84, 1.34, 1.74, 1.85, 1.91, 2.24, 2.73,
+            2.85, 2.96, 3.07, 3.83, 3.92, 4.13, 4.55, 4.63, 4.85, 4.94, 5.05,
+            5.3, 5.4, 5.5, 5.7, 5.88, 6.02, 6.16, 6.3, 6.44, 6.6, 6.88, 6.95,
+            7.05, 7.17, 7.56, 7.66, 8.02, 8.37, 8.53, 9.16, 9.22, 9.36
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:1911",
+      "clip": "guerrero-rodrigo-muda",
+      "startsAtSeconds": 5694,
+      "loudness": "757888899979999688982588875987700000079999988898888875698876877787798660000576",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Es una película que podría verse muda y uno vería el peso interno de ese personaje con mucha fuerza.",
+          "starts": [
+            0.02, 0.19, 0.29, 0.49, 0.58, 0.89, 1.16, 1.58, 1.7, 2.18, 2.44,
+            2.67, 4.34, 5.51, 5.6, 5.79, 6.23, 6.4, 6.65
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:1911",
+      "clip": "guerrero-rodrigo-hoguera",
+      "startsAtSeconds": 5799,
+      "loudness": "789998888898888877765687777587500007999849999888789998647778778877769840000088999888888588888888887687689889988887488874888788889988738883868877638787642",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Si vemos esa escena en la hoguera del guerrero número 13, veremos que hay una sabiduría cinematográfica y narrativa que no debe confundirse con la simpleza. Es enormemente sencilla, pero hace falta una cabeza para la narración.",
+          "starts": [
+            0.02, 0.25, 0.65, 0.82, 1.08, 1.14, 1.22, 2.06, 2.18, 2.42, 2.7,
+            3.58, 4.0, 4.16, 4.31, 4.59, 5.51, 6.28, 6.4, 7.6, 7.74, 7.94, 8.11,
+            8.72, 9.26, 9.67, 10.35, 10.55, 11.2, 11.96, 12.24, 12.45, 12.81,
+            13.36, 13.91, 14.12, 14.24
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:1911",
+      "clip": "guerrero-juan-nazis",
+      "startsAtSeconds": 5825,
+      "loudness": "886986898988868974049898788879787637713776558888877788776665678888776108999999789968799799970877785870007974786997000788877610068989978889988879998889754000000",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Nos podemos poner muy imbéciles diciendo: \"Es que eso no pasa, lo de que alguien entienda un idioma en una sola noche\". Evidentemente que no. Pero sin embargo, nos tragamos con total naturalidad que personajes que son nazis están hablando en inglés entre ellos.",
+          "starts": [
+            0.02, 0.25, 0.56, 0.81, 1.08, 2.0, 2.37, 2.48, 2.57, 2.73, 2.86,
+            3.18, 3.34, 3.42, 4.35, 4.61, 4.88, 5.06, 5.41, 5.47, 5.57, 5.77,
+            6.03, 6.61, 6.71, 7.17, 7.27, 7.43, 7.71, 7.87, 8.26, 8.42, 8.65,
+            9.27, 9.37, 12.95, 13.01, 13.22, 13.56, 13.79, 14.21, 14.4, 14.69,
+            14.94
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:51497",
+      "clip": "fast-juan-tetralogia",
+      "startsAtSeconds": 5906,
+      "loudness": "98979988889887878679740001001899987558962687740888986498899631067877678556787786879667577788586657679886217668677645002789889898777766774110000",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Es la primera película de una tetralogía, que son «Fast & Furious 5», «Fast & Furious 6», «Fast & Furious 7» y «Fast & Furious 8». Son cuatro películas las que tiene esta saga.",
+          "starts": [
+            0.02, 0.17, 0.29, 0.65, 1.13, 1.19, 1.35, 4.67, 4.81, 5.37, 6.53,
+            7.68, 7.98, 8.29, 8.47, 8.65, 8.92, 9.23, 9.44, 9.65, 9.92, 10.62,
+            10.69, 10.85, 11.01, 11.34, 11.84, 12.02, 12.33, 12.78, 12.9, 13.01,
+            13.17, 13.34
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:51497",
+      "clip": "fast-juan-genero",
+      "startsAtSeconds": 5960,
+      "loudness": "78989898578997665400058889885978788457677418488666678888898988612101167999598886899897741768887758868687657698500009999988998787797088717888997884699977888871000541",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Deja de ser una saga de ladrones de coches hipervitaminados y supermusculados, y con escaso gusto en general, para convertirse directamente en una saga de superhéroes.",
+          "starts": [
+            0.02, 0.23, 0.29, 0.46, 0.92, 1.36, 2.18, 2.72, 2.81, 4.31, 6.97,
+            7.13, 8.96, 9.03, 9.49, 9.97, 10.38, 10.47, 11.5, 11.68, 12.34,
+            13.19, 13.61, 13.95, 14.7, 14.89
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:51497",
+      "clip": "fast-juan-banco",
+      "startsAtSeconds": 6014,
+      "loudness": "77998686498766698878858876887766776788987953000589979599889800001399788989687986888797219987886878778679707982000052",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Una cámara acorazada que roban entera y la arrastran por la calle, es decir, no roban el banco. Roban literalmente, físicamente, el banco, y la arrastran por la calle.",
+          "starts": [
+            0.02, 0.15, 0.67, 1.18, 1.34, 1.73, 2.15, 2.23, 2.42, 2.98, 3.08,
+            3.21, 3.41, 3.51, 3.58, 3.74, 3.95, 4.05, 4.83, 5.19, 6.58, 7.46,
+            7.68, 8.8, 8.9, 9.08, 9.65, 9.75, 9.86
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:51497",
+      "clip": "fast-juan-chiste",
+      "startsAtSeconds": 6063,
+      "loudness": "88879699587100108979798989897989887898500397988899798977897788786000054",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "He hecho yo el chiste literalmente seis segundos antes. ¿Y te estás riendo cuando lo hace Javier Cansado?",
+          "starts": [
+            0.02, 0.08, 0.33, 0.45, 0.58, 1.61, 2.35, 2.71, 3.25, 4.19, 4.31,
+            4.42, 4.64, 5.05, 5.29, 5.37, 5.52, 5.81
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:51497",
+      "clip": "fast-rodrigo-furgones",
+      "startsAtSeconds": 6128,
+      "loudness": "78698999998895868888799977888888888888798888788797678878687785979988200009999798788998300079998999888888888887868999778860000079998765689989889888788795487679778887777577888630",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "A partir de ahí ya los furgones blindados pueden saltar entre montañas y la gente puede ejecutar cualquier tipo de cabriola en el aire para entrar en un coche en marcha, nuevamente en un desfiladero a 150 metros de altura.",
+          "starts": [
+            0.02, 0.08, 0.45, 0.51, 0.57, 0.95, 1.5, 2.04, 2.47, 2.77, 3.15,
+            3.57, 4.29, 4.35, 4.43, 4.69, 4.86, 5.3, 5.63, 5.94, 6.11, 7.32,
+            7.44, 8.27, 9.07, 9.28, 10.89, 11.04, 11.11, 11.39, 11.52, 13.55,
+            14.16, 14.25, 14.54, 15.28, 15.55, 16.29, 16.59, 16.65
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:51497",
+      "clip": "fast-rodrigo-trece",
+      "startsAtSeconds": 6152,
+      "loudness": "78989999999898609898108899887987888763566557887887588788898888888888767776665205666688988888696256765664000079999858899677737971000000998798999889887777689843320000761",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "A mí la película me interesa muy poco, simplemente porque no tengo trece años, nada más. No lo digo ni siquiera como un insulto de ningún tipo, sino porque tiene un público objetivo que es el que es. Seguramente me habría encantado con 12 años.",
+          "starts": [
+            0.02, 0.11, 0.26, 0.36, 0.59, 0.67, 1.08, 1.58, 2.17, 2.97, 3.84,
+            4.23, 4.46, 4.78, 5.1, 5.32, 5.52, 5.63, 5.75, 5.92, 6.01, 6.4,
+            7.95, 8.26, 8.7, 8.76, 9.21, 9.62, 9.89, 10.87, 10.99, 11.08, 11.38,
+            11.91, 12.08, 12.21, 12.32, 12.54, 14.14, 14.53, 14.59, 14.74,
+            15.06, 15.2, 15.43
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:923",
+      "clip": "zombi-cansado-trotskista",
+      "startsAtSeconds": 6377,
+      "loudness": "7899898867789976768810978888978878998798888787787788810047886899789968878988889853788989878897889858788984669940067866979778971078789786889598798898687999615985788999776541",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "Un tercio de la película se desarrolla en un mall, en un centro comercial, donde están los protagonistas, que se dedican a vivir la vida consumista de una manera total. Sin ambages, se lanzan por el tobogán del consumo, sin pagar nada.",
+          "starts": [
+            2.19, 2.34, 2.55, 2.62, 2.71, 3.07, 3.16, 3.52, 3.59, 3.72, 4.4,
+            4.49, 4.56, 4.79, 5.77, 5.98, 6.3, 6.39, 7.09, 7.18, 7.27, 7.56,
+            7.63, 9.01, 9.14, 9.33, 10.03, 10.09, 10.18, 10.49, 11.32, 12.04,
+            12.77, 12.95, 13.91, 14.08, 14.21, 14.73, 14.85, 15.64, 15.89, 16.18
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:923",
+      "clip": "zombi-cansado-bravas",
+      "startsAtSeconds": 6429,
+      "loudness": "787768868710667678886779888987744777896069847720067857789895877985789899874798526598947759898886789765",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "\"Es una película capitalista, consumista\". Y yo, claro, yo decía sí, pero con la boca muy pequeñita, decía: \"Sí, tío, sí es muy consumista\".",
+          "starts": [
+            0.02, 0.24, 0.45, 1.23, 2.19, 3.27, 3.33, 3.46, 4.04, 4.34, 4.88,
+            5.32, 5.45, 5.54, 5.61, 6.0, 6.11, 6.64, 6.92, 7.59, 8.06, 8.99,
+            9.09, 9.28
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:923",
+      "context": "Sobre cómo dejó de ser trotskista",
+      "clip": "zombi-cansado-martes",
+      "startsAtSeconds": 6452,
+      "loudness": "788988872688666499887787778776888787300888998976883967878897510878999964479889986878984958689699888784038746869888788785828868776",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "Creo que a raíz de eso, ya no fue de un día para otro. Esto era a lo mejor un martes, y el miércoles no fui socialdemócrata. Pero fue, digamos, la primera piedra que puse para ser socialdemócrata.",
+          "starts": [
+            0.02, 0.15, 0.21, 0.27, 0.4, 0.46, 0.59, 0.94, 1.51, 1.78, 1.84,
+            1.93, 2.06, 2.25, 2.43, 2.59, 2.79, 2.86, 2.96, 3.1, 3.21, 3.94,
+            4.08, 4.22, 4.77, 4.97, 5.23, 6.32, 6.46, 6.67, 8.9, 9.02, 9.33,
+            9.65, 9.77, 10.73, 10.87, 11.09
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:923",
+      "clip": "zombi-rodrigo-actos",
+      "startsAtSeconds": 6494,
+      "loudness": "8796899986989887788997887899879888500000899773885200007888989879999989989989689668787989768688789787878879889984876650088887200340547848889997499988888899887777898874007697669977267776688418789998999998869888568487788876788884021007765",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Es de cómo los muertos siguen haciendo lo que hacían. Siguen repitiendo una y otra vez los mismos actos, que en este caso eran actos consumistas de reunirse en el mall. De alguna manera dice que cuando estaban vivos hacían lo mismo, o sea, muertos en vida repitiendo actos cada día.",
+          "starts": [
+            0.02, 0.18, 0.32, 0.97, 1.63, 2.41, 2.82, 4.04, 4.29, 4.45, 5.47,
+            6.0, 6.49, 6.65, 6.71, 6.95, 7.06, 7.18, 7.52, 8.01, 8.11, 8.19,
+            8.41, 8.7, 8.88, 9.17, 10.01, 10.1, 10.56, 10.67, 10.81, 14.94,
+            15.0, 15.21, 15.46, 15.69, 15.77, 15.95, 16.25, 16.81, 17.23, 17.34,
+            17.87, 17.93, 19.22, 19.7, 19.86, 20.13, 20.95, 21.39, 22.32
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:923",
+      "clip": "zombi-rodrigo-plasta",
+      "startsAtSeconds": 6587,
+      "loudness": "898998997999899788989998999885885878875788875763",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Ken Russell no era plasta en lo ideológico, era más en lo plástico y en lo formal.",
+          "starts": [
+            0.02, 0.09, 0.41, 0.47, 0.6, 0.94, 1.03, 1.12, 1.84, 2.37, 2.59,
+            2.71, 2.91, 3.57, 3.63, 3.71, 3.8
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:923",
+      "clip": "zombi-arturo-duda",
+      "startsAtSeconds": 6627,
+      "loudness": "9599858999998889897999887868978970868898998375977788977577588863",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Después de escuchar a Rodrigo, me queda la duda de si esta película te convierte en trotskista o te quita de trotskista.",
+          "starts": [
+            0.02, 0.43, 0.49, 0.83, 1.42, 1.73, 1.84, 2.08, 2.22, 2.4, 2.46,
+            2.58, 2.76, 3.44, 3.52, 4.1, 4.46, 4.83, 4.93, 5.04, 5.28, 5.88
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:923",
+      "clip": "zombi-cansado-traje",
+      "startsAtSeconds": 6646,
+      "loudness": "689989778788887888878997888788763647778667887631",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "Que se ponía un traje y tal, y iba por allí, cambiaba de traje cada día. Digo: esto es la panacea.",
+          "starts": [
+            0.02, 0.12, 0.2, 0.38, 0.47, 0.82, 0.9, 1.14, 1.2, 1.4, 1.54, 1.93,
+            2.27, 2.34, 2.58, 2.81, 2.98, 3.13, 3.31, 3.67, 3.77
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:335984",
+      "clip": "blade-arturo-esperando",
+      "startsAtSeconds": 6820,
+      "loudness": "76899599828888889899778887779698568839888878897898993116656884778787889310647878877771116753",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "La gente que fue esperando volver a ver otra película de Ridley Scott, o parecido a una película de Ridley Scott, pues se encontró con una película de Villeneuve. Y por eso no le gustó.",
+          "starts": [
+            0.02, 0.11, 0.37, 0.51, 0.83, 1.38, 1.69, 1.8, 1.93, 2.13, 2.49,
+            2.61, 2.91, 3.26, 3.33, 3.94, 4.03, 4.19, 4.54, 4.66, 4.92, 5.49,
+            5.63, 5.88, 6.16, 6.28, 6.35, 6.67, 7.05, 7.44, 7.53, 7.72, 7.94,
+            8.06, 8.15
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:335984",
+      "clip": "blade-juan-espiritu",
+      "startsAtSeconds": 6875,
+      "loudness": "798987889999512888478588759887279897878740019899987988447958877850588468775689889987930067641",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Ni se aproxima al estilo, al espíritu de este programa. Porque es un peliculón de calibre, o sea, está entre el 9 y el 10.",
+          "starts": [
+            0.02, 0.23, 0.4, 1.48, 1.7, 2.19, 2.36, 3.17, 3.29, 3.51, 4.37,
+            4.57, 4.65, 4.77, 5.66, 5.9, 6.94, 7.0, 7.44, 7.63, 7.79, 7.88, 8.1,
+            8.18, 8.31
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:335984",
+      "clip": "blade-rodrigo-miticas",
+      "startsAtSeconds": 6929,
+      "loudness": "767898889899887878645677776587868998987957663211189887668899997996988798867676211111887788998998878878876778874000000",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Las películas míticas ya no son películas, son conceptos monolíticos, por otro lado idealizados con el paso del tiempo. Así que resulta muy difícil entrar en esos jardines.",
+          "starts": [
+            0.02, 0.16, 0.52, 0.94, 1.04, 1.19, 1.37, 2.04, 2.79, 3.56, 5.54,
+            5.63, 5.79, 5.92, 6.53, 6.68, 6.76, 7.43, 7.57, 8.39, 8.6, 8.81,
+            9.31, 9.5, 9.91, 10.13, 10.25, 10.47
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:335984",
+      "clip": "blade-rodrigo-totems",
+      "startsAtSeconds": 6949,
+      "loudness": "9979959999799888877875778761788888888544979888999774349688888889997988778887877551000000",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "De las que uno casi desea que no se hagan secuelas para que sean tótems únicos flotando en el mundo, y ya está, por buena que sea la siguiente.",
+          "starts": [
+            0.02, 0.08, 0.23, 0.33, 0.51, 0.81, 1.03, 1.16, 1.3, 1.42, 1.65,
+            2.81, 2.96, 3.05, 3.97, 4.56, 5.31, 5.84, 5.95, 6.07, 6.5, 6.64,
+            6.79, 7.03, 7.21, 7.42, 7.52, 7.67, 7.77
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:335984",
+      "clip": "blade-rodrigo-agua",
+      "startsAtSeconds": 7054,
+      "loudness": "89989989888779788887689998999888888778878898868672212288898888998878888959888888898986656999988897111000",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Tiene una escena que no funciona nada bien, que es la de la nave y el agua. Da la impresión de que Harrison Ford no quería mojarse. Y que tuvieron que apañar eso con tres planos muy rápido.",
+          "starts": [
+            0.02, 0.1, 0.23, 0.49, 0.57, 0.65, 1.03, 1.28, 1.44, 1.52, 1.58,
+            1.67, 1.74, 2.08, 2.38, 2.57, 2.68, 3.05, 3.12, 3.18, 3.46, 3.52,
+            3.62, 3.87, 3.94, 4.16, 4.38, 5.42, 5.49, 5.6, 5.87, 5.96, 6.33,
+            6.59, 7.02, 7.24, 8.97, 9.34
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:335984",
+      "clip": "blade-juan-granjero",
+      "startsAtSeconds": 7083,
+      "loudness": "57876888788898444699888798874789787888557888863348766899788788777777887788898844389998768979899649843958786778654554",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Ese enfrentamiento entre Ryan Gosling y el granjero al que va a entrevistar para saber si es un replicante o no. Y no llega a hacerle el test Voight-Kampff porque no hace falta.",
+          "starts": [
+            0.02, 0.24, 1.78, 2.88, 3.28, 3.96, 4.16, 4.9, 5.56, 5.67, 5.79,
+            5.85, 5.91, 6.39, 6.54, 6.71, 6.84, 6.95, 7.08, 7.55, 7.61, 8.14,
+            8.22, 8.36, 8.59, 8.65, 8.95, 9.06, 9.57, 10.07, 10.39, 10.57, 10.75
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:335984",
+      "clip": "blade-cansado-titulo",
+      "startsAtSeconds": 7125,
+      "loudness": "78889889998877511110058898978852007998588789942775056898786100679989889876888896898876868978686778888758867785566430",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "Me parece muy valiente llamar una película con la cifra que sea. 2049. Que no sea múltiplo de 10 o múltiplo de 5 me parece de una valentía absoluta.",
+          "starts": [
+            0.02, 0.15, 0.55, 0.87, 2.17, 2.42, 2.54, 3.45, 5.15, 5.27, 5.51,
+            5.61, 6.45, 7.42, 7.49, 7.6, 7.78, 8.2, 8.3, 8.54, 8.6, 8.96, 9.02,
+            9.46, 9.54, 9.76, 9.82, 10.02, 10.45
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:157353",
+      "clip": "trans-rodrigo-crecer",
+      "startsAtSeconds": 7353,
+      "loudness": "8695949888729888820006899877769987686688888888699999686677787778688887777899898768885764534200887678897997787888887897999886897767988877788877887888650000000388798787888888787200000088789898987757689998888984007888753577775",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Empieza a conectarse con Wall Street para empezar a hacer ingeniería financiera desde el primer momento, y empezar a crecer como entidad que se va haciendo progresivamente más y más todopoderosa. Hasta que llega un momento en que hay riesgo real de que el mundo sea él de alguna manera.",
+          "starts": [
+            0.02, 0.62, 0.75, 2.17, 2.69, 2.87, 5.25, 5.4, 5.68, 5.74, 5.96,
+            6.42, 6.89, 7.02, 7.09, 7.35, 7.76, 7.84, 10.46, 10.52, 10.87,
+            11.55, 12.02, 12.11, 12.24, 12.31, 12.6, 13.6, 13.84, 13.91, 14.08,
+            15.79, 16.18, 16.31, 16.59, 16.66, 17.11, 17.2, 18.23, 18.51, 18.98,
+            19.34, 19.41, 19.67, 19.86, 20.22, 20.5, 21.0, 21.13, 21.44
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:157353",
+      "clip": "trans-juan-singularidad",
+      "startsAtSeconds": 7386,
+      "loudness": "78789798788889887110898999889992009998986898988787758898500678886889888878677778827576879867874465655646456665410000000",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Un ordenador tome conciencia de sí mismo, con lo cual sea capaz de automejorarse de manera progresiva. Hasta convertirse en algo que, evidentemente, conquiste todo lo demás, porque sería mucho más listo que nosotros.",
+          "starts": [
+            0.02, 0.14, 0.5, 0.72, 1.1, 1.16, 1.29, 2.04, 2.12, 2.2, 2.38, 2.59,
+            2.92, 3.43, 4.52, 4.59, 4.9, 5.93, 6.15, 6.83, 6.94, 7.25, 7.36,
+            8.19, 8.68, 8.92, 9.03, 9.45, 9.79, 10.1, 10.34, 10.52, 10.76, 10.86
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:157353",
+      "clip": "trans-rodrigo-replica",
+      "startsAtSeconds": 7537,
+      "loudness": "7899999860079875010000798810738887988898688888877985878887888888887789620002463188998888898887886778877387896296878710000553",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Si tú te mueres, tú te mueres. Y si tu mujer se queda con la réplica digital de ti, ella sí se queda con lo mismo que tenía. Ella se entretiene lo mismo que se entretenía antes, pero tú no, tú estás muerto.",
+          "starts": [
+            0.02, 0.15, 0.27, 0.4, 1.16, 1.28, 1.42, 2.27, 2.39, 3.03, 3.16,
+            3.56, 3.72, 4.03, 4.18, 4.27, 4.62, 5.01, 5.1, 5.36, 5.58, 5.71,
+            5.87, 6.12, 6.26, 6.34, 6.6, 6.75, 8.13, 8.4, 8.51, 9.02, 9.13,
+            9.36, 9.46, 9.54, 10.05, 10.33, 10.54, 10.7, 10.96, 11.07, 11.35
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:157353",
+      "context": "Sobre «El truco final»",
+      "clip": "trans-rodrigo-tesla",
+      "startsAtSeconds": 7607,
+      "loudness": "7989998888489789888798877876400897899750000887988978878898968887767650000531",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Aparece una réplica exacta de ti que mantiene tus recuerdos. Él está bien. Pero tú te sacrificas cada noche para que otro viva.",
+          "starts": [
+            0.02, 0.34, 0.52, 0.82, 1.24, 1.35, 1.66, 1.79, 2.15, 2.37, 3.14,
+            3.28, 3.56, 4.32, 4.54, 4.7, 4.82, 5.49, 5.76, 6.06, 6.28, 6.4, 6.68
+          ]
+        }
+      ]
+    }
+  ]
+}
