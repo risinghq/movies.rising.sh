@@ -6,16 +6,30 @@
       "title": "movie:408",
       "context": "Lo que nadie creía posible",
       "clip": "nieves-cansado-llore",
-      "startsAtSeconds": 3492,
-      "loudness": "999878869887898788845321367877888257767",
+      "startsAtSeconds": 3489,
+      "loudness": "56788778887898787979732899768749887788788845221066877888256767767898757134676158868820775988468886567867775207899598855899856855338898797477859876998979988987743487588688543468954655",
       "lines": [
+        {
+          "host": "javier-cansado",
+          "text": "Que lo logró, pero voy a intentar...",
+          "starts": [0.95, 1.04, 1.13, 1.39, 1.53, 1.59, 1.66]
+        },
         {
           "host": "javier-cansado",
           "main": true,
           "text": "Que la gente se emocione, llore con dibujos. Esto también es un hito espectacular.",
           "starts": [
-            0.02, 0.09, 0.16, 0.41, 0.52, 1.17, 1.47, 1.72, 2.48, 2.63, 2.82,
-            2.93, 3.01, 3.38
+            2.33, 2.4, 2.47, 2.72, 2.83, 3.48, 3.78, 4.03, 4.79, 4.94, 5.13,
+            5.24, 5.32, 5.69
+          ]
+        },
+        {
+          "host": "javier-cansado",
+          "text": "Que se le ocurra eso. No que se lo curre, de currar, de trabajo, sino que se le ocurra, de verbo ocurrir. Y que se le ocurran las dos cosas. ¡Es espectacular!",
+          "starts": [
+            6.23, 6.3, 6.39, 6.46, 6.83, 7.89, 8.02, 8.11, 8.25, 8.7, 9.14, 9.2,
+            9.61, 9.98, 10.34, 10.89, 10.98, 11.12, 11.24, 11.91, 12.03, 12.24,
+            14.54, 14.62, 14.74, 14.87, 15.12, 15.37, 15.47, 15.58, 16.19, 16.33
           ]
         }
       ]
@@ -25,7 +39,7 @@
       "context": "La hija de Disney descubre quién es su padre",
       "clip": "nieves-juan-autografo",
       "startsAtSeconds": 3702,
-      "loudness": "8998863889873687887000056667766788677400635406676667996427617877766977500000089889998588877678951997469687861138889888898984110000777887886663000",
+      "loudness": "8998863889873687887000056667766788677400635406676667996427617877766977500000089889998588877678951997469687861138889888898984110000777887886663000442",
       "lines": [
         {
           "host": "juan-gomez-jurado",
@@ -44,14 +58,32 @@
     {
       "title": "movie:408",
       "clip": "nieves-cansado-espanol",
-      "startsAtSeconds": 3750,
-      "loudness": "987996346887677698897597847857",
+      "startsAtSeconds": 3747,
+      "loudness": "678883677768878657878612269998962568775775988975878477667978898899855788888878787587765886666788884799745678898737578888677321334798422768798978658746588679997410042",
       "lines": [
+        {
+          "host": "javier-cansado",
+          "text": "Yo le oía hablar en español, claro, porque estaba doblado.",
+          "starts": [0.02, 0.11, 0.25, 0.63, 0.8, 0.89, 1.28, 1.49, 1.61, 1.88]
+        },
         {
           "host": "javier-cansado",
           "main": true,
           "text": "Yo pensaba: ergo... Digo: se habla español, ergo es español.",
-          "starts": [0.02, 0.12, 0.83, 1.27, 1.44, 1.57, 1.68, 2.18, 2.64, 2.75]
+          "starts": [2.63, 2.73, 3.44, 3.88, 4.05, 4.18, 4.29, 4.79, 5.25, 5.36]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Este señor es español.",
+          "starts": [5.69, 5.92, 6.19, 6.3]
+        },
+        {
+          "host": "javier-cansado",
+          "text": "Porque además era un doblaje que se hablaba castellano de la península, ¿no? Entonces yo digo: este es español.",
+          "starts": [
+            6.85, 7.0, 7.06, 7.32, 7.44, 7.78, 9.22, 9.87, 10.34, 11.63, 11.69,
+            11.78, 12.18, 12.89, 15.09, 15.16, 15.26, 15.38, 15.45
+          ]
         }
       ]
     },
@@ -59,7 +91,7 @@
       "title": "movie:408",
       "clip": "nieves-juan-diamantes",
       "startsAtSeconds": 4140,
-      "loudness": "59898987988888898841577899778787678777898769878766664088777898686887898868786567875000",
+      "loudness": "598989868788778977305767897777876787677887688787665530887778886768878878687865677750000001000000018999889988898978746",
       "lines": [
         {
           "host": "juan-gomez-jurado",
@@ -70,6 +102,11 @@
             4.33, 4.42, 4.6, 4.7, 4.82, 5.52, 5.65, 5.95, 6.15, 6.37, 6.65,
             6.78, 6.9, 7.01, 7.13, 7.22, 7.42, 7.63, 7.83, 8.0
           ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Sí, no, yo tampoco lo he entendido nunca.",
+          "starts": [9.81, 9.97, 10.09, 10.22, 10.49, 10.55, 10.61, 10.94]
         }
       ]
     },
@@ -78,7 +115,7 @@
       "context": "Los enanitos y la mina",
       "clip": "nieves-arturo-carretillas",
       "startsAtSeconds": 4158,
-      "loudness": "76898322887857988788885687854432217999987869988887898768879888787786888872008779879868889888799972",
+      "loudness": "7689832288785798878888568785443221799998786998888789876887988878778688887200877977986888988879996267844645997596798788778788876886878626758788897641000641114488665554577996399879998888858897650",
       "lines": [
         {
           "host": "arturo-gonzalez-campos",
@@ -90,6 +127,20 @@
             6.32, 6.64, 6.92, 6.99, 7.09, 7.62, 7.75, 7.89, 8.0, 8.07, 8.19,
             8.35, 8.58, 8.74, 8.91, 9.1
           ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Son dos. Pero lo que me alucina es que además los sacan tallados. Por lo que sea, me parece muy complicado.",
+          "starts": [
+            9.8, 9.99, 10.58, 11.95, 12.06, 12.17, 12.43, 12.86, 12.96, 13.07,
+            13.79, 13.91, 14.18, 17.27, 17.39, 17.51, 17.6, 17.87, 18.0, 18.29,
+            18.56
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Sí, están ya hechos.",
+          "starts": [18.72, 18.84, 19.09, 19.24]
         }
       ]
     },
@@ -98,7 +149,7 @@
       "context": "Los enanitos y la mina",
       "clip": "nieves-juan-negocio",
       "startsAtSeconds": 4255,
-      "loudness": "89889899788887660777887766637889877",
+      "loudness": "9989989988888876178889886663788987769978897899899889989887887578789589853673554749877788988788997847778778662655277650",
       "lines": [
         {
           "host": "juan-gomez-jurado",
@@ -108,6 +159,15 @@
             0.02, 0.17, 0.26, 0.5, 0.65, 0.72, 0.8, 1.08, 1.15, 1.82, 1.9, 2.12,
             2.21, 2.3, 2.83, 2.89, 3.03, 3.11, 3.24
           ]
+        },
+        {
+          "host": "javier-cansado",
+          "text": "No lo sé, de verdad, no tengo ni idea. Es para quien se pregunte: ¿de qué viven ellos? Pues de los diamantes, ya está.",
+          "starts": [
+            3.58, 3.7, 3.79, 4.52, 4.6, 4.85, 4.97, 5.19, 5.28, 7.88, 8.05,
+            8.38, 8.55, 8.69, 9.09, 9.17, 9.3, 9.53, 9.92, 10.12, 10.19, 10.35,
+            10.89, 10.97
+          ]
         }
       ]
     },
@@ -116,17 +176,18 @@
       "context": "Disney cuenta la película a sus animadores",
       "clip": "nieves-cansado-representa",
       "startsAtSeconds": 4320,
-      "loudness": "99998999768659999677983985548778888688788987656885988987677787667798579587489986888599988445566656",
+      "loudness": "9998898876765999967797387554877888868768887765677588898767778766678857958748988578858998844556665655798728978966885989849978988797878998688879788889699888888797888688885676698897877766875346550",
       "lines": [
         {
           "host": "javier-cansado",
           "main": true,
-          "text": "Les representa toda la película entera, esa noche. Tres horas representa la película. Entonces todos se quedan embobados. Dicen: «Pero este tío es nuestro jefe, nos paga, pero está loco. Esto no se puede hacer».",
+          "text": "Les representa toda la película entera, esa noche. Tres horas representa la película. Entonces todos se quedan embobados. Dicen: «Pero este tío es nuestro jefe, nos paga, pero está loco. Esto no se puede hacer». Y tiene tal entusiasmo, tal capacidad de empatía con los demás, que convence a todos para hacerlo.",
           "starts": [
             0.07, 0.13, 0.22, 0.3, 0.39, 0.75, 1.37, 1.52, 1.95, 2.3, 2.81,
             3.18, 3.27, 3.49, 3.79, 3.99, 4.68, 4.97, 5.29, 5.62, 6.26, 6.48,
             6.63, 6.72, 6.95, 7.32, 7.44, 7.77, 7.86, 8.04, 8.27, 8.43, 8.49,
-            8.56, 8.74
+            8.56, 8.74, 10.05, 11.49, 13.25, 13.38, 14.42, 14.56, 15.14, 15.66,
+            16.34, 16.49, 16.61, 16.9, 17.33, 17.68, 17.74, 17.89, 18.05
           ]
         }
       ]
@@ -134,16 +195,24 @@
     {
       "title": "movie:408",
       "clip": "nieves-cansado-jefe",
-      "startsAtSeconds": 4459,
-      "loudness": "799878787879988768999778987778679888985989888788788888788966998565889787899989885654001",
+      "startsAtSeconds": 4455,
+      "loudness": "6988677756777989888778667779988777665798887786898888676898578877677499878877888887778778887788868988464878887897989884643000012",
       "lines": [
+        {
+          "host": "javier-cansado",
+          "text": "Eso es muy español. A lo mejor Walt Disney sí que era español, ¿sabes?",
+          "starts": [
+            0.02, 0.13, 0.19, 0.36, 1.11, 1.17, 1.26, 1.45, 1.72, 1.92, 2.05,
+            2.13, 2.2, 2.59
+          ]
+        },
         {
           "host": "javier-cansado",
           "main": true,
           "text": "Eso de que hasta que el jefe no se va, no nos vamos ninguno. «Estamos mirando Blancapolvos en internet, pero estamos aquí».",
           "starts": [
-            0.02, 0.21, 0.28, 0.54, 0.7, 0.79, 0.86, 1.68, 1.76, 1.92, 2.21,
-            2.3, 2.4, 2.6, 3.77, 4.06, 4.69, 5.34, 5.44, 6.0, 7.45, 7.74
+            3.68, 3.87, 3.94, 4.2, 4.36, 4.45, 4.52, 5.34, 5.42, 5.58, 5.87,
+            5.96, 6.06, 6.26, 7.43, 7.72, 8.35, 9.0, 9.1, 9.66, 11.11, 11.4
           ]
         }
       ]
@@ -152,7 +221,7 @@
       "title": "movie:408",
       "clip": "nieves-juan-anos",
       "startsAtSeconds": 4573,
-      "loudness": "898898888876877777886878877799798563799987884679986456798898766757768782654198523499785218678766655323232043224569886552",
+      "loudness": "898898888876877777886878877799798563789987884679986455798898766757768682654198523498785218678766655323242043224679986552388763",
       "lines": [
         {
           "host": "juan-gomez-jurado",
@@ -170,17 +239,43 @@
     {
       "title": "movie:408",
       "clip": "nieves-juan-vasos",
-      "startsAtSeconds": 4758,
-      "loudness": "9784777678985179979985887398886889886788788885786478777775312",
+      "startsAtSeconds": 4753,
+      "loudness": "88789779878678887876210897898788863300000000008872006569771877778983589969977695697887898886888779783885488777764212223437768868888782546878987776778889999888788879998685687442",
       "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "text": "La primera cosa de merchandising que hace de los siete enanitos son vasos.",
+          "starts": [
+            0.02, 0.17, 0.54, 0.98, 1.04, 1.62, 1.71, 2.36, 2.43, 2.56, 2.76,
+            3.11, 3.24
+          ]
+        },
+        {
+          "host": "javier-cansado",
+          "text": "¿No?",
+          "starts": [4.63]
+        },
         {
           "host": "juan-gomez-jurado",
           "main": true,
           "text": "Vasos para que la gente beba. Tú no eras un niño de verdad si no tenías un vaso con tu enanito favorito.",
           "starts": [
-            0.02, 0.44, 0.53, 0.61, 0.71, 1.0, 2.58, 2.78, 2.92, 3.08, 3.15,
-            3.3, 3.39, 3.62, 3.74, 3.83, 4.1, 4.24, 4.55, 5.02, 5.1, 5.48
+            5.49, 5.91, 6.0, 6.08, 6.18, 6.47, 8.05, 8.25, 8.39, 8.55, 8.62,
+            8.77, 8.86, 9.09, 9.21, 9.3, 9.57, 9.71, 10.02, 10.49, 10.57, 10.95
           ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Tenías el vaso de Mudito, el de Gruñón. ¿Eras un niño de verdad...",
+          "starts": [
+            11.95, 12.42, 12.53, 12.76, 12.82, 13.62, 13.73, 13.8, 14.31, 14.55,
+            14.62, 14.87, 14.97
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "... o eras un niño pobre?",
+          "starts": [15.3, 15.63, 15.7, 15.9, 16.0, 16.21]
         }
       ]
     },
@@ -189,14 +284,28 @@
       "context": "Los nombres que se pensaron para los enanitos",
       "clip": "nieves-arturo-nombres",
       "startsAtSeconds": 4834,
-      "loudness": "698788879843028874688787885788683988878756675655599874999898999688768573",
+      "loudness": "8789889798889879843128874689586878789785987878866675665689875999998899888768674889785798546544889898798897996587888897720000059579895896329847898668877676986630",
       "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Él hace una lista...",
+          "starts": [0.02, 0.08, 0.25, 0.38]
+        },
         {
           "host": "arturo-gonzalez-campos",
           "main": true,
-          "text": "Cuarenta nombres de señores que podían ser futbolistas, todos. O raperos.",
+          "text": "De cuarenta nombres de señores que podían ser futbolistas, todos. O raperos.",
           "starts": [
-            0.02, 0.55, 1.39, 1.68, 2.12, 2.23, 2.5, 2.63, 3.24, 6.02, 6.22
+            0.66, 0.74, 1.27, 2.11, 2.4, 2.84, 2.95, 3.22, 3.35, 3.96, 6.74,
+            6.94
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Podían ser futbolistas o raperos. Hay uno que se llama Babi. Japino, un rapero Japino.",
+          "starts": [
+            7.57, 8.2, 9.38, 10.29, 10.44, 10.96, 11.09, 11.24, 11.31, 11.4,
+            11.57, 14.16, 14.59, 14.68, 14.95
           ]
         }
       ]
@@ -206,7 +315,7 @@
       "context": "El final del cuento original",
       "clip": "nieves-juan-boda",
       "startsAtSeconds": 5201,
-      "loudness": "89767888887778899877775677975100000000897969897211048878957988999873388985978871",
+      "loudness": "8976788888777889987777567797510000000089796989721104887885797899987338898597887168698671069888996976898587757765878678976857878798985868775310223259989998988998977967789767699799879859889878758589697998859968655898897848886877851226661",
       "lines": [
         {
           "host": "juan-gomez-jurado",
@@ -216,6 +325,27 @@
             0.02, 0.18, 0.31, 0.46, 0.81, 1.24, 1.68, 1.77, 1.91, 2.43, 2.49,
             2.58, 5.17, 6.17, 6.27, 6.34, 6.45, 6.91, 6.98, 7.05, 7.49
           ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "En el momento en el que llega al salón del trono del príncipe, los guardias la cogen.",
+          "starts": [
+            8.96, 9.04, 9.14, 9.42, 9.52, 9.64, 9.88, 10.76, 11.08, 11.41,
+            11.55, 11.88, 12.0, 12.58, 12.81, 13.29, 13.39
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "También Blancanieves está mal de la cabeza, también.",
+          "starts": [15.03, 15.23, 15.43, 15.62, 15.82, 16.07, 16.31, 16.56]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Sí, espera, que ahora mejora. Le ponen unos zapatos de hierro al rojo vivo.",
+          "starts": [
+            17.28, 18.15, 18.46, 18.56, 18.73, 19.66, 19.8, 20.1, 20.34, 21.15,
+            21.32, 21.91, 22.08, 22.41
+          ]
         }
       ]
     },
@@ -223,7 +353,7 @@
       "title": "movie:408",
       "clip": "nieves-arturo-terror",
       "startsAtSeconds": 5107,
-      "loudness": "878758888875984787278888589787889798778898856688978526878788742867989887221",
+      "loudness": "87875888887598478727888858978788979877889885668897852687878874286798988722288984883327788898887588878799688899885555542",
       "lines": [
         {
           "host": "arturo-gonzalez-campos",
@@ -233,6 +363,11 @@
             0.02, 0.54, 1.05, 1.94, 2.07, 2.23, 2.65, 2.8, 2.93, 3.55, 3.69,
             3.97, 4.36, 4.46, 4.56, 5.34, 5.43, 5.5, 5.9, 6.3, 6.59
           ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Blancanieves tiene unas escenas de terror que casi muere.",
+          "starts": [7.85, 9.12, 9.28, 9.45, 9.86, 9.95, 10.34, 10.5, 10.7]
         }
       ]
     },
@@ -240,15 +375,17 @@
       "title": "movie:408",
       "context": "Lo que hace Disney",
       "clip": "nieves-juan-azucar",
-      "startsAtSeconds": 5075,
-      "loudness": "799999884300100067399998887889510789889788776405887310",
+      "startsAtSeconds": 5071,
+      "loudness": "7898999889888985488977765397997889982326551799889863201000075789988988897302898889698765206976200000",
       "lines": [
         {
           "host": "juan-gomez-jurado",
           "main": true,
-          "text": "Un cuento de hadas tremendamente interesante, y lo convierte en... azúcar.",
+          "text": "Mi gran problema, además, con Disney tiene que ver con eso. Disney coge un cuento de hadas tremendamente interesante, y lo convierte en... azúcar.",
           "starts": [
-            0.02, 0.18, 0.49, 0.56, 1.87, 2.38, 3.34, 3.47, 3.61, 4.09, 4.77
+            0.02, 0.21, 0.38, 0.69, 0.97, 1.15, 1.68, 1.85, 1.93, 2.04, 2.2,
+            2.96, 3.21, 4.28, 4.44, 4.75, 4.82, 6.13, 6.64, 7.6, 7.73, 7.87,
+            8.35, 9.03
           ]
         }
       ]
@@ -257,17 +394,25 @@
       "title": "movie:408",
       "context": "Disney responde a los críticos",
       "clip": "nieves-cansado-cursi",
-      "startsAtSeconds": 5094,
-      "loudness": "66787777856576552009767678678766489888679",
+      "startsAtSeconds": 5090,
+      "loudness": "7888878796820017885858889787889686248685888788867676663109878789789877489998789989544",
       "lines": [
+        {
+          "host": "javier-cansado",
+          "text": "Le empieza a decir que es un cursi, que todas las películas que hace son cursis. Y dice:",
+          "starts": [
+            0.02, 0.09, 0.25, 0.32, 0.49, 0.57, 0.67, 0.76, 1.4, 2.03, 2.19,
+            2.28, 2.57, 2.65, 2.87, 2.99, 3.58, 3.66
+          ]
+        },
         {
           "host": "javier-cansado",
           "main": true,
           "text": "«Es que a mí me gusta lo cursi, yo soy cursi. Entonces, como yo soy cursi, pues hago cosas cursis, ¿qué le voy a hacer?».",
           "starts": [
-            0.02, 0.1, 0.21, 0.27, 0.37, 0.46, 0.69, 0.78, 1.04, 1.15, 1.28,
-            1.91, 2.05, 2.23, 2.32, 2.45, 2.64, 2.83, 3.02, 3.25, 3.49, 3.59,
-            3.7, 3.77, 3.83
+            3.83, 3.91, 4.02, 4.08, 4.18, 4.27, 4.5, 4.59, 4.85, 4.96, 5.09,
+            5.72, 5.86, 6.04, 6.13, 6.26, 6.45, 6.64, 6.83, 7.06, 7.3, 7.4,
+            7.51, 7.58, 7.64
           ]
         }
       ]
@@ -277,7 +422,7 @@
       "context": "Después del éxito de Blancanieves",
       "clip": "pinocho-arturo-galleton",
       "startsAtSeconds": 4893,
-      "loudness": "888789888898857898788769888896437799887987758873778877888898427898873789879734688886589788697688888798989942217877456799888879968888",
+      "loudness": "888789888898857898788779888897437799887987758873778877888898427898873789879734688886589888697688888798989942217877466799888879968888876440",
       "lines": [
         {
           "host": "arturo-gonzalez-campos",
@@ -297,17 +442,40 @@
       "context": "Pinocho pisa a Pepito Grillo en el cuento",
       "clip": "pinocho-arturo-piso",
       "startsAtSeconds": 5302,
-      "loudness": "78897789776867799676899878699997888788658766679843456555",
+      "loudness": "89997978888897789886867899777899868699998788788667876589953366555588978976588578677878678862243878787887288876888887788986765319768888789966598775",
       "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Tú tienes a un tío...",
+          "starts": [0.02, 0.11, 0.2, 0.33, 0.45]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "... diciendo:",
+          "starts": [0.53, 0.61]
+        },
         {
           "host": "arturo-gonzalez-campos",
           "main": true,
           "text": "«No lo estás haciendo bien, no lo estás haciendo bien, yo no te veo». Y hay un momento que dices: mira, te piso.",
           "starts": [
-            0.02, 0.12, 0.18, 0.36, 0.66, 0.83, 0.93, 1.0, 1.16, 1.46, 1.79,
-            1.88, 1.96, 2.09, 2.95, 3.04, 3.22, 3.3, 3.65, 3.72, 3.92, 4.14,
-            4.23
+            0.94, 1.04, 1.1, 1.28, 1.58, 1.75, 1.85, 1.92, 2.08, 2.38, 2.71,
+            2.8, 2.88, 3.01, 3.87, 3.96, 4.14, 4.22, 4.57, 4.64, 4.84, 5.06,
+            5.15
           ]
+        },
+        {
+          "host": "javier-cansado",
+          "text": "Yo una vez, subiendo por un valle del Pirineo, que luego el valle quedó denominado como el Valle de los Saltamontes...",
+          "starts": [
+            6.61, 6.67, 6.83, 7.71, 8.03, 8.17, 8.29, 8.54, 8.62, 9.45, 9.59,
+            9.96, 10.08, 10.38, 10.95, 11.37, 11.51, 11.61, 11.8, 11.86, 12.01
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Pisaste un grillo.",
+          "starts": [12.96, 13.24, 13.32]
         }
       ]
     },
@@ -316,7 +484,7 @@
       "context": "Una excursión por el Pirineo",
       "clip": "pinocho-cansado-saltamontes",
       "startsAtSeconds": 5318,
-      "loudness": "7699988877768877434778889888478997578868787678896988878887332152348632398861779985558977799735898856779888872333761669556989768821599998899989977978856398869858748958774777524588898879889788877786555",
+      "loudness": "76999888777688774347798898884789975788687876788969888788873321523486323988617799855589777997358988567798888723337616695569897688215999988999999779788563988698587489587747775245888988798897888777865568751",
       "lines": [
         {
           "host": "javier-cansado",
@@ -336,7 +504,7 @@
       "title": "movie:10895",
       "clip": "pinocho-cansado-tao",
       "startsAtSeconds": 5044,
-      "loudness": "7578878879997665668899984005328998899510106787889988888774288968894847762569788889776678898789767868400088675787686788976799998886",
+      "loudness": "7578878879997665668899984005328998899510106787889988888774288968894847762569788889776678898799767868400088675787686788976799998886668864",
       "lines": [
         {
           "host": "javier-cansado",
@@ -355,7 +523,7 @@
       "title": "movie:756",
       "clip": "fantasia-arturo-loco",
       "startsAtSeconds": 5535,
-      "loudness": "898999889778997414678898678887689875897899963799588586887879887697869898433988886968779878777788687885985116887323688889888433",
+      "loudness": "898999889778997414678898678887689875897899963799588586887879887697869898433988886968779878777788687885985116887323688889988433657542",
       "lines": [
         {
           "host": "arturo-gonzalez-campos",
@@ -376,7 +544,7 @@
       "context": "Disney se sentía infravalorado",
       "clip": "fantasia-cansado-clasica",
       "startsAtSeconds": 5593,
-      "loudness": "7896968988888898977787751008789999978988798896798886888784783220079724599868899887887988778968977987886699838887668877979788977740278799988888758988776688887",
+      "loudness": "7896968988888898977787751008789999978988798896798886988784783220079724599878899887887988778968977987886699838887668877979788977740278799988888758988776688887786122",
       "lines": [
         {
           "host": "javier-cansado",
@@ -397,16 +565,17 @@
       "title": "movie:756",
       "clip": "fantasia-juan-warhol",
       "startsAtSeconds": 5610,
-      "loudness": "89998988898788728764767999988887678886788899887325888899874439898988410687767889898737878965861",
+      "loudness": "89998988898788728764768999988888678886888899887326888899874449898988410687767889999737878965861778777861876798977889979976875279799886899997888896561650",
       "lines": [
         {
           "host": "juan-gomez-jurado",
           "main": true,
-          "text": "Andy Warhol llegará a decir que el siglo veinte, para la cultura pop, se inaugura de verdad cuando Mickey Mouse, en pantalla, estrecha la mano de Stokowski.",
+          "text": "Andy Warhol llegará a decir que el siglo veinte, para la cultura pop, se inaugura de verdad cuando Mickey Mouse, en pantalla, estrecha la mano de Stokowski, que era el conductor de la banda sonora de Fantasía.",
           "starts": [
             0.02, 0.23, 0.62, 0.96, 1.03, 1.56, 1.66, 2.11, 2.52, 2.93, 3.15,
             3.22, 3.57, 3.77, 3.91, 4.3, 4.38, 4.95, 5.15, 5.42, 6.11, 6.28,
-            7.43, 7.93, 8.04, 8.56, 8.66
+            7.43, 7.93, 8.04, 8.56, 8.66, 9.51, 9.59, 9.89, 11.19, 12.88, 12.99,
+            13.11, 13.29, 13.7, 13.96
           ]
         }
       ]
@@ -416,7 +585,7 @@
       "context": "La madre de Dumbo",
       "clip": "dumbo-arturo-columpio",
       "startsAtSeconds": 5709,
-      "loudness": "8969888978635888887228868798887522100097211121113889887100000000008888613584984886848875887786100007993883988779987888875100009799788797777996212179998687998697378488999999688759988869887787759876769888888778888788498854994988888785221",
+      "loudness": "8969888978635888887228868798887522100097211121113889887100000000008888613584984886848876887786100007993983988779987888875100009799788797777996212179998687998697378488999999688759988869887787759876769888888778888788498854994988888785220000",
       "lines": [
         {
           "host": "arturo-gonzalez-campos",
@@ -436,7 +605,7 @@
       "title": "movie:11360",
       "clip": "dumbo-cansado-canseco",
       "startsAtSeconds": 5770,
-      "loudness": "58888999987788997777789878899888484998458789757766757888954",
+      "loudness": "5888789988778888766678877778888847488734868975776665788894599899988648887876435669777869897759897889888888767765677688633777310",
       "lines": [
         {
           "host": "javier-cansado",
@@ -447,6 +616,14 @@
             1.82, 1.94, 2.18, 2.62, 2.68, 2.91, 2.97, 3.97, 4.04, 4.11, 5.1,
             5.24, 5.33
           ]
+        },
+        {
+          "host": "javier-cansado",
+          "text": "Canseco se llamaría. «Dumbo, Dumbo, Dumbo». «Oye, que Canseco no tiene padre».",
+          "starts": [
+            7.91, 8.29, 8.35, 9.69, 10.04, 10.34, 10.77, 10.95, 11.05, 11.38,
+            11.48, 11.65
+          ]
         }
       ]
     },
@@ -454,16 +631,29 @@
       "title": "movie:11360",
       "context": "Los elefantes rosas",
       "clip": "dumbo-arturo-bebida",
-      "startsAtSeconds": 5820,
-      "loudness": "8898996334885789878994764678599888877889987793453737477573",
+      "startsAtSeconds": 5818,
+      "loudness": "87954586888898983212487979832467776888889757446787978787777898878825376374855636259956887957985786967787597568787978968677786772530",
       "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Y entonces, borracho perdido...",
+          "starts": [0.02, 0.1, 0.59, 1.1]
+        },
         {
           "host": "arturo-gonzalez-campos",
           "main": true,
           "text": "El niño, que todavía está su madre encerrada, que no me extraña también que el niño se dé a la bebida.",
           "starts": [
-            0.02, 0.23, 0.85, 0.96, 1.18, 1.34, 1.44, 1.65, 2.09, 2.63, 2.71,
-            2.79, 3.2, 3.43, 3.5, 3.57, 3.79, 3.93, 3.99, 4.05, 4.14
+            2.08, 2.29, 2.91, 3.02, 3.24, 3.4, 3.5, 3.71, 4.15, 4.69, 4.77,
+            4.85, 5.26, 5.49, 5.56, 5.63, 5.85, 5.99, 6.05, 6.11, 6.2
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Ve esa mezcla, lo mismo onírica, de esos elefantes rosas y demás, ¿no?",
+          "starts": [
+            8.22, 8.53, 8.76, 9.46, 9.58, 9.98, 10.6, 10.66, 10.88, 11.5, 12.02,
+            12.15, 12.51
           ]
         }
       ]
@@ -471,17 +661,22 @@
     {
       "title": "movie:11360",
       "clip": "dumbo-juan-callejeros",
-      "startsAtSeconds": 5833,
-      "loudness": "79789987987799888875333375989985433333433233998988984879520027898998977567898978889886985",
+      "startsAtSeconds": 5831,
+      "loudness": "888997966887862204774388898869988787779888886433357889997343234243323799789897687841001879898898756898988788888697387771",
       "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Y no solo eso, sino que este...",
+          "starts": [0.02, 0.1, 0.22, 0.47, 0.8, 1.09, 2.25]
+        },
         {
           "host": "juan-gomez-jurado",
           "main": true,
           "text": "Que es protagonista de un episodio de Callejeros, termina en lo alto de un árbol. Es decir, a través de las drogas es como alcanza su pleno potencial.",
           "starts": [
-            0.02, 0.16, 0.29, 0.85, 0.93, 1.04, 1.4, 1.48, 2.57, 4.39, 4.49,
-            4.58, 4.77, 4.83, 4.89, 5.28, 5.37, 6.16, 6.24, 6.51, 6.58, 6.75,
-            7.24, 7.33, 7.51, 7.97, 8.09, 8.29
+            2.59, 2.73, 2.86, 3.42, 3.5, 3.61, 3.97, 4.05, 5.14, 6.96, 7.06,
+            7.15, 7.34, 7.4, 7.46, 7.85, 7.94, 8.73, 8.81, 9.08, 9.15, 9.32,
+            9.81, 9.9, 10.08, 10.54, 10.66, 10.86
           ]
         }
       ]
@@ -490,7 +685,7 @@
       "title": "movie:11360",
       "clip": "dumbo-juan-balconing",
       "startsAtSeconds": 5870,
-      "loudness": "898996989968877787788867789678654895666766866994985969899689687889974389988988778533",
+      "loudness": "89899698996887778778886778967865489566666686699498596989968968788997438998898777853354354556489997796998989877886988879874236978976777787897778998789775798778550",
       "lines": [
         {
           "host": "juan-gomez-jurado",
@@ -500,6 +695,19 @@
             0.02, 0.19, 0.44, 0.54, 0.63, 0.73, 1.18, 1.36, 1.47, 1.78, 2.04,
             2.29, 2.58, 4.79, 5.07, 6.08, 6.29, 7.0, 7.58
           ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Es la segunda vez cuando él se lo tiene que creer. Lo que en realidad tiene que hacer...",
+          "starts": [
+            10.07, 10.19, 10.29, 10.71, 10.9, 11.14, 11.22, 11.34, 11.44, 11.66,
+            11.75, 12.47, 12.61, 12.97, 13.12, 13.38, 13.52, 13.6
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Dice: «Venga, ahora sin drogas, Dumbo».",
+          "starts": [14.04, 14.21, 14.42, 14.56, 14.75, 15.26]
         }
       ]
     },
@@ -507,7 +715,7 @@
       "title": "movie:11360",
       "clip": "dumbo-juan-deseos",
       "startsAtSeconds": 5928,
-      "loudness": "7799988889868788887288859897979987987788852006978986787869998778767766677897576547887444696487998966887698898887789868778787988776337587788649",
+      "loudness": "7799988889868788887288859897979987987788852006978986787869998778767766677898576547887444696487998966887698898887789868778787988776337587788649898763",
       "lines": [
         {
           "host": "juan-gomez-jurado",
@@ -526,19 +734,25 @@
       "title": "movie:11360",
       "context": "El tren que Disney se construyó",
       "clip": "dumbo-cansado-tren",
-      "startsAtSeconds": 5960,
-      "loudness": "5974898888889886843315969978779996586847998799898887766999798769898869889898877777789966877777445489775668587774",
+      "startsAtSeconds": 5956,
+      "loudness": "455899887788987987866675232376888886886772689777778884752310848878577987567756888779887786765888788768889848888888867776778875777777544278776668577766788777786417677854897999988989998799899999999998999888788787640",
       "lines": [
         {
           "host": "javier-cansado",
           "main": true,
-          "text": "Se subía con sus hijas, él, por su hacienda. Se construyó un tren, le volvía loco el mundo... Es que no sé, habrá un adjetivo, habrá un algo, un gentilicio, algo para decir...",
+          "text": "Lo construyó él, además, físicamente, un tren de estos de juguete, ¿no? Se subía con sus hijas, él, por su hacienda. Se construyó un tren, le volvía loco el mundo... Es que no sé, habrá un adjetivo, habrá un algo, un gentilicio, algo para decir...",
           "starts": [
-            0.02, 0.29, 0.62, 0.72, 0.86, 1.55, 2.16, 2.25, 2.91, 3.43, 3.62,
-            4.14, 4.34, 5.31, 6.28, 6.63, 7.27, 7.39, 7.58, 7.66, 7.77, 7.84,
-            8.25, 8.41, 8.55, 8.99, 9.19, 9.86, 10.08, 10.21, 10.73, 10.88,
-            10.95
+            0.02, 0.13, 0.47, 0.6, 0.83, 1.32, 1.46, 1.78, 1.84, 2.16, 2.92,
+            3.27, 3.85, 4.12, 4.45, 4.55, 4.69, 5.38, 5.99, 6.08, 6.74, 7.26,
+            7.45, 7.97, 8.17, 9.14, 10.11, 10.46, 11.1, 11.22, 11.41, 11.49,
+            11.6, 11.67, 12.08, 12.24, 12.38, 12.82, 13.02, 13.69, 13.91, 14.04,
+            14.56, 14.71, 14.78
           ]
+        },
+        {
+          "host": "javier-cansado",
+          "text": "Trenéfila, ¿no? Es que trenéfilo es demasiado.",
+          "starts": [17.53, 18.22, 19.38, 19.44, 19.55, 19.98, 20.04]
         }
       ]
     },
@@ -547,7 +761,7 @@
       "context": "El homenaje de Spielberg en 1941",
       "clip": "dumbo-arturo-1941",
       "startsAtSeconds": 6063,
-      "loudness": "788984788876688997545876967788778888875598885337877675988859785774596988896207869767848887888678687987788788843376988668878897",
+      "loudness": "778984788876688997545876967788778888875598885337877675988859785774596988896207869767848887888678687987788788843376988668978898865431",
       "lines": [
         {
           "host": "arturo-gonzalez-campos",
@@ -566,17 +780,46 @@
       "title": "movie:11224",
       "context": "Sobre los finales que prefiere Juan",
       "clip": "cenicienta-cansado-grilletes",
-      "startsAtSeconds": 6487,
-      "loudness": "87878878888887721226888779696878859887979998",
+      "startsAtSeconds": 6481,
+      "loudness": "5787988787788998578688888998531186389748887997785777987858687988988788788988877842133788887988687877978798999877888888988988998988957799866588697888977689978786877777630",
       "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Se casa con el príncipe, lo sabemos todos, llega a ser feliz. Sí, pero cuidado.",
+          "starts": [
+            0.02, 0.16, 0.38, 0.5, 0.57, 0.92, 0.98, 1.3, 1.96, 2.17, 2.23, 2.4,
+            2.5, 2.58, 3.47
+          ]
+        },
+        {
+          "host": "javier-cansado",
+          "text": "Le pone unos grilletes y la quema. Ya está, es su rollo.",
+          "starts": [
+            4.14, 4.23, 4.38, 4.55, 5.01, 5.07, 5.16, 5.92, 6.05, 6.14, 6.2,
+            6.36
+          ]
+        },
         {
           "host": "javier-cansado",
           "main": true,
           "text": "Es lo que le gusta, que acabe una serie de películas con grilletes encendidos.",
           "starts": [
-            0.02, 0.08, 0.14, 0.23, 0.31, 0.62, 0.7, 0.88, 0.98, 1.09, 1.15,
-            2.09, 2.34, 3.38
+            6.59, 6.65, 6.71, 6.8, 6.88, 7.19, 7.27, 7.45, 7.55, 7.66, 7.72,
+            8.66, 8.91, 9.95
           ]
+        },
+        {
+          "host": "javier-cansado",
+          "text": "Y que le rompa los tobillos y la mete en el potro.",
+          "starts": [
+            11.05, 11.13, 11.24, 11.38, 11.66, 11.77, 12.25, 12.34, 12.43,
+            12.64, 12.72, 12.92
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Es más bonito todavía.",
+          "starts": [15.22, 15.37, 15.6, 15.93]
         }
       ]
     },
@@ -584,7 +827,7 @@
       "title": "movie:11224",
       "clip": "cenicienta-arturo-zapato",
       "startsAtSeconds": 6576,
-      "loudness": "779858688856998878989788798887499310222124798997598898599987889748898779952599989588876579963",
+      "loudness": "77985868885699887898978879888749931022312479899759889869998788974889877995259998958887657996488698988516987788998499898889756788779659998886978889787520",
       "lines": [
         {
           "host": "arturo-gonzalez-campos",
@@ -595,6 +838,13 @@
             4.28, 4.38, 4.66, 4.83, 5.25, 5.81, 5.89, 6.1, 6.35, 6.84, 7.54,
             7.82, 8.11, 8.45, 8.82
           ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Cenicienta tenía una pezuña así y era la única manera.",
+          "starts": [
+            10.29, 11.77, 12.02, 12.2, 12.78, 13.25, 13.36, 13.53, 13.66, 14.12
+          ]
         }
       ]
     },
@@ -602,17 +852,34 @@
       "title": "movie:11224",
       "context": "El cuento original",
       "clip": "cenicienta-juan-hermanastras",
-      "startsAtSeconds": 6596,
-      "loudness": "87888797368799888776997732988798878887959786997797888534798789878898658798",
+      "startsAtSeconds": 6594,
+      "loudness": "5988888888787688436689888524887888950786978777778875278778787788788788679868868784248988878789976688887777775775000998878997998686787888789987687788887699887777899998769878769887757896233455441",
       "lines": [
         {
           "host": "juan-gomez-jurado",
           "main": true,
-          "text": "Las hermanastras, como quieren que les entre el zapato, una se corta un dedo del pie, eso se ve en Into the Woods, y la otra se corta un trozo del talón.",
+          "text": "Esto es otra cosa que se cuenta en el original y que es muy bonita. Las hermanastras, como quieren que les entre el zapato, una se corta un dedo del pie, eso se ve en Into the Woods, y la otra se corta un trozo del talón.",
           "starts": [
-            0.02, 0.2, 0.95, 1.14, 1.39, 1.48, 1.67, 1.87, 1.94, 2.58, 2.78,
-            2.93, 3.22, 3.39, 3.59, 3.71, 4.07, 4.27, 4.49, 4.74, 4.87, 5.08,
-            5.32, 5.56, 5.65, 5.76, 5.92, 6.04, 6.29, 6.38, 7.0, 7.14
+            0.02, 0.15, 0.25, 0.43, 0.6, 0.67, 0.79, 1.0, 1.06, 1.15, 1.8, 1.87,
+            1.95, 2.03, 2.16, 2.78, 2.96, 3.71, 3.9, 4.15, 4.24, 4.43, 4.63,
+            4.7, 5.34, 5.54, 5.69, 5.98, 6.15, 6.35, 6.47, 6.83, 7.03, 7.25,
+            7.5, 7.63, 7.84, 8.08, 8.32, 8.41, 8.52, 8.68, 8.8, 9.05, 9.14,
+            9.76, 9.9
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Para que le entre el zapato. Eso sí me parece feo.",
+          "starts": [
+            10.23, 10.39, 10.49, 10.57, 10.74, 10.81, 13.06, 13.25, 14.68,
+            14.81, 15.13
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Yo soy el príncipe y digo: «La del dedo menos».",
+          "starts": [
+            15.33, 15.39, 15.58, 15.66, 16.12, 16.23, 16.43, 17.01, 17.43, 18.03
           ]
         }
       ]
@@ -621,7 +888,7 @@
       "title": "movie:9325",
       "clip": "selva-arturo-musica",
       "startsAtSeconds": 7007,
-      "loudness": "666988759888778677767786767788766977675687777776866788200778888877879784799888587688879877878999998889998998888899889988899988",
+      "loudness": "666988759888778677767786767788766977675687787776866788200778888877879784799888587698879877878999999889998998888899889988899988976530",
       "lines": [
         {
           "host": "arturo-gonzalez-campos",
@@ -640,7 +907,7 @@
       "context": "La última película de Disney",
       "clip": "selva-juan-supervisa",
       "startsAtSeconds": 7039,
-      "loudness": "897985879788888688878998886787887678786986898622237788886766554467988577887898522321389888858487878488739878885478768888788633688868777868878797768689899799888899998588898987",
+      "loudness": "897986879788888788878998886787897678786986998622237788886766554477988577888898632322389888858487878588739878985478878898788633688868777868878798778689899799888899998588898987689754",
       "lines": [
         {
           "host": "juan-gomez-jurado",
@@ -650,7 +917,7 @@
             0.02, 0.28, 0.65, 0.83, 0.9, 1.19, 1.31, 1.43, 1.77, 1.88, 2.58,
             3.08, 3.47, 3.81, 6.64, 7.01, 7.15, 7.3, 7.37, 7.46, 8.49, 8.63,
             9.18, 9.36, 9.73, 9.93, 11.26, 11.57, 11.83, 12.7, 13.0, 13.3, 13.6,
-            13.79, 14.01, 14.35, 14.62, 14.69, 15.13, 15.86, 16.71, 16.91, 17.19
+            13.79, 14.01, 14.35, 14.62, 14.69, 15.13, 15.86, 16.71, 16.91, 17.5
           ]
         }
       ]
@@ -658,16 +925,23 @@
     {
       "title": "movie:9325",
       "clip": "selva-arturo-corto",
-      "startsAtSeconds": 7058,
-      "loudness": "7898868789888678698778864458887599988888879869764",
+      "startsAtSeconds": 7051,
+      "loudness": "8886776787887879876867988979988889989857789798677997899776877788798868778978478598778874458778599988898888868856776551",
       "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Está mucho mejor, porque al final Mowgli le saca las tripas.",
+          "starts": [
+            0.92, 1.11, 1.33, 1.67, 1.94, 2.01, 2.45, 3.18, 4.03, 4.23, 5.29
+          ]
+        },
         {
           "host": "arturo-gonzalez-campos",
           "main": true,
           "text": "Empieza que se comen a Mowgli y ya está. Es mucho mejor. El libro, en realidad, es un corto.",
           "starts": [
-            0.02, 0.35, 0.44, 0.56, 0.81, 0.88, 1.36, 1.45, 1.59, 2.68, 2.8,
-            3.04, 3.36, 3.56, 3.85, 3.96, 4.27, 4.35, 4.47
+            6.35, 6.68, 6.77, 6.89, 7.14, 7.21, 7.69, 7.78, 7.92, 9.01, 9.13,
+            9.37, 9.69, 9.89, 10.18, 10.29, 10.6, 10.68, 10.8
           ]
         }
       ]
