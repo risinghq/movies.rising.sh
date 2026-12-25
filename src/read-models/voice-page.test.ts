@@ -236,7 +236,24 @@ describe("loadFilmTalk", () => {
   it("features nothing when no quote has audio", async () => {
     await load(voiceFile("written", [[1, 2]]));
 
-    expect(await loadFilmTalk("tmdb:movie:1")).toEqual({ voiceNames: ["written"], featured: null });
+    expect(await loadFilmTalk("tmdb:movie:1")).toEqual({
+      voiceNames: ["written"],
+      featured: null,
+      moments: [],
+    });
+  });
+
+  it("gives the moment of a post that has a start and no audio", async () => {
+    const reactions = voiceFile("reactions", [[1], [1]]);
+    reactions.posts[1].mentions = [{ title: movieKey(1), startsAtSeconds: 0 }];
+    await load(reactions);
+    await load(talkShow());
+
+    const { moments } = await loadFilmTalk("tmdb:movie:1");
+
+    expect(moments).toMatchObject([
+      { postTitle: "post 2", voiceName: "reactions", startsAtSeconds: 0 },
+    ]);
   });
 });
 
