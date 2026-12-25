@@ -213,8 +213,9 @@ with hosts lists its posts as rows that open the post's page.
 
 A film's page opens with the quotes that have audio from the post that quotes it
 most, and with the other films of that post.
-[`loadFilmTalk`](../src/read-models/film-talk.ts) picks them. A film without
-audio keeps a line that links to its talk tab.
+[`loadFilmTalk`](../src/read-models/film-talk.ts) picks them. Under them, up to
+three links open a post without audio here at the second it comes to the film. A
+film without audio keeps a line that links to its talk tab.
 
 Each file in `db/voices/` holds one voice and is the source of its rows. The
 quotes of a post with a page are in `db/voices/talk/<voice>/<post>.json`.

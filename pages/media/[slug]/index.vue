@@ -11,6 +11,7 @@ import EpisodeList from "@/components/media/EpisodeList.vue";
 import FavoriteButton from "@/components/FavoriteButton.vue";
 import MediaHeader from "@/components/media/MediaHeader.vue";
 import TitleActions from "@/components/media/TitleActions.vue";
+import FilmMoments from "@/components/voices/FilmMoments.vue";
 import FilmTalk from "@/components/voices/FilmTalk.vue";
 import { instantFor } from "@/domain/instant";
 import type { LibraryStatus } from "@/shared/library-status";
@@ -245,6 +246,7 @@ onMounted(() => {
 
     <article class="container w-full flex flex-col gap-10 pt-6 pb-10 sm:(pt-8 pb-16)">
       <FilmTalk v-if="talk.featured" :talk="talk.featured" :film="media" />
+      <FilmMoments v-if="talk.moments.length" :moments="talk.moments" />
 
       <section class="font-mono text-sm min-w-0">
         <h2 class="mb-3 text-[0.8125rem] font-medium text-fg-muted">details</h2>
