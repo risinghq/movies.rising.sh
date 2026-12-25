@@ -1,0 +1,369 @@
+{
+  "durationSeconds": 7513,
+  "hosts": [
+    "arturo-gonzalez-campos",
+    "rodrigo-cortes",
+    "juan-gomez-jurado",
+    "javier-cansado"
+  ],
+  "quotes": [
+    {
+      "title": "movie:284",
+      "clip": "apartamento-arturo-tristes",
+      "startsAtSeconds": 4069,
+      "loudness": "8756576886888899578736738899787899899787887888",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "El apartamento tiene alguna de las escenas más tristes de la Navidad, yo creo, que se han rodado nunca.",
+          "starts": [
+            0.02, 0.08, 0.57, 1.12, 1.43, 1.5, 1.65, 1.92, 2.07, 2.58, 2.65,
+            2.81, 3.22, 3.38, 3.59, 3.69, 3.83, 3.96, 4.27
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:927",
+      "clip": "gremlins-juan-espiritu",
+      "startsAtSeconds": 4122,
+      "loudness": "8788879825984686988868895688883898766464997789825987886086759565569953188666677889888",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Es una película de gente que ha perdido el espíritu de la Navidad. Sobre todo la novia de Billy, al principio. ¿Recordáis que ella no quería celebrar la Navidad?",
+          "starts": [
+            0.02, 0.15, 0.29, 0.99, 1.3, 1.68, 1.81, 1.88, 2.3, 2.38, 3.16,
+            3.26, 3.39, 3.71, 3.93, 4.13, 4.26, 4.9, 5.13, 5.59, 5.72, 6.31,
+            7.09, 7.18, 7.3, 7.38, 7.59, 7.89, 8.0
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:927",
+      "clip": "gremlins-rodrigo-amor",
+      "startsAtSeconds": 4324,
+      "loudness": "58989866978884873498788897989888887999783788899888984897899888988877688646553",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Solo puede existir una película antinavidad como Gremlins desde un amor profundo a la Navidad y desde un respeto absoluto de todos y cada uno de sus elementos.",
+          "starts": [
+            0.02, 0.27, 0.5, 0.92, 1.09, 1.78, 2.5, 2.77, 3.25, 3.46, 3.57,
+            3.86, 4.25, 4.31, 4.37, 4.76, 4.85, 4.99, 5.08, 5.42, 5.78, 5.85,
+            6.11, 6.17, 6.31, 6.48, 6.54, 6.71
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:927",
+      "context": "Sobre Joe Dante.",
+      "clip": "gremlins-rodrigo-pajaros",
+      "startsAtSeconds": 4451,
+      "loudness": "887899397343998888992079975777764320100788999966678997784899964288886887787888868886961220867768999611077556789997000",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Él había intentado hacer Qué bello es vivir más Los pájaros, y de alguna manera la suma de estos dos elementos, aparentemente antitéticos, es esta fábula muy cruel.",
+          "starts": [
+            0.02, 0.08, 0.2, 0.56, 1.19, 1.34, 1.48, 1.63, 2.24, 2.74, 2.91,
+            3.95, 4.06, 4.12, 4.35, 4.74, 4.88, 5.51, 5.57, 5.82, 6.38, 7.15,
+            7.78, 9.0, 9.12, 9.35, 10.84, 10.95
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:1585",
+      "clip": "vivir-cansado-olvidarla",
+      "startsAtSeconds": 4537,
+      "loudness": "789188889867177898111088999787857879999788788764010688989988877786000",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "La veo cada año, y cada año intento el ejercicio de no... olvidarla. O sea, no sabes exactamente qué va a pasar.",
+          "starts": [
+            0.02, 0.12, 0.39, 0.69, 1.05, 1.19, 1.52, 2.31, 2.97, 3.07, 3.58,
+            3.64, 4.32, 5.08, 5.15, 5.23, 5.31, 5.45, 5.88, 6.0, 6.09, 6.15
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:1585",
+      "clip": "vivir-rodrigo-tradicion",
+      "startsAtSeconds": 4612,
+      "loudness": "79889878967796897888503778687677843200965798686978988877417999786211104599899899978872857775573000",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Una película de Navidad es una película de Navidad si se ve todos los años. Y por eso muchas de ellas se van convirtiendo en clásicos después, no en su estreno.",
+          "starts": [
+            0.02, 0.2, 0.49, 0.57, 1.05, 1.17, 1.31, 1.59, 1.66, 2.18, 2.39,
+            2.53, 2.61, 2.84, 3.0, 4.66, 4.94, 5.09, 5.27, 5.9, 6.0, 6.99, 7.32,
+            7.48, 7.92, 8.0, 8.41, 8.78, 8.9, 8.97, 9.09
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:1585",
+      "clip": "vivir-rodrigo-mitad",
+      "startsAtSeconds": 5010,
+      "loudness": "5997988888486777768928777587988997787998875766899988677778867756",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Es muy difícil que alguien haya visto Qué bello es vivir una vez. Todo el mundo ha visto Qué bello es vivir nueve veces sin darse cuenta, o la segunda mitad, o la primera mitad.",
+          "starts": [
+            0.02, 0.11, 0.22, 0.48, 0.56, 0.78, 0.93, 1.08, 1.23, 1.38, 1.53,
+            1.74, 1.87, 2.05, 2.16, 2.22, 2.36, 2.43, 2.73, 3.03, 3.33, 3.63,
+            3.71, 3.99, 4.22, 4.35, 4.58, 5.07, 5.13, 5.22, 5.58, 5.78, 5.84,
+            5.93, 6.19
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:562",
+      "clip": "jungla-arturo-navidena",
+      "startsAtSeconds": 4681,
+      "loudness": "6554447556688786887799798588768977888887874887799767765447677346798",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Hay un equipo de gente de los 80 que todos los años tiene que ver La jungla de cristal en Navidad, porque dicen que es navideña.",
+          "starts": [
+            0.02, 0.18, 0.63, 1.2, 1.27, 1.67, 1.74, 1.89, 2.38, 2.52, 2.85,
+            3.02, 3.38, 3.56, 3.68, 3.79, 3.88, 4.1, 4.17, 4.46, 4.54, 4.9,
+            5.68, 5.96, 6.04, 6.23
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:771",
+      "clip": "casa-juan-epoca",
+      "startsAtSeconds": 5775,
+      "loudness": "799787977989976973088775779898877679878789787644313",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Solo en casa no puede pasar en otra época que no sea Navidad. Estamos todos de acuerdo con esto.",
+          "starts": [
+            0.02, 0.3, 0.38, 0.85, 1.06, 1.29, 1.94, 2.43, 2.68, 2.96, 3.05,
+            3.14, 3.3, 3.63, 3.93, 4.12, 4.18, 4.47, 4.6
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:771",
+      "clip": "casa-rodrigo-taquillazo",
+      "startsAtSeconds": 5992,
+      "loudness": "699997788787898787888971111379868398788868975000086788975899886697488889587988749858988879787897111089888978747422100",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Esta película fue un taquillazo desde el día uno, se repuso sin parar. Y no necesitó rodaje televisivo, como han necesitado casi todas, para convertirse en costumbre.",
+          "starts": [
+            0.02, 0.2, 0.54, 0.74, 0.97, 1.61, 1.79, 1.87, 2.04, 2.76, 3.17,
+            3.64, 4.11, 4.92, 5.7, 5.85, 6.73, 7.42, 8.21, 8.45, 8.59, 9.04,
+            9.28, 10.03, 10.2, 10.73, 10.8
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:771",
+      "clip": "casa-arturo-williams",
+      "startsAtSeconds": 6004,
+      "loudness": "8889798888999875663536765687679987688747887676678998110099987775388998786898876877877999",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Mucha culpa tiene también la impresionante banda sonora de John Williams, claro, que ha creado temas que los escuchas y ahora te parecen ya música de Navidad.",
+          "starts": [
+            0.02, 0.28, 0.59, 0.8, 1.14, 1.86, 2.63, 2.83, 3.2, 3.28, 3.51, 3.9,
+            4.3, 4.55, 4.65, 5.62, 5.99, 6.13, 6.34, 6.75, 6.86, 7.01, 7.1,
+            7.41, 7.54, 8.05, 8.14
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:161791",
+      "clip": "familia-arturo-chencho",
+      "startsAtSeconds": 6078,
+      "loudness": "98873488788898856788995678887646899788893139898733779642599975768475868598744795",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Ver La gran familia y ver al señor afónico gritando: «Chencho, Chencho, ¿dónde está Chencho?».",
+          "starts": [
+            0.02, 1.12, 1.31, 1.57, 2.28, 2.38, 2.55, 2.99, 3.48, 6.01, 6.48,
+            6.88, 7.32, 7.47, 7.66
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:51317",
+      "clip": "placido-cansado-noche",
+      "startsAtSeconds": 6195,
+      "loudness": "77798789877897588289885789869976718689789988878689888798888876012989987788",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "Esa parte de peripecia durante una noche, de estar sometido a una tensión todo el tiempo y que nunca acaba de arreglarlo.",
+          "starts": [
+            0.02, 0.23, 1.04, 1.14, 2.0, 2.31, 2.48, 3.17, 3.25, 3.54, 4.12,
+            4.22, 4.52, 5.06, 5.21, 5.3, 5.54, 5.65, 5.73, 6.61, 6.86, 6.94
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:51317",
+      "clip": "placido-arturo-antinavidad",
+      "startsAtSeconds": 6238,
+      "loudness": "65789787995205883655728985978689799668486776657756677879797986788687699720387787767879899893245554497879936",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Es una de las películas más bonitas antinavidad que existen. O sea, Berlanga no parte de hacer una película navideña, sino, precisamente, de utilizar la Navidad para lanzar un mensaje bastante...",
+          "starts": [
+            0.02, 0.16, 0.32, 0.39, 0.52, 1.36, 2.25, 2.77, 3.64, 3.73, 4.15,
+            4.21, 4.95, 5.44, 5.58, 5.97, 6.08, 6.26, 6.4, 6.74, 7.42, 7.64,
+            7.86, 8.07, 8.44, 8.58, 8.89, 9.37, 9.63, 9.72, 10.04
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:10722",
+      "clip": "bestia-rodrigo-nuestro",
+      "startsAtSeconds": 6340,
+      "loudness": "8999978992576417767879999987689899850578899798998768788886899988888864987987978997432200887688999829710067688601088799997888898899866888688988488887665655",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "El día de la bestia es nuestro. Está al nivel de Se armó el belén, de José Luis Sáenz de Heredia, con Paco Martínez Soria, que es otro gran clásico de la Navidad española. El día de la bestia es la película contemporánea navideña española por excelencia.",
+          "starts": [
+            0.02, 0.15, 0.24, 0.31, 0.41, 0.63, 0.7, 1.74, 2.07, 2.25, 2.56,
+            2.63, 2.77, 3.05, 3.2, 3.79, 3.86, 4.12, 4.34, 4.56, 4.79, 5.02,
+            5.41, 5.61, 5.97, 6.23, 6.3, 6.37, 6.63, 6.86, 7.29, 7.35, 7.41,
+            7.7, 9.23, 9.39, 9.47, 9.53, 9.65, 10.44, 10.72, 11.34, 12.03,
+            13.63, 14.14, 14.61, 14.72
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:11881",
+      "clip": "milagro-rodrigo-juicio",
+      "startsAtSeconds": 6542,
+      "loudness": "8868798766787899841378899867699985323456777779887988876688867668657998887677797869869887768778677767999995223138888866997977877668767899",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "De alguien que asegura ser Santa Claus y que, bueno, hace el bien y parece efectivamente el Santa Claus oficial, obviamente un loquito, o teóricamente un loquito, que no hace mal a nadie. Incluso tiene un juicio para poder demostrar que es Santa Claus.",
+          "starts": [
+            0.02, 0.26, 0.62, 0.7, 1.24, 1.96, 2.24, 2.75, 2.81, 3.98, 4.31,
+            4.71, 4.85, 5.13, 5.2, 5.45, 5.86, 5.92, 6.23, 6.47, 6.97, 7.43,
+            7.67, 8.21, 8.32, 8.98, 9.09, 9.42, 9.55, 9.71, 9.91, 10.09, 10.16,
+            11.07, 11.44, 11.58, 11.67, 12.2, 12.36, 12.57, 13.0, 13.09, 13.17,
+            13.36
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:9647",
+      "clip": "fantasmas-rodrigo-tuerca",
+      "startsAtSeconds": 6567,
+      "loudness": "87466598878888798789997725465577378879873322108976789999854079988785976",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Los fantasmas atacan al jefe, de Richard Donner, que en el fondo y en la forma es una nueva vuelta de tuerca.",
+          "starts": [
+            0.02, 0.23, 0.89, 1.2, 1.3, 1.56, 1.64, 1.91, 2.7, 2.96, 3.11, 3.2,
+            3.44, 3.51, 3.58, 3.64, 4.62, 5.03, 5.99, 6.34, 6.63, 6.71
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:508965",
+      "clip": "klaus-rodrigo-espanola",
+      "startsAtSeconds": 6600,
+      "loudness": "8994885786882789575277668897318885768768885565202131078989987577766778779761000086778378987888988787",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Una de las películas más bonitas sobre Santa Claus hechas de forma reciente es española. Y es una película de animación que mucha gente no tiene por película española, que es absolutamente maravillosa.",
+          "starts": [
+            0.02, 0.43, 0.49, 0.64, 0.98, 1.38, 1.95, 2.18, 2.44, 2.99, 3.45,
+            3.51, 3.78, 4.09, 4.16, 5.35, 5.41, 5.48, 5.58, 5.83, 5.9, 6.34,
+            6.43, 6.63, 6.88, 7.04, 7.98, 8.1, 8.43, 8.92, 9.0, 9.1, 9.85
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:508965",
+      "clip": "klaus-juan-condescendiente",
+      "startsAtSeconds": 6718,
+      "loudness": "778888693888740877767887888777888875488699864888466569788899865",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Es preciosa porque no es condescendiente ni tontorrona, en absoluto, aunque sea para niños.",
+          "starts": [
+            0.02, 0.11, 0.6, 0.98, 1.17, 1.49, 2.44, 2.57, 3.34, 3.45, 5.05,
+            5.25, 5.42, 5.7
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:10437",
+      "clip": "telenecos-arturo-loco",
+      "startsAtSeconds": 7123,
+      "loudness": "878695788877755676567999897788899732177777577877895679979",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Teleñecos, el Cuento de Navidad, que me vuelve completamente loco y que me la has pisado.",
+          "starts": [
+            0.02, 2.36, 2.63, 2.89, 2.96, 3.7, 3.81, 3.93, 4.22, 4.77, 4.96,
+            5.02, 5.22, 5.35, 5.43, 5.53
+          ]
+        }
+      ]
+    }
+  ]
+}
