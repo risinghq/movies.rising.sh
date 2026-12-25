@@ -7,7 +7,7 @@ import OpinionCard from "./OpinionCard.vue";
 const props = defineProps<{ opinions: readonly Opinion[] }>();
 
 const cards = ref<InstanceType<typeof OpinionCard>[]>([]);
-const heard = computed(() => props.opinions.filter((opinion) => isHeard(opinion.quote)));
+const heard = computed(() => props.opinions.filter((opinion) => opinion.quotes.some(isHeard)));
 
 function heardAfter(opinion: Opinion) {
   const position = heard.value.indexOf(opinion);
@@ -16,7 +16,7 @@ function heardAfter(opinion: Opinion) {
 
 function playAfter(opinion: Opinion) {
   const next = heardAfter(opinion);
-  cards.value.find((card) => card.$props.opinion.quote.id === next?.quote.id)?.play();
+  cards.value.find((card) => card.$props.opinion.id === next?.id)?.play();
 }
 </script>
 
@@ -24,7 +24,7 @@ function playAfter(opinion: Opinion) {
   <div class="grid gap-x-10 gap-y-12 lg:grid-cols-2">
     <OpinionCard
       v-for="opinion in opinions"
-      :key="opinion.quote.id"
+      :key="opinion.id"
       ref="cards"
       :opinion="opinion"
       :next-film="heardAfter(opinion)?.film.title"

@@ -7,16 +7,17 @@ import { yearOf } from "@/shared/format-media";
 import { isHeard, mainText } from "@/shared/spoken-words";
 import { tmdbImage } from "@/shared/tmdb-image";
 import QuoteStage from "./QuoteStage.vue";
+import QuoteTeaser from "./QuoteTeaser.vue";
 
 const props = defineProps<{
   opinion: Opinion;
-  /** The film to offer once this one's quote ends. */
+  /** The film to offer once this one's quotes end. */
   nextFilm?: string;
 }>();
 const emit = defineEmits<{ next: [] }>();
 
 const stage = ref<InstanceType<typeof QuoteStage> | null>(null);
-const heard = computed(() => [props.opinion.quote].filter(isHeard));
+const heard = computed(() => props.opinion.quotes.filter(isHeard));
 
 const source = computed(() => {
   const { post, voice } = props.opinion;
@@ -42,7 +43,7 @@ defineExpose({ play: () => stage.value?.play() });
     </MediaLink>
 
     <header class="flex min-w-0 flex-col gap-1">
-      <h3 class="text-base font-medium leading-snug text-fg">
+      <h3 class="truncate text-base font-medium leading-snug text-fg">
         <MediaLink
           :slug="opinion.film.slug"
           class="rounded transition-colors hover:text-accent focus-ring"
@@ -55,11 +56,11 @@ defineExpose({ play: () => stage.value?.play() });
       </h3>
       <Link
         :href="source.href"
-        class="inline-flex min-h-11 items-center gap-1.5 self-start rounded text-sm text-fg transition-colors hover:text-accent focus-ring sm:min-h-6"
+        class="inline-flex min-h-11 max-w-full items-center gap-1.5 self-start rounded text-sm text-fg transition-colors hover:text-accent focus-ring sm:min-h-6"
       >
-        <span class="flex flex-wrap items-baseline gap-x-2">
+        <span class="truncate">
           <span class="underline decoration-fg-subtle underline-offset-4">{{ source.label }}</span>
-          <span v-if="source.detail" class="text-xs text-fg-muted">{{ source.detail }}</span>
+          <span v-if="source.detail" class="ml-2 text-xs text-fg-muted">{{ source.detail }}</span>
         </span>
         <span class="i-lucide:arrow-right size-4 shrink-0 text-accent" aria-hidden="true" />
       </Link>
@@ -74,13 +75,17 @@ defineExpose({ play: () => stage.value?.play() });
       :language="opinion.voice.language"
       :next-film="nextFilm"
       @next="emit('next')"
-    />
+    >
+      <template #rest="{ quote }">
+        <QuoteTeaser :quote="quote" :language="opinion.voice.language" />
+      </template>
+    </QuoteStage>
     <blockquote
       v-else
       :lang="opinion.voice.language"
       class="quote text-pretty font-sans text-lg leading-snug text-fg"
     >
-      “{{ mainText(opinion.quote.lines) }}”
+      “{{ mainText(opinion.quotes[0].lines) }}”
     </blockquote>
   </article>
 </template>
@@ -103,7 +108,7 @@ defineExpose({ play: () => stage.value?.play() });
 
 @media (width >= 40rem) {
   .opinion {
-    grid-template-columns: 7rem minmax(0, 1fr);
+    grid-template-columns: 9rem minmax(0, 1fr);
     column-gap: 1.25rem;
   }
 

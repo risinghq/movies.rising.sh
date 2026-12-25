@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vite-plus/test";
-import { lastStarted, loudnessAt, mainText, phrasesOf } from "./spoken-words";
+import { lastStarted, loudnessAt, mainText, openingOf, phrasesOf } from "./spoken-words";
 
 /** A line whose words start one second apart. */
 function line(text: string) {
@@ -21,6 +21,15 @@ describe("phrasesOf", () => {
     expect(phraseTexts("uno dos tres cuatro cinco seis siete ocho que diez once doce")).toEqual([
       "uno dos tres cuatro cinco seis siete ocho",
       "que diez once doce",
+    ]);
+  });
+
+  it("keeps a phrase to two short lines, and leaves no word on its own", () => {
+    const long = "extraordinariamente cinematográfica interpretación protagonista de una actriz";
+
+    expect(phraseTexts(long)).toEqual([
+      "extraordinariamente cinematográfica interpretación",
+      "protagonista de una actriz",
     ]);
   });
 
@@ -46,6 +55,25 @@ describe("loudnessAt", () => {
   it("reads one digit for each tenth of a second, and silence after the last", () => {
     expect(loudnessAt("09", 0.15)).toBe(1);
     expect(loudnessAt("09", 5)).toBe(0);
+  });
+});
+
+describe("openingOf", () => {
+  it("cuts a long text after a whole word, without its punctuation", () => {
+    const long = "Es una película de gente que ha perdido el espíritu, seguramente para siempre.";
+
+    expect(openingOf(long)).toBe("Es una película de gente que ha perdido el espíritu…");
+  });
+
+  it("does not end on a word that leans on the next", () => {
+    const long =
+      "Es una película de gente que ha perdido el espíritu de la Navidad. Sobre todo ella.";
+
+    expect(openingOf(long)).toBe("Es una película de gente que ha perdido el espíritu…");
+  });
+
+  it("gives a short text whole", () => {
+    expect(openingOf("Es una maravilla.")).toBe("Es una maravilla.");
   });
 });
 

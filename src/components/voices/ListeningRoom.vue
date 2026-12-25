@@ -94,6 +94,7 @@ onMounted(() => {
   --fg-subtle: oklch(0.76 0 0);
   --unsaid: oklch(0.7 0 0);
   --phrase-size: clamp(1.625rem, 1rem + 3.2vw, 2.25rem);
+  --phrase-lines: 3;
   --face-size: 5.5rem;
 
   position: fixed;
