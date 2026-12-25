@@ -7,7 +7,7 @@
       "context": "El título en español, Posesión infernal, y el original",
       "clip": "infernal-rodrigo-adjetivo",
       "startsAtSeconds": 1191,
-      "loudness": "799988978803787852037688899899989778785768497794863777996997887878687899861",
+      "loudness": "7998889787037778520375888988899797777856684876848637779969978778786878997617567688861887598687996776777376874888766667398979879888899856635544678375999888989878669999987624466877555699887878974569767788776546588765",
       "lines": [
         {
           "host": "rodrigo-cortes",
@@ -18,6 +18,27 @@
             2.68, 3.1, 3.32, 3.48, 3.58, 3.95, 4.04, 4.37, 4.59, 4.68, 5.08,
             5.21, 5.28, 5.38, 5.79, 5.92, 6.1, 6.27, 6.69
           ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Es mucho mejor Posesión infernal, o sea, refleja bastante mejor lo que está pasando en la película.",
+          "starts": [
+            7.53, 7.8, 8.07, 8.52, 9.03, 9.55, 9.61, 9.81, 10.2, 10.68, 11.05,
+            11.17, 11.25, 11.38, 11.66, 11.72, 11.81
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Muertos malignos.",
+          "starts": [14.93, 15.26]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "O No te metas en esa cabaña, campeón, por ejemplo, la podían haber llamado.",
+          "starts": [
+            16.8, 17.3, 17.44, 17.55, 17.84, 17.91, 18.07, 18.63, 19.29, 19.39,
+            19.78, 19.87, 20.15, 20.3
+          ]
         }
       ]
     },
@@ -25,7 +46,7 @@
       "title": "movie:764",
       "clip": "infernal-rodrigo-posible",
       "startsAtSeconds": 1216,
-      "loudness": "7798777888889998877406878675688987778986878847988887767288867132210079987777768999730078988597001888976997752888998823110086699666997866880888896777888679877876678889887578698794133321000",
+      "loudness": "7798777888889998877406878675688987778986878847988887767288867132210079987777768999730078988597001888976997752888998823110086699666997866880888896777888679877876678889887578698794133321000775",
       "lines": [
         {
           "host": "rodrigo-cortes",
@@ -47,16 +68,17 @@
       "context": "El humor y el terror",
       "clip": "infernal-juan-susto",
       "startsAtSeconds": 1371,
-      "loudness": "78817797851008779994000179897998128779850088999787778979188159765787778975879821079798970078676788886860769984",
+      "loudness": "788177978510087799940001798989981287798500889997877889791881597657877789758798210797989710786767888868607799843886688879875873777553",
       "lines": [
         {
           "host": "juan-gomez-jurado",
           "main": true,
-          "text": "El susto y la risa tienen que caer los dos en el microsegundo exacto, o una cosa se vuelve ridícula y la otra te causa vergüenza ajena.",
+          "text": "El susto y la risa tienen que caer los dos en el microsegundo exacto, o una cosa se vuelve ridícula y la otra te causa vergüenza ajena, como sé muy bien yo por otro lado.",
           "starts": [
             0.41, 0.54, 1.32, 1.41, 1.56, 2.42, 2.66, 2.79, 3.38, 3.67, 4.18,
             4.33, 4.5, 5.38, 6.06, 6.51, 6.72, 6.91, 7.02, 7.33, 8.14, 8.24,
-            8.37, 9.26, 9.36, 9.76, 10.42
+            8.37, 9.26, 9.36, 9.76, 10.42, 11.07, 11.4, 11.59, 11.75, 11.91,
+            12.04, 12.17, 12.34
           ]
         }
       ]
@@ -66,7 +88,7 @@
       "context": "El público del gore",
       "clip": "infernal-rodrigo-gore",
       "startsAtSeconds": 1496,
-      "loudness": "8689789856898665688878896888899848966657789799984957668777998598848888432078988798788768898989884221000968989897899959885068685999654947543005788998888897667889866699798755873987668889866787487799689713427779989405968999875869868512100",
+      "loudness": "8689789856898665688878896888899848966667789799984957668777998598848888432078988798788768898989884221000968989897899959885069685999664947543005788998888897767889866699798755873987668889866787487799689713427779989405968999875869868512100887754",
       "lines": [
         {
           "host": "rodrigo-cortes",
@@ -88,15 +110,25 @@
       "title": "movie:764",
       "clip": "infernal-rodrigo-shaky",
       "startsAtSeconds": 1717,
-      "loudness": "7689976799288986257787689879887886688989810110079968887998788867988758886695869988635789899588421100",
+      "loudness": "76899767992889862577876898798878866889898101100799688879987888679887588866958699886357898995884211000998399985076888778899788985777788877998602368775788899997877788887878899961777746688543438999775887756997779867652",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "La famosa shaky cam, que son estos planos que vemos en Evil Dead del mal avanzando de forma subjetiva por el bosque.",
+          "text": "La famosa shaky cam, que son estos planos que vemos en Evil Dead del mal avanzando de forma subjetiva por el bosque, que hacen atornillando la cámara a un tablón y sujetándolo dos operarios, uno a cada lado.",
           "starts": [
             0.02, 0.11, 0.63, 1.17, 1.74, 1.84, 2.05, 2.28, 2.61, 2.75, 3.45,
-            3.58, 3.87, 4.78, 5.14, 5.92, 6.74, 6.82, 7.24, 8.54, 8.68, 8.89
+            3.58, 3.87, 4.78, 5.14, 5.92, 6.74, 6.82, 7.24, 8.54, 8.68, 8.89,
+            10.07, 10.25, 11.12, 12.09, 12.24, 12.77, 13.02, 13.56, 14.55,
+            14.63, 15.79, 16.08, 16.62, 16.82, 16.88, 17.11
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Como en la Semana Santa. Los sacan en procesión a la cámara.",
+          "starts": [
+            17.56, 17.79, 17.88, 17.98, 18.28, 18.86, 19.65, 19.9, 20.0, 20.48,
+            20.63, 20.74
           ]
         }
       ]
@@ -105,34 +137,61 @@
       "title": "movie:764",
       "context": "Las reglas del terror según Raimi",
       "clip": "infernal-juan-reglas",
-      "startsAtSeconds": 1999,
-      "loudness": "87889988773997169976101000005877999773001453698988888783220078699769886007787869878898788888858763000",
+      "startsAtSeconds": 1998,
+      "loudness": "789899885075968899877639980699752001000049789997740014536989888887832310796998698870077878598888987889898687640000279788788976787777767277589799999798877677887996955545445353452478899499888886847869888749872113653",
       "lines": [
         {
           "host": "juan-gomez-jurado",
+          "text": "La regla número dos es que",
+          "starts": [0.02, 0.14, 0.35, 0.66, 0.99, 1.13]
+        },
+        {
+          "host": "juan-gomez-jurado",
           "main": true,
-          "text": "El culpable debe ser castigado siempre. ¿Y la regla número tres? Es que el protagonista debe madurar a través de un baño de sangre.",
+          "text": "el culpable debe ser castigado siempre. ¿Y la regla número tres? Es que el protagonista debe madurar a través de un baño de sangre.",
           "starts": [
-            0.02, 0.11, 0.56, 0.67, 0.87, 1.48, 4.53, 4.63, 4.73, 4.83, 5.29,
-            6.04, 6.26, 6.64, 7.32, 7.95, 8.13, 8.55, 8.63, 8.86, 8.92, 9.02,
-            9.25, 9.31
+            1.23, 1.32, 1.77, 1.88, 2.08, 2.69, 5.74, 5.84, 5.94, 6.04, 6.5,
+            7.25, 7.47, 7.85, 8.53, 9.16, 9.34, 9.76, 9.84, 10.07, 10.13, 10.23,
+            10.46, 10.52
           ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Yo no le veo madurar a este hombre.",
+          "starts": [11.79, 12.0, 12.12, 12.25, 12.41, 13.38, 13.44, 13.65]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Esa es como una regla de madre, ¿no?",
+          "starts": [13.9, 14.06, 14.13, 14.31, 14.46, 14.65, 14.73, 15.15]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Los jueves toca ducha. Escuece pero cura.",
+          "starts": [18.12, 18.35, 18.69, 18.96, 19.46, 20.01, 20.23]
         }
       ]
     },
     {
       "title": "movie:764",
       "clip": "infernal-arturo-cara",
-      "startsAtSeconds": 2030,
-      "loudness": "565767867988848487875778688677678799995677876957687423486689749999777798842",
+      "startsAtSeconds": 2028,
+      "loudness": "99677567877787857778365665876788866775785678858658568789987667777786777622276679845999774788871467500",
       "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Perdona si no la habéis visto, la cara de Sam Raimi.",
+          "starts": [
+            0.02, 0.45, 0.61, 0.73, 0.8, 1.0, 1.22, 1.3, 1.49, 1.71, 1.92
+          ]
+        },
         {
           "host": "arturo-gonzalez-campos",
           "main": true,
           "text": "Sam Raimi tiene cara de que engarza un chiste con otro y echa una tarde buenísima. Sam Raimi en Nochebuena.",
           "starts": [
-            0.17, 0.35, 0.52, 0.73, 1.58, 1.67, 2.05, 2.6, 2.76, 3.08, 3.22,
-            3.58, 3.73, 3.94, 4.16, 4.4, 5.33, 6.27, 6.59, 6.65
+            2.14, 2.35, 2.57, 2.78, 3.63, 3.72, 4.1, 4.65, 4.81, 5.13, 5.27,
+            5.63, 5.78, 5.99, 6.21, 6.45, 7.38, 8.32, 8.64, 8.7
           ]
         }
       ]
@@ -142,7 +201,7 @@
       "context": "La sangre falsa",
       "clip": "infernal-rodrigo-sirope",
       "startsAtSeconds": 2120,
-      "loudness": "7788768898868899921110899498772110689698999988668883889997557899600000799997668999718688887889877677989997479986031002887788989876488884883887657885779788589797886657675999842221079",
+      "loudness": "7788768898868899921110899498772110689698999988668893889997557899600000799997668999718688887889877677989997479986031002887788989876488884883887657885779788589797886657675999842221079897652",
       "lines": [
         {
           "host": "rodrigo-cortes",
@@ -161,7 +220,7 @@
       "title": "movie:764",
       "clip": "infernal-juan-balancin",
       "startsAtSeconds": 2210,
-      "loudness": "789988888988556879840028879987374889989885200000000998888588887987198777888858949887498648588988710778888888889967889868311689768889878675327958999897786529983009975976778877789587798878989208988878761089961",
+      "loudness": "789988888988556879840028879987374889989885200000000998888588887987198777888858949887498648589988710778888888889967889868311689768889878675327958999897786529983009975976778877789587798878989208988878761089961786530",
       "lines": [
         {
           "host": "juan-gomez-jurado",
@@ -182,7 +241,7 @@
       "title": "movie:764",
       "clip": "infernal-arturo-torcido",
       "startsAtSeconds": 2243,
-      "loudness": "78888947779994738946986878986759987827895100006998860068978989889968886837857889789962006897598772055585554467999988989697666276889785688100098288979888875777",
+      "loudness": "78888947779994738946986878986759987837895100006998860068988989889968886837857889789962006897598772055585554467999988989697666276889785688110098288979888876777557640",
       "lines": [
         {
           "host": "arturo-gonzalez-campos",
@@ -201,16 +260,37 @@
       "title": "movie:21627",
       "context": "Juan lee unas palabras de Raimi",
       "clip": "crimenes-juan-doloroso",
-      "startsAtSeconds": 3005,
-      "loudness": "99878887876878989870887989879835887887879827499477678878888998989828998838782210",
+      "startsAtSeconds": 3001,
+      "loudness": "46689886158597982686857898799989864300000088987887887588788887078598886884488776788984648957747887888689798983889583768311049996798889995054100189999878578898967634428844330999996788888788777566867798777787688687786767787866885114687753",
       "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Sam Raimi diciendo: «Por favor, no la veáis».",
+          "starts": [0.02, 0.28, 0.99, 1.98, 2.12, 2.64, 2.84, 2.99]
+        },
         {
           "host": "juan-gomez-jurado",
           "main": true,
           "text": "«Yo personalmente no puedo mirarla. Es doloroso saber que esta película existe. Esta película no me pertenece, no la estrené, se escapó».",
           "starts": [
-            0.02, 0.18, 0.87, 0.99, 1.24, 2.04, 2.27, 3.12, 3.45, 3.54, 3.73,
-            4.3, 4.95, 5.14, 5.42, 5.51, 5.65, 6.27, 6.42, 6.53, 6.98, 7.12
+            4.34, 4.5, 5.19, 5.31, 5.56, 6.36, 6.59, 7.44, 7.77, 7.86, 8.05,
+            8.62, 9.27, 9.46, 9.74, 9.83, 9.97, 10.59, 10.74, 10.85, 11.3, 11.44
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "A mí me divierte más que todo eso. Me encanta esa pelea.",
+          "starts": [
+            14.41, 14.47, 14.6, 14.73, 15.09, 15.26, 15.36, 15.64, 15.83, 15.9,
+            16.26, 16.41
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Me encanta. Y a mí, Sam Raimi no viene aquí a decirme cuatro cositas porque le reviento.",
+          "starts": [
+            18.65, 18.76, 19.01, 19.11, 19.18, 19.49, 19.8, 20.11, 20.32, 20.58,
+            20.8, 20.88, 21.25, 21.49, 21.88, 22.11, 22.28
           ]
         }
       ]
@@ -219,19 +299,19 @@
       "title": "movie:21627",
       "clip": "crimenes-rodrigo-cartoon",
       "startsAtSeconds": 3110,
-      "loudness": "8989889860111046792010097997888468097662662999898857986873002107896988889888878489979846868854301017888988988788988788500867999872587797898850110047985888299889858658788869887288787799972010688898697888888575848888888898797999800000688698876679997",
+      "loudness": "8989889860111047792010097997888468098662662999898857986873002107896988889888878489979847868854301017888988988788988788500867999872587798898860110047985888299889859658788869887288787799972010688898697888888575848888888898897999800000687563",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "En el cartoon se hacen las cosas que toca, porque puedes hacer lo que te dé la gana. Por lo tanto, en términos de lenguaje, es de los más precisos, porque no parten de determinada verdad capturada de según qué modo, sino que parte de esa discriminación fragmentaria de poder hacer que la cámara haga exactamente lo que es relevante narrativa y dramáticamente.",
+          "text": "En el cartoon se hacen las cosas que toca, porque puedes hacer lo que te dé la gana. Por lo tanto, en términos de lenguaje, es de los más precisos, porque no parten de determinada verdad capturada de según qué modo, sino que parte de esa discriminación fragmentaria de poder hacer que la cámara haga exactamente lo que es relevante.",
           "starts": [
             0.02, 0.08, 0.26, 1.44, 2.3, 2.62, 2.78, 3.15, 3.51, 3.97, 4.19,
             4.52, 4.71, 4.85, 4.99, 5.19, 5.3, 5.48, 6.35, 6.5, 6.62, 6.91,
             6.99, 7.34, 7.4, 8.01, 8.14, 8.21, 8.39, 8.77, 9.87, 10.08, 10.19,
             10.59, 10.67, 11.32, 12.11, 13.12, 13.19, 13.52, 13.65, 14.61, 15.0,
             15.16, 15.63, 15.71, 16.2, 17.48, 19.03, 19.17, 19.44, 19.63, 19.75,
-            19.87, 20.27, 20.59, 21.4, 21.49, 21.59, 21.74, 23.25, 23.8, 23.86
+            19.87, 20.27, 20.59, 21.4, 21.49, 21.59, 21.74
           ]
         }
       ]
@@ -240,7 +320,7 @@
       "title": "movie:21627",
       "clip": "crimenes-arturo-moqueta",
       "startsAtSeconds": 3376,
-      "loudness": "687388899996787888775689831007687884798588787798820007898877867898437788755689986688879736787288789882015477567886768777839",
+      "loudness": "687388899996787888775689831007687884798588787788820007888877867898436788755689986688879736787288789882015477567886768777839987552",
       "lines": [
         {
           "host": "arturo-gonzalez-campos",
@@ -258,7 +338,7 @@
       "title": "movie:21627",
       "clip": "crimenes-juan-gustara",
       "startsAtSeconds": 3209,
-      "loudness": "9797551788899488983777889980789787992998700088789889884996012108999778888998981",
+      "loudness": "9797551798899488983777889980789787992998700088789889884996012108999778888998981666330",
       "lines": [
         {
           "host": "juan-gomez-jurado",
@@ -276,7 +356,7 @@
       "title": "movie:21627",
       "clip": "crimenes-rodrigo-control",
       "startsAtSeconds": 3268,
-      "loudness": "7989978789875789687677788876689997101000219988777687886467888789888677788888765687779998300078888698788767567399898887285688887787878759867887678886775898686789999712210698779876675587796947",
+      "loudness": "7989978789875789688677788876689997201000219988777688886467898789888677788888765687779998300078888698888767567399898887285688887787878759867887678886775898786789999712210698779886675587796948886640",
       "lines": [
         {
           "host": "rodrigo-cortes",
@@ -296,16 +376,35 @@
     {
       "title": "movie:21627",
       "clip": "crimenes-arturo-puertas",
-      "startsAtSeconds": 3400,
-      "loudness": "6788856598931566546788993156878867778994866677877888",
+      "startsAtSeconds": 3394,
+      "loudness": "78887888869878211119988880848988778888874005997616578996529988987867887565999216665467889931568788667789838576778778888686785998888966207678885898587786858588898997897960498874799371221677641",
       "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "Que teóricamente venden puertas. Pero eso parece Tex Avery, precisamente.",
+          "starts": [0.02, 0.12, 0.58, 0.94, 1.88, 2.0, 2.14, 2.46, 2.77, 3.22]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Claro, es Tex Avery puro y duro, ¿no?",
+          "starts": [3.65, 4.74, 4.89, 5.04, 5.78, 6.0, 6.1, 6.39]
+        },
         {
           "host": "arturo-gonzalez-campos",
           "main": true,
-          "text": "Es un local chiquitito, y cuando se meten allí, aquello tiene una profundidad de ciento cincuenta mil millones de...",
+          "text": "Es un local chiquitito, y cuando se meten allí, aquello tiene una profundidad de ciento cincuenta mil millones de",
           "starts": [
-            0.02, 0.15, 0.21, 0.48, 1.36, 1.43, 1.69, 1.81, 2.1, 2.62, 2.91,
-            3.06, 3.22, 3.82, 4.08, 4.34, 4.6, 4.86, 5.22
+            6.61, 6.74, 6.8, 7.07, 7.95, 8.02, 8.28, 8.4, 8.69, 9.21, 9.5, 9.65,
+            9.81, 10.41, 10.67, 10.93, 11.19, 11.45, 11.81
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "puertas. ¿Qué le interesa a eso? Pues a nadie, claro. O sea, el espectador no vibra con eso en absoluto.",
+          "starts": [
+            11.87, 12.59, 12.68, 12.74, 13.11, 13.17, 13.63, 13.79, 13.87,
+            14.25, 14.54, 14.61, 14.77, 15.25, 15.89, 16.07, 16.34, 16.51,
+            17.08, 17.32
           ]
         }
       ]
@@ -314,16 +413,31 @@
       "title": "movie:765",
       "context": "El título en español, Terroríficamente muertos",
       "clip": "muertos-juan-adverbio",
-      "startsAtSeconds": 3503,
-      "loudness": "6879889888969897974995978878999889869868777576723",
+      "startsAtSeconds": 3498,
+      "loudness": "57774960884899789957887756440328996775449898778889688869886846887887787998688778858676566613888849899875554257777755899888295978957135469982256540",
       "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "¿Se puede estar plácidamente muerto? Quiero decir, pues... Claro, o sea.",
+          "starts": [
+            0.02, 0.17, 0.39, 0.84, 1.55, 1.96, 2.19, 2.48, 3.11, 3.39, 3.45
+          ]
+        },
         {
           "host": "juan-gomez-jurado",
           "main": true,
           "text": "Cuando tú estás muerto no hay adverbio. Estás muerto porque es un estado absoluto. La muerte no tiene adverbios.",
           "starts": [
-            0.02, 0.27, 0.37, 0.58, 0.89, 0.97, 1.07, 1.54, 1.88, 2.33, 2.54,
-            2.63, 2.7, 3.09, 3.63, 3.7, 3.98, 4.07, 4.25
+            4.29, 4.54, 4.64, 4.85, 5.16, 5.24, 5.34, 5.81, 6.15, 6.6, 6.81,
+            6.9, 6.97, 7.36, 7.9, 7.97, 8.25, 8.34, 8.52
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Me quedo con esa frase. ¿No puedes estar bastante muerto? No.",
+          "starts": [
+            11.05, 11.12, 11.28, 11.4, 11.46, 11.64, 11.76, 12.01, 12.31, 12.75,
+            13.65
           ]
         }
       ]
@@ -333,7 +447,7 @@
       "context": "El productor Dino de Laurentiis",
       "clip": "muertos-rodrigo-remake",
       "startsAtSeconds": 3992,
-      "loudness": "78979999675578988400000088887888898300666697004788888951788768876677796157787996778888794334368888898689897578988988730022004",
+      "loudness": "799799996755789884000000888878888983006666970047888889517887688766777961577879967788887943343698888986898975789889887300220031163",
       "lines": [
         {
           "host": "rodrigo-cortes",
@@ -351,16 +465,17 @@
     {
       "title": "movie:765",
       "clip": "muertos-juan-derechos",
-      "startsAtSeconds": 4144,
-      "loudness": "6888878887888899977400497677978787985621",
+      "startsAtSeconds": 4142,
+      "loudness": "96979899782957664000097888787887888789997750009848788987888564208970784879878887759998870007779989827887877799697887752",
       "lines": [
         {
           "host": "juan-gomez-jurado",
           "main": true,
-          "text": "Cuando tú no tienes los derechos de algo, es cuando nacen los multiversos.",
+          "text": "Esto pasa en los despachos. Porque cuando tú no tienes los derechos de algo, es cuando nacen los multiversos. Como veremos cuando hablemos de Spider-Man, Spider-Man genera un multiverso.",
           "starts": [
-            0.02, 0.29, 0.4, 0.52, 0.84, 1.01, 1.39, 1.49, 2.28, 2.48, 2.78,
-            3.07, 3.21
+            0.02, 0.29, 0.5, 0.72, 0.87, 2.09, 2.35, 2.62, 2.73, 2.85, 3.17,
+            3.34, 3.72, 3.82, 4.61, 4.81, 5.11, 5.4, 5.54, 6.37, 7.16, 7.56,
+            7.75, 8.05, 8.12, 9.14, 10.11, 10.51, 10.6
           ]
         }
       ]
@@ -370,15 +485,17 @@
       "context": "Bruce Campbell",
       "clip": "muertos-rodrigo-mano",
       "startsAtSeconds": 4400,
-      "loudness": "88778677997269998778986877888878878899400865888898989886889964286868989973",
+      "loudness": "887787779972699987799868778988788788994008658889989898868899642868689899739687899982222105679898888988888756787896978888788977888798977896468895776697899898888696776886274775",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "La interpretación de él luchando contra su propia mano te permite ver perfectamente dos voluntades diferenciadas.",
+          "text": "La interpretación de él luchando contra su propia mano te permite ver perfectamente dos voluntades diferenciadas, escindidas. Consigue darle una voltereta, tirarle como si le hubiera hecho una llave, y es una secuencia magnífica y una vez más disparatada.",
           "starts": [
             0.02, 0.11, 1.29, 1.44, 1.67, 2.09, 2.4, 2.53, 2.87, 3.16, 3.28,
-            3.68, 4.12, 4.99, 5.24, 6.34
+            3.68, 4.12, 4.99, 5.24, 6.34, 7.39, 8.92, 9.63, 9.98, 10.83, 11.48,
+            11.88, 12.03, 12.14, 12.2, 12.43, 12.6, 12.9, 13.31, 13.41, 13.52,
+            13.79, 14.41, 15.23, 15.36, 15.56, 15.68, 16.0
           ]
         }
       ]
@@ -387,7 +504,7 @@
       "title": "movie:765",
       "clip": "muertos-arturo-stop",
       "startsAtSeconds": 4606,
-      "loudness": "998998838886978877887877976789588685899699677387858830869875978",
+      "loudness": "9989978388768788778878779757895876848996996773878588308698759789998878888777688898765767894984886456988899988788888775187987888888888988887899888773987989888888998785929998583663109998997999987987650",
       "lines": [
         {
           "host": "arturo-gonzalez-campos",
@@ -398,6 +515,16 @@
             2.95, 3.26, 3.33, 3.51, 3.71, 3.98, 4.21, 4.31, 4.45, 4.76, 5.56,
             5.74, 5.88, 6.17
           ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Y curiosamente envejece mucho mejor que según qué efectos, que a los diez años ya resultan demodé y completamente irrelevantes, mientras que esto llega a una categoría nueva que es casi poética, que lo hace más pervivente.",
+          "starts": [
+            6.35, 6.44, 7.09, 7.5, 7.78, 8.19, 8.3, 8.63, 8.72, 9.33, 9.44, 9.5,
+            10.02, 10.25, 10.61, 12.16, 12.78, 13.4, 13.47, 13.91, 14.43, 14.74,
+            14.87, 15.15, 15.36, 15.45, 15.51, 15.95, 16.24, 16.31, 16.38,
+            16.81, 17.98, 18.12, 18.24, 18.43, 18.67
+          ]
         }
       ]
     },
@@ -405,16 +532,32 @@
       "title": "movie:765",
       "context": "El humo de la motosierra",
       "clip": "muertos-juan-humo",
-      "startsAtSeconds": 4761,
-      "loudness": "8888959698886300008999798872000058398998876000389889889967000",
+      "startsAtSeconds": 4755,
+      "loudness": "6779862089898878988779861079788988889948311208938787487777886898500698798888988750000799988988500004879899788640006998997894840000069613500149989871000069968885868894384989789868568877741012388687698789728877877878846888679720788878894768578487720",
       "lines": [
         {
           "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Lo que hacen es que llenan una botella de cinco litros de humo de tabaco.",
+          "text": "Tú no quieres una cosa que le pueda arrancar la cabeza a alguien en el rodaje. Para que se produzca esa fricción,",
           "starts": [
-            0.02, 0.16, 0.24, 0.44, 0.56, 0.71, 1.83, 2.1, 3.3, 3.52, 3.75,
-            4.78, 4.88, 5.18, 5.26
+            0.02, 0.11, 0.23, 0.82, 1.05, 1.29, 1.37, 1.46, 1.67, 2.04, 2.61,
+            2.94, 3.0, 3.27, 3.39, 3.55, 4.78, 4.95, 5.22, 5.39, 5.71, 5.86
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "lo que hacen es que llenan una botella de cinco litros de humo de tabaco.",
+          "starts": [
+            6.76, 6.9, 6.98, 7.18, 7.3, 7.45, 8.57, 8.84, 10.04, 10.27, 10.49,
+            11.52, 11.62, 11.92, 12.0
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Es que tú piensas que ha habido un señor fumando para llenar eso.",
+          "starts": [
+            19.14, 19.32, 19.46, 19.64, 20.37, 20.47, 20.59, 20.79, 20.97,
+            21.52, 22.64, 22.9, 23.27
           ]
         }
       ]
@@ -422,17 +565,18 @@
     {
       "title": "movie:765",
       "clip": "muertos-arturo-voz",
-      "startsAtSeconds": 4427,
-      "loudness": "78999898998587896468763758779999878689510098998998998898985787878748999858983889940000",
+      "startsAtSeconds": 4425,
+      "loudness": "898888889767210689982689897988985878964687637587799998786895100989989989988989857878787489998589838899400004633",
       "lines": [
         {
           "host": "arturo-gonzalez-campos",
           "main": true,
-          "text": "Es cuando encuentra su voz definitiva. Y creo que es en esta película. Y yo creo que le viene muy bien el gran fracaso de Ola de crímenes.",
+          "text": "¿Qué es lo que hace bien, no? Yo creo que es cuando encuentra su voz definitiva. Y creo que es en esta película. Y yo creo que le viene muy bien el gran fracaso de Ola de crímenes.",
           "starts": [
-            0.02, 0.11, 0.31, 0.67, 0.85, 1.04, 2.32, 2.72, 2.87, 2.93, 3.04,
-            3.12, 3.31, 4.19, 4.32, 4.46, 4.62, 4.72, 4.95, 5.24, 5.54, 5.92,
-            6.14, 6.35, 6.8, 7.28, 7.51, 7.59
+            0.02, 0.16, 0.26, 0.36, 0.49, 0.73, 1.07, 1.52, 1.66, 1.8, 2.12,
+            2.21, 2.41, 2.77, 2.95, 3.14, 4.42, 4.82, 4.97, 5.03, 5.14, 5.22,
+            5.41, 6.29, 6.42, 6.56, 6.72, 6.82, 7.05, 7.34, 7.64, 8.02, 8.24,
+            8.45, 8.9, 9.38, 9.61, 9.69
           ]
         }
       ]
@@ -442,16 +586,21 @@
       "context": "Ash, el protagonista",
       "clip": "muertos-rodrigo-monstruo",
       "startsAtSeconds": 4865,
-      "loudness": "8889888889396889899849887888877984986888877899894310078889784869998887949987879788889687699860659998",
+      "loudness": "88898888893968898998488877888779849868888778998943100788897848699987879489878787888896876998506599987768856579999883011297897878898886999677897788884887898888875988779711100898868788998984998848797888796899789875889692224889740",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "De repente se convierte en un monstruo que combate a los monstruos, de repente se convierte en un personaje poseído, pero no tanto como para no poder combatir a los poseídos.",
+          "text": "De repente se convierte en un monstruo que combate a los monstruos, de repente se convierte en un personaje poseído, pero no tanto como para no poder combatir a los poseídos, como sucede con Blade, esos vampiros que son medio vampiros, una especie de Gilgamesh que no está ya nunca ni aquí ni allí, que ya no pertenecerá nunca del todo a nuestro mundo, ni del todo al mundo de los no muertos.",
           "starts": [
             0.02, 0.15, 0.53, 0.66, 1.34, 1.49, 1.8, 2.25, 2.37, 2.77, 2.83,
             3.03, 3.71, 3.82, 4.12, 4.23, 5.31, 5.4, 5.48, 5.97, 6.68, 6.94,
-            7.11, 7.68, 7.91, 8.13, 8.24, 8.52, 9.02, 9.1, 9.32
+            7.11, 7.68, 7.91, 8.13, 8.24, 8.52, 9.02, 9.1, 9.32, 9.99, 10.16,
+            10.51, 10.84, 11.21, 11.99, 12.51, 12.6, 12.87, 13.15, 13.75, 13.82,
+            14.16, 14.25, 14.82, 14.94, 15.03, 15.23, 15.39, 15.73, 15.89,
+            16.23, 16.39, 17.27, 17.35, 17.48, 17.57, 18.13, 18.54, 18.72,
+            19.01, 19.07, 19.41, 19.8, 20.08, 20.27, 20.55, 20.62, 20.91, 20.98,
+            21.15, 21.28
           ]
         }
       ]
@@ -460,7 +609,7 @@
       "title": "movie:9556",
       "clip": "darkman-rodrigo-original",
       "startsAtSeconds": 5150,
-      "loudness": "8787898889689787667779998768774474997867777032127888897988898819986839969887882776888889887787757899412223789999969888773889789899586506997532210",
+      "loudness": "8787899889789787667779998768774474997867887032127888897988898819986839969887882777888889887787757899412223789999969888773889789899586506997532210888632",
       "lines": [
         {
           "host": "rodrigo-cortes",
@@ -479,16 +628,29 @@
       "title": "movie:9556",
       "context": "La piel sintética de Darkman",
       "clip": "darkman-juan-luz",
-      "startsAtSeconds": 5198,
-      "loudness": "7957988999982010000079978888988887779777888765655767663",
+      "startsAtSeconds": 5197,
+      "loudness": "88789988430088679879999710100004798787888898778796888877665568677569848987987575579897999877855421026450",
       "lines": [
         {
           "host": "juan-gomez-jurado",
+          "text": "La regla es",
+          "starts": [0.02, 0.24, 0.63]
+        },
+        {
+          "host": "juan-gomez-jurado",
           "main": true,
-          "text": "Que si le da la luz, dura noventa y nueve minutos esa piel sintética que le ha creado, se descompone.",
+          "text": "que si le da la luz, dura noventa y nueve minutos esa piel sintética que le ha creado, se descompone.",
           "starts": [
-            0.02, 0.22, 0.51, 0.72, 0.84, 0.97, 2.12, 2.33, 2.53, 2.73, 2.94,
-            3.34, 3.55, 3.74, 4.28, 4.37, 4.43, 4.49, 4.83, 4.96
+            1.19, 1.39, 1.68, 1.89, 2.01, 2.14, 3.29, 3.5, 3.7, 3.91, 4.11,
+            4.51, 4.72, 4.91, 5.45, 5.54, 5.6, 5.66, 6.0, 6.13
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Y en la oscuridad puede aguantar eternamente, y por eso es Darkman.",
+          "starts": [
+            6.67, 6.73, 6.79, 6.85, 7.29, 7.51, 7.86, 8.46, 8.52, 8.66, 8.91,
+            9.16
           ]
         }
       ]
@@ -498,7 +660,7 @@
       "context": "Los pases de prueba",
       "clip": "darkman-rodrigo-puntos",
       "startsAtSeconds": 5442,
-      "loudness": "888879999520077879989656688766788789989768487777877499976686887788892221077899787986869700100037999988753358889976769600996343014786767886749887986312110198898999869744310897899877768878878887567776888778867776410220",
+      "loudness": "888879999520077879989656688766788889989768487777877499976686887788892221077899787986869700100037999988753358889976769600996343014786767886749887986312110198898999879744310897899877768878878887567776888778867876410221089775",
       "lines": [
         {
           "host": "rodrigo-cortes",
@@ -520,16 +682,19 @@
       "context": "El montaje de Raimi",
       "clip": "darkman-rodrigo-criticos",
       "startsAtSeconds": 5509,
-      "loudness": "689888996996678886898867789765874012210079788998400009988888978868858798788857597304322076000",
+      "loudness": "689888896996678876888867779755874012210079788998300008888878968868858798788856597304222076000016588499966889667521004678887768777784999874367777663006772788889829986877878879984010019767599504985875878938600110878888889776669887789883007743",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Se la mandan a todos los críticos, acabada, sin permiso del estudio, de manera que ya la película queda como definitiva porque la ha visto gente.",
+          "text": "Se la mandan a todos los críticos, acabada, sin permiso del estudio, de manera que ya la película queda como definitiva porque la ha visto gente. El estudio, por supuesto, con cajas destempladas, se inflama de ira, pero no tienen más remedio que aceptar ese montaje, que se pone número uno en taquilla.",
           "starts": [
             0.02, 0.23, 0.37, 0.75, 0.81, 1.05, 1.19, 1.63, 2.08, 2.26, 2.65,
             2.76, 4.09, 4.22, 5.29, 5.47, 5.67, 5.78, 6.13, 6.37, 6.63, 7.1,
-            7.36, 7.45, 7.52, 7.79
+            7.36, 7.45, 7.52, 7.79, 8.77, 9.74, 10.31, 10.43, 12.28, 12.47,
+            12.8, 14.97, 15.09, 15.72, 16.08, 16.44, 16.62, 16.72, 16.95, 17.15,
+            18.16, 18.27, 19.18, 19.74, 21.02, 21.12, 21.28, 21.53, 22.36,
+            22.57, 22.72
           ]
         }
       ]
@@ -538,34 +703,46 @@
       "title": "movie:9556",
       "clip": "darkman-arturo-cable",
       "startsAtSeconds": 5629,
-      "loudness": "77866999877988967878885938971000048658787889999964878971065558899988887516778287788889931038898885786878497888899870",
+      "loudness": "77876999877988967878885938971000048658787889999964878971065568899998887516778287788889931038898886886878497988899870598895200199998728987676899847568976999210048888665968998297984000687734588899888836898698674899777877677652",
       "lines": [
         {
           "host": "arturo-gonzalez-campos",
           "main": true,
-          "text": "Enganchado a un cable en un helicóptero... Y el helicóptero se va moviendo y él va agarrado a esa especie de red moviéndose por los edificios de Nueva York.",
+          "text": "Enganchado a un cable en un helicóptero... Y el helicóptero se va moviendo y él va agarrado a esa especie de red moviéndose por los edificios de Nueva York. ¿Y eso es real? Y claro, y eso es real, y eso está rodado maravillosamente bien.",
           "starts": [
             0.02, 0.78, 0.85, 1.01, 1.63, 1.84, 2.07, 3.38, 3.46, 3.56, 3.98,
             4.14, 4.25, 4.95, 5.07, 5.23, 5.74, 6.43, 7.33, 7.66, 8.22, 8.5,
-            9.1, 9.72, 9.88, 10.09, 10.7, 10.79, 11.12
+            9.1, 9.72, 9.88, 10.09, 10.7, 10.79, 11.12, 11.6, 11.66, 11.84,
+            11.9, 12.6, 13.28, 13.56, 13.67, 13.84, 13.99, 14.46, 14.57, 14.72,
+            15.05, 16.0, 17.53
           ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "No lo mataron, que fue importante.",
+          "starts": [19.95, 20.11, 20.2, 20.69, 20.81, 21.16]
         }
       ]
     },
     {
       "title": "movie:9556",
+      "context": "El consejo de Raimi a otro director",
       "clip": "darkman-juan-cuerda",
       "startsAtSeconds": 5677,
-      "loudness": "99788578768887520157689999888708778867776889878886978286889638798831598897087976993974123699",
+      "loudness": "99788578768887520157689999888708778867776889878886978286889638798831598897087976993974113699879862000009756565798698698886888668887887687659700688868887876888775788887658788968971878887877897678877888972640",
       "lines": [
         {
           "host": "juan-gomez-jurado",
           "main": true,
-          "text": "Lo que le dijo Sam Raimi es: «Si puedes evitarlo, evítalo, porque colgar a alguien de una cuerda es una idea horrible, siempre queda fatal en el cine».",
+          "text": "Lo que le dijo Sam Raimi es: «Si puedes evitarlo, evítalo, porque colgar a alguien de una cuerda es una idea horrible, siempre queda fatal en el cine». Y Destin Daniel Cretton no le hizo caso, aun así luego tuvo que acabar reculando, porque se dio cuenta de que efectivamente es muy difícil colgar a alguien de una cuerda y que salga bien.",
           "starts": [
             0.02, 0.2, 0.31, 0.43, 0.67, 0.91, 1.35, 1.76, 2.03, 2.41, 3.1,
             3.73, 3.99, 4.35, 4.44, 4.74, 4.8, 4.94, 5.38, 5.54, 5.68, 6.07,
-            6.81, 7.14, 7.51, 7.96, 8.08, 8.2
+            6.81, 7.14, 7.51, 7.96, 8.08, 8.2, 11.06, 11.46, 11.86, 12.26,
+            12.66, 12.76, 12.83, 13.02, 13.36, 13.7, 14.48, 14.72, 14.97, 15.06,
+            15.31, 15.83, 16.03, 16.18, 16.28, 16.51, 16.57, 16.65, 17.12,
+            17.21, 17.36, 17.88, 18.19, 18.25, 18.48, 18.54, 18.69, 18.97,
+            19.03, 19.13, 19.39
           ]
         }
       ]
@@ -574,7 +751,7 @@
       "title": "movie:9556",
       "clip": "darkman-juan-montaje",
       "startsAtSeconds": 5585,
-      "loudness": "4669988888888978879788511668997889856778886988888113993676888989997731089689878687989610799970888768896950684879988789500866988888829887589",
+      "loudness": "4669988888888978889788511668997889856778886988888113993676888989997731089689878687989610799970888768896950684879988789500866988888829887589718545",
       "lines": [
         {
           "host": "juan-gomez-jurado",
@@ -592,15 +769,19 @@
     {
       "title": "movie:766",
       "clip": "tinieblas-rodrigo-medieval",
-      "startsAtSeconds": 5756,
-      "loudness": "999997789798866425575788898868989897121131",
+      "startsAtSeconds": 5750,
+      "loudness": "76989985988838879940000197776658888878758886677868798011099898858969885642447577888795889898832113298999648836552387898888899669778785585899887764011100040",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Él lo quería llamar Medieval Dead. Es como la muerte medieval.",
+          "text": "Porque a él no le gustaba lo de Evil Dead. Pero finalmente sí, claro, se reveló como un buen título, y él lo quería llamar Medieval Dead. Es como la muerte medieval. Y no le dejaron, porque además lo que quería el estudio precisamente es separarla de las otras.",
           "starts": [
-            0.02, 0.09, 0.17, 0.36, 0.64, 1.25, 1.87, 2.04, 2.29, 2.39, 2.88
+            0.02, 0.23, 0.29, 0.37, 0.47, 0.57, 0.97, 1.09, 1.29, 1.58, 2.4,
+            2.56, 3.05, 3.26, 3.56, 4.04, 4.32, 4.54, 4.66, 4.84, 5.69, 5.75,
+            5.82, 5.9, 6.09, 6.37, 6.98, 7.6, 7.77, 8.02, 8.12, 8.61, 9.92,
+            10.56, 10.64, 10.74, 11.39, 11.7, 12.04, 12.12, 12.21, 12.4, 12.47,
+            12.81, 13.21, 13.42, 14.0, 14.08, 14.27
           ]
         }
       ]
@@ -609,15 +790,19 @@
       "title": "movie:766",
       "clip": "tinieblas-juan-cartel",
       "startsAtSeconds": 6029,
-      "loudness": "9997889799447939727989898887987988757665550",
+      "loudness": "8987878688347838727989888887887988657655450898978888669888998876897000968899999877787564456894006970067799899839750088698760000899826997166589887676687778989987897777888310088873889899211992689825439986997698388888439986678899848377751788563340798760",
       "lines": [
         {
           "host": "juan-gomez-jurado",
           "main": true,
-          "text": "Me gusta mucho una película que desde el cartel no te está engañando.",
+          "text": "Me gusta mucho una película que desde el cartel no te está engañando. Esa película tenía el mismo cartel que Conan el Bárbaro o El señor de las bestias. O sea, tú las veías y era Ash. En aquella época funcionaba así la cosa. Él era un guerrero magnífico y había una persona de sexo femenino agarrándole las piernas por abajo.",
           "starts": [
             0.02, 0.18, 0.53, 1.82, 2.05, 2.47, 2.61, 2.82, 2.89, 3.27, 3.38,
-            3.47, 3.63
+            3.47, 3.63, 4.3, 4.51, 4.95, 5.36, 5.56, 6.18, 6.97, 7.19, 7.41,
+            7.55, 7.9, 7.98, 8.05, 8.36, 8.43, 8.61, 10.13, 10.19, 10.31, 10.45,
+            10.65, 11.08, 11.2, 12.46, 13.71, 13.84, 14.19, 14.77, 15.25, 15.4,
+            15.51, 15.94, 16.1, 16.27, 16.44, 17.81, 18.7, 19.01, 19.77, 20.01,
+            20.35, 20.41, 20.85, 22.0, 22.77, 22.95, 23.52, 23.64
           ]
         }
       ]
@@ -627,7 +812,7 @@
       "context": "Ash y el conjuro",
       "clip": "tinieblas-rodrigo-tose",
       "startsAtSeconds": 6149,
-      "loudness": "889798969988869951000478889883999521110689785988878988789989865398589857798767988959786878988888884778898988978879888788888888898887777778699866869988",
+      "loudness": "889798969988869951000478889883999521210689785988878988889989865398589857798767988959786878988888884778898988978879888788888888898887777788699866869988884552",
       "lines": [
         {
           "host": "rodrigo-cortes",
@@ -646,30 +831,64 @@
     {
       "title": "movie:766",
       "clip": "tinieblas-juan-japon",
-      "startsAtSeconds": 6262,
-      "loudness": "888797998999578897888575200",
+      "startsAtSeconds": 6257,
+      "loudness": "88858587746247889898988774869888776899986312112010786888999899718888898776400376566677796654544322187785788899896267863068997766898764",
       "lines": [
         {
           "host": "juan-gomez-jurado",
           "main": true,
-          "text": "En Japón se llamó Capitán Supermercado.",
-          "starts": [0.02, 0.18, 0.52, 0.69, 1.33, 1.72]
+          "text": "Que nos quejamos amargamente de los tituladores españoles. En Japón se llamó Capitán Supermercado.",
+          "starts": [
+            0.02, 0.14, 0.33, 1.23, 2.15, 2.23, 2.6, 3.3, 5.06, 5.22, 5.56,
+            5.73, 6.37, 6.76
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Me gusta muchísimo más.",
+          "starts": [7.77, 7.89, 8.14, 8.64]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Capitán Supermercado, la veo ahora mismo. Me la vuelvo a poner otra vez.",
+          "starts": [
+            9.93, 10.31, 10.91, 11.03, 11.4, 11.55, 12.01, 12.09, 12.18, 12.38,
+            12.44, 12.69, 12.8
+          ]
         }
       ]
     },
     {
       "title": "movie:766",
       "clip": "tinieblas-arturo-gulliver",
-      "startsAtSeconds": 6190,
-      "loudness": "7778762899996998788885577989720178997988777588999998788358882877958586997205778999",
+      "startsAtSeconds": 6188,
+      "loudness": "798888688677798777787657999958986888875749898310778969987776779989997885478928678784878984117589898789998899678757999888977788797257085788979987979989787986878788867899620298754",
       "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Hay homenajes a Gulliver.",
+          "starts": [0.02, 0.18, 1.01, 1.22]
+        },
         {
           "host": "arturo-gonzalez-campos",
           "main": true,
           "text": "Hay una escena en la que el propio Ash se convierte en Gulliver, y hay unos seres pequeñitos que lo tienen atado.",
           "starts": [
-            0.02, 0.19, 0.54, 0.99, 1.09, 1.19, 1.65, 2.21, 2.61, 3.16, 3.35,
-            4.34, 4.52, 4.99, 5.11, 5.26, 5.71, 6.0, 6.73, 6.83, 6.93, 7.55
+            1.65, 1.82, 2.17, 2.62, 2.72, 2.82, 3.28, 3.84, 4.24, 4.79, 4.98,
+            5.97, 6.15, 6.62, 6.74, 6.89, 7.34, 7.63, 8.36, 8.46, 8.56, 9.18
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Es que hay mucho de Gulliver, claro.",
+          "starts": [9.87, 9.99, 10.08, 10.14, 10.42, 10.51, 10.88]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Hay prácticamente a todo lo que tú decías, el yanqui en la corte del rey Arturo.",
+          "starts": [
+            13.03, 13.31, 13.81, 13.87, 14.16, 14.25, 14.33, 14.47, 14.84,
+            15.09, 15.35, 15.42, 15.52, 15.83, 15.96, 16.2
           ]
         }
       ]
@@ -677,16 +896,21 @@
     {
       "title": "movie:766",
       "clip": "tinieblas-rodrigo-yankee",
-      "startsAtSeconds": 5913,
-      "loudness": "888959899898947599968499998008988988769889768848875332009999488878599989897998007",
+      "startsAtSeconds": 5910,
+      "loudness": "98998788878866675777999854578897889998887668997848989950788898784888887596687633310799968858878998989888950386799988668565708859888799778666677698887889977888889987664889861222210039996777886898974888988897198434327979788788876877989966220",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Hay mucho de alguien del futuro que se prevale de su ventaja para convertirse en una especie de deidad.",
+          "text": "Hay mucho de Un yanqui en la corte del rey Arturo. Hay mucho de alguien del futuro que se prevale de su ventaja para convertirse en una especie de deidad para ellos. Hay homenajes de todo tipo, las frases que tiene que decir en un momento dado a la hora de decir el conjuro es Klaatu Barada Nikto, que es de Ultimátum a la Tierra.",
           "starts": [
-            0.02, 0.14, 0.64, 0.78, 1.18, 1.32, 1.91, 2.07, 2.91, 3.52, 3.62,
-            4.08, 5.61, 6.08, 6.44, 6.52, 6.59, 6.92, 7.23
+            0.02, 0.14, 0.55, 0.62, 0.83, 1.04, 1.11, 1.21, 1.51, 1.68, 1.82,
+            2.76, 2.88, 3.38, 3.52, 3.92, 4.06, 4.65, 4.81, 5.65, 6.26, 6.36,
+            6.82, 8.35, 8.82, 9.18, 9.26, 9.33, 9.66, 9.97, 10.93, 11.14, 11.44,
+            11.55, 12.17, 12.39, 12.63, 13.0, 13.18, 13.93, 14.01, 14.2, 14.29,
+            14.47, 14.56, 14.73, 15.01, 15.5, 15.56, 15.68, 15.9, 18.65, 18.82,
+            18.88, 19.45, 19.75, 20.05, 20.75, 21.44, 21.54, 21.66, 21.72,
+            22.69, 22.79, 22.9
           ]
         }
       ]
@@ -696,7 +920,7 @@
       "context": "El guion de la película",
       "clip": "rapida-rodrigo-spec",
       "startsAtSeconds": 6479,
-      "loudness": "7899968889744489031348798778897289762068945678899697102114457769969697002598895897989871076887886656378886878889857737898767877877662100",
+      "loudness": "7899968889744489031348798778897289762068945678899697102114457769969697002598895897989871076887886656378886878889857737898767877877662101988652",
       "lines": [
         {
           "host": "rodrigo-cortes",
@@ -716,7 +940,7 @@
       "context": "El torneo de duelos",
       "clip": "rapida-juan-reglas",
       "startsAtSeconds": 6599,
-      "loudness": "9689879968899789986767400115889696976969798889985748876888898889931389888879888972467888988889988897178698889968298",
+      "loudness": "96898789688997899867674001158896969769697988899857488768887988899313898888798889724678889888899888971786988899672989665465643777659987878651",
       "lines": [
         {
           "host": "juan-gomez-jurado",
@@ -728,6 +952,11 @@
             7.56, 7.75, 8.24, 8.66, 8.79, 8.91, 9.39, 9.59, 9.74, 10.14, 10.35,
             10.61
           ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Bueno, pero porque es el cacique del pueblo.",
+          "starts": [11.55, 11.72, 11.79, 12.06, 12.19, 12.3, 12.82, 12.96]
         }
       ]
     },
@@ -736,7 +965,7 @@
       "context": "Sharon Stone, productora",
       "clip": "rapida-juan-dicaprio",
       "startsAtSeconds": 6675,
-      "loudness": "2879978867798777983778736857799789864438978998498725884",
+      "loudness": "38799898678997779838787468577997899644389789984997258856778878957873276699487777577769987766405676779976899887777568677789799978776879889988768987874887988898886798677777888699878878887787771220887430",
       "lines": [
         {
           "host": "juan-gomez-jurado",
@@ -746,22 +975,41 @@
             0.02, 0.4, 0.48, 0.67, 1.16, 1.22, 1.71, 2.44, 2.59, 2.97, 3.05,
             3.41, 3.5, 3.61, 4.13, 4.41, 4.52
           ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Es un reparto delirante hoy día, ¿no? Porque a Russell Crowe, que también lo ha visto en una peli...",
+          "starts": [
+            5.49, 5.65, 5.8, 6.9, 8.09, 8.5, 8.81, 8.94, 9.45, 9.59, 9.87,
+            10.12, 10.21, 10.55, 10.66, 10.73, 11.0, 11.1, 11.46
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Lo trae ella. A Gene Hackman no lo quiere el estudio. No lo quiere porque no lo quiere pagar. No porque no quiera a Gene Hackman. Todo el mundo quiere a Gene Hackman.",
+          "starts": [
+            12.06, 12.22, 12.53, 13.11, 13.29, 13.46, 14.15, 14.34, 14.47,
+            14.64, 14.73, 15.11, 15.25, 15.36, 15.58, 15.76, 15.83, 15.9, 16.05,
+            16.47, 16.59, 16.82, 16.94, 17.13, 17.23, 17.34, 17.78, 17.94, 18.0,
+            18.18, 18.35, 18.46, 18.57
+          ]
         }
       ]
     },
     {
       "title": "movie:12106",
       "clip": "rapida-arturo-stone",
-      "startsAtSeconds": 6743,
-      "loudness": "89989677889999787888898757978756",
+      "startsAtSeconds": 6739,
+      "loudness": "38889977888599665006899979931897996200898589698658889888778788887378877655657652",
       "lines": [
         {
           "host": "arturo-gonzalez-campos",
           "main": true,
-          "text": "A mí, solo porque me haya regalado esta película, yo quiero muchísimo a Sharon Stone.",
+          "text": "Si esta película existe es por Sharon Stone. Y a ti no te gustará cómo actúa. Pero a mí, solo porque me haya regalado esta película, yo quiero muchísimo a Sharon Stone.",
           "starts": [
-            0.02, 0.12, 0.25, 0.53, 0.81, 0.94, 1.18, 1.43, 1.59, 1.96, 2.07,
-            2.25, 2.69, 2.75, 2.99
+            0.02, 0.14, 0.3, 0.6, 0.91, 0.99, 1.15, 1.4, 1.95, 2.01, 2.07, 2.15,
+            2.22, 2.31, 2.88, 3.1, 3.83, 4.16, 4.26, 4.39, 4.67, 4.95, 5.08,
+            5.32, 5.57, 5.73, 6.1, 6.21, 6.39, 6.83, 6.89, 7.13
           ]
         }
       ]
@@ -770,7 +1018,7 @@
       "title": "movie:12106",
       "clip": "rapida-rodrigo-duelos",
       "startsAtSeconds": 6839,
-      "loudness": "5888988685454877676279889958777775638888576988867877747638997868867777777564778998788868488868898304220698797998479877627798885000059999",
+      "loudness": "5888988686454877677289889958777775638888576988867877747639997868867777777564778998788868488868898304220798797998479877627798885000059999877664",
       "lines": [
         {
           "host": "rodrigo-cortes",
@@ -791,16 +1039,17 @@
       "context": "Raimi, sobre su trabajo en la película",
       "clip": "rapida-juan-honesto",
       "startsAtSeconds": 7056,
-      "loudness": "7787898688992686959988597752000001999699896077868981987665897404887888899869860009688568775088887988888787840",
+      "loudness": "778789868899268695998859775200000199969989607786898198766589740488788889986986000968856877508888798888878784009880898887888987858877020",
       "lines": [
         {
           "host": "juan-gomez-jurado",
           "main": true,
-          "text": "Es tan raro que el propio director diga que él estorbó a que la película fuera mejor de lo que debería haber sido, es tan extraño y tan hermoso al mismo tiempo.",
+          "text": "Es tan raro que el propio director diga que él estorbó a que la película fuera mejor de lo que debería haber sido, es tan extraño y tan hermoso al mismo tiempo, que creo que merece la pena detenerse.",
           "starts": [
             0.02, 0.12, 0.37, 1.52, 1.64, 1.72, 2.03, 2.44, 3.36, 3.54, 3.65,
             4.41, 4.51, 4.6, 4.7, 5.06, 5.47, 6.39, 6.49, 6.6, 6.76, 7.2, 7.38,
-            8.13, 8.28, 8.46, 9.2, 9.29, 9.52, 9.97, 10.07, 10.35
+            8.13, 8.28, 8.46, 9.2, 9.29, 9.52, 9.97, 10.07, 10.35, 10.97, 11.38,
+            11.64, 11.77, 12.06, 12.16, 12.39
           ]
         }
       ]
@@ -809,7 +1058,7 @@
       "title": "movie:12106",
       "clip": "rapida-juan-dictadura",
       "startsAtSeconds": 7129,
-      "loudness": "8848887785878748866998769699881774200265898569897299898878588",
+      "loudness": "98488887858787488669987696998817742002658985698972998988785887677898777778999987887888688878897888188788877799976558979998678843294479598887789798386888878985698477899757610013899899877678889877777789477632",
       "lines": [
         {
           "host": "juan-gomez-jurado",
@@ -820,6 +1069,23 @@
             2.07, 2.16, 2.32, 2.7, 2.76, 2.91, 4.46, 4.68, 5.2, 5.42, 5.49, 5.7,
             5.8, 6.06
           ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Lo que pasa es que conviene que sea una dictadura contra ellos, no de ellos.",
+          "starts": [
+            8.04, 8.14, 8.24, 8.44, 8.51, 8.62, 9.03, 9.13, 9.22, 9.35, 9.89,
+            10.33, 10.71, 10.93, 11.02
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Eso es, entonces, los niños dicen «vamos a ver Bob Esponja» y yo «no, vamos a ver Rápida y mortal». Y así terminamos muchísimo antes.",
+          "starts": [
+            11.56, 11.91, 12.32, 13.48, 13.64, 13.84, 14.04, 14.12, 14.21,
+            14.36, 14.52, 14.93, 15.0, 15.06, 15.19, 15.43, 15.49, 16.06, 16.63,
+            16.69, 18.19, 18.54, 18.8, 19.33, 19.79
+          ]
         }
       ]
     },
@@ -827,7 +1093,7 @@
       "title": "movie:12106",
       "clip": "rapida-rodrigo-hoy",
       "startsAtSeconds": 7170,
-      "loudness": "89698999884988630299895878577898998887869533107999999689850000889989971879896969778577989599951217978979997685998889847976898988695110986899484997986798829694297463488877897",
+      "loudness": "89698999884988630299895878577898998887869533107999999689850000889989971879896969778577989599951217978979997685998889847976898988695110986899484997986798829694297463488877898887510",
       "lines": [
         {
           "host": "rodrigo-cortes",
