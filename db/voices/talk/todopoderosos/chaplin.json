@@ -1,0 +1,405 @@
+{
+  "durationSeconds": 7315,
+  "hosts": [
+    "arturo-gonzalez-campos",
+    "rodrigo-cortes",
+    "juan-gomez-jurado",
+    "javier-cansado"
+  ],
+  "quotes": [
+    {
+      "title": "movie:10098",
+      "clip": "chico-juan-lagrima",
+      "startsAtSeconds": 4294,
+      "loudness": "688896688935456889998861077198085779981000477676888868698647775652",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Es una película que te hace llorar. Es una película, además, que está por primera vez utilizando ese recurso del suspense.",
+          "starts": [
+            0.02, 0.09, 0.18, 0.45, 0.53, 0.62, 0.76, 1.47, 1.56, 1.65, 2.01,
+            2.52, 2.63, 3.09, 3.23, 3.66, 4.43, 4.95, 5.13, 5.6, 5.68
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:10098",
+      "clip": "chico-arturo-madre",
+      "startsAtSeconds": 4404,
+      "loudness": "6888899788667577889889874786879987668886769789797879758489968768997468769654859998227596993738666",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Estamos hablando de hace muchísimos años, y de repente ahí hay un tío defendiendo a una madre soltera en una época absolutamente victoriana en cuanto a las costumbres.",
+          "starts": [
+            0.02, 0.36, 0.82, 0.88, 1.13, 1.84, 2.52, 2.62, 2.69, 3.02, 3.26,
+            3.38, 3.52, 3.78, 4.65, 4.76, 5.0, 5.31, 5.83, 5.93, 6.11, 6.58,
+            7.36, 8.39, 8.54, 8.83, 8.89, 9.05
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:962",
+      "clip": "quimera-cansado-vertigo",
+      "startsAtSeconds": 4951,
+      "loudness": "8887888868786687778889788887089886994299896762007855566777666665442106982679858877786899989886858886767885578777487431000799778977882107689889600032223545978673565256818766679998898899746445",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "Casa que está en el borde de un precipicio, que se cae, que no se cae. ¡Qué risa! Yo tengo vértigo. ¿Vale? O sea, yo soy montañero, he subido al Aneto, he subido al Posets, he subido a muchos picos. Sí, teniendo vértigo, ¿vale? Esta película... Yo decía: «Pero que se caiga ya, por Dios».",
+          "starts": [
+            0.02, 0.21, 0.28, 0.41, 0.49, 0.56, 0.7, 0.76, 0.83, 1.2, 1.27,
+            1.38, 1.54, 1.62, 1.7, 1.81, 3.0, 3.19, 3.82, 3.9, 4.09, 4.95, 6.9,
+            6.97, 7.33, 7.43, 8.06, 8.7, 8.76, 9.22, 9.36, 9.83, 9.89, 10.08,
+            10.33, 10.58, 10.65, 10.78, 10.84, 11.12, 11.8, 12.49, 12.77, 13.05,
+            13.54, 13.75, 15.38, 15.5, 15.71, 16.03, 16.11, 17.26, 17.67, 17.87,
+            18.12
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:962",
+      "context": "Charlot se ofrece a quitar la nieve.",
+      "clip": "quimera-juan-nieve",
+      "startsAtSeconds": 5448,
+      "loudness": "88999667637887531665989838866889857789677789771448888878899568876875000",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "La nieve de las puertas de las casas, echándola en el de la casa siguiente, generando al mismo tiempo la oferta y la demanda.",
+          "starts": [
+            0.02, 0.16, 1.12, 1.23, 1.96, 2.23, 2.3, 2.44, 2.79, 3.35, 3.45,
+            3.58, 3.65, 3.81, 4.08, 4.86, 5.21, 5.3, 5.55, 5.79, 5.86, 6.19,
+            6.25, 6.35
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:962",
+      "clip": "quimera-arturo-panecillos",
+      "startsAtSeconds": 5353,
+      "loudness": "4676799609877728880984667768839829745689767897768688994878859850066978839667797589532599646759668888985189933479878986879589975789668863349785998787888799899866876966",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Exigen al proyeccionista que rebobine la película y vuelva a poner otra vez el baile de los panecillos, tal es la lucidez de cuando ven esa cosa que ahora, pues, seguramente tenemos ya procesada, ¿no? Pero que en aquel momento era absolutamente mágico.",
+          "starts": [
+            0.02, 2.2, 2.3, 3.19, 3.81, 4.34, 4.47, 4.9, 4.96, 5.35, 5.41, 5.81,
+            6.11, 6.55, 6.68, 6.94, 7.0, 7.15, 7.7, 7.86, 9.97, 10.06, 11.0,
+            11.07, 11.48, 11.65, 11.85, 12.11, 12.27, 12.53, 12.68, 13.15,
+            13.77, 13.93, 14.58, 14.71, 14.88, 14.95, 15.04, 15.29, 15.59, 15.7,
+            16.28
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:28978",
+      "clip": "circo-arturo-peor",
+      "startsAtSeconds": 5477,
+      "loudness": "7675989997588779837569878685433767873176985878982135757173977910004988887989999",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "El circo, que para él es una película... Incluso él mismo dice que es su peor película. Así que, si os parece, la pasamos rápido.",
+          "starts": [
+            0.02, 0.14, 0.47, 0.58, 0.85, 0.97, 1.1, 1.23, 1.79, 2.19, 2.33,
+            3.16, 3.39, 3.51, 3.76, 3.93, 4.22, 5.05, 5.21, 5.3, 5.61, 5.74,
+            6.66, 6.84, 7.29
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:901",
+      "clip": "luces-arturo-redonda",
+      "startsAtSeconds": 5513,
+      "loudness": "78899775657556865687798666466747476667786674576579677767985436876656766997555588668988774897526566864766559896557675874798",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Me parece que esta sí que es una película redonda, desde que comienza hasta que termina, que no tiene ni una sola fisura. Y en donde sí que está la comedia y la emoción perfectamente condensadas y compensadas.",
+          "starts": [
+            0.02, 0.12, 0.39, 0.46, 0.65, 0.78, 0.86, 0.96, 1.09, 1.65, 2.27,
+            2.54, 2.67, 3.16, 3.35, 3.45, 3.97, 4.11, 4.32, 4.71, 4.86, 5.02,
+            5.24, 6.15, 6.24, 6.36, 6.63, 6.87, 6.97, 7.77, 7.99, 8.43, 8.49,
+            8.61, 9.46, 10.04, 11.06, 11.14
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:901",
+      "clip": "luces-rodrigo-borracho",
+      "startsAtSeconds": 5557,
+      "loudness": "68889993983888999960000000398788698987997777988766000",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "El invento de este millonario, que es su mejor amigo solo cuando está borracho.",
+          "starts": [
+            0.02, 0.12, 0.58, 0.64, 1.11, 2.65, 2.75, 2.94, 3.08, 3.38, 3.71,
+            4.04, 4.26, 4.46
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:901",
+      "clip": "luces-juan-flor",
+      "startsAtSeconds": 5911,
+      "loudness": "4552889869799688878898876894887678885889778888889866887698000",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Se cierra la puerta, hay un petardeo de un coche, de repente la ciega cree que hay un millonario y le tiende una flor.",
+          "starts": [
+            0.02, 0.26, 0.68, 0.79, 1.38, 1.5, 1.61, 2.11, 2.18, 2.47, 3.02,
+            3.1, 3.49, 3.61, 3.98, 4.15, 4.24, 4.35, 4.46, 4.92, 5.01, 5.09,
+            5.33, 5.46
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:901",
+      "clip": "luces-rodrigo-dias",
+      "startsAtSeconds": 5735,
+      "loudness": "779858799996798798866640000200199978884866768885467674788754506000",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Estuvieron cinco días repitiendo esa escena. Una y otra vez durante cinco días, hasta que consideró que era perfecta.",
+          "starts": [
+            0.02, 0.43, 0.84, 1.27, 1.76, 1.89, 3.1, 3.34, 3.42, 3.66, 3.88,
+            4.16, 4.5, 4.85, 5.09, 5.33, 5.58, 5.64, 5.76
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:901",
+      "context": "Suena La violetera, del maestro Padilla, en un cine de París.",
+      "clip": "luces-cansado-violetera",
+      "startsAtSeconds": 7060,
+      "loudness": "78689999999897976786779988786026458777689988997434897",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "El actor Tony Leblanc, viendo la película, dice: «Anda, pero si están dando La violetera». Y se esperó a ver si ponían Padilla.",
+          "starts": [
+            0.02, 0.14, 0.36, 0.53, 0.83, 1.03, 1.12, 1.46, 1.6, 1.76, 1.98,
+            2.07, 2.16, 2.33, 2.85, 3.38, 3.52, 3.71, 4.06, 4.12, 4.19, 4.32,
+            4.96
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:3082",
+      "clip": "modernos-cansado-agua",
+      "startsAtSeconds": 6183,
+      "loudness": "68899897789985676878799886777211",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "Es una película que la veo y como si fuera agua corriendo.",
+          "starts": [
+            0.02, 0.14, 0.25, 0.5, 0.79, 0.99, 1.42, 1.59, 1.79, 1.95, 2.26,
+            2.46
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:3082",
+      "clip": "modernos-juan-mazorca",
+      "startsAtSeconds": 6319,
+      "loudness": "477677787677878887885688899979678856989401778978878688798987868888876768999689778886210",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Charlot de repente se sienta delante de una máquina que se ha preparado para que él pueda comer sin levantarse del puesto de trabajo, y hay una mazorca de maíz que va dando vueltas.",
+          "starts": [
+            0.22, 0.44, 0.51, 0.8, 0.99, 1.18, 1.43, 1.49, 1.6, 2.0, 2.09, 2.22,
+            2.28, 2.83, 3.04, 3.28, 3.53, 4.26, 4.62, 4.81, 5.22, 5.29, 5.55,
+            5.61, 6.13, 6.27, 6.45, 6.83, 7.28, 7.34, 7.56, 7.68, 7.76, 8.01
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:914",
+      "clip": "dictador-arturo-pistolas",
+      "startsAtSeconds": 6754,
+      "loudness": "54765478865569757567895767560674660000008767464799966746637",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Entran unos señores con unas pistolas y secuestran al proyeccionista para que les entregue la película.",
+          "starts": [
+            0.02, 0.27, 0.5, 0.81, 0.96, 1.07, 1.52, 1.58, 2.33, 2.46, 4.0,
+            4.17, 4.31, 4.51, 4.96, 5.1
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:914",
+      "clip": "dictador-juan-silla",
+      "startsAtSeconds": 6783,
+      "loudness": "777999787978899999988721358987858898777788777989441898899767688959787898899997867778789999888776776896",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Se sientan los dos en una silla de la barbería y empiezan a charlar aparentemente de nada, cuando en realidad lo que están haciendo es darle a la manivela para colocarse cada uno de los dos más alto que el otro.",
+          "starts": [
+            0.02, 0.18, 0.73, 0.88, 1.05, 1.14, 1.23, 1.47, 1.53, 1.69, 2.57,
+            2.74, 3.05, 3.11, 3.61, 4.34, 4.42, 5.07, 5.29, 5.37, 5.62, 5.7,
+            5.78, 5.98, 6.32, 6.48, 6.88, 6.98, 7.1, 7.57, 7.74, 8.23, 8.5,
+            8.82, 8.91, 9.15, 9.32, 9.55, 9.81, 9.91, 9.99
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:914",
+      "clip": "dictador-rodrigo-fechas",
+      "startsAtSeconds": 6707,
+      "loudness": "9889879999979988896832",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "La diferencia entre un héroe y un traidor es cuestión de fechas.",
+          "starts": [
+            0.02, 0.09, 0.42, 0.6, 0.71, 0.93, 1.02, 1.11, 1.38, 1.46, 1.76,
+            1.82
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:914",
+      "clip": "dictador-rodrigo-solemnidad",
+      "startsAtSeconds": 6518,
+      "loudness": "9988989888875878888887687788259777778879710007959889988887778898875866",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Derribar la gravedad, derribar la solemnidad y ridiculizar al que se ve a sí mismo con demasiada pompa.",
+          "starts": [
+            0.02, 0.56, 0.72, 1.3, 1.79, 2.14, 2.98, 3.26, 4.57, 4.73, 4.94,
+            5.13, 5.2, 5.26, 5.39, 5.62, 5.76, 6.67
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:914",
+      "clip": "dictador-arturo-microfonos",
+      "startsAtSeconds": 6649,
+      "loudness": "769878986778388678675657877878894100887687679998696767969997",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Gritándole a los micrófonos, y los micrófonos echándose hacia atrás por el odio que desprende.",
+          "starts": [
+            0.02, 0.65, 0.71, 0.89, 1.6, 1.66, 1.79, 2.22, 2.71, 2.92, 4.35,
+            4.48, 4.61, 5.02, 5.15
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:30588",
+      "clip": "verdoux-arturo-heroe",
+      "startsAtSeconds": 6876,
+      "loudness": "875798876968779889308866887893000988698878999",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Asesinar a una persona te hace un canalla y asesinar a miles te convierte en un héroe.",
+          "starts": [
+            0.02, 0.45, 0.51, 0.67, 1.02, 1.13, 1.29, 1.39, 2.01, 2.1, 2.54,
+            2.61, 3.31, 3.45, 3.99, 4.07, 4.21
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:30588",
+      "clip": "verdoux-arturo-oruga",
+      "startsAtSeconds": 7023,
+      "loudness": "868983088785899888669889889776549777988885789940688777769788898",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Es un tío que podía tener cuidado de no pisar una oruga mientras estaba incinerando a una señora en el cuarto de al lado.",
+          "starts": [
+            0.02, 0.18, 0.27, 0.4, 0.69, 0.92, 1.15, 1.54, 1.61, 1.77, 2.12,
+            2.32, 2.69, 3.06, 3.31, 3.88, 3.94, 4.08, 4.87, 5.03, 5.55, 5.92,
+            5.99, 6.13
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:28971",
+      "clip": "candilejas-rodrigo-melodia",
+      "startsAtSeconds": 4707,
+      "loudness": "88878999899888888987888776878889877995021",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "La melodía de Candilejas, sin ir más lejos, es una maravillosa melodía.",
+          "starts": [
+            0.02, 0.15, 0.59, 0.67, 1.12, 1.29, 1.37, 1.54, 1.87, 2.02, 2.74,
+            3.3
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:28971",
+      "context": "Sobre Chaplin y Buster Keaton, juntos en escena.",
+      "clip": "candilejas-juan-pacino",
+      "startsAtSeconds": 7132,
+      "loudness": "888998999787887988778887",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Cuando Robert De Niro y Al Pacino se encuentran por primera vez.",
+          "starts": [
+            0.02, 0.27, 0.5, 0.59, 0.79, 0.86, 0.94, 1.33, 1.41, 1.77, 1.87, 2.2
+          ]
+        }
+      ]
+    }
+  ]
+}
