@@ -2,7 +2,8 @@
 import { Link } from "@void/vue";
 import type { TalkingVoice } from "@/domain/voices/voices";
 import { isHeard, mainText } from "@/shared/spoken-words";
-import { postUrlAt, timestampText } from "@/shared/voices";
+import { postUrlAt } from "@/shared/voices";
+import PostDetails from "./PostDetails.vue";
 import QuoteStage from "./QuoteStage.vue";
 
 const props = defineProps<{
@@ -17,17 +18,6 @@ function postHref(mention: Mention) {
   return mention.postSlug
     ? `/voices/${props.voice.slug}/${mention.postSlug}`
     : postUrlAt(mention.url, mention.startsAtSeconds);
-}
-
-function detailsText(mention: Mention) {
-  return [
-    mention.startsAtSeconds === null ? null : `at ${timestampText(mention.startsAtSeconds)}`,
-    mention.featuring,
-    mention.publishedBy ? `on ${mention.publishedBy}` : null,
-    mention.publishedOn,
-  ]
-    .filter(Boolean)
-    .join(" · ");
 }
 </script>
 
@@ -53,9 +43,12 @@ function detailsText(mention: Mention) {
               {{ mention.postTitle }}
             </component>
           </h3>
-          <p v-if="detailsText(mention)" class="text-xs text-fg-subtle">
-            {{ detailsText(mention) }}
-          </p>
+          <PostDetails
+            :starts-at-seconds="mention.startsAtSeconds"
+            :featuring="mention.featuring"
+            :published-by="mention.publishedBy"
+            :published-on="mention.publishedOn"
+          />
         </div>
         <QuoteStage
           v-if="mention.quotes.some(isHeard)"

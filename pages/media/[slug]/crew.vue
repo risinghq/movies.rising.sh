@@ -3,8 +3,10 @@ import { Link } from "@void/vue";
 import type { Props } from "./crew.server";
 import MediaHeader from "@/components/media/MediaHeader.vue";
 import PersonChip from "@/components/PersonChip.vue";
+import { useTitleTracker } from "@/composables/useTitleTracker";
 
 const props = defineProps<Props>();
+const tracker = useTitleTracker({ media: props.media, tracking: props.tracking });
 
 const crewPath = `/media/${props.media.slug}/crew`;
 
@@ -15,7 +17,7 @@ function departmentHref(department: string) {
 
 <template>
   <main class="flex-1 pb-8">
-    <MediaHeader :media="media" page="crew" />
+    <MediaHeader :media="media" page="crew" :tracker="tracker" />
 
     <div class="container flex flex-col gap-8 py-6 sm:py-8 lg:py-12">
       <section v-for="group in crewGroups" :key="group.department" class="flex flex-col gap-4">

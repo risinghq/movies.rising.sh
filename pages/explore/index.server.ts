@@ -1,7 +1,7 @@
 import { defineHandler, defineHead } from "void";
 import type { InferProps } from "void";
-import { listVoices } from "@/domain/voices/voices";
 import { loadOpinions } from "@/read-models/opinions";
+import { loadVoiceRows } from "@/read-models/voice-rows";
 import { pageHead } from "@/shared/head";
 
 const OPINIONS = 6;
@@ -9,7 +9,10 @@ const OPINIONS = 6;
 export type Props = InferProps<typeof loader>;
 
 export const loader = defineHandler(async () => {
-  const [opinions, voices] = await Promise.all([loadOpinions({ limit: OPINIONS }), listVoices()]);
+  const [opinions, voices] = await Promise.all([
+    loadOpinions({ limit: OPINIONS }),
+    loadVoiceRows(),
+  ]);
   return { opinions, voices };
 });
 

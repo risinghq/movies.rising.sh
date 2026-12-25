@@ -4,7 +4,6 @@ import { isHeard } from "@/shared/spoken-words";
 type Mention = TalkingVoice["mentions"][number];
 
 const OTHER_FILMS = 8;
-const MOMENTS = 3;
 
 /** The other films of a post, for a visitor who wants to go on from this one. */
 async function otherFilms(postId: string, mediaId: string) {
@@ -26,32 +25,11 @@ async function featuredTalk(mention: Mention, mediaId: string) {
   };
 }
 
-/** Where posts without audio here come to the film, to watch on their own site. */
-function momentsOf(mentions: readonly Mention[]) {
-  return mentions
-    .flatMap((mention) => {
-      const { startsAtSeconds, postId, postTitle, url, voice } = mention;
-      if (startsAtSeconds === null || hasAudio(mention)) return [];
-      return { postId, postTitle, url, voiceName: voice.name, startsAtSeconds };
-    })
-    .slice(0, MOMENTS);
-}
-
-/**
- * Who talked about a film, the post to hear on its page, which is the most
- * quoted one that has audio, and the moments to watch elsewhere.
- */
-export async function loadFilmTalk(mediaId: string) {
-  const talk = await listTalk(mediaId);
-  const mentions = talk.flatMap((voice) => voice.mentions);
-  const heard = mentions.find(hasAudio);
-
-  return {
-    voiceNames: talk.map((voice) => voice.name),
-    featured: heard ? await featuredTalk(heard, mediaId) : null,
-    moments: momentsOf(mentions),
-  };
-}
-
 export type FeaturedTalk = Awaited<ReturnType<typeof featuredTalk>>;
-export type Moment = ReturnType<typeof momentsOf>[number];
+
+/** The post to hear on a film's page: the most quoted one that has audio. */
+export async function loadFilmTalk(mediaId: string): Promise<FeaturedTalk | null> {
+  const talk = await listTalk(mediaId);
+  const heard = talk.flatMap((voice) => voice.mentions).find(hasAudio);
+  return heard ? featuredTalk(heard, mediaId) : null;
+}

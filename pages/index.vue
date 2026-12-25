@@ -6,7 +6,7 @@ import ImportInvite from "@/components/import/ImportInvite.vue";
 import MediaCollection from "@/components/media/MediaCollection.vue";
 import ContinueCard from "@/components/media/ContinueCard.vue";
 import LibraryBrowser from "@/components/media/LibraryBrowser.vue";
-import VoiceGrid from "@/components/voices/VoiceGrid.vue";
+import VoiceRows from "@/components/voices/VoiceRows.vue";
 
 const props = defineProps<Props>();
 const router = useRouter();
@@ -109,7 +109,7 @@ function goHomeSearch() {
           <h2 class="text-base text-fg-muted">find your next film</h2>
           <Link href="/explore" class="text-xs quiet-link rounded">explore all</Link>
         </div>
-        <VoiceGrid :voices="voices" />
+        <VoiceRows :voices="voices" />
       </div>
     </section>
   </main>

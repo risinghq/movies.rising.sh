@@ -7,16 +7,18 @@ import StatusBreakdown from "@/components/community/StatusBreakdown.vue";
 import WatchChart from "@/components/community/WatchChart.vue";
 import MediaHeader from "@/components/media/MediaHeader.vue";
 import VoiceTalk from "@/components/voices/VoiceTalk.vue";
+import { useTitleTracker } from "@/composables/useTitleTracker";
 import { STATS_MIN_TRACKED } from "@/shared/community";
 
 const props = defineProps<Props>();
+const tracker = useTitleTracker({ media: props.media, tracking: props.tracking });
 
 const hasActivity = computed(() => props.timeline.viewers > 0 || props.stats.trackedCount > 0);
 </script>
 
 <template>
   <main class="flex-1">
-    <MediaHeader :media="media" page="talk" />
+    <MediaHeader :media="media" page="talk" :tracker="tracker" />
 
     <div class="container w-full flex flex-col gap-10 pt-4 pb-10 font-mono sm:(pt-6 pb-16)">
       <VoiceTalk v-for="voice in talk" :key="voice.slug" :voice="voice" :film="media" />

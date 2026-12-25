@@ -1,8 +1,8 @@
-import { and, asc, desc, eq, exists, inArray, isNotNull, sql } from "drizzle-orm";
+import { and, asc, desc, eq, exists, inArray, isNotNull, lt, or, sql } from "drizzle-orm";
 import { db } from "void/db";
 import { libraryEntries, media, mentions, posts, quotes, voices, watchEvents } from "@schema";
 import { selectByIds } from "@/db/kernel";
-import { listTitleQuotes } from "./quotes";
+import { linkHosts, listTitleQuotes } from "./quotes";
 
 export type Voice = typeof voices.$inferSelect;
 export type Post = typeof posts.$inferSelect;
@@ -19,13 +19,50 @@ export async function findVoice(slug: string): Promise<Voice | null> {
   return rows[0] ?? null;
 }
 
+/** The voice a person has of their own, or else the show they host. */
 export async function findVoiceOfPerson(personTmdbId: number) {
+  const isOwn = eq(voices.personTmdbId, personTmdbId);
+  const isHost = sql`exists (
+    select 1 from json_each(${voices.hosts}) as host
+    where host.value ->> 'personTmdbId' = ${personTmdbId}
+  )`.mapWith(Boolean);
   const rows = await db
-    .select({ slug: voices.slug, titleCount: voices.titleCount })
+    .select({ slug: voices.slug, name: voices.name, titleCount: voices.titleCount, isHost })
     .from(voices)
-    .where(eq(voices.personTmdbId, personTmdbId))
+    .where(or(isOwn, isHost))
+    .orderBy(isHost, asc(voices.slug))
     .limit(1);
   return rows[0] ?? null;
+}
+
+/** The films and shows a voice came to last, each once. */
+export async function listNewestTitles(voiceSlug: string, limit: number) {
+  // Newer posts repeat few titles, so this many posts fill the list without
+  // reading every mention of a long show.
+  const newestPosts = limit * 4;
+  const rows = await db
+    .select({
+      mediaId: media.id,
+      slug: media.slug,
+      title: media.title,
+      posterPath: media.posterPath,
+    })
+    .from(posts)
+    .innerJoin(mentions, eq(mentions.postId, posts.id))
+    .innerJoin(media, eq(mentions.mediaId, media.id))
+    .where(
+      and(
+        eq(posts.voiceSlug, voiceSlug),
+        lt(posts.position, newestPosts),
+        isNotNull(media.posterPath),
+      ),
+    )
+    .groupBy(media.id)
+    // One number for both positions, so that the place within a post is the one
+    // in the newest post. No post has a thousand titles.
+    .orderBy(sql`min(${posts.position} * 1000 + ${mentions.position})`)
+    .limit(limit);
+  return rows.flatMap(({ posterPath, ...title }) => (posterPath ? { ...title, posterPath } : []));
 }
 
 export async function listPosts(
@@ -145,9 +182,10 @@ export async function listVoiceProgress(voiceSlug: string, userId: string) {
 type QuotedMention = Awaited<ReturnType<typeof listQuotedMentions>>[number];
 
 async function listMediaMentions(mediaId: string) {
-  return db
+  const rows = await db
     .select({
       voice: { slug: voices.slug, name: voices.name, language: voices.language },
+      hosts: voices.hosts,
       postId: posts.id,
       postSlug: posts.slug,
       postTitle: posts.title,
@@ -163,6 +201,10 @@ async function listMediaMentions(mediaId: string) {
     .where(eq(mentions.mediaId, mediaId))
     .orderBy(asc(voices.name), asc(posts.position))
     .limit(TALK_LIMIT);
+  return rows.map(({ hosts, ...mention }) => ({
+    ...mention,
+    featuring: linkHosts(mention.featuring, hosts),
+  }));
 }
 
 export type TalkingVoice = Awaited<ReturnType<typeof listTalk>>[number];

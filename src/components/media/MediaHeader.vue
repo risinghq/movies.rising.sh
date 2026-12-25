@@ -1,13 +1,16 @@
 <script setup lang="ts">
 import { computed, onMounted, ref } from "vue";
 import { Link } from "@void/vue";
+import type { TitleTracker } from "@/composables/useTitleTracker";
 import type { MediaSummary } from "@/shared/catalog";
 import { yearOf } from "@/shared/format-media";
 import { tmdbImage } from "@/shared/tmdb-image";
+import TrackerPanel from "./TrackerPanel.vue";
 
 const props = defineProps<{
   media: MediaSummary;
   page: "overview" | "cast" | "crew" | "talk";
+  tracker: TitleTracker;
 }>();
 
 const links = computed(() => [
@@ -16,6 +19,10 @@ const links = computed(() => [
   { page: "crew", label: "crew", href: `/media/${props.media.slug}/crew` },
   { page: "talk", label: "talk", href: `/media/${props.media.slug}/talk` },
 ]);
+
+const pagePath = computed(
+  () => links.value.find((link) => link.page === props.page)?.href ?? `/media/${props.media.slug}`,
+);
 
 const meta = computed(() =>
   [
@@ -96,8 +103,8 @@ onMounted(() => {
       </button>
     </div>
 
-    <div v-if="$slots.default" class="col-span-2 sm:(col-span-1 col-start-2) min-w-0 pt-1">
-      <slot />
+    <div class="col-span-2 sm:(col-span-1 col-start-2) min-w-0 pt-1">
+      <TrackerPanel :tracker="tracker" :media-id="media.id" :page-path="pagePath" />
     </div>
   </header>
 

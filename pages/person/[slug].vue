@@ -40,6 +40,12 @@ const knownFor = computed(() =>
     .join(" · "),
 );
 
+const voiceText = computed(() => {
+  if (!props.voice) return null;
+  const { isHost, name, titleCount } = props.voice;
+  return isHost ? `talks about films on ${name}` : `talks about ${countText(titleCount, "title")}`;
+});
+
 const seen = ref<string>("all");
 const type = ref<string>("all");
 const genre = ref<string>("");
@@ -113,7 +119,7 @@ function clearFilters() {
             :href="`/voices/${voice.slug}`"
             class="self-start rounded font-mono text-xs sm:text-[0.8125rem] text-accent hover:underline underline-offset-3 focus-ring"
           >
-            talks about {{ countText(voice.titleCount, "title") }}
+            {{ voiceText }}
           </Link>
         </div>
         <FavoriteButton

@@ -1,61 +1,40 @@
 <script setup lang="ts">
 import { computed, onMounted, ref } from "vue";
-import { Link, useParams } from "@void/vue";
-import { loginHref } from "@/shared/next-path";
+import { Link } from "@void/vue";
 import type { Props } from "./index.server";
-import { useTracking } from "@/composables/useTracking";
-import { useToast } from "@/composables/useToast";
 import { useHydrationPoll } from "@/composables/useHydrationPoll";
+import { useTitleTracker } from "@/composables/useTitleTracker";
 import CompanyLinks from "@/components/media/CompanyLinks.vue";
 import EpisodeList from "@/components/media/EpisodeList.vue";
-import FavoriteButton from "@/components/FavoriteButton.vue";
 import MediaHeader from "@/components/media/MediaHeader.vue";
-import TitleActions from "@/components/media/TitleActions.vue";
-import FilmMoments from "@/components/voices/FilmMoments.vue";
 import FilmTalk from "@/components/voices/FilmTalk.vue";
-import { instantFor } from "@/domain/instant";
-import type { LibraryStatus } from "@/shared/library-status";
 import { airedText, episodeSummary, runtimeText } from "@/shared/format-media";
 import { mediaStatusLabel } from "@/shared/media-status";
 import type { EpisodeRecord, SeasonEpisodes, SeasonSummary } from "@/domain/catalog/episodes";
-import type { ShowProgressDto, ShowViewDto } from "@/shared/tracking";
+import type { ShowViewDto } from "@/shared/tracking";
 import { companySlug, type CompanyKind } from "@/shared/company";
 import { languageName } from "@/shared/locale";
-import { countText } from "@/shared/voices";
 
 const props = defineProps<Props>();
-const { slug } = useParams<{ slug: string }>();
-const toast = useToast();
 
-const seasons = ref<SeasonSummary[]>(props.seasons);
+const isShow = props.media.mediaType === "show";
+
+const seasons = ref<SeasonSummary[]>(props.show?.seasons ?? []);
 // Episodes are public catalog data, so a loaded season stays loaded across
 // show-view refreshes, which update only the watched marks and counts.
 const seasonEpisodes = ref(new Map<number, EpisodeRecord[]>());
-storeSeason(props.openSeason);
+storeSeason(props.show?.openSeason ?? null);
 const seasonCount = ref(props.media.seasonCount);
 const episodeTotal = ref(props.media.episodeCount);
 const episodeHydrationError = ref(props.media.episodesError);
+const watchedKeys = ref<string[]>(props.show?.watchedKeys ?? []);
 
-const watchedKeys = ref<string[]>([...props.watchedEpisodeKeys]);
-const showProgress = ref<ShowProgressDto | null>(props.showProgress);
-const movieTally = ref({ ...props.movieTally });
-const canLogEpisodes = computed(() => !!props.user);
-const isShow = props.media.mediaType === "show";
-
-// The header reflects season/episode counts that can arrive after episode
-// hydration, so feed it a media object with the live counts merged in.
-const liveMedia = computed(() => ({
-  ...props.media,
-  seasonCount: seasonCount.value,
-  episodeCount: episodeTotal.value,
-}));
-
-async function fetchShowView(): Promise<ShowViewDto> {
-  const res = await fetch(`/api/tracking/show-view?mediaId=${encodeURIComponent(props.media.id)}`);
-  const payload = (await res.json()) as ShowViewDto & { error?: { kind?: string } };
-  if (!res.ok) throw new Error(payload.error?.kind ?? "request failed");
-  return payload;
-}
+const tracker = useTitleTracker({
+  media: props.media,
+  tracking: props.tracking,
+  onShowView: storeShowView,
+});
+const { saving } = tracker;
 
 function storeSeason(season: SeasonEpisodes | null) {
   if (!season) return;
@@ -69,108 +48,24 @@ async function loadSeason(seasonNumber: number) {
   storeSeason({ seasonNumber, episodes: (await res.json()) as EpisodeRecord[] });
 }
 
-function applyShowView(view: ShowViewDto) {
+function storeShowView(view: ShowViewDto) {
   seasons.value = view.seasons;
   storeSeason(view.openSeason);
   seasonCount.value = view.seasonCount;
   episodeTotal.value = view.episodeCount;
   watchedKeys.value = view.watchedKeys;
   episodeHydrationError.value = view.episodesError;
-  showProgress.value = view.progress;
 }
 
 const { start: startHydrationPoll } = useHydrationPoll<ShowViewDto>({
-  fetch: fetchShowView,
+  fetch: tracker.fetchShowView,
   isDone: (view) => view.hydrationState !== "stub",
-  onData: applyShowView,
+  onData: tracker.applyShowView,
 });
 
 const showAwaitingEpisodes = computed(
   () => isShow && seasons.value.length === 0 && !episodeHydrationError.value,
 );
-
-// The server owns which episode is next and which marks a play resolves onto,
-// so every show play refreshes the view instead of guessing them here.
-const refreshing = ref(false);
-async function refreshShowView() {
-  refreshing.value = true;
-  try {
-    applyShowView(await fetchShowView());
-  } catch {
-    // The count already updated; the marks catch up on the next load.
-  } finally {
-    refreshing.value = false;
-  }
-}
-
-async function onLogEpisode(seasonNumber: number, episodeNumber: number) {
-  if (await logEpisode(seasonNumber, episodeNumber)) await refreshShowView();
-}
-
-async function onUnlogEpisode(seasonNumber: number, episodeNumber: number) {
-  if (await unwatch(seasonNumber, episodeNumber)) await refreshShowView();
-}
-
-async function onRemove() {
-  if (!(await untrack())) return;
-  watchedKeys.value = [];
-  movieTally.value = { plays: 0, lastWatchedOn: null };
-  if (isShow) await refreshShowView();
-  toast.info("removed from your library");
-}
-
-async function onLog() {
-  if (!(await logWatch())) return;
-  if (isShow) {
-    await refreshShowView();
-    return;
-  }
-  // The server stamps the play with the account's time zone, not the browser's.
-  const { watchedOn } = instantFor(Date.now(), props.user?.timeZone ?? null);
-  movieTally.value = { plays: movieTally.value.plays + 1, lastWatchedOn: watchedOn };
-}
-
-async function onSetStatus(status: LibraryStatus) {
-  if (!(await setStatus(status))) return;
-  // Completing a title fills its missing plays on the server.
-  if (status !== "completed") return;
-  if (isShow) await refreshShowView();
-  else if (movieTally.value.plays === 0) movieTally.value = { plays: 1, lastWatchedOn: null };
-}
-
-function onRate(value: number) {
-  void setScore(value);
-}
-
-const {
-  saving,
-  displayStatus,
-  displayScore,
-  scoreMax,
-  watchedCount,
-  canLogEpisode,
-  setStatus,
-  setScore,
-  logWatch,
-  logEpisode,
-  unwatch,
-  untrack,
-} = useTracking({
-  mediaId: props.media.id,
-  mediaType: props.media.mediaType,
-  episodeTotal,
-  ratingSystem: props.ratingSystem,
-  initialEntry: props.libraryEntry
-    ? {
-        id: props.libraryEntry.id,
-        filedStatus: props.libraryEntry.filedStatus,
-        score100: props.libraryEntry.score100,
-        watchedEpisodeCount:
-          props.showProgress?.watchedEpisodeCount ?? (props.movieTally.plays > 0 ? 1 : 0),
-        updatedAt: Date.now(),
-      }
-    : null,
-});
 
 function companyLinks(kind: CompanyKind) {
   return props.companies
@@ -195,19 +90,6 @@ const aired = computed(() => {
 });
 const showOtherTitles = ref(false);
 
-// The panel counts aired episodes: an announced episode cannot be watched yet.
-const panelEpisodeTotal = computed(
-  () => showProgress.value?.airedEpisodeCount ?? episodeTotal.value,
-);
-const panelCanLog = computed(() => canLogEpisode.value && !showProgress.value?.complete);
-// The talk with audio has its own section, which links to the rest.
-const talkText = computed(() => {
-  if (props.talk.featured) return null;
-  const [first, ...others] = props.talk.voiceNames;
-  if (!first || others.length === 0) return first;
-  return `${first} and ${countText(others.length, "other")}`;
-});
-
 onMounted(() => {
   if (showAwaitingEpisodes.value) startHydrationPoll();
 });
@@ -215,38 +97,10 @@ onMounted(() => {
 
 <template>
   <main class="flex-1">
-    <MediaHeader :media="liveMedia" page="overview">
-      <!-- Setting status, rating, or watch progress registers the title in the library. -->
-      <TitleActions
-        v-if="user"
-        :is-show="isShow"
-        :status="displayStatus"
-        :watched-count="watchedCount"
-        :episode-total="panelEpisodeTotal"
-        :next-episode="showProgress?.nextEpisode ?? null"
-        :can-log-episode="panelCanLog"
-        :movie-plays="movieTally.plays"
-        :last-watched-on="movieTally.lastWatchedOn"
-        :score="displayScore"
-        :score-max="scoreMax"
-        :busy="saving || refreshing"
-        @log="onLog"
-        @set-status="onSetStatus"
-        @rate="onRate"
-        @remove="onRemove"
-      >
-        <FavoriteButton
-          :target="{ type: 'media', mediaId: media.id }"
-          :initial="isFavorited"
-          logged-in
-        />
-      </TitleActions>
-      <Link v-else :href="loginHref(`/media/${slug}`)" class="title-button">sign in to track</Link>
-    </MediaHeader>
+    <MediaHeader :media="media" page="overview" :tracker="tracker" />
 
     <article class="container w-full flex flex-col gap-10 pt-6 pb-10 sm:(pt-8 pb-16)">
-      <FilmTalk v-if="talk.featured" :talk="talk.featured" :film="media" />
-      <FilmMoments v-if="talk.moments.length" :moments="talk.moments" />
+      <FilmTalk v-if="talk" :talk="talk" :film="media" />
 
       <section class="font-mono text-sm min-w-0">
         <h2 class="mb-3 text-[0.8125rem] font-medium text-fg-muted">details</h2>
@@ -260,12 +114,6 @@ onMounted(() => {
                 <template v-if="i > 0">, </template>
                 <Link :href="`/person/${person.slug}`" class="detail-link">{{ person.name }}</Link>
               </template>
-            </dd>
-          </template>
-          <template v-if="talkText">
-            <dt class="text-fg-subtle">talk</dt>
-            <dd>
-              <Link :href="`/media/${slug}/talk`" class="detail-link">{{ talkText }}</Link>
             </dd>
           </template>
           <template v-if="seasonsText">
@@ -335,10 +183,10 @@ onMounted(() => {
           :episodes="seasonEpisodes"
           :load-season="loadSeason"
           :watched-keys="watchedKeys"
-          :can-log="canLogEpisodes"
+          :can-log="!tracker.isGuest"
           :saving="saving"
-          @log="onLogEpisode"
-          @unlog="onUnlogEpisode"
+          @log="tracker.logEpisode"
+          @unlog="tracker.unlogEpisode"
         />
       </section>
     </article>

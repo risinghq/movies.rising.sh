@@ -4,13 +4,21 @@ import { beforeEach, describe, expect, it } from "vite-plus/test";
 import type { Talk, VoiceSource } from "../../scripts/voice-file";
 import { voiceStatements } from "../../scripts/voice-sql";
 import { listMediaNeedingDetails } from "@/domain/catalog/media";
-import { findPost, findVoice, listTalk, type Voice } from "@/domain/voices/voices";
+import { linkHosts } from "@/domain/voices/quotes";
+import {
+  findPost,
+  findVoice,
+  findVoiceOfPerson,
+  listTalk,
+  type Voice,
+} from "@/domain/voices/voices";
 import type { PostFilter } from "@/shared/voices";
 import { resetDb } from "@/test/d1";
 import { addEntry, addMedia, addUser, addWatch } from "@/test/fixtures";
 import { loadFilmTalk } from "./film-talk";
 import { loadOpinions, type Opinion } from "./opinions";
 import { loadPostPage, loadVoicePage, POSTS_PER_PAGE } from "./voice-page";
+import { loadVoiceRows } from "./voice-rows";
 
 const movieKey = (tmdbId: number) => `movie:${tmdbId}`;
 
@@ -36,6 +44,7 @@ function voiceFile(slug: string, posts: number[][]): VoiceSource {
       url: `https://example.test/${index + 1}`,
       mentions: ids.map((id) => ({ title: movieKey(id), quote: "it's great" })),
     })),
+    postPages: false,
     hosts: [],
     talks: new Map(),
   };
@@ -78,6 +87,7 @@ function talkShow(): VoiceSource {
   };
   return {
     ...show,
+    postPages: true,
     hosts: [
       { slug: "ana", name: "Ana", face: "ana.jpg", personTmdbId: 7 },
       { slug: "leo", name: "Leo", face: "leo.jpg", personTmdbId: 8 },
@@ -215,14 +225,11 @@ describe("loadOpinions", () => {
 });
 
 describe("loadFilmTalk", () => {
-  it("features the post with audio and its other films, and names every voice", async () => {
+  it("features the post with audio and its other films", async () => {
     await load(talkShow());
     await load(voiceFile("written", [[1], [1], [1]]));
 
-    const talk = await loadFilmTalk("tmdb:movie:1");
-
-    expect(new Set(talk.voiceNames)).toEqual(new Set(["show", "written"]));
-    expect(talk.featured).toMatchObject({
+    expect(await loadFilmTalk("tmdb:movie:1")).toMatchObject({
       quotes: [
         { clip: { src: expect.stringContaining("/late.m4a") } },
         { clip: { src: expect.stringContaining("/early.m4a") } },
@@ -236,23 +243,63 @@ describe("loadFilmTalk", () => {
   it("features nothing when no quote has audio", async () => {
     await load(voiceFile("written", [[1, 2]]));
 
-    expect(await loadFilmTalk("tmdb:movie:1")).toEqual({
-      voiceNames: ["written"],
-      featured: null,
-      moments: [],
+    expect(await loadFilmTalk("tmdb:movie:1")).toBeNull();
+  });
+});
+
+describe("loadVoiceRows", () => {
+  it("gives each voice its hosts and its newest films once", async () => {
+    await load(
+      voiceFile("show", [
+        [3, 1],
+        [1, 2],
+      ]),
+    );
+    await load({ ...talkShow(), slug: "hosted" });
+
+    const rows = await loadVoiceRows();
+
+    const films = Object.fromEntries(
+      rows.map((row) => [row.slug, row.films.map((film) => film.title)]),
+    );
+    expect(films).toEqual({
+      show: ["Film 3", "Film 1", "Film 2"],
+      hosted: ["Film 1", "Film 2"],
     });
+    expect(rows.find((row) => row.slug === "hosted")?.hosts.map((host) => host.name)).toEqual([
+      "Ana",
+      "Leo",
+    ]);
+  });
+});
+
+describe("findVoiceOfPerson", () => {
+  it("prefers a person's own voice to a show they host", async () => {
+    await load(talkShow());
+    await load({ ...voiceFile("leo", [[3]]), kind: "person", personTmdbId: 8 });
+
+    expect(await findVoiceOfPerson(7)).toMatchObject({ slug: "show", isHost: true });
+    expect(await findVoiceOfPerson(8)).toMatchObject({ slug: "leo", isHost: false });
+    expect(await findVoiceOfPerson(9)).toBeNull();
+  });
+});
+
+describe("linkHosts", () => {
+  const host = (name: string, personTmdbId: number) => ({
+    slug: name.toLowerCase(),
+    name,
+    face: "/face.jpg",
+    personTmdbId,
   });
 
-  it("gives the moment of a post that has a start and no audio", async () => {
-    const reactions = voiceFile("reactions", [[1], [1]]);
-    reactions.posts[1].mentions = [{ title: movieKey(1), startsAtSeconds: 0 }];
-    await load(reactions);
-    await load(talkShow());
+  it("links the hosts by first or full name, and nobody who shares a first name", () => {
+    const hosts = [host("Sam Gorski", 1), host("Gui DaSilva-Greene", 2)];
 
-    const { moments } = await loadFilmTalk("tmdb:movie:1");
-
-    expect(moments).toMatchObject([
-      { postTitle: "post 2", voiceName: "reactions", startsAtSeconds: 0 },
+    expect(linkHosts("Sam, Gui DaSilva-Greene, and guest Sam Neill", hosts)).toEqual([
+      { text: "Sam", href: "/person/sam-gorski-1" },
+      { text: ", ", href: null },
+      { text: "Gui DaSilva-Greene", href: "/person/gui-dasilva-greene-2" },
+      { text: ", and guest Sam Neill", href: null },
     ]);
   });
 });

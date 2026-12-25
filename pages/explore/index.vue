@@ -2,7 +2,7 @@
 import { computed } from "vue";
 import type { Props } from "./index.server";
 import OpinionList from "@/components/voices/OpinionList.vue";
-import VoiceGrid from "@/components/voices/VoiceGrid.vue";
+import VoiceRows from "@/components/voices/VoiceRows.vue";
 
 const props = defineProps<Props>();
 
@@ -30,7 +30,7 @@ const sections = computed(() =>
 
     <section v-for="section in sections" :key="section.name" class="flex flex-col gap-4">
       <h2 class="text-sm text-fg-muted">{{ section.name }}</h2>
-      <VoiceGrid :voices="section.voices" />
+      <VoiceRows :voices="section.voices" />
     </section>
   </main>
 </template>

@@ -3,12 +3,12 @@ import type { InferProps } from "void";
 import { getUser } from "void/auth";
 import { entriesWithProgress } from "@/domain/tracking/library-entries";
 import { userRatingSystem } from "@/domain/user";
-import { listVoices } from "@/domain/voices/voices";
+import { loadVoiceRows } from "@/read-models/voice-rows";
 import { continueWatching } from "@/shared/continue-watching";
 
 export type Props = InferProps<typeof loader>;
 
-const HOME_VOICES = 6;
+const HOME_VOICES = 4;
 
 export const loader = defineHandler(async () => {
   const user = getUser();
@@ -19,7 +19,7 @@ export const loader = defineHandler(async () => {
     user,
     entries,
     rotation: continueWatching(entries, Date.now()),
-    voices: user ? [] : (await listVoices()).slice(0, HOME_VOICES),
+    voices: user ? [] : await loadVoiceRows(HOME_VOICES),
     ratingSystem: userRatingSystem(user),
   };
 });

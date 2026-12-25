@@ -19,6 +19,7 @@ const props = defineProps<Props>();
 const isShow = computed(() => props.voice.kind === "show");
 // A show that mostly covers one film an episode reads as one grid, not a page of headings.
 const oneGrid = computed(() => isShow.value && props.voice.titleCount < props.voice.postCount * 2);
+const hasPostPages = computed(() => props.posts.some((post) => post.slug !== null));
 
 const origin = computed(() => {
   const { personTmdbId, name, url } = props.voice;
@@ -113,7 +114,7 @@ const filters = computed(() => {
       </template>
     </MediaCollection>
 
-    <ul v-else-if="hosts.length" class="-mt-4 flex flex-col divide-y divide-border">
+    <ul v-else-if="hasPostPages" class="-mt-4 flex flex-col divide-y divide-border">
       <li v-for="post in posts" :key="post.id">
         <EpisodeRow :voice-slug="voice.slug" :post="post" />
       </li>

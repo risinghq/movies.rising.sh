@@ -199,23 +199,29 @@ that speaks; `publishedBy` names the channel when that is someone else's. A
 voice with a `personTmdbId` is also on TMDB, and its page and the person page
 link to each other.
 
-A show can name its hosts. Each post of such a show has a page at
-`/voices/<voice>/<post>`, whose address comes from the post's title. A quote
-there has an audio clip and the lines heard in it, in spoken order. The main
-lines are what the quote is about; the rest is what others say around them. A
-line whose speaker is unknown has no host, and the page shows it without a name.
-A host with a `personTmdbId` links to their person page.
+A show can name its hosts. A host links to their person page, and that page
+links back to the show. Where a post says who is in it, `linkHosts` turns each
+host's name into a link.
 
-`/explore` and a hosted show's first page open with opinions: one film and one
-quote each, taken in turn from the newest posts that hold quotes.
-[`loadOpinions`](../src/read-models/opinions.ts) picks them. Under them, a show
-with hosts lists its posts as rows that open the post's page.
+A voice with `postPages` has a page for each post at `/voices/<voice>/<post>`,
+whose address comes from the post's title. A quote there has an audio clip and
+the lines heard in it, in spoken order. The main lines are what the quote is
+about; the rest is what others say around them. A line whose speaker is unknown
+has no host, and the page shows it without a name.
+
+`/explore` and the first page of a hosted show open with opinions: one film and
+one quote each, taken in turn from the newest posts that hold quotes.
+[`loadOpinions`](../src/read-models/opinions.ts) picks them. Under them, a voice
+with post pages lists its posts as rows that open the post's page.
+
+`/explore` then gives each voice a row with its hosts and the films it came to
+last. [`loadVoiceRows`](../src/read-models/voice-rows.ts) reads them, and the
+guest's home page shows the first few.
 
 A film's page opens with the quotes that have audio from the post that quotes it
 most, and with the other films of that post.
-[`loadFilmTalk`](../src/read-models/film-talk.ts) picks them. Under them, up to
-three links open a post without audio here at the second it comes to the film. A
-film without audio keeps a line that links to its talk tab.
+[`loadFilmTalk`](../src/read-models/film-talk.ts) picks them. Every other
+mention is on the talk tab.
 
 Each file in `db/voices/` holds one voice and is the source of its rows. The
 quotes of a post with a page are in `db/voices/talk/<voice>/<post>.json`. The
@@ -227,10 +233,10 @@ load and only `mentions` and `quotes`, which are replaced with them, may refer
 to one. A title the catalogue lacks is stored with the `known` tier, which is
 never refreshed in the background. A title in a talk file joins the `indexed`
 tier, so the refresh job fetches the summary its post's page shows. The voice
-row carries its counts and cover posters, so `/explore` reads one row for each
-voice.
+row carries its counts and cover posters, so no page counts mentions.
 
-Clips and hosts' faces are in the `STORAGE` bucket under
+A host's face is a path on TMDB, which starts with a slash, or the name of a
+file of ours. Clips and our own faces are in the `STORAGE` bucket under
 `voices/<voice>/<post or faces>/`, and
 [`routes/voice-files/`](../routes/voice-files/[voice]/[folder]/[file].ts) serves
 them. [`useClipPlayer`](../src/composables/useClipPlayer.ts) plays every clip
