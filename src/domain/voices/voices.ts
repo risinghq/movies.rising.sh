@@ -167,19 +167,6 @@ async function listMediaMentions(mediaId: string) {
 
 export type TalkingVoice = Awaited<ReturnType<typeof listTalk>>[number];
 
-/** The names of the voices that talked about a title, most mentions first. */
-export async function listTalkingVoiceNames(mediaId: string): Promise<string[]> {
-  const rows = await db
-    .select({ name: voices.name })
-    .from(mentions)
-    .innerJoin(posts, eq(mentions.postId, posts.id))
-    .innerJoin(voices, eq(posts.voiceSlug, voices.slug))
-    .where(eq(mentions.mediaId, mediaId))
-    .groupBy(voices.slug)
-    .orderBy(desc(sql`count(*)`), asc(voices.name));
-  return rows.map((row) => row.name);
-}
-
 /** A title's mentions, the most quoted first. */
 async function listQuotedMentions(mediaId: string) {
   const mediaMentions = await listMediaMentions(mediaId);
