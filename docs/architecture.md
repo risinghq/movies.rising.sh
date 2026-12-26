@@ -218,8 +218,8 @@ with post pages lists its posts as rows that open the post's page.
 last. [`loadVoiceRows`](../src/read-models/voice-rows.ts) reads them, and the
 guest's home page shows the first few.
 
-A film's page opens with the quotes that have audio from the post that quotes it
-most, and with the other films of that post.
+A film's page shows the quotes that have audio from the post that quotes it
+most, and the other films of that post.
 [`loadFilmTalk`](../src/read-models/film-talk.ts) picks them. Every other
 mention is on the talk tab.
 

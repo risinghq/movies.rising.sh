@@ -17,7 +17,7 @@ const recent = computed(() =>
 
 <template>
   <section class="flex flex-col gap-3 min-w-0">
-    <h3 class="text-[0.8125rem] font-medium text-fg-muted">by day</h3>
+    <h3 class="text-xs text-fg-subtle">by day</h3>
     <ul
       v-if="recent.length"
       class="overflow-hidden rounded-lg border border-border bg-bg-subtle text-[0.8125rem]"

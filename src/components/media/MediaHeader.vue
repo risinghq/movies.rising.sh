@@ -5,7 +5,7 @@ import PageTitle from "@/components/ui/PageTitle.vue";
 import type { TitleTracker } from "@/composables/useTitleTracker";
 import type { MediaSummary } from "@/shared/catalog";
 import { yearOf } from "@/shared/format-media";
-import { tmdbImage } from "@/shared/tmdb-image";
+import Poster from "./Poster.vue";
 import TrackerPanel from "./TrackerPanel.vue";
 
 const props = defineProps<{
@@ -46,22 +46,12 @@ onMounted(() => {
   <header
     class="w-full container grid grid-cols-[7rem_minmax(0,1fr)] gap-x-4 gap-y-4 pt-4 pb-5 sm:(grid-cols-[10rem_minmax(0,1fr)] grid-rows-[auto_auto_auto_1fr] gap-x-8 gap-y-4 pt-8 pb-7) lg:grid-cols-[13rem_minmax(0,1fr)]"
   >
-    <div
-      class="poster-wrap self-start sm:row-span-4 rounded-md overflow-hidden border border-border bg-bg-elevated"
-    >
-      <img
-        v-if="media.posterPath"
-        :src="tmdbImage(media.posterPath, 'w342')"
-        :alt="`${media.title} poster`"
-        loading="eager"
-      />
-      <div
-        v-else
-        class="w-full h-full flex items-center justify-center text-fg-subtle text-[0.625rem] font-mono"
-      >
-        no poster
-      </div>
-    </div>
+    <Poster
+      :path="media.posterPath"
+      :title="media.title"
+      loading="eager"
+      class="self-start sm:row-span-4"
+    />
 
     <div class="flex flex-col gap-1.5 sm:gap-2 min-w-0 self-end sm:self-start">
       <PageTitle>

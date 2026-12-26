@@ -1,27 +1,23 @@
 <script setup lang="ts">
-/** A row with its text on the left and its films, as list items, on the right. */
+import SideRow from "@/components/ui/SideRow.vue";
+
+/** A side row about films, given as list items. */
 defineProps<{ label: string }>();
 </script>
 
 <template>
-  <article class="poster-row">
-    <div class="flex min-w-0 flex-col items-start gap-2">
-      <slot />
-    </div>
+  <SideRow>
+    <slot />
 
-    <ul class="films" :aria-label="label">
-      <slot name="films" />
-    </ul>
-  </article>
+    <template #content>
+      <ul class="films" :aria-label="label">
+        <slot name="films" />
+      </ul>
+    </template>
+  </SideRow>
 </template>
 
 <style scoped>
-.poster-row {
-  display: grid;
-  gap: 1rem;
-  padding-block: 1.5rem;
-}
-
 /* On a phone the films scroll sideways, and the cut one shows that there are more. */
 .films {
   display: grid;
@@ -33,11 +29,6 @@ defineProps<{ label: string }>();
 }
 
 @media (width >= 48rem) {
-  .poster-row {
-    grid-template-columns: 16rem minmax(0, 1fr);
-    column-gap: 2.5rem;
-  }
-
   .films {
     grid-auto-flow: row;
     grid-template-columns: repeat(6, minmax(0, 1fr));

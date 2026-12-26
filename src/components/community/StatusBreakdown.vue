@@ -18,7 +18,7 @@ const statuses = computed(() =>
 
 <template>
   <section class="flex flex-col gap-3">
-    <h3 class="text-[0.8125rem] font-medium text-fg-muted">status</h3>
+    <h3 class="text-xs text-fg-subtle">status</h3>
     <p v-if="statuses.length === 0" class="text-[0.8125rem] text-fg-subtle">
       stats show once {{ STATS_MIN_TRACKED }} people track this title
     </p>
