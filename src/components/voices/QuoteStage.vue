@@ -73,7 +73,7 @@ defineExpose({ play });
         <button
           v-if="sequence.isDone && nextFilm"
           type="button"
-          class="min-h-11 min-w-0 truncate rounded text-accent hover:underline underline-offset-3 focus-ring sm:min-h-8.5"
+          class="accent-link min-h-11 min-w-0 truncate sm:min-h-8.5"
           @click="emit('next')"
         >
           next: {{ nextFilm }}

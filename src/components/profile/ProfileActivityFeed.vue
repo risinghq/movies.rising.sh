@@ -1,90 +1,50 @@
 <script setup lang="ts">
 import { Link } from "@void/vue";
 import type { ProfileActivityItem } from "@/domain/insights/profile";
+import { dayText } from "@/shared/dates";
 
 defineProps<{
   items: ProfileActivityItem[];
 }>();
 
-const dayFormatter = new Intl.DateTimeFormat("en-US", {
-  month: "short",
-  day: "numeric",
-  year: "numeric",
-  timeZone: "UTC",
-});
-
 function activityIcon(item: ProfileActivityItem) {
-  return item.mediaType === "show" ? "i-lucide:tv" : "i-lucide:circle-play";
+  return item.mediaType === "show" ? "i-lucide:tv" : "i-lucide:film";
 }
 
-function episodeLabel(item: ProfileActivityItem) {
-  if (item.seasonNumber === null || item.episodeNumber === null) return "an episode";
-  return `S${item.seasonNumber}·E${item.episodeNumber}`;
-}
-
-function formatDay(watchedOn: string) {
-  return dayFormatter.format(new Date(`${watchedOn}T00:00:00Z`));
+function activityVerb(item: ProfileActivityItem) {
+  if (item.kind === "finished") return "finished";
+  if (item.seasonNumber === null) return "watched";
+  if (item.episodeNumber === null) return "watched an episode of";
+  return `watched S${item.seasonNumber}·E${item.episodeNumber} of`;
 }
 </script>
 
 <template>
-  <div
-    v-if="items.length === 0"
-    class="rounded-lg border border-dashed border-border px-4 py-6 text-sm font-mono text-fg-subtle"
-  >
-    Activity will appear here after you log a watch.
-  </div>
-
-  <div
-    v-else
-    class="flex flex-col divide-y divide-border rounded-lg border border-border bg-bg-subtle"
-  >
-    <div v-for="item in items" :key="item.id" class="flex items-start gap-3 px-4 py-3">
-      <span
-        class="mt-0.5 h-4 w-4 shrink-0 text-fg-subtle"
-        :class="activityIcon(item)"
-        aria-hidden="true"
-      />
-
-      <div class="flex min-w-0 flex-1 flex-col gap-1">
-        <p class="text-sm font-mono text-fg leading-snug">
-          <template v-if="item.kind === 'finished'">
-            Finished
-            <Link
-              :href="`/media/${item.slug}`"
-              class="text-accent hover:text-accent/80 transition-colors"
-            >
-              {{ item.title }}
-            </Link>
-          </template>
-
-          <template v-else-if="item.seasonNumber === null">
-            Watched
-            <Link
-              :href="`/media/${item.slug}`"
-              class="text-accent hover:text-accent/80 transition-colors"
-            >
-              {{ item.title }}
-            </Link>
-          </template>
-
-          <template v-else>
-            Watched {{ episodeLabel(item) }} of
-            <Link
-              :href="`/media/${item.slug}`"
-              class="text-accent hover:text-accent/80 transition-colors"
-            >
-              {{ item.title }}
-            </Link>
-          </template>
-        </p>
-
-        <div
-          class="flex flex-wrap items-center gap-x-2 gap-y-1 text-[0.7rem] font-mono text-fg-subtle"
-        >
-          <span>{{ formatDay(item.watchedOn) }}</span>
-        </div>
-      </div>
-    </div>
-  </div>
+  <ul class="panel font-mono">
+    <li
+      v-for="item in items"
+      :key="item.id"
+      class="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 px-4 py-3"
+    >
+      <p class="flex min-w-0 items-baseline gap-3 text-sm leading-snug text-fg-subtle">
+        <span
+          class="size-4 shrink-0 self-start mt-0.5"
+          :class="activityIcon(item)"
+          aria-hidden="true"
+        />
+        <span class="min-w-0">
+          {{ activityVerb(item) }}
+          <Link
+            :href="`/media/${item.slug}`"
+            class="rounded text-fg transition-colors hover:text-accent focus-ring"
+          >
+            {{ item.title }}
+          </Link>
+        </span>
+      </p>
+      <time :datetime="item.watchedOn" class="pl-7 text-xs text-fg-subtle sm:pl-0">
+        {{ dayText(item.watchedOn) }}
+      </time>
+    </li>
+  </ul>
 </template>

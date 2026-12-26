@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { Link } from "@void/vue";
+import { computed } from "vue";
+import ChipGroup from "@/components/ui/ChipGroup.vue";
 import type { RecapYear } from "@/domain/recaps";
 
 const props = defineProps<{
@@ -7,36 +8,41 @@ const props = defineProps<{
   items: RecapYear[];
   year?: number;
 }>();
+
+const openYears = computed(() =>
+  props.items
+    .filter((item) => item.access === "open")
+    .map(({ year }) => ({
+      value: String(year),
+      label: String(year),
+      href: `/u/${props.username}/${year}`,
+    })),
+);
+const lockedYears = computed(() => props.items.filter((item) => item.access === "locked"));
 </script>
 
 <template>
   <nav
     v-if="props.items.length > 0"
-    class="flex flex-wrap items-center gap-x-4 gap-y-1"
+    class="flex flex-wrap items-center gap-x-2 font-mono text-xs"
     aria-label="recap years"
   >
-    <template v-for="item in props.items" :key="item.year">
-      <span
-        v-if="item.access === 'locked'"
-        class="inline-flex items-center gap-1 border-b-2 border-transparent pb-0.5 text-sm font-mono text-fg-subtle"
-        :title="`${item.year} wrapped unlocks December 1`"
-      >
-        <span class="i-lucide:lock h-3 w-3" aria-hidden="true" />
-        {{ item.year }}
-      </span>
-      <Link
-        v-else
-        :href="`/u/${props.username}/${item.year}`"
-        class="border-b-2 pb-0.5 text-sm font-mono transition-colors"
-        :class="
-          item.year === props.year
-            ? 'border-accent text-accent'
-            : 'border-transparent text-fg-muted hover:border-accent/50 hover:text-fg'
-        "
-        :aria-current="item.year === props.year ? 'page' : undefined"
-      >
-        {{ item.year }}
-      </Link>
-    </template>
+    <span class="text-fg-subtle">wrapped</span>
+    <span
+      v-for="item in lockedYears"
+      :key="item.year"
+      class="inline-flex items-center gap-1 px-1 text-fg-subtle"
+      :title="`${item.year} wrapped unlocks December 1`"
+    >
+      <span class="i-lucide:lock size-3" aria-hidden="true" />
+      {{ item.year }}
+    </span>
+    <ChipGroup
+      v-if="openYears.length > 0"
+      class="flex-wrap"
+      :model-value="String(props.year)"
+      :options="openYears"
+      label="years"
+    />
   </nav>
 </template>

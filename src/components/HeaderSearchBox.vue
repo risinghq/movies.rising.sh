@@ -1,13 +1,12 @@
 <script setup lang="ts">
-import { computed, ref, watch } from "vue";
+import { computed, useTemplateRef, watch } from "vue";
 import { useRouter } from "@void/vue";
-import Input from "@/components/ui/Input.vue";
 import { useModKey } from "@/composables/useModKey";
 import { useSearchQuery } from "@/composables/useSearchQuery";
 
 const router = useRouter();
 const query = useSearchQuery();
-const inputRef = ref<InstanceType<typeof Input> | null>(null);
+const input = useTemplateRef("input");
 const hasQuery = computed(() => query.value.trim().length > 0);
 const onSearchPage = computed(() => router.path === "/search");
 const modKey = useModKey();
@@ -21,7 +20,7 @@ watch(onSearchPage, (on) => {
 // the phone keyboard.
 function handleSubmit() {
   if (onSearchPage.value) {
-    inputRef.value?.blur();
+    input.value?.blur();
     return;
   }
   const q = query.value.trim();
@@ -30,11 +29,11 @@ function handleSubmit() {
 
 function clearSearch() {
   query.value = "";
-  inputRef.value?.focus();
+  input.value?.focus();
 }
 
 defineExpose({
-  focus: () => inputRef.value?.focus(),
+  focus: () => input.value?.focus(),
 });
 </script>
 
@@ -49,14 +48,14 @@ defineExpose({
           aria-hidden="true"
         />
 
-        <Input
+        <input
           id="header-search"
-          ref="inputRef"
+          ref="input"
           v-model="query"
           type="search"
           name="q"
           placeholder="search"
-          class="w-full min-w-25 ps-9 pe-24 [@media(hover:none)]:pe-9 max-sm:(pe-9 text-base)"
+          class="field w-full min-w-25 appearance-none ps-9 pe-24 placeholder:text-fg-subtle [@media(hover:none)]:pe-9 max-sm:pe-9"
           aria-keyshortcuts="/"
           enterkeyhint="search"
           autocomplete="off"

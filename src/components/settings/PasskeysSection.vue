@@ -1,67 +1,80 @@
 <script setup lang="ts">
-import { onMounted, ref } from "vue";
+import { onMounted, ref, useTemplateRef } from "vue";
 import { auth } from "@/auth-client";
-import SettingsSection from "./SettingsSection.vue";
+import ErrorText from "@/components/ui/ErrorText.vue";
+import PanelSection from "@/components/ui/PanelSection.vue";
 import { useSaveAction } from "@/composables/useSaveAction";
+import { dayText } from "@/shared/dates";
 import { withPasskeyMessage } from "@/shared/passkey-errors";
+import SettingsRow from "./SettingsRow.vue";
 
 type Passkey = { id: string; name?: string | null; createdAt?: Date | string | null };
 
 const passkeys = ref<Passkey[]>([]);
 const loadError = ref("");
-const change = useSaveAction();
+const { saving, error, run } = useSaveAction();
+const addButton = useTemplateRef("addButton");
 
 async function load() {
-  const { data, error } = await auth.passkey.listUserPasskeys();
-  loadError.value = error ? (error.message ?? "could not load passkeys") : "";
+  const { data, error: failure } = await auth.passkey.listUserPasskeys();
+  loadError.value = failure ? (failure.message ?? "could not load passkeys") : "";
   passkeys.value = data ?? [];
 }
 
+function nameOf(passkey: Passkey) {
+  return passkey.name || "passkey";
+}
+
 function added(passkey: Passkey) {
-  return passkey.createdAt ? `added ${new Date(passkey.createdAt).toLocaleDateString()}` : "";
+  return passkey.createdAt ? `added ${dayText(passkey.createdAt)}` : undefined;
 }
 
 async function add() {
-  if (await change.run(async () => withPasskeyMessage(await auth.passkey.addPasskey())))
-    await load();
+  if (saving.value) return;
+
+  const isAdded = await run(async () => withPasskeyMessage(await auth.passkey.addPasskey()));
+  if (isAdded) await load();
 }
 
 async function remove(id: string) {
-  if (await change.run(() => auth.passkey.deletePasskey({ id }))) await load();
+  if (saving.value) return;
+
+  const isRemoved = await run(() => auth.passkey.deletePasskey({ id }));
+  if (!isRemoved) return;
+
+  // The pressed button leaves with its row, so the focus needs a new place.
+  addButton.value?.focus();
+  await load();
 }
 
 onMounted(load);
 </script>
 
 <template>
-  <SettingsSection title="passkeys" hint="sign in with your device instead of a password">
-    <div v-for="passkey in passkeys" :key="passkey.id" class="flex items-center gap-4 px-4 py-3">
-      <div class="flex-1 min-w-0">
-        <span class="text-sm font-mono text-fg">{{ passkey.name || "passkey" }}</span>
-        <p class="text-xs text-fg-subtle mt-0.5">{{ added(passkey) }}</p>
-      </div>
+  <PanelSection title="passkeys" hint="sign in with your device instead of a password">
+    <SettingsRow
+      v-for="passkey in passkeys"
+      :key="passkey.id"
+      :title="nameOf(passkey)"
+      :hint="added(passkey)"
+    >
       <button
         type="button"
-        class="px-3 py-1.5 rounded-lg border border-border bg-bg-elevated text-fg-muted text-xs font-mono hover:text-fg hover:border-border-hover transition-colors disabled:opacity-40"
-        :disabled="change.saving.value"
+        class="btn"
+        :aria-label="`remove ${nameOf(passkey)}`"
+        :aria-disabled="saving"
         @click="remove(passkey.id)"
       >
         remove
       </button>
-    </div>
+    </SettingsRow>
 
-    <div class="flex flex-col gap-2 px-4 py-3">
-      <button
-        type="button"
-        class="self-start px-3 py-1.5 rounded-lg border border-border bg-bg-elevated text-fg-muted text-xs font-mono hover:text-fg hover:border-border-hover transition-colors disabled:opacity-40"
-        :disabled="change.saving.value"
-        @click="add"
-      >
-        {{ change.saving.value ? "..." : "add a passkey" }}
+    <div class="flex flex-col items-start gap-2 p-4">
+      <button ref="addButton" type="button" class="btn" :aria-disabled="saving" @click="add">
+        <span class="i-lucide:fingerprint size-4" aria-hidden="true" />
+        add a passkey
       </button>
-      <p v-if="change.error.value || loadError" class="text-xs text-red-400 font-mono">
-        {{ change.error.value || loadError }}
-      </p>
+      <ErrorText :message="error || loadError" />
     </div>
-  </SettingsSection>
+  </PanelSection>
 </template>

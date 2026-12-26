@@ -4,35 +4,21 @@ import { Link } from "@void/vue";
 
 const props = defineProps<{ isPrivate: boolean }>();
 
-const badge = computed(() =>
+const visibility = computed(() =>
   props.isPrivate
-    ? {
-        icon: "i-lucide:lock",
-        classes: "border-border bg-bg-subtle text-fg-muted",
-        label: "private · only you can see this",
-      }
-    : {
-        icon: "i-lucide:globe",
-        classes: "border-accent/30 bg-accent/10 text-accent",
-        label: "public",
-      },
+    ? { icon: "i-lucide:lock", label: "only you can see this page" }
+    : { icon: "i-lucide:globe", label: "anyone can see this page" },
 );
 </script>
 
 <template>
-  <div class="flex items-center gap-3">
-    <span
-      class="inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-xs font-mono"
-      :class="badge.classes"
-    >
-      <span class="h-3 w-3" :class="badge.icon" aria-hidden="true" />
-      {{ badge.label }}
+  <div class="flex flex-wrap items-center gap-x-4 gap-y-3">
+    <span class="inline-flex items-center gap-1.5 font-mono text-xs text-fg-subtle">
+      <span class="size-3" :class="visibility.icon" aria-hidden="true" />
+      {{ visibility.label }}
     </span>
-    <Link
-      href="/settings/profile"
-      class="inline-flex items-center gap-1.5 rounded-full border border-border px-3 py-1 text-xs font-mono text-fg-muted transition-colors hover:bg-bg-subtle hover:text-fg focus-ring"
-    >
-      <span class="i-lucide:pencil h-3 w-3" aria-hidden="true" />
+    <Link href="/settings/profile" class="btn">
+      <span class="i-lucide:pencil size-3.5" aria-hidden="true" />
       edit profile
     </Link>
   </div>

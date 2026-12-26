@@ -32,6 +32,8 @@ async function fetchPage(next: number) {
 }
 
 async function loadMore() {
+  if (loading.value) return;
+
   loading.value = true;
   loadFailed.value = false;
   try {
@@ -73,8 +75,8 @@ function buttonText() {
     <button
       v-if="hasMore || loadFailed"
       type="button"
-      class="h-11 w-full rounded-md border border-border bg-bg-subtle px-6 text-sm text-fg transition-colors hover:(border-border-hover bg-bg-muted) disabled:(border-border-subtle bg-transparent text-fg-subtle) focus-ring sm:(h-10 w-auto)"
-      :disabled="loading"
+      class="btn"
+      :aria-disabled="loading"
       @click="loadMore"
     >
       {{ buttonText() }}

@@ -1,3 +1,5 @@
+import { dayText } from "./dates";
+
 // `date` is a calendar day, YYYY-MM-DD. A `Date` would read it as UTC midnight,
 // which is the previous year for January 1 west of UTC.
 export function yearOf(date: string | null | undefined): string | null {
@@ -24,6 +26,6 @@ export function airedText(
   isShow: boolean,
 ): string | null {
   if (!start) return null;
-  if (isShow && end && end !== start) return `${start} → ${end}`;
-  return start;
+  if (isShow && end && end !== start) return `${dayText(start)} → ${dayText(end)}`;
+  return dayText(start);
 }

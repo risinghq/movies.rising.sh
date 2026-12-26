@@ -2,72 +2,48 @@
 import { computed } from "vue";
 import { Link } from "@void/vue";
 import type { Ledger } from "@/domain/insights/mirror";
-import ProfileSection from "@/components/identity/ProfileSection.vue";
+import PageSection from "@/components/ui/PageSection.vue";
+import { dayText } from "@/shared/dates";
+import { countText } from "@/shared/voices";
 
 const props = defineProps<{
   ledger: Ledger;
 }>();
 
 const hasLedger = computed(() => props.ledger.droppedCount > 0 || props.ledger.ghosted.length > 0);
-
-const dateFormatter = new Intl.DateTimeFormat("en-US", {
-  month: "short",
-  day: "numeric",
-  year: "numeric",
-  timeZone: "UTC",
-});
-
-function since(lastWatchedAt: number) {
-  return dateFormatter.format(new Date(lastWatchedAt));
-}
-
-const droppedText = computed(() => {
-  const n = props.ledger.droppedCount;
-  if (n === 0) return "";
-  return n === 1 ? "1 title dropped" : `${n} titles dropped`;
-});
 </script>
 
 <template>
-  <ProfileSection
+  <PageSection
     v-if="hasLedger"
     title="the honest ledger"
-    subtitle="The shows you drifted away from, no judgement."
-    class="motion-safe:animate-slide-up animate-fill-both"
-    style="animation-delay: 0.175s"
+    hint="the shows you drifted away from, no judgement."
   >
-    <div class="flex flex-col gap-3">
-      <p v-if="droppedText" class="text-[0.8rem] font-mono text-fg-subtle">{{ droppedText }}.</p>
-
-      <ul
-        v-if="ledger.ghosted.length > 0"
-        class="flex flex-col divide-y divide-border rounded-lg border border-border bg-bg-subtle"
-      >
-        <li
-          v-for="show in ledger.ghosted"
-          :key="show.mediaId"
-          class="flex items-center justify-between gap-3 px-4 py-3"
+    <ul v-if="ledger.ghosted.length > 0" class="panel font-mono">
+      <li v-for="show in ledger.ghosted" :key="show.mediaId">
+        <Link
+          :href="`/media/${show.slug}`"
+          class="group flex items-center justify-between gap-4 px-4 py-3 focus-ring focus-visible:ring-inset"
         >
-          <div class="flex min-w-0 flex-col gap-0.5">
-            <Link
-              :href="`/media/${show.slug}`"
-              class="truncate text-sm font-mono text-fg transition-colors hover:text-accent"
-            >
+          <span class="flex min-w-0 flex-col gap-0.5">
+            <span class="truncate text-sm text-fg transition-colors group-hover:text-accent">
               {{ show.title }}
-            </Link>
-            <span class="text-[0.7rem] font-mono text-fg-subtle">
-              {{ show.watchedEpisodeCount }} / {{ show.airedEpisodeCount }} episodes · since
-              {{ since(show.lastWatchedAt) }}
             </span>
-          </div>
-          <Link
-            :href="`/media/${show.slug}`"
-            class="shrink-0 rounded-md border border-border px-2 py-1 text-[0.7rem] font-mono text-fg-muted transition-colors hover:border-accent/40 hover:text-fg"
-          >
-            pick back up
-          </Link>
-        </li>
-      </ul>
-    </div>
-  </ProfileSection>
+            <span class="text-xs text-fg-subtle">
+              {{ show.watchedEpisodeCount }} of {{ show.airedEpisodeCount }} episodes, last on
+              {{ dayText(show.lastWatchedAt) }}
+            </span>
+          </span>
+          <span
+            class="i-lucide:chevron-right size-4 shrink-0 text-fg-subtle transition-colors group-hover:text-accent"
+            aria-hidden="true"
+          />
+        </Link>
+      </li>
+    </ul>
+
+    <p v-if="ledger.droppedCount > 0" class="font-mono text-xs text-fg-subtle">
+      {{ countText(ledger.droppedCount, "title") }} dropped.
+    </p>
+  </PageSection>
 </template>

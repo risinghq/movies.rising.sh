@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed } from "vue";
 import type { ProfileStats } from "@/domain/insights/profile";
+import { countText } from "@/shared/voices";
 
 const props = defineProps<{
   stats: ProfileStats;
@@ -8,32 +9,23 @@ const props = defineProps<{
 }>();
 
 const items = computed(() => {
-  const out: { value: string; label: string }[] = [
-    { value: String(props.stats.tracked), label: "tracked" },
-    { value: String(props.stats.watchDays), label: "watch days" },
+  const { byFormat, watchDays } = props.stats;
+  const facts = [
+    { value: byFormat.movie.tracked, label: byFormat.movie.tracked === 1 ? "movie" : "movies" },
+    { value: byFormat.show.tracked, label: byFormat.show.tracked === 1 ? "show" : "shows" },
+    { value: watchDays, label: watchDays === 1 ? "watch day" : "watch days" },
   ];
-  if (props.averageScore !== null) {
-    out.push({ value: props.averageScore, label: "avg" });
-  }
-  return out;
-});
 
-const split = computed(() => {
-  const movies = props.stats.byFormat.movie.tracked;
-  const shows = props.stats.byFormat.show.tracked;
-  const noun = (n: number, word: string) => `${n} ${n === 1 ? word : `${word}s`}`;
-  return `${noun(movies, "movie")} · ${noun(shows, "show")}`;
+  if (props.averageScore === null) return facts;
+  return [...facts, { value: props.averageScore, label: "average score" }];
 });
 </script>
 
 <template>
-  <div class="flex flex-col gap-0.5 font-mono">
-    <div class="flex flex-wrap items-baseline gap-x-4 gap-y-1 text-sm">
-      <span v-for="item in items" :key="item.label" class="flex items-baseline gap-1.5">
-        <span class="text-fg tabular-nums">{{ item.value }}</span>
-        <span class="text-fg-subtle">{{ item.label }}</span>
-      </span>
-    </div>
-    <p class="text-[0.7rem] text-fg-subtle">{{ split }}</p>
-  </div>
+  <ul class="flex flex-wrap items-baseline gap-x-5 gap-y-1 font-mono text-xs sm:text-[0.8125rem]">
+    <li v-for="item in items" :key="item.label" class="flex items-baseline gap-1.5">
+      <span class="text-fg tabular-nums">{{ item.value }}</span>
+      <span class="text-fg-subtle">{{ item.label }}</span>
+    </li>
+  </ul>
 </template>

@@ -1,6 +1,8 @@
 <script setup lang="ts">
-import { computed } from "vue";
+import { computed, onMounted, useTemplateRef } from "vue";
 import type { ProfileCalendarDay } from "@/domain/insights/profile";
+import { dayText } from "@/shared/dates";
+import { countText } from "@/shared/voices";
 
 const props = defineProps<{
   days: ProfileCalendarDay[];
@@ -9,12 +11,6 @@ const props = defineProps<{
 const weekdayLabels = ["sun", "mon", "tue", "wed", "thu", "fri", "sat"];
 const monthFormatter = new Intl.DateTimeFormat("en-US", {
   month: "short",
-  timeZone: "UTC",
-});
-const dateFormatter = new Intl.DateTimeFormat("en-US", {
-  month: "short",
-  day: "numeric",
-  year: "numeric",
   timeZone: "UTC",
 });
 
@@ -31,8 +27,18 @@ const intensitySteps = [
 ];
 
 const maxCount = computed(() => Math.max(...props.days.map((day) => day.count), 0));
-
 const weeks = computed(() => buildWeeks(props.days));
+
+const summary = computed(() => {
+  const watched = props.days.filter((day) => day.count > 0).length;
+  return `watched something on ${countText(watched, "day")} in the last year`;
+});
+
+// Today is the last column, and a phone shows only a third of the year.
+const scroller = useTemplateRef("scroller");
+onMounted(() => {
+  if (scroller.value) scroller.value.scrollLeft = scroller.value.scrollWidth;
+});
 
 function buildWeeks(days: ProfileCalendarDay[]): CalendarWeek[] {
   const columns = days.reduce(appendDay, [] as CalendarWeek[]);
@@ -47,6 +53,9 @@ function labelWeeks(columns: CalendarWeek[]) {
     column.label = month !== previousMonth ? month : "";
     if (month) previousMonth = month;
   }
+
+  // The first month often has one week left, and its name would run into the next one.
+  if (columns.slice(1, 3).some((column) => column.label)) columns[0]!.label = "";
 }
 
 function appendDay(columns: CalendarWeek[], day: ProfileCalendarDay): CalendarWeek[] {
@@ -64,7 +73,7 @@ function emptyWeek(): CalendarWeek {
 
 function weekMonth(column: CalendarWeek): string {
   const firstDay = column.days.find((day) => day !== null);
-  return firstDay ? monthFormatter.format(utcDate(firstDay.date)) : "";
+  return firstDay ? monthFormatter.format(utcDate(firstDay.date)).toLowerCase() : "";
 }
 
 function intensityClass(count: number) {
@@ -77,9 +86,8 @@ function intensityClass(count: number) {
 }
 
 function describeDay(day: ProfileCalendarDay) {
-  const formattedDate = dateFormatter.format(utcDate(day.date));
-  const noun = day.count === 1 ? "watch" : "watches";
-  return `${formattedDate}: ${day.count} ${noun}`;
+  const watches = day.count === 1 ? "1 watch" : `${day.count} watches`;
+  return `${dayText(day.date)}: ${watches}`;
 }
 
 function utcDate(date: string): Date {
@@ -92,43 +100,48 @@ function utcWeekday(date: string): number {
 </script>
 
 <template>
-  <div v-if="maxCount === 0" class="rounded-lg border border-dashed border-border px-4 py-6">
-    <p class="text-sm font-mono text-fg-subtle">No watch activity yet</p>
-  </div>
-
-  <div v-else class="overflow-x-auto rounded-lg border border-border bg-bg-subtle p-4">
-    <div class="inline-flex gap-3 min-w-max">
-      <div class="grid grid-rows-[1rem_repeat(7,minmax(0,0.875rem))] gap-1 pt-1">
+  <div
+    ref="scroller"
+    class="overflow-x-auto rounded-lg border border-border bg-bg-subtle p-4 focus-ring"
+    role="region"
+    aria-label="activity calendar"
+    tabindex="0"
+  >
+    <div
+      class="flex w-max gap-3 font-mono text-[0.65rem] text-fg-subtle"
+      role="img"
+      :aria-label="summary"
+    >
+      <div class="week">
         <span />
-        <span
-          v-for="label in weekdayLabels"
-          :key="label"
-          class="flex items-center text-[0.65rem] font-mono text-fg-subtle uppercase"
-        >
+        <span v-for="label in weekdayLabels" :key="label" class="flex items-center">
           {{ label }}
         </span>
       </div>
 
       <div class="flex gap-1">
-        <div
-          v-for="week in weeks"
-          :key="week.key"
-          class="grid grid-rows-[1rem_repeat(7,minmax(0,0.875rem))] gap-1"
-        >
-          <span class="text-[0.65rem] font-mono text-fg-subtle">{{ week.label }}</span>
+        <div v-for="week in weeks" :key="week.key" class="week w-3.5">
+          <span class="whitespace-nowrap">{{ week.label }}</span>
           <template v-for="(day, weekday) in week.days" :key="weekday">
-            <div
+            <span
               v-if="day"
               :title="describeDay(day)"
-              :aria-label="describeDay(day)"
-              tabindex="0"
-              class="h-3.5 w-3.5 rounded-[4px] border transition-colors focus:outline-none focus:ring-1 focus:ring-accent/50"
+              class="size-3.5 rounded-[4px] border"
               :class="intensityClass(day.count)"
             />
-            <div v-else class="h-3.5 w-3.5" aria-hidden="true" />
+            <span v-else class="size-3.5" />
           </template>
         </div>
       </div>
     </div>
   </div>
 </template>
+
+<style scoped>
+/* A month's name is wider than its week, and hangs over the ones after it. */
+.week {
+  display: grid;
+  grid-template-rows: 1rem repeat(7, 0.875rem);
+  gap: 0.25rem;
+}
+</style>

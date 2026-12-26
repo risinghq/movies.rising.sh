@@ -2,6 +2,7 @@
 import type { Props } from "./cast.server";
 import MediaHeader from "@/components/media/MediaHeader.vue";
 import PersonChip from "@/components/PersonChip.vue";
+import EmptyState from "@/components/ui/EmptyState.vue";
 import SectionTitle from "@/components/ui/SectionTitle.vue";
 import { useTitleTracker } from "@/composables/useTitleTracker";
 
@@ -33,8 +34,6 @@ function caption(episodeCount: number | null): string | null {
       </div>
     </section>
 
-    <p v-else class="container pt-6 pb-10 sm:(pt-8 pb-16) font-mono text-sm text-fg-muted">
-      no cast recorded for this title.
-    </p>
+    <EmptyState v-else icon="i-lucide:users" title="no cast recorded for this title" />
   </main>
 </template>

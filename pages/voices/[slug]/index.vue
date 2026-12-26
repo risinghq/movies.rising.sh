@@ -4,6 +4,7 @@ import { Link } from "@void/vue";
 import type { Props } from "./index.server";
 import MediaCollection from "@/components/media/MediaCollection.vue";
 import ChipGroup from "@/components/ui/ChipGroup.vue";
+import EmptyState from "@/components/ui/EmptyState.vue";
 import PageTitle from "@/components/ui/PageTitle.vue";
 import SectionTitle from "@/components/ui/SectionTitle.vue";
 import EpisodeRow from "@/components/voices/EpisodeRow.vue";
@@ -68,16 +69,15 @@ const filters = computed(() => {
 </script>
 
 <template>
-  <main class="container flex flex-1 flex-col gap-10 pt-4 pb-10 font-mono sm:pt-8 sm:pb-16">
+  <main class="page-shell font-mono">
     <header class="flex flex-col gap-1.5 sm:gap-2">
       <Link href="/explore" class="self-start text-xs quiet-link rounded">explore</Link>
       <PageTitle>{{ voice.name }}</PageTitle>
       <p class="max-w-prose font-sans text-sm leading-relaxed text-fg-muted text-pretty">
         {{ voice.about }}
       </p>
-      <p class="flex flex-wrap gap-x-2 text-xs text-fg-subtle">
+      <p class="flex flex-wrap gap-x-3 gap-y-1 text-xs text-fg-subtle">
         <span>{{ progressText }}</span>
-        <span aria-hidden="true">·</span>
         <a :href="origin.href" class="quiet-link rounded underline underline-offset-2">
           {{ origin.label }}
         </a>
@@ -102,12 +102,15 @@ const filters = computed(() => {
         />
       </div>
 
-      <p v-if="posts.length === 0" class="text-sm text-fg-muted">
-        no episode yet whose titles you have all seen.
-        <Link :href="pageHref('all', 1)" class="text-accent hover:underline">
-          show all episodes
-        </Link>
-      </p>
+      <EmptyState
+        v-if="posts.length === 0"
+        icon="i-lucide:list-filter"
+        title="no episode yet whose titles you have all seen"
+      >
+        <template #actions>
+          <Link :href="pageHref('all', 1)" class="btn">show all episodes</Link>
+        </template>
+      </EmptyState>
 
       <MediaCollection v-else-if="oneGrid" layout="grid">
         <template v-for="post in posts" :key="post.id">

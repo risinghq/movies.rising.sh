@@ -4,19 +4,6 @@ export function formatCount(n: number, one: string, many: string): string {
   return `${numberFormat.format(n)} ${n === 1 ? one : many}`;
 }
 
-const dayFormat = new Intl.DateTimeFormat("en-US", {
-  day: "numeric",
-  month: "short",
-  year: "numeric",
-  timeZone: "UTC",
-});
-
-// `day` is a local calendar day, YYYY-MM-DD. Formatting it at UTC midnight
-// keeps it from shifting to the previous day west of UTC.
-export function formatDay(day: string): string {
-  return dayFormat.format(new Date(`${day}T00:00:00Z`));
-}
-
 const SKIPPED: Record<string, [string, string]> = {
   episode_rating: ["episode rating", "episode ratings"],
   season_rating: ["season rating", "season ratings"],

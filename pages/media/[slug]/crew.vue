@@ -3,6 +3,7 @@ import { Link } from "@void/vue";
 import type { Props } from "./crew.server";
 import MediaHeader from "@/components/media/MediaHeader.vue";
 import PersonChip from "@/components/PersonChip.vue";
+import EmptyState from "@/components/ui/EmptyState.vue";
 import SectionTitle from "@/components/ui/SectionTitle.vue";
 import { useTitleTracker } from "@/composables/useTitleTracker";
 
@@ -20,7 +21,13 @@ function departmentHref(department: string) {
   <main class="flex-1">
     <MediaHeader :media="media" page="crew" :tracker="tracker" />
 
-    <div class="container flex flex-col gap-10 pt-6 pb-10 sm:(pt-8 pb-16)">
+    <EmptyState
+      v-if="crewGroups.length === 0"
+      icon="i-lucide:users"
+      title="no crew recorded for this title"
+    />
+
+    <div v-else class="container flex flex-col gap-10 pt-6 pb-10 sm:(pt-8 pb-16)">
       <section v-for="group in crewGroups" :key="group.department" class="flex flex-col gap-4">
         <SectionTitle>{{ group.department.toLowerCase() }} · {{ group.total }}</SectionTitle>
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2">
@@ -36,22 +43,18 @@ function departmentHref(department: string) {
         <Link
           v-if="group.members.length < group.total"
           :href="departmentHref(group.department)"
-          class="self-start text-[0.7rem] font-mono text-fg-subtle hover:text-fg"
+          class="accent-link self-start"
         >
           all {{ group.total }} in {{ group.department.toLowerCase() }}
         </Link>
         <Link
           v-else-if="group.department === expanded"
           :href="crewPath"
-          class="self-start text-[0.7rem] font-mono text-fg-subtle hover:text-fg"
+          class="accent-link self-start"
         >
           show fewer
         </Link>
       </section>
-
-      <p v-if="crewGroups.length === 0" class="font-mono text-sm text-fg-muted">
-        no crew recorded for this title.
-      </p>
     </div>
   </main>
 </template>

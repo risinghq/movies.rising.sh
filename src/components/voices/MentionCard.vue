@@ -42,7 +42,7 @@ const talkHref = computed(() => {
     :tracked-label="trackedText(mention.status)"
   >
     <template v-if="linkText || talkHref" #note>
-      <p class="flex flex-wrap gap-x-3 gap-y-1 text-[0.7rem] leading-snug text-fg-muted">
+      <p class="flex flex-wrap gap-x-3 gap-y-1 text-xs leading-snug text-fg-muted">
         <a
           v-if="linkText"
           :href="postUrlAt(post.url, mention.startsAtSeconds)"
@@ -50,11 +50,7 @@ const talkHref = computed(() => {
         >
           {{ linkText }}
         </a>
-        <Link
-          v-if="talkHref"
-          :href="talkHref"
-          class="inline-flex items-center gap-1 rounded text-accent hover:underline underline-offset-3 focus-ring"
-        >
+        <Link v-if="talkHref" :href="talkHref" class="accent-link inline-flex items-center gap-1">
           <span class="i-lucide:quote size-3" aria-hidden="true" />
           quote
         </Link>

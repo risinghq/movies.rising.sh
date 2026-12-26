@@ -19,14 +19,16 @@ defineProps<{
       <img
         v-if="posterPath"
         :src="tmdbImage(posterPath, 'w92')"
-        :alt="`${title} poster`"
+        alt=""
         loading="lazy"
         decoding="async"
         class="w-full h-full object-cover"
       />
     </div>
     <div class="min-w-0 flex flex-col">
-      <span class="truncate font-mono text-sm text-fg">{{ title }}</span>
+      <span class="line-clamp-2 font-mono text-sm text-fg [overflow-wrap:anywhere]">{{
+        title
+      }}</span>
       <span class="font-mono text-xs text-fg-subtle">
         {{ mediaType }}<span v-if="year"> · {{ year }}</span><slot />
       </span>

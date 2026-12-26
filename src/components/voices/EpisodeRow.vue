@@ -48,7 +48,7 @@ const counts = computed(() => {
     <Link
       v-if="pageHref"
       :href="pageHref"
-      class="inline-flex min-h-11 items-center rounded font-mono text-xs text-accent hover:underline underline-offset-3 focus-ring sm:min-h-6"
+      class="accent-link inline-flex min-h-11 items-center sm:min-h-6"
     >
       {{ counts }}
     </Link>

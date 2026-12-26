@@ -4,6 +4,8 @@ import type { Props } from "./search.server";
 import { useMediaSearch, type LocalResult, type RemoteResult } from "@/composables/useMediaSearch";
 import SearchTitles, { type SearchItem } from "@/components/media/SearchTitles.vue";
 import SearchPeople from "@/components/SearchPeople.vue";
+import EmptyState from "@/components/ui/EmptyState.vue";
+import ErrorText from "@/components/ui/ErrorText.vue";
 import LayoutToggle from "@/components/ui/LayoutToggle.vue";
 import ChipGroup from "@/components/ui/ChipGroup.vue";
 import FilterBar from "@/components/ui/FilterBar.vue";
@@ -129,7 +131,7 @@ onMounted(() => {
 </script>
 
 <template>
-  <main class="container flex flex-col gap-6 py-6 sm:py-10">
+  <main class="page-shell gap-6">
     <h1 class="sr-only">search</h1>
 
     <template v-if="trimmed">
@@ -152,21 +154,14 @@ onMounted(() => {
         </FilterBar>
       </div>
 
-      <p v-if="search.error.value" class="text-sm text-red-400 font-mono">
-        {{ search.error.value }}
-      </p>
+      <ErrorText :message="search.error.value ?? ''" />
 
-      <div
-        v-if="!hasResults && search.loading.value"
-        class="py-14 text-center font-mono text-sm text-fg-muted"
-      >
-        searching...
-      </div>
-
-      <div v-else-if="!hasResults" class="flex flex-col items-center gap-3 py-14 text-center">
-        <span class="i-lucide:search-x w-10 h-10 text-fg-subtle" aria-hidden="true" />
-        <p class="font-mono text-fg-muted text-sm">nothing matches "{{ trimmed }}"</p>
-      </div>
+      <template v-if="!hasResults">
+        <EmptyState v-if="search.loading.value" icon="i-lucide:search" title="searching" />
+        <EmptyState v-else icon="i-lucide:search-x" :title="`nothing matches “${trimmed}”`">
+          check the spelling, or try the original title.
+        </EmptyState>
+      </template>
 
       <SearchPeople
         v-if="people.length"
@@ -183,12 +178,12 @@ onMounted(() => {
       />
     </template>
 
-    <div v-else class="flex flex-col items-center gap-3 py-16 text-center">
-      <span class="i-lucide:clapperboard w-10 h-10 text-fg-subtle" aria-hidden="true" />
-      <p class="font-mono text-fg-muted text-sm">start typing to search the catalog</p>
-      <p v-if="!search.remoteEnabled.value" class="text-xs text-fg-subtle">
-        searching your local catalog only
-      </p>
-    </div>
+    <EmptyState v-else icon="i-lucide:clapperboard" title="start typing to search the catalog">
+      {{
+        search.remoteEnabled.value
+          ? "movies, shows and people."
+          : "searching the titles already here only."
+      }}
+    </EmptyState>
   </main>
 </template>

@@ -27,10 +27,7 @@ const counts = computed(() => {
     </h3>
     <p class="font-sans text-sm leading-relaxed text-fg-muted text-pretty">{{ voice.about }}</p>
     <HostFaces v-if="voice.hosts.length" :hosts="voice.hosts" class="mt-1" />
-    <Link
-      :href="href"
-      class="inline-flex min-h-11 items-center rounded font-mono text-xs text-accent hover:underline underline-offset-3 focus-ring sm:min-h-6"
-    >
+    <Link :href="href" class="accent-link inline-flex min-h-11 items-center sm:min-h-6">
       {{ counts }}
     </Link>
 

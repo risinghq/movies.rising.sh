@@ -1,56 +1,51 @@
 <script setup lang="ts">
 import { Link } from "@void/vue";
+import PageHeader from "@/components/ui/PageHeader.vue";
 
 type SettingsPage = "account" | "profile" | "preferences";
 
-defineProps<{ page: SettingsPage }>();
+const props = defineProps<{ page: SettingsPage }>();
 
-const PAGES: { page: SettingsPage; label: string; href: string; icon: string }[] = [
-  { page: "account", label: "account", href: "/settings", icon: "i-lucide:key-round" },
-  { page: "profile", label: "profile", href: "/settings/profile", icon: "i-lucide:user" },
-  {
-    page: "preferences",
-    label: "preferences",
-    href: "/settings/preferences",
-    icon: "i-lucide:sliders-horizontal",
-  },
+const PAGES: { page: SettingsPage | "import"; href: string; icon: string }[] = [
+  { page: "account", href: "/settings", icon: "i-lucide:key-round" },
+  { page: "profile", href: "/settings/profile", icon: "i-lucide:user" },
+  { page: "preferences", href: "/settings/preferences", icon: "i-lucide:sliders-horizontal" },
+  { page: "import", href: "/import", icon: "i-lucide:download" },
 ];
+
+function linkAttrs(page: SettingsPage | "import") {
+  const isCurrent = props.page === page;
+  return {
+    "aria-current": isCurrent ? ("page" as const) : undefined,
+    class: isCurrent ? "bg-bg-muted text-fg" : "text-fg-muted hover:(text-fg bg-fg/4)",
+  };
+}
 </script>
 
 <template>
-  <main
-    class="container flex flex-col gap-6 max-w-4xl py-8 sm:(grid grid-cols-[11rem_minmax(0,1fr)] gap-x-10 gap-y-8 py-12)"
-  >
-    <h1 class="text-3xl font-mono font-bold sm:col-span-2">settings</h1>
+  <main class="page-shell gap-6 sm:gap-10">
+    <PageHeader title="settings" />
 
-    <nav
-      aria-label="settings"
-      class="flex gap-1 -mx-1 overflow-x-auto font-mono text-sm sm:(flex-col self-start sticky top-20 mx-0 overflow-visible)"
-    >
-      <Link
-        v-for="link in PAGES"
-        :key="link.page"
-        :href="link.href"
-        :aria-current="page === link.page ? 'page' : undefined"
-        class="shrink-0 flex items-center gap-2 rounded-md px-3 py-2 decoration-none transition-colors focus-ring"
-        :class="
-          page === link.page ? 'bg-bg-muted text-fg' : 'text-fg-muted hover:(text-fg bg-bg-subtle)'
-        "
+    <div class="flex flex-col gap-6 sm:(grid grid-cols-[10rem_minmax(0,42rem)] gap-x-10)">
+      <nav
+        aria-label="settings"
+        class="flex flex-wrap gap-0.5 self-start font-mono text-xs sm:(sticky top-20 -ml-2.5 flex-col items-stretch text-sm)"
       >
-        <span :class="link.icon" class="w-4 h-4 hidden sm:block" aria-hidden="true" />
-        {{ link.label }}
-      </Link>
-      <Link
-        href="/import"
-        class="shrink-0 flex items-center gap-2 rounded-md px-3 py-2 decoration-none text-fg-muted hover:(text-fg bg-bg-subtle) transition-colors focus-ring"
-      >
-        <span class="i-lucide:download w-4 h-4 hidden sm:block" aria-hidden="true" />
-        import
-      </Link>
-    </nav>
+        <Link
+          v-for="link in PAGES"
+          :key="link.page"
+          :href="link.href"
+          v-bind="linkAttrs(link.page)"
+          class="flex h-9 items-center gap-2 rounded-md px-2.5 decoration-none transition-colors duration-150 focus-ring"
+        >
+          <span :class="link.icon" class="hidden size-4 sm:block" aria-hidden="true" />
+          {{ link.page }}
+        </Link>
+      </nav>
 
-    <div class="flex flex-col gap-8 min-w-0">
-      <slot />
+      <div class="flex min-w-0 flex-col gap-10">
+        <slot />
+      </div>
     </div>
   </main>
 </template>

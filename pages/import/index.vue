@@ -8,18 +8,16 @@ import ImportReview from "@/components/import/ImportReview.vue";
 import ImportUndo from "@/components/import/ImportUndo.vue";
 import ImportSources from "@/components/import/ImportSources.vue";
 import { sourceName } from "@/components/import/format";
+import PageHeader from "@/components/ui/PageHeader.vue";
 
 const props = defineProps<Props>();
 </script>
 
 <template>
-  <main class="container flex flex-col gap-8 max-w-2xl py-8 sm:py-12">
-    <div>
-      <h1 class="text-3xl font-mono font-bold">import</h1>
-      <p class="text-fg-muted text-sm mt-1">bring your history from another tracker</p>
-    </div>
+  <main class="page-shell">
+    <PageHeader title="import">bring your history from another tracker.</PageHeader>
 
-    <template v-if="props.selected">
+    <div v-if="props.selected" class="flex max-w-2xl flex-col gap-8">
       <ImportReview
         v-if="props.selected.state === 'scanned' && props.selected.summary"
         :id="props.selected.id"
@@ -52,14 +50,12 @@ const props = defineProps<Props>();
         </div>
         <ImportUndo :id="props.selected.id" />
       </section>
-      <Link href="/import" class="text-sm font-mono text-fg-muted hover:text-fg self-start">
-        ← all imports
-      </Link>
-    </template>
+      <Link href="/import" class="accent-link self-start">all imports</Link>
+    </div>
 
-    <template v-else>
+    <div v-else class="flex max-w-4xl flex-col gap-10">
       <ImportSources />
       <ImportHistory v-if="props.imports.length" :imports="props.imports" />
-    </template>
+    </div>
   </main>
 </template>
