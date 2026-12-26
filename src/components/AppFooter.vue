@@ -2,7 +2,9 @@
 import { ref } from "vue";
 import { Link } from "@void/vue";
 import Modal from "@/components/ui/Modal.vue";
+import { useModKey } from "@/composables/useModKey";
 
+const modKey = useModKey();
 const modalRef = ref<InstanceType<typeof Modal> | null>(null);
 </script>
 
@@ -20,7 +22,7 @@ const modalRef = ref<InstanceType<typeof Modal> | null>(null);
         <span aria-hidden="true">·</span>
         <span><kbd class="font-mono">/</kbd> search</span>
         <span aria-hidden="true">·</span>
-        <span><kbd class="font-mono">⌘K</kbd> palette</span>
+        <span><kbd class="font-mono">{{ modKey }}K</kbd> palette</span>
       </button>
       <nav aria-label="site" class="flex items-center gap-3 font-mono">
         <Link class="quiet-link rounded" href="/about">about</Link>
@@ -32,7 +34,7 @@ const modalRef = ref<InstanceType<typeof Modal> | null>(null);
       <p class="mb-2 font-mono text-fg-subtle">global</p>
       <ul class="mb-6 flex flex-col gap-2">
         <li class="flex gap-2 items-center">
-          <kbd class="kbd">⌘K</kbd>
+          <kbd class="kbd">{{ modKey }}K</kbd>
           <span>command palette</span>
         </li>
         <li class="flex gap-2 items-center">

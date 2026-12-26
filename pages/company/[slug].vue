@@ -34,7 +34,7 @@ function filterHref(filter: CompanyFilter) {
         class="flex flex-col items-center gap-3 rounded-lg border border-dashed border-border px-5 py-7 text-center"
       >
         <p class="text-sm text-fg">couldn't reach TMDB</p>
-        <a :href="filterHref(filter)" class="box-action">try again</a>
+        <a :href="filterHref(filter)" class="btn">try again</a>
       </div>
 
       <div
@@ -45,7 +45,7 @@ function filterHref(filter: CompanyFilter) {
         <p class="max-w-[26ch] text-xs leading-normal text-fg-subtle">
           TMDB has no {{ emptyNoun }} for this {{ companyLabel(company.kind) }}.
         </p>
-        <Link v-if="filter !== 'all'" :href="filterHref('all')" class="box-action">show all</Link>
+        <Link v-if="filter !== 'all'" :href="filterHref('all')" class="btn">show all</Link>
       </div>
 
       <CompanyTitles

@@ -15,12 +15,7 @@ defineProps<{
   <section class="film-talk">
     <header class="flex items-baseline justify-between gap-4">
       <SectionTitle>what they say</SectionTitle>
-      <Link
-        :href="`/media/${film.slug}/talk`"
-        class="rounded font-mono text-xs text-accent hover:underline underline-offset-3 focus-ring"
-      >
-        all the talk
-      </Link>
+      <Link :href="`/media/${film.slug}/talk`" class="accent-link">all the talk</Link>
     </header>
 
     <QuoteStage

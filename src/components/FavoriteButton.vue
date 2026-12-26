@@ -50,7 +50,7 @@ async function toggle() {
 <template>
   <button
     type="button"
-    class="title-icon-button"
+    class="btn-icon"
     :aria-label="favorited ? 'remove from favorites' : 'add to favorites'"
     :aria-pressed="favorited ? 'true' : 'false'"
     :disabled="saving"

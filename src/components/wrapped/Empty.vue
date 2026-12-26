@@ -21,14 +21,9 @@ defineProps<{ year: number }>();
       </p>
     </div>
 
-    <div class="flex flex-wrap gap-3">
-      <Link
-        href="/"
-        class="inline-flex items-center gap-2 rounded-lg border border-accent/40 bg-accent/10 px-4 py-2 text-sm font-mono text-fg transition-colors hover:bg-accent/15"
-      >
-        <span class="i-lucide:library w-4 h-4" aria-hidden="true" />
-        go to your library
-      </Link>
-    </div>
+    <Link href="/" class="btn-primary self-start">
+      <span class="i-lucide:library size-4" aria-hidden="true" />
+      go to your library
+    </Link>
   </section>
 </template>

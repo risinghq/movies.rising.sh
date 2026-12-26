@@ -39,15 +39,10 @@ const notes = computed(() => {
       <p class="text-sm text-fg-muted">{{ lines.join(" · ") }}</p>
       <p v-for="note in notes" :key="note" class="text-xs text-fg-subtle">{{ note }}</p>
     </section>
-    <div class="flex flex-wrap items-center gap-3">
-      <Link
-        href="/"
-        class="inline-flex items-center gap-x-1 font-mono text-sm px-4 py-2 rounded-md border border-border text-bg bg-fg hover:bg-fg/50 transition-all duration-200"
-      >
-        <span class="i-lucide:library w-4 h-4" aria-hidden="true" />
-        open your library
-      </Link>
-    </div>
+    <Link href="/" class="btn-primary self-start">
+      <span class="i-lucide:library size-4" aria-hidden="true" />
+      open your library
+    </Link>
     <ImportUndo :id="props.id" />
   </div>
 </template>

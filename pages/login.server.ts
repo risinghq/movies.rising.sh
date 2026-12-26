@@ -11,7 +11,7 @@ export type Props = InferProps<typeof loader>;
 export const loader = defineHandler((c) => {
   const next = safeNextPath(c.req.query("next"));
   if (getUser()) return c.redirect(next);
-  return { next };
+  return { next, isNew: c.req.query("new") !== undefined };
 });
 
 export const head = defineHead(() => pageHead({ title: "sign in" }));

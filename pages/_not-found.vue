@@ -12,6 +12,6 @@ defineOptions({ inheritAttrs: false });
     <p class="max-w-xs text-xs text-fg-subtle text-balance">
       the link may be wrong or out of date. search for the title or person instead.
     </p>
-    <Link href="/search" class="title-button mt-2">search</Link>
+    <Link href="/search" class="btn mt-2">search</Link>
   </main>
 </template>

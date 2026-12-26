@@ -18,9 +18,7 @@ const title = reactive(props.tracker);
 </script>
 
 <template>
-  <Link v-if="title.isGuest" :href="loginHref(pagePath)" class="title-button">
-    sign in to track
-  </Link>
+  <Link v-if="title.isGuest" :href="loginHref(pagePath)" class="btn"> sign in to track </Link>
   <!-- Setting status, rating, or watch progress registers the title in the library. -->
   <TitleActions
     v-else

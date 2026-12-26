@@ -16,8 +16,8 @@ const router = useRouter();
       }}
     </p>
     <div class="mt-2 flex gap-2">
-      <button type="button" class="title-button" @click="router.refresh()">try again</button>
-      <Link href="/" class="title-button">home</Link>
+      <button type="button" class="btn" @click="router.refresh()">try again</button>
+      <Link href="/" class="btn">home</Link>
     </div>
   </main>
 </template>

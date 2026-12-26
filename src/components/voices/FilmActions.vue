@@ -22,13 +22,13 @@ const { state, doneLabel, add, log } = useResultAction({
     {{ doneLabel }}
   </p>
   <div v-else class="flex flex-wrap gap-2">
-    <button type="button" class="title-button" :disabled="state === 'saving'" @click="add">
+    <button type="button" class="btn" :disabled="state === 'saving'" @click="add">
       want to watch
     </button>
     <button
       v-if="mediaType === 'movie'"
       type="button"
-      class="title-button"
+      class="btn"
       :disabled="state === 'saving'"
       @click="log"
     >
