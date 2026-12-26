@@ -27,6 +27,10 @@ defineProps<{ name: string; slug: string; profilePath: string | null }>();
         {{ initials(name) }}
       </span>
     </span>
-    <span class="favorite-caption text-center">{{ name }}</span>
+    <span
+      class="line-clamp-2 text-center font-mono text-xs leading-snug text-fg transition-colors [overflow-wrap:anywhere] group-hover:text-accent"
+    >
+      {{ name }}
+    </span>
   </Link>
 </template>

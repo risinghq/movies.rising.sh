@@ -9,7 +9,7 @@ const ratingSystem = "score100" as const;
 </script>
 
 <template>
-  <main class="container flex flex-col gap-10 py-8 sm:py-12">
+  <main class="page-shell">
     <WrappedBar
       :profile="props.profile"
       :years="props.recapYears"

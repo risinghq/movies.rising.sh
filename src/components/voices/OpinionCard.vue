@@ -49,7 +49,7 @@ defineExpose({ play: () => stage.value?.play() });
       </h3>
       <Link
         :href="source.href"
-        class="inline-flex min-h-11 max-w-full items-center rounded text-xs text-accent hover:underline underline-offset-3 focus-ring sm:min-h-6"
+        class="accent-link inline-flex min-h-11 max-w-full items-center sm:min-h-6"
       >
         <span class="truncate">{{ source.label }}</span>
       </Link>

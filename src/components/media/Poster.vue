@@ -14,7 +14,7 @@ withDefaults(
 </script>
 
 <template>
-  <div class="poster-wrap relative">
+  <div class="poster-frame">
     <img v-if="path" :src="tmdbImage(path, size)" alt="" :loading="loading" decoding="async" />
     <div
       v-else
@@ -26,3 +26,27 @@ withDefaults(
     <slot />
   </div>
 </template>
+
+<style scoped>
+.poster-frame {
+  position: relative;
+  aspect-ratio: 2 / 3;
+  overflow: hidden;
+  border-radius: 0.5rem;
+  background: var(--bg-elevated);
+}
+
+img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+/* Only a poster that leads somewhere answers the pointer. */
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  a:hover > .poster-frame img {
+    transform: scale(1.04);
+  }
+}
+</style>

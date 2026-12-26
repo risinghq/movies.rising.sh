@@ -20,7 +20,7 @@ const props = defineProps<Props>();
     "
     :share-footer="`movies.rising.sh · ${props.profile.displayName} · ${props.year}`"
   />
-  <main v-else class="container flex flex-col gap-8 py-8 sm:py-12">
+  <main v-else class="page-shell">
     <WrappedBar
       :profile="props.profile"
       :years="props.recapYears"

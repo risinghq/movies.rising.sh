@@ -4,7 +4,10 @@ import MediaCollection from "./MediaCollection.vue";
 import LibraryEntry from "./LibraryEntry.vue";
 import LayoutToggle from "@/components/ui/LayoutToggle.vue";
 import ChipGroup, { type ChipOption } from "@/components/ui/ChipGroup.vue";
+import EmptyState from "@/components/ui/EmptyState.vue";
 import FilterBar from "@/components/ui/FilterBar.vue";
+import SectionTitle from "@/components/ui/SectionTitle.vue";
+import { useModKey } from "@/composables/useModKey";
 import { useLayoutPreference } from "@/composables/useLayoutPreference";
 import { usePersistentRef } from "@/composables/usePersistentRef";
 import { LIBRARY_STATUSES, LIBRARY_STATUS_LABELS } from "@/shared/library-status";
@@ -19,9 +22,16 @@ const props = defineProps<{
 
 const localEntries = ref([...props.entries]);
 const { layout } = useLayoutPreference();
+const modKey = useModKey();
 
 const filterStatus = usePersistentRef("library.filterStatus", "all");
 const filterType = usePersistentRef("library.filterType", "all");
+
+function showEverything() {
+  filterStatus.value = "all";
+  filterType.value = "all";
+}
+
 const sortKey = usePersistentRef("library.sortKey", "updated");
 
 const sortOptions: ChipOption[] = [
@@ -107,10 +117,10 @@ function onEntryUpdate(update: EntryUpdate) {
     <div
       class="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-4 gap-y-3 sm:grid-cols-[minmax(0,1fr)_auto_auto]"
     >
-      <h2 class="text-sm font-mono text-fg-muted">
+      <SectionTitle>
         library
-        <span class="text-fg-subtle ml-1">({{ filteredEntries.length }})</span>
-      </h2>
+        <span class="ml-1 text-fg-subtle">({{ filteredEntries.length }})</span>
+      </SectionTitle>
       <FilterBar class="col-span-2 row-start-2 sm:(col-span-1 col-start-2 row-start-1)">
         <div class="flex shrink-0 items-center gap-1.5">
           <span class="text-xs font-mono text-fg-subtle" aria-hidden="true">sort</span>
@@ -124,16 +134,16 @@ function onEntryUpdate(update: EntryUpdate) {
       </FilterBar>
     </div>
 
-    <div
+    <EmptyState
       v-if="filteredEntries.length === 0"
-      class="flex flex-col items-center gap-3 py-14 text-center"
+      icon="i-lucide:inbox"
+      title="nothing here with these filters"
     >
-      <span class="i-lucide:inbox w-10 h-10 text-fg-subtle" aria-hidden="true" />
-      <p class="font-mono text-fg-muted text-sm">nothing here yet</p>
-      <p class="text-xs text-fg-subtle">
-        press <kbd class="font-mono">⌘K</kbd> to find a title and start tracking
-      </p>
-    </div>
+      press <kbd>{{ modKey }}K</kbd> to find a title and start tracking.
+      <template #actions>
+        <button type="button" class="btn" @click="showEverything">show everything</button>
+      </template>
+    </EmptyState>
 
     <MediaCollection v-else :layout="layout">
       <LibraryEntry
@@ -161,7 +171,7 @@ function onEntryUpdate(update: EntryUpdate) {
     <button
       v-if="hiddenCount > 0"
       type="button"
-      class="self-center px-4 py-2 rounded-lg border border-border bg-bg-subtle text-xs font-mono text-fg-muted hover:border-border-hover hover:text-fg transition-colors focus-ring"
+      class="btn self-center"
       @click="shownCount += PAGE_SIZE"
     >
       show more <span class="text-fg-subtle">({{ hiddenCount }} left)</span>

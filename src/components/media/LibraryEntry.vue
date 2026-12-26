@@ -130,6 +130,8 @@ async function onStatusChange(e: Event) {
       :slug="slug"
     >
       <span v-if="progress"> · {{ progress }}</span>
+      <!-- A phone has no room for both the title and the status box. -->
+      <span class="sm:hidden"> · {{ status }}</span>
     </MediaRowLink>
 
     <span v-if="scoreText" class="shrink-0 font-mono text-xs text-fg-muted" title="your rating">{{
@@ -139,22 +141,19 @@ async function onStatusChange(e: Event) {
     <select
       :value="status"
       :disabled="saving"
-      class="shrink-0 rounded-md border border-border text-xs font-mono px-2 py-1 outline-none transition-colors disabled:opacity-60 cursor-pointer bg-bg-subtle text-fg-muted hover:text-fg"
-      aria-label="status"
+      class="field hidden shrink-0 cursor-pointer px-2 disabled:opacity-60 sm:block"
+      :aria-label="`status of ${title}`"
       @change="onStatusChange"
     >
       <option v-for="s in LIBRARY_STATUSES" :key="s" :value="s">{{ s }}</option>
     </select>
 
-    <button
-      type="button"
-      class="shrink-0 flex h-7 w-7 items-center justify-center rounded-md border border-border bg-bg-subtle text-fg-muted transition-colors hover:border-fg hover:bg-fg hover:text-bg disabled:opacity-40 focus-ring"
-      :disabled="saving || !logAvailable"
-      :aria-label="logLabel"
-      :title="logTitle"
-      @click="logWatch"
-    >
-      <span :class="logIcon" class="w-3.5 h-3.5" aria-hidden="true" />
-    </button>
+    <CardAction
+      :icon="logIcon"
+      :label="`${logTitle}: ${title}`"
+      :busy="saving"
+      :disabled="!logAvailable"
+      @click="logOnce"
+    />
   </div>
 </template>

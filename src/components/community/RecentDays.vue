@@ -2,6 +2,7 @@
 import { computed } from "vue";
 import type { MediaTimelineDay } from "@/domain/tracking/media-timeline";
 import { TIMELINE_DAYS, watchesText } from "@/shared/community";
+import { dayText } from "@/shared/dates";
 
 const props = defineProps<{ days: MediaTimelineDay[] }>();
 
@@ -27,7 +28,7 @@ const recent = computed(() =>
         :key="day.date"
         class="-mt-px flex justify-between gap-3 border-t border-border-subtle px-3.5 py-2.5"
       >
-        <time :datetime="day.date" class="text-fg tabular-nums">{{ day.date }}</time>
+        <time :datetime="day.date" class="text-fg tabular-nums">{{ dayText(day.date) }}</time>
         <span class="text-fg-muted">{{ watchesText(day.watches) }}</span>
       </li>
     </ul>

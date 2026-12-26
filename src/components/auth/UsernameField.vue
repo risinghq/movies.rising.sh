@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed } from "vue";
 import TextField from "@/components/ui/TextField.vue";
-import { isValidUsername, USERNAME_RULES } from "@/shared/types/identity";
+import { isValidUsername, USERNAME_HINT, USERNAME_RULES } from "@/shared/types/identity";
 
 const model = defineModel<string>({ required: true });
 
@@ -33,8 +33,7 @@ const invalid = computed(
       class="font-mono text-xs"
       :class="invalid ? 'text-danger' : 'text-fg-subtle'"
     >
-      {{ USERNAME_RULES.min }} to {{ USERNAME_RULES.max }} characters: lowercase letters, numbers,
-      underscore.
+      {{ USERNAME_HINT }}
     </p>
   </TextField>
 </template>

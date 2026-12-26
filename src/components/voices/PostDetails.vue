@@ -2,6 +2,7 @@
 import { computed } from "vue";
 import { Link } from "@void/vue";
 import type { TextPart } from "@/domain/voices/quotes";
+import { dayText } from "@/shared/dates";
 import { timestampText } from "@/shared/voices";
 
 const props = defineProps<{
@@ -20,7 +21,7 @@ const parts = computed(() => {
     typeof startsAtSeconds === "number" ? [plain(`at ${timestampText(startsAtSeconds)}`)] : [],
     featuring,
     publishedBy ? [plain(`on ${publishedBy}`)] : [],
-    publishedOn ? [plain(publishedOn)] : [],
+    publishedOn ? [plain(dayText(publishedOn))] : [],
   ].filter((detail) => detail.length > 0);
   return details.flatMap((detail, index) => (index > 0 ? [plain(" · "), ...detail] : detail));
 });

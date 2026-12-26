@@ -1,11 +1,15 @@
 <script setup lang="ts">
-import { ref } from "vue";
+import { computed, ref } from "vue";
 import { auth } from "void/client";
 import { Link } from "@void/vue";
-import SettingsSection from "./SettingsSection.vue";
-import AvatarPicker from "./AvatarPicker.vue";
+import ChipGroup from "@/components/ui/ChipGroup.vue";
+import PanelSection from "@/components/ui/PanelSection.vue";
 import { useSaveAction } from "@/composables/useSaveAction";
+import { useSavedChoice } from "@/composables/useSavedChoice";
 import type { AvatarColor, Visibility } from "@/shared/types/identity";
+import AvatarPicker from "./AvatarPicker.vue";
+import SettingsForm from "./SettingsForm.vue";
+import SettingsRow from "./SettingsRow.vue";
 
 const props = defineProps<{
   username: string | null;
@@ -15,83 +19,61 @@ const props = defineProps<{
   visibility: Visibility;
 }>();
 
-const emoji = ref<string | null>(props.emoji);
-const color = ref<AvatarColor | null>(props.color);
-const visibility = ref<Visibility>(props.visibility);
-const save = useSaveAction();
+const VISIBILITY_OPTIONS: { value: Visibility; label: string }[] = [
+  { value: "private", label: "private" },
+  { value: "public", label: "public" },
+];
 
-function persist() {
-  void save.run(() =>
+const emoji = ref(props.emoji);
+const color = ref(props.color);
+const savedAvatar = ref({ emoji: props.emoji, color: props.color });
+const avatarSave = useSaveAction();
+const canSaveAvatar = computed(
+  () => emoji.value !== savedAvatar.value.emoji || color.value !== savedAvatar.value.color,
+);
+
+async function saveAvatar() {
+  const next = { emoji: emoji.value, color: color.value };
+  const isSaved = await avatarSave.run(() =>
     auth.updateUser({
-      avatarEmoji: emoji.value ?? "",
-      ...(color.value ? { avatarColor: color.value } : {}),
-      visibility: visibility.value,
+      avatarEmoji: next.emoji ?? "",
+      ...(next.color ? { avatarColor: next.color } : {}),
     }),
   );
+  if (isSaved) savedAvatar.value = next;
 }
 
-const visibilityOptions: Visibility[] = ["private", "public"];
+const {
+  choice: visibility,
+  choose: chooseVisibility,
+  error: visibilityError,
+} = useSavedChoice(props.visibility, (choice) => auth.updateUser({ visibility: choice }));
 
-function setVisibility(next: Visibility) {
-  visibility.value = next;
-}
+const visibilityHint = computed(() =>
+  visibility.value === "public" ? "anyone with the link can see it" : "only you can see it",
+);
 </script>
 
 <template>
-  <SettingsSection title="profile" hint="how you appear at /u/{username}">
-    <div class="flex flex-col gap-3 px-4 py-4">
-      <span class="text-xs font-mono text-fg-muted">avatar</span>
-      <AvatarPicker v-model:emoji="emoji" v-model:color="color" :name="props.displayName" />
-    </div>
+  <PanelSection title="profile">
+    <SettingsForm :save="avatarSave" :can-save="canSaveAvatar" @submit="saveAvatar">
+      <AvatarPicker v-model:emoji="emoji" v-model:color="color" :name="displayName" />
+    </SettingsForm>
 
-    <div class="flex items-center justify-between px-4 py-3 gap-4">
-      <div>
-        <span class="text-sm font-mono text-fg-muted">visibility</span>
-        <p class="text-xs text-fg-subtle mt-0.5">
-          {{ visibility === "public" ? "anyone with the link can view" : "only you" }}
-        </p>
-      </div>
-      <div class="flex rounded-lg border border-border overflow-hidden shrink-0" role="group">
-        <button
-          v-for="opt in visibilityOptions"
-          :key="opt"
-          type="button"
-          class="px-3 py-1.5 text-xs font-mono transition-colors"
-          :class="
-            visibility === opt
-              ? 'bg-accent/15 text-accent'
-              : 'bg-bg-subtle text-fg-muted hover:bg-bg-elevated hover:text-fg'
-          "
-          @click="setVisibility(opt)"
-        >
-          {{ opt }}
-        </button>
-      </div>
-    </div>
+    <SettingsRow title="visibility" :hint="visibilityHint" :problem="visibilityError">
+      <ChipGroup
+        :model-value="visibility"
+        label="visibility"
+        :options="VISIBILITY_OPTIONS"
+        @update:model-value="chooseVisibility"
+      />
+    </SettingsRow>
 
-    <div class="flex items-center justify-between px-4 py-3 gap-4">
-      <Link
-        v-if="props.username && visibility === 'public'"
-        :href="`/u/${props.username}`"
-        class="text-xs font-mono text-accent hover:underline truncate"
-      >
-        /u/{{ props.username }}
+    <SettingsRow title="your page">
+      <Link v-if="username" :href="`/u/${username}`" class="accent-link text-sm">
+        /u/{{ username }}
       </Link>
-      <span v-else-if="!props.username" class="text-xs font-mono text-fg-subtle">
-        set a username to get a public link
-      </span>
-      <span v-else class="text-xs font-mono text-fg-subtle">private, not shared</span>
-      <button
-        type="button"
-        class="px-3 py-1.5 rounded-lg border border-border bg-bg-elevated text-fg-muted text-xs font-mono hover:text-fg hover:border-border-hover transition-colors disabled:opacity-40"
-        :disabled="save.saving.value"
-        @click="persist"
-      >
-        {{ save.saving.value ? "..." : save.saved.value ? "saved" : "save" }}
-      </button>
-    </div>
-    <p v-if="save.error.value" class="text-xs text-red-400 font-mono px-4 py-2">
-      {{ save.error.value }}
-    </p>
-  </SettingsSection>
+      <Link v-else href="/settings" class="accent-link text-sm">choose a username first</Link>
+    </SettingsRow>
+  </PanelSection>
 </template>

@@ -9,16 +9,14 @@ const props = defineProps<Props>();
 </script>
 
 <template>
-  <main class="container py-8 sm:py-12">
-    <div class="flex flex-col gap-10">
-      <ProfileCard :card="props.card" :owner="props.viewer.owner">
-        <template #header-aside>
-          <ProfileOwnerControls v-if="props.viewer.owner" :is-private="props.isPrivate" />
-          <YearNav :username="props.card.identity.username" :items="props.recapYears" />
-        </template>
-      </ProfileCard>
+  <main class="page-shell">
+    <ProfileCard :card="props.card" :owner="props.viewer.owner">
+      <template #header-aside>
+        <ProfileOwnerControls v-if="props.viewer.owner" :is-private="props.isPrivate" />
+        <YearNav :username="props.card.identity.username" :items="props.recapYears" />
+      </template>
+    </ProfileCard>
 
-      <InsightsDashboard v-if="props.insights" :insights="props.insights" />
-    </div>
+    <InsightsDashboard v-if="props.insights" :insights="props.insights" />
   </main>
 </template>

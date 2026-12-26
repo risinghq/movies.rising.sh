@@ -61,7 +61,7 @@ async function toggle() {
       :key="pulse"
       class="size-4"
       :class="[
-        favorited ? 'i-lucide:heart text-red-400' : 'i-lucide:heart text-fg-muted',
+        favorited ? 'i-lucide:heart text-danger' : 'i-lucide:heart text-fg-muted',
         pulse > 0 ? (favorited ? 'pulse-spring' : 'pulse-settle') : '',
       ]"
       aria-hidden="true"

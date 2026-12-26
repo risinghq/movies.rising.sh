@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import { computed } from "vue";
-import ProfileSection from "@/components/identity/ProfileSection.vue";
+import PosterCard from "@/components/media/PosterCard.vue";
+import PageSection from "@/components/ui/PageSection.vue";
 import FavoritesRow from "./FavoritesRow.vue";
-import FavoriteTitleTile from "./FavoriteTitleTile.vue";
 import FavoritePersonTile from "./FavoritePersonTile.vue";
 import type { ProfileCardModel } from "@/domain/profile-card";
 
@@ -14,35 +14,20 @@ const titles = computed(() =>
 const people = computed(() =>
   props.favorites.people.map((person) => ({ key: person.personId, ...person })),
 );
-// A visitor sees only rows that have items; the owner also sees a hint per empty row.
-const showTitles = computed(() => titles.value.length > 0 || props.owner);
-const showPeople = computed(() => people.value.length > 0 || props.owner);
+const hasFavorites = computed(() => titles.value.length > 0 || people.value.length > 0);
 </script>
 
 <template>
-  <ProfileSection v-if="showTitles || showPeople" title="favorites">
-    <div class="flex flex-col gap-6">
-      <template v-if="showTitles">
-        <FavoritesRow v-if="titles.length > 0" v-slot="{ item }" label="titles" :items="titles">
-          <FavoriteTitleTile :title="item.title" :slug="item.slug" :poster-path="item.posterPath" />
-        </FavoritesRow>
-        <p v-else class="favorite-hint">
-          no titles yet. tap the heart on a movie's or show's page to add it here.
-        </p>
-      </template>
-      <template v-if="showPeople">
-        <FavoritesRow v-if="people.length > 0" v-slot="{ item }" label="people" :items="people">
-          <FavoritePersonTile
-            :name="item.name"
-            :slug="item.slug"
-            :profile-path="item.profilePath"
-          />
-        </FavoritesRow>
-        <p v-else class="favorite-hint">
-          no people yet. tap the heart on a director, actor, writer or composer's page to add them
-          here.
-        </p>
-      </template>
+  <!-- A visitor sees only what is there. The owner also learns how to fill it. -->
+  <PageSection v-if="hasFavorites || props.owner" title="favorites">
+    <div v-if="hasFavorites" class="flex flex-col gap-6">
+      <FavoritesRow v-if="titles.length > 0" v-slot="{ item }" label="titles" :items="titles">
+        <PosterCard :title="item.title" :slug="item.slug" :poster-path="item.posterPath" />
+      </FavoritesRow>
+      <FavoritesRow v-if="people.length > 0" v-slot="{ item }" label="people" :items="people">
+        <FavoritePersonTile :name="item.name" :slug="item.slug" :profile-path="item.profilePath" />
+      </FavoritesRow>
     </div>
-  </ProfileSection>
+    <p v-else class="panel-empty">tap the heart on a film, a show or a person to keep it here.</p>
+  </PageSection>
 </template>

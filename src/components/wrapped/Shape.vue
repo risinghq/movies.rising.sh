@@ -1,45 +1,43 @@
 <script setup lang="ts">
+import { computed } from "vue";
 import type { WrappedShape } from "@/domain/insights/wrapped";
+import PageSection from "@/components/ui/PageSection.vue";
 import Histogram from "./Histogram.vue";
 
-defineProps<{ shape: WrappedShape }>();
+const props = defineProps<{ shape: WrappedShape }>();
+
+const scoreHint = computed(() => {
+  const { unrated } = props.shape;
+  return unrated > 0
+    ? `titles by score, in tens. ${unrated} unrated.`
+    : "titles by score, in tens.";
+});
 </script>
 
 <template>
-  <section class="grid gap-10 border-b border-border pb-10 lg:grid-cols-2">
-    <div v-if="shape.scores.some((bucket) => bucket.count > 0)" class="flex flex-col gap-4">
-      <div class="flex flex-col gap-1">
-        <h2 class="text-sm font-mono text-fg-muted">how you rate</h2>
-        <p class="text-sm text-fg-subtle">
-          Titles by score, in tens.
-          <span v-if="shape.unrated > 0">{{ shape.unrated }} unrated.</span>
-        </p>
-      </div>
+  <div class="grid gap-10 lg:grid-cols-2">
+    <PageSection
+      v-if="shape.scores.some((bucket) => bucket.count > 0)"
+      title="how you rate"
+      :hint="scoreHint"
+    >
       <Histogram :buckets="shape.scores" unit="titles" />
-    </div>
+    </PageSection>
 
-    <div v-if="shape.decades.length > 1" class="flex flex-col gap-4">
-      <div class="flex flex-col gap-1">
-        <h2 class="text-sm font-mono text-fg-muted">when it was made</h2>
-        <p class="text-sm text-fg-subtle">Titles by release decade.</p>
-      </div>
+    <PageSection
+      v-if="shape.decades.length > 1"
+      title="when it was made"
+      hint="titles by release decade."
+    >
       <Histogram :buckets="shape.decades" unit="titles" />
-    </div>
+    </PageSection>
 
-    <div class="flex flex-col gap-4">
-      <div class="flex flex-col gap-1">
-        <h2 class="text-sm font-mono text-fg-muted">your week</h2>
-        <p class="text-sm text-fg-subtle">Days you watched, by weekday.</p>
-      </div>
+    <PageSection title="your week" hint="days you watched, by weekday.">
       <Histogram :buckets="shape.weekdays" unit="days" />
-    </div>
+    </PageSection>
 
-    <div class="flex flex-col gap-4">
-      <div class="flex flex-col gap-1">
-        <h2 class="text-sm font-mono text-fg-muted">your year</h2>
-        <p class="text-sm text-fg-subtle">Days you watched, by month.</p>
-      </div>
+    <PageSection title="your year" hint="days you watched, by month.">
       <Histogram :buckets="shape.months" unit="days" />
-    </div>
-  </section>
+    </PageSection>
+  </div>
 </template>

@@ -26,6 +26,8 @@ export const USERNAME_RULES = {
   pattern: /^[a-z0-9_]+$/,
 } as const;
 
+export const USERNAME_HINT = `${USERNAME_RULES.min} to ${USERNAME_RULES.max} characters: lowercase letters, numbers, underscore.`;
+
 // Reserved only to stop impersonation of the platform, not for routing. Compared
 // against the normalized (lowercased) username.
 const RESERVED_USERNAMES: ReadonlySet<string> = new Set([

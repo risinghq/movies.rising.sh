@@ -1,47 +1,55 @@
 <script setup lang="ts">
+import { computed } from "vue";
 import Avatar from "@/components/identity/Avatar.vue";
-import { AVATAR_COLORS, type AvatarColor } from "@/shared/types/identity";
 import { AVATAR_COLOR_HEX } from "@/components/identity/avatar";
+import TextField from "@/components/ui/TextField.vue";
+import { AVATAR_COLORS, type AvatarColor } from "@/shared/types/identity";
 
-const props = defineProps<{ emoji: string | null; color: AvatarColor | null; name: string }>();
-const emit = defineEmits<{
-  "update:emoji": [string | null];
-  "update:color": [AvatarColor];
-}>();
+defineProps<{ name: string }>();
+const emoji = defineModel<string | null>("emoji", { required: true });
+const color = defineModel<AvatarColor | null>("color", { required: true });
 
-// Keep a single grapheme. Empty clears back to the initial-letter fallback.
-function onEmojiInput(event: Event) {
-  const value = (event.target as HTMLInputElement).value.trim();
-  emit("update:emoji", value ? [...value][0]! : null);
-}
+// One symbol only. An empty field goes back to the first letter of the name.
+const emojiText = computed({
+  get: () => emoji.value ?? "",
+  set: (text) => {
+    const [first] = text.trim();
+    emoji.value = first ?? null;
+  },
+});
 </script>
 
 <template>
-  <div class="flex items-center gap-4">
-    <Avatar :emoji="props.emoji" :color="props.color" :name="props.name" :size="56" />
-    <div class="flex flex-col gap-3">
-      <input
-        :value="props.emoji ?? ''"
+  <div class="flex items-start gap-4">
+    <Avatar :emoji="emoji" :color="color" :name="name" :size="56" />
+
+    <div class="flex min-w-0 flex-col gap-3">
+      <TextField
+        id="avatar-emoji"
+        v-model="emojiText"
+        label="emoji"
         type="text"
-        inputmode="text"
         maxlength="8"
-        placeholder="emoji"
-        aria-label="avatar emoji"
-        class="w-24 bg-bg-elevated border border-border rounded-lg px-3 py-1.5 text-sm text-fg text-center outline-none focus:border-accent/50 transition-colors font-mono"
-        @input="onEmojiInput"
+        autocomplete="off"
+        class="w-20"
       />
-      <div class="flex gap-2" role="group" aria-label="avatar color">
+
+      <div class="-ml-2.5 flex flex-wrap sm:-ml-1.5" role="group" aria-label="avatar color">
         <button
-          v-for="c in AVATAR_COLORS"
-          :key="c"
+          v-for="option in AVATAR_COLORS"
+          :key="option"
           type="button"
-          class="h-6 w-6 rounded-full border-2 transition-transform hover:scale-110"
-          :class="props.color === c ? 'border-fg' : 'border-transparent'"
-          :style="{ background: AVATAR_COLOR_HEX[c] }"
-          :aria-label="c"
-          :aria-pressed="props.color === c"
-          @click="emit('update:color', c)"
-        />
+          class="grid size-11 place-items-center rounded-full focus-ring sm:size-9"
+          :aria-label="option"
+          :aria-pressed="color === option"
+          @click="color = option"
+        >
+          <span
+            class="size-6 rounded-full"
+            :class="color === option ? 'ring-2 ring-fg ring-offset-2 ring-offset-bg-subtle' : ''"
+            :style="{ background: AVATAR_COLOR_HEX[option] }"
+          />
+        </button>
       </div>
     </div>
   </div>

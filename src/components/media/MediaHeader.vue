@@ -83,7 +83,7 @@ onMounted(() => {
       <button
         v-if="overviewClipped"
         type="button"
-        class="min-h-8 sm:min-h-0 -mt-1.5 sm:mt-0 font-mono text-[0.8125rem] text-accent hover:underline underline-offset-3 focus-ring"
+        class="accent-link -my-2 min-h-11 sm:(my-0 min-h-6)"
         :aria-expanded="overviewOpen"
         :aria-controls="`overview-${media.id}`"
         @click="overviewOpen = !overviewOpen"

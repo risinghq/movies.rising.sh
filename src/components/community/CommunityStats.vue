@@ -3,6 +3,7 @@ import { computed } from "vue";
 import type { MediaStats } from "@/domain/insights/title-stats";
 import type { MediaTimelineView } from "@/domain/tracking/media-timeline";
 import { countText, STATS_MIN_SCORES, STATS_MIN_TRACKED, TIMELINE_DAYS } from "@/shared/community";
+import { dayText } from "@/shared/dates";
 
 const props = defineProps<{ timeline: MediaTimelineView; stats: MediaStats }>();
 
@@ -15,7 +16,7 @@ const cells = computed(() => {
     { label: "viewers", value: countText(timeline.viewers) },
     { label: "tracking", value: countText(stats.trackedCount) },
   ];
-  if (timeline.lastDay) list.push({ label: "latest day", value: timeline.lastDay });
+  if (timeline.lastDay) list.push({ label: "latest day", value: dayText(timeline.lastDay) });
   if (stats.scoreCount >= STATS_MIN_SCORES && stats.trackScore !== null) {
     list.push({
       label: `${countText(stats.scoreCount)} ratings`,

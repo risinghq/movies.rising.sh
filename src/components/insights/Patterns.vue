@@ -1,7 +1,8 @@
 <script setup lang="ts">
 import { computed } from "vue";
 import type { DayPartPattern, GenreTiming, Phase, WeekdayPattern } from "@/domain/insights/mirror";
-import ProfileSection from "@/components/identity/ProfileSection.vue";
+import PageSection from "@/components/ui/PageSection.vue";
+import Histogram from "@/components/wrapped/Histogram.vue";
 
 const props = defineProps<{
   weekday: WeekdayPattern;
@@ -13,24 +14,30 @@ const props = defineProps<{
 // Avoid rendering timing claims until the sample has enough watches.
 const MIN_WATCHES = 7;
 const NIGHT_OWL_SHARE = 0.3;
+const WEEKEND_SHARE = 0.6;
+const WEEKNIGHT_SHARE = 0.25;
 
 const hasPattern = computed(
   () => props.weekday.totalWatches >= MIN_WATCHES && props.weekday.busiest !== null,
 );
 
-const max = computed(() => Math.max(1, ...props.weekday.byWeekday.map((d) => d.watchCount)));
+const days = computed(() =>
+  props.weekday.byWeekday.map((day) => ({
+    label: day.label.slice(0, 3).toLowerCase(),
+    count: day.watchCount,
+  })),
+);
+const busiestDay = computed(() =>
+  props.weekday.byWeekday.findIndex((day) => day.weekday === props.weekday.busiest?.weekday),
+);
 
 const headline = computed(() => {
-  const busiest = props.weekday.busiest;
+  const { busiest, weekendShare } = props.weekday;
   if (!busiest) return "";
-  const weekendPct = Math.round(props.weekday.weekendShare * 100);
-  const lean =
-    weekendPct >= 60
-      ? ", leaning to the weekend"
-      : weekendPct <= 25
-        ? ", mostly on weeknights"
-        : "";
-  return `You watch most on ${busiest.label}s${lean}.`;
+
+  if (weekendShare >= WEEKEND_SHARE) return `you watch most on ${busiest.label}s, at the weekend.`;
+  if (weekendShare <= WEEKNIGHT_SHARE) return `you watch most on ${busiest.label}s, on weeknights.`;
+  return `you watch most on ${busiest.label}s.`;
 });
 
 function formatHour(hour: number) {
@@ -41,10 +48,10 @@ function formatHour(hour: number) {
 const rhythm = computed(() => {
   const { peakHour, nightOwlShare } = props.dayPart;
   if (nightOwlShare >= NIGHT_OWL_SHARE) {
-    return `A night owl, with ${Math.round(nightOwlShare * 100)}% of watches after midnight.`;
+    return `a night owl, with ${Math.round(nightOwlShare * 100)}% of watches after midnight.`;
   }
   if (peakHour !== null) {
-    return `Your watches cluster around ${formatHour(peakHour)}.`;
+    return `your watches cluster around ${formatHour(peakHour)}.`;
   }
   return "";
 });
@@ -60,53 +67,24 @@ const phaseText = computed(() => {
   return `${props.phase.label} was a ${props.phase.genre.toLowerCase()} phase, ${Math.round(props.phase.monthShare * 100)}% of that month.`;
 });
 
-function barHeight(watchCount: number) {
-  return `${Math.max(6, Math.round((watchCount / max.value) * 100))}%`;
-}
+const notes = computed(() =>
+  [
+    { icon: "i-lucide:moon", text: rhythm.value },
+    { icon: "i-lucide:shuffle", text: genreSplit.value },
+    { icon: "i-lucide:trending-up", text: phaseText.value },
+  ].filter((note) => note.text),
+);
 </script>
 
 <template>
-  <ProfileSection v-if="hasPattern" title="your patterns">
-    <div class="flex flex-col gap-4">
-      <p class="text-[0.8rem] font-mono text-fg-subtle">{{ headline }}</p>
+  <PageSection v-if="hasPattern" title="your patterns" :hint="headline">
+    <Histogram :buckets="days" unit="watches" :peak="busiestDay" />
 
-      <div class="flex items-end gap-2 rounded-lg border border-border bg-bg-subtle p-4">
-        <div
-          v-for="day in weekday.byWeekday"
-          :key="day.weekday"
-          class="flex flex-1 flex-col items-center gap-2"
-        >
-          <div class="flex h-24 w-full items-end">
-            <div
-              class="w-full rounded-t-sm transition-colors"
-              :class="day.weekday === weekday.busiest?.weekday ? 'bg-accent' : 'bg-fg/20'"
-              :style="{ height: barHeight(day.watchCount) }"
-              :title="`${day.watchCount} watches`"
-            />
-          </div>
-          <span class="text-[0.65rem] font-mono uppercase text-fg-subtle">
-            {{ day.label.slice(0, 1) }}
-          </span>
-        </div>
-      </div>
-
-      <ul
-        v-if="rhythm || genreSplit || phaseText"
-        class="flex flex-col gap-1.5 text-[0.8rem] font-mono text-fg-subtle"
-      >
-        <li v-if="rhythm" class="flex items-center gap-2">
-          <span class="i-lucide:moon h-3.5 w-3.5 text-fg-subtle" aria-hidden="true" />
-          {{ rhythm }}
-        </li>
-        <li v-if="genreSplit" class="flex items-center gap-2">
-          <span class="i-lucide:shuffle h-3.5 w-3.5 text-fg-subtle" aria-hidden="true" />
-          {{ genreSplit }}
-        </li>
-        <li v-if="phaseText" class="flex items-center gap-2">
-          <span class="i-lucide:trending-up h-3.5 w-3.5 text-fg-subtle" aria-hidden="true" />
-          {{ phaseText }}
-        </li>
-      </ul>
-    </div>
-  </ProfileSection>
+    <ul v-if="notes.length > 0" class="flex flex-col gap-1.5 font-mono text-xs text-fg-muted">
+      <li v-for="note in notes" :key="note.icon" class="flex items-center gap-2">
+        <span :class="note.icon" class="size-3.5 shrink-0 text-fg-subtle" aria-hidden="true" />
+        {{ note.text }}
+      </li>
+    </ul>
+  </PageSection>
 </template>

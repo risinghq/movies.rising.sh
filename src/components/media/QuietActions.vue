@@ -45,7 +45,7 @@ function onConfirm() {
 }
 
 const yesClass = (confirm: NonNullable<QuietAction["confirm"]>) =>
-  confirm.danger ? "text-red-400 hover:text-red-300" : "text-fg";
+  confirm.danger ? "text-danger hover:underline" : "text-fg";
 </script>
 
 <template>

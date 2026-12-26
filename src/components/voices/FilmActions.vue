@@ -18,7 +18,7 @@ const { state, doneLabel, add, log } = useResultAction({
 
 <template>
   <p v-if="state === 'done'" class="inline-flex min-h-9 items-center gap-1.5 text-xs text-fg-muted">
-    <span class="i-lucide:check size-3.5 text-green-500" aria-hidden="true" />
+    <span class="i-lucide:check size-3.5 text-status-completed" aria-hidden="true" />
     {{ doneLabel }}
   </p>
   <div v-else class="flex flex-wrap gap-2">

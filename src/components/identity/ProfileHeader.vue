@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { computed } from "vue";
+import PageTitle from "@/components/ui/PageTitle.vue";
 import Avatar from "./Avatar.vue";
 import type { AvatarColor } from "@/shared/types/identity";
 
@@ -26,7 +27,7 @@ const joined = computed(() => joinedFormat.format(props.identity.joinedAt));
   <!-- The avatar spans the rows beside it: name and handle on a phone, the stats too from sm.
        The aside joins the first row only from lg; narrower, it would squeeze the name column. -->
   <header
-    class="grid grid-cols-[auto_minmax(0,1fr)] items-center gap-x-4 gap-y-1 border-b border-border pb-8 lg:grid-cols-[auto_minmax(0,1fr)_auto]"
+    class="grid grid-cols-[auto_minmax(0,1fr)] items-center gap-x-4 gap-y-1 sm:gap-x-6 lg:grid-cols-[auto_minmax(0,1fr)_auto]"
   >
     <Avatar
       :emoji="props.identity.avatarEmoji"
@@ -34,20 +35,17 @@ const joined = computed(() => joinedFormat.format(props.identity.joinedAt));
       :name="props.identity.displayName"
       class="row-span-2 [--avatar-size:56px] sm:(row-span-3 [--avatar-size:112px])"
     />
-    <h1 class="text-2xl sm:text-3xl font-mono font-bold truncate">
-      {{ props.identity.displayName }}
-    </h1>
-    <div class="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm font-mono text-fg-muted">
+    <PageTitle class="truncate">{{ props.identity.displayName }}</PageTitle>
+    <div class="flex flex-wrap gap-x-4 gap-y-1 font-mono text-xs text-fg-muted sm:text-[0.8125rem]">
       <span v-if="props.identity.username">@{{ props.identity.username }}</span>
-      <span v-if="props.identity.username" aria-hidden="true">·</span>
       <span>joined {{ joined }}</span>
     </div>
-    <div v-if="$slots.meta" class="col-span-2 mt-3 sm:(col-span-1 col-start-2 mt-2)">
+    <div v-if="$slots.meta" class="col-span-2 mt-3 sm:(col-span-1 col-start-2 mt-1)">
       <slot name="meta" />
     </div>
     <div
       v-if="$slots.aside"
-      class="col-span-2 mt-3 justify-self-end flex flex-col items-end gap-2 sm:mt-4 lg:(col-span-1 col-start-3 row-start-1 row-span-3 mt-0)"
+      class="col-span-2 mt-4 flex flex-col items-start gap-3 lg:(col-span-1 col-start-3 row-start-1 row-span-3 mt-0 items-end self-start)"
     >
       <slot name="aside" />
     </div>

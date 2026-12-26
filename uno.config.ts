@@ -108,6 +108,8 @@ export default defineConfig({
     // alone shrink a container to its content.
     ["container", "w-full max-w-6xl mx-auto px-4 sm:px-6"],
     ["container-sm", "w-full max-w-5xl mx-auto px-4 sm:px-6"],
+    // The <main> of a page: every page starts at the same height.
+    ["page-shell", "container flex flex-1 flex-col gap-10 pt-4 pb-10 sm:pt-8 sm:pb-16"],
     ["flex-split", "flex items-center justify-between"],
     ["focus-ring", "outline-none focus-visible:(ring-2 ring-fg/50 ring-offset-2)"],
     // Not `link-*`: UnoCSS reads `-` as a variant separator, so `link-subtle`
@@ -128,11 +130,22 @@ export default defineConfig({
       `${BUTTON} border-transparent bg-fg px-3.5 font-mono text-[0.8125rem] font-semibold text-bg hover:bg-fg/90`,
     ],
     ["btn-icon", `${BUTTON} w-11 border-border text-fg hover:border-border-hover sm:w-9`],
+    // The box a visitor types or picks in, as tall as the button beside it. An
+    // iPhone zooms the page into a field whose text is under 16px.
     [
-      "favorite-caption",
-      "text-[0.6875rem] leading-[0.9375rem] font-mono text-fg line-clamp-2 break-words group-hover:text-accent transition-colors",
+      "field",
+      "h-11 sm:h-9 rounded-md border border-border bg-bg-subtle px-3 font-mono text-base sm:text-sm text-fg outline-none transition-colors duration-150 hover:border-border-hover focus-within:(border-accent ring-1 ring-accent)",
     ],
-    ["favorite-hint", "text-[0.6875rem] leading-relaxed font-mono text-fg-muted"],
+    // A bordered list of rows, and the box that stands in for it while it is empty.
+    // Not `empty-panel`, which UnoCSS reads as the :empty variant.
+    [
+      "panel",
+      "flex flex-col divide-y divide-border overflow-hidden rounded-lg border border-border bg-bg-subtle",
+    ],
+    [
+      "panel-empty",
+      "rounded-lg border border-dashed border-border px-4 py-6 font-mono text-sm text-fg-subtle",
+    ],
     ["badge-orange", "bg-badge-orange/10 text-badge-orange"],
     ["badge-yellow", "bg-badge-yellow/10 text-badge-yellow"],
     ["badge-green", "bg-badge-green/10 text-badge-green"],

@@ -302,24 +302,6 @@ dialog[open] {
   top: 0.75rem;
 }
 
-.poster-wrap {
-  aspect-ratio: 2/3;
-  overflow: hidden;
-  border-radius: 0.5rem;
-  background: var(--bg-elevated);
-}
-
-.poster-wrap img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: transform 0.3s ease;
-}
-
-.poster-wrap:hover img {
-  transform: scale(1.04);
-}
-
 kbd {
   position: relative;
 }

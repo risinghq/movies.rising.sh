@@ -1,5 +1,7 @@
 import { ref } from "vue";
 
+export type SaveAction = ReturnType<typeof useSaveAction>;
+
 // Wraps an auth-client mutation with saving/saved/error state. Better Auth client
 // calls resolve to `{ data, error }` (and may also throw), so we treat a returned
 // `error` field and a thrown exception the same way.

@@ -12,7 +12,7 @@ defineProps<{ opinions: readonly Opinion[]; voices: readonly VoiceRow[] }>();
 </script>
 
 <template>
-  <main class="container flex flex-1 flex-col gap-10 pt-6 pb-10 sm:gap-14 sm:pt-14 sm:pb-16">
+  <main class="page-shell">
     <div class="flex flex-col items-start gap-5">
       <PageHeader title="track what you watch">
         log films and episodes, keep the history of everything you've seen, and find the next one

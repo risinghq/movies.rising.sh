@@ -6,8 +6,8 @@ defineSlots<{ intro?: () => unknown; default: () => unknown }>();
 </script>
 
 <template>
-  <main class="container flex flex-1 justify-center pt-8 pb-10 sm:pt-16 sm:pb-16">
-    <div class="flex w-full max-w-sm flex-col gap-6">
+  <main class="page-shell">
+    <div class="mx-auto flex w-full max-w-sm flex-col gap-6">
       <PageHeader :title="title">
         <template v-if="$slots.intro" #default><slot name="intro" /></template>
       </PageHeader>

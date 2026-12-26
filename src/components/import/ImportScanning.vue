@@ -32,9 +32,7 @@ onMounted(async () => {
     <template v-else>
       <span class="i-lucide:circle-alert w-8 h-8 text-fg-subtle" aria-hidden="true" />
       <p class="font-mono text-fg-muted" role="alert">{{ error }}</p>
-      <Link href="/import" class="text-sm font-mono text-accent hover:underline"
-        >back to import</Link
-      >
+      <Link href="/import" class="accent-link">back to import</Link>
     </template>
   </main>
 </template>

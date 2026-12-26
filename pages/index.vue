@@ -13,7 +13,7 @@ defineProps<Props>();
 <template>
   <GuestHome v-if="guest" :opinions="guest.opinions" :voices="guest.voices" />
 
-  <main v-else class="container flex flex-1 flex-col gap-10 pt-4 pb-10 sm:pt-8 sm:pb-16">
+  <main v-else class="page-shell">
     <section v-if="rotation.length" class="flex flex-col gap-4">
       <SectionTitle>continue watching</SectionTitle>
       <MediaCollection layout="grid">

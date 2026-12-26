@@ -19,11 +19,11 @@ const toggleClass = computed(() =>
   <!-- From sm the columns have fixed widths: w-fit ends the toggle with the grid. -->
   <div class="flex flex-col gap-3 sm:w-fit">
     <div class="flex items-center justify-between gap-3 min-h-11 sm:min-h-8 -my-2.5 sm:-my-1">
-      <h3 class="text-[0.6875rem] font-mono text-fg-subtle">{{ label }} · {{ items.length }}</h3>
+      <h3 class="text-xs font-mono text-fg-subtle">{{ label }} · {{ items.length }}</h3>
       <button
         type="button"
         :class="toggleClass"
-        class="min-h-11 sm:min-h-8 text-[0.6875rem] font-mono quiet-link rounded"
+        class="min-h-11 sm:min-h-8 text-xs font-mono quiet-link rounded"
         :aria-expanded="expanded"
         :aria-controls="gridId"
         @click="expanded = !expanded"

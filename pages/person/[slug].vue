@@ -15,6 +15,7 @@ import Poster from "@/components/media/Poster.vue";
 import FilmographyFilters from "@/components/person/FilmographyFilters.vue";
 import FilmographySection from "@/components/person/FilmographySection.vue";
 import PersonBio from "@/components/person/PersonBio.vue";
+import EmptyState from "@/components/ui/EmptyState.vue";
 import PageTitle from "@/components/ui/PageTitle.vue";
 import { lifespanText } from "@/shared/lifespan";
 import { countText } from "@/shared/voices";
@@ -104,11 +105,7 @@ function clearFilters() {
           <p v-if="knownFor" class="font-mono text-xs sm:text-[0.8125rem] text-fg-subtle">
             {{ knownFor }}
           </p>
-          <Link
-            v-if="voice"
-            :href="`/voices/${voice.slug}`"
-            class="self-start rounded font-mono text-xs sm:text-[0.8125rem] text-accent hover:underline underline-offset-3 focus-ring"
-          >
+          <Link v-if="voice" :href="`/voices/${voice.slug}`" class="accent-link self-start">
             {{ voiceText }}
           </Link>
         </div>
@@ -144,12 +141,15 @@ function clearFilters() {
         :clamped="clamped"
       />
 
-      <p v-if="filtered && !shownSections.length" class="font-mono text-sm text-fg-muted">
-        nothing matches these filters.
-        <button type="button" class="text-accent hover:underline" @click="clearFilters">
-          clear
-        </button>
-      </p>
+      <EmptyState
+        v-if="filtered && !shownSections.length"
+        icon="i-lucide:list-filter"
+        title="nothing matches these filters"
+      >
+        <template #actions>
+          <button type="button" class="btn" @click="clearFilters">clear filters</button>
+        </template>
+      </EmptyState>
     </div>
   </main>
 </template>

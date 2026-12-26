@@ -5,6 +5,7 @@ import type { Props } from "./[slug].server";
 import CompanyFilterNav from "@/components/company/CompanyFilterNav.vue";
 import CompanyHeader from "@/components/company/CompanyHeader.vue";
 import CompanyTitles from "@/components/company/CompanyTitles.vue";
+import EmptyState from "@/components/ui/EmptyState.vue";
 import { companyLabel, companySlug, type CompanyFilter } from "@/shared/company";
 
 const props = defineProps<Props>();
@@ -29,24 +30,18 @@ function filterHref(filter: CompanyFilter) {
         <span class="text-xs text-fg-subtle">sorted by popularity</span>
       </div>
 
-      <div
-        v-if="failed"
-        class="flex flex-col items-center gap-3 rounded-lg border border-dashed border-border px-5 py-7 text-center"
-      >
-        <p class="text-sm text-fg">couldn't reach TMDB</p>
-        <a :href="filterHref(filter)" class="btn">try again</a>
-      </div>
+      <EmptyState v-if="failed" icon="i-lucide:cloud-alert" title="couldn't reach TMDB">
+        <template #actions>
+          <a :href="filterHref(filter)" class="btn">try again</a>
+        </template>
+      </EmptyState>
 
-      <div
-        v-else-if="titles.length === 0"
-        class="flex flex-col items-center gap-3.5 rounded-lg border border-dashed border-border px-5 py-12 text-center"
-      >
-        <p class="text-sm text-fg">no titles</p>
-        <p class="max-w-[26ch] text-xs leading-normal text-fg-subtle">
-          TMDB has no {{ emptyNoun }} for this {{ companyLabel(company.kind) }}.
-        </p>
-        <Link v-if="filter !== 'all'" :href="filterHref('all')" class="btn">show all</Link>
-      </div>
+      <EmptyState v-else-if="titles.length === 0" icon="i-lucide:film" title="no titles">
+        TMDB has no {{ emptyNoun }} for this {{ companyLabel(company.kind) }}.
+        <template v-if="filter !== 'all'" #actions>
+          <Link :href="filterHref('all')" class="btn">show all</Link>
+        </template>
+      </EmptyState>
 
       <CompanyTitles
         v-else

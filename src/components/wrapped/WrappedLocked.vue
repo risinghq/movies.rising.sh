@@ -1,17 +1,15 @@
 <script setup lang="ts">
+import EmptyState from "@/components/ui/EmptyState.vue";
+import PageTitle from "@/components/ui/PageTitle.vue";
+
 const props = defineProps<{ year: number; displayName: string }>();
 </script>
 
 <template>
-  <section
-    class="flex flex-col items-center gap-4 rounded-2xl border border-border bg-bg-subtle px-6 py-16 text-center"
-  >
-    <span class="i-lucide:lock h-8 w-8 text-fg-subtle" aria-hidden="true" />
-    <h1 class="text-2xl sm:text-3xl font-mono font-bold">
-      {{ props.displayName }}'s {{ props.year }} wrapped
-    </h1>
-    <p class="max-w-md text-sm text-fg-muted leading-relaxed">
-      This recap unlocks on December 1, once the year is complete enough to share. Check back then.
-    </p>
+  <section class="flex flex-col gap-4">
+    <PageTitle>{{ props.displayName }}'s {{ props.year }} wrapped</PageTitle>
+    <EmptyState icon="i-lucide:lock" title="it opens on December 1">
+      by then the year is complete enough to share.
+    </EmptyState>
   </section>
 </template>

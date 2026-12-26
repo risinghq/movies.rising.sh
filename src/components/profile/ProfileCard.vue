@@ -1,13 +1,19 @@
 <script setup lang="ts">
+import { computed } from "vue";
 import type { ProfileCardModel } from "@/domain/profile-card";
 import ProfileHeader from "@/components/identity/ProfileHeader.vue";
-import ProfileSection from "@/components/identity/ProfileSection.vue";
+import EmptyState from "@/components/ui/EmptyState.vue";
+import PageSection from "@/components/ui/PageSection.vue";
 import ProfileStatStrip from "./ProfileStatStrip.vue";
 import ProfileFavorites from "./ProfileFavorites.vue";
 import ProfileActivityHeatmap from "./ProfileActivityHeatmap.vue";
 import ProfileActivityFeed from "./ProfileActivityFeed.vue";
 
 const props = defineProps<{ card: ProfileCardModel; owner: boolean }>();
+
+const activity = computed(() => props.card.activity);
+const activeThisYear = computed(() => activity.value.calendar.some((day) => day.count > 0));
+const hasRecent = computed(() => activity.value.recent.length > 0);
 </script>
 
 <template>
@@ -23,15 +29,16 @@ const props = defineProps<{ card: ProfileCardModel; owner: boolean }>();
 
     <ProfileFavorites :favorites="props.card.favorites" :owner="props.owner" />
 
-    <ProfileSection title="activity">
-      <template #aside>
-        <span class="text-[0.7rem] font-mono text-fg-subtle">last 365 days</span>
-      </template>
-      <ProfileActivityHeatmap :days="props.card.activity.calendar" />
-    </ProfileSection>
+    <PageSection v-if="activeThisYear" title="activity" hint="the last 365 days">
+      <ProfileActivityHeatmap :days="activity.calendar" />
+    </PageSection>
 
-    <ProfileSection title="recent activity">
-      <ProfileActivityFeed :items="props.card.activity.recent" />
-    </ProfileSection>
+    <PageSection v-if="hasRecent" title="recent watches">
+      <ProfileActivityFeed :items="activity.recent" />
+    </PageSection>
+
+    <EmptyState v-if="!activeThisYear && !hasRecent" icon="i-lucide:film" title="no watches yet">
+      <template v-if="props.owner" #default>log a film or an episode, and it shows here.</template>
+    </EmptyState>
   </div>
 </template>

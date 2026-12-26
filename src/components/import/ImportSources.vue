@@ -2,7 +2,8 @@
 import { ref } from "vue";
 import { useRouter } from "@void/vue";
 import ErrorText from "@/components/ui/ErrorText.vue";
-import Input from "@/components/ui/Input.vue";
+import PageSection from "@/components/ui/PageSection.vue";
+import TextField from "@/components/ui/TextField.vue";
 import ImportSourceCard from "@/components/import/ImportSourceCard.vue";
 import { connectSource, importMessage, scanAnilist, scanExport } from "@/composables/useImportApi";
 import type { ConnectedSource, FileSource } from "@/shared/import";
@@ -100,8 +101,10 @@ async function upload(source: FileSource, event: Event) {
 </script>
 
 <template>
-  <section class="flex flex-col gap-3">
-    <h2 class="text-xs font-mono text-fg-subtle uppercase tracking-wider">bring your history</h2>
+  <PageSection
+    title="choose a source"
+    hint="nothing is written to your library until you review it."
+  >
     <ul class="grid grid-cols-1 gap-3 sm:grid-cols-2">
       <ImportSourceCard
         v-for="source in CONNECTED"
@@ -122,13 +125,15 @@ async function upload(source: FileSource, event: Event) {
         <template #note>
           the list must be public. AniList keeps no episode dates, so episodes arrive undated.
         </template>
-        <form class="flex items-center gap-2" @submit.prevent="readAnilist">
-          <Input
+        <form class="flex items-end gap-2" @submit.prevent="readAnilist">
+          <TextField
+            id="anilist-name"
             v-model="anilistName"
-            class="h-11 min-w-0 flex-1 sm:h-9"
-            placeholder="username"
-            aria-label="AniList username"
+            class="w-full"
+            label="AniList username"
+            type="text"
             autocomplete="off"
+            autocapitalize="none"
             spellcheck="false"
             required
             :disabled="busy !== null"
@@ -146,12 +151,9 @@ async function upload(source: FileSource, event: Event) {
         :brings="source.brings"
       >
         <template #note>
-          <a
-            :href="source.href"
-            target="_blank"
-            rel="noopener"
-            class="text-accent hover:underline"
-            >{{ source.exportLink }}</a
+          <a :href="source.href" target="_blank" rel="noopener" class="accent-link">{{
+            source.exportLink
+          }}</a
           >, {{ source.thenChoose }}
         </template>
         <label
@@ -183,6 +185,5 @@ async function upload(source: FileSource, event: Event) {
       matching each title to TMDB. a few thousand titles take under a minute.
     </p>
     <ErrorText :message="error" />
-    <p class="text-xs text-fg-subtle">nothing is written to your library until you review it.</p>
-  </section>
+  </PageSection>
 </template>

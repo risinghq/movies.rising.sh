@@ -43,16 +43,10 @@ const { state, doneLabel, action, act } = useResultAction({
       v-if="state === 'done'"
       class="shrink-0 inline-flex items-center gap-1 px-2 py-1 font-mono text-xs text-fg-subtle"
     >
-      <span class="i-lucide:check w-3.5 h-3.5 text-green-500" aria-hidden="true" />
+      <span class="i-lucide:check size-3.5 text-status-completed" aria-hidden="true" />
       {{ doneLabel }}
     </span>
-    <button
-      v-else
-      type="button"
-      class="shrink-0 inline-flex items-center gap-1 rounded-md border border-border bg-bg-subtle px-2.5 py-1 font-mono text-xs text-fg-muted transition-colors hover:border-fg hover:bg-fg hover:text-bg disabled:opacity-60 focus-ring"
-      :disabled="state === 'saving'"
-      @click="act"
-    >
+    <button v-else type="button" class="btn shrink-0" :disabled="state === 'saving'" @click="act">
       <span :class="action.icon" class="w-3.5 h-3.5" aria-hidden="true" />
       {{ state === "saving" ? "..." : action.label }}
     </button>

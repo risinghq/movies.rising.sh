@@ -17,7 +17,7 @@ const sections = computed(() =>
 </script>
 
 <template>
-  <main class="container flex flex-1 flex-col gap-10 pt-4 pb-10 sm:pt-8 sm:pb-16">
+  <main class="page-shell">
     <PageHeader title="explore">
       find your next film through the shows and people who talk about them.
     </PageHeader>

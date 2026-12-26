@@ -3,71 +3,43 @@ import { computed } from "vue";
 import { Link } from "@void/vue";
 import type { WrappedPersonStat } from "@/domain/insights/wrapped";
 import { tmdbImage } from "@/shared/tmdb-image";
-import { formatHours } from "./format";
+import { countText } from "@/shared/voices";
+import { formatMetric } from "./format";
 
 const props = defineProps<{
   actors: WrappedPersonStat[];
   directors: WrappedPersonStat[];
   crew: WrappedPersonStat[];
-  allHref?: string;
 }>();
 
 const sections = computed(() => [
-  { key: "actors", label: "actors", copy: "the faces you kept running into", items: props.actors },
-  {
-    key: "directors",
-    label: "directors + creators",
-    copy: "the voices steering your year",
-    items: props.directors,
-  },
-  { key: "crew", label: "crew", copy: "the names behind the scenes", items: props.crew },
+  { label: "actors", copy: "the faces you kept running into", items: props.actors },
+  { label: "directors + creators", copy: "the voices steering your year", items: props.directors },
+  { label: "crew", copy: "the names behind the scenes", items: props.crew },
 ]);
 
-function personMeta(subtitle: string | null, titleCount: number) {
-  const titles = titleCount === 1 ? "1 title" : `${titleCount} titles`;
-  return subtitle ? `${subtitle} · ${titles}` : titles;
+function personFacts(person: WrappedPersonStat) {
+  return [person.subtitle, countText(person.titleCount, "title")].filter(Boolean).join(" · ");
 }
 </script>
 
 <template>
-  <section class="flex flex-col gap-6 border-b border-border pb-10">
-    <div class="flex flex-col gap-2">
-      <h2 class="text-sm font-mono text-fg-muted">the people behind your year</h2>
-      <p class="text-sm text-fg-subtle">
-        Ranked by how much watch time flowed through each title’s key cast and crew.
-      </p>
-      <Link
-        v-if="props.allHref"
-        :href="props.allHref"
-        class="w-fit text-sm font-mono text-accent hover:underline"
-      >
-        see everyone →
-      </Link>
-    </div>
+  <div class="grid gap-8 font-mono xl:grid-cols-3">
+    <section v-for="section in sections" :key="section.label" class="flex min-w-0 flex-col gap-4">
+      <div class="flex flex-col gap-1">
+        <h3 class="text-sm text-fg">{{ section.label }}</h3>
+        <p class="text-xs text-fg-subtle">{{ section.copy }}</p>
+      </div>
 
-    <div class="grid gap-8 xl:grid-cols-3">
-      <div v-for="section in sections" :key="section.key" class="flex flex-col gap-4">
-        <div class="flex flex-col gap-1">
-          <h3 class="text-sm font-mono text-fg">{{ section.label }}</h3>
-          <p class="text-[0.7rem] font-mono text-fg-subtle">{{ section.copy }}</p>
-        </div>
-
-        <div
-          v-if="section.items.length > 0"
-          class="flex flex-col divide-y divide-border rounded-lg border border-border bg-bg-subtle"
-        >
-          <div
-            v-for="(person, index) in section.items"
-            :key="person.personId"
-            class="grid grid-cols-[auto_2.75rem_minmax(0,1fr)_auto] items-center gap-3 px-4 py-3"
+      <ol v-if="section.items.length > 0" class="panel">
+        <li v-for="(person, index) in section.items" :key="person.personId">
+          <Link
+            :href="`/person/${person.slug}`"
+            class="group grid grid-cols-[1rem_2.75rem_minmax(0,1fr)_auto] items-center gap-3 px-4 py-3 focus-ring focus-visible:ring-inset"
           >
-            <span class="text-[0.7rem] font-mono text-fg-subtle">{{ index + 1 }}</span>
-
-            <Link
-              :href="`/person/${person.slug}`"
-              class="h-11 w-11 overflow-hidden rounded-lg bg-bg-elevated"
-              tabindex="-1"
-              aria-hidden="true"
+            <span class="text-xs text-fg-subtle tabular-nums">{{ index + 1 }}</span>
+            <span
+              class="grid size-11 place-items-center overflow-hidden rounded-full bg-bg-elevated text-fg-subtle"
             >
               <img
                 v-if="person.profilePath"
@@ -75,41 +47,23 @@ function personMeta(subtitle: string | null, titleCount: number) {
                 alt=""
                 loading="lazy"
                 decoding="async"
-                class="h-full w-full object-cover"
+                class="size-full object-cover"
               />
-              <div v-else class="flex h-full w-full items-center justify-center text-fg-subtle">
-                <span class="i-lucide:user h-4 w-4" aria-hidden="true" />
-              </div>
-            </Link>
-
-            <div class="min-w-0 flex flex-col gap-0.5">
-              <Link
-                :href="`/person/${person.slug}`"
-                class="truncate text-sm font-mono text-fg transition-colors hover:text-accent"
-              >
+              <span v-else class="i-lucide:user size-4" aria-hidden="true" />
+            </span>
+            <span class="flex min-w-0 flex-col gap-0.5">
+              <span class="truncate text-sm text-fg transition-colors group-hover:text-accent">
                 {{ person.name }}
-              </Link>
-              <span class="truncate text-[0.7rem] font-mono text-fg-subtle">
-                {{ personMeta(person.subtitle, person.titleCount) }}
               </span>
-            </div>
-
-            <div class="text-right">
-              <div class="text-sm font-mono text-fg">{{ formatHours(person.minutes) }}</div>
-              <div class="text-[0.65rem] font-mono text-fg-subtle">
-                {{ person.watchCount }} watches
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div
-          v-else
-          class="rounded-lg border border-dashed border-border px-4 py-6 text-sm font-mono text-fg-subtle"
-        >
-          No {{ section.label }} ranked yet.
-        </div>
-      </div>
-    </div>
-  </section>
+              <span class="truncate text-xs text-fg-subtle">{{ personFacts(person) }}</span>
+            </span>
+            <span class="text-right text-xs text-fg-subtle">
+              {{ formatMetric(person.minutes, person.watchCount) }}
+            </span>
+          </Link>
+        </li>
+      </ol>
+      <p v-else class="panel-empty">nobody here yet.</p>
+    </section>
+  </div>
 </template>

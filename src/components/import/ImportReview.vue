@@ -2,10 +2,12 @@
 import { computed, ref } from "vue";
 import { useRouter } from "@void/vue";
 import ErrorText from "@/components/ui/ErrorText.vue";
-import SettingsSection from "@/components/settings/SettingsSection.vue";
+import PageSection from "@/components/ui/PageSection.vue";
+import PanelSection from "@/components/ui/PanelSection.vue";
 import { discardImport, importMessage, startImport } from "@/composables/useImportApi";
+import { dayText } from "@/shared/dates";
 import type { ImportSummary } from "@/shared/import";
-import { formatCount, formatDay, skippedLabel } from "./format";
+import { formatCount, skippedLabel } from "./format";
 
 const props = defineProps<{ id: string; sourceName: string; summary: ImportSummary }>();
 const router = useRouter();
@@ -90,7 +92,7 @@ async function discard() {
       </p>
     </section>
 
-    <SettingsSection
+    <PanelSection
       v-if="days.length"
       title="plays marked in bulk"
       hint="on these days many plays were marked at once, which usually means a backfill rather than real watch dates. a checked day imports its plays as watched without a date, so they count toward progress but stay out of your heatmap and recaps."
@@ -106,7 +108,7 @@ async function discard() {
           :checked="undated.has(day.day)"
           @change="toggle(day.day)"
         />
-        <span class="font-mono text-sm text-fg">{{ formatDay(day.day) }}</span>
+        <span class="font-mono text-sm text-fg">{{ dayText(day.day) }}</span>
         <span class="ms-auto text-xs font-mono text-fg-subtle">
           {{ formatCount(day.plays, "play", "plays") }}
         </span>
@@ -119,15 +121,16 @@ async function discard() {
       >
         {{ showAllDays ? "show fewer" : `show all ${days.length} days` }}
       </button>
-    </SettingsSection>
+    </PanelSection>
 
-    <section v-if="skipped.length" class="flex flex-col gap-1">
-      <h2 class="text-xs font-mono text-fg-subtle uppercase tracking-wider">not imported</h2>
-      <p class="text-sm text-fg-muted">{{ skipped.join(" · ") }}</p>
-      <p v-if="ratingsSkipped" class="text-xs text-fg-subtle">
-        scores here belong to whole titles, so episode and season ratings stay behind.
-      </p>
-    </section>
+    <PageSection v-if="skipped.length" title="not imported">
+      <div class="flex flex-col gap-1">
+        <p class="text-sm text-fg-muted">{{ skipped.join(" · ") }}</p>
+        <p v-if="ratingsSkipped" class="text-xs text-fg-subtle">
+          scores here belong to whole titles, so episode and season ratings stay behind.
+        </p>
+      </div>
+    </PageSection>
 
     <div class="flex flex-wrap items-center gap-3">
       <button type="button" class="btn-primary" :disabled="pending !== null" @click="start">

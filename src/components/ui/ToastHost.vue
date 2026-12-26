@@ -9,8 +9,8 @@ const icons: Record<ToastTone, string> = {
   info: "i-lucide:info",
 };
 const iconColor: Record<ToastTone, string> = {
-  success: "text-green-500",
-  error: "text-red-400",
+  success: "text-status-completed",
+  error: "text-danger",
   info: "text-accent",
 };
 

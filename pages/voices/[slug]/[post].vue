@@ -7,6 +7,7 @@ import PageTitle from "@/components/ui/PageTitle.vue";
 import HostList from "@/components/voices/HostList.vue";
 import MentionCard from "@/components/voices/MentionCard.vue";
 import PostFilm from "@/components/voices/PostFilm.vue";
+import { dayText } from "@/shared/dates";
 import { countText, minutesText } from "@/shared/voices";
 
 const props = defineProps<Props>();
@@ -28,7 +29,7 @@ const details = computed(() =>
   [
     countText(props.titles.length, "title"),
     props.post.durationSeconds ? minutesText(props.post.durationSeconds) : null,
-    props.post.publishedOn,
+    props.post.publishedOn ? dayText(props.post.publishedOn) : null,
   ]
     .filter(Boolean)
     .join(" · "),
@@ -36,15 +37,14 @@ const details = computed(() =>
 </script>
 
 <template>
-  <main class="container flex flex-1 flex-col gap-10 pt-4 pb-10 font-mono sm:pt-8 sm:pb-16">
+  <main class="page-shell font-mono">
     <header class="flex flex-col gap-1.5 sm:gap-2">
       <Link :href="`/voices/${voice.slug}`" class="self-start text-xs quiet-link rounded">
         {{ voice.name }}
       </Link>
       <PageTitle>{{ post.title }}</PageTitle>
-      <p class="flex flex-wrap gap-x-2 text-xs text-fg-subtle">
+      <p class="flex flex-wrap gap-x-3 gap-y-1 text-xs text-fg-subtle">
         <span>{{ details }}</span>
-        <span aria-hidden="true">·</span>
         <a :href="post.url" class="quiet-link rounded underline underline-offset-2">
           full episode
         </a>
