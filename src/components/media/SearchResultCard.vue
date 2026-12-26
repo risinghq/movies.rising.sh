@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { watch } from "vue";
-import MediaCard from "@/components/media/MediaCard.vue";
+import CardAction from "./CardAction.vue";
+import MediaCard from "./MediaCard.vue";
 import { useResultAction } from "@/composables/useResultAction";
 import type { MediaRef } from "@/shared/tracking";
 
@@ -39,31 +40,22 @@ watch(state, (next) => {
     :vote-average="voteAverage"
     :slug="slug"
   >
-    <template #poster-action>
+    <template #action>
       <span
         v-if="state === 'done'"
-        class="flex h-7 items-center gap-1 rounded-full border border-border bg-bg/80 px-2 font-mono text-[0.65rem] text-fg-muted backdrop-blur-sm"
-        :title="doneLabel"
+        class="inline-flex items-center gap-1 text-[0.65rem] text-fg-muted"
       >
-        <span class="i-lucide:check w-3 h-3 text-green-500" aria-hidden="true" />
+        <span class="i-lucide:check size-3 flex-none text-accent" aria-hidden="true" />
         {{ doneLabel }}
       </span>
-      <button
+      <CardAction
         v-else
-        type="button"
-        class="flex h-7 w-7 items-center justify-center rounded-full border border-border bg-bg/80 text-fg-muted backdrop-blur-sm transition-colors hover:border-fg hover:bg-fg hover:text-bg disabled:opacity-40 focus-ring"
-        :disabled="state === 'saving'"
-        :aria-label="action.label"
-        :title="action.label"
+        :icon="action.icon"
+        :label="`${action.label}: ${title}`"
+        :busy="state === 'saving'"
         @click="act"
-      >
-        <span
-          :class="state === 'saving' ? 'i-lucide:loader-circle animate-spin' : action.icon"
-          class="w-3.5 h-3.5"
-          aria-hidden="true"
-        />
-      </button>
+      />
     </template>
-    <template #action><slot name="note" /></template>
+    <template #note><slot name="note" /></template>
   </MediaCard>
 </template>

@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { computed, ref } from "vue";
+import CardAction from "./CardAction.vue";
 import MediaCard from "./MediaCard.vue";
 import { logWatch } from "@/composables/useMediaActions";
 
@@ -53,40 +54,24 @@ async function bump() {
     :vote-average="voteAverage"
     :slug="slug"
   >
-    <!-- Progress replaces the type marker because the counter identifies a show. -->
-    <template #overlay>
-      <span
-        v-if="progress"
-        class="text-[0.6rem] font-mono px-1.5 py-0.5 rounded-md border border-border/50 bg-bg/75 backdrop-blur-sm text-fg-muted"
-      >
-        {{ progress }}
-      </span>
+    <!-- A counter already says that this is a show. -->
+    <template v-if="progress" #meta>
+      <span class="tabular-nums">{{ progress }}</span>
     </template>
 
-    <template #poster-action>
-      <span
-        v-if="completed"
-        class="flex h-7 w-7 items-center justify-center rounded-full border border-border bg-bg/80 backdrop-blur-sm"
-        aria-label="watched"
-      >
-        <span class="i-lucide:check w-3.5 h-3.5 text-green-500" aria-hidden="true" />
+    <template #action>
+      <span v-if="completed" class="inline-flex items-center gap-1 text-[0.65rem] text-fg-muted">
+        <span class="i-lucide:check size-3 flex-none text-accent" aria-hidden="true" />
+        watched
       </span>
-      <button
+      <CardAction
         v-else
-        type="button"
-        class="flex h-7 w-7 items-center justify-center rounded-full border border-border bg-bg/80 text-fg-muted backdrop-blur-sm transition-colors hover:border-fg hover:bg-fg hover:text-bg disabled:opacity-40 focus-ring"
-        :disabled="saving || (mediaType === 'show' && atEnd)"
-        :aria-label="mediaType === 'show' ? 'log next episode' : 'mark watched'"
+        :icon="mediaType === 'show' ? 'i-lucide:plus' : 'i-lucide:eye'"
+        :label="`${mediaType === 'show' ? 'log next episode' : 'mark watched'}: ${title}`"
+        :busy="saving"
+        :disabled="mediaType === 'show' && atEnd"
         @click="bump"
-      >
-        <span
-          :class="mediaType === 'show' ? 'i-lucide:plus' : 'i-lucide:eye'"
-          class="w-3.5 h-3.5"
-          aria-hidden="true"
-        />
-      </button>
+      />
     </template>
-
-    <template #meta />
   </MediaCard>
 </template>

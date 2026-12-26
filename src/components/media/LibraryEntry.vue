@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { computed } from "vue";
+import CardAction from "./CardAction.vue";
 import MediaCard from "./MediaCard.vue";
 import MediaRowLink from "./MediaRowLink.vue";
 import type { MediaLayout } from "@/composables/useLayoutPreference";
@@ -75,6 +76,10 @@ const logTitle = computed(() =>
 );
 const logIcon = computed(() => (isShow.value ? "i-lucide:plus" : "i-lucide:eye"));
 
+function logOnce() {
+  if (!saving.value) logWatch();
+}
+
 async function onStatusChange(e: Event) {
   const target = e.target as HTMLSelectElement;
   const saved = await setStatus(target.value as LibraryStatus);
@@ -92,36 +97,24 @@ async function onStatusChange(e: Event) {
     :vote-average="voteAverage"
     :slug="slug"
   >
-    <template #overlay>
-      <span
-        class="flex items-center gap-1.5 text-[0.6rem] font-mono lowercase px-1.5 py-0.5 rounded-md bg-bg/75 backdrop-blur-sm text-fg-muted"
-      >
-        <span class="w-1.5 h-1.5 rounded-full" :class="statusDot" aria-hidden="true" />
+    <template #meta>
+      <span class="inline-flex items-center gap-1.5 text-fg-muted">
+        <span class="size-1.5 rounded-full" :class="statusDot" aria-hidden="true" />
         {{ status }}
       </span>
+      <span v-if="progress" class="tabular-nums">{{ progress }}</span>
+      <span v-else-if="year">{{ year }}</span>
+      <span v-if="scoreText" title="your rating">{{ scoreText }}</span>
     </template>
 
-    <template #poster-action>
-      <button
-        type="button"
-        class="flex h-7 w-7 items-center justify-center rounded-full border border-border bg-bg/80 text-fg-muted backdrop-blur-sm opacity-0 transition group-hover:opacity-100 focus-visible:opacity-100 [@media(hover:none)]:opacity-100 hover:border-fg hover:bg-fg hover:text-bg disabled:opacity-40 focus-ring"
-        :disabled="saving || !logAvailable"
-        :aria-label="logLabel"
-        :title="logTitle"
-        @click="logWatch"
-      >
-        <span :class="logIcon" class="w-3.5 h-3.5" aria-hidden="true" />
-      </button>
-    </template>
-
-    <template #meta>
-      <div class="flex items-center gap-2 text-xs font-mono text-fg-subtle">
-        <span v-if="progress">{{ progress }}</span>
-        <span v-else-if="year">{{ year }}</span>
-        <span v-if="scoreText" class="ml-auto text-fg-muted" title="your rating">{{
-          scoreText
-        }}</span>
-      </div>
+    <template #action>
+      <CardAction
+        :icon="logIcon"
+        :label="`${logTitle}: ${title}`"
+        :busy="saving"
+        :disabled="!logAvailable"
+        @click="logOnce"
+      />
     </template>
   </MediaCard>
 

@@ -1,20 +1,22 @@
 <script setup lang="ts">
 import type { Props as VoicePage } from "../../../pages/voices/[slug]/index.server";
 import MediaCollection from "@/components/media/MediaCollection.vue";
+import SectionTitle from "@/components/ui/SectionTitle.vue";
 import MentionCard from "./MentionCard.vue";
 import PostDetails from "./PostDetails.vue";
 
+/** A person's list: one long grid, where a show has a row for each episode. */
 defineProps<{ post: VoicePage["posts"][number] }>();
 </script>
 
 <template>
-  <section class="flex flex-col gap-3">
+  <section class="flex flex-col gap-4">
     <header class="flex flex-col gap-1">
-      <h2 class="text-sm leading-snug">
-        <a :href="post.url" class="rounded text-fg hover:text-accent transition-colors focus-ring">
+      <SectionTitle>
+        <a :href="post.url" class="rounded transition-colors hover:text-accent focus-ring">
           {{ post.title }}
         </a>
-      </h2>
+      </SectionTitle>
       <PostDetails
         :featuring="post.featuring"
         :published-by="post.publishedBy"

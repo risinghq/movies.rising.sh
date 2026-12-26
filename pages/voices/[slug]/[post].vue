@@ -3,6 +3,7 @@ import { computed, ref } from "vue";
 import { Link } from "@void/vue";
 import type { Props } from "./[post].server";
 import MediaCollection from "@/components/media/MediaCollection.vue";
+import PageTitle from "@/components/ui/PageTitle.vue";
 import HostList from "@/components/voices/HostList.vue";
 import MentionCard from "@/components/voices/MentionCard.vue";
 import PostFilm from "@/components/voices/PostFilm.vue";
@@ -35,14 +36,12 @@ const details = computed(() =>
 </script>
 
 <template>
-  <main class="container w-full flex-1 flex flex-col gap-10 py-8 font-mono sm:py-12">
-    <header class="flex flex-col gap-3">
+  <main class="container flex flex-1 flex-col gap-10 pt-4 pb-10 font-mono sm:pt-8 sm:pb-16">
+    <header class="flex flex-col gap-1.5 sm:gap-2">
       <Link :href="`/voices/${voice.slug}`" class="self-start text-xs quiet-link rounded">
         {{ voice.name }}
       </Link>
-      <h1 class="text-xl font-semibold leading-tight text-fg sm:text-[1.75rem]">
-        {{ post.title }}
-      </h1>
+      <PageTitle>{{ post.title }}</PageTitle>
       <p class="flex flex-wrap gap-x-2 text-xs text-fg-subtle">
         <span>{{ details }}</span>
         <span aria-hidden="true">·</span>
