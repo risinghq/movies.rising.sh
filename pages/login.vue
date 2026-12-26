@@ -2,9 +2,12 @@
 import { computed, ref } from "vue";
 import { auth } from "void/client";
 import { useRouter } from "@void/vue";
+import AuthPage from "@/components/auth/AuthPage.vue";
 import ForgotPasswordForm from "@/components/auth/ForgotPasswordForm.vue";
 import PasskeySignIn from "@/components/auth/PasskeySignIn.vue";
 import UsernameField from "@/components/auth/UsernameField.vue";
+import ErrorText from "@/components/ui/ErrorText.vue";
+import TextField from "@/components/ui/TextField.vue";
 import type { Props } from "./login.server";
 
 const props = defineProps<Props>();
@@ -13,13 +16,30 @@ const email = ref("");
 const password = ref("");
 const name = ref("");
 const username = ref("");
-const mode = ref<"signin" | "signup" | "forgot">("signin");
+const mode = ref<"signin" | "signup" | "forgot">(props.isNew ? "signup" : "signin");
 const error = ref("");
 const loading = ref(false);
-const submitLabel = computed(() => {
-  if (loading.value) return "...";
-  return mode.value === "signup" ? "create account" : "sign in";
-});
+
+const look = computed(() =>
+  mode.value === "signup"
+    ? {
+        title: "create an account",
+        submit: "create account",
+        question: "already have one?",
+        other: { mode: "signin", label: "sign in" } as const,
+      }
+    : {
+        title: "sign in",
+        submit: "sign in",
+        question: "new here?",
+        other: { mode: "signup", label: "create an account" } as const,
+      },
+);
+
+function show(next: "signin" | "signup" | "forgot") {
+  error.value = "";
+  mode.value = next;
+}
 
 // Better Auth client calls resolve to `{ data, error }` and may also throw.
 async function unwrap(call: Promise<{ error?: { message?: string } | null }>) {
@@ -56,96 +76,62 @@ async function submit() {
 </script>
 
 <template>
-  <!-- Top-aligned: sign up adds fields, and the tabs must not move. -->
-  <main class="container flex justify-center py-8 sm:py-12">
-    <ForgotPasswordForm v-if="mode === 'forgot'" class="w-full max-w-sm" @back="mode = 'signin'" />
+  <ForgotPasswordForm v-if="mode === 'forgot'" @back="show('signin')" />
 
-    <div v-else class="w-full max-w-sm flex flex-col gap-6">
-      <div class="flex p-1 rounded-xl bg-bg-subtle border border-border gap-1">
-        <button
-          type="button"
-          class="flex-1 py-2 rounded-lg text-sm font-mono transition-all duration-150"
-          :class="
-            mode === 'signin' ? 'bg-bg-elevated text-fg shadow-sm' : 'text-fg-muted hover:text-fg'
-          "
-          @click="mode = 'signin'"
-        >
-          sign in
-        </button>
-        <button
-          type="button"
-          class="flex-1 py-2 rounded-lg text-sm font-mono transition-all duration-150"
-          :class="
-            mode === 'signup' ? 'bg-bg-elevated text-fg shadow-sm' : 'text-fg-muted hover:text-fg'
-          "
-          @click="mode = 'signup'"
-        >
-          sign up
-        </button>
-      </div>
+  <AuthPage v-else :title="look.title">
+    <template #intro>
+      {{ look.question }}
+      <button type="button" class="accent-link text-[1em]" @click="show(look.other.mode)">
+        {{ look.other.label }}
+      </button>
+    </template>
 
-      <form class="flex flex-col gap-4" @submit.prevent="submit">
-        <div class="flex flex-col gap-3">
-          <UsernameField v-if="mode === 'signup'" v-model="username" />
-
-          <div v-if="mode === 'signup'" class="flex flex-col gap-1.5">
-            <label class="text-xs font-mono text-fg-muted" for="name">name</label>
-            <input
-              id="name"
-              v-model="name"
-              type="text"
-              placeholder="optional"
-              class="bg-bg-elevated border border-border rounded-lg px-3 py-2.5 text-sm text-fg placeholder:text-fg-subtle outline-none focus:border-accent/50 transition-colors font-mono"
-            />
-          </div>
-
-          <div class="flex flex-col gap-1.5">
-            <label class="text-xs font-mono text-fg-muted" for="email">email</label>
-            <input
-              id="email"
-              v-model="email"
-              type="email"
-              required
-              placeholder="you@example.com"
-              class="bg-bg-elevated border border-border rounded-lg px-3 py-2.5 text-sm text-fg placeholder:text-fg-subtle outline-none focus:border-accent/50 transition-colors font-mono"
-            />
-          </div>
-
-          <div class="flex flex-col gap-1.5">
-            <label class="text-xs font-mono text-fg-muted" for="password">password</label>
-            <input
-              id="password"
-              v-model="password"
-              type="password"
-              required
-              minlength="8"
-              placeholder="••••••••"
-              class="bg-bg-elevated border border-border rounded-lg px-3 py-2.5 text-sm text-fg placeholder:text-fg-subtle outline-none focus:border-accent/50 transition-colors font-mono"
-            />
-          </div>
-        </div>
-
-        <p v-if="error" class="text-sm text-red-400 font-mono">{{ error }}</p>
-
-        <button
-          type="submit"
-          class="w-full py-2.5 rounded-lg border border-accent/40 bg-accent/10 text-fg font-mono text-sm hover:bg-accent/15 transition-colors disabled:opacity-40"
-          :disabled="loading"
-        >
-          {{ submitLabel }}
-        </button>
-      </form>
-
-      <template v-if="mode === 'signin'">
-        <PasskeySignIn :next="next" />
-        <button
-          type="button"
-          class="self-center text-xs font-mono text-fg-muted hover:text-fg transition-colors"
-          @click="mode = 'forgot'"
-        >
-          forgot password?
-        </button>
+    <form class="flex flex-col gap-4" @submit.prevent="submit">
+      <template v-if="mode === 'signup'">
+        <UsernameField v-model="username" />
+        <TextField
+          id="name"
+          v-model="name"
+          label="name"
+          type="text"
+          placeholder="optional"
+          autocomplete="name"
+        />
       </template>
+      <TextField
+        id="email"
+        v-model="email"
+        label="email"
+        type="email"
+        required
+        placeholder="you@example.com"
+        autocomplete="email"
+      />
+      <TextField
+        id="password"
+        v-model="password"
+        label="password"
+        type="password"
+        required
+        minlength="8"
+        :autocomplete="mode === 'signup' ? 'new-password' : 'current-password'"
+      />
+
+      <ErrorText :message="error" />
+      <button type="submit" class="btn-primary w-full" :disabled="loading">
+        {{ loading ? "..." : look.submit }}
+      </button>
+    </form>
+
+    <div v-if="mode === 'signin'" class="flex flex-col gap-2">
+      <PasskeySignIn :next="next" />
+      <button
+        type="button"
+        class="min-h-11 self-center rounded font-mono text-xs quiet-link"
+        @click="show('forgot')"
+      >
+        forgot password?
+      </button>
     </div>
-  </main>
+  </AuthPage>
 </template>

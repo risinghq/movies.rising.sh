@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { ref } from "vue";
 import { useRouter } from "@void/vue";
-import Btn from "@/components/ui/Btn.vue";
+import ErrorText from "@/components/ui/ErrorText.vue";
 import { importMessage, undoImport } from "@/composables/useImportApi";
 
 const props = defineProps<{ id: string }>();
@@ -25,13 +25,14 @@ async function undo() {
 
 <template>
   <div class="flex flex-col gap-2">
-    <Btn class="self-start" classicon="i-lucide:undo-2" :disabled="undoing" @click="undo">
+    <button type="button" class="btn self-start" :disabled="undoing" @click="undo">
+      <span class="i-lucide:undo-2 size-4" aria-hidden="true" />
       {{ undoing ? "undoing..." : "undo import" }}
-    </Btn>
+    </button>
     <p class="text-xs text-fg-subtle">
       undo removes the titles, plays and scores this import added. a title you already had keeps the
       changes made to it.
     </p>
-    <p v-if="error" role="alert" class="text-xs text-red-400 font-mono">{{ error }}</p>
+    <ErrorText :message="error" />
   </div>
 </template>

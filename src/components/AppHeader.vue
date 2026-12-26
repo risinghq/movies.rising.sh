@@ -51,7 +51,7 @@ const showMobileMenu = ref(false);
         <Link
           v-else
           href="/login"
-          class="h-8 inline-flex items-center px-3 rounded-md text-sm text-fg hover:bg-fg/6 transition-colors focus-ring"
+          class="h-8 inline-flex items-center px-3 rounded-md font-mono text-sm text-fg hover:bg-fg/6 transition-colors focus-ring"
         >
           sign in
         </Link>

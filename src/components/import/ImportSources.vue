@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { ref } from "vue";
 import { useRouter } from "@void/vue";
-import Btn from "@/components/ui/Btn.vue";
+import ErrorText from "@/components/ui/ErrorText.vue";
 import Input from "@/components/ui/Input.vue";
 import ImportSourceCard from "@/components/import/ImportSourceCard.vue";
 import { connectSource, importMessage, scanAnilist, scanExport } from "@/composables/useImportApi";
@@ -102,7 +102,7 @@ async function upload(source: FileSource, event: Event) {
 <template>
   <section class="flex flex-col gap-3">
     <h2 class="text-xs font-mono text-fg-subtle uppercase tracking-wider">bring your history</h2>
-    <ul class="grid gap-3 sm:grid-cols-2">
+    <ul class="grid grid-cols-1 gap-3 sm:grid-cols-2">
       <ImportSourceCard
         v-for="source in CONNECTED"
         :key="source.id"
@@ -110,15 +110,10 @@ async function upload(source: FileSource, event: Event) {
         :brings="source.brings"
       >
         <template v-if="source.note" #note>{{ source.note }}</template>
-        <Btn
-          variant="primary"
-          size="sm"
-          classicon="i-lucide:plug"
-          :disabled="busy !== null"
-          @click="connect(source.id)"
-        >
+        <button type="button" class="btn" :disabled="busy !== null" @click="connect(source.id)">
+          <span class="i-lucide:plug size-4" aria-hidden="true" />
           {{ busy === source.id ? "opening..." : `connect ${source.name}` }}
-        </Btn>
+        </button>
       </ImportSourceCard>
       <ImportSourceCard
         name="AniList"
@@ -130,24 +125,18 @@ async function upload(source: FileSource, event: Event) {
         <form class="flex items-center gap-2" @submit.prevent="readAnilist">
           <Input
             v-model="anilistName"
-            class="min-w-0 flex-1"
-            size="sm"
-            placeholder="AniList username"
+            class="h-11 min-w-0 flex-1 sm:h-9"
+            placeholder="username"
             aria-label="AniList username"
             autocomplete="off"
             spellcheck="false"
             required
             :disabled="busy !== null"
           />
-          <Btn
-            type="submit"
-            variant="primary"
-            size="sm"
-            classicon="i-lucide:list-video"
-            :disabled="busy !== null"
-          >
+          <button type="submit" class="btn" :disabled="busy !== null">
+            <span class="i-lucide:list-video size-4" aria-hidden="true" />
             {{ busy === "anilist" ? "reading list..." : "read list" }}
-          </Btn>
+          </button>
         </form>
       </ImportSourceCard>
       <ImportSourceCard
@@ -166,8 +155,8 @@ async function upload(source: FileSource, event: Event) {
           >, {{ source.thenChoose }}
         </template>
         <label
-          class="inline-flex items-center gap-2 rounded-lg px-3 py-1.5 text-sm font-mono border border-border text-fg cursor-pointer hover:bg-bg focus-within:outline focus-within:outline-2 focus-within:outline-accent"
-          :class="{ 'pointer-events-none opacity-50': busy !== null }"
+          class="btn cursor-pointer focus-within:(ring-2 ring-fg/50 ring-offset-2)"
+          :class="{ 'pointer-events-none opacity-60': busy !== null }"
         >
           <span
             :class="
@@ -193,7 +182,7 @@ async function upload(source: FileSource, event: Event) {
     <p v-if="busy === 'letterboxd' || busy === 'imdb'" role="status" class="text-xs text-fg-subtle">
       matching each title to TMDB. a few thousand titles take under a minute.
     </p>
-    <p v-if="error" role="alert" class="text-xs text-red-400 font-mono">{{ error }}</p>
+    <ErrorText :message="error" />
     <p class="text-xs text-fg-subtle">nothing is written to your library until you review it.</p>
   </section>
 </template>

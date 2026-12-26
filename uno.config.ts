@@ -7,6 +7,9 @@ import {
   transformerVariantGroup,
 } from "unocss";
 
+const BUTTON =
+  "inline-flex h-11 sm:h-9 shrink-0 items-center justify-center gap-1.5 rounded-md border no-underline transition-colors duration-150 disabled:opacity-60 focus-ring";
+
 export default defineConfig({
   presets: [
     presetWind4(),
@@ -54,6 +57,7 @@ export default defineConfig({
         DEFAULT: "var(--accent)",
         fallback: "var(--accent-muted)",
       },
+      danger: "var(--danger)",
       "logo-tile": "var(--logo-tile)",
       syntax: {
         fn: "var(--syntax-fn)",
@@ -109,20 +113,21 @@ export default defineConfig({
     // Not `link-*`: UnoCSS reads `-` as a variant separator, so `link-subtle`
     // parses as the :link variant of a missing `subtle` utility and emits nothing.
     ["quiet-link", "text-fg-muted hover:text-fg transition-colors duration-200 focus-ring"],
-    // A title or person page's own buttons: text buttons and an icon button
-    // of one height, 44px on a phone.
     [
-      "title-button",
-      "inline-flex h-11 sm:h-8.5 items-center justify-center gap-1.5 rounded-md border border-border px-3.5 font-mono text-[0.8125rem] text-fg no-underline transition-colors duration-150 hover:border-border-hover disabled:opacity-60 focus-ring",
+      "accent-link",
+      "rounded font-mono text-xs text-accent hover:underline underline-offset-3 focus-ring",
+    ],
+    // Every button and button-like link: one height, 44px on a phone. A screen
+    // has at most one `btn-primary`.
+    [
+      "btn",
+      `${BUTTON} border-border px-3.5 font-mono text-[0.8125rem] text-fg hover:border-border-hover`,
     ],
     [
-      "title-icon-button",
-      "inline-flex size-11 sm:size-8.5 items-center justify-center rounded-md border border-border text-fg transition-colors duration-150 hover:border-border-hover disabled:opacity-60 focus-ring",
+      "btn-primary",
+      `${BUTTON} border-transparent bg-fg px-3.5 font-mono text-[0.8125rem] font-semibold text-bg hover:bg-fg/90`,
     ],
-    [
-      "box-action",
-      "flex h-11 items-center rounded-md border border-border bg-bg-subtle px-4 font-mono text-[0.8125rem] text-fg no-underline transition-colors hover:border-border-hover focus-ring sm:h-9",
-    ],
+    ["btn-icon", `${BUTTON} w-11 border-border text-fg hover:border-border-hover sm:w-9`],
     [
       "favorite-caption",
       "text-[0.6875rem] leading-[0.9375rem] font-mono text-fg line-clamp-2 break-words group-hover:text-accent transition-colors",

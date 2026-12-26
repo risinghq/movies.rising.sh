@@ -57,7 +57,7 @@ const quietActions = computed<QuietAction[]>(() =>
       <button
         v-if="view.primaryLabel"
         type="button"
-        class="title-button border-transparent bg-fg text-bg font-semibold transition-[background-color,transform] hover:bg-fg/90 active:scale-97"
+        class="btn-primary"
         :disabled="busy"
         @click="emit('log')"
       >
@@ -66,7 +66,7 @@ const quietActions = computed<QuietAction[]>(() =>
       <button
         v-if="!tracked"
         type="button"
-        class="title-button"
+        class="btn"
         :disabled="busy"
         @click="emit('setStatus', 'planned')"
       >

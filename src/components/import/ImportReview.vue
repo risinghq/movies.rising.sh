@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, ref } from "vue";
 import { useRouter } from "@void/vue";
-import Btn from "@/components/ui/Btn.vue";
+import ErrorText from "@/components/ui/ErrorText.vue";
 import SettingsSection from "@/components/settings/SettingsSection.vue";
 import { discardImport, importMessage, startImport } from "@/composables/useImportApi";
 import type { ImportSummary } from "@/shared/import";
@@ -130,26 +130,17 @@ async function discard() {
     </section>
 
     <div class="flex flex-wrap items-center gap-3">
-      <Btn
-        variant="primary"
-        classicon="i-lucide:download"
-        :disabled="pending !== null"
-        @click="start"
-      >
+      <button type="button" class="btn-primary" :disabled="pending !== null" @click="start">
+        <span class="i-lucide:download size-4" aria-hidden="true" />
         {{ startLabel }}
-      </Btn>
-      <button
-        type="button"
-        class="text-sm font-mono text-fg-muted hover:text-fg disabled:opacity-50"
-        :disabled="pending !== null"
-        @click="discard"
-      >
+      </button>
+      <button type="button" class="btn" :disabled="pending !== null" @click="discard">
         {{ discardLabel }}
       </button>
       <span v-if="undatedPlays" class="text-xs text-fg-subtle">
         {{ formatCount(undatedPlays, "play", "plays") }} without a date
       </span>
     </div>
-    <p v-if="error" role="alert" class="text-xs text-red-400 font-mono">{{ error }}</p>
+    <ErrorText :message="error" />
   </div>
 </template>

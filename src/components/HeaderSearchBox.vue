@@ -1,7 +1,8 @@
 <script setup lang="ts">
-import { computed, onMounted, ref, watch } from "vue";
+import { computed, ref, watch } from "vue";
 import { useRouter } from "@void/vue";
 import Input from "@/components/ui/Input.vue";
+import { useModKey } from "@/composables/useModKey";
 import { useSearchQuery } from "@/composables/useSearchQuery";
 
 const router = useRouter();
@@ -9,12 +10,7 @@ const query = useSearchQuery();
 const inputRef = ref<InstanceType<typeof Input> | null>(null);
 const hasQuery = computed(() => query.value.trim().length > 0);
 const onSearchPage = computed(() => router.path === "/search");
-// The server cannot know the platform, so it renders ⌘ and the client corrects it.
-const modKey = ref("⌘");
-
-onMounted(() => {
-  if (!/mac|iphone|ipad/i.test(navigator.platform)) modKey.value = "ctrl ";
-});
+const modKey = useModKey();
 
 // The field shows the query of the search page it drives; anywhere else it starts empty.
 watch(onSearchPage, (on) => {

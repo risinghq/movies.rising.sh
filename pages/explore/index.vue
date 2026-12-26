@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed } from "vue";
 import type { Props } from "./index.server";
-import PageTitle from "@/components/ui/PageTitle.vue";
+import PageHeader from "@/components/ui/PageHeader.vue";
 import SectionTitle from "@/components/ui/SectionTitle.vue";
 import OpinionList from "@/components/voices/OpinionList.vue";
 import VoiceRows from "@/components/voices/VoiceRows.vue";
@@ -18,12 +18,9 @@ const sections = computed(() =>
 
 <template>
   <main class="container flex flex-1 flex-col gap-10 pt-4 pb-10 sm:pt-8 sm:pb-16">
-    <header class="flex flex-col gap-1.5 sm:gap-2">
-      <PageTitle>explore</PageTitle>
-      <p class="font-mono text-xs text-fg-muted sm:text-[0.8125rem]">
-        find your next film through the shows and people who talk about them.
-      </p>
-    </header>
+    <PageHeader title="explore">
+      find your next film through the shows and people who talk about them.
+    </PageHeader>
 
     <section v-if="opinions.length" class="flex flex-col gap-4">
       <SectionTitle>what they say</SectionTitle>

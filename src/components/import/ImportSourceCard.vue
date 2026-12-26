@@ -9,6 +9,6 @@ defineProps<{ name: string; brings: string }>();
       <p class="text-sm text-fg-muted">{{ brings }}</p>
       <p v-if="$slots.note" class="text-xs text-fg-subtle"><slot name="note" /></p>
     </div>
-    <div class="self-start mt-auto"><slot /></div>
+    <div class="mt-auto"><slot /></div>
   </li>
 </template>
