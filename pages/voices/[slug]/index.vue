@@ -4,6 +4,8 @@ import { Link } from "@void/vue";
 import type { Props } from "./index.server";
 import MediaCollection from "@/components/media/MediaCollection.vue";
 import ChipGroup from "@/components/ui/ChipGroup.vue";
+import PageTitle from "@/components/ui/PageTitle.vue";
+import SectionTitle from "@/components/ui/SectionTitle.vue";
 import EpisodeRow from "@/components/voices/EpisodeRow.vue";
 import HostList from "@/components/voices/HostList.vue";
 import MentionCard from "@/components/voices/MentionCard.vue";
@@ -19,7 +21,6 @@ const props = defineProps<Props>();
 const isShow = computed(() => props.voice.kind === "show");
 // A show that mostly covers one film an episode reads as one grid, not a page of headings.
 const oneGrid = computed(() => isShow.value && props.voice.titleCount < props.voice.postCount * 2);
-const hasPostPages = computed(() => props.posts.some((post) => post.slug !== null));
 
 const origin = computed(() => {
   const { personTmdbId, name, url } = props.voice;
@@ -49,13 +50,13 @@ const filters = computed(() => {
       value: "quoted" as const,
       label: "with quotes",
       count: quotedCount,
-      isOffered: quotedCount > 0,
+      isOffered: quotedCount > 0 && quotedCount < props.voice.postCount,
     },
     {
       value: "ready" as const,
       label: "seen every title",
       count: progress?.readyCount,
-      isOffered: progress !== null,
+      isOffered: progress !== null && progress.readyCount > 0,
     },
   ].filter((option) => option.isOffered);
   if (narrower.length === 0) return [];
@@ -67,13 +68,13 @@ const filters = computed(() => {
 </script>
 
 <template>
-  <main class="container w-full flex-1 flex flex-col gap-8 py-8 font-mono sm:py-12">
-    <header class="flex flex-col gap-2">
+  <main class="container flex flex-1 flex-col gap-10 pt-4 pb-10 font-mono sm:pt-8 sm:pb-16">
+    <header class="flex flex-col gap-1.5 sm:gap-2">
       <Link href="/explore" class="self-start text-xs quiet-link rounded">explore</Link>
-      <h1 class="text-xl font-semibold leading-tight text-fg sm:text-[1.75rem]">
-        {{ voice.name }}
-      </h1>
-      <p class="max-w-prose text-sm text-fg-muted">{{ voice.about }}</p>
+      <PageTitle>{{ voice.name }}</PageTitle>
+      <p class="max-w-prose font-sans text-sm leading-relaxed text-fg-muted text-pretty">
+        {{ voice.about }}
+      </p>
       <p class="flex flex-wrap gap-x-2 text-xs text-fg-subtle">
         <span>{{ progressText }}</span>
         <span aria-hidden="true">·</span>
@@ -84,41 +85,48 @@ const filters = computed(() => {
       <HostList v-if="hosts.length" :hosts="hosts" label="hosts" class="mt-1" />
     </header>
 
-    <section v-if="opinions.length" class="flex flex-col gap-6">
-      <h2 class="text-sm text-fg-muted">what they say</h2>
+    <section v-if="opinions.length" class="flex flex-col gap-4">
+      <SectionTitle>what they say</SectionTitle>
       <OpinionList :opinions="opinions" />
     </section>
 
-    <ChipGroup
-      v-if="filters.length"
-      :model-value="filter"
-      label="episodes"
-      :options="filters"
-      class="-ml-2.5 flex-wrap"
-    />
-
-    <p v-if="posts.length === 0" class="text-sm text-fg-muted">
-      no episode yet whose titles you have all seen.
-      <Link :href="pageHref('all', 1)" class="text-accent hover:underline">show all episodes</Link>
-    </p>
-
-    <MediaCollection v-else-if="oneGrid" layout="grid">
-      <template v-for="post in posts" :key="post.id">
-        <MentionCard
-          v-for="mention in post.titles"
-          :key="mention.mediaId"
-          :post="post"
-          :mention="mention"
-          captioned
+    <section v-if="isShow" class="flex flex-col gap-4">
+      <div class="flex flex-wrap items-center justify-between gap-x-6 gap-y-2">
+        <SectionTitle>episodes</SectionTitle>
+        <ChipGroup
+          v-if="filters.length"
+          :model-value="filter"
+          label="episodes"
+          :options="filters"
+          class="-mx-2.5 flex-wrap"
         />
-      </template>
-    </MediaCollection>
+      </div>
 
-    <ul v-else-if="hasPostPages" class="-mt-4 flex flex-col divide-y divide-border">
-      <li v-for="post in posts" :key="post.id">
-        <EpisodeRow :voice-slug="voice.slug" :post="post" />
-      </li>
-    </ul>
+      <p v-if="posts.length === 0" class="text-sm text-fg-muted">
+        no episode yet whose titles you have all seen.
+        <Link :href="pageHref('all', 1)" class="text-accent hover:underline">
+          show all episodes
+        </Link>
+      </p>
+
+      <MediaCollection v-else-if="oneGrid" layout="grid">
+        <template v-for="post in posts" :key="post.id">
+          <MentionCard
+            v-for="mention in post.titles"
+            :key="mention.mediaId"
+            :post="post"
+            :mention="mention"
+            captioned
+          />
+        </template>
+      </MediaCollection>
+
+      <ul v-else class="flex flex-col divide-y divide-border border-y border-border">
+        <li v-for="post in posts" :key="post.id">
+          <EpisodeRow :voice-slug="voice.slug" :post="post" />
+        </li>
+      </ul>
+    </section>
 
     <template v-else>
       <PostTitles v-for="post in posts" :key="post.id" :post="post" />

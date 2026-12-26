@@ -2,8 +2,8 @@
 import { computed, ref } from "vue";
 import type { Props as PostPage } from "../../../pages/voices/[slug]/[post].server";
 import MediaLink from "@/components/media/MediaLink.vue";
+import Poster from "@/components/media/Poster.vue";
 import { yearOf } from "@/shared/format-media";
-import { tmdbImage } from "@/shared/tmdb-image";
 import { minutesText } from "@/shared/voices";
 import { isHeard } from "@/shared/spoken-words";
 import FilmActions from "./FilmActions.vue";
@@ -35,15 +35,8 @@ defineExpose({ play: () => stage.value?.play() });
 
 <template>
   <section :id="title.slug ?? undefined" class="film">
-    <MediaLink :slug="title.slug" class="poster">
-      <img
-        v-if="title.posterPath"
-        :src="tmdbImage(title.posterPath, 'w342')"
-        :alt="`${title.title} poster`"
-        loading="lazy"
-        decoding="async"
-        class="aspect-2/3 w-full rounded-md object-cover"
-      />
+    <MediaLink :slug="title.slug" class="poster" tabindex="-1" aria-hidden="true">
+      <Poster :path="title.posterPath" :title="title.title" />
     </MediaLink>
 
     <header class="flex min-w-0 flex-col items-start gap-2">
