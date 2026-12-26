@@ -12,10 +12,7 @@ const lastDay = computed(() => props.timeline.days.at(-1)?.date.slice(5));
 
 <template>
   <section class="flex flex-col gap-3 min-w-0">
-    <h3 class="flex items-baseline gap-2 text-[0.8125rem] font-medium text-fg-muted">
-      watches
-      <span class="text-xs font-normal text-fg-subtle">last {{ TIMELINE_DAYS }} days</span>
-    </h3>
+    <h3 class="text-xs text-fg-subtle">watches, last {{ TIMELINE_DAYS }} days</h3>
     <div
       class="flex h-24 items-end gap-0.5 rounded-lg border border-border bg-bg-subtle p-3 sm:gap-1"
       role="img"

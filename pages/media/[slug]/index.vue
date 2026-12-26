@@ -1,19 +1,17 @@
 <script setup lang="ts">
 import { computed, onMounted, ref } from "vue";
-import { Link } from "@void/vue";
 import type { Props } from "./index.server";
 import { useHydrationPoll } from "@/composables/useHydrationPoll";
 import { useTitleTracker } from "@/composables/useTitleTracker";
-import CompanyLinks from "@/components/media/CompanyLinks.vue";
 import EpisodeList from "@/components/media/EpisodeList.vue";
 import MediaHeader from "@/components/media/MediaHeader.vue";
+import TitleDetails from "@/components/media/TitleDetails.vue";
+import SectionTitle from "@/components/ui/SectionTitle.vue";
 import FilmTalk from "@/components/voices/FilmTalk.vue";
-import { airedText, episodeSummary, runtimeText } from "@/shared/format-media";
-import { mediaStatusLabel } from "@/shared/media-status";
+import PostFilms from "@/components/voices/PostFilms.vue";
+import { episodeSummary } from "@/shared/format-media";
 import type { EpisodeRecord, SeasonEpisodes, SeasonSummary } from "@/domain/catalog/episodes";
 import type { ShowViewDto } from "@/shared/tracking";
-import { companySlug, type CompanyKind } from "@/shared/company";
-import { languageName } from "@/shared/locale";
 
 const props = defineProps<Props>();
 
@@ -66,29 +64,9 @@ const { start: startHydrationPoll } = useHydrationPoll<ShowViewDto>({
 const showAwaitingEpisodes = computed(
   () => isShow && seasons.value.length === 0 && !episodeHydrationError.value,
 );
-
-function companyLinks(kind: CompanyKind) {
-  return props.companies
-    .filter((c) => c.kind === kind)
-    .map((c) => ({ name: c.name, href: `/company/${companySlug(c.kind, c.tmdbId)}` }));
-}
-const networks = computed(() => companyLinks("network"));
-const studios = computed(() => companyLinks("company"));
-const genresText = computed(() => props.genres.map((g) => g.name).join(" · "));
-const language = computed(() =>
-  props.media.originalLanguage ? languageName(props.media.originalLanguage) : null,
-);
-const seasonsText = computed(() =>
+const episodesText = computed(() =>
   isShow ? episodeSummary(seasonCount.value, episodeTotal.value) : null,
 );
-const runtime = computed(() => (isShow ? null : runtimeText(props.media.runtime)));
-// "Released" says nothing the date does not already say.
-const aired = computed(() => {
-  const dates = airedText(props.media.releaseDate, props.media.lastAirDate, isShow);
-  const status = props.media.status === "Released" ? null : mediaStatusLabel(props.media.status);
-  return [dates, status?.toLowerCase()].filter(Boolean).join(" · ") || null;
-});
-const showOtherTitles = ref(false);
 
 onMounted(() => {
   if (showAwaitingEpisodes.value) startHydrationPoll();
@@ -99,85 +77,21 @@ onMounted(() => {
   <main class="flex-1">
     <MediaHeader :media="media" page="overview" :tracker="tracker" />
 
-    <article class="container w-full flex flex-col gap-10 pt-6 pb-10 sm:(pt-8 pb-16)">
-      <FilmTalk v-if="talk" :talk="talk" :film="media" />
+    <article class="container flex flex-col gap-10 pt-6 pb-10 sm:(pt-8 pb-16)">
+      <div class="grid gap-10" :class="{ 'lg:(grid-cols-2 gap-x-16)': talk }">
+        <TitleDetails
+          :media="media"
+          :key-credits="keyCredits"
+          :genres="genres"
+          :companies="companies"
+          :alt-titles="altTitles"
+          :episodes="episodesText"
+        />
+        <FilmTalk v-if="talk" :talk="talk" :film="media" />
+      </div>
 
-      <section class="font-mono text-sm min-w-0">
-        <h2 class="mb-3 text-[0.8125rem] font-medium text-fg-muted">details</h2>
-        <dl
-          class="grid grid-cols-[6.5rem_minmax(0,1fr)] sm:grid-cols-[7rem_minmax(0,1fr)] gap-x-3 sm:gap-x-4 gap-y-2.5 leading-normal"
-        >
-          <template v-for="credit in keyCredits" :key="credit.role">
-            <dt class="text-fg-subtle">{{ credit.role }}</dt>
-            <dd>
-              <template v-for="(person, i) in credit.people" :key="person.slug">
-                <template v-if="i > 0">, </template>
-                <Link :href="`/person/${person.slug}`" class="detail-link">{{ person.name }}</Link>
-              </template>
-            </dd>
-          </template>
-          <template v-if="seasonsText">
-            <dt class="text-fg-subtle">episodes</dt>
-            <dd>{{ seasonsText }}</dd>
-          </template>
-          <template v-if="runtime">
-            <dt class="text-fg-subtle">runtime</dt>
-            <dd>{{ runtime }}</dd>
-          </template>
-          <template v-if="genresText">
-            <dt class="text-fg-subtle">genres</dt>
-            <dd>{{ genresText }}</dd>
-          </template>
-          <template v-if="networks.length">
-            <dt class="text-fg-subtle">network</dt>
-            <dd><CompanyLinks :companies="networks" /></dd>
-          </template>
-          <template v-if="studios.length">
-            <dt class="text-fg-subtle">studios</dt>
-            <dd><CompanyLinks :companies="studios" /></dd>
-          </template>
-          <template v-if="language">
-            <dt class="text-fg-subtle">language</dt>
-            <dd>{{ language }}</dd>
-          </template>
-          <template v-if="aired">
-            <dt class="text-fg-subtle">{{ isShow ? "aired" : "released" }}</dt>
-            <dd>{{ aired }}</dd>
-          </template>
-          <template v-if="media.certification">
-            <dt class="text-fg-subtle">age rating</dt>
-            <dd>{{ media.certification }}</dd>
-          </template>
-        </dl>
-
-        <template v-if="altTitles.length">
-          <button
-            type="button"
-            class="mt-3 sm:mt-3.5 flex min-h-9 sm:min-h-0 items-center gap-2 py-1 text-fg-muted transition-colors hover:text-fg focus-ring"
-            :aria-expanded="showOtherTitles"
-            @click="showOtherTitles = !showOtherTitles"
-          >
-            <span
-              class="size-3.5"
-              :class="showOtherTitles ? 'i-lucide:chevron-down' : 'i-lucide:chevron-right'"
-              aria-hidden="true"
-            />
-            other titles
-          </button>
-          <dl
-            v-if="showOtherTitles"
-            class="mt-2 grid grid-cols-[6.5rem_minmax(0,1fr)] sm:grid-cols-[7rem_minmax(0,1fr)] gap-x-3 sm:gap-x-4 gap-y-1.5"
-          >
-            <template v-for="t in altTitles" :key="t.languageCode">
-              <dt class="text-fg-subtle uppercase">{{ t.languageCode }}</dt>
-              <dd class="text-fg-muted">{{ t.title }}</dd>
-            </template>
-          </dl>
-        </template>
-      </section>
-
-      <section v-if="isShow" class="flex flex-col gap-3 min-w-0">
-        <h2 class="font-mono text-[0.8125rem] font-medium text-fg-muted">episodes</h2>
+      <section v-if="isShow" class="flex min-w-0 flex-col gap-4">
+        <SectionTitle>episodes</SectionTitle>
         <EpisodeList
           :seasons="seasons"
           :episodes="seasonEpisodes"
@@ -189,6 +103,8 @@ onMounted(() => {
           @unlog="tracker.unlogEpisode"
         />
       </section>
+
+      <PostFilms v-if="talk?.otherFilms.length" :talk="talk" />
     </article>
   </main>
 </template>

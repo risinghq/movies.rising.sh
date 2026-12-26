@@ -2,6 +2,7 @@
 import type { Props } from "./cast.server";
 import MediaHeader from "@/components/media/MediaHeader.vue";
 import PersonChip from "@/components/PersonChip.vue";
+import SectionTitle from "@/components/ui/SectionTitle.vue";
 import { useTitleTracker } from "@/composables/useTitleTracker";
 
 const props = defineProps<Props>();
@@ -14,11 +15,11 @@ function caption(episodeCount: number | null): string | null {
 </script>
 
 <template>
-  <main class="flex-1 pb-8">
+  <main class="flex-1">
     <MediaHeader :media="media" page="cast" :tracker="tracker" />
 
-    <section v-if="cast.length" class="container flex flex-col gap-4 py-6 sm:py-8 lg:py-12">
-      <h2 class="text-sm font-mono text-fg-muted">cast · {{ cast.length }}</h2>
+    <section v-if="cast.length" class="container flex flex-col gap-4 pt-6 pb-10 sm:(pt-8 pb-16)">
+      <SectionTitle>cast · {{ cast.length }}</SectionTitle>
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2">
         <PersonChip
           v-for="member in cast"
@@ -32,7 +33,7 @@ function caption(episodeCount: number | null): string | null {
       </div>
     </section>
 
-    <p v-else class="container py-6 sm:py-8 lg:py-12 font-mono text-sm text-fg-muted">
+    <p v-else class="container pt-6 pb-10 sm:(pt-8 pb-16) font-mono text-sm text-fg-muted">
       no cast recorded for this title.
     </p>
   </main>

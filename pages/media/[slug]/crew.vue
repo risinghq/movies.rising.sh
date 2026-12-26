@@ -3,6 +3,7 @@ import { Link } from "@void/vue";
 import type { Props } from "./crew.server";
 import MediaHeader from "@/components/media/MediaHeader.vue";
 import PersonChip from "@/components/PersonChip.vue";
+import SectionTitle from "@/components/ui/SectionTitle.vue";
 import { useTitleTracker } from "@/composables/useTitleTracker";
 
 const props = defineProps<Props>();
@@ -16,14 +17,12 @@ function departmentHref(department: string) {
 </script>
 
 <template>
-  <main class="flex-1 pb-8">
+  <main class="flex-1">
     <MediaHeader :media="media" page="crew" :tracker="tracker" />
 
-    <div class="container flex flex-col gap-8 py-6 sm:py-8 lg:py-12">
+    <div class="container flex flex-col gap-10 pt-6 pb-10 sm:(pt-8 pb-16)">
       <section v-for="group in crewGroups" :key="group.department" class="flex flex-col gap-4">
-        <h2 class="text-sm font-mono text-fg-muted">
-          {{ group.department.toLowerCase() }} · {{ group.total }}
-        </h2>
+        <SectionTitle>{{ group.department.toLowerCase() }} · {{ group.total }}</SectionTitle>
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2">
           <PersonChip
             v-for="member in group.members"

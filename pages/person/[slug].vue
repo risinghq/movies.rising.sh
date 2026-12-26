@@ -11,12 +11,12 @@ import {
 } from "@/domain/catalog/filmography";
 import { useUrlState } from "@/composables/useUrlState";
 import FavoriteButton from "@/components/FavoriteButton.vue";
+import Poster from "@/components/media/Poster.vue";
 import FilmographyFilters from "@/components/person/FilmographyFilters.vue";
 import FilmographySection from "@/components/person/FilmographySection.vue";
 import PersonBio from "@/components/person/PersonBio.vue";
 import PageTitle from "@/components/ui/PageTitle.vue";
 import { lifespanText } from "@/shared/lifespan";
-import { tmdbImage } from "@/shared/tmdb-image";
 import { countText } from "@/shared/voices";
 
 const props = defineProps<Props>();
@@ -88,19 +88,12 @@ function clearFilters() {
     <header
       class="container grid grid-cols-[7rem_minmax(0,1fr)] gap-x-4 gap-y-4 pt-4 pb-2 sm:(grid-cols-[10rem_minmax(0,1fr)] grid-rows-[auto_auto_1fr] gap-x-8 gap-y-4 pt-8 pb-4) lg:grid-cols-[13rem_minmax(0,1fr)] motion-safe:animate-slide-up animate-fill-both"
     >
-      <div
-        class="poster-wrap self-start sm:row-span-3 rounded-md overflow-hidden border border-border bg-bg-elevated"
-      >
-        <img
-          v-if="person.profilePath"
-          :src="tmdbImage(person.profilePath, 'w342')"
-          :alt="person.name"
-          loading="eager"
-        />
-        <div v-else class="w-full h-full flex items-center justify-center text-fg-subtle">
-          <span class="i-lucide:user w-6 h-6" aria-hidden="true" />
-        </div>
-      </div>
+      <Poster
+        :path="person.profilePath"
+        :title="person.name"
+        loading="eager"
+        class="self-start sm:row-span-3"
+      />
 
       <div class="flex items-start justify-between gap-3 min-w-0">
         <div class="flex flex-col gap-1.5 sm:gap-2 min-w-0">
