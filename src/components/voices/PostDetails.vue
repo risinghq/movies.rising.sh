@@ -1,14 +1,14 @@
 <script setup lang="ts">
 import { computed } from "vue";
 import { Link } from "@void/vue";
-import type { TextPart } from "@/domain/voices/quotes";
 import { dayText } from "@/shared/dates";
-import { timestampText } from "@/shared/voices";
+import { timestampText, type TextPart } from "@/shared/voices";
 
 const props = defineProps<{
   /** The second at which the post comes to the film, when the list is about one. */
   startsAtSeconds?: number | null;
-  featuring: readonly TextPart[];
+  /** Who was there, as the show writes it. */
+  lineup: readonly TextPart[];
   publishedBy: string | null;
   publishedOn: string | null;
 }>();
@@ -16,10 +16,10 @@ const props = defineProps<{
 const plain = (text: string): TextPart => ({ text, href: null });
 
 const parts = computed(() => {
-  const { startsAtSeconds, featuring, publishedBy, publishedOn } = props;
+  const { startsAtSeconds, lineup, publishedBy, publishedOn } = props;
   const details = [
     typeof startsAtSeconds === "number" ? [plain(`at ${timestampText(startsAtSeconds)}`)] : [],
-    featuring,
+    lineup,
     publishedBy ? [plain(`on ${publishedBy}`)] : [],
     publishedOn ? [plain(dayText(publishedOn))] : [],
   ].filter((detail) => detail.length > 0);

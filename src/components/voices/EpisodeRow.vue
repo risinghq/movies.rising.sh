@@ -1,14 +1,14 @@
 <script setup lang="ts">
 import { computed } from "vue";
 import { Link } from "@void/vue";
-import type { Props as VoicePage } from "../../../pages/voices/[slug]/index.server";
+import type { ListedPost } from "@/read-models/voice-page";
 import { countText } from "@/shared/voices";
-import HostFaces from "./HostFaces.vue";
 import MentionCard from "./MentionCard.vue";
+import PersonFaces from "./PersonFaces.vue";
 import PostDetails from "./PostDetails.vue";
 import PosterRow from "./PosterRow.vue";
 
-const props = defineProps<{ voiceSlug: string; post: VoicePage["posts"][number] }>();
+const props = defineProps<{ voiceSlug: string; post: ListedPost }>();
 
 const FILMS = 6;
 
@@ -40,11 +40,16 @@ const counts = computed(() => {
       </component>
     </h3>
     <PostDetails
-      :featuring="post.featuring"
+      :lineup="post.lineup"
       :published-by="post.publishedBy"
       :published-on="post.publishedOn"
     />
-    <HostFaces v-if="post.hosts.length" :hosts="post.hosts" class="mt-1" />
+    <PersonFaces
+      v-if="post.people.length"
+      :people="post.people"
+      label="who was there"
+      class="mt-1"
+    />
     <Link
       v-if="pageHref"
       :href="pageHref"

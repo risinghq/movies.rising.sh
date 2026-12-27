@@ -5,7 +5,7 @@ import type { MediaStatus } from "@/shared/media-status";
 import type { LibraryStatus } from "@/shared/library-status";
 import type { ImportSource, ImportState } from "@/shared/import";
 import type { UsageEvent, UsagePlace } from "@/shared/usage";
-import type { Host, QuoteLine, VoiceKind } from "@/shared/voices";
+import type { Host, QuoteLine, TextPart, VoiceKind, VoicePerson } from "@/shared/voices";
 
 export const media = sqliteTable(
   "media",
@@ -361,7 +361,7 @@ export const usageCounts = sqliteTable(
 
 // People and shows with something to say about films. The files in db/voices are
 // the source: `bun run voices` replaces a voice's rows with its file, so nothing
-// else writes these three tables or refers to a post by its id.
+// else writes these tables or refers to a post by its id.
 export const voices = sqliteTable(
   "voices",
   {
@@ -378,6 +378,8 @@ export const voices = sqliteTable(
     titleCount: integer("title_count").notNull(),
     posterPaths: text("poster_paths", { mode: "json" }).$type<string[]>().notNull(),
     hosts: text("hosts", { mode: "json" }).$type<Host[]>().notNull().default([]),
+    // Who came to a show, the newest guest first.
+    guests: text("guests", { mode: "json" }).$type<VoicePerson[]>().notNull().default([]),
   },
   (t) => [uniqueIndex("uq_voices_person").on(t.personTmdbId)],
 );
@@ -397,15 +399,31 @@ export const posts = sqliteTable(
     title: text("title").notNull(),
     url: text("url").notNull(),
     durationSeconds: integer("duration_seconds"),
-    hostSlugs: text("host_slugs", { mode: "json" }).$type<string[]>().notNull().default([]),
     // Where the voice said it, when that is not its own channel.
     publishedBy: text("published_by"),
     publishedOn: text("published_on"),
-    featuring: text("featuring"),
+    // Who was there, as the show writes it, in pieces that link to them.
+    lineup: text("lineup", { mode: "json" }).$type<TextPart[]>().notNull().default([]),
   },
   (t) => [
     uniqueIndex("uq_posts_voice_position").on(t.voiceSlug, t.position),
     uniqueIndex("uq_posts_voice_slug").on(t.voiceSlug, t.slug),
+  ],
+);
+
+// Who was in a post. The voice holds their names and faces.
+export const appearances = sqliteTable(
+  "appearances",
+  {
+    postId: text("post_id")
+      .notNull()
+      .references(() => posts.id, { onDelete: "cascade" }),
+    personTmdbId: integer("person_tmdb_id").notNull(),
+    position: integer("position").notNull(),
+  },
+  (t) => [
+    primaryKey({ columns: [t.postId, t.personTmdbId] }),
+    index("idx_appearances_person").on(t.personTmdbId),
   ],
 );
 

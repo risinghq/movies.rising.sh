@@ -4,7 +4,6 @@ import { beforeEach, describe, expect, it } from "vite-plus/test";
 import type { Talk, VoiceSource } from "../../scripts/voice-file";
 import { voiceStatements } from "../../scripts/voice-sql";
 import { listMediaNeedingDetails } from "@/domain/catalog/media";
-import { linkHosts } from "@/domain/voices/quotes";
 import {
   findPost,
   findVoice,
@@ -17,7 +16,7 @@ import { resetDb } from "@/test/d1";
 import { addEntry, addMedia, addUser, addWatch } from "@/test/fixtures";
 import { loadFilmTalk } from "./film-talk";
 import { loadOpinions, type Opinion } from "./opinions";
-import { loadPostPage, loadVoicePage, POSTS_PER_PAGE } from "./voice-page";
+import { loadPersonVoice, loadPostPage, loadVoicePage, POSTS_PER_PAGE } from "./voice-page";
 import { loadVoiceRows } from "./voice-rows";
 
 const movieKey = (tmdbId: number) => `movie:${tmdbId}`;
@@ -46,7 +45,25 @@ function voiceFile(slug: string, posts: number[][]): VoiceSource {
     })),
     postPages: false,
     hosts: [],
+    guests: [],
     talks: new Map(),
+  };
+}
+
+/** A show whose posts name Sam, who hosts it, and guests. The newest post is first. */
+function guestShow(): VoiceSource {
+  const show = voiceFile("show", [[1], [2], [3]]);
+  const lineups = ["Sam and guest Ed Lee", "Sam and guest Sam Neill", "Zoë Bell and Edward Lee"];
+  return {
+    ...show,
+    hosts: [
+      { slug: "sam", name: "Sam Gorski", aliases: ["Sam"], face: "/sam.jpg", personTmdbId: 1 },
+    ],
+    guests: [
+      { name: "Zoë Bell", aliases: [], face: null, personTmdbId: 2 },
+      { name: "Edward Lee", aliases: ["Ed Lee"], face: "/ed.jpg", personTmdbId: 3 },
+    ],
+    posts: show.posts.map((post, index) => ({ ...post, featuring: lineups[index] })),
   };
 }
 
@@ -89,8 +106,8 @@ function talkShow(): VoiceSource {
     ...show,
     postPages: true,
     hosts: [
-      { slug: "ana", name: "Ana", face: "ana.jpg", personTmdbId: 7 },
-      { slug: "leo", name: "Leo", face: "leo.jpg", personTmdbId: 8 },
+      { slug: "ana", name: "Ana", aliases: [], face: "ana.jpg", personTmdbId: 7 },
+      { slug: "leo", name: "Leo", aliases: [], face: "leo.jpg", personTmdbId: 8 },
     ],
     posts: [
       {
@@ -278,29 +295,48 @@ describe("findVoiceOfPerson", () => {
     await load(talkShow());
     await load({ ...voiceFile("leo", [[3]]), kind: "person", personTmdbId: 8 });
 
-    expect(await findVoiceOfPerson(7)).toMatchObject({ slug: "show", isHost: true });
-    expect(await findVoiceOfPerson(8)).toMatchObject({ slug: "leo", isHost: false });
+    expect(await findVoiceOfPerson(7)).toMatchObject({ voice: { slug: "show" }, role: "host" });
+    expect(await findVoiceOfPerson(8)).toMatchObject({ voice: { slug: "leo" }, role: "author" });
     expect(await findVoiceOfPerson(9)).toBeNull();
   });
 });
 
-describe("linkHosts", () => {
-  const host = (name: string, personTmdbId: number) => ({
-    slug: name.toLowerCase(),
-    name,
-    face: "/face.jpg",
-    personTmdbId,
+describe("the people in a post", () => {
+  it("links a name or an alias, and nobody who shares a first name", async () => {
+    const { posts } = await pageFor(await load(guestShow()), "all");
+
+    expect(posts[0].lineup).toEqual([
+      { text: "Sam", href: "/person/sam-gorski-1" },
+      { text: " and guest ", href: null },
+      { text: "Ed Lee", href: "/person/edward-lee-3" },
+    ]);
+    expect(posts[1].lineup).toEqual([
+      { text: "Sam", href: "/person/sam-gorski-1" },
+      { text: " and guest Sam Neill", href: null },
+    ]);
   });
 
-  it("links the hosts by first or full name, and nobody who shares a first name", () => {
-    const hosts = [host("Sam Gorski", 1), host("Gui DaSilva-Greene", 2)];
+  it("shows who was in each post, and the show's guests from the newest", async () => {
+    const page = await pageFor(await load(guestShow()), "all");
 
-    expect(linkHosts("Sam, Gui DaSilva-Greene, and guest Sam Neill", hosts)).toEqual([
-      { text: "Sam", href: "/person/sam-gorski-1" },
-      { text: ", ", href: null },
-      { text: "Gui DaSilva-Greene", href: "/person/gui-dasilva-greene-2" },
-      { text: ", and guest Sam Neill", href: null },
+    expect(page.posts.map((post) => post.people.map((person) => person.name))).toEqual([
+      ["Sam Gorski", "Edward Lee"],
+      ["Sam Gorski"],
+      ["Zoë Bell", "Edward Lee"],
     ]);
+    expect(page.guests.map((guest) => guest.name)).toEqual(["Edward Lee", "Zoë Bell"]);
+    expect(page.guests[1].face).toBeNull();
+  });
+
+  it("lists the episodes of a guest on their own page, and only links a host to the show", async () => {
+    await load(guestShow());
+
+    const guest = await loadPersonVoice(3, "u1");
+    const host = await loadPersonVoice(1, "u1");
+
+    expect(guest).toMatchObject({ slug: "show", role: "guest" });
+    expect(guest?.episodes.map((post) => post.title)).toEqual(["post 1", "post 3"]);
+    expect(host).toMatchObject({ slug: "show", role: "host", episodes: [] });
   });
 });
 
@@ -314,7 +350,7 @@ describe("loadPostPage", () => {
 
     const leo = { name: "Leo", face: "/voice-files/show/faces/leo.jpg", href: "/person/leo-8" };
     const ana = { name: "Ana", face: "/voice-files/show/faces/ana.jpg", href: "/person/ana-7" };
-    expect(page.hosts).toEqual([ana]);
+    expect(page.people).toEqual([ana]);
     expect(page.titles.map((title) => title.talkSeconds)).toEqual([500, 400]);
     expect(page.titles[0].quotes).toMatchObject([
       {

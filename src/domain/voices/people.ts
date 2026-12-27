@@ -1,0 +1,75 @@
+import { and, asc, eq, inArray } from "drizzle-orm";
+import { db } from "void/db";
+import { appearances, posts } from "@schema";
+import { selectByIds } from "@/db/kernel";
+import { slugify } from "@/shared/slug";
+import { tmdbImage } from "@/shared/tmdb-image";
+import { voiceFileUrl, type Host, type VoicePerson } from "@/shared/voices";
+import type { Post } from "./voices";
+
+/** Someone a page shows. `face` is an image's URL, `href` their own page. */
+export type Speaker = { name: string; face: string | null; href: string };
+
+type HostedVoice = { slug: string; hosts: readonly Host[] };
+type PeopledVoice = HostedVoice & { guests: readonly VoicePerson[] };
+
+/** A face is a path on TMDB, which starts with a slash, or the name of our own file. */
+function faceUrl(voiceSlug: string, face: string): string {
+  return face.startsWith("/") ? tmdbImage(face, "w185") : voiceFileUrl(voiceSlug, "faces", face);
+}
+
+function toSpeaker(voiceSlug: string, person: VoicePerson): Speaker {
+  return {
+    name: person.name,
+    face: person.face && faceUrl(voiceSlug, person.face),
+    href: `/person/${slugify(person.name, person.personTmdbId)}`,
+  };
+}
+
+export function speakerOf(voice: HostedVoice, hostSlug: string | null): Speaker | null {
+  const host = voice.hosts.find((candidate) => candidate.slug === hostSlug);
+  return host ? toSpeaker(voice.slug, host) : null;
+}
+
+export function hostsOf(voice: HostedVoice): Speaker[] {
+  return voice.hosts.map((host) => toSpeaker(voice.slug, host));
+}
+
+export function guestsOf(voice: PeopledVoice): Speaker[] {
+  return voice.guests.map((guest) => toSpeaker(voice.slug, guest));
+}
+
+/** Who was in each of these posts of a voice, by the post's id. */
+export async function listPeople(voice: PeopledVoice, postIds: readonly string[]) {
+  const known = new Map(
+    [...voice.hosts, ...voice.guests].map((person) => [
+      person.personTmdbId,
+      toSpeaker(voice.slug, person),
+    ]),
+  );
+  const rows = await selectByIds(postIds, (batch) =>
+    db
+      .select()
+      .from(appearances)
+      .where(inArray(appearances.postId, batch))
+      .orderBy(asc(appearances.postId), asc(appearances.position)),
+  );
+
+  const byPost = new Map<string, Speaker[]>(postIds.map((id) => [id, []]));
+  for (const { postId, personTmdbId } of rows) {
+    const speaker = known.get(personTmdbId);
+    if (speaker) byPost.get(postId)?.push(speaker);
+  }
+  return byPost;
+}
+
+/** The posts of a voice that someone was in, newest first. */
+export async function listPostsWith(voiceSlug: string, personTmdbId: number): Promise<Post[]> {
+  const rows = await db
+    .select({ post: posts })
+    .from(appearances)
+    .innerJoin(posts, eq(appearances.postId, posts.id))
+    .where(and(eq(appearances.personTmdbId, personTmdbId), eq(posts.voiceSlug, voiceSlug)))
+    .orderBy(asc(posts.position));
+  return rows.map(({ post }) => post);
+}

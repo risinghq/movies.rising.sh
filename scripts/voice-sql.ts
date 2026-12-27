@@ -1,7 +1,8 @@
 // The SQL that loads one voice.
 import { slugify } from "../src/shared/slug";
 import { deleteWhere, insertRows } from "./sql";
-import { pageSlug, type Post, type Talk, type VoiceSource } from "./voice-file";
+import { pageSlug, type NamedPerson, type Post, type Talk, type VoiceSource } from "./voice-file";
+import { linkPeople, peopleIn } from "./voice-people";
 
 const COVER_POSTERS = 4;
 
@@ -86,11 +87,28 @@ function postRow(voice: VoiceSource, post: Post, position: number, talk: Talk | 
     url: post.url,
     published_by: post.publishedBy,
     published_on: post.publishedOn,
-    featuring: post.featuring,
+    lineup: JSON.stringify(linkPeople(post.featuring ?? "", peopleOf(voice))),
     duration_seconds: talk?.durationSeconds,
-    host_slugs: JSON.stringify(talk?.hosts ?? []),
   };
 }
+
+const peopleOf = (voice: VoiceSource) => [...voice.hosts, ...voice.guests];
+
+/** Who was in a post: the hosts its talk names, or else the people in its text. */
+function presentIn(voice: VoiceSource, post: Post, talk: Talk | undefined): NamedPerson[] {
+  if (!talk) return peopleIn(post.featuring ?? "", peopleOf(voice));
+  return talk.hosts.flatMap((slug) => voice.hosts.find((host) => host.slug === slug) ?? []);
+}
+
+function appearanceRows(present: readonly NamedPerson[], postId: string) {
+  return present.map((person, position) => ({
+    post_id: postId,
+    person_tmdb_id: person.personTmdbId,
+    position,
+  }));
+}
+
+const personJson = ({ name, face, personTmdbId }: NamedPerson) => ({ name, face, personTmdbId });
 
 function mentionRows(post: Post, postId: string) {
   return post.mentions.map((mention, position) => ({
@@ -106,6 +124,10 @@ export function voiceStatements(voice: VoiceSource, now: number): string[] {
   const talkOf = (post: Post) => voice.talks.get(pageSlug(voice, post) ?? "");
   const posts = voice.posts.map((post, index) => postRow(voice, post, index, talkOf(post)));
   const mentions = voice.posts.flatMap((post, index) => mentionRows(post, posts[index].id));
+  const present = voice.posts.map((post) => presentIn(voice, post, talkOf(post)));
+  const appearances = present.flatMap((people, index) => appearanceRows(people, posts[index].id));
+  // The posts go from the newest to the oldest, and so do the people in them.
+  const guests = [...new Set(present.flat())].filter((person) => voice.guests.includes(person));
   const quotes = voice.posts.flatMap((post, index) =>
     (talkOf(post)?.quotes ?? ownQuotes(post)).map((quote, position) =>
       quoteRow(quote, posts[index].id, position),
@@ -122,7 +144,8 @@ export function voiceStatements(voice: VoiceSource, now: number): string[] {
     post_count: posts.length,
     title_count: new Set(mentions.map((mention) => mention.media_id)).size,
     poster_paths: JSON.stringify(coverPosters(voice)),
-    hosts: JSON.stringify(voice.hosts),
+    hosts: JSON.stringify(voice.hosts.map((host) => ({ slug: host.slug, ...personJson(host) }))),
+    guests: JSON.stringify(guests.map(personJson)),
   };
   return [
     ...titleStatements(voice, now),
@@ -130,6 +153,7 @@ export function voiceStatements(voice: VoiceSource, now: number): string[] {
     deleteWhere("voices", "slug", voice.slug),
     ...insertRows("voices", [row]),
     ...insertRows("posts", posts),
+    ...insertRows("appearances", appearances),
     ...insertRows("mentions", mentions),
     ...insertRows("quotes", quotes),
   ];

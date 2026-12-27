@@ -43,7 +43,7 @@ function postHref(mention: Mention) {
           </h3>
           <PostDetails
             :starts-at-seconds="mention.startsAtSeconds"
-            :featuring="mention.featuring"
+            :lineup="mention.lineup"
             :published-by="mention.publishedBy"
             :published-on="mention.publishedOn"
           />

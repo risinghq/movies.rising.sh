@@ -1,0 +1,1 @@
+ALTER TABLE `posts` ADD `lineup` text DEFAULT '[]' NOT NULL;

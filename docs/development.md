@@ -89,8 +89,10 @@ reference at `node_modules/void/docs/reference/cli.md` for flags.
 
 `db/voices/<slug>.json` holds what one show or person said about films,
 `db/voices/starts/<slug>.json` the seconds a program found for them, and
-`db/voices/talk/<slug>/<post>.json` the quotes of one post. After adding or
-changing a file, load its voice:
+`db/voices/talk/<slug>/<post>.json` the quotes of one post.
+`db/voices/guests/<slug>.json` lists a show's guests with their TMDB ids. The
+load stops at a guest whom no post names. After adding or changing a file, load
+its voice:
 
 ```sh
 bun run voices
