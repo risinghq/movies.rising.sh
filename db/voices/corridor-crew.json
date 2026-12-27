@@ -9,18 +9,21 @@
     {
       "slug": "niko-pueringer",
       "name": "Niko Pueringer",
+      "aliases": ["Niko"],
       "face": "/gBS5fgvIVEgASOReSzXvCKxBQiA.jpg",
       "personTmdbId": 118900
     },
     {
       "slug": "wren-weichman",
       "name": "Wren Weichman",
+      "aliases": ["Wren"],
       "face": "/pJDeoiFCoo232MRduYd4JHXzQtj.jpg",
       "personTmdbId": 3638031
     },
     {
       "slug": "sam-gorski",
       "name": "Sam Gorski",
+      "aliases": ["Sam"],
       "face": "/dhjQ5co7hwU9jYNvF45YjZJN4fo.jpg",
       "personTmdbId": 118899
     },
@@ -29,6 +32,20 @@
       "name": "Gui DaSilva-Greene",
       "face": "/8scb1cYtbaGsrlVJ7szgIBjiuXE.jpg",
       "personTmdbId": 1398122
+    },
+    {
+      "slug": "jordan-allen",
+      "name": "Jordan Allen",
+      "aliases": ["Jordan"],
+      "face": null,
+      "personTmdbId": 4270601
+    },
+    {
+      "slug": "clinton-jones",
+      "name": "Clinton Jones",
+      "aliases": ["Clint"],
+      "face": "/lMIX4Jo8jz783JD21Avaf2Mgts1.jpg",
+      "personTmdbId": 962303
     }
   ],
   "titles": {
@@ -5511,9 +5528,600 @@
       "title": "The Old Man & the Gun",
       "releaseDate": "2018-09-27",
       "posterPath": "/a4BfxRK8dBgbQqbRxPs8kmLd8LG.jpg"
+    },
+    "movie:193": {
+      "title": "Star Trek: Generations",
+      "releaseDate": "1994-11-18",
+      "posterPath": "/wqU1XiJgvgJVrFCWjZEqat3icMT.jpg"
+    },
+    "movie:1457866": {
+      "title": "The Further Mis-Adventures of Cliff Booth",
+      "releaseDate": "2026-11-25",
+      "posterPath": "/5jO6rhfethzH7xdWl6KCOxCNCzQ.jpg"
+    },
+    "movie:1083381": {
+      "title": "Backrooms",
+      "releaseDate": "2026-05-27",
+      "posterPath": "/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg"
+    },
+    "movie:8487": {
+      "title": "Wild Wild West",
+      "releaseDate": "1999-06-30",
+      "posterPath": "/mCdo7nykEVCa25bjnkwgyX35fjm.jpg"
+    },
+    "movie:940009": {
+      "title": "Ray Gunn",
+      "releaseDate": "2026-12-02",
+      "posterPath": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg"
+    },
+    "movie:9806": {
+      "title": "The Incredibles",
+      "releaseDate": "2004-10-27",
+      "posterPath": "/2LqaLgk4Z226KkgPJuiOQ58wvrm.jpg"
+    },
+    "movie:15515": {
+      "title": "The 7th Voyage of Sinbad",
+      "releaseDate": "1958-12-05",
+      "posterPath": "/wZKfMySjut6QxLNTyMkzrCBZyxP.jpg"
+    },
+    "movie:848": {
+      "title": "Dragonslayer",
+      "releaseDate": "1981-06-26",
+      "posterPath": "/92VXAEwbjebYqTeUa7uX5bBtDuD.jpg"
+    },
+    "movie:846867": {
+      "title": "Mad God",
+      "releaseDate": "2021-09-17",
+      "posterPath": "/105stT9GkiENXiYqvWYKoAuHKQL.jpg"
+    },
+    "movie:752": {
+      "title": "V for Vendetta",
+      "releaseDate": "2006-02-23",
+      "posterPath": "/1avD1JeaRiJX5M4ahPdZPypGoGN.jpg"
+    },
+    "movie:2655": {
+      "title": "What Lies Beneath",
+      "releaseDate": "2000-07-21",
+      "posterPath": "/1KqWWhMa4At7hY8uSd0aPbuI7jr.jpg"
+    },
+    "movie:1204680": {
+      "title": "Coyote vs. Acme",
+      "releaseDate": "2026-08-20",
+      "posterPath": "/kYDCl2y0VPvhT5eYWbMRInPoB03.jpg"
+    },
+    "movie:34461": {
+      "title": "Alice's Adventures in Wonderland",
+      "releaseDate": "1972-11-20",
+      "posterPath": "/GaiN6EjIlY6wiPynV5XAG1mCrX.jpg"
+    },
+    "show:4636": {
+      "title": "Viper",
+      "releaseDate": "1994-01-02",
+      "posterPath": "/zBNq9usIgXBhUw4jgHpetSvSZKp.jpg"
+    },
+    "movie:1275779": {
+      "title": "Disclosure Day",
+      "releaseDate": "2026-06-10",
+      "posterPath": "/AnJ8IQJI23hNpYXVNaythu061Ru.jpg"
+    },
+    "movie:2320": {
+      "title": "Executive Decision",
+      "releaseDate": "1996-03-15",
+      "posterPath": "/hLjXkFr9fHlWzRVwu1T31QSVHRq.jpg"
+    },
+    "movie:1280738": {
+      "title": "The Furious",
+      "releaseDate": "2026-06-10",
+      "posterPath": "/ivQ1Z3lI1xWvAeGDHBw3CCYZDGJ.jpg"
+    },
+    "movie:296524": {
+      "title": "Deepwater Horizon",
+      "releaseDate": "2016-09-28",
+      "posterPath": "/jgBIYCZACe3iaS9TL2XzVGkO5p5.jpg"
+    },
+    "movie:458723": {
+      "title": "Us",
+      "releaseDate": "2019-03-14",
+      "posterPath": "/ux2dU1jQ2ACIMShzB3yP93Udpzc.jpg"
+    },
+    "movie:936075": {
+      "title": "Michael",
+      "releaseDate": "2026-04-22",
+      "posterPath": "/dueFqKLvjftnELZaGYwY7xinfaI.jpg"
+    },
+    "show:79501": {
+      "title": "Doom Patrol",
+      "releaseDate": "2019-02-15",
+      "posterPath": "/nVN7Dt0Xr78gnJepRsRLaLYklbY.jpg"
+    },
+    "movie:1228710": {
+      "title": "The Mandalorian and Grogu",
+      "releaseDate": "2026-05-20",
+      "posterPath": "/uwMKWjcNID0D9jjplsjkQS2OrB4.jpg"
+    },
+    "show:202879": {
+      "title": "Star Wars: Skeleton Crew",
+      "releaseDate": "2024-12-02",
+      "posterPath": "/srQbJhLRKoAwRrNN5ga7webPHbC.jpg"
+    },
+    "movie:656908": {
+      "title": "Ramayana: Rise of a Legend",
+      "releaseDate": "2026-11-05",
+      "posterPath": "/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg"
+    },
+    "movie:70512": {
+      "title": "Dante's Inferno",
+      "releaseDate": "1911-03-01",
+      "posterPath": "/ky0z9hDlajlwL3fBqwsCSbjJGjR.jpg"
+    },
+    "movie:1315303": {
+      "title": "Primate",
+      "releaseDate": "2026-01-01",
+      "posterPath": "/rKleYiEj4pFqxedTRWfujLooi84.jpg"
+    },
+    "movie:1656": {
+      "title": "The Legend of Zorro",
+      "releaseDate": "2005-10-24",
+      "posterPath": "/93iEBX1QbsxAv8eSybe8lhLXY1A.jpg"
+    },
+    "movie:8831": {
+      "title": "Timecop",
+      "releaseDate": "1994-09-15",
+      "posterPath": "/bgxP6ws8ErBiarnb4S93vv0lkf4.jpg"
+    },
+    "movie:300681": {
+      "title": "Replicas",
+      "releaseDate": "2018-10-25",
+      "posterPath": "/hhPBTAn9b4TYOxc1JYNsX4BFAlW.jpg"
+    },
+    "movie:8009": {
+      "title": "Highlander",
+      "releaseDate": "1986-03-07",
+      "posterPath": "/8Z8dptJEypuLoOQro1WugD855YE.jpg"
+    },
+    "show:648": {
+      "title": "The Incredible Hulk",
+      "releaseDate": "1977-11-04",
+      "posterPath": "/8q7uFuNuMWTWfcpnCpBuZa3KZXx.jpg"
+    },
+    "movie:1927": {
+      "title": "Hulk",
+      "releaseDate": "2003-06-19",
+      "posterPath": "/UllIft2jLSBaay3zQyMV4GNdfy.jpg"
+    },
+    "movie:13805": {
+      "title": "Disaster Movie",
+      "releaseDate": "2008-08-29",
+      "posterPath": "/3J8XKUfhJiNzwobUZVtizXYPe8b.jpg"
+    },
+    "movie:99861": {
+      "title": "Avengers: Age of Ultron",
+      "releaseDate": "2015-04-22",
+      "posterPath": "/4ssDuvEDkSArWEdyBl2X5EHvYKU.jpg"
+    },
+    "movie:284053": {
+      "title": "Thor: Ragnarok",
+      "releaseDate": "2017-10-24",
+      "posterPath": "/rzRwTcFvttcN1ZpX2xv4j3tSdJu.jpg"
+    },
+    "movie:822119": {
+      "title": "Captain America: Brave New World",
+      "releaseDate": "2025-02-12",
+      "posterPath": "/pzIddUEMWhWzfvLI3TwxUG2wGoi.jpg"
+    },
+    "movie:969681": {
+      "title": "Spider-Man: Brand New Day",
+      "releaseDate": "2026-07-29",
+      "posterPath": "/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg"
     }
   },
   "posts": [
+    {
+      "title": "VFX Artists React #256",
+      "url": "https://www.youtube.com/watch?v=VoIVp4BVZuI",
+      "featuring": "Guest John Knoll",
+      "mentions": [
+        {
+          "title": "movie:199",
+          "startsAtSeconds": 14
+        },
+        {
+          "title": "movie:11212",
+          "startsAtSeconds": 327
+        },
+        {
+          "title": "movie:1893",
+          "startsAtSeconds": 806
+        },
+        {
+          "title": "movie:879",
+          "startsAtSeconds": 922
+        },
+        {
+          "title": "movie:193",
+          "startsAtSeconds": 1002
+        }
+      ]
+    },
+    {
+      "title": "VFX Artists React #255",
+      "url": "https://www.youtube.com/watch?v=ZsLXEuYCUfA",
+      "featuring": "Jordan, Niko, and Wren",
+      "mentions": [
+        {
+          "title": "movie:1457866",
+          "startsAtSeconds": 65
+        }
+      ]
+    },
+    {
+      "title": "VFX Artists React #254",
+      "url": "https://www.youtube.com/watch?v=4Ymqr7Qug5k",
+      "featuring": "Niko, Wren, and guests Kane Parsons and Ed Douglas",
+      "mentions": [
+        {
+          "title": "movie:1083381",
+          "startsAtSeconds": 50
+        }
+      ]
+    },
+    {
+      "title": "VFX Artists React #253",
+      "url": "https://www.youtube.com/watch?v=Y0pVMTPkMng",
+      "featuring": "Niko, Sam, and guest Lorne Peterson",
+      "mentions": [
+        {
+          "title": "movie:11",
+          "startsAtSeconds": 0
+        },
+        {
+          "title": "movie:1893",
+          "startsAtSeconds": 713
+        },
+        {
+          "title": "movie:8487",
+          "startsAtSeconds": 776
+        }
+      ]
+    },
+    {
+      "title": "Directors React #2",
+      "url": "https://www.youtube.com/watch?v=P8yL0zkQ18E",
+      "featuring": "Guest Brad Bird",
+      "mentions": [
+        {
+          "title": "movie:10386",
+          "startsAtSeconds": 33
+        },
+        {
+          "title": "movie:56292",
+          "startsAtSeconds": 517
+        },
+        {
+          "title": "movie:940009",
+          "startsAtSeconds": 720
+        },
+        {
+          "title": "movie:9806",
+          "startsAtSeconds": 1166
+        }
+      ]
+    },
+    {
+      "title": "VFX Artists React #252",
+      "url": "https://www.youtube.com/watch?v=VtBn3QoX3o4",
+      "featuring": "Guest Phil Tippett",
+      "mentions": [
+        {
+          "title": "movie:15515",
+          "startsAtSeconds": 28
+        },
+        {
+          "title": "movie:1891",
+          "startsAtSeconds": 336
+        },
+        {
+          "title": "movie:1892",
+          "startsAtSeconds": 469
+        },
+        {
+          "title": "movie:848",
+          "startsAtSeconds": 716
+        },
+        {
+          "title": "movie:846867",
+          "startsAtSeconds": 905
+        }
+      ]
+    },
+    {
+      "title": "VFX Artists React #251",
+      "url": "https://www.youtube.com/watch?v=P-DlTagFC7k",
+      "featuring": "Jordan, Niko, and Wren",
+      "mentions": [
+        {
+          "title": "movie:752",
+          "startsAtSeconds": 15
+        },
+        {
+          "title": "movie:2655",
+          "startsAtSeconds": 309
+        },
+        {
+          "title": "movie:1204680",
+          "startsAtSeconds": 1290
+        }
+      ]
+    },
+    {
+      "title": "VFX Artists React #250",
+      "url": "https://www.youtube.com/watch?v=FBV-leryHu8",
+      "featuring": "Niko, Sam, and Wren",
+      "mentions": [
+        {
+          "title": "movie:1083381",
+          "startsAtSeconds": 23
+        },
+        {
+          "title": "movie:34461",
+          "startsAtSeconds": 660
+        },
+        {
+          "title": "show:4636",
+          "startsAtSeconds": 960
+        }
+      ]
+    },
+    {
+      "title": "VFX Artists React #249",
+      "url": "https://www.youtube.com/watch?v=GIP5MRMVTlQ",
+      "featuring": "Jallen, Niko, and Sam",
+      "mentions": [
+        {
+          "title": "movie:1275779",
+          "startsAtSeconds": 0
+        },
+        {
+          "title": "movie:2320",
+          "startsAtSeconds": 440
+        },
+        {
+          "title": "movie:1280738",
+          "startsAtSeconds": 611
+        },
+        {
+          "title": "movie:296524",
+          "startsAtSeconds": 980
+        }
+      ]
+    },
+    {
+      "title": "VFX Artists React #248",
+      "url": "https://www.youtube.com/watch?v=OD0xBGaoqbY",
+      "featuring": "Guests Matt Shumway, Beth D'Amato, and Shawn Kelly",
+      "mentions": [
+        {
+          "title": "movie:348350",
+          "startsAtSeconds": 46
+        },
+        {
+          "title": "movie:552524",
+          "startsAtSeconds": 289
+        },
+        {
+          "title": "movie:68726",
+          "startsAtSeconds": 647
+        },
+        {
+          "title": "movie:956",
+          "startsAtSeconds": 938
+        },
+        {
+          "title": "movie:458723",
+          "startsAtSeconds": 1151
+        },
+        {
+          "title": "movie:1858",
+          "startsAtSeconds": 1349
+        }
+      ]
+    },
+    {
+      "title": "VFX Artists React #247",
+      "url": "https://www.youtube.com/watch?v=TXwBlUyaWoI",
+      "featuring": "Sam and Wren",
+      "mentions": [
+        {
+          "title": "movie:936075",
+          "startsAtSeconds": 0
+        },
+        {
+          "title": "show:79501",
+          "startsAtSeconds": 418
+        },
+        {
+          "title": "movie:38356",
+          "startsAtSeconds": 1306
+        }
+      ]
+    },
+    {
+      "title": "VFX Artists React #246",
+      "url": "https://www.youtube.com/watch?v=htBw6LUgjPY",
+      "featuring": "Guest Hal Hickel",
+      "mentions": [
+        {
+          "title": "movie:862",
+          "startsAtSeconds": 283
+        },
+        {
+          "title": "movie:330",
+          "startsAtSeconds": 513
+        },
+        {
+          "title": "movie:22",
+          "startsAtSeconds": 797
+        },
+        {
+          "title": "movie:58",
+          "startsAtSeconds": 1151
+        },
+        {
+          "title": "movie:1228710",
+          "startsAtSeconds": 1546
+        }
+      ]
+    },
+    {
+      "title": "VFX Artists React #245",
+      "url": "https://www.youtube.com/watch?v=HN1PW5JpTJY",
+      "featuring": "Jordan, Niko, and Wren",
+      "mentions": [
+        {
+          "title": "movie:656908",
+          "startsAtSeconds": 291
+        },
+        {
+          "title": "movie:70512",
+          "startsAtSeconds": 710
+        }
+      ]
+    },
+    {
+      "title": "VFX Artists React #244",
+      "url": "https://www.youtube.com/watch?v=lvBbHzou3GU",
+      "featuring": "Guest John Knoll",
+      "mentions": [
+        {
+          "title": "movie:22",
+          "startsAtSeconds": 186
+        },
+        {
+          "title": "movie:1228710",
+          "startsAtSeconds": 429
+        },
+        {
+          "title": "show:82856",
+          "startsAtSeconds": 518
+        },
+        {
+          "title": "show:202879",
+          "startsAtSeconds": 780
+        },
+        {
+          "title": "movie:11",
+          "startsAtSeconds": 1024
+        }
+      ]
+    },
+    {
+      "title": "VFX Artists React #243",
+      "url": "https://www.youtube.com/watch?v=66BBKlEVpkU",
+      "featuring": "Jallen, Sam, and Wren",
+      "mentions": [
+        {
+          "title": "movie:18",
+          "startsAtSeconds": 0
+        },
+        {
+          "title": "show:95171",
+          "startsAtSeconds": 536
+        },
+        {
+          "title": "movie:1315303",
+          "startsAtSeconds": 1342
+        }
+      ]
+    },
+    {
+      "title": "VFX Artists React #242",
+      "url": "https://www.youtube.com/watch?v=iyWyliFoCuk",
+      "featuring": "Niko, Wren, and guest Sir Richard Taylor",
+      "mentions": [
+        {
+          "title": "movie:1656",
+          "startsAtSeconds": 37
+        },
+        {
+          "title": "movie:8619",
+          "startsAtSeconds": 786
+        }
+      ]
+    },
+    {
+      "title": "VFX Artists React - Hulk",
+      "url": "https://www.youtube.com/watch?v=FpXQ0QTpKE0",
+      "featuring": "Jordan, Niko, and Sam",
+      "mentions": [
+        {
+          "title": "show:648",
+          "startsAtSeconds": 72
+        },
+        {
+          "title": "movie:1927",
+          "startsAtSeconds": 185
+        },
+        {
+          "title": "movie:1724",
+          "startsAtSeconds": 495
+        },
+        {
+          "title": "movie:13805",
+          "startsAtSeconds": 613
+        },
+        {
+          "title": "movie:24428",
+          "startsAtSeconds": 694
+        },
+        {
+          "title": "movie:99861",
+          "startsAtSeconds": 890
+        },
+        {
+          "title": "movie:284053",
+          "startsAtSeconds": 938
+        },
+        {
+          "title": "movie:299536",
+          "startsAtSeconds": 1033
+        },
+        {
+          "title": "show:92783",
+          "startsAtSeconds": 1087
+        },
+        {
+          "title": "movie:822119",
+          "startsAtSeconds": 1267
+        },
+        {
+          "title": "movie:969681",
+          "startsAtSeconds": 1375
+        }
+      ]
+    },
+    {
+      "title": "VFX Artists React #241",
+      "url": "https://www.youtube.com/watch?v=K56c3_6Sw4k",
+      "featuring": "Jordan, Sam, and guest Clinton Jones",
+      "mentions": [
+        {
+          "title": "movie:8831",
+          "startsAtSeconds": 23
+        },
+        {
+          "title": "movie:2048",
+          "startsAtSeconds": 519
+        },
+        {
+          "title": "movie:300681",
+          "startsAtSeconds": 766
+        },
+        {
+          "title": "movie:8009",
+          "startsAtSeconds": 963
+        }
+      ]
+    },
     {
       "title": "VFX Artists React #240",
       "url": "https://www.youtube.com/watch?v=DJ92uAZ-dVs",
@@ -7607,7 +8215,7 @@
     {
       "title": "VFX Artists React #138",
       "url": "https://www.youtube.com/watch?v=jEcK9i-gkKE",
-      "featuring": "Jordan, Niko, andSam",
+      "featuring": "Jordan, Niko, and Sam",
       "mentions": [
         {
           "title": "movie:2310"
@@ -7626,7 +8234,7 @@
     {
       "title": "VFX Artists React #137",
       "url": "https://www.youtube.com/watch?v=T3OG0-N8sE8",
-      "featuring": "Jordan, Niko, andWren",
+      "featuring": "Jordan, Niko, and Wren",
       "mentions": [
         {
           "title": "show:108545"
@@ -7642,7 +8250,7 @@
     {
       "title": "VFX Artists React #136",
       "url": "https://www.youtube.com/watch?v=GeWq6WzGNag",
-      "featuring": "Jordan, Niko, andWren",
+      "featuring": "Jordan, Niko, and Wren",
       "mentions": [
         {
           "title": "show:106379"

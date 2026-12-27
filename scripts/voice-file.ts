@@ -1,17 +1,29 @@
-// The formats of db/voices/<voice>.json, db/voices/starts/<voice>.json and
-// db/voices/talk/<voice>/<post>.json.
+// The formats of db/voices/<voice>.json, and of the files with the same name in
+// db/voices/starts and db/voices/guests, and of db/voices/talk/<voice>/<post>.json.
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import * as v from "valibot";
 import { wordsOf } from "../src/shared/spoken-words";
+import { peopleIn } from "./voice-people";
 
 const VOICES_DIR = "db/voices";
 const TALK_DIR = join(VOICES_DIR, "talk");
+const GUESTS_DIR = join(VOICES_DIR, "guests");
 const STARTS_DIR = join(VOICES_DIR, "starts");
 
 const slug = v.pipe(v.string(), v.regex(/^[a-z0-9-]+$/));
 const seconds = v.pipe(v.number(), v.integer(), v.minValue(0));
 const titleKey = v.pipe(v.string(), v.regex(/^(?:movie|show):\d+$/));
+
+const personFields = {
+  /** The name on TMDB, since it is part of their page's address. */
+  name: v.string(),
+  /** Other ways the posts write the name, such as the first name alone. */
+  aliases: v.optional(v.array(v.string()), []),
+  /** An image we uploaded, or with a slash first the path of one on TMDB. */
+  face: v.nullable(v.pipe(v.string(), v.regex(/^(?:[a-z0-9-]+|\/[A-Za-z0-9]+)\.jpg$/))),
+  personTmdbId: v.number(),
+};
 
 const voiceFile = v.strictObject({
   slug,
@@ -27,18 +39,7 @@ const voiceFile = v.strictObject({
    */
   postPages: v.optional(v.boolean(), false),
   /** Who speaks on a show. */
-  hosts: v.optional(
-    v.array(
-      v.strictObject({
-        slug,
-        name: v.string(),
-        /** An image we uploaded, or with a slash first the path of one on TMDB. */
-        face: v.pipe(v.string(), v.regex(/^(?:[a-z0-9-]+|\/[A-Za-z0-9]+)\.jpg$/)),
-        personTmdbId: v.number(),
-      }),
-    ),
-    [],
-  ),
+  hosts: v.optional(v.array(v.strictObject({ slug, ...personFields })), []),
   /** Every title the posts mention, by "movie:603". */
   titles: v.record(
     titleKey,
@@ -70,6 +71,9 @@ const voiceFile = v.strictObject({
     }),
   ),
 });
+
+/** The guests who are on TMDB. The voice's posts name them in `featuring`. */
+const guestsFile = v.array(v.strictObject(personFields));
 
 /**
  * The second at which each title comes up in a post, by the post's address. A
@@ -120,8 +124,13 @@ type VoiceFile = v.InferOutput<typeof voiceFile>;
 type Starts = v.InferOutput<typeof startsFile>;
 export type Talk = v.InferOutput<typeof talkFile>;
 export type Post = VoiceFile["posts"][number];
-/** A voice with the talk of its posts, by the post's page. */
-export type VoiceSource = VoiceFile & { talks: ReadonlyMap<string, Talk> };
+/** A host or a guest. */
+export type NamedPerson = v.InferOutput<typeof guestsFile>[number];
+/** A voice with its guests, and the talk of its posts by the post's page. */
+export type VoiceSource = VoiceFile & {
+  guests: readonly NamedPerson[];
+  talks: ReadonlyMap<string, Talk>;
+};
 
 /** The last part of the post's address, or null when it has no page. */
 export function pageSlug(voice: VoiceFile, post: Post): string | null {
@@ -165,6 +174,18 @@ function withStarts(voice: VoiceFile, starts: Starts): VoiceFile {
   return { ...voice, posts };
 }
 
+/** Two people under one name would send a link to the wrong one. */
+function assertGuestsFit(voice: VoiceFile, guests: readonly NamedPerson[]) {
+  const people = [...voice.hosts, ...guests];
+  const names = people.flatMap((person) => [person.name, ...person.aliases]);
+  const shared = names.find((name, index) => names.indexOf(name) !== index);
+  if (shared) throw new Error(`${voice.slug}: two people are called ${shared}`);
+
+  const named = new Set(voice.posts.flatMap((post) => peopleIn(post.featuring ?? "", people)));
+  const absent = guests.find((guest) => !named.has(guest));
+  if (absent) throw new Error(`${voice.slug}: no post names the guest ${absent.name}`);
+}
+
 function assertTalkFits(voice: VoiceFile, page: string, talk: Talk) {
   const post = voice.posts.find((candidate) => pageSlug(voice, candidate) === page);
   if (!post) throw new Error(`${voice.slug}: no post has the page ${page}`);
@@ -190,6 +211,11 @@ function readStarts(voiceSlug: string): Starts {
   return existsSync(path) ? readJson(startsFile, path) : {};
 }
 
+function readGuests(voiceSlug: string): NamedPerson[] {
+  const path = join(GUESTS_DIR, `${voiceSlug}.json`);
+  return existsSync(path) ? readJson(guestsFile, path) : [];
+}
+
 function readTalks(voiceSlug: string): Map<string, Talk> {
   const directory = join(TALK_DIR, voiceSlug);
   if (!existsSync(directory)) return new Map();
@@ -208,10 +234,13 @@ function readVoice(name: string): VoiceSource {
   const starts = readStarts(voice.slug);
   assertStartsFit(voice, starts);
 
+  const guests = readGuests(voice.slug);
+  assertGuestsFit(voice, guests);
+
   const talks = readTalks(voice.slug);
   for (const [page, talk] of talks) assertTalkFits(voice, page, talk);
 
-  return { ...withStarts(voice, starts), talks };
+  return { ...withStarts(voice, starts), guests, talks };
 }
 
 export function readVoices(slugs: readonly string[] = []): VoiceSource[] {

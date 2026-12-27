@@ -5,7 +5,7 @@ import PosterCard from "@/components/media/PosterCard.vue";
 import type { VoiceRow } from "@/read-models/voice-rows";
 import { yearOf } from "@/shared/format-media";
 import { countText } from "@/shared/voices";
-import HostFaces from "./HostFaces.vue";
+import PersonFaces from "./PersonFaces.vue";
 import PosterRow from "./PosterRow.vue";
 
 const props = defineProps<{ voice: VoiceRow }>();
@@ -26,7 +26,7 @@ const counts = computed(() => {
       </Link>
     </h3>
     <p class="font-sans text-sm leading-relaxed text-fg-muted text-pretty">{{ voice.about }}</p>
-    <HostFaces v-if="voice.hosts.length" :hosts="voice.hosts" class="mt-1" />
+    <PersonFaces v-if="voice.hosts.length" :people="voice.hosts" label="hosts" class="mt-1" />
     <Link :href="href" class="accent-link inline-flex min-h-11 items-center sm:min-h-6">
       {{ counts }}
     </Link>

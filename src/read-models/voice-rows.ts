@@ -1,4 +1,4 @@
-import { hostsOf } from "@/domain/voices/quotes";
+import { hostsOf } from "@/domain/voices/people";
 import { listNewestTitles, listVoices, type Voice } from "@/domain/voices/voices";
 
 const FILMS = 6;

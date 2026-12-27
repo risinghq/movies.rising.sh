@@ -199,9 +199,16 @@ that speaks; `publishedBy` names the channel when that is someone else's. A
 voice with a `personTmdbId` is also on TMDB, and its page and the person page
 link to each other.
 
-A show can name its hosts. A host links to their person page, and that page
-links back to the show. Where a post says who is in it, `linkHosts` turns each
-host's name into a link.
+A show can name its hosts and its guests. Each has a TMDB id, so their name
+links to their person page. A host's page links back to the show, and a guest's
+page also lists the posts they are in.
+
+A post says who is in it as plain text, such as "Sam and guest Ed Lee". The
+loader finds the people in that text by name or by an alias of the show's. It
+stores the text with its links in `posts.lineup` and one row per person in
+`appearances`. A first name in front of another surname is someone else. A guest
+without a certain match on TMDB is left out of the guests file and stays plain
+text.
 
 A voice with `postPages` has a page for each post at `/voices/<voice>/<post>`,
 whose address comes from the post's title. A quote there has an audio clip and

@@ -4,8 +4,8 @@ import { Link } from "@void/vue";
 import type { Props } from "./[post].server";
 import MediaCollection from "@/components/media/MediaCollection.vue";
 import PageTitle from "@/components/ui/PageTitle.vue";
-import HostList from "@/components/voices/HostList.vue";
 import MentionCard from "@/components/voices/MentionCard.vue";
+import PersonList from "@/components/voices/PersonList.vue";
 import PostFilm from "@/components/voices/PostFilm.vue";
 import { dayText } from "@/shared/dates";
 import { countText, minutesText } from "@/shared/voices";
@@ -49,7 +49,7 @@ const details = computed(() =>
           full episode
         </a>
       </p>
-      <HostList v-if="hosts.length" :hosts="hosts" label="who was there" />
+      <PersonList v-if="people.length" :people="people" label="who was there" />
     </header>
 
     <div v-if="quotedTitles.length" class="flex flex-col gap-14">

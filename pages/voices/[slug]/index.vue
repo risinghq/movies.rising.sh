@@ -8,9 +8,10 @@ import EmptyState from "@/components/ui/EmptyState.vue";
 import PageTitle from "@/components/ui/PageTitle.vue";
 import SectionTitle from "@/components/ui/SectionTitle.vue";
 import EpisodeRow from "@/components/voices/EpisodeRow.vue";
-import HostList from "@/components/voices/HostList.vue";
+import GuestGrid from "@/components/voices/GuestGrid.vue";
 import MentionCard from "@/components/voices/MentionCard.vue";
 import OpinionList from "@/components/voices/OpinionList.vue";
+import PersonList from "@/components/voices/PersonList.vue";
 import PostTitles from "@/components/voices/PostTitles.vue";
 import VoicePager from "@/components/voices/VoicePager.vue";
 import { slugify } from "@/shared/slug";
@@ -82,13 +83,15 @@ const filters = computed(() => {
           {{ origin.label }}
         </a>
       </p>
-      <HostList v-if="hosts.length" :hosts="hosts" label="hosts" class="mt-1" />
+      <PersonList v-if="hosts.length" :people="hosts" label="hosts" class="mt-1" />
     </header>
 
     <section v-if="opinions.length" class="flex flex-col gap-4">
       <SectionTitle>what they say</SectionTitle>
       <OpinionList :opinions="opinions" />
     </section>
+
+    <GuestGrid v-if="guests.length" :guests="guests" />
 
     <section v-if="isShow" class="flex flex-col gap-4">
       <div class="flex flex-wrap items-center justify-between gap-x-6 gap-y-2">

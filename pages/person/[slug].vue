@@ -14,6 +14,7 @@ import FavoriteButton from "@/components/FavoriteButton.vue";
 import Poster from "@/components/media/Poster.vue";
 import FilmographyFilters from "@/components/person/FilmographyFilters.vue";
 import FilmographySection from "@/components/person/FilmographySection.vue";
+import GuestEpisodes from "@/components/person/GuestEpisodes.vue";
 import PersonBio from "@/components/person/PersonBio.vue";
 import EmptyState from "@/components/ui/EmptyState.vue";
 import PageTitle from "@/components/ui/PageTitle.vue";
@@ -44,8 +45,10 @@ const knownFor = computed(() =>
 
 const voiceText = computed(() => {
   if (!props.voice) return null;
-  const { isHost, name, titleCount } = props.voice;
-  return isHost ? `talks about films on ${name}` : `talks about ${countText(titleCount, "title")}`;
+  const { role, name, titleCount } = props.voice;
+  return role === "author"
+    ? `talks about ${countText(titleCount, "title")}`
+    : `talks about films on ${name}`;
 });
 
 const seen = ref<string>("all");
@@ -125,6 +128,8 @@ function clearFilters() {
     </header>
 
     <div class="container flex flex-col gap-8 pt-4 pb-10 sm:pb-16">
+      <GuestEpisodes v-if="voice?.episodes.length" :voice="voice" :episodes="voice.episodes" />
+
       <FilmographyFilters
         v-model:seen="seen"
         v-model:type="type"

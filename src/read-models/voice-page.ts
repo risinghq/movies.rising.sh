@@ -1,5 +1,6 @@
 import {
   countQuotedPosts,
+  findVoiceOfPerson,
   listPosts,
   listPostsByIds,
   listPostTitles,
@@ -8,7 +9,8 @@ import {
   type Post,
   type Voice,
 } from "@/domain/voices/voices";
-import { hostsOf, linkHosts, listPostQuotes } from "@/domain/voices/quotes";
+import { guestsOf, hostsOf, listPeople, listPostsWith } from "@/domain/voices/people";
+import { listPostQuotes } from "@/domain/voices/quotes";
 import { filedStatuses } from "@/domain/tracking/library-entries";
 import type { LibraryStatus } from "@/shared/library-status";
 import { mainText } from "@/shared/spoken-words";
@@ -29,7 +31,7 @@ function memberProgress(rows: readonly ProgressRow[]) {
 
 type StatusLookup = (mediaIds: string[]) => Promise<ReadonlyMap<string, LibraryStatus>>;
 
-const guestStatuses: StatusLookup = async () => new Map();
+const signedOutStatuses: StatusLookup = async () => new Map();
 
 /** What a member filed each title as. A title they played counts as completed. */
 function memberStatuses(userId: string, seenIds: ReadonlySet<string>): StatusLookup {
@@ -55,34 +57,39 @@ async function quotedTitles(postIds: readonly string[], statusesOf: StatusLookup
 
 /** Posts for a list, where a title shows the text of its first quote. */
 async function withTitles(voice: Voice, pagePosts: Post[], statusesOf: StatusLookup) {
-  const titles = await quotedTitles(
-    pagePosts.map((post) => post.id),
-    statusesOf,
-  );
+  const postIds = pagePosts.map((post) => post.id);
+  const [titles, people] = await Promise.all([
+    quotedTitles(postIds, statusesOf),
+    listPeople(voice, postIds),
+  ]);
   const listed = titles.map(({ quotes, ...title }) => ({
     ...title,
     quote: quotes.length > 0 ? mainText(quotes[0].lines) : null,
   }));
   return pagePosts.map((post) => ({
     ...post,
-    featuring: linkHosts(post.featuring, voice.hosts),
-    hosts: hostsOf(voice, post.hostSlugs),
+    people: people.get(post.id) ?? [],
     titles: listed.filter((title) => title.postId === post.id),
   }));
 }
+
+export type ListedPost = Awaited<ReturnType<typeof withTitles>>[number];
 
 /** One post with its titles, and who was there. */
 export async function loadPostPage(voice: Voice, post: Post, userId: string | null) {
   const statusesOf = userId
     ? memberStatuses(userId, memberProgress(await listVoiceProgress(voice.slug, userId)).seenIds)
-    : guestStatuses;
-  const titles = await quotedTitles([post.id], statusesOf);
+    : signedOutStatuses;
+  const [titles, people] = await Promise.all([
+    quotedTitles([post.id], statusesOf),
+    listPeople(voice, [post.id]),
+  ]);
   const talkSeconds = secondsOnEach(
     titles.map((title) => title.startsAtSeconds),
     post.durationSeconds,
   );
   return {
-    hosts: hostsOf(voice, post.hostSlugs),
+    people: people.get(post.id) ?? [],
     titles: titles.map((title, index) => ({ ...title, talkSeconds: talkSeconds[index] })),
   };
 }
@@ -96,7 +103,27 @@ async function loadProgress(voice: Voice, userId: string) {
   return { ...progress, statusesOf: memberStatuses(userId, progress.seenIds) };
 }
 
-/** A guest has no progress, so for them `ready` lists every post. */
+/** The voice behind a person's page, with the episodes of someone who came as a guest. */
+export async function loadPersonVoice(personTmdbId: number, userId: string | null) {
+  const found = await findVoiceOfPerson(personTmdbId);
+  if (!found) return null;
+
+  const { voice, role } = found;
+  const guestPosts = role === "guest" ? await listPostsWith(voice.slug, personTmdbId) : [];
+  const statusesOf =
+    userId && guestPosts.length > 0
+      ? (await loadProgress(voice, userId)).statusesOf
+      : signedOutStatuses;
+  return {
+    slug: voice.slug,
+    name: voice.name,
+    titleCount: voice.titleCount,
+    role,
+    episodes: await withTitles(voice, guestPosts, statusesOf),
+  };
+}
+
+/** Someone who is not a member has no progress, so for them `ready` lists every post. */
 export async function loadVoicePage(voice: Voice, viewer: Viewer) {
   const [member, quotedCount] = await Promise.all([
     viewer.userId ? loadProgress(voice, viewer.userId) : null,
@@ -122,7 +149,8 @@ export async function loadVoicePage(voice: Voice, viewer: Viewer) {
 
   return {
     hosts: hostsOf(voice),
-    posts: await withTitles(voice, await load(), member?.statusesOf ?? guestStatuses),
+    guests: guestsOf(voice),
+    posts: await withTitles(voice, await load(), member?.statusesOf ?? signedOutStatuses),
     pageCount: pageCountOf(count),
     filter,
     quotedCount,

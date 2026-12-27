@@ -37,7 +37,7 @@ const litFaces = computed(() => faces.value.filter((face) => face.isLit));
         :class="{ lit: face.isLit, speaking: face.isLit && spokenLine }"
         :style="{ '--loudness': face.isLit && spokenLine ? loudness : 0 }"
       >
-        <img v-if="face.speaker" :src="face.speaker.face" alt="" width="72" height="72" />
+        <img v-if="face.speaker?.face" :src="face.speaker.face" alt="" width="72" height="72" />
         <span v-else class="unknown"><span class="i-lucide:user-round size-1/2" /></span>
       </component>
     </div>

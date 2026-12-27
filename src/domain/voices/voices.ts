@@ -1,8 +1,8 @@
-import { and, asc, desc, eq, exists, inArray, isNotNull, lt, or, sql } from "drizzle-orm";
+import { and, asc, desc, eq, exists, inArray, isNotNull, lt, sql } from "drizzle-orm";
 import { db } from "void/db";
 import { libraryEntries, media, mentions, posts, quotes, voices, watchEvents } from "@schema";
 import { selectByIds } from "@/db/kernel";
-import { linkHosts, listTitleQuotes } from "./quotes";
+import { listTitleQuotes } from "./quotes";
 
 export type Voice = typeof voices.$inferSelect;
 export type Post = typeof posts.$inferSelect;
@@ -19,20 +19,27 @@ export async function findVoice(slug: string): Promise<Voice | null> {
   return rows[0] ?? null;
 }
 
-/** The voice a person has of their own, or else the show they host. */
+/** What a person is to a voice, the closest first. */
+const VOICE_ROLES = ["author", "host", "guest"] as const;
+
+/** The voice a person has of their own, or else the show they host, or came to as a guest. */
 export async function findVoiceOfPerson(personTmdbId: number) {
-  const isOwn = eq(voices.personTmdbId, personTmdbId);
-  const isHost = sql`exists (
-    select 1 from json_each(${voices.hosts}) as host
-    where host.value ->> 'personTmdbId' = ${personTmdbId}
-  )`.mapWith(Boolean);
+  const isIn = (people: typeof voices.hosts | typeof voices.guests) => sql`exists (
+    select 1 from json_each(${people}) as person
+    where person.value ->> 'personTmdbId' = ${personTmdbId}
+  )`;
+  const role = sql<(typeof VOICE_ROLES)[number] | null>`case
+    when ${voices.personTmdbId} = ${personTmdbId} then 'author'
+    when ${isIn(voices.hosts)} then 'host'
+    when ${isIn(voices.guests)} then 'guest'
+  end`;
+
   const rows = await db
-    .select({ slug: voices.slug, name: voices.name, titleCount: voices.titleCount, isHost })
+    .select({ voice: voices, role })
     .from(voices)
-    .where(or(isOwn, isHost))
-    .orderBy(isHost, asc(voices.slug))
-    .limit(1);
-  return rows[0] ?? null;
+    .where(isNotNull(role))
+    .orderBy(asc(voices.slug));
+  return VOICE_ROLES.flatMap((wanted) => rows.find((row) => row.role === wanted) ?? [])[0] ?? null;
 }
 
 /** The films and shows a voice came to last, each once. */
@@ -183,17 +190,16 @@ export async function listVoiceProgress(voiceSlug: string, userId: string) {
 type QuotedMention = Awaited<ReturnType<typeof listQuotedMentions>>[number];
 
 async function listMediaMentions(mediaId: string) {
-  const rows = await db
+  return db
     .select({
       voice: { slug: voices.slug, name: voices.name, language: voices.language },
-      hosts: voices.hosts,
       postId: posts.id,
       postSlug: posts.slug,
       postTitle: posts.title,
       url: posts.url,
       publishedBy: posts.publishedBy,
       publishedOn: posts.publishedOn,
-      featuring: posts.featuring,
+      lineup: posts.lineup,
       startsAtSeconds: mentions.startsAtSeconds,
     })
     .from(mentions)
@@ -202,10 +208,6 @@ async function listMediaMentions(mediaId: string) {
     .where(eq(mentions.mediaId, mediaId))
     .orderBy(asc(voices.name), asc(posts.position))
     .limit(TALK_LIMIT);
-  return rows.map(({ hosts, ...mention }) => ({
-    ...mention,
-    featuring: linkHosts(mention.featuring, hosts),
-  }));
 }
 
 export type TalkingVoice = Awaited<ReturnType<typeof listTalk>>[number];

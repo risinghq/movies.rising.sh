@@ -18,7 +18,7 @@ defineProps<{ post: VoicePage["posts"][number] }>();
         </a>
       </SectionTitle>
       <PostDetails
-        :featuring="post.featuring"
+        :lineup="post.lineup"
         :published-by="post.publishedBy"
         :published-on="post.publishedOn"
       />

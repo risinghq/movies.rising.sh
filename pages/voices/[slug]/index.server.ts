@@ -22,8 +22,8 @@ function postFilter(value: string | undefined): PostFilter {
 }
 
 /** Opens the first page of a show whose hosts we can hear. */
-async function openingOpinions(voice: Voice, filter: PostFilter, page: number) {
-  if (voice.hosts.length === 0 || filter !== "all" || page > 1) return [];
+async function openingOpinions(voice: Voice) {
+  if (voice.hosts.length === 0) return [];
   return loadOpinions({ voiceSlug: voice.slug, limit: OPINIONS });
 }
 
@@ -33,12 +33,13 @@ export const loader = defineHandler(async (c) => {
   if (!voice || !page) return c.notFound();
 
   const filter = postFilter(c.req.query("show"));
+  const isOpening = filter === "all" && page === 1;
   const [view, opinions] = await Promise.all([
     loadVoicePage(voice, { userId: getUser()?.id ?? null, filter, page }),
-    openingOpinions(voice, filter, page),
+    isOpening ? openingOpinions(voice) : [],
   ]);
   if (page > view.pageCount) return c.notFound();
-  return { voice, page, opinions, ...view };
+  return { voice, page, opinions, ...view, guests: isOpening ? view.guests : [] };
 });
 
 export const head = defineHead<Props>((c, { voice }) =>

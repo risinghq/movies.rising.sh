@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { Link } from "@void/vue";
-import type { Speaker } from "@/domain/voices/quotes";
+import type { Speaker } from "@/domain/voices/people";
 
 defineProps<{ speaker: Speaker | null }>();
 </script>
