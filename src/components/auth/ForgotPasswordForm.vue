@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { ref } from "vue";
 import { auth } from "void/client";
+import { Button } from "@risinghq/ui/vue/button";
 import ErrorText from "@/components/ui/ErrorText.vue";
 import TextField from "@/components/ui/TextField.vue";
 import { useSaveAction } from "@/composables/useSaveAction";
@@ -38,9 +39,15 @@ function submit() {
       />
 
       <ErrorText :message="request.error.value" />
-      <button type="submit" class="btn-primary w-full" :disabled="request.saving.value">
+      <Button
+        type="submit"
+        variant="primary"
+        class="w-full"
+        focusable-when-disabled
+        :disabled="request.saving.value"
+      >
         {{ request.saving.value ? "..." : "request reset link" }}
-      </button>
+      </Button>
     </form>
 
     <button

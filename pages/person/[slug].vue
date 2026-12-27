@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed, ref } from "vue";
 import { Link } from "@void/vue";
+import { Button } from "@risinghq/ui/vue/button";
 import type { Props } from "./[slug].server";
 import { genderLabel } from "@/domain/catalog/people";
 import {
@@ -152,7 +153,7 @@ function clearFilters() {
         title="nothing matches these filters"
       >
         <template #actions>
-          <button type="button" class="btn" @click="clearFilters">clear filters</button>
+          <Button @click="clearFilters">clear filters</Button>
         </template>
       </EmptyState>
     </div>

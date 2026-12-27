@@ -1,4 +1,4 @@
-import { useToast } from "@/composables/useToast";
+import { notify } from "@/composables/notify";
 import { loginHref } from "@/shared/next-path";
 import { trackingMessage } from "@/shared/tracking-messages";
 
@@ -9,15 +9,12 @@ export function failureKind(status: number, payloadKind: string | undefined): st
   return payloadKind ?? "failed";
 }
 
-/** Toast a tracking failure. A guest, or a session that ended, gets a way to
- * sign in and come back to this page. */
+/** Toast a tracking failure, which stays until it is dismissed. A guest, or a
+ * session that ended, gets a way to sign in and come back to this page. */
 export function reportTrackingError(kind: string) {
   const signIn =
     kind === "unauthorized"
-      ? {
-          label: "sign in",
-          run: () => window.location.assign(loginHref(location.pathname + location.search)),
-        }
+      ? { label: "sign in", href: loginHref(location.pathname + location.search) }
       : undefined;
-  useToast().error(trackingMessage(kind), signIn);
+  void notify("error", trackingMessage(kind), { duration: Infinity, action: signIn });
 }

@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { auth } from "@/auth-client";
 import { useRouter } from "@void/vue";
+import { Button } from "@risinghq/ui/vue/button";
 import ErrorText from "@/components/ui/ErrorText.vue";
 import { useSaveAction } from "@/composables/useSaveAction";
 import { withPasskeyMessage } from "@/shared/passkey-errors";
@@ -17,9 +18,9 @@ async function submit() {
 
 <template>
   <div class="flex flex-col gap-2">
-    <button type="button" class="btn w-full" :disabled="signIn.saving.value" @click="submit">
+    <Button class="w-full" focusable-when-disabled :disabled="signIn.saving.value" @click="submit">
       {{ signIn.saving.value ? "..." : "sign in with a passkey" }}
-    </button>
+    </Button>
     <ErrorText :message="signIn.error.value" />
   </div>
 </template>

@@ -1,9 +1,11 @@
 <script setup lang="ts">
 import { ref } from "vue";
 import { auth } from "void/client";
-import { Link, useRouter } from "@void/vue";
+import { useRouter } from "@void/vue";
+import { Button } from "@risinghq/ui/vue/button";
 import type { Props } from "./reset-password.server";
 import AuthPage from "@/components/auth/AuthPage.vue";
+import ButtonLink from "@/components/ui/ButtonLink.vue";
 import ErrorText from "@/components/ui/ErrorText.vue";
 import TextField from "@/components/ui/TextField.vue";
 import { useSaveAction } from "@/composables/useSaveAction";
@@ -25,7 +27,7 @@ async function submit() {
 <template>
   <AuthPage v-if="!usable" title="this link has expired">
     <template #intro>request a new one with "forgot password?" on the sign-in page.</template>
-    <Link href="/login" class="btn self-start">back to sign in</Link>
+    <ButtonLink href="/login" class="self-start">back to sign in</ButtonLink>
   </AuthPage>
 
   <AuthPage v-else title="choose a new password">
@@ -41,9 +43,15 @@ async function submit() {
       />
 
       <ErrorText :message="save.error.value" />
-      <button type="submit" class="btn-primary w-full" :disabled="save.saving.value">
+      <Button
+        type="submit"
+        variant="primary"
+        class="w-full"
+        focusable-when-disabled
+        :disabled="save.saving.value"
+      >
         {{ save.saving.value ? "..." : "set password" }}
-      </button>
+      </Button>
     </form>
   </AuthPage>
 </template>

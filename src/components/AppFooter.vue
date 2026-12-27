@@ -1,11 +1,13 @@
 <script setup lang="ts">
-import { ref } from "vue";
+import { defineAsyncComponent, ref } from "vue";
 import { Link } from "@void/vue";
-import Modal from "@/components/ui/Modal.vue";
 import { useModKey } from "@/composables/useModKey";
 
+const ShortcutsDialog = defineAsyncComponent(() => import("@/components/ShortcutsDialog.vue"));
+
 const modKey = useModKey();
-const modalRef = ref<InstanceType<typeof Modal> | null>(null);
+/** Null until the first press, which is what loads the window. */
+const isOpen = ref<boolean | null>(null);
 </script>
 
 <template>
@@ -16,7 +18,7 @@ const modalRef = ref<InstanceType<typeof Modal> | null>(null);
         type="button"
         aria-haspopup="dialog"
         class="hidden sm:flex items-center gap-3 font-mono text-fg-subtle/60 hover:text-fg-subtle transition-colors focus-ring rounded"
-        @click="modalRef?.open()"
+        @click="isOpen = true"
       >
         <span><kbd class="font-mono">?</kbd> hints</span>
         <span aria-hidden="true">·</span>
@@ -30,39 +32,6 @@ const modalRef = ref<InstanceType<typeof Modal> | null>(null);
       </nav>
     </div>
 
-    <Modal ref="modalRef" title="keyboard shortcuts" class="w-auto max-w-lg">
-      <p class="mb-2 font-mono text-fg-subtle">global</p>
-      <ul class="mb-6 flex flex-col gap-2">
-        <li class="flex gap-2 items-center">
-          <kbd class="kbd">{{ modKey }}K</kbd>
-          <span>command palette</span>
-        </li>
-        <li class="flex gap-2 items-center">
-          <kbd class="kbd">/</kbd>
-          <span>focus search</span>
-        </li>
-        <li class="flex gap-2 items-center">
-          <kbd class="kbd">?</kbd>
-          <span>show keyboard hints</span>
-        </li>
-      </ul>
-      <p class="mb-2 font-mono text-fg-subtle">search</p>
-      <ul class="flex flex-col gap-2">
-        <li class="flex gap-2 items-center">
-          <kbd class="kbd">↑</kbd>/<kbd class="kbd">↓</kbd>
-          <span>navigate results</span>
-        </li>
-        <li class="flex gap-2 items-center">
-          <kbd class="kbd">Enter</kbd>
-          <span>open result</span>
-        </li>
-      </ul>
-    </Modal>
+    <ShortcutsDialog v-if="isOpen !== null" v-model:open="isOpen" />
   </footer>
 </template>
-
-<style scoped>
-.kbd {
-  @apply items-center justify-center text-xs text-fg bg-bg-muted border border-border rounded px-2;
-}
-</style>

@@ -66,7 +66,7 @@ defineExpose({ play });
         ref="playButton"
         :sequence="sequence"
         :film-title="film.title"
-        class="btn min-w-24"
+        class="min-w-24"
         @click="toggle"
       />
       <div class="flex min-w-0 flex-1 items-center px-3 text-xs">

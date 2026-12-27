@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { computed, ref } from "vue";
+import { Button } from "@risinghq/ui/vue/button";
 import PageHeader from "@/components/ui/PageHeader.vue";
 import PageSection from "@/components/ui/PageSection.vue";
 import TextField from "@/components/ui/TextField.vue";
@@ -69,11 +70,13 @@ function timeText(ms: number) {
             @submit.prevent="post('/api/admin/index-title', { slug })"
           >
             <TextField id="title-slug" v-model="slug" label="title slug" type="text" />
-            <button type="submit" :disabled="busy || !slug" class="btn">index title</button>
+            <Button type="submit" focusable-when-disabled :disabled="busy || !slug">
+              index title
+            </Button>
           </form>
-          <button type="button" :disabled="busy" class="btn" @click="post('/api/admin/reconcile')">
+          <Button focusable-when-disabled :disabled="busy" @click="post('/api/admin/reconcile')">
             run refresh now
-          </button>
+          </Button>
         </div>
         <p role="status" class="font-mono text-xs text-fg-subtle empty:sr-only">{{ message }}</p>
       </PageSection>

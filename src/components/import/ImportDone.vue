@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed } from "vue";
-import { Link } from "@void/vue";
+import ButtonLink from "@/components/ui/ButtonLink.vue";
 import ImportUndo from "./ImportUndo.vue";
 import type { ImportReport } from "@/shared/import";
 import { formatCount } from "./format";
@@ -39,10 +39,10 @@ const notes = computed(() => {
       <p class="text-sm text-fg-muted">{{ lines.join(" · ") }}</p>
       <p v-for="note in notes" :key="note" class="text-xs text-fg-subtle">{{ note }}</p>
     </section>
-    <Link href="/" class="btn-primary self-start">
+    <ButtonLink href="/" variant="primary" class="self-start">
       <span class="i-lucide:library size-4" aria-hidden="true" />
       open your library
-    </Link>
+    </ButtonLink>
     <ImportUndo :id="props.id" />
   </div>
 </template>

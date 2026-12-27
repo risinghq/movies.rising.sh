@@ -7,10 +7,12 @@ import {
   transformerVariantGroup,
 } from "unocss";
 
-const BUTTON =
-  "inline-flex h-11 sm:h-9 shrink-0 items-center justify-center gap-1.5 rounded-md border no-underline transition-colors duration-150 disabled:opacity-60 focus-ring";
-
 export default defineConfig({
+  // The element reset goes in the kit's layer for resets, so it loses to the
+  // kit's parts. The utilities stay out of any layer, so a class beats a part.
+  outputToCssLayers: {
+    cssLayerName: (layer) => (layer === "base" ? "rising-base" : null),
+  },
   presets: [
     presetWind4(),
     presetIcons({
@@ -53,28 +55,9 @@ export default defineConfig({
         subtle: "var(--border-subtle)",
         hover: "var(--border-hover)",
       },
-      accent: {
-        DEFAULT: "var(--accent)",
-        fallback: "var(--accent-muted)",
-      },
+      accent: "var(--accent)",
       danger: "var(--danger)",
       "logo-tile": "var(--logo-tile)",
-      syntax: {
-        fn: "var(--syntax-fn)",
-        str: "var(--syntax-str)",
-        kw: "var(--syntax-kw)",
-        comment: "var(--syntax-comment)",
-      },
-      badge: {
-        orange: "var(--badge-orange)",
-        yellow: "var(--badge-yellow)",
-        green: "var(--badge-green)",
-        cyan: "var(--badge-cyan)",
-        blue: "var(--badge-blue)",
-        indigo: "var(--badge-indigo)",
-        purple: "var(--badge-purple)",
-        pink: "var(--badge-pink)",
-      },
       status: {
         planned: "var(--status-planned)",
         watching: "var(--status-watching)",
@@ -119,17 +102,6 @@ export default defineConfig({
       "accent-link",
       "rounded font-mono text-xs text-accent hover:underline underline-offset-3 focus-ring",
     ],
-    // Every button and button-like link: one height, 44px on a phone. A screen
-    // has at most one `btn-primary`.
-    [
-      "btn",
-      `${BUTTON} border-border px-3.5 font-mono text-[0.8125rem] text-fg hover:border-border-hover`,
-    ],
-    [
-      "btn-primary",
-      `${BUTTON} border-transparent bg-fg px-3.5 font-mono text-[0.8125rem] font-semibold text-bg hover:bg-fg/90`,
-    ],
-    ["btn-icon", `${BUTTON} w-11 border-border text-fg hover:border-border-hover sm:w-9`],
     // The box a visitor types or picks in, as tall as the button beside it. An
     // iPhone zooms the page into a field whose text is under 16px.
     [
@@ -146,28 +118,6 @@ export default defineConfig({
       "panel-empty",
       "rounded-lg border border-dashed border-border px-4 py-6 font-mono text-sm text-fg-subtle",
     ],
-    ["badge-orange", "bg-badge-orange/10 text-badge-orange"],
-    ["badge-yellow", "bg-badge-yellow/10 text-badge-yellow"],
-    ["badge-green", "bg-badge-green/10 text-badge-green"],
-    ["badge-cyan", "bg-badge-cyan/10 text-badge-cyan"],
-    ["badge-blue", "bg-badge-blue/10 text-badge-blue"],
-    ["badge-indigo", "bg-badge-indigo/10 text-badge-indigo"],
-    ["badge-purple", "bg-badge-purple/10 text-badge-purple"],
-    ["badge-pink", "bg-badge-pink/10 text-badge-pink"],
-    ["badge-subtle", "bg-bg-subtle text-fg-subtle"],
-    ["badge-accent", "bg-accent/10 text-accent"],
   ],
-  rules: [
-    ["animate-fill-both", { "animation-fill-mode": "both" }],
-    ["scale-98", { transform: "scale(0.98)" }],
-    [
-      "text-gradient",
-      {
-        background: "linear-gradient(to right, #fafafa, #a1a1a1)",
-        "-webkit-background-clip": "text",
-        "-webkit-text-fill-color": "transparent",
-        "background-clip": "text",
-      },
-    ],
-  ],
+  rules: [["animate-fill-both", { "animation-fill-mode": "both" }]],
 });

@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { computed, ref } from "vue";
+import { Button } from "@risinghq/ui/vue/button";
 import type { QuoteSequence } from "@/composables/useQuoteSequence";
 
 const props = defineProps<{ sequence: QuoteSequence; filmTitle: string }>();
@@ -19,8 +20,8 @@ defineExpose({ focus: () => button.value?.focus({ preventScroll: true }) });
 </script>
 
 <template>
-  <button ref="button" type="button" :aria-label="`${look.text}, ${filmTitle}`">
+  <Button ref="button" :aria-label="`${look.text}, ${filmTitle}`">
     <span :class="look.icon" class="size-4" aria-hidden="true" />
     {{ look.text }}
-  </button>
+  </Button>
 </template>

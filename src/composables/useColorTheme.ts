@@ -20,7 +20,7 @@ export function useColorTheme() {
   watch(preference, (p) => {
     localStorage.setItem(THEME_STORAGE_KEY, p);
     const light = p === "system" ? matchMedia(LIGHT_SCHEME_QUERY).matches : p === "light";
-    document.documentElement.dataset.theme = light ? "light" : "dark";
+    document.documentElement.dataset.scheme = light ? "light" : "dark";
   });
 
   return { preference };

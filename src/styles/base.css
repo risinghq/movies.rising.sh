@@ -1,0 +1,105 @@
+/* The elements before any class, in the kit's own layer for resets. Every kit
+   sheet declares where that layer sits, so the kit's parts win over it whichever
+   sheet the browser reads first. */
+@layer rising-base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  * {
+    scrollbar-color: var(--border) var(--bg);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    scrollbar-gutter: stable;
+  }
+
+  @supports (container-type: scroll-state) {
+    html {
+      container-type: scroll-state;
+    }
+  }
+
+  html:has(dialog:modal) {
+    overflow: hidden;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--bg);
+    color: var(--fg);
+    font-family: "Geist Variable", "IBM Plex Sans Arabic", system-ui, -apple-system, sans-serif;
+    line-height: 1.6;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  img {
+    display: block;
+    max-width: 100%;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    margin: 0;
+    line-height: 1.2;
+    font-family: "Geist Mono Variable", "IBM Plex Sans Arabic", monospace;
+  }
+
+  p,
+  dd {
+    margin: 0;
+  }
+
+  dialog {
+    max-width: 100%;
+    max-height: 100%;
+    padding: 0;
+    border: none;
+    background: transparent;
+  }
+
+  kbd {
+    position: relative;
+  }
+
+  ::selection {
+    background-color: var(--fg-muted);
+    color: var(--bg-subtle);
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: var(--bg);
+  }
+
+  ::-webkit-scrollbar-thumb {
+    border-radius: 4px;
+    background: var(--border);
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--border-hover);
+  }
+
+  @supports not selector(::-webkit-scrollbar) {
+    * {
+      scrollbar-width: thin;
+    }
+  }
+}

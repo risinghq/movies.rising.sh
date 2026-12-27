@@ -428,8 +428,24 @@ sort. A value equal to its declared default is omitted from the URL.
 preference in `localStorage` when it should outlive a visit but does not belong
 in the URL, such as the default library filters.
 
-`useTracking` reports failures and `useResultAction` reports every outcome
-through [`useToast`](../src/composables/useToast.ts); a success from
-`useResultAction` offers an undo. `ToastHost` renders an error toast with
-`role="alert"` and `aria-live="assertive"`, and any other toast with
-`role="status"` and `aria-live="polite"`.
+`useTracking` reports failures and `useResultAction` reports every outcome with
+the kit's `toast`; a success from `useResultAction` offers an undo. Both call
+[`notify`](../src/composables/notify.ts), which loads the toasts in a chunk of
+their own. The layout holds the one `Toaster` that shows them and loads it once
+the page is idle. An error stays until it is dismissed, and every other toast
+leaves after five seconds.
+
+## Shared parts
+
+Buttons, text fields, toasts and the shortcuts window are Vue components of
+[`@risinghq/ui`](https://ui.rising.sh). [`kit.css`](../src/styles/kit.css) gives
+them this site's colours and shapes. `ButtonLink` draws the kit's button on a
+Void `Link`, so a press keeps client navigation. Parts with a shape only this
+site has, such as posters and the player, live in `src/components`.
+
+The styles sit in the kit's cascade layers: this site's resets and UnoCSS's in
+`rising-base`, the kit's parts above them, and utilities outside any layer, so a
+utility class on a kit component wins. A reset in a layer of another name would
+win over the kit on a page that loads the kit's sheet first. The colour scheme
+is `data-scheme` on the root element, because `data-theme` names the kit's own
+themes.

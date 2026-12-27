@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { ref } from "vue";
 import { useRouter } from "@void/vue";
+import { Button } from "@risinghq/ui/vue/button";
 import { loginHref } from "@/shared/next-path";
 
 // The body /api/user/favorites takes for a title or a person.
@@ -14,18 +15,17 @@ const props = defineProps<{
 
 const router = useRouter();
 const favorited = ref(props.initial);
-const saving = ref(false);
 const error = ref("");
 // Bumping the key remounts the icon so the keyframe replays on each toggle.
 const pulse = ref(0);
 
+/** The button waits on the promise, so a second press cannot overtake this one. */
 async function toggle() {
   if (!props.loggedIn) {
     void router.visit(loginHref(location.pathname + location.search));
     return;
   }
 
-  saving.value = true;
   error.value = "";
   try {
     const res = await fetch("/api/user/favorites", {
@@ -41,19 +41,15 @@ async function toggle() {
     pulse.value++;
   } catch (err) {
     error.value = err instanceof Error ? err.message : "failed";
-  } finally {
-    saving.value = false;
   }
 }
 </script>
 
 <template>
-  <button
-    type="button"
-    class="btn-icon"
+  <Button
+    class="w-11 px-0 sm:w-9"
     :aria-label="favorited ? 'remove from favorites' : 'add to favorites'"
-    :aria-pressed="favorited ? 'true' : 'false'"
-    :disabled="saving"
+    :aria-pressed="favorited"
     :title="error || (favorited ? 'favorited' : 'favorite')"
     @click="toggle"
   >
@@ -67,7 +63,7 @@ async function toggle() {
       aria-hidden="true"
     />
     <span v-if="error" role="alert" class="sr-only">{{ error }}</span>
-  </button>
+  </Button>
 </template>
 
 <style scoped>

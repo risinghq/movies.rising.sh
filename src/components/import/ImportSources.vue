@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { ref } from "vue";
 import { useRouter } from "@void/vue";
+import { Button } from "@risinghq/ui/vue/button";
 import ErrorText from "@/components/ui/ErrorText.vue";
 import PageSection from "@/components/ui/PageSection.vue";
 import TextField from "@/components/ui/TextField.vue";
@@ -113,10 +114,10 @@ async function upload(source: FileSource, event: Event) {
         :brings="source.brings"
       >
         <template v-if="source.note" #note>{{ source.note }}</template>
-        <button type="button" class="btn" :disabled="busy !== null" @click="connect(source.id)">
+        <Button focusable-when-disabled :disabled="busy !== null" @click="connect(source.id)">
           <span class="i-lucide:plug size-4" aria-hidden="true" />
           {{ busy === source.id ? "opening..." : `connect ${source.name}` }}
-        </button>
+        </Button>
       </ImportSourceCard>
       <ImportSourceCard
         name="AniList"
@@ -129,7 +130,6 @@ async function upload(source: FileSource, event: Event) {
           <TextField
             id="anilist-name"
             v-model="anilistName"
-            class="w-full"
             label="AniList username"
             type="text"
             autocomplete="off"
@@ -138,10 +138,10 @@ async function upload(source: FileSource, event: Event) {
             required
             :disabled="busy !== null"
           />
-          <button type="submit" class="btn" :disabled="busy !== null">
+          <Button type="submit" focusable-when-disabled :disabled="busy !== null">
             <span class="i-lucide:list-video size-4" aria-hidden="true" />
             {{ busy === "anilist" ? "reading list..." : "read list" }}
-          </button>
+          </Button>
         </form>
       </ImportSourceCard>
       <ImportSourceCard
@@ -157,7 +157,8 @@ async function upload(source: FileSource, event: Event) {
           >, {{ source.thenChoose }}
         </template>
         <label
-          class="btn cursor-pointer focus-within:(ring-2 ring-fg/50 ring-offset-2)"
+          data-slot="button"
+          class="focus-within:(ring-2 ring-fg/50 ring-offset-2)"
           :class="{ 'pointer-events-none opacity-60': busy !== null }"
         >
           <span

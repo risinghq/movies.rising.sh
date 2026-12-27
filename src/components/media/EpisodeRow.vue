@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { computed } from "vue";
+import { Button } from "@risinghq/ui/vue/button";
 import type { EpisodeRecord } from "@/domain/catalog/episodes";
 import { dayText } from "@/shared/dates";
 
@@ -34,28 +35,27 @@ const meta = computed(() =>
     </div>
 
     <span class="flex justify-end sm:min-w-22">
-      <button
+      <Button
         v-if="watched && canLog"
-        type="button"
-        class="group btn border-transparent text-status-completed sm:hover:(border-border-hover text-danger)"
+        class="group border-transparent text-status-completed sm:hover:text-danger"
+        focusable-when-disabled
         :disabled="saving"
         :aria-label="`un-watch episode ${episode.episodeNumber}`"
         @click="emit('unlog')"
       >
         <span class="sm:group-hover:hidden">watched</span>
         <span class="hidden sm:group-hover:inline">un-watch</span>
-      </button>
+      </Button>
       <span v-else-if="watched" class="px-3.5 text-[0.8125rem] text-status-completed">watched</span>
-      <button
+      <Button
         v-else-if="canLog"
-        type="button"
-        class="btn"
+        focusable-when-disabled
         :disabled="saving"
         :aria-label="`log episode ${episode.episodeNumber}`"
         @click="emit('log')"
       >
         + log
-      </button>
+      </Button>
     </span>
   </li>
 </template>

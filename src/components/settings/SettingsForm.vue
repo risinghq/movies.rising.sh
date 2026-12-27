@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { computed } from "vue";
+import { Button } from "@risinghq/ui/vue/button";
 import ErrorText from "@/components/ui/ErrorText.vue";
 import type { SaveAction } from "@/composables/useSaveAction";
 
@@ -27,14 +28,9 @@ function submit() {
   <form class="flex flex-col gap-2 p-4" @submit.prevent="submit">
     <div class="flex items-end gap-2">
       <div class="flex min-w-0 flex-1 flex-col gap-4"><slot /></div>
-      <!-- `disabled` would drop the keyboard focus the moment the save ends. -->
-      <button
-        type="submit"
-        class="btn min-w-18 aria-disabled:(cursor-default text-fg-subtle hover:border-border)"
-        :aria-disabled="isBlocked"
-      >
+      <Button type="submit" class="min-w-18" focusable-when-disabled :disabled="isBlocked">
         {{ buttonText }}
-      </button>
+      </Button>
     </div>
     <ErrorText :message="problem || save.error.value" />
   </form>

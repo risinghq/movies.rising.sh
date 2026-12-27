@@ -78,7 +78,8 @@ onMounted(() => {
             ref="playButton"
             :sequence="sequence"
             :film-title="film.title"
-            class="play focus-ring"
+            variant="primary"
+            class="play"
             @click="sequence.toggle"
           />
           <QuoteStep v-if="sequence.count > 1" :sequence="sequence" to="next" />
@@ -149,16 +150,11 @@ onMounted(() => {
 }
 
 .play {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.5rem;
   min-inline-size: 8.75rem;
   block-size: 2.75rem;
-  border-radius: 0.375rem;
+  border-color: transparent;
   background: var(--fg);
   color: var(--bg);
-  font-size: 0.8125rem;
 }
 
 .next {
