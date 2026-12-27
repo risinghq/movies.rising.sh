@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { computed, ref, watch } from "vue";
+import { Button } from "@risinghq/ui/vue/button";
 import MediaCollection from "./MediaCollection.vue";
 import LibraryEntry from "./LibraryEntry.vue";
 import LayoutToggle from "@/components/ui/LayoutToggle.vue";
@@ -141,7 +142,7 @@ function onEntryUpdate(update: EntryUpdate) {
     >
       press <kbd>{{ modKey }}K</kbd> to find a title and start tracking.
       <template #actions>
-        <button type="button" class="btn" @click="showEverything">show everything</button>
+        <Button @click="showEverything">show everything</Button>
       </template>
     </EmptyState>
 
@@ -168,13 +169,8 @@ function onEntryUpdate(update: EntryUpdate) {
       />
     </MediaCollection>
 
-    <button
-      v-if="hiddenCount > 0"
-      type="button"
-      class="btn self-center"
-      @click="shownCount += PAGE_SIZE"
-    >
+    <Button v-if="hiddenCount > 0" class="self-center" @click="shownCount += PAGE_SIZE">
       show more <span class="text-fg-subtle">({{ hiddenCount }} left)</span>
-    </button>
+    </Button>
   </section>
 </template>

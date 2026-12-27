@@ -2,6 +2,7 @@
 import { ref } from "vue";
 import { auth } from "void/client";
 import { useRouter } from "@void/vue";
+import { Button } from "@risinghq/ui/vue/button";
 import type { Props } from "./welcome.server";
 import AuthPage from "@/components/auth/AuthPage.vue";
 import UsernameField from "@/components/auth/UsernameField.vue";
@@ -32,13 +33,15 @@ async function submit() {
       <UsernameField v-model="username" />
 
       <ErrorText :message="save.error.value" />
-      <button
+      <Button
         type="submit"
-        class="btn-primary w-full"
+        variant="primary"
+        class="w-full"
+        focusable-when-disabled
         :disabled="save.saving.value || !isValidUsername(username.toLowerCase())"
       >
         {{ save.saving.value ? "..." : "continue" }}
-      </button>
+      </Button>
     </form>
   </AuthPage>
 </template>

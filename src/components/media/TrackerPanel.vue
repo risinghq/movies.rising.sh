@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { reactive } from "vue";
-import { Link } from "@void/vue";
 import FavoriteButton from "@/components/FavoriteButton.vue";
+import ButtonLink from "@/components/ui/ButtonLink.vue";
 import type { TitleTracker } from "@/composables/useTitleTracker";
 import { loginHref } from "@/shared/next-path";
 import TitleActions from "./TitleActions.vue";
@@ -18,7 +18,7 @@ const title = reactive(props.tracker);
 </script>
 
 <template>
-  <Link v-if="title.isGuest" :href="loginHref(pagePath)" class="btn"> sign in to track </Link>
+  <ButtonLink v-if="title.isGuest" :href="loginHref(pagePath)">sign in to track</ButtonLink>
   <!-- Setting status, rating, or watch progress registers the title in the library. -->
   <TitleActions
     v-else

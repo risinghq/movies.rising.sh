@@ -3,6 +3,7 @@ import { computed } from "vue";
 import { Link } from "@void/vue";
 import type { Props } from "./index.server";
 import MediaCollection from "@/components/media/MediaCollection.vue";
+import ButtonLink from "@/components/ui/ButtonLink.vue";
 import ChipGroup from "@/components/ui/ChipGroup.vue";
 import EmptyState from "@/components/ui/EmptyState.vue";
 import PageTitle from "@/components/ui/PageTitle.vue";
@@ -111,7 +112,7 @@ const filters = computed(() => {
         title="no episode yet whose titles you have all seen"
       >
         <template #actions>
-          <Link :href="pageHref('all', 1)" class="btn">show all episodes</Link>
+          <ButtonLink :href="pageHref('all', 1)">show all episodes</ButtonLink>
         </template>
       </EmptyState>
 

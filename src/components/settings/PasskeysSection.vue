@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { onMounted, ref, useTemplateRef } from "vue";
+import { Button } from "@risinghq/ui/vue/button";
 import { auth } from "@/auth-client";
 import ErrorText from "@/components/ui/ErrorText.vue";
 import PanelSection from "@/components/ui/PanelSection.vue";
@@ -13,7 +14,7 @@ type Passkey = { id: string; name?: string | null; createdAt?: Date | string | n
 const passkeys = ref<Passkey[]>([]);
 const loadError = ref("");
 const { saving, error, run } = useSaveAction();
-const addButton = useTemplateRef("addButton");
+const addButton = useTemplateRef<HTMLButtonElement>("addButton");
 
 async function load() {
   const { data, error: failure } = await auth.passkey.listUserPasskeys();
@@ -58,22 +59,21 @@ onMounted(load);
       :title="nameOf(passkey)"
       :hint="added(passkey)"
     >
-      <button
-        type="button"
-        class="btn"
+      <Button
         :aria-label="`remove ${nameOf(passkey)}`"
-        :aria-disabled="saving"
+        focusable-when-disabled
+        :disabled="saving"
         @click="remove(passkey.id)"
       >
         remove
-      </button>
+      </Button>
     </SettingsRow>
 
     <div class="flex flex-col items-start gap-2 p-4">
-      <button ref="addButton" type="button" class="btn" :aria-disabled="saving" @click="add">
+      <Button ref="addButton" focusable-when-disabled :disabled="saving" @click="add">
         <span class="i-lucide:fingerprint size-4" aria-hidden="true" />
         add a passkey
-      </button>
+      </Button>
       <ErrorText :message="error || loadError" />
     </div>
   </PanelSection>

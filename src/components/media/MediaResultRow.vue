@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { computed } from "vue";
+import { Button } from "@risinghq/ui/vue/button";
 import { useResultAction } from "@/composables/useResultAction";
 import MediaRowLink from "./MediaRowLink.vue";
 import { yearOf } from "@/shared/format-media";
@@ -46,9 +47,9 @@ const { state, doneLabel, action, act } = useResultAction({
       <span class="i-lucide:check size-3.5 text-status-completed" aria-hidden="true" />
       {{ doneLabel }}
     </span>
-    <button v-else type="button" class="btn shrink-0" :disabled="state === 'saving'" @click="act">
+    <Button v-else focusable-when-disabled :disabled="state === 'saving'" @click="act">
       <span :class="action.icon" class="w-3.5 h-3.5" aria-hidden="true" />
       {{ state === "saving" ? "..." : action.label }}
-    </button>
+    </Button>
   </div>
 </template>

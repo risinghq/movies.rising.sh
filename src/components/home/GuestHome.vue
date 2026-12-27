@@ -2,6 +2,7 @@
 import { Link } from "@void/vue";
 import type { Opinion } from "@/read-models/opinions";
 import type { VoiceRow } from "@/read-models/voice-rows";
+import ButtonLink from "@/components/ui/ButtonLink.vue";
 import PageHeader from "@/components/ui/PageHeader.vue";
 import SectionTitle from "@/components/ui/SectionTitle.vue";
 import OpinionList from "@/components/voices/OpinionList.vue";
@@ -18,7 +19,7 @@ defineProps<{ opinions: readonly Opinion[]; voices: readonly VoiceRow[] }>();
         log films and episodes, keep the history of everything you've seen, and find the next one
         through the shows and people who talk about them.
       </PageHeader>
-      <Link :href="SIGN_UP_HREF" class="btn-primary">create an account</Link>
+      <ButtonLink :href="SIGN_UP_HREF" variant="primary">create an account</ButtonLink>
     </div>
 
     <section v-if="opinions.length" class="flex flex-col gap-4">

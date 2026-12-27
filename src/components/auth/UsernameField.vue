@@ -23,17 +23,10 @@ const invalid = computed(
     spellcheck="false"
     :minlength="USERNAME_RULES.min"
     :maxlength="USERNAME_RULES.max"
-    :aria-invalid="invalid"
-    aria-describedby="username-rules"
+    :hint="invalid ? undefined : USERNAME_HINT"
+    :error="invalid ? USERNAME_HINT : undefined"
     class="lowercase"
   >
     <template #prefix>/u/</template>
-    <p
-      id="username-rules"
-      class="font-mono text-xs"
-      :class="invalid ? 'text-danger' : 'text-fg-subtle'"
-    >
-      {{ USERNAME_HINT }}
-    </p>
   </TextField>
 </template>

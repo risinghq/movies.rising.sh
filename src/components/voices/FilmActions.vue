@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { Button } from "@risinghq/ui/vue/button";
 import { useResultAction } from "@/composables/useResultAction";
 import { trackedText, type LibraryStatus } from "@/shared/library-status";
 
@@ -22,17 +23,16 @@ const { state, doneLabel, add, log } = useResultAction({
     {{ doneLabel }}
   </p>
   <div v-else class="flex flex-wrap gap-2">
-    <button type="button" class="btn" :disabled="state === 'saving'" @click="add">
+    <Button focusable-when-disabled :disabled="state === 'saving'" @click="add">
       want to watch
-    </button>
-    <button
+    </Button>
+    <Button
       v-if="mediaType === 'movie'"
-      type="button"
-      class="btn"
+      focusable-when-disabled
       :disabled="state === 'saving'"
       @click="log"
     >
       watched
-    </button>
+    </Button>
   </div>
 </template>

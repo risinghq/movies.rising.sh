@@ -1,7 +1,7 @@
 // @unocss-include: the action icons below are class names, and UnoCSS skips .ts files by default.
 import { computed, ref } from "vue";
+import { notify } from "@/composables/notify";
 import { addToPlan, logWatch, removeFromLibrary } from "@/composables/useMediaActions";
-import { useToast } from "@/composables/useToast";
 import { reportTrackingError } from "@/composables/trackingError";
 import { countFilmAdded } from "@/composables/usageCounts";
 import type { MediaRef } from "@/shared/tracking";
@@ -30,7 +30,6 @@ export function useResultAction(args: {
   tracked?: boolean;
   trackedLabel?: string;
 }) {
-  const toast = useToast();
   const state = ref<"idle" | "saving" | "done">(args.tracked ? "done" : "idle");
   const doneLabel = ref(args.tracked ? (args.trackedLabel ?? "in library") : "");
 
@@ -45,7 +44,7 @@ export function useResultAction(args: {
     }
     state.value = "idle";
     doneLabel.value = "";
-    toast.info("removed from your library");
+    void notify("info", "removed from your library");
   }
 
   async function perform(chosen: ResultAction) {
@@ -56,7 +55,7 @@ export function useResultAction(args: {
       state.value = "done";
       doneLabel.value = chosen.done;
       countFilmAdded();
-      toast.success(chosen.success, { label: "undo", run: undo });
+      void notify("success", chosen.success, { action: { label: "undo", onAction: undo } });
       return;
     }
     state.value = "idle";

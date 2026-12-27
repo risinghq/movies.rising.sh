@@ -1,4 +1,5 @@
 import { fileURLToPath } from "node:url";
+import { ui } from "@risinghq/ui/vite";
 import { voidVue } from "@void/vue/plugin";
 import { defineConfig, lazyPlugins } from "vite-plus";
 import { voidPlugin } from "void";
@@ -31,8 +32,40 @@ export default defineConfig({
   plugins: lazyPlugins(() =>
     process.env.VITEST
       ? []
-      : [voidPlugin(), UnoCSS(), ...voidVue({ prefetch: { defaultStrategy: "hover" } })],
+      : [
+          voidPlugin(),
+          UnoCSS(),
+          ...voidVue({ prefetch: { defaultStrategy: "hover" } }),
+          // A page that only the server renders has its classes in no client chunk.
+          ui({ content: ["pages/**/*.vue", "src/**/*.{vue,ts}"] }),
+        ],
   ),
+  environments: {
+    client: {
+      build: {
+        rolldownOptions: {
+          output: {
+            // Void writes one asset rule per JS file, and Cloudflare takes 100
+            // rules of 100 characters. Modules the same pages share travel
+            // together, a group under the threshold joins another, and the
+            // file drops the page names Rolldown gives a group.
+            chunkFileNames: ({ name }) =>
+              name.startsWith("shared~") ? "assets/shared-[hash].js" : "assets/[name]-[hash].js",
+            codeSplitting: {
+              groups: [
+                {
+                  name: "shared",
+                  minShareCount: 2,
+                  entriesAware: true,
+                  entriesAwareMergeThreshold: 3000,
+                },
+              ],
+            },
+          },
+        },
+      },
+    },
+  },
   staged: {
     "*": "vp check --fix",
   },

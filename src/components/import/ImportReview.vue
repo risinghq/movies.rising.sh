@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed, ref } from "vue";
 import { useRouter } from "@void/vue";
+import { Button } from "@risinghq/ui/vue/button";
 import ErrorText from "@/components/ui/ErrorText.vue";
 import PageSection from "@/components/ui/PageSection.vue";
 import PanelSection from "@/components/ui/PanelSection.vue";
@@ -133,13 +134,13 @@ async function discard() {
     </PageSection>
 
     <div class="flex flex-wrap items-center gap-3">
-      <button type="button" class="btn-primary" :disabled="pending !== null" @click="start">
+      <Button variant="primary" focusable-when-disabled :disabled="pending !== null" @click="start">
         <span class="i-lucide:download size-4" aria-hidden="true" />
         {{ startLabel }}
-      </button>
-      <button type="button" class="btn" :disabled="pending !== null" @click="discard">
+      </Button>
+      <Button focusable-when-disabled :disabled="pending !== null" @click="discard">
         {{ discardLabel }}
-      </button>
+      </Button>
       <span v-if="undatedPlays" class="text-xs text-fg-subtle">
         {{ formatCount(undatedPlays, "play", "plays") }} without a date
       </span>

@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { computed } from "vue";
+import { Button } from "@risinghq/ui/vue/button";
 import type { LibraryStatus } from "@/shared/library-status";
 import type { EpisodeRef } from "@/shared/tracking";
 import { trackingPanelView, type PanelEvent } from "@/shared/tracking-panel";
@@ -54,24 +55,23 @@ const quietActions = computed<QuietAction[]>(() =>
     </p>
 
     <div class="flex flex-wrap items-center gap-x-2 gap-y-3">
-      <button
+      <Button
         v-if="view.primaryLabel"
-        type="button"
-        class="btn-primary"
+        variant="primary"
+        focusable-when-disabled
         :disabled="busy"
         @click="emit('log')"
       >
         {{ view.primaryLabel }}
-      </button>
-      <button
+      </Button>
+      <Button
         v-if="!tracked"
-        type="button"
-        class="btn"
+        focusable-when-disabled
         :disabled="busy"
         @click="emit('setStatus', 'planned')"
       >
         want to watch
-      </button>
+      </Button>
       <slot />
       <RatingInput
         v-if="view.showRating"

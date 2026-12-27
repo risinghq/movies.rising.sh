@@ -1,8 +1,11 @@
 <script setup lang="ts">
-import { computed, onMounted, onUnmounted, ref } from "vue";
+import { computed, defineAsyncComponent, hydrateOnIdle, onMounted, onUnmounted, ref } from "vue";
 import "@fontsource-variable/geist";
 import "@fontsource-variable/geist-mono";
+import "@/styles/kit.css";
+import "@/styles/theme.css";
 import "virtual:uno.css";
+import "@/styles/base.css";
 import "@/styles/app.css";
 import { useRouter, useShared } from "@void/vue";
 import AppFooter from "@/components/AppFooter.vue";
@@ -10,8 +13,13 @@ import AppHeader from "@/components/AppHeader.vue";
 import CommandPalette from "@/components/CommandPalette.vue";
 import NavProgress from "@/components/ui/NavProgress.vue";
 import ScrollToTop from "@/components/ui/ScrollToTop.vue";
-import ToastHost from "@/components/ui/ToastHost.vue";
+import { loadToasts } from "@/composables/notify";
 import { provideSearchQuery } from "@/composables/useSearchQuery";
+
+const Toaster = defineAsyncComponent({
+  loader: async () => (await loadToasts()).Toaster,
+  hydrate: hydrateOnIdle(),
+});
 
 const router = useRouter();
 // Seeded here because the header renders before the page, on the server too.
@@ -81,6 +89,6 @@ onUnmounted(() => {
     <CommandPalette ref="paletteRef" :user="user" />
     <AppFooter />
     <ScrollToTop />
-    <ToastHost />
+    <Toaster />
   </div>
 </template>

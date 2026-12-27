@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { ref } from "vue";
+import { Button } from "@risinghq/ui/vue/button";
 import MediaCollection from "@/components/media/MediaCollection.vue";
 import SearchResultCard from "@/components/media/SearchResultCard.vue";
 import type { CompanyTitle } from "@/services/company-titles";
@@ -72,15 +73,14 @@ function buttonText() {
   </MediaCollection>
 
   <div class="flex flex-col items-center gap-2 pt-2">
-    <button
+    <Button
       v-if="hasMore || loadFailed"
-      type="button"
-      class="btn"
-      :aria-disabled="loading"
+      focusable-when-disabled
+      :disabled="loading"
       @click="loadMore"
     >
       {{ buttonText() }}
-    </button>
+    </Button>
     <p v-if="loadFailed" class="text-xs text-fg-subtle" aria-live="polite">couldn't reach TMDB</p>
     <p v-else-if="page > 1 && !hasMore" class="text-xs text-fg-subtle">that's every title</p>
   </div>

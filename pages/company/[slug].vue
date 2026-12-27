@@ -1,10 +1,11 @@
 <script setup lang="ts">
 import { computed } from "vue";
-import { Link } from "@void/vue";
+import { LinkButton } from "@risinghq/ui/vue/button";
 import type { Props } from "./[slug].server";
 import CompanyFilterNav from "@/components/company/CompanyFilterNav.vue";
 import CompanyHeader from "@/components/company/CompanyHeader.vue";
 import CompanyTitles from "@/components/company/CompanyTitles.vue";
+import ButtonLink from "@/components/ui/ButtonLink.vue";
 import EmptyState from "@/components/ui/EmptyState.vue";
 import { companyLabel, companySlug, type CompanyFilter } from "@/shared/company";
 
@@ -32,14 +33,14 @@ function filterHref(filter: CompanyFilter) {
 
       <EmptyState v-if="failed" icon="i-lucide:cloud-alert" title="couldn't reach TMDB">
         <template #actions>
-          <a :href="filterHref(filter)" class="btn">try again</a>
+          <LinkButton :href="filterHref(filter)">try again</LinkButton>
         </template>
       </EmptyState>
 
       <EmptyState v-else-if="titles.length === 0" icon="i-lucide:film" title="no titles">
         TMDB has no {{ emptyNoun }} for this {{ companyLabel(company.kind) }}.
         <template v-if="filter !== 'all'" #actions>
-          <Link :href="filterHref('all')" class="btn">show all</Link>
+          <ButtonLink :href="filterHref('all')">show all</ButtonLink>
         </template>
       </EmptyState>
 

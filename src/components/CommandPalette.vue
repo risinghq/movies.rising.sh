@@ -214,7 +214,7 @@ onUnmounted(() => document.removeEventListener("keydown", handleKeydown));
 </script>
 
 <template>
-  <Modal ref="modalRef" no-scroll class="max-w-xl mx-4 sm:mx-auto mt-[12vh]" @close="onModalClose">
+  <Modal ref="modalRef" class="max-w-xl mx-4 sm:mx-auto mt-[12vh]" @close="onModalClose">
     <div class="-m-6">
       <div class="flex items-center gap-2 px-4 pt-4 pb-3 border-b border-border/60">
         <span

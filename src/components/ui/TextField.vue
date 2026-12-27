@@ -1,30 +1,30 @@
 <script setup lang="ts">
+import { FormField } from "@risinghq/ui/vue/field";
+import { Input, InputGroup } from "@ui-sdk/vue/input";
+
 // Every other attribute goes to the input, not to the box around it.
 defineOptions({ inheritAttrs: false });
 
-defineProps<{ id: string; label: string }>();
+defineProps<{
+  label: string;
+  /** The rule for what is typed, under the field. */
+  hint?: string;
+  /** What is wrong with it. Marks the field invalid. */
+  error?: string;
+}>();
 defineSlots<{
   /** Fixed text before what is typed. */
   prefix?: () => unknown;
-  /** The rule or the error, under the field. */
-  default?: () => unknown;
 }>();
 
 const model = defineModel<string>({ required: true });
 </script>
 
 <template>
-  <div class="flex min-w-0 flex-col gap-1.5">
-    <label class="font-mono text-xs text-fg-muted" :for="id">{{ label }}</label>
-    <div class="field flex items-center">
+  <FormField class="min-w-0" :label="label" :description="hint" :error="error">
+    <InputGroup>
       <span v-if="$slots.prefix" class="text-fg-subtle"><slot name="prefix" /></span>
-      <input
-        v-bind="$attrs"
-        :id="id"
-        v-model="model"
-        class="h-full min-w-0 flex-1 bg-transparent text-fg outline-none placeholder:text-fg-subtle"
-      />
-    </div>
-    <slot />
-  </div>
+      <Input v-bind="$attrs" v-model="model" />
+    </InputGroup>
+  </FormField>
 </template>

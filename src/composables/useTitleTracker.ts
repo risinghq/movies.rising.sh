@@ -1,5 +1,5 @@
 import { computed, ref } from "vue";
-import { useToast } from "@/composables/useToast";
+import { notify } from "@/composables/notify";
 import { useTracking } from "@/composables/useTracking";
 import { instantFor } from "@/domain/instant";
 import type { TitleTracking } from "@/domain/tracking/title-view";
@@ -17,7 +17,6 @@ type Options = {
 
 /** Where the viewer is with one title, and every action that changes it. */
 export function useTitleTracker({ media, tracking, onShowView }: Options) {
-  const toast = useToast();
   const isShow = media.mediaType === "show";
 
   const showProgress = ref<ShowProgressDto | null>(tracking?.showProgress ?? null);
@@ -99,7 +98,7 @@ export function useTitleTracker({ media, tracking, onShowView }: Options) {
     if (!(await request.untrack())) return;
     movieTally.value = { plays: 0, lastWatchedOn: null };
     if (isShow) await refreshShowView();
-    toast.info("removed from your library");
+    void notify("info", "removed from your library");
   }
 
   return {

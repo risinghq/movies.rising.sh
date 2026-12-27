@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed } from "vue";
-import { Link } from "@void/vue";
+import ButtonLink from "@/components/ui/ButtonLink.vue";
 
 const props = defineProps<{ isPrivate: boolean }>();
 
@@ -17,9 +17,9 @@ const visibility = computed(() =>
       <span class="size-3" :class="visibility.icon" aria-hidden="true" />
       {{ visibility.label }}
     </span>
-    <Link href="/settings/profile" class="btn">
+    <ButtonLink href="/settings/profile">
       <span class="i-lucide:pencil size-3.5" aria-hidden="true" />
       edit profile
-    </Link>
+    </ButtonLink>
   </div>
 </template>

@@ -166,6 +166,12 @@ file. A Void upgrade drops the patch without an error, so `bun run build` runs
 `worker.config.json` has no `!/assets/...` rules under `runWorkerFirst`. Carry
 the patch forward with `bun patch void`.
 
+The check also fails when the build needs more than Cloudflare takes: 100 rules
+of 100 characters each. Void writes one rule per JS file, and none at all past
+those limits, so `vite.config.ts` groups the modules pages share. When the count
+nears 100, raise `entriesAwareMergeThreshold` there. A higher value also makes a
+page load more code it does not use.
+
 ```sh
 bun run release
 ```

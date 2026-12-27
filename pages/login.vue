@@ -2,6 +2,7 @@
 import { computed, ref } from "vue";
 import { auth } from "void/client";
 import { useRouter } from "@void/vue";
+import { Button } from "@risinghq/ui/vue/button";
 import AuthPage from "@/components/auth/AuthPage.vue";
 import ForgotPasswordForm from "@/components/auth/ForgotPasswordForm.vue";
 import PasskeySignIn from "@/components/auth/PasskeySignIn.vue";
@@ -118,9 +119,15 @@ async function submit() {
       />
 
       <ErrorText :message="error" />
-      <button type="submit" class="btn-primary w-full" :disabled="loading">
+      <Button
+        type="submit"
+        variant="primary"
+        class="w-full"
+        focusable-when-disabled
+        :disabled="loading"
+      >
         {{ loading ? "..." : look.submit }}
-      </button>
+      </Button>
     </form>
 
     <div v-if="mode === 'signin'" class="flex flex-col gap-2">
