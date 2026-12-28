@@ -7,7 +7,8 @@ import {
   renderHtmlAttrs,
   type HeadConfig,
 } from "void/pages-head";
-import { ISLAND_IDS } from "./Island";
+import { ISLAND_PROPS_ID } from "./contract";
+import { ISLAND_PROPS } from "./Island";
 
 /** What Void's router knows of the request. Only the fields this file reads. */
 export type PageRequest = {
@@ -60,17 +61,20 @@ function pageApp({ page, layouts, request, requestUrl }: PageDocument) {
   app.provide("__void_router", createSsrRouter(url, params, requestUrl, query));
   app.provide("__void_navigation", idleNavigationState());
 
-  let islands = 0;
-  app.provide(ISLAND_IDS, () => `i${islands++}`);
-  return app;
+  const islandProps: Record<string, unknown>[] = [];
+  app.provide(ISLAND_PROPS, islandProps);
+  return { app, islandProps };
 }
+
+/** JSON for a script tag, which a `</script>` inside a text must not close. */
+const scriptJson = (value: unknown) => JSON.stringify(value).replaceAll("<", "\\u003c");
 
 /** The whole HTML of a page. No page data goes with it: each island holds its own. */
 export async function renderDocument(document: PageDocument) {
   const { request, assets } = document;
   const { head } = request;
 
-  const app = pageApp(document);
+  const { app, islandProps } = pageApp(document);
   let failure: { error: unknown } | undefined;
   app.config.errorHandler = (error) => {
     failure ??= { error };
@@ -84,6 +88,7 @@ export async function renderDocument(document: PageDocument) {
 <head>${head ? renderHeadToString(head) : ""}${assets.css}${assets.preloads}</head>
 <body${head ? renderBodyAttrs(head) : ""}>
 <div id="app">${markup}</div>
+<script type="application/json" id="${ISLAND_PROPS_ID}">${scriptJson(islandProps)}</script>
 <script type="speculationrules">${OPEN_AHEAD}</script>
 ${assets.body}
 </body>

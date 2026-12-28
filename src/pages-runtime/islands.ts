@@ -58,18 +58,28 @@ export async function openIsland(name: string) {
   dispatchEvent(new CustomEvent(`open:${name}`));
 }
 
-/** Gets the code of the parts still asleep, so a tap on a slow network has it. */
-function fetchAhead() {
-  import("./hydrate").catch(() => {});
-  for (const island of document.querySelectorAll("x-island:not([ready])")) {
-    loadComponent(island).catch(() => {}); // A touch tries again.
-  }
-}
-
 const whenIdle: (task: () => void) => void =
   "requestIdleCallback" in window
     ? (task) => requestIdleCallback(task)
     : (task) => setTimeout(task, 200);
+
+/** Gets the parts still asleep one by one, so a tap never waits behind them all. */
+function fetchNext(asleep: Element[]) {
+  const [island, ...rest] = asleep;
+  if (!island) return;
+
+  const next = () => whenIdle(() => fetchNext(rest));
+  loadComponent(island).then(next, next); // A touch tries a lost one again.
+}
+
+/** Gets the code a tap will need before the tap, which a slow network would hold up. */
+function fetchAhead() {
+  const asleep = [...document.querySelectorAll("x-island:not([ready])")];
+  const onePerName = new Map(asleep.map((island) => [island.getAttribute("name"), island]));
+
+  const next = () => whenIdle(() => fetchNext([...onePerName.values()]));
+  import("./hydrate").then(next, next);
+}
 
 export function startIslands() {
   for (const island of document.querySelectorAll('x-island[wake="load"]')) void start(island);
