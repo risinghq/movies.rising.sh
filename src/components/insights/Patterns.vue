@@ -3,6 +3,7 @@ import { computed } from "vue";
 import type { DayPartPattern, GenreTiming, Phase, WeekdayPattern } from "@/domain/insights/mirror";
 import PageSection from "@/components/ui/PageSection.vue";
 import Histogram from "@/components/wrapped/Histogram.vue";
+import { peakNames } from "@/components/wrapped/peaks";
 
 const props = defineProps<{
   weekday: WeekdayPattern;
@@ -17,9 +18,7 @@ const NIGHT_OWL_SHARE = 0.3;
 const WEEKEND_SHARE = 0.6;
 const WEEKNIGHT_SHARE = 0.25;
 
-const hasPattern = computed(
-  () => props.weekday.totalWatches >= MIN_WATCHES && props.weekday.busiest !== null,
-);
+const hasPattern = computed(() => props.weekday.totalWatches >= MIN_WATCHES);
 
 const days = computed(() =>
   props.weekday.byWeekday.map((day) => ({
@@ -27,17 +26,18 @@ const days = computed(() =>
     count: day.watchCount,
   })),
 );
-const busiestDay = computed(() =>
-  props.weekday.byWeekday.findIndex((day) => day.weekday === props.weekday.busiest?.weekday),
-);
 
 const headline = computed(() => {
-  const { busiest, weekendShare } = props.weekday;
-  if (!busiest) return "";
+  const { byWeekday, weekendShare } = props.weekday;
+  const names = peakNames(
+    days.value,
+    byWeekday.map(({ label }) => `${label}s`),
+  );
+  if (!names) return "you watch on any day of the week";
 
-  if (weekendShare >= WEEKEND_SHARE) return `you watch most on ${busiest.label}s, at the weekend`;
-  if (weekendShare <= WEEKNIGHT_SHARE) return `you watch most on ${busiest.label}s, on weeknights`;
-  return `you watch most on ${busiest.label}s`;
+  if (weekendShare >= WEEKEND_SHARE) return `you watch most on ${names}, at the weekend`;
+  if (weekendShare <= WEEKNIGHT_SHARE) return `you watch most on ${names}, on weeknights`;
+  return `you watch most on ${names}`;
 });
 
 function formatHour(hour: number) {
@@ -78,7 +78,7 @@ const notes = computed(() =>
 
 <template>
   <PageSection v-if="hasPattern" :title="headline">
-    <Histogram :buckets="days" unit="watches" :peak="busiestDay" />
+    <Histogram :buckets="days" :unit="['watch', 'watches']" />
 
     <ul v-if="notes.length > 0" class="flex flex-col gap-2 font-mono text-sm text-fg-muted">
       <li v-for="note in notes" :key="note.icon" class="flex items-baseline gap-2.5">

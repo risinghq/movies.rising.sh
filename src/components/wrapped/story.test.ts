@@ -68,6 +68,26 @@ describe("buildStory", () => {
     expect(byId["top-titles"]?.scene.kind).toBe("columns");
   });
 
+  it("names every weekday, month and score that shares the top", () => {
+    const story = buildStory(
+      build([row("a", 65, "1994-05-01", "2026-01-05"), row("b", 75, "1999-01-01", "2026-02-03")]),
+    );
+    const byId = Object.fromEntries(story.map((slide) => [slide.id, slide]));
+    expect(byId.rhythm?.title).toBe("Mondays and Tuesdays were for watching");
+    expect(byId.rhythm?.caption).toContain("January and February were your busiest months.");
+    expect(byId.ratings?.title).toBe("most of your scores land between 61 and 80");
+  });
+
+  it("singles nothing out when too many share the top", () => {
+    const watches = [15, 35, 55, 75].map((score, n) =>
+      row(`film-${n}`, score, "2021-03-01", `2026-0${n + 1}-0${n + 5}`),
+    );
+    const story = buildStory(build(watches));
+    const byId = Object.fromEntries(story.map((slide) => [slide.id, slide]));
+    expect(byId.rhythm?.caption).toContain("no month stood out.");
+    expect(byId.ratings?.title).toBe("no score stood out");
+  });
+
   it("ends on an archetype and names a rewatcher", () => {
     const plays = [0, 1, 2, 3].map((n) => ({
       ...row("a", null, "2021-03-01", "2026-03-02"),

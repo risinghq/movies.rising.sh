@@ -90,12 +90,7 @@ const filmHref = computed(() =>
 
     <ColumnsScene v-if="scene.kind === 'columns'" :columns="scene.columns" />
     <WordsScene v-else-if="scene.kind === 'words'" :words="scene.words" />
-    <BarsScene
-      v-else-if="scene.kind === 'bars'"
-      :buckets="scene.buckets"
-      :peak="scene.peak"
-      :unit="scene.unit"
-    />
+    <BarsScene v-else-if="scene.kind === 'bars'" :buckets="scene.buckets" :unit="scene.unit" />
     <FinaleScene v-else-if="scene.kind === 'finale'" :posters="scene.posters" />
   </div>
 </template>

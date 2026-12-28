@@ -1,9 +1,13 @@
 <script setup lang="ts">
 import { computed } from "vue";
 import type { WrappedBucket } from "@/domain/insights/wrapped";
+import type { Unit } from "../format";
+import { peakLabel, peaksOf } from "../peaks";
 
-/** Tall bars over the rest of the screen. Only the highest one shows its number. */
-const props = defineProps<{ buckets: WrappedBucket[]; peak: number; unit: string }>();
+/** Tall bars over the rest of the screen. Only the highest ones show their number. */
+const props = defineProps<{ buckets: WrappedBucket[]; unit: Unit }>();
+
+const peaks = computed(() => peaksOf(props.buckets));
 
 const bars = computed(() => {
   const highest = Math.max(1, ...props.buckets.map(({ count }) => count));
@@ -17,10 +21,10 @@ const bars = computed(() => {
       v-for="({ label, count, share }, index) in bars"
       :key="label"
       class="bucket"
-      :class="{ peak: index === peak }"
+      :class="{ peak: peaks.includes(index) }"
       :style="{ '--share': share, '--i': index }"
     >
-      <span class="count">{{ count }} {{ unit }}</span>
+      <span class="count">{{ peakLabel(count, unit, peaks.length) }}</span>
       <span class="bar" />
       <span class="label">{{ label }}</span>
     </li>

@@ -2,12 +2,12 @@ import { describe, expect, it } from "vite-plus/test";
 import { buildLedger, dayPartPattern, genreTiming, strongestPhase, weekdayPattern } from "./mirror";
 
 describe("weekdayPattern", () => {
-  it("counts watches per local weekday and finds the busiest", () => {
+  it("counts watches per local weekday", () => {
     // 2026-01-03 is a Saturday; 2026-01-04 a Sunday; 2026-01-05 a Monday.
     const pattern = weekdayPattern(["2026-01-03", "2026-01-03", "2026-01-04", "2026-01-05"]);
 
     expect(pattern.totalWatches).toBe(4);
-    expect(pattern.busiest).toEqual({ weekday: 6, label: "saturday", watchCount: 2 });
+    expect(pattern.byWeekday[6]).toEqual({ weekday: 6, label: "saturday", watchCount: 2 });
     expect(pattern.weekendShare).toBeCloseTo(3 / 4);
     expect(pattern.byWeekday).toHaveLength(7);
     expect(pattern.byWeekday[1].watchCount).toBe(1);
@@ -15,7 +15,6 @@ describe("weekdayPattern", () => {
 
   it("is empty without activity", () => {
     const pattern = weekdayPattern([]);
-    expect(pattern.busiest).toBeNull();
     expect(pattern.weekendShare).toBe(0);
     expect(pattern.totalWatches).toBe(0);
   });

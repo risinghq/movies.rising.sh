@@ -1,12 +1,15 @@
 <script setup lang="ts">
 import { computed } from "vue";
+import { plural, type Unit } from "./format";
+import { peaksOf } from "./peaks";
 
-/** One bar for each bucket. `peak` is the index of the bar that stands out from the others. */
+/** One bar for each bucket. The highest ones stand out from the others. */
 const props = defineProps<{
   buckets: readonly { label: string; count: number }[];
-  unit: string;
-  peak: number;
+  unit: Unit;
 }>();
+
+const peaks = computed(() => peaksOf(props.buckets));
 
 const bars = computed(() => {
   const highest = Math.max(1, ...props.buckets.map(({ count }) => count));
@@ -20,8 +23,8 @@ const bars = computed(() => {
       v-for="({ label, count, share }, index) in bars"
       :key="label"
       class="bucket"
-      :class="{ peak: index === peak }"
-      :title="`${label}: ${count} ${unit}`"
+      :class="{ peak: peaks.includes(index) }"
+      :title="`${label}: ${plural(count, ...unit)}`"
     >
       <span v-if="count > 0">{{ count }}</span>
       <span class="bar" :style="{ '--share': share }" />

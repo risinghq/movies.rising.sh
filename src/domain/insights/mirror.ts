@@ -38,7 +38,6 @@ export type WeekdayCount = {
 
 export type WeekdayPattern = {
   byWeekday: WeekdayCount[]; // always length 7, Sunday-first
-  busiest: WeekdayCount | null;
   weekendShare: number; // fraction of watches on Saturday/Sunday
   totalWatches: number;
 };
@@ -131,20 +130,11 @@ export function weekdayPattern(watchedOnDays: string[]): WeekdayPattern {
     watchCount,
   }));
 
-  // Strictly-greater keeps the earliest weekday on a tie.
-  let busiest: WeekdayCount | null = null;
-  for (const day of byWeekday) {
-    if (day.watchCount > 0 && (busiest === null || day.watchCount > busiest.watchCount)) {
-      busiest = day;
-    }
-  }
-
   const total = watchedOnDays.length;
   const weekend = counts[0] + counts[6];
 
   return {
     byWeekday,
-    busiest,
     weekendShare: total > 0 ? weekend / total : 0,
     totalWatches: total,
   };

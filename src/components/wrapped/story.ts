@@ -13,11 +13,11 @@ import {
   formatNumber,
   formatShare,
   joinNames,
-  MONTHS,
   peakOf,
   plural,
-  WEEKDAYS,
+  type Unit,
 } from "./format";
+import { busiestMonths, busiestWeekdays, usualScores } from "./peaks";
 
 export type StoryFilm = Pick<WrappedTitleStat, "title" | "slug" | "posterPath" | "backdropPath">;
 /** `share` is the part of the largest one, from 0 to 1. */
@@ -43,7 +43,7 @@ export type StoryScene =
   | { kind: "columns"; columns: StoryColumn[] }
   | { kind: "words"; words: StoryWord[] }
   | { kind: "person"; profilePath: string | null; films: PersonTitle[]; mirrored: boolean }
-  | { kind: "bars"; buckets: WrappedBucket[]; peak: number; unit: string }
+  | { kind: "bars"; buckets: WrappedBucket[]; unit: Unit }
   | { kind: "figure"; figure: string }
   | { kind: "finale"; posters: string[] };
 
@@ -266,15 +266,13 @@ function rhythmSlide({ watchDays, shape, moments }: WrappedSummary): StorySlide[
   if (watchDays === 0) return [];
   const { weekdays, months } = shape;
 
-  const peak = peakOf(weekdays.map(({ count }) => count));
-  const month = MONTHS[peakOf(months.map(({ count }) => count))];
   const hour = usualHour(moments.clock);
   return [
     {
       id: "rhythm",
-      title: `${WEEKDAYS[peak]}s were for watching`,
-      caption: sentences(hour && `usually around ${hour}.`, `${month} was your busiest month.`),
-      scene: { kind: "bars", buckets: weekdays, peak, unit: "days" },
+      title: `${busiestWeekdays(weekdays) ?? "all days"} were for watching`,
+      caption: sentences(hour && `usually around ${hour}.`, `${busiestMonths(months, "your")}.`),
+      scene: { kind: "bars", buckets: weekdays, unit: ["day", "days"] },
       ground: "accent",
     },
   ];
@@ -327,14 +325,13 @@ function bookendSlide({ moments: { first, last }, year }: WrappedSummary): Story
 function ratingSlide({ shape: { scores, unrated } }: WrappedSummary): StorySlide[] {
   if (!scores.some(({ count }) => count > 0)) return [];
 
-  const peak = peakOf(scores.map(({ count }) => count));
-  const top = Number(scores[peak]?.label ?? 0);
+  const range = usualScores(scores);
   return [
     {
       id: "ratings",
-      title: `most of your scores land between ${top - 9} and ${top}`,
+      title: range ? `most of your scores land between ${range}` : "no score stood out",
       caption: unrated > 0 ? `${plural(unrated, "title")} went unrated.` : null,
-      scene: { kind: "bars", buckets: scores, peak, unit: "titles" },
+      scene: { kind: "bars", buckets: scores, unit: ["title", "titles"] },
       ground: "accent",
     },
   ];

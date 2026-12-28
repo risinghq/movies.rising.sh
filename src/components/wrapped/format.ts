@@ -36,6 +36,8 @@ export function peakOf(counts: readonly number[]): number {
   return counts.indexOf(Math.max(...counts));
 }
 
+export type Unit = readonly [one: string, many: string];
+
 export function plural(count: number, one: string, many = `${one}s`): string {
   return `${formatNumber(count)} ${count === 1 ? one : many}`;
 }
