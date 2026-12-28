@@ -1,5 +1,4 @@
 <script setup lang="ts">
-
 // A title still being hydrated has no slug yet, so it renders without a link.
 defineProps<{ slug?: string | null }>();
 </script>

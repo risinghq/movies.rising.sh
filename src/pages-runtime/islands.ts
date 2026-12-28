@@ -67,13 +67,16 @@ function fetchAhead() {
 }
 
 const whenIdle: (task: () => void) => void =
-  "requestIdleCallback" in window ? (task) => requestIdleCallback(task) : (task) => setTimeout(task, 200);
+  "requestIdleCallback" in window
+    ? (task) => requestIdleCallback(task)
+    : (task) => setTimeout(task, 200);
 
 export function startIslands() {
   for (const island of document.querySelectorAll('x-island[wake="load"]')) void start(island);
 
   const passive = { capture: true, passive: true };
-  for (const type of ["pointerover", "touchstart", "focusin"]) addEventListener(type, wake, passive);
+  for (const type of ["pointerover", "touchstart", "focusin"])
+    addEventListener(type, wake, passive);
   addEventListener("click", keepPress, { capture: true });
 
   if (document.readyState === "complete") whenIdle(fetchAhead);

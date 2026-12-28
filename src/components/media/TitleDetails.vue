@@ -79,10 +79,7 @@ const texts = computed(() => {
       <summary
         class="flex min-h-11 w-fit cursor-pointer list-none items-center gap-2 rounded text-fg-muted transition-colors hover:text-fg focus-ring sm:min-h-6 [&::-webkit-details-marker]:hidden"
       >
-        <span
-          class="i-lucide:chevron-right size-3.5 group-open:rotate-90"
-          aria-hidden="true"
-        />
+        <span class="i-lucide:chevron-right size-3.5 group-open:rotate-90" aria-hidden="true" />
         other titles
       </summary>
       <dl class="rows pt-4">

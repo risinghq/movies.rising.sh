@@ -19,7 +19,11 @@ const PREVIEW = 2;
     <SectionTitle>on {{ voice.name }} · {{ episodes.length }}</SectionTitle>
 
     <ul class="flex flex-col divide-y divide-border border-y border-border">
-      <li v-for="(episode, index) in episodes" :key="episode.id" :data-rest="index < PREVIEW ? null : ''">
+      <li
+        v-for="(episode, index) in episodes"
+        :key="episode.id"
+        :data-rest="index < PREVIEW ? null : ''"
+      >
         <EpisodeRow :voice-slug="voice.slug" :post="episode" />
       </li>
     </ul>

@@ -132,55 +132,55 @@ watch(queryInput, (q) => {
 </script>
 
 <template>
-    <template v-if="trimmed">
-      <div class="flex flex-col gap-3">
-        <p class="flex items-center gap-2 text-sm font-mono text-fg-muted" aria-live="polite">
-          <span class="tabular-nums">{{ resultCount }}</span>
-          {{ resultCount === 1 ? "result" : "results" }} for
-          <span class="text-fg truncate">"{{ trimmed }}"</span>
-          <span
-            v-if="search.loading.value"
-            class="i-lucide:loader-circle size-3.5 shrink-0 text-fg-subtle animate-spin"
-            aria-hidden="true"
-          />
-        </p>
+  <template v-if="trimmed">
+    <div class="flex flex-col gap-3">
+      <p class="flex items-center gap-2 text-sm font-mono text-fg-muted" aria-live="polite">
+        <span class="tabular-nums">{{ resultCount }}</span>
+        {{ resultCount === 1 ? "result" : "results" }} for
+        <span class="text-fg truncate">"{{ trimmed }}"</span>
+        <span
+          v-if="search.loading.value"
+          class="i-lucide:loader-circle size-3.5 shrink-0 text-fg-subtle animate-spin"
+          aria-hidden="true"
+        />
+      </p>
 
-        <FilterBar>
-          <ChipGroup v-model="typeFilter" :options="typeOptions" label="type" />
-          <ChipGroup v-if="!peopleOnly" v-model="sortKey" :options="sortOptions" label="sort by" />
-          <LayoutToggle v-if="!peopleOnly" v-model="layout" />
-        </FilterBar>
-      </div>
+      <FilterBar>
+        <ChipGroup v-model="typeFilter" :options="typeOptions" label="type" />
+        <ChipGroup v-if="!peopleOnly" v-model="sortKey" :options="sortOptions" label="sort by" />
+        <LayoutToggle v-if="!peopleOnly" v-model="layout" />
+      </FilterBar>
+    </div>
 
-      <ErrorText :message="search.error.value ?? ''" />
+    <ErrorText :message="search.error.value ?? ''" />
 
-      <template v-if="!hasResults">
-        <EmptyState v-if="search.loading.value" icon="i-lucide:search" title="searching" />
-        <EmptyState v-else icon="i-lucide:search-x" :title="`nothing matches “${trimmed}”`">
-          check the spelling, or try the original title.
-        </EmptyState>
-      </template>
-
-      <SearchPeople
-        v-if="people.length"
-        :people="people"
-        :total="peopleTotal"
-        @show-all="typeFilter = 'person'"
-      />
-
-      <SearchTitles
-        v-if="items.length"
-        :items="items"
-        :layout="layout"
-        :heading="people.length > 0"
-      />
+    <template v-if="!hasResults">
+      <EmptyState v-if="search.loading.value" icon="i-lucide:search" title="searching" />
+      <EmptyState v-else icon="i-lucide:search-x" :title="`nothing matches “${trimmed}”`">
+        check the spelling, or try the original title.
+      </EmptyState>
     </template>
 
-    <EmptyState v-else icon="i-lucide:clapperboard" title="start typing to search the catalog">
-      {{
-        search.remoteEnabled.value
-          ? "movies, shows and people."
-          : "searching the titles already here only."
-      }}
-    </EmptyState>
+    <SearchPeople
+      v-if="people.length"
+      :people="people"
+      :total="peopleTotal"
+      @show-all="typeFilter = 'person'"
+    />
+
+    <SearchTitles
+      v-if="items.length"
+      :items="items"
+      :layout="layout"
+      :heading="people.length > 0"
+    />
+  </template>
+
+  <EmptyState v-else icon="i-lucide:clapperboard" title="start typing to search the catalog">
+    {{
+      search.remoteEnabled.value
+        ? "movies, shows and people."
+        : "searching the titles already here only."
+    }}
+  </EmptyState>
 </template>

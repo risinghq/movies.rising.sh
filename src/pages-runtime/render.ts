@@ -1,7 +1,12 @@
 import { createSSRApp, h, reactive, type Component, type VNode } from "vue";
 import { renderToString } from "vue/server-renderer";
 import { createSsrRouter, idleNavigationState } from "void/pages-client";
-import { renderBodyAttrs, renderHeadToString, renderHtmlAttrs, type HeadConfig } from "void/pages-head";
+import {
+  renderBodyAttrs,
+  renderHeadToString,
+  renderHtmlAttrs,
+  type HeadConfig,
+} from "void/pages-head";
 import { ISLAND_IDS } from "./Island";
 
 /** What Void's router knows of the request. Only the fields this file reads. */

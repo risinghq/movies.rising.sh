@@ -4,5 +4,6 @@ import { createVaporSSRApp, type VaporComponent } from "vue";
 export function hydrate(island: Element, component: VaporComponent) {
   const app = createVaporSSRApp(component, JSON.parse(island.getAttribute("props")!));
   app.config.idPrefix = island.getAttribute("ids")!;
-  app.mount(island);
+  // The Worker types merge their own `append` into `Element`, so it no longer fits `ParentNode`.
+  app.mount(island as Node as HTMLElement & ParentNode);
 }

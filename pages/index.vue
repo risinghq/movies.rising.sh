@@ -36,6 +36,12 @@ defineProps<Props>();
     </section>
 
     <ImportInvite v-if="entries.length === 0" />
-    <Island v-else :of="LibraryBrowser" wake="load" :entries="entries" :rating-system="ratingSystem" />
+    <Island
+      v-else
+      :of="LibraryBrowser"
+      wake="load"
+      :entries="entries"
+      :rating-system="ratingSystem"
+    />
   </main>
 </template>

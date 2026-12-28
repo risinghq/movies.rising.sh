@@ -51,7 +51,6 @@ const meta = computed(() =>
       </p>
     </div>
 
-
     <ClippedText
       v-if="media.overview"
       class="col-span-2 sm:(col-span-1 col-start-2)"

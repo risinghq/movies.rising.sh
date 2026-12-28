@@ -36,9 +36,7 @@ const allItems = computed(() => props.sections.flatMap((section) => section.item
 const seenCount = computed(
   () => new Set(allItems.value.filter((item) => item.seen).map((item) => item.slug)).size,
 );
-const hasBothTypes = computed(
-  () => new Set(allItems.value.map((item) => item.mediaType)).size > 1,
-);
+const hasBothTypes = computed(() => new Set(allItems.value.map((item) => item.mediaType)).size > 1);
 const genres = computed(() => genreTally(props.sections));
 
 const shownSections = computed(() => filterFilmography(props.sections, filter.value));

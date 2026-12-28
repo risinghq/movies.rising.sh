@@ -96,12 +96,7 @@ const filmographyWake = computed(() => {
     <div class="container flex flex-col gap-8 pt-4 pb-10 sm:pb-16">
       <GuestEpisodes v-if="voice?.episodes.length" :voice="voice" :episodes="voice.episodes" />
 
-      <Island
-        :of="Filmography"
-        :wake="filmographyWake"
-        :sections="sections"
-        :initial="filter"
-      />
+      <Island :of="Filmography" :wake="filmographyWake" :sections="sections" :initial="filter" />
     </div>
   </main>
 </template>

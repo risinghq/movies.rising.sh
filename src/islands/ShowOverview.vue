@@ -84,39 +84,39 @@ onMounted(() => {
 </script>
 
 <template>
-    <MediaHeader :media="media" page="overview">
-      <TrackerPanel
-        :tracker="tracker"
-        :media-id="media.id"
-        :page-path="mediaPagePath(media.slug, 'overview')"
+  <MediaHeader :media="media" page="overview">
+    <TrackerPanel
+      :tracker="tracker"
+      :media-id="media.id"
+      :page-path="mediaPagePath(media.slug, 'overview')"
+    />
+  </MediaHeader>
+
+  <div class="container flex flex-col gap-10 pt-6 sm:pt-8">
+    <div class="grid gap-10" :class="{ 'lg:(grid-cols-2 gap-x-16)': talk }">
+      <TitleDetails
+        :media="media"
+        :key-credits="keyCredits"
+        :genres="genres"
+        :companies="companies"
+        :alt-titles="altTitles"
+        :episodes="episodesText"
       />
-    </MediaHeader>
-
-    <div class="container flex flex-col gap-10 pt-6 sm:pt-8">
-      <div class="grid gap-10" :class="{ 'lg:(grid-cols-2 gap-x-16)': talk }">
-        <TitleDetails
-          :media="media"
-          :key-credits="keyCredits"
-          :genres="genres"
-          :companies="companies"
-          :alt-titles="altTitles"
-          :episodes="episodesText"
-        />
-        <FilmTalk v-if="talk" :talk="talk" :film="media" />
-      </div>
-
-      <section class="flex min-w-0 flex-col gap-4">
-        <SectionTitle>episodes</SectionTitle>
-        <EpisodeList
-          :seasons="seasons"
-          :episodes="seasonEpisodes"
-          :load-season="loadSeason"
-          :watched-keys="watchedKeys"
-          :can-log="!tracker.isGuest"
-          :saving="saving"
-          @log="tracker.logEpisode"
-          @unlog="tracker.unlogEpisode"
-        />
-      </section>
+      <FilmTalk v-if="talk" :talk="talk" :film="media" />
     </div>
+
+    <section class="flex min-w-0 flex-col gap-4">
+      <SectionTitle>episodes</SectionTitle>
+      <EpisodeList
+        :seasons="seasons"
+        :episodes="seasonEpisodes"
+        :load-season="loadSeason"
+        :watched-keys="watchedKeys"
+        :can-log="!tracker.isGuest"
+        :saving="saving"
+        @log="tracker.logEpisode"
+        @unlog="tracker.unlogEpisode"
+      />
+    </section>
+  </div>
 </template>

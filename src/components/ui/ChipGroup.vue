@@ -1,5 +1,4 @@
 <script setup lang="ts" generic="T extends string">
-
 // One filter choice. An option with an href is a link to another page state
 // (aria-current); without one it toggles local state (aria-pressed). An option
 // with an icon shows only the icon and uses the label as its name.
