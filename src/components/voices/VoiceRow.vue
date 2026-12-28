@@ -1,6 +1,5 @@
 <script setup lang="ts">
 import { computed } from "vue";
-import { Link } from "@void/vue";
 import PosterCard from "@/components/media/PosterCard.vue";
 import type { VoiceRow } from "@/read-models/voice-rows";
 import { yearOf } from "@/shared/format-media";
@@ -21,15 +20,15 @@ const counts = computed(() => {
 <template>
   <PosterRow :label="`newest films on ${voice.name}`">
     <h3 class="font-mono text-base font-medium leading-snug">
-      <Link :href="href" class="rounded text-fg transition-colors hover:text-accent focus-ring">
+      <a :href="href" class="rounded text-fg transition-colors hover:text-accent focus-ring">
         {{ voice.name }}
-      </Link>
+      </a>
     </h3>
     <p class="font-sans text-sm leading-relaxed text-fg-muted text-pretty">{{ voice.about }}</p>
     <PersonFaces v-if="voice.hosts.length" :people="voice.hosts" label="hosts" class="mt-1" />
-    <Link :href="href" class="accent-link inline-flex min-h-11 items-center sm:min-h-6">
+    <a :href="href" class="accent-link inline-flex min-h-11 items-center sm:min-h-6">
       {{ counts }}
-    </Link>
+    </a>
 
     <template #films>
       <li v-for="film in voice.films" :key="film.mediaId">

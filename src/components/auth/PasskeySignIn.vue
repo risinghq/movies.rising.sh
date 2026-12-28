@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { auth } from "@/auth-client";
 import { useRouter } from "@void/vue";
-import { Button } from "@risinghq/ui/vue/button";
+import { Button } from "@risinghq/ui/vapor/button";
 import ErrorText from "@/components/ui/ErrorText.vue";
 import { useSaveAction } from "@/composables/useSaveAction";
 import { withPasskeyMessage } from "@/shared/passkey-errors";

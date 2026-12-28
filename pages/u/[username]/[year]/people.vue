@@ -1,5 +1,4 @@
 <script setup lang="ts">
-import { Link } from "@void/vue";
 import type { Props } from "./people.server";
 import PageHeader from "@/components/ui/PageHeader.vue";
 import WrappedBar from "@/components/wrapped/WrappedBar.vue";
@@ -20,12 +19,12 @@ const props = defineProps<Props>();
     />
     <template v-else-if="props.wrapped">
       <div class="flex flex-col gap-2">
-        <Link
+        <a
           :href="`/u/${props.profile.username}/${props.year}`"
           class="self-start rounded font-mono text-xs quiet-link"
         >
           {{ props.year }} wrapped
-        </Link>
+        </a>
         <PageHeader :title="`the people of ${props.year}`">
           ranked by the watch time of the titles they worked on.
         </PageHeader>

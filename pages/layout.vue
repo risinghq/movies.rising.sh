@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, defineAsyncComponent, hydrateOnIdle, onMounted, onUnmounted, ref } from "vue";
+import { computed, defineVaporAsyncComponent, hydrateOnIdle, onMounted, onUnmounted, ref } from "vue";
 import "@fontsource-variable/geist";
 import "@fontsource-variable/geist-mono";
 import "@/styles/kit.css";
@@ -16,7 +16,7 @@ import ScrollToTop from "@/components/ui/ScrollToTop.vue";
 import { loadToasts } from "@/composables/notify";
 import { provideSearchQuery } from "@/composables/useSearchQuery";
 
-const Toaster = defineAsyncComponent({
+const Toaster = defineVaporAsyncComponent({
   loader: async () => (await loadToasts()).Toaster,
   hydrate: hydrateOnIdle(),
 });

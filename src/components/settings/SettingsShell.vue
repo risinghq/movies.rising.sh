@@ -1,5 +1,4 @@
 <script setup lang="ts">
-import { Link } from "@void/vue";
 import PageHeader from "@/components/ui/PageHeader.vue";
 
 type SettingsPage = "account" | "profile" | "preferences";
@@ -31,7 +30,7 @@ function linkAttrs(page: SettingsPage | "import") {
         aria-label="settings"
         class="flex flex-wrap gap-0.5 self-start font-mono text-xs sm:(sticky top-20 -ml-2.5 flex-col items-stretch text-sm)"
       >
-        <Link
+        <a
           v-for="link in PAGES"
           :key="link.page"
           :href="link.href"
@@ -40,7 +39,7 @@ function linkAttrs(page: SettingsPage | "import") {
         >
           <span :class="link.icon" class="hidden size-4 sm:block" aria-hidden="true" />
           {{ link.page }}
-        </Link>
+        </a>
       </nav>
 
       <div class="flex min-w-0 flex-col gap-10">

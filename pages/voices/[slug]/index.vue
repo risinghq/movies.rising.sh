@@ -1,6 +1,5 @@
 <script setup lang="ts">
 import { computed } from "vue";
-import { Link } from "@void/vue";
 import type { Props } from "./index.server";
 import MediaCollection from "@/components/media/MediaCollection.vue";
 import ButtonLink from "@/components/ui/ButtonLink.vue";
@@ -73,7 +72,7 @@ const filters = computed(() => {
 <template>
   <main class="page-shell font-mono">
     <header class="flex flex-col gap-1.5 sm:gap-2">
-      <Link href="/explore" class="self-start text-xs quiet-link rounded">explore</Link>
+      <a href="/explore" class="self-start text-xs quiet-link rounded">explore</a>
       <PageTitle>{{ voice.name }}</PageTitle>
       <p class="max-w-prose font-sans text-sm leading-relaxed text-fg-muted text-pretty">
         {{ voice.about }}

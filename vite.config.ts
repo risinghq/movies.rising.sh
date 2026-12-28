@@ -4,6 +4,7 @@ import { voidVue } from "@void/vue/plugin";
 import { defineConfig, lazyPlugins } from "vite-plus";
 import { voidPlugin } from "void";
 import UnoCSS from "unocss/vite";
+import { vaporPages } from "./vapor-pages";
 
 export default defineConfig({
   resolve: {
@@ -35,7 +36,11 @@ export default defineConfig({
       : [
           voidPlugin(),
           UnoCSS(),
-          ...voidVue({ prefetch: { defaultStrategy: "hover" } }),
+          ...voidVue({
+            prefetch: { defaultStrategy: "hover" },
+            vue: { features: { vapor: true } },
+          }),
+          vaporPages(),
           // A page that only the server renders has its classes in no client chunk.
           ui({ content: ["pages/**/*.vue", "src/**/*.{vue,ts}"] }),
         ],

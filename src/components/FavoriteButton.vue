@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { ref } from "vue";
 import { useRouter } from "@void/vue";
-import { Button } from "@risinghq/ui/vue/button";
+import { Button } from "@risinghq/ui/vapor/button";
 import { loginHref } from "@/shared/next-path";
 
 // The body /api/user/favorites takes for a title or a person.

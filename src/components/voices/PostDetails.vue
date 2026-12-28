@@ -1,6 +1,5 @@
 <script setup lang="ts">
 import { computed } from "vue";
-import { Link } from "@void/vue";
 import { dayText } from "@/shared/dates";
 import { timestampText, type TextPart } from "@/shared/voices";
 
@@ -30,11 +29,11 @@ const parts = computed(() => {
 <template>
   <p v-if="parts.length" class="text-xs text-fg-subtle">
     <template v-for="(part, index) in parts" :key="index">
-      <Link
+      <a
         v-if="part.href"
         :href="part.href"
         class="rounded quiet-link underline underline-offset-2"
-        >{{ part.text }}</Link
+        >{{ part.text }}</a
       >
       <template v-else>{{ part.text }}</template>
     </template>

@@ -3,7 +3,7 @@ import { ref, computed, watch, nextTick, onMounted, onUnmounted } from "vue";
 import Modal from "@/components/ui/Modal.vue";
 import PaletteResults from "@/components/PaletteResults.vue";
 import { auth } from "void/client";
-import { Link, useRouter } from "@void/vue";
+import { useRouter } from "@void/vue";
 import { useMediaSearch } from "@/composables/useMediaSearch";
 
 const props = defineProps<{
@@ -250,7 +250,7 @@ onUnmounted(() => document.removeEventListener("keydown", handleKeydown));
             no commands found
           </div>
           <template v-for="(cmd, index) in filteredCommands" :key="cmd.id">
-            <Link
+            <a
               v-if="cmd.href"
               :href="cmd.href"
               role="option"
@@ -268,7 +268,7 @@ onUnmounted(() => document.removeEventListener("keydown", handleKeydown));
                 aria-hidden="true"
               />
               <span class="font-mono text-sm lowercase">{{ cmd.label }}</span>
-            </Link>
+            </a>
             <button
               v-else
               type="button"
@@ -314,7 +314,7 @@ onUnmounted(() => document.removeEventListener("keydown", handleKeydown));
             @pick="close"
           />
 
-          <Link
+          <a
             v-if="query.trim()"
             :href="`/search?q=${encodeURIComponent(query.trim())}`"
             :data-active="activeIndex === navItems.length - 1 ? 'true' : undefined"
@@ -330,7 +330,7 @@ onUnmounted(() => document.removeEventListener("keydown", handleKeydown));
             <span class="i-lucide:search w-4 h-4 shrink-0" aria-hidden="true" />
             <span class="font-mono text-sm">see all results for "{{ query.trim() }}"</span>
             <span class="i-lucide:arrow-right w-3.5 h-3.5 ml-auto shrink-0" aria-hidden="true" />
-          </Link>
+          </a>
         </template>
       </div>
 

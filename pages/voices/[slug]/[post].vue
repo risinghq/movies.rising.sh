@@ -1,6 +1,5 @@
 <script setup lang="ts">
 import { computed, ref } from "vue";
-import { Link } from "@void/vue";
 import type { Props } from "./[post].server";
 import MediaCollection from "@/components/media/MediaCollection.vue";
 import PageTitle from "@/components/ui/PageTitle.vue";
@@ -39,9 +38,9 @@ const details = computed(() =>
 <template>
   <main class="page-shell font-mono">
     <header class="flex flex-col gap-1.5 sm:gap-2">
-      <Link :href="`/voices/${voice.slug}`" class="self-start text-xs quiet-link rounded">
+      <a :href="`/voices/${voice.slug}`" class="self-start text-xs quiet-link rounded">
         {{ voice.name }}
-      </Link>
+      </a>
       <PageTitle>{{ post.title }}</PageTitle>
       <p class="flex flex-wrap gap-x-3 gap-y-1 text-xs text-fg-subtle">
         <span>{{ details }}</span>

@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { ref } from "vue";
 import { useRouter } from "@void/vue";
-import { Button } from "@risinghq/ui/vue/button";
+import { Button } from "@risinghq/ui/vapor/button";
 import ErrorText from "@/components/ui/ErrorText.vue";
 import PageSection from "@/components/ui/PageSection.vue";
 import TextField from "@/components/ui/TextField.vue";

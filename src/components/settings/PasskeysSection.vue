@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { onMounted, ref, useTemplateRef } from "vue";
-import { Button } from "@risinghq/ui/vue/button";
+import { Button } from "@risinghq/ui/vapor/button";
 import { auth } from "@/auth-client";
 import ErrorText from "@/components/ui/ErrorText.vue";
 import PanelSection from "@/components/ui/PanelSection.vue";

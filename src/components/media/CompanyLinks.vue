@@ -1,6 +1,5 @@
 <script setup lang="ts">
 import { computed, ref } from "vue";
-import { Link } from "@void/vue";
 
 const props = defineProps<{ companies: { name: string; href: string }[] }>();
 
@@ -14,7 +13,7 @@ const hidden = computed(() => props.companies.length - LIMIT);
   <span>
     <template v-for="(company, index) in shown" :key="company.href">
       <span v-if="index > 0" class="text-fg-subtle" aria-hidden="true"> · </span>
-      <Link :href="company.href" class="detail-link">{{ company.name }}</Link>
+      <a :href="company.href" class="detail-link">{{ company.name }}</a>
     </template>
     <template v-if="hidden > 0 && !open">
       <span class="text-fg-subtle" aria-hidden="true"> · </span>

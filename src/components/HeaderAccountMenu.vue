@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { ref } from "vue";
-import { Link, useRouter } from "@void/vue";
+import { useRouter } from "@void/vue";
 import { auth } from "void/client";
 import Avatar from "@/components/identity/Avatar.vue";
 
@@ -50,7 +50,7 @@ async function signOut() {
           </span>
         </div>
         <div class="h-px bg-border my-1" />
-        <Link
+        <a
           v-if="props.user.username"
           :href="`/u/${props.user.username}`"
           class="menu-item text-fg"
@@ -58,10 +58,10 @@ async function signOut() {
           @click="open = false"
         >
           profile
-        </Link>
-        <Link href="/settings" class="menu-item text-fg" role="menuitem" @click="open = false">
+        </a>
+        <a href="/settings" class="menu-item text-fg" role="menuitem" @click="open = false">
           settings
-        </Link>
+        </a>
         <div class="h-px bg-border my-1" />
         <button
           type="button"

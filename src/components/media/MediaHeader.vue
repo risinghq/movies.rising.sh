@@ -1,6 +1,5 @@
 <script setup lang="ts">
 import { computed, onMounted, ref } from "vue";
-import { Link } from "@void/vue";
 import PageTitle from "@/components/ui/PageTitle.vue";
 import type { TitleTracker } from "@/composables/useTitleTracker";
 import type { MediaSummary } from "@/shared/catalog";
@@ -55,9 +54,9 @@ onMounted(() => {
 
     <div class="flex flex-col gap-1.5 sm:gap-2 min-w-0 self-end sm:self-start">
       <PageTitle>
-        <Link v-if="page !== 'overview'" :href="`/media/${media.slug}`" class="hover:text-accent">
+        <a v-if="page !== 'overview'" :href="`/media/${media.slug}`" class="hover:text-accent">
           {{ media.title }}
-        </Link>
+        </a>
         <span v-else>{{ media.title }}</span>
       </PageTitle>
       <p v-if="meta.length" class="font-mono text-xs sm:text-[0.8125rem] text-fg-muted">
@@ -103,7 +102,7 @@ onMounted(() => {
         aria-label="title navigation"
         class="flex max-w-full gap-4 sm:gap-6 -mb-px overflow-x-auto font-mono text-[0.8125rem] sm:text-[0.9375rem] media-nav"
       >
-        <Link
+        <a
           v-for="link in links"
           :key="link.page"
           :href="link.href"
@@ -112,7 +111,7 @@ onMounted(() => {
           :class="page === link.page ? 'border-accent text-accent!' : 'border-transparent'"
         >
           {{ link.label }}
-        </Link>
+        </a>
       </nav>
     </div>
   </div>

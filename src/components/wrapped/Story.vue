@@ -1,5 +1,4 @@
 <script setup lang="ts">
-import { Link } from "@void/vue";
 import { computed, onBeforeUnmount, onMounted, ref, watch } from "vue";
 import type { WrappedSummary } from "@/domain/insights/wrapped";
 import StorySlide from "./StorySlide.vue";
@@ -141,13 +140,13 @@ onBeforeUnmount(() => {
           >
             sound {{ sound ? "on" : "off" }}
           </button>
-          <Link
+          <a
             :href="props.overviewHref"
             class="rounded-full px-3 py-2 text-white/80"
             aria-label="Close story"
           >
             close ✕
-          </Link>
+          </a>
         </span>
       </header>
 

@@ -1,5 +1,4 @@
 <script setup lang="ts">
-import { Link } from "@void/vue";
 import type { Props } from "./crew.server";
 import MediaHeader from "@/components/media/MediaHeader.vue";
 import PersonChip from "@/components/PersonChip.vue";
@@ -40,20 +39,20 @@ function departmentHref(department: string) {
             :subtitle="member.job"
           />
         </div>
-        <Link
+        <a
           v-if="group.members.length < group.total"
           :href="departmentHref(group.department)"
           class="accent-link self-start"
         >
           all {{ group.total }} in {{ group.department.toLowerCase() }}
-        </Link>
-        <Link
+        </a>
+        <a
           v-else-if="group.department === expanded"
           :href="crewPath"
           class="accent-link self-start"
         >
           show fewer
-        </Link>
+        </a>
       </section>
     </div>
   </main>

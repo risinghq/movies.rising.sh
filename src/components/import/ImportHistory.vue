@@ -1,5 +1,4 @@
 <script setup lang="ts">
-import { Link } from "@void/vue";
 import PanelSection from "@/components/ui/PanelSection.vue";
 import { dayText } from "@/shared/dates";
 import type { ImportState } from "@/shared/import";
@@ -19,7 +18,7 @@ const STATE_LABEL: Record<ImportState, string> = {
 
 <template>
   <PanelSection title="past imports">
-    <Link
+    <a
       v-for="row in imports"
       :key="row.id"
       :href="`/import?id=${row.id}`"
@@ -28,6 +27,6 @@ const STATE_LABEL: Record<ImportState, string> = {
       <span class="text-sm text-fg">{{ sourceName(row.source) }}</span>
       <span class="text-fg-subtle">{{ dayText(row.createdOn) }}</span>
       <span class="ms-auto text-fg-muted">{{ STATE_LABEL[row.state] }}</span>
-    </Link>
+    </a>
   </PanelSection>
 </template>

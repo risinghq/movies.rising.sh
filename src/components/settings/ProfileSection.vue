@@ -1,7 +1,6 @@
 <script setup lang="ts">
 import { computed, ref } from "vue";
 import { auth } from "void/client";
-import { Link } from "@void/vue";
 import ChipGroup from "@/components/ui/ChipGroup.vue";
 import PanelSection from "@/components/ui/PanelSection.vue";
 import { useSaveAction } from "@/composables/useSaveAction";
@@ -70,10 +69,10 @@ const visibilityHint = computed(() =>
     </SettingsRow>
 
     <SettingsRow title="your page">
-      <Link v-if="username" :href="`/u/${username}`" class="accent-link text-sm">
+      <a v-if="username" :href="`/u/${username}`" class="accent-link text-sm">
         /u/{{ username }}
-      </Link>
-      <Link v-else href="/settings" class="accent-link text-sm">choose a username first</Link>
+      </a>
+      <a v-else href="/settings" class="accent-link text-sm">choose a username first</a>
     </SettingsRow>
   </PanelSection>
 </template>

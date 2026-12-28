@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed, nextTick, onUnmounted, useTemplateRef, watch } from "vue";
-import { Link, useRouter } from "@void/vue";
+import { useRouter } from "@void/vue";
 import { auth } from "void/client";
 import ClientTeleport from "@/components/ui/ClientTeleport.vue";
 
@@ -103,7 +103,7 @@ onUnmounted(() => {
           </div>
 
           <div class="flex flex-col p-2">
-            <Link
+            <a
               v-for="page in pages"
               :key="page.href"
               :href="page.href"
@@ -112,7 +112,7 @@ onUnmounted(() => {
             >
               <span :class="page.icon" class="size-4 text-fg-muted" aria-hidden="true" />
               {{ page.label }}
-            </Link>
+            </a>
             <button type="button" :class="row" @click="openPalette">
               <span class="i-lucide:command size-4 text-fg-muted" aria-hidden="true" />
               quick actions
@@ -120,7 +120,7 @@ onUnmounted(() => {
           </div>
 
           <div class="mx-2 flex flex-col border-t border-border py-2">
-            <Link
+            <a
               v-for="page in accountPages"
               :key="page.href"
               :href="page.href"
@@ -129,7 +129,7 @@ onUnmounted(() => {
             >
               <span :class="page.icon" class="size-4 shrink-0 text-fg-muted" aria-hidden="true" />
               <span class="min-w-0 truncate">{{ page.label }}</span>
-            </Link>
+            </a>
             <button v-if="props.user" type="button" :class="row" @click="signOut">
               <span class="i-lucide:log-out size-4 text-fg-muted" aria-hidden="true" />
               sign out

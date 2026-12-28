@@ -1,6 +1,5 @@
 <script setup lang="ts">
 import { computed } from "vue";
-import { Link } from "@void/vue";
 import type { Props as VoicePage } from "../../../pages/voices/[slug]/index.server";
 import SearchResultCard from "@/components/media/SearchResultCard.vue";
 import { trackedText } from "@/shared/library-status";
@@ -50,10 +49,10 @@ const talkHref = computed(() => {
         >
           {{ linkText }}
         </a>
-        <Link v-if="talkHref" :href="talkHref" class="accent-link inline-flex items-center gap-1">
+        <a v-if="talkHref" :href="talkHref" class="accent-link inline-flex items-center gap-1">
           <span class="i-lucide:quote size-3" aria-hidden="true" />
           quote
-        </Link>
+        </a>
       </p>
     </template>
   </SearchResultCard>

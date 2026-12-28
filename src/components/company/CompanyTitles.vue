@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { ref } from "vue";
-import { Button } from "@risinghq/ui/vue/button";
+import { Button } from "@risinghq/ui/vapor/button";
 import MediaCollection from "@/components/media/MediaCollection.vue";
 import SearchResultCard from "@/components/media/SearchResultCard.vue";
 import type { CompanyTitle } from "@/services/company-titles";

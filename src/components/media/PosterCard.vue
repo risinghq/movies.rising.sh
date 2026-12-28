@@ -1,5 +1,4 @@
 <script setup lang="ts">
-import { Link } from "@void/vue";
 import Poster from "./Poster.vue";
 
 defineProps<{
@@ -13,7 +12,7 @@ defineProps<{
 </script>
 
 <template>
-  <Link :href="`/media/${slug}`" class="group flex flex-col gap-2 focus-ring rounded-lg">
+  <a :href="`/media/${slug}`" class="group flex flex-col gap-2 focus-ring rounded-lg">
     <Poster :path="posterPath" :title="title">
       <span
         v-if="seen"
@@ -35,5 +34,5 @@ defineProps<{
       </span>
       <span v-if="year" class="font-mono text-[0.65rem] text-fg-subtle">{{ year }}</span>
     </div>
-  </Link>
+  </a>
 </template>

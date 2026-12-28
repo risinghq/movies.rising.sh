@@ -1,4 +1,4 @@
-import type { toast } from "@risinghq/ui/vue/overlay";
+import type { toast } from "@risinghq/ui/vapor/overlay";
 
 type Kind = "success" | "info" | "error";
 type Options = Parameters<typeof toast.success>[1];

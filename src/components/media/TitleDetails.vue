@@ -1,6 +1,5 @@
 <script setup lang="ts">
 import { computed, ref } from "vue";
-import { Link } from "@void/vue";
 import type { Props as TitlePage } from "../../../pages/media/[slug]/index.server";
 import SectionTitle from "@/components/ui/SectionTitle.vue";
 import { companySlug, type CompanyKind } from "@/shared/company";
@@ -59,7 +58,7 @@ const showOtherTitles = ref(false);
       <DetailRow v-for="credit in keyCredits" :key="credit.role" :label="credit.role">
         <template v-for="(person, index) in credit.people" :key="person.slug">
           <template v-if="index > 0">, </template>
-          <Link :href="`/person/${person.slug}`" class="detail-link">{{ person.name }}</Link>
+          <a :href="`/person/${person.slug}`" class="detail-link">{{ person.name }}</a>
         </template>
       </DetailRow>
       <DetailRow v-if="texts.episodes" label="episodes">{{ texts.episodes }}</DetailRow>

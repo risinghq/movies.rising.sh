@@ -1,5 +1,4 @@
 <script setup lang="ts" generic="T extends string">
-import { Link } from "@void/vue";
 
 // One filter choice. An option with an href is a link to another page state
 // (aria-current); without one it toggles local state (aria-pressed). An option
@@ -40,7 +39,7 @@ function select(opt: ChipOption<T>) {
 <template>
   <div class="flex items-center gap-0.5" role="group" :aria-label="label">
     <component
-      :is="opt.href ? Link : 'button'"
+      :is="opt.href ? 'a' : 'button'"
       v-for="opt in options"
       :key="opt.value"
       v-bind="chipAttrs(opt)"

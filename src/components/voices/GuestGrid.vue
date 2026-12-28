@@ -1,6 +1,5 @@
 <script setup lang="ts">
 import { computed, ref } from "vue";
-import { Link } from "@void/vue";
 import type { Speaker } from "@/domain/voices/people";
 import SectionTitle from "@/components/ui/SectionTitle.vue";
 import PersonFace from "./PersonFace.vue";
@@ -20,10 +19,10 @@ const visible = computed(() => (isExpanded.value ? props.guests : props.guests.s
 
     <ul class="guests" :class="{ 'two-rows': !isExpanded }">
       <li v-for="guest in visible" :key="guest.href">
-        <Link :href="guest.href" class="guest quiet-link rounded">
+        <a :href="guest.href" class="guest quiet-link rounded">
           <PersonFace :person="guest" :size="64" />
           {{ guest.name }}
-        </Link>
+        </a>
       </li>
     </ul>
 

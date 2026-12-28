@@ -1,7 +1,6 @@
 <script setup lang="ts">
 import { computed, ref } from "vue";
-import { Link } from "@void/vue";
-import { Button } from "@risinghq/ui/vue/button";
+import { Button } from "@risinghq/ui/vapor/button";
 import type { Props } from "./[slug].server";
 import { genderLabel } from "@/domain/catalog/people";
 import {
@@ -109,9 +108,9 @@ function clearFilters() {
           <p v-if="knownFor" class="font-mono text-xs sm:text-[0.8125rem] text-fg-subtle">
             {{ knownFor }}
           </p>
-          <Link v-if="voice" :href="`/voices/${voice.slug}`" class="accent-link self-start">
+          <a v-if="voice" :href="`/voices/${voice.slug}`" class="accent-link self-start">
             {{ voiceText }}
-          </Link>
+          </a>
         </div>
         <FavoriteButton
           class="shrink-0 max-sm:(-mt-1.5 -mr-1.5 border-transparent)"

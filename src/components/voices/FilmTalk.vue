@@ -1,5 +1,4 @@
 <script setup lang="ts">
-import { Link } from "@void/vue";
 import type { FeaturedTalk } from "@/read-models/film-talk";
 import SectionTitle from "@/components/ui/SectionTitle.vue";
 import QuoteStage from "./QuoteStage.vue";
@@ -15,7 +14,7 @@ defineProps<{
   <section class="film-talk">
     <header class="flex items-baseline justify-between gap-4">
       <SectionTitle>what they say</SectionTitle>
-      <Link :href="`/media/${film.slug}/talk`" class="accent-link">all the talk</Link>
+      <a :href="`/media/${film.slug}/talk`" class="accent-link">all the talk</a>
     </header>
 
     <QuoteStage

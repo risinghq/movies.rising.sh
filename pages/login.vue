@@ -2,7 +2,7 @@
 import { computed, ref } from "vue";
 import { auth } from "void/client";
 import { useRouter } from "@void/vue";
-import { Button } from "@risinghq/ui/vue/button";
+import { Button } from "@risinghq/ui/vapor/button";
 import AuthPage from "@/components/auth/AuthPage.vue";
 import ForgotPasswordForm from "@/components/auth/ForgotPasswordForm.vue";
 import PasskeySignIn from "@/components/auth/PasskeySignIn.vue";

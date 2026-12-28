@@ -1,5 +1,4 @@
 <script setup lang="ts">
-import { Link } from "@void/vue";
 import type { TalkingVoice } from "@/domain/voices/voices";
 import SectionTitle from "@/components/ui/SectionTitle.vue";
 import SideRow from "@/components/ui/SideRow.vue";
@@ -26,20 +25,19 @@ function postHref(mention: Mention) {
 <template>
   <section class="flex flex-col gap-4">
     <SectionTitle>
-      <Link :href="`/voices/${voice.slug}`" class="detail-link">{{ voice.name }}</Link>
+      <a :href="`/voices/${voice.slug}`" class="detail-link">{{ voice.name }}</a>
     </SectionTitle>
 
     <ul class="divide-y divide-border border-t border-border">
       <li v-for="mention in voice.mentions" :key="mention.postId">
         <SideRow>
           <h3 class="font-mono text-base font-medium leading-snug">
-            <component
-              :is="mention.postSlug ? Link : 'a'"
+            <a
               :href="postHref(mention)"
               class="rounded text-fg transition-colors hover:text-accent focus-ring"
             >
               {{ mention.postTitle }}
-            </component>
+            </a>
           </h3>
           <PostDetails
             :starts-at-seconds="mention.startsAtSeconds"

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Dialog } from "@risinghq/ui/vue/overlay";
+import { Dialog } from "@risinghq/ui/vapor/overlay";
 import { useModKey } from "@/composables/useModKey";
 
 const isOpen = defineModel<boolean>("open", { required: true });

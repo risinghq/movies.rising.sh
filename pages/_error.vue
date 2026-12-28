@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { useRouter } from "@void/vue";
-import { Button } from "@risinghq/ui/vue/button";
+import { Button } from "@risinghq/ui/vapor/button";
 import ButtonLink from "@/components/ui/ButtonLink.vue";
 import EmptyState from "@/components/ui/EmptyState.vue";
 

@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed, ref } from "vue";
-import { Button } from "@risinghq/ui/vue/button";
+import { Button } from "@risinghq/ui/vapor/button";
 import PageHeader from "@/components/ui/PageHeader.vue";
 import PageSection from "@/components/ui/PageSection.vue";
 import TextField from "@/components/ui/TextField.vue";

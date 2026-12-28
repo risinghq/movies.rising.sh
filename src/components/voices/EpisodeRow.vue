@@ -1,6 +1,5 @@
 <script setup lang="ts">
 import { computed } from "vue";
-import { Link } from "@void/vue";
 import type { ListedPost } from "@/read-models/voice-page";
 import { countText } from "@/shared/voices";
 import MentionCard from "./MentionCard.vue";
@@ -31,13 +30,12 @@ const counts = computed(() => {
 <template>
   <PosterRow :label="`films in ${post.title}`">
     <h3 class="font-mono text-base font-medium leading-snug">
-      <component
-        :is="pageHref ? Link : 'a'"
+      <a
         :href="pageHref ?? post.url"
         class="rounded text-fg transition-colors hover:text-accent focus-ring"
       >
         {{ post.title }}
-      </component>
+      </a>
     </h3>
     <PostDetails
       :lineup="post.lineup"
@@ -50,13 +48,13 @@ const counts = computed(() => {
       label="who was there"
       class="mt-1"
     />
-    <Link
+    <a
       v-if="pageHref"
       :href="pageHref"
       class="accent-link inline-flex min-h-11 items-center sm:min-h-6"
     >
       {{ counts }}
-    </Link>
+    </a>
     <p v-else class="font-mono text-xs text-fg-subtle">{{ counts }}</p>
 
     <template #films>

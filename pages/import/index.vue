@@ -1,5 +1,4 @@
 <script setup lang="ts">
-import { Link } from "@void/vue";
 import type { Props } from "./index.server";
 import ImportDone from "@/components/import/ImportDone.vue";
 import ImportHistory from "@/components/import/ImportHistory.vue";
@@ -50,7 +49,7 @@ const props = defineProps<Props>();
         </div>
         <ImportUndo :id="props.selected.id" />
       </section>
-      <Link href="/import" class="accent-link self-start">all imports</Link>
+      <a href="/import" class="accent-link self-start">all imports</a>
     </div>
 
     <div v-else class="flex max-w-4xl flex-col gap-10">

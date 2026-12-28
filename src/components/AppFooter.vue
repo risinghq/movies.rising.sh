@@ -1,9 +1,8 @@
 <script setup lang="ts">
-import { defineAsyncComponent, ref } from "vue";
-import { Link } from "@void/vue";
+import { defineVaporAsyncComponent, ref } from "vue";
 import { useModKey } from "@/composables/useModKey";
 
-const ShortcutsDialog = defineAsyncComponent(() => import("@/components/ShortcutsDialog.vue"));
+const ShortcutsDialog = defineVaporAsyncComponent(() => import("@/components/ShortcutsDialog.vue"));
 
 const modKey = useModKey();
 /** Null until the first press, which is what loads the window. */
@@ -27,7 +26,7 @@ const isOpen = ref<boolean | null>(null);
         <span><kbd class="font-mono">{{ modKey }}K</kbd> palette</span>
       </button>
       <nav aria-label="site" class="flex items-center gap-3 font-mono">
-        <Link class="quiet-link rounded" href="/about">about</Link>
+        <a class="quiet-link rounded" href="/about">about</a>
         <a class="quiet-link rounded" href="https://rising.sh/privacy/#movies">privacy</a>
       </nav>
     </div>
