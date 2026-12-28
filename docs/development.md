@@ -160,14 +160,15 @@ same resources.
 The Worker runs in `aws:us-east-1`, next to D1, so a request that reaches it
 crosses to that region. Void lets Cloudflare serve hashed JS files without the
 Worker, but only in apps without middleware. `patches/void@1.14.0.patch` lifts
-that check, because `middleware/01.auth-role.ts` has nothing to do for a build
-file. A Void upgrade drops the patch without an error, so `bun run build` runs
-`scripts/check-asset-routing.ts`, which fails when the built
-`worker.config.json` has no `!/assets/...` rules under `runWorkerFirst`. Carry
-the patch forward with `bun patch void`.
+that check and adds the stylesheets and fonts, because no middleware has work to
+do for a build file and each name in `/assets/` carries a hash of its content. A
+Void upgrade drops the patch without an error, so `bun run build` runs
+`scripts/check-asset-routing.ts`, which fails when a file of `/assets/` has no
+`!/assets/...` rule under `runWorkerFirst`. Carry the patch forward with
+`bun patch void`.
 
 The check also fails when the build needs more than Cloudflare takes: 100 rules
-of 100 characters each. Void writes one rule per JS file, and none at all past
+of 100 characters each. Void writes one rule per file, and none at all past
 those limits, so `vite.config.ts` groups the modules pages share. When the count
 nears 100, raise `entriesAwareMergeThreshold` there. A higher value also makes a
 page load more code it does not use.

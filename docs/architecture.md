@@ -13,7 +13,7 @@ returned view model.
 | ---------------------------------------- | -------------------------------------------------------------------------------- |
 | `routes/`                                | API route parsing, validation, service calls, and response shapes                |
 | `pages/`                                 | Page loaders and page views                                                      |
-| `middleware/`                            | Per-request user and role context                                                |
+| `middleware/`                            | Per-request user and role context, and what the edge may keep                    |
 | `scripts/`                               | Development tooling and setup, not application runtime                           |
 | `crons/`                                 | Thin scheduled triggers that call services                                       |
 | `queues/`                                | Thin queue consumers that call services                                          |
@@ -23,7 +23,10 @@ returned view model.
 | `src/read-models/`                       | Page view models and profile-visibility access rules                             |
 | `src/services/`                          | Cross-boundary orchestration                                                     |
 | `src/integrations/`                      | External provider calls and mapping                                              |
-| `src/components/` and `src/composables/` | Client UI and client-side behavior                                               |
+| `src/components/` and `src/composables/` | UI parts and client-side behavior                                                |
+| `src/islands/`                           | The components that run in the browser                                           |
+| `src/pages-runtime/`                     | Renders a page to HTML and starts its islands                                    |
+| `src/shell/`                             | The header and shortcuts of every page, in plain TypeScript                      |
 | `src/og/`                                | Link preview images: card element trees and the PNG renderer                     |
 | `src/styles/`                            | Theme tokens, base element styles, and fonts                                     |
 | `src/shared/`                            | Isomorphic code safe in any bundle                                               |
@@ -57,6 +60,62 @@ re-exports `../../.void/better-auth-schema`. Use Void's `@schema` alias for
 Keep the two alias definitions in sync. Manage the generated `files` and `paths`
 entries with `vp exec void init --tsconfig`; hand-edit only the application's
 `@/*` entry.
+
+## Pages and islands
+
+A page is plain HTML. Only the parts that react run in the browser, each as an
+island on Vue Vapor. [`vapor-pages.ts`](../vapor-pages.ts) puts
+[`src/pages-runtime/`](../src/pages-runtime) in the place of Void's renderer and
+browser entry, and the build fails when a new Void writes its renderer in
+another way.
+
+Put a component that listens, or that changes after it renders, in
+`src/islands/`, and render it with `Island`:
+
+```vue
+<Island :of="TitleTracker" wake="touch" :media-id="media.id" />
+```
+
+`wake` says when its code runs:
+
+| Value   | The island starts                                              |
+| ------- | -------------------------------------------------------------- |
+| `touch` | When a pointer, a finger or focus reaches it. The default.     |
+| `load`  | With the page, for a part that changes without a touch.        |
+| `call`  | When `openIsland(name)` asks for it, as for the search palette |
+
+A press on a sleeping island is held until it runs, then pressed again. The code
+of sleeping islands is fetched while the browser is idle.
+
+- Props travel as JSON at the end of the document, so they hold data only: no
+  listeners and no slots. Send the fields the island reads, not the whole row.
+- An island cannot hold another. Import that component instead.
+- A link is a document load. The speculation rules in
+  [`render.ts`](../src/pages-runtime/render.ts) open the page ahead while the
+  pointer rests on its link, so a `GET` page must change nothing. Leave out the
+  address of one that does.
+- What every page shares, the header menu and the shortcuts, is plain TypeScript
+  in `src/shell/`.
+- Rows and cards of a long list carry `content-visibility: auto` with the height
+  they usually have. Correct that height when their design changes, or the
+  scrollbar jumps.
+
+## Edge cache
+
+Cloudflare keeps responses near the visitor and answers before the Worker runs.
+A response without a policy would be kept for two hours and shown to anyone, so
+[`middleware/00.edge-policy.ts`](../middleware/00.edge-policy.ts) gives every
+response one. [`src/shared/edge-policy.ts`](../src/shared/edge-policy.ts) holds
+the rules:
+
+- A guest page is kept for an hour and refreshed behind the visitor for a day.
+  The list names each one. Add a page only when its loader reads nothing of the
+  user.
+- A request with a cookie never gets the kept copy.
+- A route that sends `Cache-Control: public` keeps its own policy.
+- Nothing else is kept.
+
+A deploy starts with an empty cache.
 
 ## Identity and user data
 
@@ -414,7 +473,7 @@ runtime.
 ## Client state
 
 The search page loader renders results on the server for `/search?q=...`. The
-client then re-runs the search as the query changes through
+`SearchResults` island then re-runs the search as the query changes through
 [`useMediaSearch`](../src/composables/useMediaSearch.ts). One TMDB
 `/search/multi` call returns titles and people; the page previews four people
 above the titles and the palette lists three between catalog hits and TMDB
@@ -430,18 +489,18 @@ in the URL, such as the default library filters.
 
 `useTracking` reports failures and `useResultAction` reports every outcome with
 the kit's `toast`; a success from `useResultAction` offers an undo. Both call
-[`notify`](../src/composables/notify.ts), which loads the toasts in a chunk of
-their own. The layout holds the one `Toaster` that shows them and loads it once
-the page is idle. An error stays until it is dismissed, and every other toast
-leaves after five seconds.
+[`notify`](../src/composables/notify.ts), which loads the toasts and the region
+that shows them with the first message. An error stays until it is dismissed,
+and every other toast leaves after five seconds.
 
 ## Shared parts
 
 Buttons, text fields, toasts and the shortcuts window are Vue components of
 [`@risinghq/ui`](https://ui.rising.sh). [`kit.css`](../src/styles/kit.css) gives
-them this site's colours and shapes. `ButtonLink` draws the kit's button on a
-Void `Link`, so a press keeps client navigation. Parts with a shape only this
-site has, such as posters and the player, live in `src/components`.
+them this site's colours and shapes. Islands use the kit's Vapor builds,
+`@risinghq/ui/vapor/*`. `ButtonLink` draws the kit's button on a plain link.
+Parts with a shape only this site has, such as posters and the player, live in
+`src/components`.
 
 The styles sit in the kit's cascade layers: this site's resets and UnoCSS's in
 `rising-base`, the kit's parts above them, and utilities outside any layer, so a

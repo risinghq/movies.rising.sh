@@ -20,15 +20,17 @@ const isGuestPage = (path: string) =>
 const isFromGuest = ({ headers }: Request) =>
   !headers.has("Cookie") && !headers.has("Authorization");
 
+const policyOf = ({ headers }: Response) => headers.get("Cache-Control") ?? "";
+
 const isSharedPage = (request: Request, response: Response) =>
   request.method === "GET" &&
   response.status === 200 &&
   isFromGuest(request) &&
   !response.headers.has("Set-Cookie") &&
+  !/no-store|private/.test(policyOf(response)) &&
   isGuestPage(new URL(request.url).pathname);
 
-const isDeclaredPublic = (response: Response) =>
-  response.headers.get("Cache-Control")?.startsWith("public") === true;
+const isDeclaredPublic = (response: Response) => policyOf(response).startsWith("public");
 
 /** The headers a response still needs before it leaves the Worker. */
 export function edgeHeaders(request: Request, response: Response): Record<string, string> {

@@ -22,6 +22,7 @@ describe("edgeHeaders", () => {
     ["a page that belongs to a person", ask("/u/ana"), answer()],
     ["a page that was not found", ask("/media/nope"), answer({}, 404)],
     ["a page that sets a cookie", ask("/explore"), answer({ "Set-Cookie": "a=1" })],
+    ["a page that failed to load", ask("/company/a24"), answer({ "Cache-Control": "no-store" })],
     ["an answer that names no policy", ask("/api/tracking/library"), answer()],
     ["a private answer", ask("/api/user"), answer({ "Cache-Control": "private, no-cache" })],
   ])("keeps nothing of %s", (_name, request, response) => {
