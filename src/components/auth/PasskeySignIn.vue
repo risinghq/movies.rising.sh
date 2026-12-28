@@ -1,18 +1,17 @@
 <script setup lang="ts">
 import { auth } from "@/auth-client";
-import { useRouter } from "@void/vue";
 import { Button } from "@risinghq/ui/vapor/button";
 import ErrorText from "@/components/ui/ErrorText.vue";
 import { useSaveAction } from "@/composables/useSaveAction";
 import { withPasskeyMessage } from "@/shared/passkey-errors";
+import { leaveFor } from "@/shell/leave-for";
 
 const props = defineProps<{ next: string }>();
-const router = useRouter();
 const signIn = useSaveAction();
 
 async function submit() {
   if (await signIn.run(async () => withPasskeyMessage(await auth.signIn.passkey())))
-    await router.visit(props.next);
+    await leaveFor(props.next);
 }
 </script>
 

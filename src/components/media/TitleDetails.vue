@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, ref } from "vue";
+import { computed } from "vue";
 import type { Props as TitlePage } from "../../../pages/media/[slug]/index.server";
 import SectionTitle from "@/components/ui/SectionTitle.vue";
 import { companySlug, type CompanyKind } from "@/shared/company";
@@ -46,8 +46,6 @@ const texts = computed(() => {
     language: media.originalLanguage ? languageName(media.originalLanguage) : null,
   };
 });
-
-const showOtherTitles = ref(false);
 </script>
 
 <template>
@@ -77,21 +75,17 @@ const showOtherTitles = ref(false);
       </DetailRow>
     </dl>
 
-    <template v-if="altTitles.length">
-      <button
-        type="button"
-        class="flex min-h-11 items-center gap-2 self-start rounded text-fg-muted transition-colors hover:text-fg focus-ring sm:min-h-6"
-        :aria-expanded="showOtherTitles"
-        @click="showOtherTitles = !showOtherTitles"
+    <details v-if="altTitles.length" class="group">
+      <summary
+        class="flex min-h-11 w-fit cursor-pointer list-none items-center gap-2 rounded text-fg-muted transition-colors hover:text-fg focus-ring sm:min-h-6 [&::-webkit-details-marker]:hidden"
       >
         <span
-          class="size-3.5"
-          :class="showOtherTitles ? 'i-lucide:chevron-down' : 'i-lucide:chevron-right'"
+          class="i-lucide:chevron-right size-3.5 group-open:rotate-90"
           aria-hidden="true"
         />
         other titles
-      </button>
-      <dl v-if="showOtherTitles" class="rows">
+      </summary>
+      <dl class="rows pt-4">
         <DetailRow
           v-for="title in altTitles"
           :key="title.languageCode"
@@ -100,7 +94,7 @@ const showOtherTitles = ref(false);
           {{ title.title }}
         </DetailRow>
       </dl>
-    </template>
+    </details>
   </section>
 </template>
 

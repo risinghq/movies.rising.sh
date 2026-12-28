@@ -1,29 +1,29 @@
 <script setup lang="ts">
-import { computed, ref } from "vue";
+import { computed } from "vue";
 
 const props = defineProps<{ companies: { name: string; href: string }[] }>();
 
 const LIMIT = 3;
-const open = ref(false);
-const shown = computed(() => (open.value ? props.companies : props.companies.slice(0, LIMIT)));
-const hidden = computed(() => props.companies.length - LIMIT);
+const hiddenCount = computed(() => props.companies.length - LIMIT);
 </script>
 
 <template>
-  <span>
-    <template v-for="(company, index) in shown" :key="company.href">
+  <span :data-folded="hiddenCount > 0 ? '' : null">
+    <span
+      v-for="(company, index) in companies"
+      :key="company.href"
+      :data-rest="index < LIMIT ? null : ''"
+    >
       <span v-if="index > 0" class="text-fg-subtle" aria-hidden="true"> · </span>
       <a :href="company.href" class="detail-link">{{ company.name }}</a>
-    </template>
-    <template v-if="hidden > 0 && !open">
-      <span class="text-fg-subtle" aria-hidden="true"> · </span>
-      <button
-        type="button"
-        class="text-fg-subtle hover:text-fg transition-colors focus-ring"
-        @click="open = true"
-      >
-        +{{ hidden }} more
-      </button>
-    </template>
+    </span>
+    <button
+      v-if="hiddenCount > 0"
+      type="button"
+      class="text-fg-subtle hover:text-fg transition-colors focus-ring"
+      data-press="unfold"
+    >
+      <span aria-hidden="true"> · </span>+{{ hiddenCount }} more
+    </button>
   </span>
 </template>

@@ -1,7 +1,8 @@
 <script setup lang="ts">
 import { computed, ref } from "vue";
-import CardAction from "./CardAction.vue";
-import MediaCard from "./MediaCard.vue";
+import CardAction from "@/components/media/CardAction.vue";
+import MediaCard from "@/components/media/MediaCard.vue";
+import TrackedMark from "@/components/media/TrackedMark.vue";
 import { logWatch } from "@/composables/useMediaActions";
 
 const props = defineProps<{
@@ -60,10 +61,7 @@ async function bump() {
     </template>
 
     <template #action>
-      <span v-if="completed" class="inline-flex items-center gap-1 text-[0.65rem] text-fg-muted">
-        <span class="i-lucide:check size-3 flex-none text-accent" aria-hidden="true" />
-        watched
-      </span>
+      <TrackedMark v-if="completed" label="watched" />
       <CardAction
         v-else
         :icon="mediaType === 'show' ? 'i-lucide:plus' : 'i-lucide:eye'"

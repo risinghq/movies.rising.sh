@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import { computed, ref, watch } from "vue";
 import { Button } from "@risinghq/ui/vapor/button";
-import MediaCollection from "./MediaCollection.vue";
-import LibraryEntry from "./LibraryEntry.vue";
+import MediaCollection from "@/components/media/MediaCollection.vue";
+import LibraryEntry from "@/components/media/LibraryEntry.vue";
 import LayoutToggle from "@/components/ui/LayoutToggle.vue";
 import ChipGroup, { type ChipOption } from "@/components/ui/ChipGroup.vue";
 import EmptyState from "@/components/ui/EmptyState.vue";

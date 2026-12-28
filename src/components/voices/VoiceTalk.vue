@@ -5,7 +5,8 @@ import SideRow from "@/components/ui/SideRow.vue";
 import { isHeard, mainText } from "@/shared/spoken-words";
 import { postUrlAt } from "@/shared/voices";
 import PostDetails from "./PostDetails.vue";
-import QuoteStage from "./QuoteStage.vue";
+import MentionQuotes from "@/islands/MentionQuotes.vue";
+import { Island } from "@/pages-runtime/Island";
 
 const props = defineProps<{
   voice: TalkingVoice;
@@ -48,10 +49,11 @@ function postHref(mention: Mention) {
 
           <template v-if="mention.quotes.length" #content>
             <div class="flex min-w-0 flex-col gap-6">
-              <QuoteStage
+              <Island
+                :of="MentionQuotes"
                 v-if="mention.quotes.some(isHeard)"
                 :quotes="mention.quotes.filter(isHeard)"
-                :film="film"
+                :film="{ title: film.title, posterPath: film.posterPath }"
                 :post-url="mention.url"
                 :language="voice.language"
               />

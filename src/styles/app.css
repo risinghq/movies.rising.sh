@@ -10,6 +10,11 @@ x-island {
   display: contents;
 }
 
+/* A long list holds every item, and shows the rest when asked. */
+[data-folded] [data-rest] {
+  display: none;
+}
+
 .skip-link {
   position: fixed;
   top: -120px;

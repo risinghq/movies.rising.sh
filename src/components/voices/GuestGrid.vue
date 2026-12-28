@@ -1,24 +1,25 @@
 <script setup lang="ts">
-import { computed, ref } from "vue";
 import type { Speaker } from "@/domain/voices/people";
 import SectionTitle from "@/components/ui/SectionTitle.vue";
+import ShowAll from "@/components/ui/ShowAll.vue";
 import PersonFace from "./PersonFace.vue";
 
-const props = defineProps<{ guests: readonly Speaker[] }>();
+defineProps<{ guests: readonly Speaker[] }>();
 
-// The first two rows at the widest layout. Narrower ones hide what does not fit.
-const PREVIEW = 16;
-
-const isExpanded = ref(false);
-const visible = computed(() => (isExpanded.value ? props.guests : props.guests.slice(0, PREVIEW)));
+// Two rows: 4 faces wide on a phone, 8 on a desk.
+const PREVIEW = { phone: 8, desk: 16 };
 </script>
 
 <template>
-  <section class="flex flex-col gap-4">
+  <section class="flex flex-col gap-4" data-folded>
     <SectionTitle>guests · {{ guests.length }}</SectionTitle>
 
-    <ul class="guests" :class="{ 'two-rows': !isExpanded }">
-      <li v-for="guest in visible" :key="guest.href">
+    <ul class="guests">
+      <li
+        v-for="(guest, index) in guests"
+        :key="guest.href"
+        :data-rest="index < PREVIEW.phone ? null : ''"
+      >
         <a :href="guest.href" class="guest quiet-link rounded">
           <PersonFace :person="guest" :size="64" />
           {{ guest.name }}
@@ -26,14 +27,11 @@ const visible = computed(() => (isExpanded.value ? props.guests : props.guests.s
       </li>
     </ul>
 
-    <button
-      v-if="!isExpanded && guests.length > PREVIEW"
-      type="button"
-      class="min-h-11 self-start text-xs text-fg-muted transition-colors hover:text-accent sm:min-h-6"
-      @click="isExpanded = true"
-    >
-      show all {{ guests.length }}
-    </button>
+    <ShowAll
+      v-if="guests.length > PREVIEW.phone"
+      :count="guests.length"
+      :class="{ 'md:hidden': guests.length <= PREVIEW.desk }"
+    />
   </section>
 </template>
 
@@ -55,17 +53,13 @@ const visible = computed(() => (isExpanded.value ? props.guests : props.guests.s
   text-wrap: balance;
 }
 
-.two-rows > :nth-child(n + 9) {
-  display: none;
-}
-
 @media (width >= 48rem) {
   .guests {
     grid-template-columns: repeat(8, minmax(0, 1fr));
     gap: 1.5rem 1rem;
   }
 
-  .two-rows > :nth-child(n + 9) {
+  .guests > :nth-child(-n + 16) {
     display: list-item;
   }
 }

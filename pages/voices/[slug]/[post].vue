@@ -1,28 +1,18 @@
 <script setup lang="ts">
-import { computed, ref } from "vue";
+import { computed } from "vue";
 import type { Props } from "./[post].server";
 import MediaCollection from "@/components/media/MediaCollection.vue";
 import PageTitle from "@/components/ui/PageTitle.vue";
 import MentionCard from "@/components/voices/MentionCard.vue";
 import PersonList from "@/components/voices/PersonList.vue";
-import PostFilm from "@/components/voices/PostFilm.vue";
+import EpisodeFilms from "@/islands/EpisodeFilms.vue";
+import { Island } from "@/pages-runtime/Island";
 import { dayText } from "@/shared/dates";
 import { countText, minutesText } from "@/shared/voices";
 
 const props = defineProps<Props>();
 
-const films = ref<InstanceType<typeof PostFilm>[]>([]);
-const quotedTitles = computed(() => props.titles.filter((title) => title.quotes.length > 0));
-
-function quotedTitleAfter(mediaId: string) {
-  const position = quotedTitles.value.findIndex((title) => title.mediaId === mediaId);
-  return position < 0 ? undefined : quotedTitles.value[position + 1];
-}
-
-function playFilmAfter(mediaId: string) {
-  const next = quotedTitleAfter(mediaId);
-  films.value.find((film) => film.$props.title.mediaId === next?.mediaId)?.play();
-}
+const hasQuotes = computed(() => props.titles.some((title) => title.quotes.length > 0));
 
 const details = computed(() =>
   [
@@ -51,18 +41,13 @@ const details = computed(() =>
       <PersonList v-if="people.length" :people="people" label="who was there" />
     </header>
 
-    <div v-if="quotedTitles.length" class="flex flex-col gap-14">
-      <PostFilm
-        v-for="title in titles"
-        ref="films"
-        :key="title.mediaId"
-        :title="title"
-        :post-url="post.url"
-        :language="voice.language"
-        :next-film="quotedTitleAfter(title.mediaId)?.title"
-        @next="playFilmAfter(title.mediaId)"
-      />
-    </div>
+    <Island
+      v-if="hasQuotes"
+      :of="EpisodeFilms"
+      :titles="titles"
+      :post-url="post.url"
+      :language="voice.language"
+    />
 
     <MediaCollection v-else layout="grid">
       <MentionCard v-for="title in titles" :key="title.mediaId" :post="post" :mention="title" />

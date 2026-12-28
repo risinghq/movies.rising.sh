@@ -1,10 +1,10 @@
 <script setup lang="ts">
 import { computed } from "vue";
-import { LinkButton } from "@risinghq/ui/vapor/button";
 import type { Props } from "./[slug].server";
 import CompanyFilterNav from "@/components/company/CompanyFilterNav.vue";
 import CompanyHeader from "@/components/company/CompanyHeader.vue";
-import CompanyTitles from "@/components/company/CompanyTitles.vue";
+import CompanyTitles from "@/islands/CompanyTitles.vue";
+import { Island } from "@/pages-runtime/Island";
 import ButtonLink from "@/components/ui/ButtonLink.vue";
 import EmptyState from "@/components/ui/EmptyState.vue";
 import { companyLabel, companySlug, type CompanyFilter } from "@/shared/company";
@@ -33,7 +33,7 @@ function filterHref(filter: CompanyFilter) {
 
       <EmptyState v-if="failed" icon="i-lucide:cloud-alert" title="couldn't reach TMDB">
         <template #actions>
-          <LinkButton :href="filterHref(filter)">try again</LinkButton>
+          <ButtonLink :href="filterHref(filter)">try again</ButtonLink>
         </template>
       </EmptyState>
 
@@ -44,8 +44,9 @@ function filterHref(filter: CompanyFilter) {
         </template>
       </EmptyState>
 
-      <CompanyTitles
+      <Island
         v-else
+        :of="CompanyTitles"
         :slug="slug"
         :filter="filter"
         :initial="titles"

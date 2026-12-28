@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import { ref } from "vue";
-import { useRouter } from "@void/vue";
 import { Button } from "@risinghq/ui/vapor/button";
 import { loginHref } from "@/shared/next-path";
+import { leaveFor } from "@/shell/leave-for";
 
 // The body /api/user/favorites takes for a title or a person.
 type FavoriteTarget = { type: "media"; mediaId: string } | { type: "person"; personId: string };
@@ -13,7 +13,6 @@ const props = defineProps<{
   loggedIn: boolean;
 }>();
 
-const router = useRouter();
 const favorited = ref(props.initial);
 const error = ref("");
 // Bumping the key remounts the icon so the keyframe replays on each toggle.
@@ -22,8 +21,7 @@ const pulse = ref(0);
 /** The button waits on the promise, so a second press cannot overtake this one. */
 async function toggle() {
   if (!props.loggedIn) {
-    void router.visit(loginHref(location.pathname + location.search));
-    return;
+    return leaveFor(loginHref(location.pathname + location.search));
   }
 
   error.value = "";

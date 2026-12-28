@@ -1,5 +1,6 @@
 import { openIsland } from "@/pages-runtime/islands";
 import { modKeyText } from "@/shared/mod-key";
+import { toggleClipped, unfold } from "./disclose";
 import { clearSearch } from "./search-field";
 
 /** Older browsers do not know `command` and `commandfor` on a button. */
@@ -22,10 +23,12 @@ function runCommand(button: HTMLButtonElement) {
 
 const ACTIONS: Record<string, (button: HTMLButtonElement) => unknown> = {
   "clear-search": clearSearch,
+  "toggle-clipped": toggleClipped,
   "scroll-top": () => scrollTo({ top: 0 }),
   "sign-out": signOut,
   palette: () => openIsland("CommandPalette"),
   shortcuts: () => openIsland("ShortcutsDialog"),
+  unfold,
 };
 
 function press({ target }: MouseEvent) {

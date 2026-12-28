@@ -2,7 +2,6 @@ import { defineHandler, defineHead } from "void";
 import type { InferProps } from "void";
 import { pageHead } from "@/shared/head";
 import { getUser } from "void/auth";
-import { userRatingSystem } from "@/domain/user";
 import { searchCatalog } from "@/services/media-catalog";
 
 export type Props = InferProps<typeof loader>;
@@ -13,7 +12,8 @@ export const loader = defineHandler(async (c) => {
 
   return {
     query,
-    ratingSystem: userRatingSystem(user),
+    type: c.req.query("type") ?? "all",
+    sort: c.req.query("sort") ?? "relevance",
     results: await searchCatalog({ query, limit: 40, userId: user?.id ?? null }),
   };
 });

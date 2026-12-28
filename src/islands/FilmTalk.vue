@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import type { FeaturedTalk } from "@/read-models/film-talk";
 import SectionTitle from "@/components/ui/SectionTitle.vue";
-import QuoteStage from "./QuoteStage.vue";
-import QuoteTeaser from "./QuoteTeaser.vue";
+import QuoteStage from "@/components/voices/QuoteStage.vue";
+import QuoteTeaser from "@/components/voices/QuoteTeaser.vue";
 
 defineProps<{
   talk: FeaturedTalk;

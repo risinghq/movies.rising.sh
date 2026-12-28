@@ -1,3 +1,4 @@
+import { watchClippedTexts } from "./disclose";
 import { listenToKeys } from "./keys";
 import { listenToPresses, nameModKey } from "./presses";
 import { followScroll, reloadStalePage, showLeaving, strikeLogo } from "./page-life";
@@ -9,6 +10,7 @@ export function startShell() {
   listenToPresses();
   strikeLogo();
   followScroll();
+  watchClippedTexts();
   showLeaving();
   reloadStalePage();
 }
