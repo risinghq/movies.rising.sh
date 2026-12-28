@@ -46,11 +46,6 @@
   --focus-ring: 0 0 0 1px var(--accent);
 }
 
-/* The box above draws the ring, so the input must not inherit it. */
-[data-slot="input-group"] > input {
-  --focus-ring: 0 0 #0000;
-}
-
 :is([data-slot="input-group"], [data-slot="toast"]) {
   font-family: var(--font-mono);
 }
