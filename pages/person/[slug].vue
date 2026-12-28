@@ -1,14 +1,15 @@
 <script setup lang="ts">
 import { computed } from "vue";
 import type { Props } from "./[slug].server";
-import { genderLabel } from "@/domain/catalog/people";
 import { filterFilmography, FIRST_BATCH, signatureGenres } from "@/domain/catalog/filmography";
 import FavoriteButton from "@/islands/FavoriteButton.vue";
 import Filmography from "@/islands/Filmography.vue";
 import Poster from "@/components/media/Poster.vue";
 import GuestEpisodes from "@/components/person/GuestEpisodes.vue";
 import { Island } from "@/pages-runtime/Island";
+import ButtonLink from "@/components/ui/ButtonLink.vue";
 import ClippedText from "@/components/ui/ClippedText.vue";
+import EmptyState from "@/components/ui/EmptyState.vue";
 import PageTitle from "@/components/ui/PageTitle.vue";
 import { lifespanText } from "@/shared/lifespan";
 import { countText } from "@/shared/voices";
@@ -20,9 +21,7 @@ const lifespan = computed(() =>
 );
 
 const meta = computed(() =>
-  [genderLabel(props.person.gender)?.toLowerCase(), lifespan.value, props.person.placeOfBirth]
-    .filter(Boolean)
-    .join(" · "),
+  [lifespan.value, props.person.placeOfBirth].filter(Boolean).join(" · "),
 );
 
 const signature = computed(() => signatureGenres(props.sections));
@@ -96,7 +95,19 @@ const filmographyWake = computed(() => {
     <div class="container flex flex-col gap-8 pt-4 pb-10 sm:pb-16">
       <GuestEpisodes v-if="voice?.episodes.length" :voice="voice" :episodes="voice.episodes" />
 
-      <Island :of="Filmography" :wake="filmographyWake" :sections="sections" :initial="filter" />
+      <Island
+        v-if="sections.length"
+        :of="Filmography"
+        :wake="filmographyWake"
+        :sections="sections"
+        :initial="filter"
+      />
+      <EmptyState v-else icon="i-lucide:clapperboard" title="no credits to show">
+        if that looks wrong, try again in a moment.
+        <template #actions>
+          <ButtonLink href="/search">search the catalog</ButtonLink>
+        </template>
+      </EmptyState>
     </div>
   </main>
 </template>

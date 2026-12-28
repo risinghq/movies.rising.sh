@@ -15,7 +15,7 @@ export const GET = defineHandler(async (c) => {
   const hit = await cache?.match(c.req.raw);
   if (hit) return hit;
 
-  const source = await previewUrl(Number(id));
+  const source = await previewUrl(Number(id)).catch(() => null);
   if (!source) return c.notFound();
   const upstream = await fetch(source);
   if (!upstream.ok) return c.notFound();

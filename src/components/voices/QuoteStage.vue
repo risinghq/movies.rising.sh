@@ -4,9 +4,7 @@ import type { HeardQuote } from "@/domain/voices/quotes";
 import { useQuoteSequence } from "@/composables/useQuoteSequence";
 import { postUrlAt, timestampText } from "@/shared/voices";
 import ListeningRoom from "./ListeningRoom.vue";
-import PlayButton from "./PlayButton.vue";
-import QuoteSegments from "./QuoteSegments.vue";
-import QuoteStep from "./QuoteStep.vue";
+import QuoteControls from "./QuoteControls.vue";
 import SpokenQuote from "./SpokenQuote.vue";
 
 const props = defineProps<{
@@ -31,7 +29,7 @@ const PHONE = "(width < 48rem)";
 
 const sequence = useQuoteSequence(() => props.quotes);
 const stage = ref<HTMLElement | null>(null);
-const playButton = ref<InstanceType<typeof PlayButton> | null>(null);
+const controls = ref<InstanceType<typeof QuoteControls> | null>(null);
 const isRoomOpen = ref(false);
 
 function toggle() {
@@ -48,7 +46,7 @@ function closeRoom() {
 function play() {
   const isStill = matchMedia("(prefers-reduced-motion: reduce)").matches;
   stage.value?.scrollIntoView({ block: "center", behavior: isStill ? "auto" : "smooth" });
-  playButton.value?.focus();
+  controls.value?.focus();
   if (!sequence.isPlaying) toggle();
 }
 
@@ -57,41 +55,38 @@ defineExpose({ play });
 
 <template>
   <div ref="stage" class="flex max-w-[42rem] flex-col gap-4">
-    <SpokenQuote :sequence="sequence" :quotes="quotes" :language="language">
-      <template v-if="$slots.rest" #rest="{ quote }">
-        <slot name="rest" :quote="quote" />
-      </template>
-    </SpokenQuote>
-
-    <div class="flex items-center gap-1 font-mono">
-      <PlayButton
-        ref="playButton"
+    <template v-if="$slots.rest">
+      <SpokenQuote :sequence="sequence" :quotes="quotes" :language="language">
+        <template #rest="{ quote }">
+          <slot name="rest" :quote="quote" />
+        </template>
+      </SpokenQuote>
+      <QuoteControls
+        ref="controls"
         :sequence="sequence"
         :film-title="film.title"
+        :next-film="nextFilm"
         :variant="variant"
-        class="min-w-24"
-        @click="toggle"
+        @toggle="toggle"
+        @next="emit('next')"
       />
-      <div class="flex min-w-0 flex-1 items-center px-3 text-xs">
-        <button
-          v-if="sequence.isDone && nextFilm"
-          type="button"
-          class="accent-link min-h-11 min-w-0 truncate sm:min-h-8.5"
-          @click="emit('next')"
-        >
-          next: {{ nextFilm }}
-        </button>
-        <QuoteSegments v-else-if="sequence.state !== 'failed'" :sequence="sequence" />
-        <p role="status" class="text-fg-muted">
-          {{ sequence.state === "failed" ? "the clip did not load" : "" }}
-        </p>
-      </div>
-      <template v-if="sequence.count > 1">
-        <QuoteStep :sequence="sequence" to="previous" />
-        <QuoteStep :sequence="sequence" to="next" />
-        <span class="sr-only">{{ sequence.index + 1 }} of {{ sequence.count }}</span>
+    </template>
+
+    <!-- Whole quotes differ in length. With the controls above them, each takes only
+         its own height and the controls still keep their place. -->
+    <SpokenQuote v-else :sequence="sequence" :quotes="[sequence.current]" :language="language">
+      <template #controls>
+        <QuoteControls
+          ref="controls"
+          :sequence="sequence"
+          :film-title="film.title"
+          :next-film="nextFilm"
+          :variant="variant"
+          @toggle="toggle"
+          @next="emit('next')"
+        />
       </template>
-    </div>
+    </SpokenQuote>
 
     <a
       v-if="postUrl && sequence.current.startsAtSeconds !== null"

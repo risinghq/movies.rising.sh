@@ -38,16 +38,18 @@ export function pickSoundtrackAlbum(title: string, albums: DeezerAlbum[]): Deeze
   );
 }
 
-async function deezer<T>(path: string, params: Record<string, string> = {}): Promise<T | null> {
+// Throws when Deezer does not answer, so an outage is never taken for "no soundtrack".
+async function deezer<T>(path: string, params: Record<string, string> = {}): Promise<T> {
   const url = new URL(`${API}${path}`);
   for (const [key, value] of Object.entries(params)) url.searchParams.set(key, value);
-  try {
-    const response = await fetch(url, { signal: AbortSignal.timeout(TIMEOUT_MS) });
-    if (!response.ok) return null;
-    return (await response.json()) as T;
-  } catch {
-    return null;
-  }
+
+  const response = await fetch(url, { signal: AbortSignal.timeout(TIMEOUT_MS) });
+  if (!response.ok) throw new Error(`Deezer answered ${response.status}`);
+
+  // Over its quota Deezer answers 200 with an error in the body.
+  const body = (await response.json()) as T & { error?: { message: string } };
+  if (body.error) throw new Error(`Deezer refused: ${body.error.message}`);
+  return body;
 }
 
 type AlbumSearch = { data?: DeezerAlbum[] };
@@ -60,10 +62,10 @@ export async function findSoundtrack(title: string): Promise<SoundtrackClip | nu
     q: `${title} soundtrack`,
     limit: "10",
   });
-  const album = pickSoundtrackAlbum(title, found?.data ?? []);
+  const album = pickSoundtrackAlbum(title, found.data ?? []);
   if (!album) return null;
   const tracks = await deezer<AlbumTracks>(`/album/${album.id}/tracks`, { limit: "10" });
-  const track = tracks?.data?.find((item) => item.preview);
+  const track = tracks.data?.find((item) => item.preview);
   if (!track) return null;
   return {
     trackId: track.id,
@@ -76,5 +78,5 @@ export async function findSoundtrack(title: string): Promise<SoundtrackClip | nu
 // A fresh signed URL for the track's preview.
 export async function previewUrl(trackId: number): Promise<string | null> {
   const track = await deezer<{ preview?: string }>(`/track/${trackId}`);
-  return track?.preview || null;
+  return track.preview || null;
 }

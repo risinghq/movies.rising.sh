@@ -7,20 +7,6 @@ import type { PersonScalars, PersonStubInput } from "@/shared/types/metadata";
 
 export type PersonRecord = typeof people.$inferSelect;
 
-type Gender = 0 | 1 | 2 | 3;
-
-const GENDER_LABELS: Record<Gender, string | null> = {
-  0: null, // not set / not specified
-  1: "Female",
-  2: "Male",
-  3: "Non-binary",
-};
-
-export function genderLabel(code: number | null): string | null {
-  if (code === null) return null;
-  return GENDER_LABELS[code as Gender] ?? null;
-}
-
 export function toPersonId(tmdbId: number) {
   return `tmdb:person:${tmdbId}`;
 }

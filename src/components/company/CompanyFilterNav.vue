@@ -10,7 +10,7 @@ const props = defineProps<{ filter: CompanyFilter; href: (filter: CompanyFilter)
 const options = computed<ChipOption<CompanyFilter>[]>(() =>
   (
     [
-      ["all", "movies + shows"],
+      ["all", "any type"],
       ["movie", "movies"],
       ["show", "shows"],
     ] as const

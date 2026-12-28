@@ -9,12 +9,15 @@ import SpokenPhrase from "./SpokenPhrase.vue";
 
 const props = defineProps<{
   sequence: QuoteSequence;
+  /** Each of these holds its space, so the page keeps still from one to the next. */
   quotes: readonly HeardQuote[];
   language: string;
 }>();
 defineSlots<{
   /** A quote that is not playing. Without it, the whole quote shows. */
   rest?: (slot: { quote: HeardQuote }) => unknown;
+  /** Between the speakers and their words. */
+  controls?: () => unknown;
 }>();
 
 // A phrase takes a moment to arrive before its first word is said.
@@ -43,8 +46,9 @@ const loudness = computed(() =>
   <div class="flex flex-col gap-3">
     <SpeakerFaces :lines="quote.lines" :spoken-line="spokenLine" :loudness="loudness" />
 
+    <slot name="controls" />
+
     <div class="words">
-      <!-- All of them hold the space, so the page keeps still from one to the next. -->
       <div
         v-for="resting in quotes"
         :key="resting.id"
