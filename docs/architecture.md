@@ -118,7 +118,12 @@ the rules:
 - A route that sends `Cache-Control: public` keeps its own policy.
 - Nothing else is kept.
 
-A deploy starts with an empty cache.
+A deploy empties this cache.
+
+A member skips it, so a loader wraps a read that is the same for everyone in
+`sharedRead` from [`src/shared/edge-cache.ts`](../src/shared/edge-cache.ts). It
+keeps the result for an hour under a key that names the build, because the cache
+the Worker writes to survives a deploy.
 
 ## Identity and user data
 
