@@ -33,18 +33,6 @@ export default defineConfig({
   auth: {
     providers: ["email"],
   },
-  // Catalog pages are the same for every anonymous visitor, so crawlers read a
-  // cached copy. A request with a session cookie always renders live.
-  routing: {
-    revalidate: { "/media/*": 3600, "/person/*": 3600, "/company/*": 3600, "/voices/*": 3600 },
-    // The cache ignores every query parameter that is not listed here, so a page
-    // that reads one must name it.
-    revalidateQueryAllowlist: {
-      "/media/*": ["department"],
-      "/company/*": ["type"],
-      "/voices/*": ["page", "show"],
-    },
-  },
   inference: {
     appType: "void",
     bindings: {
@@ -75,5 +63,8 @@ export default defineConfig({
     // Worker near the database beats running it near a distant visitor. Smart
     // placement never moved it: it needs steady traffic from many locations.
     placement: { mode: "targeted", region: "aws:us-east-1" },
+    // Answers near the visitor, before the Worker. `src/shared/edge-policy.ts`
+    // decides what it may keep.
+    cache: { enabled: true },
   },
 });
