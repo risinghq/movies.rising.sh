@@ -157,6 +157,13 @@ the Worker, and attaches the domain. It records the D1 database and the queue it
 provisions in `void.lock.json`. Commit that file, so later deploys reuse the
 same resources.
 
+A deploy replaces every file of `/assets/`, while a tab opened before it still
+asks for the old ones when it loads a part later. So a deploy builds with
+`build:release`, where [`scripts/keep-releases.ts`](../scripts/keep-releases.ts)
+downloads from the live site the files that release used and ships them for
+seven more days. `/assets/releases.json` lists them for the next deploy. When
+the live site does not answer, the deploy goes on without them.
+
 The Worker runs in `aws:us-east-1`, next to D1, so a request that reaches it
 crosses to that region. Void lets Cloudflare serve hashed JS files without the
 Worker, but only in apps without middleware. `patches/void@1.14.0.patch` lifts
