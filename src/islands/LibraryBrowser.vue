@@ -4,10 +4,11 @@ import { Button } from "@risinghq/ui/vapor/button";
 import MediaCollection from "@/components/media/MediaCollection.vue";
 import LibraryEntry from "@/components/media/LibraryEntry.vue";
 import LayoutToggle from "@/components/ui/LayoutToggle.vue";
-import ChipGroup, { type ChipOption } from "@/components/ui/ChipGroup.vue";
+import type { ChipOption } from "@/components/ui/ChipGroup.vue";
 import EmptyState from "@/components/ui/EmptyState.vue";
 import PaletteKey from "@/components/ui/PaletteKey.vue";
 import FilterBar from "@/components/ui/FilterBar.vue";
+import FilterChoice from "@/components/ui/FilterChoice.vue";
 import SectionTitle from "@/components/ui/SectionTitle.vue";
 import { useViewChoice } from "@/composables/useViewChoice";
 import { LIBRARY_STATUSES, LIBRARY_STATUS_LABELS } from "@/shared/library-status";
@@ -49,7 +50,7 @@ const sortOptions: ChipOption<ChoiceValue<"library-sort">>[] = [
 ];
 
 const typeOptions: ChipOption<ChoiceValue<"library-type">>[] = [
-  { value: "all", label: "movies + shows" },
+  { value: "all", label: "any type" },
   { value: "movie", label: "movies" },
   { value: "show", label: "shows" },
 ];
@@ -120,24 +121,30 @@ function onEntryUpdate(update: EntryUpdate) {
 <template>
   <section class="flex flex-col gap-5">
     <!-- Sort and layout arrange the list, so they sit with the heading; the filters
-         below decide what is in it. On a phone, sort takes its own row. -->
+         below decide what is in it. On a phone, sort joins the filters. -->
     <div
-      class="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-4 gap-y-3 sm:grid-cols-[minmax(0,1fr)_auto_auto]"
+      class="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-2 gap-y-3 sm:(grid-cols-[minmax(0,1fr)_auto_auto] gap-x-4)"
     >
       <SectionTitle>
         library
         <span class="ml-1 text-fg-subtle">({{ filteredEntries.length }})</span>
       </SectionTitle>
-      <FilterBar class="col-span-2 row-start-2 sm:(col-span-1 col-start-2 row-start-1)">
-        <div class="flex shrink-0 items-center gap-1.5">
-          <span class="text-xs font-mono text-fg-subtle" aria-hidden="true">sort</span>
-          <ChipGroup v-model="sortKey" label="sort by" :options="sortOptions" />
-        </div>
-      </FilterBar>
-      <LayoutToggle v-model="layout" class="col-start-2 row-start-1 sm:col-start-3" />
-      <FilterBar class="col-span-2 sm:col-span-3">
-        <ChipGroup v-model="filterType" label="type" :options="typeOptions" />
-        <ChipGroup v-model="filterStatus" label="status" :options="statusOptions" />
+      <div class="col-start-2 row-start-2 flex items-center self-start gap-1.5 sm:row-start-1">
+        <span class="text-xs font-mono text-fg-subtle max-sm:hidden" aria-hidden="true">sort</span>
+        <FilterChoice
+          v-model="sortKey"
+          label="sort by"
+          icon="i-lucide:arrow-up-down"
+          :options="sortOptions"
+        />
+      </div>
+      <LayoutToggle
+        v-model="layout"
+        class="col-start-2 row-start-1 justify-self-end sm:col-start-3"
+      />
+      <FilterBar class="row-start-2 sm:col-span-3">
+        <FilterChoice v-model="filterType" label="type" :options="typeOptions" />
+        <FilterChoice v-model="filterStatus" label="status" :options="statusOptions" />
       </FilterBar>
     </div>
 

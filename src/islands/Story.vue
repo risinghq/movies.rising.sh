@@ -5,7 +5,7 @@ import StorySlide from "@/components/wrapped/StorySlide.vue";
 import StoryFooter from "@/components/wrapped/StoryFooter.vue";
 import { buildStory } from "@/components/wrapped/story";
 import { preloadPictures } from "@/components/wrapped/story-pictures";
-import { soundtrackFor, type SoundtrackClip } from "@/components/wrapped/story-music";
+import { firstSoundtrack, type SoundtrackClip } from "@/components/wrapped/story-music";
 import {
   playFinishSound,
   rememberSound,
@@ -76,10 +76,10 @@ const nowPlaying = ref<SoundtrackClip | null>(null);
 // The question must not give itself away, so its music waits for the answer.
 watch([slide, sound, asks], async ([current, on, isAsking]) => {
   nowPlaying.value = null;
-  const title = on && !isAsking ? current?.musicTitle : undefined;
-  if (!title) return setMusic(null);
+  const titles = on && !isAsking ? current?.music : undefined;
+  if (!titles?.length) return setMusic(null);
 
-  const clip = await soundtrackFor(title);
+  const clip = await firstSoundtrack(titles);
   if (slide.value !== current || !sound.value) return;
   nowPlaying.value = clip;
   setMusic(clip?.src ?? null);

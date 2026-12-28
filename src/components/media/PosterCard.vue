@@ -23,7 +23,7 @@ defineProps<{
         <span class="sr-only">seen</span>
       </span>
     </Poster>
-    <div class="flex flex-col gap-0.5 min-w-0">
+    <div class="flex flex-1 flex-col gap-0.5 min-w-0">
       <span
         class="font-mono text-xs leading-snug line-clamp-2 text-fg group-hover:text-accent transition-colors"
       >
@@ -32,7 +32,8 @@ defineProps<{
       <span v-if="subtitle" class="font-mono text-xs text-fg-muted leading-snug line-clamp-1">
         {{ subtitle }}
       </span>
-      <span v-if="year" class="font-mono text-xs text-fg-subtle">{{ year }}</span>
+      <!-- At the foot of the card, so the years of a row line up where a title wraps. -->
+      <span v-if="year" class="mt-auto font-mono text-xs text-fg-subtle">{{ year }}</span>
     </div>
   </a>
 </template>

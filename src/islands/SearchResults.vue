@@ -7,8 +7,8 @@ import SearchPeople from "@/components/SearchPeople.vue";
 import EmptyState from "@/components/ui/EmptyState.vue";
 import ErrorText from "@/components/ui/ErrorText.vue";
 import LayoutToggle from "@/components/ui/LayoutToggle.vue";
-import ChipGroup from "@/components/ui/ChipGroup.vue";
 import FilterBar from "@/components/ui/FilterBar.vue";
+import FilterChoice from "@/components/ui/FilterChoice.vue";
 import { useViewChoice } from "@/composables/useViewChoice";
 import { useUrlState } from "@/composables/useUrlState";
 import { useSearchField } from "@/composables/useSearchField";
@@ -42,7 +42,7 @@ const sortOptions = [
   { value: "title", label: "title" },
 ] as const;
 const typeOptions = [
-  { value: "all", label: "all" },
+  { value: "all", label: "everything" },
   { value: "movie", label: "movies" },
   { value: "show", label: "shows" },
   { value: "person", label: "people" },
@@ -147,9 +147,15 @@ watch(queryInput, (q) => {
       </p>
 
       <FilterBar>
-        <ChipGroup v-model="typeFilter" :options="typeOptions" label="type" />
-        <ChipGroup v-if="!peopleOnly" v-model="sortKey" :options="sortOptions" label="sort by" />
-        <LayoutToggle v-if="!peopleOnly" v-model="layout" />
+        <FilterChoice v-model="typeFilter" :options="typeOptions" label="type" />
+        <FilterChoice
+          v-if="!peopleOnly"
+          v-model="sortKey"
+          :options="sortOptions"
+          label="sort by"
+          icon="i-lucide:arrow-up-down"
+        />
+        <LayoutToggle v-if="!peopleOnly" v-model="layout" class="max-sm:ml-auto" />
       </FilterBar>
     </div>
 

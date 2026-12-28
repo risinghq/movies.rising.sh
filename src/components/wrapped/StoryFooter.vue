@@ -39,7 +39,9 @@ defineEmits<{ previous: []; next: [] }>();
         class="playing"
       >
         <span class="i-lucide:music shrink-0" aria-hidden="true" />
-        <span class="track">{{ nowPlaying.track }}, {{ nowPlaying.artist }}</span>
+        <span class="track"
+          >{{ nowPlaying.film }} · {{ nowPlaying.track }}, {{ nowPlaying.artist }}</span
+        >
       </a>
     </template>
 

@@ -9,9 +9,7 @@ const emit = defineEmits<{ pick: [seasonNumber: number] }>();
 const tabs = ref<HTMLButtonElement[]>([]);
 
 function optionText(s: SeasonSummary) {
-  return s.seasonNumber === 0
-    ? "specials"
-    : `${seasonName(s.seasonNumber)} · ${s.episodeCount} episodes`;
+  return s.seasonNumber === 0 ? "specials" : seasonName(s.seasonNumber);
 }
 
 function onSelect(e: Event) {

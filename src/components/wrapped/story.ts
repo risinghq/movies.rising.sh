@@ -65,14 +65,15 @@ export type StorySlide = {
   /** The colour of the whole screen. A slide with a picture is always dark. */
   ground: "dark" | "accent";
   soundtrackHref?: string;
-  /** The title whose soundtrack plays while the slide shows. */
-  musicTitle?: string;
+  /** Titles the slide shows, best first. The first one with a soundtrack plays. */
+  music?: string[];
   guess?: StoryGuess;
 };
 
 const GUESS_OPTIONS = 3;
 const COLUMNS = 5;
 const WORDS = 5;
+const MUSIC_CHOICES = 5;
 const MIN_STREAK = 3;
 const MIN_CLOCK_SESSIONS = 10;
 /** An hour that holds less of a year than this is chance, not a habit. */
@@ -118,7 +119,7 @@ function filmSlide(
     ...words,
     scene: { kind: "film", film: title },
     ground: "dark",
-    musicTitle: title.title,
+    music: [title.title],
   };
 }
 
@@ -139,6 +140,7 @@ function introSlide(wrapped: WrappedSummary): StorySlide {
     caption: sentences(scale, againstLastYear(wrapped)),
     scene: { kind: "year", year, posters: yearPostersOf(wrapped) },
     ground: "dark",
+    music: wrapped.favorites.slice(0, MUSIC_CHOICES).map(({ title }) => title),
   };
 }
 
@@ -171,7 +173,7 @@ function topTitlesSlide(wrapped: WrappedSummary): StorySlide[] {
       ...words,
       scene: { kind: "columns", columns },
       ground: "dark",
-      musicTitle: first.title,
+      music: titles.map(({ title }) => title),
       guess: guessOf("which one took the most of your time?", "poster", options, wrapped.year),
     },
   ];
@@ -229,6 +231,7 @@ function personSlide(
         : `${formatHours(minutes)} of your year.`,
     scene: { kind: "person", profilePath, films, mirrored },
     ground: "dark",
+    music: films.map(({ title }) => title),
   };
 }
 
@@ -319,13 +322,12 @@ function bookendSlide({ moments: { first, last }, year }: WrappedSummary): Story
     last &&
     last.title.mediaId !== first.title.mediaId &&
     `the latest is ${last.title.title}, on ${formatDay(last.date)}.`;
-  return [
-    filmSlide(first.title, {
-      id: "first",
-      title: `${year} began with ${first.title.title}`,
-      caption: sentences(`on ${formatDay(first.date)}.`, latest),
-    }),
-  ];
+  const slide = filmSlide(first.title, {
+    id: "first",
+    title: `${year} began with ${first.title.title}`,
+    caption: sentences(`on ${formatDay(first.date)}.`, latest),
+  });
+  return [{ ...slide, music: [first.title.title, last?.title.title ?? []].flat() }];
 }
 
 function ratingSlide({ shape: { scores, unrated } }: WrappedSummary): StorySlide[] {

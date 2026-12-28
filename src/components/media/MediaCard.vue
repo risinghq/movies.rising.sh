@@ -28,7 +28,7 @@ const facts = computed(() =>
       <Poster :path="posterPath" :title="title" />
     </MediaLink>
 
-    <div class="flex min-w-0 flex-col gap-1">
+    <div class="flex min-w-0 flex-1 flex-col gap-1">
       <MediaLink
         :slug="slug"
         class="rounded text-xs leading-snug text-fg line-clamp-2 transition-colors hover:text-accent focus-ring"
@@ -36,9 +36,13 @@ const facts = computed(() =>
         {{ title }}
       </MediaLink>
 
-      <div class="flex min-h-7 items-center justify-between gap-2">
+      <!-- At the foot of the card, so a row of cards lines up where a title wraps. -->
+      <div
+        class="flex min-h-7 items-center justify-between gap-2"
+        :class="{ 'mt-auto': !$slots.note }"
+      >
         <div
-          class="flex min-w-0 flex-wrap items-center gap-x-2 text-[0.65rem] leading-snug text-fg-subtle"
+          class="flex min-w-0 flex-wrap items-center gap-x-2 text-xs leading-snug text-fg-subtle"
         >
           <slot name="meta">
             <span v-if="facts">{{ facts }}</span>
@@ -47,7 +51,7 @@ const facts = computed(() =>
               class="inline-flex items-center gap-1"
               title="TMDB rating, out of 10"
             >
-              <span class="i-lucide:star size-2.5" aria-hidden="true" />
+              <span class="i-lucide:star size-3" aria-hidden="true" />
               {{ voteAverage.toFixed(1) }}
             </span>
           </slot>

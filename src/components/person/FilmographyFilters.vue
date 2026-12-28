@@ -1,8 +1,9 @@
 <script setup lang="ts">
 import { computed } from "vue";
 import { genreTally } from "@/domain/catalog/filmography";
-import ChipGroup, { type ChipOption } from "@/components/ui/ChipGroup.vue";
+import type { ChipOption } from "@/components/ui/ChipGroup.vue";
 import FilterBar from "@/components/ui/FilterBar.vue";
+import FilterChoice from "@/components/ui/FilterChoice.vue";
 
 // Each group shows only when it can narrow the list: "seen" once the viewer has
 // seen something, the type toggle when both movies and shows appear, and genre
@@ -18,11 +19,11 @@ const type = defineModel<string>("type", { required: true });
 const genre = defineModel<string>("genre", { required: true });
 
 const seenOptions = computed<ChipOption[]>(() => [
-  { value: "all", label: "all" },
+  { value: "all", label: "seen or not" },
   { value: "seen", label: "seen", count: props.seenCount },
 ]);
 const typeOptions: ChipOption[] = [
-  { value: "all", label: "movies + shows" },
+  { value: "all", label: "any type" },
   { value: "movie", label: "movies" },
   { value: "show", label: "shows" },
 ];
@@ -33,13 +34,9 @@ const genreOptions = computed<ChipOption[]>(() => [
 </script>
 
 <template>
-  <div class="flex flex-col gap-2">
-    <FilterBar v-if="seenCount || hasBothTypes">
-      <ChipGroup v-if="seenCount" v-model="seen" label="seen" :options="seenOptions" />
-      <ChipGroup v-if="hasBothTypes" v-model="type" label="type" :options="typeOptions" />
-    </FilterBar>
-    <FilterBar v-if="genres.length > 1">
-      <ChipGroup v-model="genre" label="genre" :options="genreOptions" class="sm:flex-wrap" />
-    </FilterBar>
-  </div>
+  <FilterBar v-if="seenCount || hasBothTypes || genres.length > 1">
+    <FilterChoice v-if="seenCount" v-model="seen" label="seen" :options="seenOptions" />
+    <FilterChoice v-if="hasBothTypes" v-model="type" label="type" :options="typeOptions" />
+    <FilterChoice v-if="genres.length > 1" v-model="genre" label="genre" :options="genreOptions" />
+  </FilterBar>
 </template>

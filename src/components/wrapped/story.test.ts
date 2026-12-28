@@ -127,15 +127,16 @@ describe("buildStory", () => {
     expect(slides.some((slide) => slide.guess)).toBe(false);
   });
 
-  it("plays a title's soundtrack on the slides about one title", () => {
-    const byId = Object.fromEntries(
-      buildStory(build([row("a", 95, "1994-05-01", "2026-01-05")])).map((slide) => [
-        slide.id,
-        slide,
-      ]),
-    );
-    expect(byId.favorite?.musicTitle).toBe("a");
-    expect(byId["top-titles"]?.musicTitle).toBe("a");
+  it("offers the soundtracks of the titles a slide shows", () => {
+    const wrapped = build([
+      row("a", 95, "1994-05-01", "2026-01-05"),
+      row("b", 80, "1994-05-01", "2026-01-06"),
+    ]);
+    const music = Object.fromEntries(buildStory(wrapped).map((slide) => [slide.id, slide.music]));
+
+    expect(music.favorite).toEqual(["a"]);
+    expect(music["top-titles"]?.toSorted()).toEqual(["a", "b"]);
+    expect(music.first).toEqual(["a", "b"]);
   });
 
   it("skips both comparisons for a first year", () => {

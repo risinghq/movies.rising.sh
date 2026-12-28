@@ -31,7 +31,7 @@ export function useResultAction(args: {
   trackedLabel?: string;
 }) {
   const state = ref<"idle" | "saving" | "done">(args.tracked ? "done" : "idle");
-  const doneLabel = ref(args.tracked ? (args.trackedLabel ?? "in library") : "");
+  const doneLabel = ref(args.tracked ? (args.trackedLabel ?? "saved") : "");
 
   /** The one action of a place with room for a single button. */
   const action = computed(() => (args.mediaType === "movie" ? LOG : ADD));

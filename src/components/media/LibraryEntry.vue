@@ -61,7 +61,8 @@ const year = computed(() => yearOf(props.releaseDate));
 const progress = computed(() => {
   if (props.mediaType !== "show") return null;
   const c = entry.value?.watchedEpisodeCount ?? 0;
-  return props.episodeTotal !== null ? `${c}/${props.episodeTotal}` : `${c} ep`;
+  if (props.episodeTotal !== null) return `${c}/${props.episodeTotal}`;
+  return c > 0 ? `${c} ep` : null;
 });
 
 const scoreText = computed(() =>
