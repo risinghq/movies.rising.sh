@@ -88,6 +88,11 @@ defineExpose({ play: () => stage.value?.play() });
   grid-template-rows: auto 1fr;
   gap: 0.75rem 1rem;
   align-items: start;
+  /* Out of view it costs no layout, and it keeps this height until it was seen once. */
+  content-visibility: auto;
+  contain-intrinsic-block-size: auto 18rem;
+  /* The focus ring of a link at the edge. */
+  overflow-clip-margin: 6px;
 }
 
 .quote {
@@ -98,6 +103,7 @@ defineExpose({ play: () => stage.value?.play() });
   .opinion {
     grid-template-columns: 9rem minmax(0, 1fr);
     column-gap: 1.25rem;
+    contain-intrinsic-block-size: auto 14.5rem;
   }
 
   .poster {

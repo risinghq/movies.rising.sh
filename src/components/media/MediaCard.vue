@@ -23,7 +23,7 @@ const facts = computed(() =>
 </script>
 
 <template>
-  <article class="flex min-w-0 flex-col gap-2 font-mono">
+  <article class="card flex min-w-0 flex-col gap-2 font-mono">
     <MediaLink :slug="slug" class="block rounded-lg focus-ring" tabindex="-1" aria-hidden="true">
       <Poster :path="posterPath" :title="title" />
     </MediaLink>
@@ -59,3 +59,13 @@ const facts = computed(() =>
     </div>
   </article>
 </template>
+
+<style scoped>
+.card {
+  /* Out of view it costs no layout, and it keeps this height until it was seen once. */
+  content-visibility: auto;
+  contain-intrinsic-block-size: auto 16rem;
+  /* The focus ring of a link at the edge. */
+  overflow-clip-margin: 6px;
+}
+</style>

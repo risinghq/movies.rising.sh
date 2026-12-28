@@ -17,12 +17,18 @@
   grid-template-columns: minmax(0, 1fr);
   gap: 1rem;
   padding-block: 1.5rem;
+  /* Out of view it costs no layout, and it keeps this height until it was seen once. */
+  content-visibility: auto;
+  contain-intrinsic-block-size: auto 32rem;
+  /* The focus ring of a link at the edge. */
+  overflow-clip-margin: 6px;
 }
 
 @media (width >= 48rem) {
   .side-row {
     grid-template-columns: 16rem minmax(0, 1fr);
     column-gap: 2.5rem;
+    contain-intrinsic-block-size: auto 23rem;
   }
 }
 </style>
