@@ -482,13 +482,20 @@ The search page loader renders results on the server for `/search?q=...`. The
 above the titles and the palette lists three between catalog hits and TMDB
 titles.
 
-[`useUrlState`](../src/composables/useUrlState.ts) seeds string refs from the
-query string on mount and mirrors later changes back with
-`history.replaceState`, so a refresh or a shared link restores the filters and
-sort. A value equal to its declared default is omitted from the URL.
-[`usePersistentRef`](../src/composables/usePersistentRef.ts) keeps a view
-preference in `localStorage` when it should outlive a visit but does not belong
-in the URL, such as the default library filters.
+[`useUrlState`](../src/composables/useUrlState.ts) mirrors string refs to the
+query string with `history.replaceState`, and the server reads them when the
+page opens, so a refresh or a shared link restores the filters and sort. A value
+equal to its declared default is omitted from the URL.
+
+A choice that outlives a visit but does not belong in the URL, such as the
+library layout, is a cookie from
+[`view-choices.ts`](../src/shared/view-choices.ts). The loader reads it with
+`readChoice` and the island keeps it with
+[`useViewChoice`](../src/composables/useViewChoice.ts), so the first paint is
+already right. Do not read such a choice from `localStorage` in a component: the
+server cannot see it, and the page changes in front of the visitor. A request
+with a cookie skips the edge cache, so give the cookie the path of the pages
+that read it.
 
 `useTracking` reports failures and `useResultAction` reports every outcome with
 the kit's `toast`; a success from `useResultAction` offers an undo. Both call

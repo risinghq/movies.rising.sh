@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import ChipGroup from "@/components/ui/ChipGroup.vue";
-import type { MediaLayout } from "@/composables/useLayoutPreference";
+import type { MediaLayout } from "@/shared/view-choices";
 
 const layout = defineModel<MediaLayout>({ default: "grid" });
 

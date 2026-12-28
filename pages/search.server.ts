@@ -3,6 +3,7 @@ import type { InferProps } from "void";
 import { pageHead } from "@/shared/head";
 import { getUser } from "void/auth";
 import { searchCatalog } from "@/services/media-catalog";
+import { readChoice } from "@/shared/view-choices";
 
 export type Props = InferProps<typeof loader>;
 
@@ -14,6 +15,7 @@ export const loader = defineHandler(async (c) => {
     query,
     type: c.req.query("type") ?? "all",
     sort: c.req.query("sort") ?? "relevance",
+    layout: readChoice(c.req.header("cookie"), "search-layout"),
     results: await searchCatalog({ query, limit: 40, userId: user?.id ?? null }),
   };
 });

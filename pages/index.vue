@@ -41,6 +41,7 @@ defineProps<Props>();
       :of="LibraryBrowser"
       wake="load"
       :entries="entries"
+      :view="view"
       :rating-system="ratingSystem"
     />
   </main>

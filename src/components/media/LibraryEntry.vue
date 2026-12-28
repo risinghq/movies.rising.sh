@@ -3,7 +3,7 @@ import { computed } from "vue";
 import CardAction from "./CardAction.vue";
 import MediaCard from "./MediaCard.vue";
 import MediaRowLink from "./MediaRowLink.vue";
-import type { MediaLayout } from "@/composables/useLayoutPreference";
+import type { MediaLayout } from "@/shared/view-choices";
 import { yearOf } from "@/shared/format-media";
 import { LIBRARY_STATUSES, statusBg, type LibraryStatus } from "@/shared/library-status";
 import type { RatingSystem } from "@/domain/rating";

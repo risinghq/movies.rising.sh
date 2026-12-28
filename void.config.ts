@@ -1,5 +1,6 @@
 import { defineConfig } from "void/config";
 import { SITE_DESCRIPTION, SITE_NAME } from "./src/shared/head";
+import { MAC_BOOT_SCRIPT } from "./src/shared/mod-key";
 import { THEME_BOOT_SCRIPT } from "./src/shared/theme";
 
 export default defineConfig({
@@ -28,7 +29,7 @@ export default defineConfig({
       { rel: "icon", href: "/favicon.svg", type: "image/svg+xml" },
       { rel: "apple-touch-icon", href: "/apple-touch-icon.png" },
     ],
-    script: [{ innerHTML: THEME_BOOT_SCRIPT }],
+    script: [{ innerHTML: THEME_BOOT_SCRIPT }, { innerHTML: MAC_BOOT_SCRIPT }],
   },
   auth: {
     providers: ["email"],

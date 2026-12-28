@@ -19,7 +19,7 @@ export type SearchItem = {
 import SearchResultCard from "./SearchResultCard.vue";
 import MediaResultRow from "./MediaResultRow.vue";
 import MediaCollection from "./MediaCollection.vue";
-import type { MediaLayout } from "@/composables/useLayoutPreference";
+import type { MediaLayout } from "@/shared/view-choices";
 
 defineProps<{ items: SearchItem[]; layout: MediaLayout; heading?: boolean }>();
 </script>

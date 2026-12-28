@@ -1,5 +1,4 @@
 import { openIsland } from "@/pages-runtime/islands";
-import { modKeyText } from "@/shared/mod-key";
 import { toggleClipped, unfold } from "./disclose";
 import { clearSearch } from "./search-field";
 import { signOut } from "./sign-out";
@@ -39,10 +38,4 @@ function press({ target }: MouseEvent) {
 /** Runs the layout's buttons. `data-press` names what a button does. */
 export function listenToPresses() {
   document.addEventListener("click", press);
-}
-
-/** The server cannot know the keyboard, so it writes ⌘. */
-export function nameModKey() {
-  for (const key of document.querySelectorAll("[data-mod-key]"))
-    key.textContent = `${modKeyText()}K`;
 }
