@@ -1,5 +1,5 @@
 diff --git a/dist/index.mjs b/dist/index.mjs
-index 76ad341db16f8f8f769122725ace8b1847a976dd..2355e72184ea58c7b1f362618f79513dcc8fc1cc 100644
+index 76ad341db16f8f8f769122725ace8b1847a976dd..9ae6bd7c19bdd680efe94ca38b0f84280ef62f74 100644
 --- a/dist/index.mjs
 +++ b/dist/index.mjs
 @@ -4878,7 +4878,7 @@ function routingPlugin(root, options) {
@@ -11,3 +11,12 @@ index 76ad341db16f8f8f769122725ace8b1847a976dd..2355e72184ea58c7b1f362618f79513d
  			authEnabled: compileOptions.auth !== null,
  			liveEnabled: options.live !== void 0,
  			alwaysUseHttps: options.routing?.alwaysUseHttps === true,
+@@ -4893,7 +4893,7 @@ function routingPlugin(root, options) {
+ 				...revalidate && typeof revalidate === "object" ? Object.keys(revalidate) : []
+ 			],
+ 			assetsDir,
+-			immutableFiles: clientImmutableFiles,
++			immutableFiles: readdirSync(join(clientDir, assetsDir)).map((file) => `${assetsDir}/${file}`),
+ 			serverPatterns: output === "static" && pages.length > 0 && !ssr ? [...routePatterns, ...pages.filter(needsWorker).map((page) => page.pattern)] : void 0
+ 		};
+ 		const bypass = userHeaders ? null : resolveAssetWorkerBypass(facts);
