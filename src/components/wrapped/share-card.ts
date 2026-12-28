@@ -1,5 +1,6 @@
 import { proxiedImage, type TmdbImageSize } from "@/shared/tmdb-image";
 import { type StoryScene, type StorySlide, wordLines, wordScale } from "./story";
+import { peakLabel, peaksOf } from "./peaks";
 
 export type ShareInks = { paper: string; ink: string; accent: string };
 
@@ -228,8 +229,9 @@ function paintGenres(ctx: Painter, { words }: SceneOf<"words">, box: Box) {
   }
 }
 
-function paintBars(ctx: Painter, { buckets, peak, unit }: SceneOf<"bars">, box: Box) {
+function paintBars(ctx: Painter, { buckets, unit }: SceneOf<"bars">, box: Box) {
   const highest = Math.max(1, ...buckets.map(({ count }) => count));
+  const peaks = peaksOf(buckets);
   const step = box.width / buckets.length;
   const floor = box.y + box.height - 70;
   const tallest = box.height - 150;
@@ -237,7 +239,7 @@ function paintBars(ctx: Painter, { buckets, peak, unit }: SceneOf<"bars">, box: 
   ctx.save();
   ctx.textAlign = "center";
   buckets.forEach(({ label, count }, index) => {
-    const isPeak = index === peak;
+    const isPeak = peaks.includes(index);
     const height = Math.max(4, (count / highest) * tallest);
     const x = box.x + index * step;
 
@@ -249,7 +251,9 @@ function paintBars(ctx: Painter, { buckets, peak, unit }: SceneOf<"bars">, box: 
     ctx.globalAlpha = 1;
     setFont(ctx, 32, isPeak ? 700 : 400);
     ctx.fillText(label, x + step / 2, floor + 54);
-    if (isPeak) ctx.fillText(`${count} ${unit}`, x + step / 2, floor - height - 24);
+    if (isPeak) {
+      ctx.fillText(peakLabel(count, unit, peaks.length), x + step / 2, floor - height - 24);
+    }
   });
   ctx.restore();
 }
