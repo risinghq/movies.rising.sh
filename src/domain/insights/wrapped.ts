@@ -88,13 +88,14 @@ export type WrappedTitleStat = {
   title: string;
   slug: string;
   posterPath: string | null;
+  backdropPath: string | null;
   releaseDate: string | null;
   minutes: number;
   watchCount: number;
   score100: number | null;
 };
 
-export type WrappedGenreStat = {
+type WrappedGenreStat = {
   name: string;
   minutes: number;
   watchCount: number;
@@ -115,6 +116,8 @@ export type WrappedShape = {
   months: WrappedBucket[];
 };
 
+export type PersonTitle = Pick<WrappedTitleStat, "mediaId" | "title" | "posterPath">;
+
 export type WrappedPersonStat = {
   personId: string;
   name: string;
@@ -124,11 +127,11 @@ export type WrappedPersonStat = {
   watchCount: number;
   titleCount: number;
   // The person's titles with the most watch time, at most PERSON_TITLE_LIMIT.
-  titles: string[];
+  titles: PersonTitle[];
   subtitle: string | null;
 };
 
-export type WrappedFormatStat = {
+type WrappedFormatStat = {
   mediaType: MediaType;
   label: string;
   minutes: number;
@@ -595,11 +598,14 @@ const comparePeople = compareBy<WrappedPersonAccumulator>(
 function personTitles(
   person: WrappedPersonAccumulator,
   titles: Map<string, WrappedTitleStat>,
-): string[] {
+): PersonTitle[] {
   return [...person.minutesByMedia]
     .sort(([, a], [, b]) => b - a)
     .slice(0, PERSON_TITLE_LIMIT)
-    .flatMap(([mediaId]) => titles.get(mediaId)?.title ?? []);
+    .flatMap(([mediaId]) => {
+      const title = titles.get(mediaId);
+      return title ? [{ mediaId, title: title.title, posterPath: title.posterPath }] : [];
+    });
 }
 
 function finalizePeople(
@@ -677,6 +683,7 @@ export function buildWrappedSummary(input: WrappedBuildInput, year: number): Wra
       title: row.title,
       slug: row.slug,
       posterPath: row.posterPath,
+      backdropPath: row.backdropPath,
       releaseDate: row.releaseDate,
       minutes: 0,
       watchCount: 0,

@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed } from "vue";
 import Avatar from "@/components/identity/Avatar.vue";
-import FilmStill from "@/components/media/FilmStill.vue";
+import FilmScreen from "@/components/media/FilmScreen.vue";
 import type { ProfileCardModel } from "@/domain/profile-card";
 import { countText } from "@/shared/voices";
 
@@ -41,9 +41,7 @@ const facts = computed(() => {
 
 <template>
   <header class="hero" :class="{ pictured: cover }" :data-ground="cover ? 'dark' : null">
-    <div v-if="cover" class="screen" aria-hidden="true">
-      <FilmStill :film="cover" sizes="100vw" loading="eager" />
-    </div>
+    <FilmScreen v-if="cover" :film="cover" />
 
     <div class="container inner">
       <div class="who">
@@ -71,24 +69,6 @@ const facts = computed(() => {
   isolation: isolate;
   color: var(--fg);
   font-family: var(--font-mono, monospace);
-}
-
-.screen {
-  position: absolute;
-  z-index: -1;
-  inset: 0 0 var(--overlap, 0);
-  overflow: hidden;
-  background: var(--bg);
-}
-
-/* Dark where the words are, and clear where the film is. */
-.screen::after {
-  position: absolute;
-  inset: 0;
-  background:
-    linear-gradient(to top, var(--bg), oklch(from var(--bg) l c h / 0.6) 45%, transparent 90%),
-    linear-gradient(to right, oklch(from var(--bg) l c h / 0.75), transparent 75%);
-  content: "";
 }
 
 .inner {

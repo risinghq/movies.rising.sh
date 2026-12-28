@@ -63,9 +63,9 @@ describe("buildStory", () => {
     );
     const byId = Object.fromEntries(story.map((slide) => [slide.id, slide]));
     expect(byId.favorite?.title).toBe("a");
-    expect(byId.rhythm?.title).toBe("Mondays");
-    expect(byId.ratings?.title).toBe("Most of your ratings land in the 71s");
-    expect(byId["top-titles"]?.visual).toMatchObject({ kind: "ranking", imageShape: "poster" });
+    expect(byId.rhythm?.title).toBe("Mondays were for watching");
+    expect(byId.ratings?.title).toBe("most of your scores land between 71 and 80");
+    expect(byId["top-titles"]?.scene.kind).toBe("columns");
   });
 
   it("ends on an archetype and names a rewatcher", () => {
@@ -77,7 +77,7 @@ describe("buildStory", () => {
     const story = buildStory(build(plays));
     const last = story[story.length - 1];
     expect(last?.id).toBe("archetype");
-    expect(last?.title).toBe("The Rewatcher");
+    expect(last?.title).toBe("the rewatcher");
     expect(story.map((slide) => slide.id)).toContain("rewatches");
   });
 
@@ -88,8 +88,8 @@ describe("buildStory", () => {
         row("b", null, "2021-03-01", "2026-03-03"),
       ]),
     );
-    expect(story[story.length - 1]?.title).toBe("The Cinephile");
-    expect(story.find((slide) => slide.id === "rhythm")?.title).not.toContain("around");
+    expect(story[story.length - 1]?.title).toBe("the cinephile");
+    expect(story.find((slide) => slide.id === "rhythm")?.caption).not.toContain("around");
   });
 
   it("compares with last year and names genres seen for the first time", () => {
@@ -100,7 +100,7 @@ describe("buildStory", () => {
     };
     const byId = Object.fromEntries(buildStory(wrapped).map((slide) => [slide.id, slide]));
     expect(byId.intro?.caption).toContain("100% more than 2025.");
-    expect(byId.genres?.caption).toContain("New to you: Drama.");
+    expect(byId.genres?.caption).toContain("new to you: drama.");
     expect(byId.favorite?.soundtrackHref).toBe("https://open.spotify.com/search/a%20soundtrack");
   });
 
@@ -109,17 +109,15 @@ describe("buildStory", () => {
       build(["a", "b", "c", "d"].map((id, n) => row(id, null, "2021-03-01", `2026-03-0${n + 1}`))),
     );
     const slide = slides.find((item) => item.id === "top-titles");
-    const { guess, visual } = slide ?? {};
+    const { guess, title } = slide ?? {};
     expect(guess?.options).toHaveLength(3);
-    expect(visual?.kind === "ranking" && guess?.options[guess.answer]?.label).toBe(
-      visual?.kind === "ranking" ? visual.rows[0]?.label : null,
-    );
+    expect(title).toBe(`${guess?.options[guess.answer]?.label} took 1.7h`);
   });
 
   it("reacts to a right pick and a wrong one, and stays quiet on a skip", () => {
-    const guess = { question: "?", options: [], answer: 1, imageShape: "round" as const };
-    expect(reactionTo(guess, 1)).toBe("You called it.");
-    expect(reactionTo(guess, 0)).toBe("Not quite.");
+    const guess = { question: "?", options: [], answer: 1, show: "face" as const };
+    expect(reactionTo(guess, 1)).toBe("you called it.");
+    expect(reactionTo(guess, 0)).toBe("not quite.");
     expect(reactionTo(guess, -1)).toBeNull();
     expect(reactionTo(guess, null)).toBeNull();
   });
@@ -143,6 +141,6 @@ describe("buildStory", () => {
   it("skips both comparisons for a first year", () => {
     const [intro, , genres] = buildStory(build([row("a", null, "2021-03-01", "2026-03-02")]));
     expect(intro?.caption).not.toContain("than");
-    expect(genres?.caption).not.toContain("New to you");
+    expect(genres?.caption).toBeNull();
   });
 });

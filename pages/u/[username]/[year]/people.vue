@@ -1,39 +1,49 @@
 <script setup lang="ts">
+import { computed } from "vue";
 import type { Props } from "./people.server";
-import PageHeader from "@/components/ui/PageHeader.vue";
-import WrappedBar from "@/components/wrapped/WrappedBar.vue";
-import People from "@/components/wrapped/People.vue";
+import PageSection from "@/components/ui/PageSection.vue";
+import PageTitle from "@/components/ui/PageTitle.vue";
+import Empty from "@/components/wrapped/Empty.vue";
 import WrappedLocked from "@/components/wrapped/WrappedLocked.vue";
+import YearBar from "@/components/wrapped/YearBar.vue";
+import YearPeople from "@/components/wrapped/YearPeople.vue";
 
 const props = defineProps<Props>();
+
+const groups = computed(() => {
+  if (!props.wrapped) return [];
+  const { topActors, topDirectors, topCrew } = props.wrapped;
+  return [
+    { title: "on screen", people: topActors },
+    { title: "directors and creators", people: topDirectors },
+    { title: "crew", people: topCrew },
+  ].filter(({ people }) => people.length > 0);
+});
 </script>
 
 <template>
   <main class="page-shell">
-    <WrappedBar :profile="props.profile" :years="props.recapYears" :year="props.year" />
+    <YearBar :profile="profile" :years="recapYears" :year="year" />
 
     <WrappedLocked
-      v-if="props.recapAccess === 'locked'"
-      :year="props.year"
-      :display-name="props.profile.displayName"
+      v-if="recapAccess === 'locked'"
+      :year="year"
+      :display-name="profile.displayName"
     />
-    <template v-else-if="props.wrapped">
-      <div class="flex flex-col gap-2">
+    <Empty v-else-if="groups.length === 0" :year="year" />
+    <template v-else>
+      <div class="flex flex-col items-start gap-1">
+        <PageTitle>the people of {{ year }}</PageTitle>
         <a
-          :href="`/u/${props.profile.username}/${props.year}`"
-          class="self-start rounded font-mono text-xs quiet-link"
+          :href="`/u/${profile.username}/${year}`"
+          class="inline-flex min-h-11 items-center rounded font-mono text-sm quiet-link"
         >
-          {{ props.year }} wrapped
+          back to the year
         </a>
-        <PageHeader :title="`the people of ${props.year}`">
-          ranked by the watch time of the titles they worked on.
-        </PageHeader>
       </div>
-      <People
-        :actors="props.wrapped.topActors"
-        :directors="props.wrapped.topDirectors"
-        :crew="props.wrapped.topCrew"
-      />
+      <PageSection v-for="{ title, people } in groups" :key="title" :title="title">
+        <YearPeople :people="people" />
+      </PageSection>
     </template>
   </main>
 </template>

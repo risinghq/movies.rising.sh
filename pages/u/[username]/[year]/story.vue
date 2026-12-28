@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import type { Props } from "./story.server";
 import Empty from "@/components/wrapped/Empty.vue";
-import WrappedBar from "@/components/wrapped/WrappedBar.vue";
+import YearBar from "@/components/wrapped/YearBar.vue";
 import Story from "@/islands/Story.vue";
 import { Island } from "@/pages-runtime/Island";
 import WrappedLocked from "@/components/wrapped/WrappedLocked.vue";
@@ -24,12 +24,7 @@ const props = defineProps<Props>();
     :share-footer="`movies.rising.sh · ${props.profile.displayName} · ${props.year}`"
   />
   <main v-else class="page-shell">
-    <WrappedBar
-      :profile="props.profile"
-      :years="props.recapYears"
-      :year="props.year"
-      mode="story"
-    />
+    <YearBar :profile="props.profile" :years="props.recapYears" :year="props.year" />
 
     <WrappedLocked
       v-if="props.recapAccess === 'locked'"

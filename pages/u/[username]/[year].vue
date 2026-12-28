@@ -1,32 +1,34 @@
 <script setup lang="ts">
+import { computed } from "vue";
 import type { Props } from "./[year].server";
-import WrappedBar from "@/components/wrapped/WrappedBar.vue";
-import WrappedBody from "@/components/wrapped/WrappedBody.vue";
+import Empty from "@/components/wrapped/Empty.vue";
 import WrappedLocked from "@/components/wrapped/WrappedLocked.vue";
+import YearBar from "@/components/wrapped/YearBar.vue";
+import YearBody from "@/components/wrapped/YearBody.vue";
+import YearHero from "@/components/wrapped/YearHero.vue";
 
 const props = defineProps<Props>();
-const ratingSystem = "score100" as const;
+
+const path = computed(() => `/u/${props.profile.username}/${props.year}`);
 </script>
 
 <template>
-  <main class="page-shell">
-    <WrappedBar
-      :profile="props.profile"
-      :years="props.recapYears"
-      :year="props.year"
-      mode="overview"
-    />
+  <main v-if="wrapped && wrapped.totalWatchCount > 0" class="flex-1 pb-16">
+    <YearHero :wrapped="wrapped" :display-name="profile.displayName" :story-href="`${path}/story`">
+      <YearBar :profile="profile" :years="recapYears" :year="year" />
+    </YearHero>
+    <div class="container mt-14 flex flex-col gap-14 sm:(mt-20 gap-20)">
+      <YearBody :wrapped="wrapped" :people-href="`${path}/people`" />
+    </div>
+  </main>
 
+  <main v-else class="page-shell">
+    <YearBar :profile="profile" :years="recapYears" :year="year" />
     <WrappedLocked
-      v-if="props.recapAccess === 'locked'"
-      :year="props.year"
-      :display-name="props.profile.displayName"
+      v-if="recapAccess === 'locked'"
+      :year="year"
+      :display-name="profile.displayName"
     />
-    <WrappedBody
-      v-else-if="props.wrapped"
-      :wrapped="props.wrapped"
-      :rating-system="ratingSystem"
-      :username="props.profile.username"
-    />
+    <Empty v-else :year="year" />
   </main>
 </template>
