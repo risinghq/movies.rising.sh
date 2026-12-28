@@ -2,7 +2,7 @@
 import { ref, computed, watch, nextTick, onMounted } from "vue";
 import Modal from "@/components/ui/Modal.vue";
 import PaletteResults from "@/components/PaletteResults.vue";
-import { auth } from "void/client";
+import { auth } from "@/auth-client";
 import { useMediaSearch } from "@/composables/useMediaSearch";
 
 const props = defineProps<{

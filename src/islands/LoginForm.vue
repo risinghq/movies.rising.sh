@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed, ref } from "vue";
-import { auth } from "void/client";
+import { auth } from "@/auth-client";
 import { Button } from "@risinghq/ui/vapor/button";
 import AuthPage from "@/components/auth/AuthPage.vue";
 import ForgotPasswordForm from "@/components/auth/ForgotPasswordForm.vue";
@@ -48,10 +48,10 @@ async function unwrap(call: Promise<{ error?: { message?: string } | null }>) {
 
 function authenticate() {
   if (mode.value !== "signup") {
-    return auth.signIn.email({ email: email.value, password: password.value });
+    return auth.signIn({ email: email.value, password: password.value });
   }
   // `timeZone` is an input additional field, so set it during account creation.
-  return auth.signUp.email({
+  return auth.signUp({
     email: email.value,
     password: password.value,
     username: username.value.toLowerCase(),

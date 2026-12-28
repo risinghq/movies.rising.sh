@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, onBeforeUnmount, onMounted, ref, watch } from "vue";
+import { computed, onBeforeUnmount, onMounted, ref, useTemplateRef, watch } from "vue";
 import type { WrappedSummary } from "@/domain/insights/wrapped";
 import StorySlide from "@/components/wrapped/StorySlide.vue";
 import StoryFooter from "@/components/wrapped/StoryFooter.vue";
@@ -38,6 +38,20 @@ const last = computed(() => slides.value.length - 1);
 const slide = computed(() => slides.value[index.value]);
 const tint = computed(() => TINTS[slide.value?.tone ?? "violet"]);
 
+// The slide on stage. It fades before the next one takes its place.
+const shown = ref(slide.value);
+const stage = useTemplateRef<HTMLElement>("stage");
+
+async function leaveStage() {
+  const isStill = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (!isStill) await stage.value?.animate({ opacity: 0 }, 200).finished;
+}
+
+watch(slide, async () => {
+  await leaveStage();
+  shown.value = slide.value;
+});
+
 const sound = ref(false);
 
 function toggleSound() {
@@ -52,7 +66,7 @@ const picks = ref<Record<string, number>>({});
 const teaser = computed(
   () => Boolean(slide.value?.guess) && picks.value[slide.value!.id] === undefined,
 );
-const pick = computed(() => picks.value[slide.value?.id ?? ""] ?? null);
+const pick = computed(() => picks.value[shown.value?.id ?? ""] ?? null);
 
 function choose(option: number) {
   if (teaser.value && slide.value) picks.value = { ...picks.value, [slide.value.id]: option };
@@ -150,14 +164,14 @@ onBeforeUnmount(() => {
         </span>
       </header>
 
-      <Transition name="slide" mode="out-in">
-        <div
-          :key="slide.id"
-          class="pointer-events-none relative z-30 flex flex-1 items-center justify-center px-6"
-        >
-          <StorySlide :slide="slide" :tint="tint" :pick="pick" @pick="choose" />
-        </div>
-      </Transition>
+      <div
+        v-if="shown"
+        :key="shown.id"
+        ref="stage"
+        class="stage pointer-events-none relative z-30 flex flex-1 items-center justify-center px-6"
+      >
+        <StorySlide :slide="shown" :tint="tint" :pick="pick" @pick="choose" />
+      </div>
 
       <button
         type="button"
@@ -189,23 +203,23 @@ onBeforeUnmount(() => {
 </template>
 
 <style scoped>
-.slide-enter-active,
-.slide-leave-active {
-  transition:
-    opacity 0.2s ease,
-    transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+@media (prefers-reduced-motion: no-preference) {
+  .stage {
+    animation:
+      appear 0.2s ease,
+      settle 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+  }
 }
-.slide-enter-from {
-  opacity: 0;
-  transform: scale(0.96) translateY(16px);
+
+@keyframes appear {
+  from {
+    opacity: 0;
+  }
 }
-.slide-leave-to {
-  opacity: 0;
-}
-@media (prefers-reduced-motion: reduce) {
-  .slide-enter-active,
-  .slide-leave-active {
-    transition: none;
+
+@keyframes settle {
+  from {
+    transform: scale(0.96) translateY(16px);
   }
 }
 </style>

@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { ref } from "vue";
-import { auth } from "void/client";
+import { auth } from "@/auth-client";
 import { Button } from "@risinghq/ui/vapor/button";
 import AuthPage from "@/components/auth/AuthPage.vue";
 import UsernameField from "@/components/auth/UsernameField.vue";

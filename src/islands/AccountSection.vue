@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed, ref } from "vue";
-import { auth } from "void/client";
+import { auth } from "@/auth-client";
 import PanelSection from "@/components/ui/PanelSection.vue";
 import TextField from "@/components/ui/TextField.vue";
 import { useSaveAction } from "@/composables/useSaveAction";

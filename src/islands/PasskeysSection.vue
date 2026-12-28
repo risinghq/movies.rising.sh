@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { onMounted, ref, useTemplateRef } from "vue";
 import { Button } from "@risinghq/ui/vapor/button";
-import { auth } from "@/auth-client";
+import { addPasskey, deletePasskey, listUserPasskeys } from "@/passkey-client";
 import ErrorText from "@/components/ui/ErrorText.vue";
 import PanelSection from "@/components/ui/PanelSection.vue";
 import { useSaveAction } from "@/composables/useSaveAction";
@@ -17,7 +17,7 @@ const { saving, error, run } = useSaveAction();
 const addButton = useTemplateRef<HTMLButtonElement>("addButton");
 
 async function load() {
-  const { data, error: failure } = await auth.passkey.listUserPasskeys();
+  const { data, error: failure } = await listUserPasskeys();
   loadError.value = failure ? (failure.message ?? "could not load passkeys") : "";
   passkeys.value = data ?? [];
 }
@@ -33,14 +33,14 @@ function added(passkey: Passkey) {
 async function add() {
   if (saving.value) return;
 
-  const isAdded = await run(async () => withPasskeyMessage(await auth.passkey.addPasskey()));
+  const isAdded = await run(async () => withPasskeyMessage(await addPasskey()));
   if (isAdded) await load();
 }
 
 async function remove(id: string) {
   if (saving.value) return;
 
-  const isRemoved = await run(() => auth.passkey.deletePasskey({ id }));
+  const isRemoved = await run(() => deletePasskey({ id }));
   if (!isRemoved) return;
 
   // The pressed button leaves with its row, so the focus needs a new place.

@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { ref } from "vue";
-import { auth } from "void/client";
+import { auth } from "@/auth-client";
 import { Button } from "@risinghq/ui/vapor/button";
 import ErrorText from "@/components/ui/ErrorText.vue";
 import TextField from "@/components/ui/TextField.vue";

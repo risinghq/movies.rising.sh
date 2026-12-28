@@ -23,7 +23,7 @@ const hiddenCount = computed(() => props.companies.length - LIMIT);
       class="text-fg-subtle hover:text-fg transition-colors focus-ring"
       data-press="unfold"
     >
-      <span aria-hidden="true"> · </span>+{{ hiddenCount }} more
+      <span aria-hidden="true">&nbsp;· </span>+{{ hiddenCount }} more
     </button>
   </span>
 </template>

@@ -1,7 +1,7 @@
 import { createHash } from "node:crypto";
 import { globSync, readFileSync } from "node:fs";
 import { resolve } from "node:path";
-import type { Plugin } from "vite-plus";
+import type { Plugin, Rollup } from "vite-plus";
 
 // Void starts Vue in the browser for the whole page. Here a page is plain HTML with
 // islands in it, so this plugin puts `src/pages-runtime` in the place of Void's
@@ -53,6 +53,12 @@ function styleImports(root: string, file: string) {
   });
 }
 
+/** Vite drops the scoped styles of a component no script imports, which here is every component that is only HTML. */
+function keepStyles({ getModuleInfo }: Rollup.PluginContext) {
+  const imported = getModuleInfo(`\0${STYLES_ID}`)?.importedIds ?? [];
+  for (const id of imported) delete getModuleInfo(id)?.meta.vite?.cssScopeTo;
+}
+
 export function vaporPages(): Plugin {
   let root: string;
 
@@ -72,6 +78,9 @@ export function vaporPages(): Plugin {
           .toSorted()
           .flatMap((file) => styleImports(root, file))
           .join("\n"),
+    },
+    buildEnd() {
+      keepStyles(this);
     },
     transform: {
       filter: { id: /^\0virtual:void-pages-(renderer|client)$/ },

@@ -1,5 +1,4 @@
 <script setup lang="ts">
-import { auth } from "@/auth-client";
 import { Button } from "@risinghq/ui/vapor/button";
 import ErrorText from "@/components/ui/ErrorText.vue";
 import { useSaveAction } from "@/composables/useSaveAction";
@@ -9,9 +8,13 @@ import { leaveFor } from "@/shell/leave-for";
 const props = defineProps<{ next: string }>();
 const signIn = useSaveAction();
 
+async function askForPasskey() {
+  const { signInWithPasskey } = await import("@/passkey-client");
+  return withPasskeyMessage(await signInWithPasskey());
+}
+
 async function submit() {
-  if (await signIn.run(async () => withPasskeyMessage(await auth.signIn.passkey())))
-    await leaveFor(props.next);
+  if (await signIn.run(askForPasskey)) await leaveFor(props.next);
 }
 </script>
 
