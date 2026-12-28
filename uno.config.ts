@@ -13,6 +13,8 @@ export default defineConfig({
   outputToCssLayers: {
     cssLayerName: (layer) => (layer === "base" ? "rising-base" : null),
   },
+  // Pages render on the server only, so their classes are in no client chunk.
+  content: { filesystem: ["pages/**/*.vue", "src/**/*.{vue,ts}"] },
   presets: [
     presetWind4(),
     presetIcons({

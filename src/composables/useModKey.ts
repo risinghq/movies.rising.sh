@@ -1,4 +1,5 @@
 import { onMounted, ref } from "vue";
+import { modKeyText } from "@/shared/mod-key";
 
 /** The key that goes with K to open the palette, as this keyboard names it. */
 export function useModKey() {
@@ -6,7 +7,7 @@ export function useModKey() {
   const modKey = ref("⌘");
 
   onMounted(() => {
-    if (!/mac|iphone|ipad/i.test(navigator.platform)) modKey.value = "ctrl ";
+    modKey.value = modKeyText();
   });
 
   return modKey;

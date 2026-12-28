@@ -5,6 +5,11 @@
   outline-offset: 2px !important;
 }
 
+/* An island is a boundary for the script, not a box. */
+x-island {
+  display: contents;
+}
+
 .skip-link {
   position: fixed;
   top: -120px;

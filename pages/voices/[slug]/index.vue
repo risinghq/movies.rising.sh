@@ -10,7 +10,8 @@ import SectionTitle from "@/components/ui/SectionTitle.vue";
 import EpisodeRow from "@/components/voices/EpisodeRow.vue";
 import GuestGrid from "@/components/voices/GuestGrid.vue";
 import MentionCard from "@/components/voices/MentionCard.vue";
-import OpinionList from "@/components/voices/OpinionList.vue";
+import OpinionList from "@/islands/OpinionList.vue";
+import { Island } from "@/pages-runtime/Island";
 import PersonList from "@/components/voices/PersonList.vue";
 import PostTitles from "@/components/voices/PostTitles.vue";
 import VoicePager from "@/components/voices/VoicePager.vue";
@@ -88,7 +89,7 @@ const filters = computed(() => {
 
     <section v-if="opinions.length" class="flex flex-col gap-4">
       <SectionTitle>what they say</SectionTitle>
-      <OpinionList :opinions="opinions" />
+      <Island :of="OpinionList" :opinions="opinions" />
     </section>
 
     <GuestGrid v-if="guests.length" :guests="guests" />

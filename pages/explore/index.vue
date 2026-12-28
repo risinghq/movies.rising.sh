@@ -3,7 +3,8 @@ import { computed } from "vue";
 import type { Props } from "./index.server";
 import PageHeader from "@/components/ui/PageHeader.vue";
 import SectionTitle from "@/components/ui/SectionTitle.vue";
-import OpinionList from "@/components/voices/OpinionList.vue";
+import OpinionList from "@/islands/OpinionList.vue";
+import { Island } from "@/pages-runtime/Island";
 import VoiceRows from "@/components/voices/VoiceRows.vue";
 
 const props = defineProps<Props>();
@@ -24,7 +25,7 @@ const sections = computed(() =>
 
     <section v-if="opinions.length" class="flex flex-col gap-4">
       <SectionTitle>what they say</SectionTitle>
-      <OpinionList :opinions="opinions" />
+      <Island :of="OpinionList" :opinions="opinions" />
     </section>
 
     <section v-for="section in sections" :key="section.name" class="flex flex-col gap-4">

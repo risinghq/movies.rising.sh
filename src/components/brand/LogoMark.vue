@@ -1,22 +1,9 @@
 <script setup lang="ts">
-import { ref, useId } from "vue";
+import { useId } from "vue";
 
 withDefaults(defineProps<{ size?: number }>(), { size: 20 });
 
 const glowId = `logo-glow-${useId()}`;
-const svg = ref<SVGSVGElement>();
-
-// Replays the CSS strike from the start; a strike already running finishes first.
-function play() {
-  const animations = svg.value?.getAnimations({ subtree: true }) ?? [];
-  if (animations.some((a) => a.playState === "running")) return;
-  for (const a of animations) {
-    a.currentTime = 0;
-    a.play();
-  }
-}
-
-defineExpose({ play });
 </script>
 
 <!-- Two watched cells and the next one. Filled vs outlined carries the meaning,
@@ -24,7 +11,6 @@ so the mark still reads in one colour when --accent is set to currentColor.
 public/favicon.svg, apple-touch-icon.png and og.png draw the same geometry. -->
 <template>
   <svg
-    ref="svg"
     :width="size"
     :height="size"
     viewBox="0 0 24 24"

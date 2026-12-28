@@ -37,11 +37,10 @@ export default defineConfig({
           voidPlugin(),
           UnoCSS(),
           ...voidVue({
-            prefetch: { defaultStrategy: "hover" },
-            vue: { features: { vapor: true } },
+            // `vapor-pages.ts` makes the same ids.
+            vue: { features: { vapor: true, componentIdGenerator: "filepath" } },
           }),
           vaporPages(),
-          // A page that only the server renders has its classes in no client chunk.
           ui({ content: ["pages/**/*.vue", "src/**/*.{vue,ts}"] }),
         ],
   ),

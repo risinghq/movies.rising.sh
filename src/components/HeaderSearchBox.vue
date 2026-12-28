@@ -1,45 +1,14 @@
 <script setup lang="ts">
-import { computed, useTemplateRef, watch } from "vue";
 import { useRouter } from "@void/vue";
-import { useModKey } from "@/composables/useModKey";
-import { useSearchQuery } from "@/composables/useSearchQuery";
-
-const router = useRouter();
-const query = useSearchQuery();
-const input = useTemplateRef("input");
-const hasQuery = computed(() => query.value.trim().length > 0);
-const onSearchPage = computed(() => router.path === "/search");
-const modKey = useModKey();
 
 // The field shows the query of the search page it drives; anywhere else it starts empty.
-watch(onSearchPage, (on) => {
-  if (!on) query.value = "";
-});
-
-// On the search page the results follow each keystroke, so submit only closes
-// the phone keyboard.
-function handleSubmit() {
-  if (onSearchPage.value) {
-    input.value?.blur();
-    return;
-  }
-  const q = query.value.trim();
-  void router.visit(q ? `/search?q=${encodeURIComponent(q)}` : "/search");
-}
-
-function clearSearch() {
-  query.value = "";
-  input.value?.focus();
-}
-
-defineExpose({
-  focus: () => input.value?.focus(),
-});
+const router = useRouter();
+const query = router.path === "/search" ? (router.query.get("q") ?? "") : "";
 </script>
 
 <template>
   <div role="search">
-    <form method="GET" action="/search" @submit.prevent="handleSubmit">
+    <form method="GET" action="/search">
       <label for="header-search" class="sr-only">search titles</label>
 
       <div class="search-box group relative flex items-center">
@@ -50,8 +19,7 @@ defineExpose({
 
         <input
           id="header-search"
-          ref="input"
-          v-model="query"
+          :value="query"
           type="search"
           name="q"
           placeholder="search"
@@ -61,23 +29,20 @@ defineExpose({
           autocomplete="off"
         />
 
-        <!-- The palette's ⌘K listener lives in CommandPalette.vue; "/" in layout.vue. -->
         <span
-          v-if="!hasQuery"
-          class="absolute inset-ie-1.5 flex gap-1 pointer-events-none max-sm:hidden [@media(hover:none)]:hidden"
+          class="search-hints absolute inset-ie-1.5 flex gap-1 pointer-events-none max-sm:hidden [@media(hover:none)]:hidden"
           aria-hidden="true"
         >
           <kbd class="search-kbd font-mono" data-kbd-hint>/</kbd>
-          <kbd class="search-kbd font-mono" data-kbd-hint>{{ modKey }}K</kbd>
+          <kbd class="search-kbd font-mono" data-kbd-hint data-mod-key>⌘K</kbd>
         </span>
 
         <button
-          v-else
           type="button"
-          class="absolute inset-ie-2 size-6 inline-flex items-center justify-center rounded text-fg-muted hover:text-fg focus-visible:(outline-none ring-2 ring-accent)"
+          class="search-clear absolute inset-ie-2 size-6 inline-flex items-center justify-center rounded text-fg-muted hover:text-fg focus-visible:(outline-none ring-2 ring-accent)"
           aria-label="clear search"
           tabindex="-1"
-          @click="clearSearch"
+          data-press="clear-search"
         >
           <span class="i-lucide:circle-x size-4" aria-hidden="true" />
         </button>
@@ -88,6 +53,11 @@ defineExpose({
 </template>
 
 <style scoped>
+.search-box:has(input:placeholder-shown) .search-clear,
+.search-box:not(:has(input:placeholder-shown)) .search-hints {
+  display: none;
+}
+
 .search-kbd {
   position: relative;
   padding: 4px 6px;

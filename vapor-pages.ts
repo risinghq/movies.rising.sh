@@ -1,100 +1,81 @@
+import { createHash } from "node:crypto";
+import { globSync, readFileSync } from "node:fs";
+import { resolve } from "node:path";
 import type { Plugin } from "vite-plus";
 
-// Void writes the browser entry and the server renderer of the pages for Vue's
-// virtual DOM. This plugin puts our own Vapor page tree in their place, and throws
-// when a new version of Void writes them in another way.
+// Void starts Vue in the browser for the whole page. Here a page is plain HTML with
+// islands in it, so this plugin puts `src/pages-runtime` in the place of Void's
+// browser entry and of its server renderer. It throws when a new version of Void
+// writes the renderer in another way.
 
-type Cut = { from: string; to: string; put: string };
+const CLIENT = 'import "@/pages-runtime/client";';
 
-const VIEW_IMPORT = 'import PageTree from "@/pages-runtime/PageTree.vue";\n';
+const RENDER_PAGE = "export async function renderPage(pageObj, assetTags, requestUrl) {";
 
-const PROVIDE_CLIENT = `
-app.provide("__void_shared", shared);
-app.provide("__void_params", params);
-app.provide("__void_router", reactiveRouter);
-app.provide("__void_navigation", navigation);
-followLinks(reactiveRouter);
+const RENDERER = `import { renderDocument } from "@/pages-runtime/render";
+
+const loadComponent = async (id) => (await components[id]()).default;
+
+${RENDER_PAGE}
+  const page = await loadComponent(pageObj.component);
+  const layouts = await Promise.all((layoutTree[pageObj.component] || []).map(loadComponent));
+  patchProps(page, pageObj.props);
+
+  return renderDocument({ page, layouts, request: pageObj, requestUrl, assets: assetTags });
+}
 `;
 
-const CLIENT: Cut[] = [
-  {
-    from: "import { createApp, createSSRApp, h, ",
-    to: "reactive,",
-    put: `${VIEW_IMPORT}import { followLinks } from "@/pages-runtime/links";\nimport { createVaporApp, createVaporSSRApp, `,
-  },
-  { from: 'import { PageErrorBoundary }', to: "\n", put: "" },
-  {
-    from: "const createVoidApp =",
-    to: ";",
-    put: 'const createVoidApp = appEl.getAttribute("data-void-ssr") === "false" ? createVaporApp : createVaporSSRApp',
-  },
-  {
-    from: "const app = createVoidApp({",
-    to: "\n});",
-    put: `const view = {
-  get page() {
-    patchProps(currentComponent.value, currentProps.value);
-    return currentComponent.value;
-  },
-  get layouts() { return currentLayouts.value; },
-  get props() { return currentProps.value; },
-  get pageKey() { return currentPageKey.value; },
-  get generation() { return boundaryGeneration.value; },
-  boundaryAt(depth) {
-    void boundaryGeneration.value; // Every visit sets it with the page id, which is a plain variable.
-    return pageBoundarySlots(boundaryManifest, currentPageId, components).find((it) => it.depth === depth);
-  },
-  onFailure: () => router.flush(routeUrl.value),
-};
-const app = createVoidApp(PageTree, { view, depth: 0 });${PROVIDE_CLIENT}`,
-  },
-];
+function withOurRenderer(code: string) {
+  const start = code.indexOf(RENDER_PAGE);
+  if (start < 0) throw new Error("vapor-pages: Void's page renderer has no renderPage we know.");
 
-const SERVER: Cut[] = [
-  {
-    from: "import { createSSRApp, h, reactive, provide }",
-    to: ' from "vue";',
-    put: `${VIEW_IMPORT}import { pageBoundarySlots } from "void/pages-client";\nimport { createSSRApp, reactive }`,
-  },
-  {
-    from: "const app = createSSRApp({",
-    to: "\n  });",
-    put: `patchProps(PageComponent, pageObj.props);
-  const app = createSSRApp(PageTree, {
-    depth: 0,
-    view: {
-      page: PageComponent,
-      layouts: layoutComponents,
-      props: pageObj.props,
-      pageKey: 0,
-      generation: 0,
-      boundaryAt: (depth) => pageBoundarySlots(boundaryManifest, pageObj.component, components).find((it) => it.depth === depth),
-      onFailure() {},
-    },
+  return code.slice(0, start) + RENDERER;
+}
+
+const STYLES_ID = "virtual:component-styles";
+
+const COMPONENTS = ["pages/**/*.vue", "src/**/*.vue"];
+
+/** The id the Vue plugin gives a component when it makes ids from file paths. */
+const componentId = (file: string) => createHash("sha256").update(file).digest("hex").slice(0, 8);
+
+/**
+ * Imports the style blocks of a component, and nothing else of it. The request is
+ * the one the Vue plugin writes, letter for letter, so an island that imports the
+ * component does not bring its styles a second time.
+ */
+function styleImports(root: string, file: string) {
+  const blocks = readFileSync(resolve(root, file), "utf8").matchAll(/^<style\b([^>]*)>/gm);
+  return [...blocks].map(([, attributes], index) => {
+    const scope = attributes.includes("scoped") ? `&scoped=${componentId(file)}` : "";
+    const request = `${resolve(root, file)}?vue&type=style&index=${index}${scope}&lang.css`;
+    return `import ${JSON.stringify(request)};`;
   });
-  app.provide("__void_shared", reactive(pageObj.shared || {}));
-  app.provide("__void_params", reactive(pageObj.params || {}));
-  app.provide("__void_router", createSsrRouter(pageObj.url || "/", pageObj.params || {}, requestUrl, pageObj.query));
-  app.provide("__void_navigation", idleNavigationState());`,
-  },
-];
-
-const KEEPS_END = new Set(["reactive,", ' from "vue";', ";"]);
-
-function cut(code: string, { from, to, put }: Cut) {
-  const start = code.indexOf(from);
-  const end = code.indexOf(to, start + from.length);
-  if (start < 0 || end < 0) throw new Error(`vapor-pages: Void's page code has no "${from}"`);
-
-  return code.slice(0, start) + put + code.slice(KEEPS_END.has(to) ? end : end + to.length);
 }
 
 export function vaporPages(): Plugin {
+  let root: string;
+
   return {
     name: "vapor-pages",
+    configResolved(config) {
+      ({ root } = config);
+    },
+    resolveId: {
+      filter: { id: /^virtual:component-styles$/ },
+      handler: () => `\0${STYLES_ID}`,
+    },
+    load: {
+      filter: { id: /^\0virtual:component-styles$/ },
+      handler: () =>
+        globSync(COMPONENTS, { cwd: root })
+          .toSorted()
+          .flatMap((file) => styleImports(root, file))
+          .join("\n"),
+    },
     transform: {
       filter: { id: /^\0virtual:void-pages-(renderer|client)$/ },
-      handler: (code, id) => (id.endsWith("client") ? CLIENT : SERVER).reduce(cut, code),
+      handler: (code, id) => (id.endsWith("client") ? CLIENT : withOurRenderer(code)),
     },
   };
 }

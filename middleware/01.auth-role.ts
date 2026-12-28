@@ -53,10 +53,9 @@ export default defineMiddleware(async (c, next) => {
   }
 
   // Void marks a signed-in response `private, no-store` unless the route sets
-  // its own policy, and the client drops `no-store` page data from its prefetch
-  // cache, so a hover prefetch would be fetched again on click. `private,
+  // its own policy, and the browser keeps no `no-store` page for Back. `private,
   // no-cache` still keeps shared caches out; Void keeps it as the route policy.
-  if (c.req.method === "GET" && c.req.header("x-voidpages") === "true") {
+  if (isPageRequest(c)) {
     c.header("Cache-Control", "private, no-cache");
   }
 

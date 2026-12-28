@@ -2,7 +2,7 @@
 import { computed, ref } from "vue";
 import type { Opinion } from "@/read-models/opinions";
 import { isHeard } from "@/shared/spoken-words";
-import OpinionCard from "./OpinionCard.vue";
+import OpinionCard from "@/components/voices/OpinionCard.vue";
 
 const props = defineProps<{ opinions: readonly Opinion[] }>();
 

@@ -1,13 +1,12 @@
 <script setup lang="ts">
-import { ref, computed, watch, nextTick, onMounted, onUnmounted } from "vue";
+import { ref, computed, watch, nextTick, onMounted } from "vue";
 import Modal from "@/components/ui/Modal.vue";
 import PaletteResults from "@/components/PaletteResults.vue";
 import { auth } from "void/client";
-import { useRouter } from "@void/vue";
 import { useMediaSearch } from "@/composables/useMediaSearch";
 
 const props = defineProps<{
-  user: { id: string; name: string; email: string; username?: string | null } | null;
+  user: { username?: string | null } | null;
 }>();
 
 type Command = {
@@ -18,7 +17,6 @@ type Command = {
   action?: () => void | Promise<void>;
 };
 
-const router = useRouter();
 const isOpen = ref(false);
 const query = ref("");
 const modalRef = ref<InstanceType<typeof Modal> | null>(null);
@@ -113,7 +111,7 @@ function move(delta: number) {
 
 function go(href: string) {
   close();
-  void router.visit(href);
+  location.assign(href);
 }
 
 function activate(item: Nav) {
@@ -137,10 +135,10 @@ watch(query, (q) => {
   debounce = setTimeout(() => search.run(), 200);
 });
 
-function open(initial = "") {
+function open() {
   previouslyFocused.value =
     document.activeElement instanceof HTMLElement ? document.activeElement : null;
-  query.value = initial;
+  query.value = "";
   search.clear();
   activeIndex.value = 0;
   isOpen.value = true;
@@ -179,18 +177,8 @@ function onEnter() {
 }
 
 function handleKeydown(e: KeyboardEvent) {
-  if (e.isComposing) return;
+  if (e.isComposing || !isOpen.value) return;
 
-  const isToggle =
-    e.key.toLowerCase() === "k" && (e.metaKey || e.ctrlKey) && !e.altKey && !e.shiftKey;
-  if (isToggle) {
-    e.preventDefault();
-    if (isOpen.value) close();
-    else open("");
-    return;
-  }
-
-  if (!isOpen.value) return;
   if (e.key === "Escape") {
     e.preventDefault();
     close();
@@ -207,10 +195,13 @@ function handleKeydown(e: KeyboardEvent) {
   }
 }
 
-defineExpose({ open, close });
+const toggle = () => (isOpen.value ? close() : open());
 
-onMounted(() => document.addEventListener("keydown", handleKeydown));
-onUnmounted(() => document.removeEventListener("keydown", handleKeydown));
+// The island never leaves its page, so nothing has to stop listening.
+onMounted(() => {
+  addEventListener("open:CommandPalette", toggle);
+  document.addEventListener("keydown", handleKeydown);
+});
 </script>
 
 <template>

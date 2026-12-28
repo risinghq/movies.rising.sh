@@ -1,38 +1,6 @@
-<script setup lang="ts">
-import { computed, onUnmounted, ref, watch } from "vue";
-import { useNavigation } from "@void/vue";
-
-// A prefetched page commits within a frame or two; the bar waits SHOW_DELAY so
-// those visits never flash it.
-const SHOW_DELAY = 150;
-const FINISH = 300;
-
-const navigation = useNavigation();
-const loading = computed(() => navigation.state === "loading");
-const visible = ref(false);
-const finishing = ref(false);
-let timer: ReturnType<typeof setTimeout> | undefined;
-
-watch(loading, (now) => {
-  clearTimeout(timer);
-  if (now) {
-    finishing.value = false;
-    timer = setTimeout(() => (visible.value = true), SHOW_DELAY);
-    return;
-  }
-  if (!visible.value) return;
-  finishing.value = true;
-  timer = setTimeout(() => {
-    visible.value = false;
-    finishing.value = false;
-  }, FINISH);
-});
-
-onUnmounted(() => clearTimeout(timer));
-</script>
-
+<!-- Runs while the next page loads. `src/shell/page-life.ts` marks the page that leaves. -->
 <template>
-  <div v-if="visible" class="nav-progress" :data-finishing="finishing || undefined" />
+  <div class="nav-progress" aria-hidden="true" />
 </template>
 
 <style scoped>
@@ -42,34 +10,31 @@ onUnmounted(() => clearTimeout(timer));
   z-index: 60;
   height: 2px;
   background: var(--accent);
+  opacity: 0;
+  transform: scaleX(0.08);
   transform-origin: left;
   pointer-events: none;
-  animation: nav-progress-grow 10s cubic-bezier(0.1, 0.7, 0.2, 1) forwards;
 }
 
-.nav-progress[data-finishing] {
-  animation: nav-progress-finish 300ms ease-out forwards;
+/* A page opened ahead shows within a frame or two, and the wait keeps the bar
+   from flashing for it. */
+html[data-leaving] .nav-progress {
+  opacity: 1;
+  transition: opacity 0s 150ms;
+  animation: nav-progress-grow 10s cubic-bezier(0.1, 0.7, 0.2, 1) 150ms forwards;
 }
 
 @keyframes nav-progress-grow {
-  from {
-    transform: scaleX(0.08);
-  }
   to {
     transform: scaleX(0.9);
   }
 }
 
-@keyframes nav-progress-finish {
-  to {
-    opacity: 0;
-  }
-}
-
 @media (prefers-reduced-motion: reduce) {
-  .nav-progress {
-    animation: none;
+  html[data-leaving] .nav-progress {
     opacity: 0.7;
+    transform: none;
+    animation: none;
   }
 }
 </style>

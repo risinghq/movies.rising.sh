@@ -170,7 +170,7 @@ batch that queued titles, or an admin action with its actor
 (`src/services/catalog-admin.ts`). A jump in D1 writes traces to a row there.
 
 The same page shows how often visitors played a quote, heard it to its end, and
-added a film after hearing one. `usage_counts` holds one total per day, event
+added a film after hearing one on the same page. `usage_counts` holds one total per day, event
 and kind of page. It never holds the visitor, the address or the film. The
 player and the tracking code send each count to `/api/usage`
 (`src/composables/usageCounts.ts`), which takes only requests from our own

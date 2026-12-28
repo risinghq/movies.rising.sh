@@ -1,9 +1,16 @@
 <script setup lang="ts">
+import { onMounted, ref } from "vue";
 import { Dialog } from "@risinghq/ui/vapor/overlay";
 import { useModKey } from "@/composables/useModKey";
 
-const isOpen = defineModel<boolean>("open", { required: true });
+const isOpen = ref(false);
 const modKey = useModKey();
+
+onMounted(() =>
+  addEventListener("open:ShortcutsDialog", () => {
+    isOpen.value = true;
+  }),
+);
 </script>
 
 <template>
