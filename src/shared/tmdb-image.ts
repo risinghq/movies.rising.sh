@@ -3,7 +3,7 @@
 
 const TMDB_IMAGE_BASE = "https://image.tmdb.org/t/p";
 
-const SIZES = ["w92", "w185", "w342", "w500", "w1280", "original"] as const;
+const SIZES = ["w92", "w185", "w300", "w342", "w500", "w780", "w1280", "original"] as const;
 
 export type TmdbImageSize = (typeof SIZES)[number];
 

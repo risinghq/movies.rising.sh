@@ -1,19 +1,27 @@
 import { defineHandler, defineHead } from "void";
 import type { InferProps } from "void";
 import { loadOpinions } from "@/read-models/opinions";
-import { loadVoiceRows } from "@/read-models/voice-rows";
+import { listFrequentGuests } from "@/domain/voices/people";
+import { listSharedTitles, listVoices } from "@/domain/voices/voices";
+import { voiceTiles } from "@/read-models/voice-tiles";
 import { pageHead } from "@/shared/head";
 
 const OPINIONS = 6;
+// One large and two rows of four beside it. On a phone, two beside it and two rows of three.
+const SHARED_FILMS = 9;
+const GUESTS = 8;
 
 export type Props = InferProps<typeof loader>;
 
 export const loader = defineHandler(async () => {
-  const [opinions, voices] = await Promise.all([
+  const voices = await listVoices();
+  const [opinions, sharedFilms, guests, tiles] = await Promise.all([
     loadOpinions({ limit: OPINIONS }),
-    loadVoiceRows(),
+    listSharedTitles(SHARED_FILMS),
+    listFrequentGuests(voices, GUESTS),
+    voiceTiles(voices),
   ]);
-  return { opinions, voices };
+  return { opinions, sharedFilms, guests, voices: tiles };
 });
 
 export const head = defineHead<Props>((c) =>

@@ -1,5 +1,7 @@
 /* The colours of the site. `data-scheme` holds the visitor's choice; the kit
-   keeps `data-theme` for its own named themes. */
+   keeps `data-theme` for its own named themes. A part that lies on a picture has
+   `data-ground="dark"`, and is dark in both. */
+[data-ground="dark"],
 :root:not([data-scheme="light"]),
 :root[data-scheme="dark"] {
   color-scheme: dark;

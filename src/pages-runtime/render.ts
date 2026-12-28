@@ -69,6 +69,11 @@ function pageApp({ page, layouts, request, requestUrl }: PageDocument) {
 /** JSON for a script tag, which a `</script>` inside a text must not close. */
 const scriptJson = (value: unknown) => JSON.stringify(value).replaceAll("<", "\\u003c");
 
+// The kit's own order. Each of its sheets states it too, but the build moves rules
+// between files, and the first statement a browser reads is the one that counts.
+const LAYER_ORDER =
+  "<style>@layer ui-sdk,rising-tokens,rising-brand,rising-base,rising-sdk,rising-layout,rising-components;</style>";
+
 /** The whole HTML of a page. No page data goes with it: each island holds its own. */
 export async function renderDocument(document: PageDocument) {
   const { request, assets } = document;
@@ -85,7 +90,7 @@ export async function renderDocument(document: PageDocument) {
 
   return `<!doctype html>
 <html${head ? renderHtmlAttrs(head) : ""}>
-<head>${head ? renderHeadToString(head) : ""}${assets.css}${assets.preloads}</head>
+<head>${head ? renderHeadToString(head) : ""}${LAYER_ORDER}${assets.css}${assets.preloads}</head>
 <body${head ? renderBodyAttrs(head) : ""}>
 <div id="app">${markup}</div>
 <script type="application/json" id="${ISLAND_PROPS_ID}">${scriptJson(islandProps)}</script>

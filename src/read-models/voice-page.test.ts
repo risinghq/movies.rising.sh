@@ -8,16 +8,19 @@ import {
   findPost,
   findVoice,
   findVoiceOfPerson,
+  listSharedTitles,
   listTalk,
+  listVoices,
   type Voice,
 } from "@/domain/voices/voices";
+import { listFrequentGuests } from "@/domain/voices/people";
 import type { PostFilter } from "@/shared/voices";
 import { resetDb } from "@/test/d1";
 import { addEntry, addMedia, addUser, addWatch } from "@/test/fixtures";
 import { loadFilmTalk } from "./film-talk";
 import { loadOpinions, type Opinion } from "./opinions";
 import { loadPersonVoice, loadPostPage, loadVoicePage, POSTS_PER_PAGE } from "./voice-page";
-import { loadVoiceRows } from "./voice-rows";
+import { voiceTiles } from "./voice-tiles";
 
 const movieKey = (tmdbId: number) => `movie:${tmdbId}`;
 
@@ -264,8 +267,31 @@ describe("loadFilmTalk", () => {
   });
 });
 
-describe("loadVoiceRows", () => {
-  it("gives each voice its hosts and its newest films once", async () => {
+describe("listSharedTitles", () => {
+  it("lists what several voices came to, and counts each episode once", async () => {
+    await load(voiceFile("a", [[1, 2], [2], [3]]));
+    await load(voiceFile("b", [[1], [2]]));
+
+    expect(await listSharedTitles(5)).toMatchObject([
+      { title: "Film 2", episodeCount: 3, voices: ["a", "b"] },
+      { title: "Film 1", episodeCount: 2, voices: ["a", "b"] },
+    ]);
+  });
+});
+
+describe("listFrequentGuests", () => {
+  it("lists a guest with a photo once, with the episodes of every show", async () => {
+    const show = await load(guestShow());
+    const other = await load({ ...guestShow(), slug: "other" });
+
+    expect(await listFrequentGuests([show, other], 5)).toMatchObject([
+      { name: "Edward Lee", episodeCount: 4 },
+    ]);
+  });
+});
+
+describe("voiceTiles", () => {
+  it("gives each voice its hosts, its newest films once and its newest post", async () => {
     await load(
       voiceFile("show", [
         [3, 1],
@@ -274,7 +300,7 @@ describe("loadVoiceRows", () => {
     );
     await load({ ...talkShow(), slug: "hosted" });
 
-    const rows = await loadVoiceRows();
+    const rows = await voiceTiles(await listVoices());
 
     const films = Object.fromEntries(
       rows.map((row) => [row.slug, row.films.map((film) => film.title)]),
@@ -287,6 +313,7 @@ describe("loadVoiceRows", () => {
       "Ana",
       "Leo",
     ]);
+    expect(rows.find((row) => row.slug === "show")?.latest).toBe("post 1");
   });
 });
 

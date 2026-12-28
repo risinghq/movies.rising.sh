@@ -1,36 +1,47 @@
 <script setup lang="ts">
 import { computed } from "vue";
 import type { Props } from "./index.server";
-import PageHeader from "@/components/ui/PageHeader.vue";
-import SectionTitle from "@/components/ui/SectionTitle.vue";
-import OpinionList from "@/islands/OpinionList.vue";
+import PageSection from "@/components/ui/PageSection.vue";
+import GuestFaces from "@/components/voices/GuestFaces.vue";
+import SharedFilms from "@/components/voices/SharedFilms.vue";
+import VoiceTiles from "@/components/voices/VoiceTiles.vue";
+import OpinionReel from "@/islands/OpinionReel.vue";
 import { Island } from "@/pages-runtime/Island";
-import VoiceRows from "@/components/voices/VoiceRows.vue";
 
 const props = defineProps<Props>();
 
-const sections = computed(() =>
-  [
-    { name: "shows", voices: props.voices.filter((voice) => voice.kind === "show") },
-    { name: "people", voices: props.voices.filter((voice) => voice.kind === "person") },
-  ].filter((section) => section.voices.length > 0),
-);
+const shows = computed(() => props.voices.filter((voice) => voice.kind === "show"));
+const people = computed(() => props.voices.filter((voice) => voice.kind === "person"));
 </script>
 
 <template>
-  <main class="page-shell">
-    <PageHeader title="explore">
-      find your next film through the shows and people who talk about them.
-    </PageHeader>
-
-    <section v-if="opinions.length" class="flex flex-col gap-4">
-      <SectionTitle>what they say</SectionTitle>
-      <Island :of="OpinionList" :opinions="opinions" />
+  <main class="flex-1">
+    <h1 class="sr-only">explore</h1>
+    <section v-if="opinions.length" class="reel" aria-label="what they say">
+      <Island :of="OpinionReel" :opinions="opinions" />
     </section>
 
-    <section v-for="section in sections" :key="section.name" class="flex flex-col gap-4">
-      <SectionTitle>{{ section.name }}</SectionTitle>
-      <VoiceRows :voices="section.voices" />
-    </section>
+    <div class="container flex flex-col gap-16 py-10 sm:(gap-24 py-16)">
+      <PageSection v-if="sharedFilms.length" title="films they all talk about">
+        <SharedFilms :films="sharedFilms" />
+      </PageSection>
+      <PageSection v-if="shows.length" title="shows to follow">
+        <VoiceTiles :voices="shows" />
+      </PageSection>
+      <PageSection v-if="guests.length" title="film-makers who came as guests">
+        <GuestFaces :guests="guests" />
+      </PageSection>
+      <PageSection v-if="people.length" title="lists by one person">
+        <VoiceTiles :voices="people" />
+      </PageSection>
+    </div>
   </main>
 </template>
+
+<style scoped>
+.reel {
+  --reel-height: min(86svh, 52rem);
+
+  container-type: inline-size;
+}
+</style>

@@ -18,6 +18,8 @@ const props = defineProps<{
   language: string;
   /** The film to offer once the last quote ends. */
   nextFilm?: string;
+  /** Primary where playing is what the page is for. */
+  variant?: "primary";
 }>();
 const emit = defineEmits<{ next: [] }>();
 defineSlots<{
@@ -66,6 +68,7 @@ defineExpose({ play });
         ref="playButton"
         :sequence="sequence"
         :film-title="film.title"
+        :variant="variant"
         class="min-w-24"
         @click="toggle"
       />

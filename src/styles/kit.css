@@ -1,9 +1,7 @@
-/* The kit's parts in the colours and shapes of this site. The layer order is
-   the kit's own: tokens.css alone does not place ui-sdk below the resets. */
-@layer ui-sdk, rising-tokens, rising-brand, rising-base, rising-sdk, rising-layout, rising-components;
-
+/* The kit's parts in the colours and shapes of this site. */
 @import "@risinghq/ui/theme/tokens.css";
 
+[data-ground="dark"],
 :root {
   --font-sans: "Geist Variable", "IBM Plex Sans Arabic", system-ui, -apple-system, sans-serif;
   --font-mono: "Geist Mono Variable", "IBM Plex Sans Arabic", monospace;
@@ -28,6 +26,7 @@
 }
 
 @media (min-width: 40rem) {
+  [data-ground="dark"],
   :root {
     --control-base: 2.25rem;
   }
