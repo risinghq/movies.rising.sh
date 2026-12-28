@@ -1,4 +1,5 @@
-import { ref, watch, onMounted } from "vue";
+import { onMounted, watch } from "vue";
+import { useViewChoice } from "@/composables/useViewChoice";
 import {
   LIGHT_SCHEME_QUERY,
   THEME_PREFERENCES,
@@ -6,12 +7,11 @@ import {
   type ThemePreference,
 } from "@/shared/theme";
 
-const preference = ref<ThemePreference>("dark");
+/** The head script applies the theme from localStorage on every page, also on one
+ * the edge keeps. The cookie only tells the server which one the settings show. */
+export function useColorTheme(saved: ThemePreference) {
+  const preference = useViewChoice("theme-choice", saved);
 
-/** The head script in void.config.ts applies the stored preference on load
- * and follows the OS for "system"; this reads the preference back, persists
- * changes and applies them. No stored preference means dark. */
-export function useColorTheme() {
   onMounted(() => {
     const stored = localStorage.getItem(THEME_STORAGE_KEY);
     preference.value = THEME_PREFERENCES.find((p) => p === stored) ?? "dark";
@@ -23,5 +23,5 @@ export function useColorTheme() {
     document.documentElement.dataset.scheme = light ? "light" : "dark";
   });
 
-  return { preference };
+  return preference;
 }

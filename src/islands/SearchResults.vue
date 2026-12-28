@@ -9,7 +9,7 @@ import ErrorText from "@/components/ui/ErrorText.vue";
 import LayoutToggle from "@/components/ui/LayoutToggle.vue";
 import ChipGroup from "@/components/ui/ChipGroup.vue";
 import FilterBar from "@/components/ui/FilterBar.vue";
-import { useLayoutPreference } from "@/composables/useLayoutPreference";
+import { useViewChoice } from "@/composables/useViewChoice";
 import { useUrlState } from "@/composables/useUrlState";
 import { useSearchField } from "@/composables/useSearchField";
 
@@ -17,6 +17,7 @@ const props = defineProps<{
   query: string;
   type: string;
   sort: string;
+  layout: SearchPage["layout"];
   results: SearchPage["results"];
 }>();
 
@@ -29,7 +30,7 @@ search.remoteEnabled.value = props.results.remoteEnabled;
 if (props.query) search.hasSearched.value = true;
 
 const queryInput = useSearchField(props.query);
-const { layout } = useLayoutPreference();
+const layout = useViewChoice("search-layout", props.layout);
 const typeFilter = ref(props.type);
 const sortKey = ref(props.sort);
 useUrlState({ q: queryInput, type: typeFilter, sort: sortKey }, { type: "all", sort: "relevance" });

@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { useRouter } from "@void/vue";
+import PaletteKey from "@/components/ui/PaletteKey.vue";
 
 // The field shows the query of the search page it drives; anywhere else it starts empty.
 const router = useRouter();
@@ -34,7 +35,7 @@ const query = router.path === "/search" ? (router.query.get("q") ?? "") : "";
           aria-hidden="true"
         >
           <kbd class="search-kbd font-mono" data-kbd-hint>/</kbd>
-          <kbd class="search-kbd font-mono" data-kbd-hint data-mod-key>⌘K</kbd>
+          <PaletteKey class="search-kbd font-mono" data-kbd-hint />
         </span>
 
         <button

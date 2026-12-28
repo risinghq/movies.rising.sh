@@ -15,6 +15,7 @@ defineProps<Props>();
       :query="query"
       :type="type"
       :sort="sort"
+      :layout="layout"
       :results="results"
     />
   </main>

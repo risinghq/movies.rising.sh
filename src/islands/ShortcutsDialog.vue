@@ -1,10 +1,9 @@
 <script setup lang="ts">
 import { onMounted, ref } from "vue";
 import { Dialog } from "@risinghq/ui/vapor/overlay";
-import { useModKey } from "@/composables/useModKey";
+import PaletteKey from "@/components/ui/PaletteKey.vue";
 
 const isOpen = ref(false);
-const modKey = useModKey();
 
 onMounted(() =>
   addEventListener("open:ShortcutsDialog", () => {
@@ -19,7 +18,7 @@ onMounted(() =>
       <h3 class="mb-2 font-mono text-fg-subtle">global</h3>
       <ul class="flex flex-col gap-2">
         <li class="flex gap-2 items-center">
-          <kbd class="kbd">{{ modKey }}K</kbd>
+          <PaletteKey class="kbd" />
           <span>command palette</span>
         </li>
         <li class="flex gap-2 items-center">

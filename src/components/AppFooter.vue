@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { useRouter } from "@void/vue";
+import PaletteKey from "@/components/ui/PaletteKey.vue";
 import ShortcutsDialog from "@/islands/ShortcutsDialog.vue";
 import { Island } from "@/pages-runtime/Island";
 
@@ -20,7 +21,7 @@ const { path } = useRouter();
         <span aria-hidden="true">·</span>
         <span><kbd class="font-mono">/</kbd> search</span>
         <span aria-hidden="true">·</span>
-        <span><kbd class="font-mono" data-mod-key>⌘K</kbd> palette</span>
+        <span><PaletteKey class="font-mono" /> palette</span>
       </button>
       <nav aria-label="site" class="flex items-center gap-3 font-mono">
         <a

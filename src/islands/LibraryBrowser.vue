@@ -6,43 +6,49 @@ import LibraryEntry from "@/components/media/LibraryEntry.vue";
 import LayoutToggle from "@/components/ui/LayoutToggle.vue";
 import ChipGroup, { type ChipOption } from "@/components/ui/ChipGroup.vue";
 import EmptyState from "@/components/ui/EmptyState.vue";
+import PaletteKey from "@/components/ui/PaletteKey.vue";
 import FilterBar from "@/components/ui/FilterBar.vue";
 import SectionTitle from "@/components/ui/SectionTitle.vue";
-import { useModKey } from "@/composables/useModKey";
-import { useLayoutPreference } from "@/composables/useLayoutPreference";
-import { usePersistentRef } from "@/composables/usePersistentRef";
+import { useViewChoice } from "@/composables/useViewChoice";
 import { LIBRARY_STATUSES, LIBRARY_STATUS_LABELS } from "@/shared/library-status";
 import type { LibraryEntryWithProgress } from "@/domain/tracking/library-entries";
 import type { RatingSystem } from "@/domain/rating";
 import type { EntryUpdate } from "@/composables/useTracking";
+import type { ChoiceValue } from "@/shared/view-choices";
 
 const props = defineProps<{
   entries: LibraryEntryWithProgress[];
   ratingSystem: RatingSystem;
+  /** The list as this browser left it. */
+  view: {
+    layout: ChoiceValue<"library-layout">;
+    status: ChoiceValue<"library-status">;
+    type: ChoiceValue<"library-type">;
+    sort: ChoiceValue<"library-sort">;
+  };
 }>();
 
 const localEntries = ref([...props.entries]);
-const { layout } = useLayoutPreference();
-const modKey = useModKey();
+const layout = useViewChoice("library-layout", props.view.layout);
 
-const filterStatus = usePersistentRef("library.filterStatus", "all");
-const filterType = usePersistentRef("library.filterType", "all");
+const filterStatus = useViewChoice("library-status", props.view.status);
+const filterType = useViewChoice("library-type", props.view.type);
 
 function showEverything() {
   filterStatus.value = "all";
   filterType.value = "all";
 }
 
-const sortKey = usePersistentRef("library.sortKey", "updated");
+const sortKey = useViewChoice("library-sort", props.view.sort);
 
-const sortOptions: ChipOption[] = [
+const sortOptions: ChipOption<ChoiceValue<"library-sort">>[] = [
   { value: "updated", label: "recent" },
   { value: "title", label: "title" },
   { value: "rating", label: "rating" },
   { value: "status", label: "status" },
 ];
 
-const typeOptions: ChipOption[] = [
+const typeOptions: ChipOption<ChoiceValue<"library-type">>[] = [
   { value: "all", label: "movies + shows" },
   { value: "movie", label: "movies" },
   { value: "show", label: "shows" },
@@ -50,7 +56,7 @@ const typeOptions: ChipOption[] = [
 
 // Status counts follow the type filter, so each chip says what it would show.
 // An empty status is left out unless it is the one selected.
-const statusOptions = computed<ChipOption[]>(() => {
+const statusOptions = computed<ChipOption<ChoiceValue<"library-status">>[]>(() => {
   const ofType = localEntries.value.filter(
     (e) => filterType.value === "all" || e.media.mediaType === filterType.value,
   );
@@ -140,7 +146,7 @@ function onEntryUpdate(update: EntryUpdate) {
       icon="i-lucide:inbox"
       title="nothing here with these filters"
     >
-      press <kbd>{{ modKey }}K</kbd> to find a title and start tracking.
+      press <PaletteKey /> to find a title and start tracking.
       <template #actions>
         <Button @click="showEverything">show everything</Button>
       </template>

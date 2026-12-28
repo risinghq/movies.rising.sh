@@ -6,6 +6,7 @@ import { userRatingSystem } from "@/domain/user";
 import { loadOpinions } from "@/read-models/opinions";
 import { loadVoiceRows } from "@/read-models/voice-rows";
 import { continueWatching } from "@/shared/continue-watching";
+import { readChoice } from "@/shared/view-choices";
 
 export type Props = InferProps<typeof loader>;
 
@@ -20,7 +21,16 @@ async function loadGuestHome() {
   return { opinions, voices };
 }
 
-export const loader = defineHandler(async () => {
+function savedView(cookies: string | undefined) {
+  return {
+    layout: readChoice(cookies, "library-layout"),
+    status: readChoice(cookies, "library-status"),
+    type: readChoice(cookies, "library-type"),
+    sort: readChoice(cookies, "library-sort"),
+  };
+}
+
+export const loader = defineHandler(async (c) => {
   const user = getUser();
   const entries = user ? await entriesWithProgress(user.id) : [];
 
@@ -31,5 +41,6 @@ export const loader = defineHandler(async () => {
     rotation: continueWatching(entries, Date.now()),
     guest: user ? null : await loadGuestHome(),
     ratingSystem: userRatingSystem(user),
+    view: savedView(c.req.header("cookie")),
   };
 });

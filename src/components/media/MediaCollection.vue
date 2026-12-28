@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import type { MediaLayout } from "@/composables/useLayoutPreference";
+import type { MediaLayout } from "@/shared/view-choices";
 
 defineProps<{ layout: MediaLayout }>();
 </script>
