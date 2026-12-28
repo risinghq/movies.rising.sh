@@ -1,447 +1,398 @@
 import type {
+  PersonTitle,
   WrappedBucket,
   WrappedPersonStat,
   WrappedSummary,
   WrappedTitleStat,
 } from "@/domain/insights/wrapped";
-import { formatScore } from "@/domain/rating";
-import { againstLastYear, formatDay, formatHours, formatNumber, formatShare } from "./format";
+import { archetypeOf } from "./archetype";
+import {
+  againstLastYear,
+  formatDay,
+  formatHours,
+  formatNumber,
+  formatShare,
+  joinNames,
+  MONTHS,
+  peakOf,
+  plural,
+  WEEKDAYS,
+} from "./format";
 
-export type StoryTone = "violet" | "ember" | "moss" | "coral" | "tide" | "orchid" | "gold";
+export type StoryFilm = Pick<WrappedTitleStat, "title" | "slug" | "posterPath" | "backdropPath">;
+/** `share` is the part of the largest one, from 0 to 1. */
+export type StoryColumn = { film: StoryFilm; value: string; share: number };
+export type StoryWord = { label: string; value: string; share: number };
 
-export type RankingRow = { label: string; value: string; image: string | null };
+/** The smallest word keeps this part of the largest one, so it can be read. */
+const SMALLEST_WORD = 0.3;
 
-type StoryVisual =
-  | { kind: "histogram"; buckets: WrappedBucket[]; peak: number; unit: string }
-  | { kind: "ranking"; rows: RankingRow[]; imageShape: "round" | "poster" }
-  | { kind: "poster"; posterPath: string | null; title: string; href: string };
+export function wordScale({ share }: StoryWord): number {
+  return SMALLEST_WORD + (1 - SMALLEST_WORD) * share;
+}
 
-// A slide that starts as a question. `answer` indexes `options`.
+/** "sci-fi & fantasy" in two lines, for a screen too narrow to hold it large in one. */
+export function wordLines({ label }: StoryWord): string[] {
+  return label.split(/(?<!&) /);
+}
+
+/** What fills the screen behind or beside the words of a slide. */
+export type StoryScene =
+  | { kind: "year"; year: number; posters: string[] }
+  | { kind: "film"; film: StoryFilm }
+  | { kind: "columns"; columns: StoryColumn[] }
+  | { kind: "words"; words: StoryWord[] }
+  | { kind: "person"; profilePath: string | null; films: PersonTitle[]; mirrored: boolean }
+  | { kind: "bars"; buckets: WrappedBucket[]; peak: number; unit: string }
+  | { kind: "figure"; figure: string }
+  | { kind: "finale"; posters: string[] };
+
+type GuessOption = { label: string; image: string | null };
+
+/** A slide that starts as a question. `answer` indexes `options`. */
 export type StoryGuess = {
   question: string;
-  options: RankingRow[];
+  options: GuessOption[];
   answer: number;
-  imageShape: "round" | "poster";
+  show: "poster" | "face" | "word";
 };
 
 export type StorySlide = {
   id: string;
-  tone: StoryTone;
-  eyebrow: string;
   title: string;
   caption: string | null;
-  visual: StoryVisual | null;
+  scene: StoryScene;
+  /** The colour of the whole screen. A slide with a picture is always dark. */
+  ground: "dark" | "accent";
   soundtrackHref?: string;
-  // The title whose soundtrack plays while the slide shows.
+  /** The title whose soundtrack plays while the slide shows. */
   musicTitle?: string;
   guess?: StoryGuess;
 };
 
 const GUESS_OPTIONS = 3;
+const COLUMNS = 5;
+const WORDS = 5;
+const MIN_STREAK = 3;
+const MIN_CLOCK_SESSIONS = 10;
+/** An hour that holds less of a year than this is chance, not a habit. */
+const HABIT_SHARE = 0.15;
 
-// The ranking's leaders as options with the answer placed by the year, so it
-// is not always first and the same story reads the same on every visit.
+// The leaders as options, with the answer placed by the year, so it is not always first and the
+// same story reads the same on every visit.
 function guessOf(
   question: string,
-  rows: RankingRow[],
-  imageShape: "round" | "poster",
+  show: StoryGuess["show"],
+  ranked: GuessOption[],
   year: number,
 ): StoryGuess | undefined {
-  const leaders = rows.slice(0, GUESS_OPTIONS);
-  if (leaders.length < GUESS_OPTIONS) return undefined;
-  const [answer, ...others] = leaders;
-  if (!answer) return undefined;
+  const [answer, ...others] = ranked.slice(0, GUESS_OPTIONS);
+  if (!answer || others.length < GUESS_OPTIONS - 1) return undefined;
+
   const position = year % GUESS_OPTIONS;
   const options = [...others.slice(0, position), answer, ...others.slice(position)];
-  return { question, options, answer: position, imageShape };
+  return { question, options, answer: position, show };
 }
 
-// `pick` is -1 when the viewer skipped the guess, which earns no comment.
+/** `pick` is -1 when the viewer skipped the guess, which earns no comment. */
 export function reactionTo(guess: StoryGuess | undefined, pick: number | null): string | null {
   if (!guess || pick === null || pick < 0) return null;
-  return pick === guess.answer ? "You called it." : "Not quite.";
+  return pick === guess.answer ? "you called it." : "not quite.";
 }
 
-function soundtrackHref(title: string): string {
-  return `https://open.spotify.com/search/${encodeURIComponent(`${title} soundtrack`)}`;
+function sentences(...parts: (string | null | undefined | false)[]): string | null {
+  return parts.filter(Boolean).join(" ") || null;
 }
 
-const WEEKDAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
-const MONTHS = [
-  "January",
-  "February",
-  "March",
-  "April",
-  "May",
-  "June",
-  "July",
-  "August",
-  "September",
-  "October",
-  "November",
-  "December",
-];
-
-const MIN_STREAK = 3;
-const RANKING_ROWS = 5;
-const EVERYWHERE_TITLES = 3;
-
-function peakOf(buckets: { count: number }[]): number {
-  let peak = 0;
-  buckets.forEach((bucket, index) => {
-    if (bucket.count > (buckets[peak]?.count ?? 0)) peak = index;
-  });
-  return peak;
+/** The posters that stand for a year: the best rated first, and then the most watched. */
+export function yearPostersOf({ favorites, topTitles }: WrappedSummary): string[] {
+  const posters = [...favorites, ...topTitles].flatMap(({ posterPath }) => posterPath ?? []);
+  return [...new Set(posters)];
 }
 
-function plural(count: number, one: string, many = `${one}s`): string {
-  return `${formatNumber(count)} ${count === 1 ? one : many}`;
-}
-
-function joinNames(names: string[]): string {
-  if (names.length <= 1) return names.join("");
-  return `${names.slice(0, -1).join(", ")} and ${names[names.length - 1]}`;
-}
-
-function posterVisual(title: WrappedTitleStat): StoryVisual {
+function filmSlide(
+  title: WrappedTitleStat,
+  words: Pick<StorySlide, "id" | "title" | "caption">,
+): StorySlide {
   return {
-    kind: "poster",
-    posterPath: title.posterPath,
-    title: title.title,
-    href: `/media/${title.slug}`,
+    ...words,
+    scene: { kind: "film", film: title },
+    ground: "dark",
+    musicTitle: title.title,
   };
 }
 
 function introSlide(wrapped: WrappedSummary): StorySlide {
-  const days = wrapped.totalMinutes / 1440;
+  const { totalMinutes, totalWatchCount, watchDays, year } = wrapped;
+  const fullDays = totalMinutes / 1440;
   const scale =
-    days >= 1
-      ? `That is ${days.toFixed(1)} full days.`
-      : `${plural(wrapped.watchDays, "watch day")} and ${plural(wrapped.totalWatchCount, "session")}.`;
+    fullDays >= 1
+      ? `that is ${fullDays.toFixed(1)} full days.`
+      : `on ${plural(watchDays, "day")}, in ${plural(totalWatchCount, "sitting")}.`;
+
   return {
     id: "intro",
-    tone: "violet",
-    eyebrow: `${wrapped.year} wrapped`,
-    title: `${formatHours(wrapped.totalMinutes)} on screen`,
-    caption: [scale, againstLastYear(wrapped)].filter(Boolean).join(" "),
-    visual: null,
+    title:
+      totalMinutes > 0
+        ? `${formatHours(totalMinutes)} on screen`
+        : plural(totalWatchCount, "watch", "watches"),
+    caption: sentences(scale, againstLastYear(wrapped)),
+    scene: { kind: "year", year, posters: yearPostersOf(wrapped) },
+    ground: "dark",
   };
 }
 
+function formatSplit({ formatBreakdown }: WrappedSummary): string | null {
+  if (formatBreakdown.some(({ watchCount }) => watchCount === 0)) return null;
+  const parts = formatBreakdown.map(({ share, label }) => `${formatShare(share)} ${label}`);
+  return `${joinNames(parts)}, over the whole year.`;
+}
+
 function topTitlesSlide(wrapped: WrappedSummary): StorySlide[] {
-  const titles = wrapped.topTitles.filter((title) => title.minutes > 0).slice(0, RANKING_ROWS);
+  const titles = wrapped.topTitles.filter(({ minutes }) => minutes > 0).slice(0, COLUMNS);
   const [first] = titles;
   if (!first) return [];
-  const [movies, shows] = wrapped.formatBreakdown;
-  const split =
-    movies && shows && movies.watchCount > 0 && shows.watchCount > 0
-      ? `${formatShare(movies.share)} movies, ${formatShare(shows.share)} shows.`
-      : null;
-  const rows = titles.map((title) => ({
-    label: title.title,
+
+  const words = {
+    id: "top-titles",
+    title: `${first.title} took ${formatHours(first.minutes)}`,
+    caption: formatSplit(wrapped),
+  };
+  if (titles.length === 1) return [filmSlide(first, words)];
+
+  const options = titles.map(({ title, posterPath }) => ({ label: title, image: posterPath }));
+  const columns = titles.map((title) => ({
+    film: title,
     value: formatHours(title.minutes),
-    image: title.posterPath,
+    share: title.minutes / first.minutes,
   }));
   return [
     {
-      id: "top-titles",
-      tone: "ember",
-      eyebrow: "most time",
-      title: `${first.title} took ${formatHours(first.minutes)}`,
-      caption: split,
-      visual:
-        titles.length > 1 ? { kind: "ranking", imageShape: "poster", rows } : posterVisual(first),
+      ...words,
+      scene: { kind: "columns", columns },
+      ground: "dark",
       musicTitle: first.title,
-      guess: guessOf("Which title took the most of your time?", rows, "poster", wrapped.year),
+      guess: guessOf("which one took the most of your time?", "poster", options, wrapped.year),
     },
   ];
 }
 
-function favoriteSlide(wrapped: WrappedSummary): StorySlide[] {
-  const [favorite] = wrapped.favorites;
+function favoriteSlide({ favorites: [favorite] }: WrappedSummary): StorySlide[] {
   if (!favorite || favorite.score100 === null) return [];
+  const search = encodeURIComponent(`${favorite.title} soundtrack`);
   return [
     {
-      id: "favorite",
-      tone: "gold",
-      eyebrow: "your favorite",
-      title: favorite.title,
-      caption: `Rated ${formatScore(favorite.score100, "score100")}. The highest of your year.`,
-      visual: posterVisual(favorite),
-      soundtrackHref: soundtrackHref(favorite.title),
-      musicTitle: favorite.title,
+      ...filmSlide(favorite, {
+        id: "favorite",
+        title: favorite.title,
+        caption: `you gave it ${Math.round(favorite.score100)}, the highest of your year.`,
+      }),
+      soundtrackHref: `https://open.spotify.com/search/${search}`,
     },
   ];
 }
 
-function genreSlide(wrapped: WrappedSummary): StorySlide[] {
-  const [first] = wrapped.topGenres;
+function genreSlide({ topGenres, history, year }: WrappedSummary): StorySlide[] {
+  const [first] = topGenres;
   if (!first) return [];
-  const { newGenres } = wrapped.history;
-  const fresh = newGenres.length > 0 ? ` New to you: ${joinNames(newGenres.slice(0, 3))}.` : "";
-  const rows = wrapped.topGenres.slice(0, RANKING_ROWS).map((genre) => ({
-    label: genre.name,
-    value: formatShare(genre.share),
-    image: null,
+
+  const words = topGenres.slice(0, WORDS).map(({ name, share }) => ({
+    label: name.toLowerCase(),
+    value: formatShare(share),
+    share: first.share > 0 ? share / first.share : 0,
   }));
+  const options = words.map(({ label }) => ({ label, image: null }));
+  const fresh = history.newGenres.slice(0, 3).map((name) => name.toLowerCase());
   return [
     {
       id: "genres",
-      tone: "orchid",
-      eyebrow: "genres",
-      title: `${first.name} kept pulling you back`,
-      caption: `${formatShare(first.share)} of your time.${fresh}`,
-      visual: { kind: "ranking", imageShape: "round", rows },
-      guess: guessOf("Which genre did you watch most?", rows, "round", wrapped.year),
+      title: "you kept going back to",
+      caption: fresh.length > 0 ? `new to you: ${joinNames(fresh)}.` : null,
+      scene: { kind: "words", words },
+      ground: "accent",
+      guess: guessOf("which genre did you watch most?", "word", options, year),
     },
   ];
 }
 
-function peopleRows(people: WrappedPersonStat[]): RankingRow[] {
-  return people.slice(0, RANKING_ROWS).map((person) => ({
-    label: person.name,
-    value: plural(person.titleCount, "title"),
-    image: person.profilePath,
-  }));
-}
-
-function inTitles(person: WrappedPersonStat): string {
-  return person.titles.length > 0
-    ? `In ${joinNames(person.titles)}.`
-    : `${formatHours(person.minutes)} of your year.`;
+function personSlide(
+  person: WrappedPersonStat,
+  words: Pick<StorySlide, "id" | "title">,
+  mirrored: boolean,
+): StorySlide {
+  const { titles: films, profilePath, minutes } = person;
+  return {
+    ...words,
+    caption:
+      films.length > 0
+        ? `in ${joinNames(films.map(({ title }) => title))}.`
+        : `${formatHours(minutes)} of your year.`,
+    scene: { kind: "person", profilePath, films, mirrored },
+    ground: "dark",
+  };
 }
 
 function peopleSlides(wrapped: WrappedSummary): StorySlide[] {
-  const slides: StorySlide[] = [];
   const [actor] = wrapped.topActors;
+  const [director] = wrapped.topDirectors;
+  const slides: StorySlide[] = [];
+
   if (actor) {
-    const rows = peopleRows(wrapped.topActors);
+    const faces = wrapped.topActors.map(({ name, profilePath }) => ({
+      label: name,
+      image: profilePath,
+    }));
     slides.push({
-      id: "actors",
-      tone: "coral",
-      eyebrow: "the faces",
-      title:
-        actor.titleCount >= EVERYWHERE_TITLES
-          ? `${actor.name} was everywhere`
-          : `${actor.name} showed up most`,
-      caption: inTitles(actor),
-      visual: { kind: "ranking", imageShape: "round", rows },
-      guess: guessOf("Whose face did you see most?", rows, "round", wrapped.year),
+      ...personSlide(actor, { id: "actors", title: `${actor.name} was in it most` }, false),
+      guess: guessOf("whose face did you see most?", "face", faces, wrapped.year),
     });
   }
-  const [director] = wrapped.topDirectors;
   if (director) {
-    slides.push({
-      id: "directors",
-      tone: "moss",
-      eyebrow: "behind the camera",
-      title: `${director.name} steered your year`,
-      caption: inTitles(director),
-      visual: { kind: "ranking", imageShape: "round", rows: peopleRows(wrapped.topDirectors) },
-    });
+    const title = `${director.name} steered your year`;
+    slides.push(personSlide(director, { id: "directors", title }, true));
   }
   return slides;
 }
-
-const MIN_CLOCK_SESSIONS = 10;
-const NIGHT_HOURS = 5;
-const NIGHT_OWL_SHARE = 0.35;
-const MARATHON_EPISODES = 5;
-const REWATCHER_PLAYS = 3;
-const STREAKER_DAYS = 14;
-const CRITIC_GAP = 10;
-const CINEPHILE_SHARE = 0.75;
 
 function hourName(hour: number): string {
   return `${hour % 12 === 0 ? 12 : hour % 12} ${hour < 12 ? "am" : "pm"}`;
 }
 
-function nightShare(clock: number[]): number {
-  const total = clock.reduce((sum, count) => sum + count, 0);
-  if (total < MIN_CLOCK_SESSIONS) return 0;
-  const night = clock.slice(0, NIGHT_HOURS).reduce((sum, count) => sum + count, 0);
-  return night / total;
+function usualHour(clock: readonly number[]): string | null {
+  const sessions = clock.reduce((sum, count) => sum + count, 0);
+  const peak = peakOf(clock);
+  const isHabit = sessions >= MIN_CLOCK_SESSIONS && (clock[peak] ?? 0) / sessions >= HABIT_SHARE;
+  return isHabit ? hourName(peak) : null;
 }
 
-function rhythmSlide(wrapped: WrappedSummary): StorySlide[] {
-  if (wrapped.watchDays === 0) return [];
-  const { weekdays, months } = wrapped.shape;
-  const { clock } = wrapped.moments;
-  const weekday = peakOf(weekdays);
-  const month = peakOf(months);
-  const hasClock = clock.reduce((sum, count) => sum + count, 0) >= MIN_CLOCK_SESSIONS;
-  const at = hasClock ? `, around ${hourName(peakOf(clock.map((count) => ({ count }))))}` : "";
+function rhythmSlide({ watchDays, shape, moments }: WrappedSummary): StorySlide[] {
+  if (watchDays === 0) return [];
+  const { weekdays, months } = shape;
+
+  const peak = peakOf(weekdays.map(({ count }) => count));
+  const month = MONTHS[peakOf(months.map(({ count }) => count))];
+  const hour = usualHour(moments.clock);
   return [
     {
       id: "rhythm",
-      tone: "tide",
-      eyebrow: "your week",
-      title: `${WEEKDAYS[weekday]}s${at}`,
-      caption: `${plural(weekdays[weekday]?.count ?? 0, "day")} of watching on ${WEEKDAYS[weekday]}s. ${MONTHS[month]} was your busiest month.`,
-      visual: { kind: "histogram", buckets: weekdays, peak: weekday, unit: "days" },
+      title: `${WEEKDAYS[peak]}s were for watching`,
+      caption: sentences(hour && `usually around ${hour}.`, `${month} was your busiest month.`),
+      scene: { kind: "bars", buckets: weekdays, peak, unit: "days" },
+      ground: "accent",
     },
   ];
 }
 
-function runSlide(wrapped: WrappedSummary): StorySlide[] {
-  const { busiestDay, longestStreak } = wrapped;
-  const busiest =
-    busiestDay && busiestDay.minutes > 0
-      ? `Busiest day: ${formatDay(busiestDay.date)}, ${formatHours(busiestDay.minutes)} across ${plural(busiestDay.watchCount, "session")}.`
-      : null;
+function runSlide({ busiestDay, longestStreak }: WrappedSummary): StorySlide[] {
+  const busiest = busiestDay && busiestDay.minutes > 0 ? busiestDay : null;
+  const packed =
+    busiest && `${formatHours(busiest.minutes)} in ${plural(busiest.watchCount, "sitting")}`;
+
   if (longestStreak >= MIN_STREAK) {
     return [
       {
         id: "run",
-        tone: "ember",
-        eyebrow: "longest streak",
-        title: `${longestStreak} days in a row`,
-        caption: busiest ?? "You watched something every one of them.",
-        visual: null,
+        title: "days in a row",
+        caption: busiest
+          ? `the busiest day of the year was ${formatDay(busiest.date)}, with ${packed}.`
+          : "you watched something on every one of them.",
+        scene: { kind: "figure", figure: String(longestStreak) },
+        ground: "dark",
       },
     ];
   }
-  if (!busiestDay || busiestDay.minutes === 0) return [];
+  if (!busiest) return [];
   return [
     {
       id: "run",
-      tone: "coral",
-      eyebrow: "busiest day",
-      title: formatDay(busiestDay.date),
-      caption: `${formatHours(busiestDay.minutes)} across ${plural(busiestDay.watchCount, "session")}.`,
-      visual: null,
+      title: `on ${formatDay(busiest.date)}, your busiest day`,
+      caption: `in ${plural(busiest.watchCount, "sitting")}.`,
+      scene: { kind: "figure", figure: formatHours(busiest.minutes) },
+      ground: "dark",
     },
   ];
 }
 
-function bookendSlide(wrapped: WrappedSummary): StorySlide[] {
-  const { first, last } = wrapped.moments;
+function bookendSlide({ moments: { first, last }, year }: WrappedSummary): StorySlide[] {
   if (!first) return [];
   const latest =
-    last && last.title.mediaId !== first.title.mediaId
-      ? `Latest: ${last.title.title}, ${formatDay(last.date)}.`
-      : "The first thing you logged.";
+    last &&
+    last.title.mediaId !== first.title.mediaId &&
+    `the latest is ${last.title.title}, on ${formatDay(last.date)}.`;
   return [
-    {
+    filmSlide(first.title, {
       id: "first",
-      tone: "moss",
-      eyebrow: `your year began ${formatDay(first.date)}`,
-      title: first.title.title,
-      caption: latest,
-      visual: posterVisual(first.title),
-      musicTitle: first.title.title,
-    },
+      title: `${year} began with ${first.title.title}`,
+      caption: sentences(`on ${formatDay(first.date)}.`, latest),
+    }),
   ];
 }
 
-function ratingSlide(wrapped: WrappedSummary): StorySlide[] {
-  const { scores, unrated } = wrapped.shape;
-  if (!scores.some((bucket) => bucket.count > 0)) return [];
-  const peak = peakOf(scores);
+function ratingSlide({ shape: { scores, unrated } }: WrappedSummary): StorySlide[] {
+  if (!scores.some(({ count }) => count > 0)) return [];
+
+  const peak = peakOf(scores.map(({ count }) => count));
   const top = Number(scores[peak]?.label ?? 0);
   return [
     {
       id: "ratings",
-      tone: "violet",
-      eyebrow: "how you rate",
-      title: `Most of your ratings land in the ${top - 9}s`,
+      title: `most of your scores land between ${top - 9} and ${top}`,
       caption: unrated > 0 ? `${plural(unrated, "title")} went unrated.` : null,
-      visual: { kind: "histogram", buckets: scores, peak, unit: "titles" },
+      scene: { kind: "bars", buckets: scores, peak, unit: "titles" },
+      ground: "accent",
     },
   ];
 }
 
-type Archetype = { id: string; name: string; line: string };
-
-// First rule that fits wins, so the order is the order of how distinctive a trait is.
-function archetypeOf(wrapped: WrappedSummary): Archetype {
-  const { moments } = wrapped;
-  const movies = wrapped.formatBreakdown.find((format) => format.mediaType === "movie");
-  if (nightShare(moments.clock) >= NIGHT_OWL_SHARE) {
-    return {
-      id: "night-owl",
-      name: "The Night Owl",
-      line: "Most of your watching starts after midnight.",
-    };
-  }
-  if ((moments.binge?.episodes ?? 0) >= MARATHON_EPISODES) {
-    return {
-      id: "marathoner",
-      name: "The Marathoner",
-      line: "When a show hooks you, the day is gone.",
-    };
-  }
-  if (moments.rewatches.extraPlays >= REWATCHER_PLAYS) {
-    return { id: "rewatcher", name: "The Rewatcher", line: "You go back to what you love." };
-  }
-  if (wrapped.longestStreak >= STREAKER_DAYS) {
-    return { id: "streaker", name: "The Streaker", line: "You showed up, day after day." };
-  }
-  if (moments.hotTake || Math.abs(moments.tasteGap ?? 0) >= CRITIC_GAP) {
-    return { id: "critic", name: "The Critic", line: "You trust your own score over the crowd's." };
-  }
-  if ((movies?.share ?? 0) >= CINEPHILE_SHARE) {
-    return { id: "cinephile", name: "The Cinephile", line: "Movies are your thing." };
-  }
-  return {
-    id: "steady",
-    name: "The Steady Viewer",
-    line: "A little, often. That is a habit worth having.",
-  };
-}
-
-function quirkSlides(wrapped: WrappedSummary): StorySlide[] {
-  const { moments } = wrapped;
+function quirkSlides({ moments }: WrappedSummary): StorySlide[] {
+  const { binge, rewatches, hotTake } = moments;
+  const [again] = rewatches.titles;
   const slides: StorySlide[] = [];
-  if (moments.binge) {
-    slides.push({
-      id: "binge",
-      tone: "coral",
-      eyebrow: "biggest binge",
-      title: `${plural(moments.binge.episodes, "episode")} of ${moments.binge.title.title}`,
-      caption: `On ${formatDay(moments.binge.date)}, in one day.`,
-      visual: posterVisual(moments.binge.title),
-      musicTitle: moments.binge.title.title,
-    });
+
+  if (binge) {
+    slides.push(
+      filmSlide(binge.title, {
+        id: "binge",
+        title: `${plural(binge.episodes, "episode")} of ${binge.title.title} in one day`,
+        caption: `it was ${formatDay(binge.date)}.`,
+      }),
+    );
   }
-  if (moments.rewatches.extraPlays > 0) {
-    const [top] = moments.rewatches.titles;
-    slides.push({
-      id: "rewatches",
-      tone: "ember",
-      eyebrow: "again",
-      title: `${plural(moments.rewatches.extraPlays, "rewatch", "rewatches")}`,
-      caption: top ? `${top.title.title} came back most.` : null,
-      visual: top ? posterVisual(top.title) : null,
-      musicTitle: top?.title.title,
-    });
+  if (again) {
+    const others = rewatches.extraPlays - again.extraPlays;
+    slides.push(
+      filmSlide(again.title, {
+        id: "rewatches",
+        title: `you came back to ${again.title.title}`,
+        caption: sentences(
+          `${plural(again.extraPlays, "rewatch", "rewatches")}.`,
+          others > 0 && `${formatNumber(others)} more of other titles.`,
+        ),
+      }),
+    );
   }
-  if (moments.hotTake) {
-    const { title, yours, crowd } = moments.hotTake;
-    slides.push({
-      id: "hot-take",
-      tone: "coral",
-      eyebrow: "hot take",
-      title: title.title,
-      caption: `You gave it ${formatScore(yours, "score100")}, the crowd ${formatScore(crowd, "score100")}. ${
-        yours > crowd ? "You liked it more than most." : "You were harder on it than most."
-      }`,
-      visual: posterVisual(title),
-      musicTitle: title.title,
-    });
+  if (hotTake) {
+    const [yours, crowd] = [hotTake.yours, hotTake.crowd].map(Math.round);
+    slides.push(
+      filmSlide(hotTake.title, {
+        id: "hot-take",
+        title: `you gave ${hotTake.title.title} ${yours}, and the crowd gave it ${crowd}`,
+        caption:
+          hotTake.gap > 0 ? "you liked it more than most." : "you were harder on it than most.",
+      }),
+    );
   }
   return slides;
 }
 
-function archetypeSlide(wrapped: WrappedSummary): StorySlide {
-  const archetype = archetypeOf(wrapped);
+function finaleSlide(wrapped: WrappedSummary): StorySlide {
+  const { name, line } = archetypeOf(wrapped);
   return {
     id: "archetype",
-    tone: "gold",
-    eyebrow: `${wrapped.year} you are`,
-    title: archetype.name,
-    caption: archetype.line,
-    visual: null,
+    title: name,
+    caption: `that was you in ${wrapped.year}. ${line}`,
+    scene: { kind: "finale", posters: yearPostersOf(wrapped) },
+    ground: "accent",
   };
 }
 
@@ -460,6 +411,6 @@ export function buildStory(wrapped: WrappedSummary): StorySlide[] {
     ...bookendSlide(wrapped),
     ...ratingSlide(wrapped),
     ...quirkSlides(wrapped),
-    archetypeSlide(wrapped),
+    finaleSlide(wrapped),
   ];
 }

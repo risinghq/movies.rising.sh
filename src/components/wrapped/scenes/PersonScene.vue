@@ -1,0 +1,89 @@
+<script setup lang="ts">
+import { computed } from "vue";
+import { facePicture, posterPicture } from "../story-pictures";
+
+/** One face: the whole of an upright screen, and one side of a wide one. */
+const props = defineProps<{
+  profilePath: string | null;
+  /** Stands in for a face nobody has a picture of. */
+  posterPath: string | null;
+  mirrored: boolean;
+}>();
+
+const picture = computed(() => {
+  if (props.profilePath) return facePicture(props.profilePath);
+  return props.posterPath && posterPicture(props.posterPath);
+});
+</script>
+
+<template>
+  <div class="person-scene" :class="{ mirrored }" aria-hidden="true">
+    <img v-if="picture" :src="picture" alt="" class="face" />
+  </div>
+</template>
+
+<style scoped>
+.person-scene {
+  --veil: oklch(from var(--surface) l c h / 0.75);
+  --under-controls:
+    linear-gradient(to bottom, var(--veil), transparent 8rem),
+    linear-gradient(to top, var(--veil), transparent 8rem);
+
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  overflow: hidden;
+}
+
+.face {
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+  object-position: 50% 20%;
+}
+
+.person-scene::after {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, var(--surface), transparent 65%), var(--under-controls);
+  content: "";
+}
+
+@media (orientation: portrait) {
+  .person-scene {
+    aspect-ratio: 2 / 3;
+    inset-block-end: auto;
+    max-block-size: 100%;
+  }
+}
+
+@media (orientation: landscape) {
+  .person-scene {
+    inset-inline-start: 50%;
+  }
+
+  .mirrored {
+    inset-inline: 0 50%;
+  }
+
+  .person-scene::after {
+    background: linear-gradient(to right, var(--surface), transparent 30%), var(--under-controls);
+  }
+
+  .mirrored::after {
+    background: linear-gradient(to left, var(--surface), transparent 30%), var(--under-controls);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .face {
+    animation: settle 6s var(--ease-out) both;
+  }
+}
+
+@keyframes settle {
+  from {
+    transform: scale(1.06);
+  }
+}
+</style>

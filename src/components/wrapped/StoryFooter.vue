@@ -5,47 +5,143 @@ import type { StorySlide } from "./story";
 
 defineProps<{
   slide: StorySlide;
-  tint: string;
-  teaser: boolean;
+  /** The slide still shows its question. */
+  asks: boolean;
+  atStart: boolean;
   atEnd: boolean;
   nowPlaying: SoundtrackClip | null;
   overviewHref: string;
   shareUrl: string | null;
   shareFooter: string;
 }>();
+defineEmits<{ previous: []; next: [] }>();
 </script>
 
 <template>
-  <footer
-    class="relative z-30 flex flex-wrap items-center justify-center gap-2 px-4 pb-6 text-xs font-mono"
-  >
-    <span v-if="teaser" class="py-2 text-white/40">pick one, or tap to reveal</span>
+  <footer class="story-footer">
+    <button v-if="asks" type="button" class="text-button" @click="$emit('next')">
+      show the answer
+    </button>
     <template v-else>
-      <a
-        v-if="nowPlaying"
-        :href="nowPlaying.link"
-        target="_blank"
-        rel="noopener"
-        class="max-w-full truncate rounded-full bg-white/10 px-3 py-2 text-white/80"
-      >
-        ♪ {{ nowPlaying.track }} · {{ nowPlaying.artist }}
-      </a>
       <StoryShare
         v-if="shareUrl"
         :slide="slide"
-        :tint="tint"
         :url="shareUrl"
         :footer="shareFooter"
+        :prominent="atEnd"
       />
+      <a v-if="atEnd" :href="overviewHref" class="text-button">see the whole year</a>
       <a
-        v-if="atEnd"
-        :href="overviewHref"
-        class="rounded-full border px-4 py-2"
-        :style="{ borderColor: tint, color: tint }"
+        v-else-if="nowPlaying"
+        :href="nowPlaying.link"
+        target="_blank"
+        rel="noopener"
+        class="playing"
       >
-        see everything →
+        <span class="i-lucide:music shrink-0" aria-hidden="true" />
+        <span class="track">{{ nowPlaying.track }}, {{ nowPlaying.artist }}</span>
       </a>
-      <span v-else-if="!shareUrl" class="py-2 text-white/40">tap or use ← →</span>
     </template>
+
+    <div class="arrows">
+      <button
+        type="button"
+        class="arrow"
+        aria-label="previous slide"
+        :disabled="atStart"
+        @click="$emit('previous')"
+      >
+        <span class="i-lucide:arrow-left" aria-hidden="true" />
+      </button>
+      <button
+        type="button"
+        class="arrow"
+        aria-label="next slide"
+        :disabled="atEnd"
+        @click="$emit('next')"
+      >
+        <span class="i-lucide:arrow-right" aria-hidden="true" />
+      </button>
+    </div>
   </footer>
 </template>
+
+<style scoped>
+.story-footer {
+  position: absolute;
+  z-index: 3;
+  inset: auto 0 0;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0 var(--story-gutter) max(1rem, env(safe-area-inset-bottom));
+  font-size: 0.875rem;
+  pointer-events: none;
+}
+
+.story-footer > * {
+  pointer-events: auto;
+}
+
+.text-button,
+.playing {
+  display: flex;
+  min-inline-size: 0;
+  min-block-size: 2.75rem;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.text-button {
+  text-decoration: underline;
+  text-underline-offset: 0.3em;
+}
+
+.track {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.text-button {
+  white-space: nowrap;
+}
+
+.arrows {
+  display: none;
+}
+
+.arrow {
+  display: grid;
+  inline-size: 2.75rem;
+  block-size: 2.75rem;
+  border: 1px solid color-mix(in oklab, currentColor 35%, transparent);
+  border-radius: 50%;
+  font-size: 1.125rem;
+  place-items: center;
+}
+
+.arrow:disabled {
+  opacity: 0.35;
+}
+
+.text-button:focus-visible,
+.playing:focus-visible,
+.arrow:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+/* A finger taps the sides of the screen. A pointer gets something to aim at. */
+@media (hover: hover) and (pointer: fine) and (width >= 32rem) {
+  .arrows {
+    display: flex;
+    gap: 0.5rem;
+    margin-inline-start: auto;
+  }
+
+  .arrow:not(:disabled):hover {
+    background: color-mix(in oklab, currentColor 15%, transparent);
+  }
+}
+</style>

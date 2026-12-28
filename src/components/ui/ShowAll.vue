@@ -6,7 +6,7 @@ defineProps<{ count: number }>();
 <template>
   <button
     type="button"
-    class="min-h-11 self-start text-xs text-fg-muted transition-colors hover:text-accent sm:min-h-6"
+    class="min-h-11 self-start font-mono text-xs text-fg-muted transition-colors hover:text-accent sm:min-h-6"
     data-press="unfold"
   >
     show all {{ count }}

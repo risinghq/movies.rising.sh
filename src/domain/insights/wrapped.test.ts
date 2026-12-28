@@ -168,7 +168,7 @@ describe("buildWrappedSummary people limit", () => {
 
   it("names the titles a person appeared in", () => {
     const [actor] = buildWrappedSummary(input(), 2026).topActors;
-    expect(actor?.titles).toEqual(["Film"]);
+    expect(actor?.titles.map(({ title }) => title)).toEqual(["Film"]);
   });
 });
 

@@ -1,26 +1,68 @@
-import { proxiedImage } from "@/shared/tmdb-image";
-import type { StorySlide } from "./story";
+import { proxiedImage, type TmdbImageSize } from "@/shared/tmdb-image";
+import { type StoryScene, type StorySlide, wordLines, wordScale } from "./story";
+
+export type ShareInks = { paper: string; ink: string; accent: string };
+
+type Painter = CanvasRenderingContext2D;
+type Box = { x: number; y: number; width: number; height: number };
+type SceneOf<Kind extends StoryScene["kind"]> = Extract<StoryScene, { kind: Kind }>;
 
 // 9:16 fits an Instagram story, a WhatsApp status and a phone lock screen.
 const WIDTH = 1080;
 const HEIGHT = 1920;
-const PAD = 96;
-const FONT = "ui-monospace, SFMono-Regular, Menlo, monospace";
+const PAD = 84;
+const INNER = WIDTH - PAD * 2;
+/** An app draws its own controls over the top and the foot of a story. */
+const TOP = 220;
+const FOOTER_Y = HEIGHT - 130;
+const WORDS_END = FOOTER_Y - 110;
+const UPRIGHT_PICTURE: Box = { x: 0, y: 0, width: WIDTH, height: WIDTH * 1.5 };
 
-type Painter = CanvasRenderingContext2D;
+const FONT = '"Geist Mono Variable", ui-monospace, monospace';
+/** A letter of the mono face is this part of its size wide. */
+const LETTER = 0.6;
+const SHORT_TITLE = 22;
+const LONG_TITLE_SIZE = 88;
 
-function loadImage(src: string): Promise<HTMLImageElement | null> {
+function setFont(ctx: Painter, size: number, weight = 400) {
+  ctx.font = `${weight} ${Math.round(size)}px ${FONT}`;
+}
+
+// The CDN sends no CORS headers, so a canvas takes its pictures through the site.
+function loadImage(path: string | null, size: TmdbImageSize): Promise<HTMLImageElement | null> {
+  if (!path) return Promise.resolve(null);
   return new Promise((resolve) => {
     const image = new Image();
     image.onload = () => resolve(image);
     image.onerror = () => resolve(null);
-    image.src = src;
+    image.src = proxiedImage(path, size);
   });
+}
+
+/** Fills a box with an image and cuts what does not fit, mostly from the foot. */
+function paintCover(ctx: Painter, image: HTMLImageElement, box: Box, radius = 0) {
+  const scale = Math.max(box.width / image.width, box.height / image.height);
+  const width = image.width * scale;
+  const height = image.height * scale;
+
+  ctx.save();
+  ctx.beginPath();
+  ctx.roundRect(box.x, box.y, box.width, box.height, radius);
+  ctx.clip();
+  ctx.drawImage(
+    image,
+    box.x - (width - box.width) / 2,
+    box.y - (height - box.height) * 0.2,
+    width,
+    height,
+  );
+  ctx.restore();
 }
 
 function wrap(ctx: Painter, text: string, maxWidth: number): string[] {
   const lines: string[] = [];
   let line = "";
+
   for (const word of text.split(" ")) {
     const next = line ? `${line} ${word}` : word;
     if (line && ctx.measureText(next).width > maxWidth) {
@@ -34,77 +76,232 @@ function wrap(ctx: Painter, text: string, maxWidth: number): string[] {
   return lines;
 }
 
-function paintLines(ctx: Painter, lines: string[], x: number, y: number, step: number): number {
-  lines.forEach((line, row) => ctx.fillText(line, x, y + row * step));
-  return y + lines.length * step;
+type TextBlock = { lines: string[]; size: number; weight: number; step: number };
+
+function textBlock(ctx: Painter, text: string, size: number, weight: number): TextBlock {
+  setFont(ctx, size, weight);
+  return { lines: wrap(ctx, text, INNER), size, weight, step: size * (weight > 400 ? 1.08 : 1.45) };
 }
 
-function paintBackdrop(ctx: Painter, tint: string) {
-  ctx.fillStyle = "#09090b";
-  ctx.fillRect(0, 0, WIDTH, HEIGHT);
-  const top = ctx.createRadialGradient(WIDTH / 2, 380, 0, WIDTH / 2, 380, 900);
-  top.addColorStop(0, `${tint}66`);
-  top.addColorStop(1, `${tint}00`);
-  ctx.fillStyle = top;
-  ctx.fillRect(0, 0, WIDTH, HEIGHT);
+function blockHeight({ lines, step }: TextBlock): number {
+  return lines.length * step;
 }
 
-function paintPoster(ctx: Painter, poster: HTMLImageElement, tint: string, y: number): number {
-  const width = 420;
-  const height = Math.round((poster.height / poster.width) * width);
-  const x = (WIDTH - width) / 2;
+/** Paints a block from its top edge and returns where it ends. */
+function paintBlock(ctx: Painter, block: TextBlock, y: number): number {
+  setFont(ctx, block.size, block.weight);
+  block.lines.forEach((line, row) => {
+    ctx.fillText(line, PAD, y + row * block.step + block.size * 0.8, INNER);
+  });
+  return y + blockHeight(block);
+}
+
+function titleSize(title: string): number {
+  if (title.length > SHORT_TITLE) return LONG_TITLE_SIZE;
+  const longestWord = Math.max(...title.split(" ").map((word) => word.length));
+  return Math.min(150, INNER / (longestWord * LETTER));
+}
+
+/** Here something else on the card is the largest thing. */
+const QUIET_TITLE: StoryScene["kind"][] = ["year", "figure", "words"];
+
+function wordsOf(ctx: Painter, { title, caption, scene }: StorySlide): TextBlock[] {
+  const size = QUIET_TITLE.includes(scene.kind) ? LONG_TITLE_SIZE : titleSize(title);
+  const blocks = [textBlock(ctx, title, size, 700)];
+  if (caption) blocks.push(textBlock(ctx, caption, 44, 400));
+  return blocks;
+}
+
+const BLOCK_GAP = 36;
+
+function wordsHeight(blocks: TextBlock[]): number {
+  return blocks.reduce((sum, block) => sum + blockHeight(block) + BLOCK_GAP, -BLOCK_GAP);
+}
+
+function paintWords(ctx: Painter, blocks: TextBlock[], top: number): number {
+  return blocks.reduce((y, block) => paintBlock(ctx, block, y) + BLOCK_GAP, top);
+}
+
+function paintShade(ctx: Painter, paper: string, from: number) {
+  const shade = ctx.createLinearGradient(0, from, 0, HEIGHT);
+  shade.addColorStop(0, "transparent");
+  shade.addColorStop(0.7, paper);
+  shade.addColorStop(1, paper);
+  ctx.fillStyle = shade;
+  ctx.fillRect(0, from, WIDTH, HEIGHT - from);
+}
+
+/** A poster or a portrait, whole, from the top edge. */
+async function paintPicture(ctx: Painter, path: string | null, size: TmdbImageSize) {
+  const image = await loadImage(path, size);
+  if (image) paintCover(ctx, image, UPRIGHT_PICTURE);
+}
+
+/** One digit cut from a poster. It needs a canvas of its own, or it would cut its neighbours. */
+function paintDigit(ctx: Painter, digit: string, poster: HTMLImageElement | null, box: Box) {
+  const cutout = document.createElement("canvas");
+  cutout.width = box.width;
+  cutout.height = box.height;
+
+  const cut = cutout.getContext("2d")!;
+  const size = box.width / LETTER;
+  setFont(cut, size, 900);
+  cut.fillStyle = ctx.fillStyle;
+  cut.fillText(digit, 0, box.height * 0.96);
+  cut.globalCompositeOperation = "source-atop";
+  if (poster) paintCover(cut, poster, { x: 0, y: 0, width: box.width, height: box.height });
+
+  ctx.drawImage(cutout, box.x, box.y);
+}
+
+async function paintYear(ctx: Painter, scene: SceneOf<"year">, end: number) {
+  const { posters, year } = scene;
+  const digits = String(year).split("");
+  const images = await Promise.all(
+    digits.map((_, index) => loadImage(posters[index % posters.length] ?? null, "w500")),
+  );
+
+  const rowHeight = Math.min(620, (end - TOP) / 2);
+  const height = rowHeight - 40;
+  const width = Math.min(INNER / 2, (height / 0.76) * LETTER);
+  digits.forEach((digit, index) => {
+    const x = PAD + (index % 2) * width;
+    const y = end - rowHeight * (index < 2 ? 2 : 1);
+    paintDigit(ctx, digit, images[index] ?? null, { x, y, width, height });
+  });
+}
+
+function paintFigure(ctx: Painter, { figure }: SceneOf<"figure">, accent: string, end: number) {
+  const size = Math.min(INNER / (figure.length * LETTER), 900);
   ctx.save();
-  ctx.shadowColor = `${tint}99`;
-  ctx.shadowBlur = 80;
-  ctx.shadowOffsetY = 30;
-  ctx.beginPath();
-  ctx.roundRect(x, y, width, height, 28);
-  ctx.clip();
-  ctx.drawImage(poster, x, y, width, height);
+  setFont(ctx, size, 800);
+  ctx.fillStyle = accent;
+  ctx.fillText(figure, PAD, end - 100, INNER);
   ctx.restore();
-  return y + height;
 }
 
-function paintBars(ctx: Painter, slide: StorySlide, tint: string, y: number) {
-  if (slide.visual?.kind !== "histogram") return;
-  const { buckets, peak } = slide.visual;
-  const top = Math.max(1, ...buckets.map((bucket) => bucket.count));
-  const area = 360;
-  const gap = 8;
-  const bar = (WIDTH - PAD * 2 - gap * (buckets.length - 1)) / buckets.length;
-  buckets.forEach((bucket, index) => {
-    const height = bucket.count > 0 ? Math.max(10, (bucket.count / top) * area) : 0;
-    ctx.fillStyle = tint;
-    ctx.globalAlpha = index === peak ? 1 : 0.35;
-    ctx.fillRect(PAD + index * (bar + gap), y + area - height, bar, height);
-  });
-  ctx.globalAlpha = 1;
-}
+async function paintColumns(ctx: Painter, { columns }: SceneOf<"columns">, box: Box) {
+  const images = await Promise.all(
+    columns.map(({ film }) => loadImage(film.backdropPath ?? film.posterPath, "w780")),
+  );
+  const step = box.height / columns.length;
 
-function paintRows(ctx: Painter, slide: StorySlide, y: number) {
-  if (slide.visual?.kind !== "ranking") return;
-  slide.visual.rows.forEach((row, index) => {
-    const top = y + index * 104;
-    ctx.fillStyle = "rgb(255 255 255 / 0.1)";
-    ctx.beginPath();
-    ctx.roundRect(PAD, top, WIDTH - PAD * 2, 84, 20);
-    ctx.fill();
-    ctx.fillStyle = "#fff";
-    ctx.font = `34px ${FONT}`;
-    ctx.textAlign = "left";
-    ctx.fillText(row.label, PAD + 32, top + 54, 560);
-    ctx.fillStyle = "rgb(255 255 255 / 0.6)";
+  columns.forEach(({ film, value, share }, index) => {
+    const y = box.y + index * step;
+    const bar = { x: box.x, y, width: Math.max(120, box.width * share), height: step - 84 };
+    const image = images[index];
+    if (image) paintCover(ctx, image, bar, 20);
+    else ctx.fillRect(bar.x, bar.y, bar.width, bar.height);
+
+    const baseline = y + step - 34;
+    setFont(ctx, 36);
+    ctx.fillText(film.title, box.x, baseline, box.width - 200);
+    setFont(ctx, 36, 700);
     ctx.textAlign = "right";
-    ctx.fillText(row.value, WIDTH - PAD - 32, top + 54);
+    ctx.fillText(value, box.x + box.width, baseline);
+    ctx.textAlign = "left";
   });
 }
 
-// Draws one story slide as a shareable image. Titles, posters and bars come
-// from the same slide data the page renders, so the two cannot disagree.
+function paintGenres(ctx: Painter, { words }: SceneOf<"words">, box: Box) {
+  const rows = words.flatMap((word) => {
+    const lines = wordLines(word);
+    return lines.map((text, index) => ({
+      text,
+      scale: wordScale(word),
+      value: index === lines.length - 1 ? word.value : "",
+    }));
+  });
+  const widest = Math.max(...rows.map(({ text, scale }) => text.length * scale));
+  const stacked = rows.reduce((sum, { scale }) => sum + scale, 0);
+  const unit = Math.min((box.width - 130) / (widest * LETTER), box.height / stacked);
+
+  let baseline = box.y + box.height - stacked * unit;
+  for (const { text, scale, value } of rows) {
+    const size = unit * scale;
+    baseline += size;
+    setFont(ctx, size, 800);
+    ctx.fillText(text, box.x, baseline);
+    const end = box.x + ctx.measureText(text).width;
+    setFont(ctx, 34);
+    ctx.fillText(value, end + 24, baseline);
+  }
+}
+
+function paintBars(ctx: Painter, { buckets, peak, unit }: SceneOf<"bars">, box: Box) {
+  const highest = Math.max(1, ...buckets.map(({ count }) => count));
+  const step = box.width / buckets.length;
+  const floor = box.y + box.height - 70;
+  const tallest = box.height - 150;
+
+  ctx.save();
+  ctx.textAlign = "center";
+  buckets.forEach(({ label, count }, index) => {
+    const isPeak = index === peak;
+    const height = Math.max(4, (count / highest) * tallest);
+    const x = box.x + index * step;
+
+    ctx.globalAlpha = isPeak ? 1 : 0.3;
+    ctx.beginPath();
+    ctx.roundRect(x + 6, floor - height, step - 12, height, 12);
+    ctx.fill();
+
+    ctx.globalAlpha = 1;
+    setFont(ctx, 32, isPeak ? 700 : 400);
+    ctx.fillText(label, x + step / 2, floor + 54);
+    if (isPeak) ctx.fillText(`${count} ${unit}`, x + step / 2, floor - height - 24);
+  });
+  ctx.restore();
+}
+
+async function paintPosters(ctx: Painter, { posters }: SceneOf<"finale">, box: Box) {
+  const loaded = await Promise.all(posters.slice(0, 6).map((path) => loadImage(path, "w342")));
+  const images = loaded.filter((image) => image !== null);
+  const gap = 24;
+  const columns = Math.min(3, images.length);
+  const rows = Math.ceil(images.length / 3);
+  if (rows === 0) return;
+
+  const byWidth = (box.width - gap * (columns - 1)) / columns;
+  const byHeight = (((box.height - gap * (rows - 1)) / rows) * 2) / 3;
+  const width = Math.min(byWidth, byHeight);
+  const height = width * 1.5;
+  const top = box.y + box.height - rows * height - (rows - 1) * gap;
+  images.forEach((image, index) => {
+    const x = box.x + (index % 3) * (width + gap);
+    const y = top + Math.floor(index / 3) * (height + gap);
+    paintCover(ctx, image, { x, y, width, height }, 20);
+  });
+}
+
+/** What lies behind the words, or over them. */
+async function paintAbove(ctx: Painter, scene: StoryScene, inks: ShareInks, end: number) {
+  if (scene.kind === "film") {
+    const { posterPath, backdropPath } = scene.film;
+    await paintPicture(ctx, posterPath ?? backdropPath, "w780");
+  }
+  if (scene.kind === "person") {
+    await paintPicture(ctx, scene.profilePath ?? scene.films[0]?.posterPath ?? null, "h632");
+  }
+  if (scene.kind === "film" || scene.kind === "person") paintShade(ctx, inks.paper, HEIGHT * 0.35);
+  if (scene.kind === "year") await paintYear(ctx, scene, end - 50);
+  if (scene.kind === "figure") paintFigure(ctx, scene, inks.accent, end);
+}
+
+async function paintBelow(ctx: Painter, scene: StoryScene, box: Box) {
+  if (scene.kind === "columns") await paintColumns(ctx, scene, box);
+  if (scene.kind === "words") paintGenres(ctx, scene, box);
+  if (scene.kind === "bars") paintBars(ctx, scene, box);
+  if (scene.kind === "finale") await paintPosters(ctx, scene, box);
+}
+
+const WORDS_LAST: StoryScene["kind"][] = ["film", "person", "year", "figure"];
+
+/** Paints a slide of the story from the same data the page shows, so the two cannot disagree. */
 export async function paintShareCard(
   canvas: HTMLCanvasElement,
   slide: StorySlide,
-  tint: string,
+  inks: ShareInks,
   footer: string,
 ): Promise<void> {
   canvas.width = WIDTH;
@@ -112,37 +309,23 @@ export async function paintShareCard(
   const ctx = canvas.getContext("2d");
   if (!ctx) return;
 
-  const posterPath = slide.visual?.kind === "poster" ? slide.visual.posterPath : null;
-  const poster = posterPath ? await loadImage(proxiedImage(posterPath, "w500")) : null;
+  ctx.fillStyle = inks.paper;
+  ctx.fillRect(0, 0, WIDTH, HEIGHT);
+  ctx.fillStyle = inks.ink;
 
-  paintBackdrop(ctx, tint);
-  ctx.textAlign = "center";
-
-  ctx.fillStyle = tint;
-  ctx.font = `bold 34px ${FONT}`;
-  ctx.fillText(slide.eyebrow.toUpperCase(), WIDTH / 2, 220);
-
-  let y = 300;
-  if (poster) y = paintPoster(ctx, poster, tint, y) + 90;
-  else y = 560;
-
-  ctx.fillStyle = "#fff";
-  ctx.font = `bold 84px ${FONT}`;
-  y = paintLines(ctx, wrap(ctx, slide.title, WIDTH - PAD * 2), WIDTH / 2, y, 104);
-
-  if (slide.caption) {
-    ctx.fillStyle = "rgb(255 255 255 / 0.7)";
-    ctx.font = `40px ${FONT}`;
-    y = paintLines(ctx, wrap(ctx, slide.caption, WIDTH - PAD * 2), WIDTH / 2, y + 24, 56);
+  const words = wordsOf(ctx, slide);
+  if (WORDS_LAST.includes(slide.scene.kind)) {
+    const top = WORDS_END - wordsHeight(words);
+    await paintAbove(ctx, slide.scene, inks, top);
+    ctx.fillStyle = inks.ink;
+    paintWords(ctx, words, top);
+  } else {
+    const y = paintWords(ctx, words, TOP) + 40;
+    await paintBelow(ctx, slide.scene, { x: PAD, y, width: INNER, height: WORDS_END - y });
   }
 
-  paintBars(ctx, slide, tint, y + 80);
-  paintRows(ctx, slide, y + 60);
-
-  ctx.textAlign = "center";
-  ctx.fillStyle = "rgb(255 255 255 / 0.5)";
-  ctx.font = `32px ${FONT}`;
-  ctx.fillText(footer, WIDTH / 2, HEIGHT - 110);
+  setFont(ctx, 32);
+  ctx.fillText(footer, PAD, FOOTER_Y, INNER);
 }
 
 export function canvasToBlob(canvas: HTMLCanvasElement): Promise<Blob | null> {

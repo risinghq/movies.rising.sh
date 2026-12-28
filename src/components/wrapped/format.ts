@@ -7,6 +7,44 @@ const dateFormatter = new Intl.DateTimeFormat("en-US", {
   timeZone: "UTC",
 });
 
+export const WEEKDAYS = [
+  "Monday",
+  "Tuesday",
+  "Wednesday",
+  "Thursday",
+  "Friday",
+  "Saturday",
+  "Sunday",
+];
+export const MONTHS = [
+  "January",
+  "February",
+  "March",
+  "April",
+  "May",
+  "June",
+  "July",
+  "August",
+  "September",
+  "October",
+  "November",
+  "December",
+];
+
+/** The index of the highest count, and the first one of a tie. */
+export function peakOf(counts: readonly number[]): number {
+  return counts.indexOf(Math.max(...counts));
+}
+
+export function plural(count: number, one: string, many = `${one}s`): string {
+  return `${formatNumber(count)} ${count === 1 ? one : many}`;
+}
+
+export function joinNames(names: string[]): string {
+  if (names.length <= 1) return names.join("");
+  return `${names.slice(0, -1).join(", ")} and ${names[names.length - 1]}`;
+}
+
 export function formatNumber(value: number): string {
   return numberFormatter.format(value);
 }
@@ -34,7 +72,7 @@ export function againstLastYear(wrapped: WrappedSummary): string | null {
   if (!previous || previous.minutes === 0 || wrapped.totalMinutes === 0) return null;
   const change = (wrapped.totalMinutes - previous.minutes) / previous.minutes;
   const percent = Math.round(Math.abs(change) * 100);
-  if (percent === 0) return `About the same as ${previous.year}.`;
+  if (percent === 0) return `about the same as ${previous.year}.`;
   return `${percent}% ${change > 0 ? "more" : "less"} than ${previous.year}.`;
 }
 

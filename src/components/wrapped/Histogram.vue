@@ -1,67 +1,85 @@
 <script setup lang="ts">
 import { computed } from "vue";
-import type { WrappedBucket } from "@/domain/insights/wrapped";
 
-// `peak` marks one bar and dims the rest; `tint` colours the bars.
-const props = withDefaults(
-  defineProps<{
-    buckets: WrappedBucket[];
-    unit: string;
-    peak?: number;
-    tint?: string;
-    heightClass?: string;
-  }>(),
-  { peak: -1, tint: undefined, heightClass: "h-32" },
-);
+/** One bar for each bucket. `peak` is the index of the bar that stands out from the others. */
+const props = defineProps<{
+  buckets: readonly { label: string; count: number }[];
+  unit: string;
+  peak: number;
+}>();
 
-const top = computed(() => Math.max(1, ...props.buckets.map((bucket) => bucket.count)));
-
-function barStyle(count: number, index: number) {
-  const height = count <= 0 ? 0 : Math.max(6, Math.round((count / top.value) * 100));
-  return {
-    height: `${height}%`,
-    background: props.tint,
-    opacity: props.peak >= 0 && index !== props.peak ? 0.35 : 1,
-  };
-}
+const bars = computed(() => {
+  const highest = Math.max(1, ...props.buckets.map(({ count }) => count));
+  return props.buckets.map(({ label, count }) => ({ label, count, share: count / highest }));
+});
 </script>
 
 <template>
-  <ol class="flex items-end gap-1" :class="props.heightClass" role="list">
+  <ol class="histogram">
     <li
-      v-for="(bucket, index) in props.buckets"
-      :key="bucket.label"
-      class="flex h-full min-w-0 flex-1 flex-col items-center justify-end gap-1"
-      :title="`${bucket.label}: ${bucket.count} ${props.unit}`"
+      v-for="({ label, count, share }, index) in bars"
+      :key="label"
+      class="bucket"
+      :class="{ peak: index === peak }"
+      :title="`${label}: ${count} ${unit}`"
     >
-      <span class="text-xs font-mono text-fg-subtle">
-        {{ bucket.count > 0 ? bucket.count : "" }}
-      </span>
-      <div
-        class="bar w-full rounded-sm"
-        :class="props.tint ? '' : 'bg-accent/80'"
-        :style="barStyle(bucket.count, index)"
-      />
-      <span class="text-xs font-mono text-fg-subtle">{{ bucket.label }}</span>
+      <span v-if="count > 0">{{ count }}</span>
+      <span class="bar" :style="{ '--share': share }" />
+      <span>{{ label }}</span>
     </li>
   </ol>
 </template>
 
 <style scoped>
+.histogram {
+  --tallest: 7rem;
+
+  display: grid;
+  grid-auto-columns: minmax(0, 1fr);
+  grid-auto-flow: column;
+  gap: 0.25rem;
+  color: var(--fg-muted);
+  font-family: var(--font-mono, monospace);
+  font-size: 0.75rem;
+  line-height: 1.25;
+}
+
+.bucket {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: end;
+  gap: 0.375rem;
+}
+
 .bar {
-  transform-origin: bottom;
-  animation: grow 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+  inline-size: 100%;
+  min-block-size: 2px;
+  block-size: calc(var(--share) * var(--tallest));
+  border-radius: 0.25rem;
+  background: var(--accent-fill);
+  opacity: 0.35;
+}
+
+.peak {
+  color: var(--fg);
+  font-weight: 700;
+}
+
+.peak .bar {
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .bar {
+    transform-origin: bottom;
+    animation: grow 0.6s var(--ease-out) backwards;
+  }
 }
 
 @keyframes grow {
   from {
     transform: scaleY(0);
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .bar {
-    animation: none;
   }
 }
 </style>
