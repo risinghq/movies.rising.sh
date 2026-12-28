@@ -78,11 +78,14 @@ Put a component that listens, or that changes after it renders, in
 
 `wake` says when its code runs:
 
-| Value   | The island starts                                              |
-| ------- | -------------------------------------------------------------- |
-| `touch` | When a pointer, a finger or focus reaches it. The default.     |
-| `load`  | With the page, for a part that changes without a touch.        |
-| `call`  | When `openIsland(name)` asks for it, as for the search palette |
+| Value   | The island starts                                          |
+| ------- | ---------------------------------------------------------- |
+| `touch` | When a pointer, a finger or focus reaches it. The default. |
+| `load`  | With the page, for a part that changes without a touch.    |
+| `call`  | In idle time, or when `openIsland(name)` asks for it first |
+
+`call` is for a part that a key or another part opens, as the search palette: no
+pointer reaches it beforehand to start it early.
 
 A press on a sleeping island is held until it runs, then pressed again. The code
 of sleeping islands is fetched while the browser is idle.

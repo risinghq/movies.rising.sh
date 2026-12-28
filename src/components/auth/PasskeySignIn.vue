@@ -13,9 +13,7 @@ async function askForPasskey() {
   return withPasskeyMessage(await signInWithPasskey());
 }
 
-async function submit() {
-  if (await signIn.run(askForPasskey)) await leaveFor(props.next);
-}
+const submit = () => signIn.run(askForPasskey, () => leaveFor(props.next));
 </script>
 
 <template>

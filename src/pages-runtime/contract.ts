@@ -12,5 +12,5 @@ export type Wake =
   | "load"
   /** When a pointer, a finger or the focus reaches it. The first click is kept. */
   | "touch"
-  /** When something on the page opens it. See `openIsland`. */
+  /** In idle time after the load, or sooner when something opens it. See `openIsland`. */
   | "call";

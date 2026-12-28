@@ -2,8 +2,8 @@
 import { ref, computed, watch, nextTick, onMounted } from "vue";
 import Modal from "@/components/ui/Modal.vue";
 import PaletteResults from "@/components/PaletteResults.vue";
-import { auth } from "@/auth-client";
 import { useMediaSearch } from "@/composables/useMediaSearch";
+import { signOut } from "@/shell/sign-out";
 
 const props = defineProps<{
   user: { username?: string | null } | null;
@@ -48,10 +48,7 @@ const commands = computed<Command[]>(() => {
         id: "signout",
         label: "sign out",
         icon: "i-lucide:log-out",
-        action: async () => {
-          await auth.signOut();
-          window.location.href = "/";
-        },
+        action: signOut,
       },
     ];
   }

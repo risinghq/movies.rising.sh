@@ -10,7 +10,11 @@ export function useSaveAction() {
   const saved = ref(false);
   const error = ref("");
 
-  async function run(action: () => Promise<unknown>): Promise<boolean> {
+  /** `leave` follows a success, and the save counts as running until it settles. */
+  async function run(
+    action: () => Promise<unknown>,
+    leave?: () => Promise<void>,
+  ): Promise<boolean> {
     saving.value = true;
     saved.value = false;
     error.value = "";
@@ -21,6 +25,7 @@ export function useSaveAction() {
         if (err) throw new Error(err.message ?? "update failed");
       }
       saved.value = true;
+      await leave?.();
       return true;
     } catch (e) {
       error.value = e instanceof Error ? e.message : "update failed";

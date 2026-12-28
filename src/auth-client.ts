@@ -46,7 +46,6 @@ async function post(path: string, body: object): Promise<AuthResult> {
 export const auth = {
   signIn: (account: { email: string; password: string }) => post("sign-in/email", account),
   signUp: (account: NewAccount) => post("sign-up/email", account),
-  signOut: () => post("sign-out", {}),
   updateUser: (changes: UserChanges) => post("update-user", changes),
   changePassword: (change: PasswordChange) => post("change-password", change),
   requestPasswordReset: (request: { email: string; redirectTo: string }) =>

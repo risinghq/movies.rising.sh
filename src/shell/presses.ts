@@ -2,18 +2,10 @@ import { openIsland } from "@/pages-runtime/islands";
 import { modKeyText } from "@/shared/mod-key";
 import { toggleClipped, unfold } from "./disclose";
 import { clearSearch } from "./search-field";
+import { signOut } from "./sign-out";
 
 /** Older browsers do not know `command` and `commandfor` on a button. */
 const opensDialogs = "commandForElement" in HTMLButtonElement.prototype;
-
-async function signOut() {
-  await fetch("/api/auth/sign-out", {
-    method: "POST",
-    headers: { "content-type": "application/json" },
-    body: "{}",
-  });
-  location.assign("/login");
-}
 
 function runCommand(button: HTMLButtonElement) {
   const dialog = document.getElementById(button.getAttribute("commandfor")!) as HTMLDialogElement;
