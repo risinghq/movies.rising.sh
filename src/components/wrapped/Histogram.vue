@@ -34,7 +34,7 @@ function barStyle(count: number, index: number) {
       class="flex h-full min-w-0 flex-1 flex-col items-center justify-end gap-1"
       :title="`${bucket.label}: ${bucket.count} ${props.unit}`"
     >
-      <span class="text-[0.6rem] font-mono text-fg-subtle">
+      <span class="text-xs font-mono text-fg-subtle">
         {{ bucket.count > 0 ? bucket.count : "" }}
       </span>
       <div
@@ -42,7 +42,7 @@ function barStyle(count: number, index: number) {
         :class="props.tint ? '' : 'bg-accent/80'"
         :style="barStyle(bucket.count, index)"
       />
-      <span class="text-[0.6rem] font-mono text-fg-subtle">{{ bucket.label }}</span>
+      <span class="text-xs font-mono text-fg-subtle">{{ bucket.label }}</span>
     </li>
   </ol>
 </template>

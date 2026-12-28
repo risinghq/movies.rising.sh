@@ -9,6 +9,7 @@ const row = (id: string, score100: number | null, releaseDate: string, watchedOn
   title: id,
   slug: id,
   posterPath: null,
+  backdropPath: null,
   releaseDate,
   runtime: 100,
   score100,

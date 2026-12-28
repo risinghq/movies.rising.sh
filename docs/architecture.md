@@ -465,7 +465,8 @@ profile is visible only to its owner. `profilePage` formats the displayed
 average score in the viewer's own rating system (the default system for an
 anonymous viewer) and never reads the profile owner's settings, so
 `ProfileCardModel` has no rating system field and a public profile reveals
-nothing about the owner's choice.
+nothing about the owner's choice. The diary on a public profile holds days and
+never times of day.
 
 A public profile's link preview is drawn by `routes/og/u/[username].ts`.
 `src/og/profile-card.ts` builds the card as a satori element tree from the same

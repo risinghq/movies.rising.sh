@@ -14,7 +14,8 @@ export async function favoriteMediaForUser(
     .select({ mediaId: favoriteMedia.mediaId, media })
     .from(favoriteMedia)
     .innerJoin(media, eq(favoriteMedia.mediaId, media.id))
-    .where(eq(favoriteMedia.userId, userId));
+    .where(eq(favoriteMedia.userId, userId))
+    .orderBy(favoriteMedia.createdAt);
 }
 
 export async function favoritePeopleForUser(userId: string) {
@@ -27,7 +28,8 @@ export async function favoritePeopleForUser(userId: string) {
     })
     .from(favoritePeople)
     .innerJoin(people, eq(favoritePeople.personId, people.id))
-    .where(eq(favoritePeople.userId, userId));
+    .where(eq(favoritePeople.userId, userId))
+    .orderBy(favoritePeople.createdAt);
 }
 
 export async function isMediaFavorited(userId: string, mediaId: string): Promise<boolean> {

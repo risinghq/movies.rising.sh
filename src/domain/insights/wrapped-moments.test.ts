@@ -11,6 +11,7 @@ function play(over: Partial<WatchHistoryRow> & { mediaId: string }): WatchHistor
     title: over.mediaId,
     slug: over.mediaId,
     posterPath: null,
+    backdropPath: null,
     releaseDate: null,
     runtime: 100,
     score100: null,

@@ -1,5 +1,5 @@
 import type { MediaType } from "@/domain/catalog/media";
-import { instantFor } from "@/domain/instant";
+import { buildDiary, type DiaryMonth, type Finish, type Play } from "./diary";
 
 type FormatStatsSource = {
   mediaType: MediaType;
@@ -13,27 +13,6 @@ type WatchDaySource = {
 
 type CalendarSource = {
   watchedOn: string;
-};
-
-type FinishedSource = {
-  id: string;
-  mediaId: string;
-  mediaType: MediaType;
-  title: string;
-  slug: string;
-  completedAt: number;
-};
-
-type ProfileActivitySource = {
-  id: string;
-  mediaId: string;
-  mediaType: MediaType;
-  title: string;
-  slug: string;
-  watchedAt: number;
-  watchedOn: string;
-  seasonNumber: number | null;
-  episodeNumber: number | null;
 };
 
 export type ProfileFormatStat = {
@@ -59,23 +38,9 @@ export type ProfileCalendarDay = {
   count: number;
 };
 
-// Day-level by design: the feed exposes `watchedOn` (a calendar day) and never a
-// timestamp, so the same shape is safe to render on a public profile.
-export type ProfileActivityItem = {
-  kind: "watched" | "finished";
-  id: string;
-  mediaId: string;
-  mediaType: MediaType;
-  title: string;
-  slug: string;
-  watchedOn: string;
-  seasonNumber: number | null;
-  episodeNumber: number | null;
-};
-
 export type ProfileActivity = {
   calendar: ProfileCalendarDay[];
-  recent: ProfileActivityItem[];
+  diary: DiaryMonth[];
 };
 
 function average(sum: number, count: number): number | null {
@@ -156,59 +121,19 @@ export function buildActivityCalendar(
   });
 }
 
-function recentActivity(
-  history: ProfileActivitySource[],
-  finished: FinishedSource[],
-  timeZone: string | null,
-  limit = 20,
-): ProfileActivityItem[] {
-  const watched = history.map((row) => ({
-    at: row.watchedAt,
-    item: {
-      kind: "watched" as const,
-      id: row.id,
-      mediaId: row.mediaId,
-      mediaType: row.mediaType,
-      title: row.title,
-      slug: row.slug,
-      watchedOn: row.watchedOn,
-      seasonNumber: row.seasonNumber,
-      episodeNumber: row.episodeNumber,
-    },
-  }));
-  const finishes = finished.map((row) => ({
-    at: row.completedAt,
-    item: {
-      kind: "finished" as const,
-      id: `finished-${row.id}`,
-      mediaId: row.mediaId,
-      mediaType: row.mediaType,
-      title: row.title,
-      slug: row.slug,
-      watchedOn: instantFor(row.completedAt, timeZone).watchedOn,
-      seasonNumber: null,
-      episodeNumber: null,
-    },
-  }));
-  return [...watched, ...finishes]
-    .sort((a, b) => b.at - a.at)
-    .slice(0, limit)
-    .map((entry) => entry.item);
-}
-
 // The public projection: stats and activity, no ratings system and no genre data.
 export function buildProfileActivity(
   library: FormatStatsSource[],
-  history: ProfileActivitySource[],
+  history: Play[],
   today = new Date(),
-  finished: FinishedSource[] = [],
+  finished: Finish[] = [],
   timeZone: string | null = null,
 ): { stats: ProfileStats; activity: ProfileActivity } {
   return {
     stats: buildProfileStats(library, history),
     activity: {
       calendar: buildActivityCalendar(history, 365, today),
-      recent: recentActivity(history, finished, timeZone),
+      diary: buildDiary(history, finished, timeZone),
     },
   };
 }

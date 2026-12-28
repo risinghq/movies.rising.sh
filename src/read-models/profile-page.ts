@@ -2,6 +2,7 @@ import { genresByMedia } from "@/domain/catalog/metadata";
 import { buildMirror, type Mirror } from "@/domain/insights/mirror";
 import { buildProfileActivity } from "@/domain/insights/profile";
 import { wrappedYearsForUser } from "@/domain/insights/wrapped";
+import { yearPosters } from "@/domain/insights/year-posters";
 import { buildProfileCard, type ProfileCardModel } from "@/domain/profile-card";
 import type { RatingSystem } from "@/domain/rating";
 import { buildRecapYears, type RecapYear } from "@/domain/recaps";
@@ -11,6 +12,8 @@ import { listWatchHistory } from "@/domain/tracking/watch-history";
 import { getUserSettings, getUserTimeZone } from "@/domain/user";
 import { findViewableProfile } from "./viewable-profile";
 
+type Cover = { posterPath: string | null; backdropPath: string | null };
+
 export type ProfilePageModel =
   | { kind: "not_found" }
   | {
@@ -18,8 +21,10 @@ export type ProfilePageModel =
       viewer: { owner: boolean };
       isPrivate: boolean;
       card: ProfileCardModel;
+      /** The picture behind the name. */
+      cover: Cover | null;
       insights: Mirror | null;
-      recapYears: RecapYear[];
+      recapYears: (RecapYear & { posters: string[] })[];
     };
 
 export async function profilePage(input: {
@@ -65,12 +70,16 @@ export async function profilePage(input: {
             mediaType: entry.media.mediaType,
             title: entry.media.title,
             slug: entry.media.slug,
+            posterPath: entry.media.posterPath,
             completedAt: entry.completedAt,
           },
         ],
   );
   const { stats, activity } = buildProfileActivity(library, history, today, finished, timeZone);
-  const recapYears = buildRecapYears({ activityYears, profile, owner, today });
+  const recapYears = buildRecapYears({ activityYears, profile, owner, today }).map((recap) => ({
+    ...recap,
+    posters: yearPosters(history, recap.year),
+  }));
   const insights = owner
     ? buildMirror(history, await genresForHistory(history), entries, today.getTime())
     : null;
@@ -86,9 +95,20 @@ export async function profilePage(input: {
       activity,
       favorites: { media: favoriteMedia, people: favoritePeople },
     }),
+    cover: findCover(
+      favoriteMedia.map(({ media }) => media),
+      history,
+    ),
     insights,
     recapYears,
   };
+}
+
+function findCover(favorites: Cover[], history: (Cover & { watchedAt: number })[]): Cover | null {
+  const latest = history.toSorted((a, b) => b.watchedAt - a.watchedAt);
+  const film = [...favorites, ...latest].find(({ backdropPath }) => backdropPath);
+
+  return film ? { posterPath: film.posterPath, backdropPath: film.backdropPath } : null;
 }
 
 async function viewerRatingSystemFor(viewerId: string | null): Promise<RatingSystem> {

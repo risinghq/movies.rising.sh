@@ -10,6 +10,7 @@ export type WatchHistoryRow = {
   title: string;
   slug: string;
   posterPath: string | null;
+  backdropPath: string | null;
   releaseDate: string | null;
   runtime: number | null;
   score100: number | null;
@@ -43,6 +44,7 @@ export async function listWatchHistory(
       title: media.title,
       slug: media.slug,
       posterPath: media.posterPath,
+      backdropPath: media.backdropPath,
       releaseDate: media.releaseDate,
       runtime: media.runtime,
       score100: libraryEntries.score100,

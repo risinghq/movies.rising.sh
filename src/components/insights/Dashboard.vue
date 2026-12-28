@@ -7,7 +7,7 @@ const props = defineProps<{ insights: Mirror }>();
 </script>
 
 <template>
-  <div class="flex flex-col gap-10">
+  <div class="flex flex-col gap-14">
     <Patterns
       :weekday="props.insights.weekday"
       :day-part="props.insights.dayPart"

@@ -35,9 +35,9 @@ const headline = computed(() => {
   const { busiest, weekendShare } = props.weekday;
   if (!busiest) return "";
 
-  if (weekendShare >= WEEKEND_SHARE) return `you watch most on ${busiest.label}s, at the weekend.`;
-  if (weekendShare <= WEEKNIGHT_SHARE) return `you watch most on ${busiest.label}s, on weeknights.`;
-  return `you watch most on ${busiest.label}s.`;
+  if (weekendShare >= WEEKEND_SHARE) return `you watch most on ${busiest.label}s, at the weekend`;
+  if (weekendShare <= WEEKNIGHT_SHARE) return `you watch most on ${busiest.label}s, on weeknights`;
+  return `you watch most on ${busiest.label}s`;
 });
 
 function formatHour(hour: number) {
@@ -77,12 +77,16 @@ const notes = computed(() =>
 </script>
 
 <template>
-  <PageSection v-if="hasPattern" title="your patterns" :hint="headline">
+  <PageSection v-if="hasPattern" :title="headline">
     <Histogram :buckets="days" unit="watches" :peak="busiestDay" />
 
-    <ul v-if="notes.length > 0" class="flex flex-col gap-1.5 font-mono text-xs text-fg-muted">
-      <li v-for="note in notes" :key="note.icon" class="flex items-center gap-2">
-        <span :class="note.icon" class="size-3.5 shrink-0 text-fg-subtle" aria-hidden="true" />
+    <ul v-if="notes.length > 0" class="flex flex-col gap-2 font-mono text-sm text-fg-muted">
+      <li v-for="note in notes" :key="note.icon" class="flex items-baseline gap-2.5">
+        <span
+          :class="note.icon"
+          class="size-3.5 shrink-0 translate-y-0.5 text-fg-subtle"
+          aria-hidden="true"
+        />
         {{ note.text }}
       </li>
     </ul>
