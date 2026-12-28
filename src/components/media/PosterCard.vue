@@ -29,10 +29,10 @@ defineProps<{
       >
         {{ title }}
       </span>
-      <span v-if="subtitle" class="font-mono text-[0.7rem] text-fg-muted leading-snug line-clamp-1">
+      <span v-if="subtitle" class="font-mono text-xs text-fg-muted leading-snug line-clamp-1">
         {{ subtitle }}
       </span>
-      <span v-if="year" class="font-mono text-[0.65rem] text-fg-subtle">{{ year }}</span>
+      <span v-if="year" class="font-mono text-xs text-fg-subtle">{{ year }}</span>
     </div>
   </a>
 </template>

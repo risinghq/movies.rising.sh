@@ -65,6 +65,7 @@ export type GhostedShow = {
   mediaId: string;
   title: string;
   slug: string;
+  posterPath: string | null;
   lastWatchedAt: number;
   watchedEpisodeCount: number;
   airedEpisodeCount: number;
@@ -306,6 +307,7 @@ type LedgerEntry = {
   mediaId: string;
   title: string;
   slug: string;
+  posterPath: string | null;
   status: LibraryStatus;
   lastWatchedAt: number | null;
   watchedEpisodeCount: number;
@@ -334,6 +336,7 @@ export function buildLedger(entries: LedgerEntry[], now: number): Ledger {
         mediaId: entry.mediaId,
         title: entry.title,
         slug: entry.slug,
+        posterPath: entry.posterPath,
         lastWatchedAt: entry.lastWatchedAt!,
         watchedEpisodeCount: entry.watchedEpisodeCount,
         airedEpisodeCount: entry.airedEpisodeCount!,
@@ -363,6 +366,7 @@ export function buildMirror(
       mediaId: entry.mediaId,
       title: entry.media.title,
       slug: entry.media.slug,
+      posterPath: entry.media.posterPath,
       status: entry.status,
       lastWatchedAt: entry.lastWatchedAt,
       watchedEpisodeCount: entry.watchedEpisodeCount,

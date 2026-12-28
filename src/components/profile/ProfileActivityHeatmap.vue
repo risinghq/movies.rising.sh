@@ -4,15 +4,10 @@ import type { ProfileCalendarDay } from "@/domain/insights/profile";
 import { dayText } from "@/shared/dates";
 import { countText } from "@/shared/voices";
 
+/** A year of days, a column for each week. A narrow place shows the latest half. */
 const props = defineProps<{
   days: ProfileCalendarDay[];
 }>();
-
-const weekdayLabels = ["sun", "mon", "tue", "wed", "thu", "fri", "sat"];
-const monthFormatter = new Intl.DateTimeFormat("en-US", {
-  month: "short",
-  timeZone: "UTC",
-});
 
 type CalendarWeek = {
   key: string;
@@ -20,18 +15,18 @@ type CalendarWeek = {
   days: Array<ProfileCalendarDay | null>;
 };
 
-const intensitySteps = [
-  { floor: 0.67, className: "border-fg/60 bg-fg/60" },
-  { floor: 0.34, className: "border-fg/35 bg-fg/35" },
-  { floor: 0, className: "border-fg/15 bg-fg/15" },
-];
+const NARROW_WEEKS = 26;
+const monthFormatter = new Intl.DateTimeFormat("en-US", {
+  month: "short",
+  timeZone: "UTC",
+});
 
 const maxCount = computed(() => Math.max(...props.days.map((day) => day.count), 0));
 const weeks = computed(() => buildWeeks(props.days));
 
 const summary = computed(() => {
   const watched = props.days.filter((day) => day.count > 0).length;
-  return `watched something on ${countText(watched, "day")} in the last year`;
+  return `watched something on ${countText(watched, "day")}.`;
 });
 
 function buildWeeks(days: ProfileCalendarDay[]): CalendarWeek[] {
@@ -55,6 +50,7 @@ function labelWeeks(columns: CalendarWeek[]) {
 function appendDay(columns: CalendarWeek[], day: ProfileCalendarDay): CalendarWeek[] {
   const weekday = utcWeekday(day.date);
   if (columns.length === 0 || weekday === 0) columns.push(emptyWeek());
+
   const column = columns.at(-1)!;
   if (!column.key) column.key = day.date;
   column.days[weekday] = day;
@@ -70,18 +66,13 @@ function weekMonth(column: CalendarWeek): string {
   return firstDay ? monthFormatter.format(utcDate(firstDay.date)).toLowerCase() : "";
 }
 
-function intensityClass(count: number) {
-  if (count === 0 || maxCount.value === 0) {
-    return "border-border bg-bg-elevated";
-  }
-
-  const ratio = count / maxCount.value;
-  return intensitySteps.find((step) => ratio >= step.floor)!.className;
+/** How strong a day is, from 0 for nothing watched to 3 for the fullest days. */
+function levelOf({ count }: ProfileCalendarDay) {
+  return maxCount.value === 0 ? 0 : Math.ceil((count / maxCount.value) * 3);
 }
 
 function describeDay(day: ProfileCalendarDay) {
-  const watches = day.count === 1 ? "1 watch" : `${day.count} watches`;
-  return `${dayText(day.date)}: ${watches}`;
+  return `${dayText(day.date)}: ${day.count === 1 ? "1 watch" : `${day.count} watches`}`;
 }
 
 function utcDate(date: string): Date {
@@ -94,57 +85,82 @@ function utcWeekday(date: string): number {
 </script>
 
 <template>
-  <div
-    class="calendar overflow-x-auto rounded-lg border border-border bg-bg-subtle p-4 focus-ring"
-    role="region"
-    aria-label="activity calendar"
-    tabindex="0"
-  >
-    <div
-      class="mr-auto flex w-max gap-3 font-mono text-[0.65rem] text-fg-subtle"
-      role="img"
-      :aria-label="summary"
-    >
-      <div class="week">
-        <span />
-        <span v-for="label in weekdayLabels" :key="label" class="flex items-center">
-          {{ label }}
-        </span>
-      </div>
-
-      <div class="flex gap-1">
-        <div v-for="week in weeks" :key="week.key" class="week w-3.5">
-          <span class="whitespace-nowrap">{{ week.label }}</span>
-          <template v-for="(day, weekday) in week.days" :key="weekday">
-            <span
-              v-if="day"
-              :title="describeDay(day)"
-              class="size-3.5 rounded-[4px] border"
-              :class="intensityClass(day.count)"
-            />
-            <span v-else class="size-3.5" />
-          </template>
-        </div>
+  <figure class="calendar">
+    <div class="weeks" aria-hidden="true">
+      <div
+        v-for="(week, index) in weeks"
+        :key="week.key"
+        class="week"
+        :class="{ older: index < weeks.length - NARROW_WEEKS }"
+      >
+        <span class="month">{{ week.label }}</span>
+        <template v-for="(day, weekday) in week.days" :key="weekday">
+          <span v-if="day" class="day" :data-level="levelOf(day)" :title="describeDay(day)" />
+          <span v-else class="day none" />
+        </template>
       </div>
     </div>
-  </div>
+    <figcaption class="summary">{{ summary }}</figcaption>
+  </figure>
 </template>
 
 <style scoped>
-/* Today is the last column, and a phone shows only a third of the year. A
-   right-to-left box starts at its end, without a script. */
 .calendar {
-  direction: rtl;
+  font-family: var(--font-mono, monospace);
+  container-type: inline-size;
 }
 
-.calendar > * {
-  direction: ltr;
+.weeks {
+  display: grid;
+  grid-auto-columns: minmax(0, 1fr);
+  grid-auto-flow: column;
+  gap: 0.1875rem;
+}
+
+.week {
+  display: grid;
+  gap: 0.1875rem;
 }
 
 /* A month's name is wider than its week, and hangs over the ones after it. */
-.week {
-  display: grid;
-  grid-template-rows: 1rem repeat(7, 0.875rem);
-  gap: 0.25rem;
+.month {
+  block-size: 1.25rem;
+  color: var(--fg-subtle);
+  font-size: 0.75rem;
+  white-space: nowrap;
+}
+
+.day {
+  aspect-ratio: 1;
+  border-radius: 20%;
+  background: var(--bg-elevated);
+}
+
+.day[data-level="1"] {
+  background: color-mix(in oklab, var(--accent) 40%, var(--bg-elevated));
+}
+
+.day[data-level="2"] {
+  background: color-mix(in oklab, var(--accent) 70%, var(--bg-elevated));
+}
+
+.day[data-level="3"] {
+  background: var(--accent);
+}
+
+.day.none {
+  background: none;
+}
+
+.summary {
+  margin-block-start: 0.75rem;
+  color: var(--fg-muted);
+  font-size: 0.8125rem;
+}
+
+@container (width < 40rem) {
+  .older {
+    display: none;
+  }
 }
 </style>
