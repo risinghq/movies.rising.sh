@@ -24,34 +24,34 @@
     "audit": "fallow audit --format pr-comment-github --quiet"
   },
   "dependencies": {
-    "@better-auth/passkey": "1.7.30",
+    "@better-auth/passkey": "1.7.31",
     "@fontsource-variable/geist": "^5.3.1",
     "@fontsource-variable/geist-mono": "^5.3.1",
     "@fontsource/geist": "^5.3.1",
     "@fontsource/geist-mono": "^5.3.1",
     "@resvg/resvg-wasm": "^2.6.2",
     "@risinghq/ui": "^0.0.44",
-    "@void/vue": "^1.14.0",
-    "better-auth": "1.7.30",
+    "@void/vue": "^1.18.1",
+    "better-auth": "1.7.31",
     "drizzle-orm": "^0.45.4",
     "fflate": "^0.8.4",
     "satori": "0.33.5",
     "valibot": "^1.6.0",
-    "void": "^1.14.0",
+    "void": "^1.18.1",
     "vue": "3.6.0-rc.21"
   },
   "devDependencies": {
     "@e18e/eslint-plugin": "0.8.1",
-    "@iconify-json/lucide": "^1.2.165",
-    "@types/bun": "^1.4.5",
+    "@iconify-json/lucide": "^1.2.168",
+    "@types/bun": "^1.5.0",
     "eslint-plugin-regexp": "3.3.3",
     "fallow": "4.0.0",
     "lightningcss": "^1.33.0",
-    "miniflare": "5.20261208.1",
-    "typescript": "^7.0.2",
+    "miniflare": "5.20261216.0",
+    "typescript": "^7.1.2",
     "unocss": "^66.14.0",
-    "vite-plus": "1.10.0",
-    "wrangler": "^4.173.1"
+    "vite-plus": "1.11.1",
+    "wrangler": "^4.176.0"
   },
   "overrides": {
     "vite": "npm:@voidzero-dev/vite-plus-core@8.4.2000"
