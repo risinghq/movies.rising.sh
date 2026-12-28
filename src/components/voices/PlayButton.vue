@@ -3,7 +3,11 @@ import { computed, ref } from "vue";
 import { Button } from "@risinghq/ui/vapor/button";
 import type { QuoteSequence } from "@/composables/useQuoteSequence";
 
-const props = defineProps<{ sequence: QuoteSequence; filmTitle: string }>();
+const props = defineProps<{
+  sequence: QuoteSequence;
+  filmTitle: string;
+  variant?: "primary";
+}>();
 
 const button = ref<HTMLButtonElement | null>(null);
 
@@ -20,7 +24,7 @@ defineExpose({ focus: () => button.value?.focus({ preventScroll: true }) });
 </script>
 
 <template>
-  <Button ref="button" :aria-label="`${look.text}, ${filmTitle}`">
+  <Button ref="button" :variant="variant" :aria-label="`${look.text}, ${filmTitle}`">
     <span :class="look.icon" class="size-4" aria-hidden="true" />
     {{ look.text }}
   </Button>

@@ -1,15 +1,15 @@
 <script setup lang="ts">
 import type { Opinion } from "@/read-models/opinions";
-import type { VoiceRow } from "@/read-models/voice-rows";
+import type { VoiceTile } from "@/read-models/voice-tiles";
 import ButtonLink from "@/components/ui/ButtonLink.vue";
 import PageHeader from "@/components/ui/PageHeader.vue";
 import SectionTitle from "@/components/ui/SectionTitle.vue";
-import OpinionList from "@/islands/OpinionList.vue";
+import OpinionReel from "@/islands/OpinionReel.vue";
 import { Island } from "@/pages-runtime/Island";
-import VoiceRows from "@/components/voices/VoiceRows.vue";
+import VoiceTiles from "@/components/voices/VoiceTiles.vue";
 import { SIGN_UP_HREF } from "@/shared/next-path";
 
-defineProps<{ opinions: readonly Opinion[]; voices: readonly VoiceRow[] }>();
+defineProps<{ opinions: readonly Opinion[]; voices: readonly VoiceTile[] }>();
 </script>
 
 <template>
@@ -27,12 +27,14 @@ defineProps<{ opinions: readonly Opinion[]; voices: readonly VoiceRow[] }>();
         <SectionTitle>what they say</SectionTitle>
         <a href="/explore" class="accent-link">explore all</a>
       </header>
-      <Island :of="OpinionList" :opinions="opinions" />
+      <div class="[container-type:inline-size] overflow-hidden rounded-xl">
+        <Island :of="OpinionReel" :opinions="opinions" />
+      </div>
     </section>
 
     <section v-if="voices.length" class="flex flex-col gap-4">
       <SectionTitle>shows and people</SectionTitle>
-      <VoiceRows :voices="voices" />
+      <VoiceTiles :voices="voices" />
     </section>
   </main>
 </template>

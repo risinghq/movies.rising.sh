@@ -4,19 +4,20 @@ import { getUser } from "void/auth";
 import { entriesWithProgress } from "@/domain/tracking/library-entries";
 import { userRatingSystem } from "@/domain/user";
 import { loadOpinions } from "@/read-models/opinions";
-import { loadVoiceRows } from "@/read-models/voice-rows";
+import { listVoices } from "@/domain/voices/voices";
+import { voiceTiles } from "@/read-models/voice-tiles";
 import { continueWatching } from "@/shared/continue-watching";
 import { readChoice } from "@/shared/view-choices";
 
 export type Props = InferProps<typeof loader>;
 
-const HOME_OPINIONS = 2;
+const HOME_OPINIONS = 4;
 const HOME_VOICES = 4;
 
 async function loadGuestHome() {
   const [opinions, voices] = await Promise.all([
     loadOpinions({ limit: HOME_OPINIONS }),
-    loadVoiceRows(HOME_VOICES),
+    listVoices().then((all) => voiceTiles(all.slice(0, HOME_VOICES))),
   ]);
   return { opinions, voices };
 }

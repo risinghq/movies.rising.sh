@@ -278,14 +278,18 @@ the lines heard in it, in spoken order. The main lines are what the quote is
 about; the rest is what others say around them. A line whose speaker is unknown
 has no host, and the page shows it without a name.
 
-`/explore` and the first page of a hosted show open with opinions: one film and
-one quote each, taken in turn from the newest posts that hold quotes.
-[`loadOpinions`](../src/read-models/opinions.ts) picks them. Under them, a voice
-with post pages lists its posts as rows that open the post's page.
+`/explore`, the guest's home page and the first page of a hosted show open with
+opinions: a film and what one post said about it, taken in turn from the newest
+posts that hold quotes. [`loadOpinions`](../src/read-models/opinions.ts) picks
+them, and [`OpinionReel`](../src/islands/OpinionReel.vue) shows one at a time on
+a still of the film. The part that lies on the still has `data-ground="dark"`,
+which gives it the dark colours in both themes.
 
-`/explore` then gives each voice a row with its hosts and the films it came to
-last. [`loadVoiceRows`](../src/read-models/voice-rows.ts) reads them, and the
-guest's home page shows the first few.
+`/explore` then lists the titles that more than one voice came to, each voice as
+a tile with its hosts and newest films, and the guests who came most often.
+[`voiceTiles`](../src/read-models/voice-tiles.ts) reads the tiles, and the
+guest's home page shows the first few. A voice with post pages lists its posts
+as rows that open the post's page.
 
 A film's page shows the quotes that have audio from the post that quotes it
 most, and the other films of that post.

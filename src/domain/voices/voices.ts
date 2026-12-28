@@ -42,6 +42,32 @@ export async function findVoiceOfPerson(personTmdbId: number) {
   return VOICE_ROLES.flatMap((wanted) => rows.find((row) => row.role === wanted) ?? [])[0] ?? null;
 }
 
+/** Titles that more than one voice came to, the one with the most voices first. */
+export async function listSharedTitles(limit: number) {
+  const voiceCount = sql`count(distinct ${posts.voiceSlug})`;
+  const episodeCount = sql<number>`count(distinct ${posts.id})`;
+  const rows = await db
+    .select({
+      slug: media.slug,
+      title: media.title,
+      posterPath: media.posterPath,
+      episodeCount,
+      voices: sql<string>`json_group_array(distinct ${voices.name})`,
+    })
+    .from(mentions)
+    .innerJoin(posts, eq(mentions.postId, posts.id))
+    .innerJoin(voices, eq(posts.voiceSlug, voices.slug))
+    .innerJoin(media, eq(mentions.mediaId, media.id))
+    .where(isNotNull(media.posterPath))
+    .groupBy(media.id)
+    .having(sql`${voiceCount} > 1`)
+    .orderBy(desc(voiceCount), desc(episodeCount), asc(media.title))
+    .limit(limit);
+  return rows.map((row) => ({ ...row, voices: JSON.parse(row.voices) as string[] }));
+}
+
+export type SharedTitle = Awaited<ReturnType<typeof listSharedTitles>>[number];
+
 /** The films and shows a voice came to last, each once. */
 export async function listNewestTitles(voiceSlug: string, limit: number) {
   // Newer posts repeat few titles, so this many posts fill the list without
@@ -148,6 +174,7 @@ export async function listPostTitles(postIds: readonly string[]) {
         title: media.title,
         slug: media.slug,
         posterPath: media.posterPath,
+        backdropPath: media.backdropPath,
         releaseDate: media.releaseDate,
         voteAverage: media.voteAverage,
         overview: media.overview,

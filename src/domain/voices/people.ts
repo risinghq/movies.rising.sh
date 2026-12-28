@@ -1,4 +1,4 @@
-import { and, asc, eq, inArray } from "drizzle-orm";
+import { and, asc, count, eq, inArray } from "drizzle-orm";
 import { db } from "void/db";
 import { appearances, posts } from "@schema";
 import { selectByIds } from "@/db/kernel";
@@ -62,6 +62,30 @@ export async function listPeople(voice: PeopledVoice, postIds: readonly string[]
   }
   return byPost;
 }
+
+/** The guests with a photo who came most often, to any of these voices. */
+export async function listFrequentGuests(voices: readonly PeopledVoice[], limit: number) {
+  // Someone who came to two shows is one guest.
+  const guests = new Map(
+    voices.flatMap((voice) =>
+      voice.guests.map((guest) => [guest.personTmdbId, toSpeaker(voice.slug, guest)]),
+    ),
+  );
+  const rows = await db
+    .select({ personTmdbId: appearances.personTmdbId, episodeCount: count() })
+    .from(appearances)
+    .groupBy(appearances.personTmdbId);
+  const episodeCounts = new Map(rows.map((row) => [row.personTmdbId, row.episodeCount]));
+
+  return [...guests]
+    .flatMap(([id, { name, face, href }]) =>
+      face ? [{ name, face, href, episodeCount: episodeCounts.get(id) ?? 0 }] : [],
+    )
+    .toSorted((a, b) => b.episodeCount - a.episodeCount)
+    .slice(0, limit);
+}
+
+export type FrequentGuest = Awaited<ReturnType<typeof listFrequentGuests>>[number];
 
 /** The posts of a voice that someone was in, newest first. */
 export async function listPostsWith(voiceSlug: string, personTmdbId: number): Promise<Post[]> {

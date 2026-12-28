@@ -27,13 +27,13 @@ export async function loadOpinions({ voiceSlug, limit }: { voiceSlug?: string; l
   const opinionsByPost = sources.map(({ post, voice }) =>
     titles
       .filter((title) => title.postId === post.id)
-      .flatMap(({ mediaId, title, slug, posterPath, releaseDate }) => {
+      .flatMap(({ mediaId, title, slug, posterPath, backdropPath, releaseDate }) => {
         const said = quotes.filter((each) => each.postId === post.id && each.mediaId === mediaId);
         if (!said.length) return [];
         return {
           id: said[0].id,
           quotes: said,
-          film: { title, slug, posterPath, releaseDate },
+          film: { title, slug, posterPath, backdropPath, releaseDate },
           post: { title: post.title, slug: post.slug, url: post.url },
           voice: { slug: voice.slug, name: voice.name, language: voice.language },
         };
