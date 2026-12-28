@@ -51,6 +51,32 @@ describe("buildWrappedSummary favorites", () => {
     expect(wrapped.topTitles[0]?.title).toBe("disliked");
     expect(wrapped.favorites.map((title) => title.title)).toEqual(["loved", "liked", "unrated"]);
   });
+
+  it("writes the year in the posters of its favorites, a disliked title last", () => {
+    const withPoster = (...input: Parameters<typeof play>) => ({
+      ...play(...input),
+      posterPath: `/${input[0]}.jpg`,
+    });
+    const wrapped = buildWrappedSummary(
+      {
+        watchRows: [
+          withPoster("disliked", 30, 1),
+          withPoster("once", 90, 2),
+          withPoster("unrated", null, 3),
+          withPoster("twice", 90, 4),
+          withPoster("twice", 90, 5),
+        ],
+        episodeRows: [],
+        genresByMedia: new Map(),
+        castRows: [],
+        crewRows: [],
+      },
+      2026,
+    );
+
+    expect(wrapped.favorites.map(({ title }) => title)).toEqual(["twice", "once", "unrated"]);
+    expect(wrapped.posters).toEqual(["/twice.jpg", "/once.jpg", "/unrated.jpg", "/disliked.jpg"]);
+  });
 });
 
 describe("buildWrappedSummary shape", () => {

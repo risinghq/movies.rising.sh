@@ -2,7 +2,7 @@ import { genresByMedia } from "@/domain/catalog/metadata";
 import { buildMirror, type Mirror } from "@/domain/insights/mirror";
 import { buildProfileActivity } from "@/domain/insights/profile";
 import { wrappedYearsForUser } from "@/domain/insights/wrapped";
-import { yearPosters } from "@/domain/insights/year-posters";
+import { yearPosters } from "@/domain/insights/year-favorites";
 import { buildProfileCard, type ProfileCardModel } from "@/domain/profile-card";
 import type { RatingSystem } from "@/domain/rating";
 import { buildRecapYears, type RecapYear } from "@/domain/recaps";
@@ -78,7 +78,7 @@ export async function profilePage(input: {
   const { stats, activity } = buildProfileActivity(library, history, today, finished, timeZone);
   const recapYears = buildRecapYears({ activityYears, profile, owner, today }).map((recap) => ({
     ...recap,
-    posters: yearPosters(history, recap.year),
+    posters: yearPosters(history.filter(({ watchedOn }) => watchedOn.startsWith(`${recap.year}-`))),
   }));
   const insights = owner
     ? buildMirror(history, await genresForHistory(history), entries, today.getTime())
