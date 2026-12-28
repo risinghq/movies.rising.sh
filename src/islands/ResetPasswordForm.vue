@@ -12,12 +12,11 @@ const props = defineProps<{ token: string }>();
 const newPassword = ref("");
 const save = useSaveAction();
 
-async function submit() {
-  const ok = await save.run(() =>
-    auth.resetPassword({ newPassword: newPassword.value, token: props.token }),
+const submit = () =>
+  save.run(
+    () => auth.resetPassword({ newPassword: newPassword.value, token: props.token }),
+    () => leaveFor("/login"),
   );
-  if (ok) await leaveFor("/login");
-}
 </script>
 
 <template>

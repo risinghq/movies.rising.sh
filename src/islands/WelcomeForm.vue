@@ -16,8 +16,11 @@ const save = useSaveAction();
 async function submit() {
   const handle = username.value.toLowerCase();
   if (!isValidUsername(handle)) return;
-  const ok = await save.run(() => auth.updateUser({ username: handle }));
-  if (ok) await leaveFor(props.next);
+
+  await save.run(
+    () => auth.updateUser({ username: handle }),
+    () => leaveFor(props.next),
+  );
 }
 </script>
 

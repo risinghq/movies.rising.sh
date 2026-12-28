@@ -63,21 +63,28 @@ const whenIdle: (task: () => void) => void =
     ? (task) => requestIdleCallback(task)
     : (task) => setTimeout(task, 200);
 
-/** Gets the parts still asleep one by one, so a tap never waits behind them all. */
-function fetchNext(asleep: Element[]) {
+/** What is opened from elsewhere gets no hover or touch to start it early, so it starts in
+ * the next idle time. One task for both the code and the start would hold up a scroll. */
+async function prepare(island: Element) {
+  await loadComponent(island);
+  if (island.getAttribute("wake") === "call") whenIdle(() => void start(island));
+}
+
+/** Prepares the parts still asleep one by one, so a tap never waits behind them all. */
+function prepareNext(asleep: Element[]) {
   const [island, ...rest] = asleep;
   if (!island) return;
 
-  const next = () => whenIdle(() => fetchNext(rest));
-  loadComponent(island).then(next, next); // A touch tries a lost one again.
+  const next = () => whenIdle(() => prepareNext(rest));
+  prepare(island).then(next, next); // A touch tries a lost one again.
 }
 
 /** Gets the code a tap will need before the tap, which a slow network would hold up. */
-function fetchAhead() {
+function prepareAhead() {
   const asleep = [...document.querySelectorAll("x-island:not([ready])")];
   const onePerName = new Map(asleep.map((island) => [island.getAttribute("name"), island]));
 
-  const next = () => whenIdle(() => fetchNext([...onePerName.values()]));
+  const next = () => whenIdle(() => prepareNext([...onePerName.values()]));
   import("./hydrate").then(next, next);
 }
 
@@ -89,6 +96,6 @@ export function startIslands() {
     addEventListener(type, wake, passive);
   addEventListener("click", keepPress, { capture: true });
 
-  if (document.readyState === "complete") whenIdle(fetchAhead);
-  else addEventListener("load", () => whenIdle(fetchAhead), { once: true });
+  if (document.readyState === "complete") whenIdle(prepareAhead);
+  else addEventListener("load", () => whenIdle(prepareAhead), { once: true });
 }
