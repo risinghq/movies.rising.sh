@@ -36,6 +36,8 @@ export default defineConfig({
   },
   inference: {
     appType: "void",
+    // What a deploy runs. The plain build leaves the live site alone.
+    build: "bun run build:release",
     bindings: {
       db: true,
       kv: false,

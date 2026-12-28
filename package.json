@@ -8,6 +8,7 @@
     "typecheck": "bun run typegen && vp check --no-fmt --no-lint",
     "test": "bun run typegen && vp test",
     "build": "bun run typegen && vp build && bun scripts/check-asset-routing.ts",
+    "build:release": "bun run build && bun scripts/keep-releases.ts https://movies.rising.sh",
     "check": "bun run lint && bun run typecheck && bun run test && bun run build",
     "dev": "bun run setup && vp dev",
     "setup": "bun scripts/setup.ts",
