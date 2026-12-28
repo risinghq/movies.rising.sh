@@ -1,12 +1,12 @@
 <script setup lang="ts">
 import { ref } from "vue";
-import { useRouter } from "@void/vue";
 import { Button } from "@risinghq/ui/vapor/button";
 import ErrorText from "@/components/ui/ErrorText.vue";
 import PageSection from "@/components/ui/PageSection.vue";
 import TextField from "@/components/ui/TextField.vue";
 import ImportSourceCard from "@/components/import/ImportSourceCard.vue";
 import { connectSource, importMessage, scanAnilist, scanExport } from "@/composables/useImportApi";
+import { leaveFor } from "@/shell/leave-for";
 import type { ConnectedSource, FileSource } from "@/shared/import";
 
 const CONNECTED: { id: ConnectedSource; name: string; brings: string; note?: string }[] = [
@@ -55,7 +55,6 @@ const FILES: {
   },
 ];
 
-const router = useRouter();
 const busy = ref<ConnectedSource | FileSource | "anilist" | null>(null);
 const error = ref("");
 const anilistName = ref("");
@@ -69,7 +68,8 @@ async function readAnilist() {
     error.value = importMessage(result.error);
     return;
   }
-  void router.visit(`/import?id=${result.value.id}`);
+  await leaveFor(`/import?id=${result.value.id}`);
+  busy.value = null;
 }
 
 async function connect(source: ConnectedSource) {
@@ -97,7 +97,8 @@ async function upload(source: FileSource, event: Event) {
     error.value = importMessage(result.error);
     return;
   }
-  void router.visit(`/import?id=${result.value.id}`);
+  await leaveFor(`/import?id=${result.value.id}`);
+  busy.value = null;
 }
 </script>
 

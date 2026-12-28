@@ -1,10 +1,8 @@
 <script setup lang="ts">
 import { onBeforeUnmount, onMounted } from "vue";
-import { useRouter } from "@void/vue";
 import { importState } from "@/composables/useImportApi";
 
 const props = defineProps<{ id: string; sourceName: string }>();
-const router = useRouter();
 
 const POLL_MS = 2000;
 let timer: ReturnType<typeof setTimeout> | undefined;
@@ -12,7 +10,7 @@ let timer: ReturnType<typeof setTimeout> | undefined;
 async function poll() {
   const state = await importState(props.id);
   if (state && state !== "importing") {
-    void router.visit(`/import?id=${props.id}`, { replace: true, preserveScroll: true });
+    location.replace(`/import?id=${props.id}`);
     return;
   }
   timer = setTimeout(poll, POLL_MS);

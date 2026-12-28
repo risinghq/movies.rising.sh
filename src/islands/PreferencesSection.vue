@@ -6,8 +6,8 @@ import PanelSection from "@/components/ui/PanelSection.vue";
 import { useSaveAction } from "@/composables/useSaveAction";
 import { useSavedChoice } from "@/composables/useSavedChoice";
 import type { RatingSystem } from "@/domain/rating";
-import SettingsForm from "./SettingsForm.vue";
-import SettingsRow from "./SettingsRow.vue";
+import SettingsForm from "@/components/settings/SettingsForm.vue";
+import SettingsRow from "@/components/settings/SettingsRow.vue";
 
 const props = defineProps<{ ratingSystem: RatingSystem; timeZone: string | null }>();
 

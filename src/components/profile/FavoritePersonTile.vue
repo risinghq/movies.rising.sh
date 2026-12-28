@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { tmdbImage } from "@/shared/tmdb-image";
-import { initials } from "./favorites";
+import { initials } from "./initials";
 
 // The caption names the link, so the portrait is decorative.
 defineProps<{ name: string; slug: string; profilePath: string | null }>();

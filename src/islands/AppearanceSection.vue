@@ -3,7 +3,7 @@ import ChipGroup from "@/components/ui/ChipGroup.vue";
 import PanelSection from "@/components/ui/PanelSection.vue";
 import { useColorTheme } from "@/composables/useColorTheme";
 import { THEME_PREFERENCES } from "@/shared/theme";
-import SettingsRow from "./SettingsRow.vue";
+import SettingsRow from "@/components/settings/SettingsRow.vue";
 
 const { preference } = useColorTheme();
 

@@ -2,14 +2,17 @@
 import type { Props } from "./story.server";
 import Empty from "@/components/wrapped/Empty.vue";
 import WrappedBar from "@/components/wrapped/WrappedBar.vue";
-import Story from "@/components/wrapped/Story.vue";
+import Story from "@/islands/Story.vue";
+import { Island } from "@/pages-runtime/Island";
 import WrappedLocked from "@/components/wrapped/WrappedLocked.vue";
 
 const props = defineProps<Props>();
 </script>
 
 <template>
-  <Story
+  <Island
+    :of="Story"
+    wake="load"
     v-if="props.recapAccess !== 'locked' && props.wrapped && props.wrapped.totalWatchCount > 0"
     :wrapped="props.wrapped"
     :overview-href="`/u/${props.profile.username}/${props.year}`"

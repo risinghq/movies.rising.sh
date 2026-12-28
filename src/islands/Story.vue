@@ -1,10 +1,10 @@
 <script setup lang="ts">
 import { computed, onBeforeUnmount, onMounted, ref, watch } from "vue";
 import type { WrappedSummary } from "@/domain/insights/wrapped";
-import StorySlide from "./StorySlide.vue";
-import StoryFooter from "./StoryFooter.vue";
-import { buildStory, type StoryTone } from "./story";
-import { soundtrackFor, type SoundtrackClip } from "./story-music";
+import StorySlide from "@/components/wrapped/StorySlide.vue";
+import StoryFooter from "@/components/wrapped/StoryFooter.vue";
+import { buildStory, type StoryTone } from "@/components/wrapped/story";
+import { soundtrackFor, type SoundtrackClip } from "@/components/wrapped/story-music";
 import {
   playFinishSound,
   rememberSound,
@@ -12,7 +12,7 @@ import {
   soundWasEnabled,
   startAmbient,
   stopAmbient,
-} from "./story-sound";
+} from "@/components/wrapped/story-sound";
 
 // `shareUrl` is null for a profile that is not public: its link would show a lock.
 const props = defineProps<{

@@ -5,8 +5,8 @@ import PanelSection from "@/components/ui/PanelSection.vue";
 import TextField from "@/components/ui/TextField.vue";
 import { useSaveAction } from "@/composables/useSaveAction";
 import { isValidUsername, USERNAME_HINT, USERNAME_RULES } from "@/shared/types/identity";
-import SettingsForm from "./SettingsForm.vue";
-import SettingsRow from "./SettingsRow.vue";
+import SettingsForm from "@/components/settings/SettingsForm.vue";
+import SettingsRow from "@/components/settings/SettingsRow.vue";
 
 const PASSWORD_MIN = 8;
 

@@ -6,9 +6,9 @@ import PanelSection from "@/components/ui/PanelSection.vue";
 import { useSaveAction } from "@/composables/useSaveAction";
 import { useSavedChoice } from "@/composables/useSavedChoice";
 import type { AvatarColor, Visibility } from "@/shared/types/identity";
-import AvatarPicker from "./AvatarPicker.vue";
-import SettingsForm from "./SettingsForm.vue";
-import SettingsRow from "./SettingsRow.vue";
+import AvatarPicker from "@/components/settings/AvatarPicker.vue";
+import SettingsForm from "@/components/settings/SettingsForm.vue";
+import SettingsRow from "@/components/settings/SettingsRow.vue";
 
 const props = defineProps<{
   username: string | null;

@@ -7,7 +7,7 @@ import PanelSection from "@/components/ui/PanelSection.vue";
 import { useSaveAction } from "@/composables/useSaveAction";
 import { dayText } from "@/shared/dates";
 import { withPasskeyMessage } from "@/shared/passkey-errors";
-import SettingsRow from "./SettingsRow.vue";
+import SettingsRow from "@/components/settings/SettingsRow.vue";
 
 type Passkey = { id: string; name?: string | null; createdAt?: Date | string | null };
 

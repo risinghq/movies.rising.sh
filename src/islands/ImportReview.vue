@@ -1,6 +1,5 @@
 <script setup lang="ts">
 import { computed, ref } from "vue";
-import { useRouter } from "@void/vue";
 import { Button } from "@risinghq/ui/vapor/button";
 import ErrorText from "@/components/ui/ErrorText.vue";
 import PageSection from "@/components/ui/PageSection.vue";
@@ -8,10 +7,9 @@ import PanelSection from "@/components/ui/PanelSection.vue";
 import { discardImport, importMessage, startImport } from "@/composables/useImportApi";
 import { dayText } from "@/shared/dates";
 import type { ImportSummary } from "@/shared/import";
-import { formatCount, skippedLabel } from "./format";
+import { formatCount, skippedLabel } from "@/components/import/format";
 
 const props = defineProps<{ id: string; sourceName: string; summary: ImportSummary }>();
-const router = useRouter();
 
 const BATCH_PREVIEW = 5;
 const days = computed(() => [...props.summary.batchDays].sort((a, b) => b.plays - a.plays));
@@ -67,7 +65,7 @@ async function start() {
     error.value = importMessage(result.error);
     return;
   }
-  void router.visit(`/import?id=${props.id}`, { replace: true });
+  location.replace(`/import?id=${props.id}`);
 }
 
 async function discard() {
@@ -79,7 +77,7 @@ async function discard() {
     error.value = importMessage(result.error);
     return;
   }
-  void router.visit("/import", { replace: true });
+  location.replace("/import");
 }
 </script>
 

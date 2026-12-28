@@ -1,12 +1,10 @@
 <script setup lang="ts">
 import { ref } from "vue";
-import { useRouter } from "@void/vue";
 import { Button } from "@risinghq/ui/vapor/button";
 import ErrorText from "@/components/ui/ErrorText.vue";
 import { importMessage, undoImport } from "@/composables/useImportApi";
 
 const props = defineProps<{ id: string }>();
-const router = useRouter();
 
 const undoing = ref(false);
 const error = ref("");
@@ -20,7 +18,7 @@ async function undo() {
     error.value = importMessage(result.error);
     return;
   }
-  void router.visit(`/import?id=${props.id}`, { replace: true });
+  location.replace(`/import?id=${props.id}`);
 }
 </script>
 

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, onMounted, useTemplateRef } from "vue";
+import { computed } from "vue";
 import type { ProfileCalendarDay } from "@/domain/insights/profile";
 import { dayText } from "@/shared/dates";
 import { countText } from "@/shared/voices";
@@ -32,12 +32,6 @@ const weeks = computed(() => buildWeeks(props.days));
 const summary = computed(() => {
   const watched = props.days.filter((day) => day.count > 0).length;
   return `watched something on ${countText(watched, "day")} in the last year`;
-});
-
-// Today is the last column, and a phone shows only a third of the year.
-const scroller = useTemplateRef("scroller");
-onMounted(() => {
-  if (scroller.value) scroller.value.scrollLeft = scroller.value.scrollWidth;
 });
 
 function buildWeeks(days: ProfileCalendarDay[]): CalendarWeek[] {
@@ -101,14 +95,13 @@ function utcWeekday(date: string): number {
 
 <template>
   <div
-    ref="scroller"
-    class="overflow-x-auto rounded-lg border border-border bg-bg-subtle p-4 focus-ring"
+    class="calendar overflow-x-auto rounded-lg border border-border bg-bg-subtle p-4 focus-ring"
     role="region"
     aria-label="activity calendar"
     tabindex="0"
   >
     <div
-      class="flex w-max gap-3 font-mono text-[0.65rem] text-fg-subtle"
+      class="mr-auto flex w-max gap-3 font-mono text-[0.65rem] text-fg-subtle"
       role="img"
       :aria-label="summary"
     >
@@ -138,6 +131,16 @@ function utcWeekday(date: string): number {
 </template>
 
 <style scoped>
+/* Today is the last column, and a phone shows only a third of the year. A
+   right-to-left box starts at its end, without a script. */
+.calendar {
+  direction: rtl;
+}
+
+.calendar > * {
+  direction: ltr;
+}
+
 /* A month's name is wider than its week, and hangs over the ones after it. */
 .week {
   display: grid;
