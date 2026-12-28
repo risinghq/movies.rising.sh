@@ -22,16 +22,16 @@ const people = computed(() => props.voices.filter((voice) => voice.kind === "per
     </section>
 
     <div class="container flex flex-col gap-16 py-10 sm:(gap-24 py-16)">
-      <PageSection v-if="sharedFilms.length" title="films they all talk about">
+      <PageSection v-if="sharedFilms.length" class="later" title="films they all talk about">
         <SharedFilms :films="sharedFilms" />
       </PageSection>
-      <PageSection v-if="shows.length" title="shows to follow">
+      <PageSection v-if="shows.length" class="later" title="shows to follow">
         <VoiceTiles :voices="shows" />
       </PageSection>
-      <PageSection v-if="guests.length" title="film-makers who came as guests">
+      <PageSection v-if="guests.length" class="later faces" title="film-makers who came as guests">
         <GuestFaces :guests="guests" />
       </PageSection>
-      <PageSection v-if="people.length" title="lists by one person">
+      <PageSection v-if="people.length" class="later" title="lists by one person">
         <VoiceTiles :voices="people" />
       </PageSection>
     </div>
@@ -43,5 +43,23 @@ const people = computed(() => props.voices.filter((voice) => voice.kind === "per
   --reel-height: min(86svh, 52rem);
 
   container-type: inline-size;
+}
+
+/* Out of view a section costs no layout, and it keeps this height until it was seen once. */
+.later {
+  content-visibility: auto;
+  contain-intrinsic-block-size: auto 60rem;
+  /* Room for a focus ring, which the containment would cut. */
+  overflow-clip-margin: 0.5rem;
+}
+
+.faces {
+  contain-intrinsic-block-size: auto 14rem;
+}
+
+@media (width >= 48rem) {
+  .later:not(.faces) {
+    contain-intrinsic-block-size: auto 32rem;
+  }
 }
 </style>

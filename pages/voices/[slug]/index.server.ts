@@ -4,6 +4,7 @@ import { getUser } from "void/auth";
 import { findVoice, type Voice } from "@/domain/voices/voices";
 import { loadOpinions } from "@/read-models/opinions";
 import { loadVoicePage } from "@/read-models/voice-page";
+import { sharedRead } from "@/shared/edge-cache";
 import { pageHead } from "@/shared/head";
 import { tmdbImage } from "@/shared/tmdb-image";
 import type { PostFilter } from "@/shared/voices";
@@ -24,7 +25,9 @@ function postFilter(value: string | undefined): PostFilter {
 /** Opens the first page of a show whose hosts we can hear. */
 async function openingOpinions(voice: Voice) {
   if (voice.hosts.length === 0) return [];
-  return loadOpinions({ voiceSlug: voice.slug, limit: OPINIONS });
+  return sharedRead(`opinions/${voice.slug}`, () =>
+    loadOpinions({ voiceSlug: voice.slug, limit: OPINIONS }),
+  );
 }
 
 export const loader = defineHandler(async (c) => {

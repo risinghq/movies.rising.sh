@@ -4,6 +4,7 @@ import { loadOpinions } from "@/read-models/opinions";
 import { listFrequentGuests } from "@/domain/voices/people";
 import { listSharedTitles, listVoices } from "@/domain/voices/voices";
 import { voiceTiles } from "@/read-models/voice-tiles";
+import { sharedRead } from "@/shared/edge-cache";
 import { pageHead } from "@/shared/head";
 
 const OPINIONS = 6;
@@ -13,7 +14,7 @@ const GUESTS = 8;
 
 export type Props = InferProps<typeof loader>;
 
-export const loader = defineHandler(async () => {
+async function loadExplore() {
   const voices = await listVoices();
   const [opinions, sharedFilms, guests, tiles] = await Promise.all([
     loadOpinions({ limit: OPINIONS }),
@@ -22,7 +23,9 @@ export const loader = defineHandler(async () => {
     voiceTiles(voices),
   ]);
   return { opinions, sharedFilms, guests, voices: tiles };
-});
+}
+
+export const loader = defineHandler(() => sharedRead("explore", loadExplore));
 
 export const head = defineHead<Props>((c) =>
   pageHead({

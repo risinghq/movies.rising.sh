@@ -6,7 +6,11 @@ import { voidPlugin } from "void";
 import UnoCSS from "unocss/vite";
 import { vaporPages } from "./vapor-pages";
 
+// Names what a build keeps in the edge cache, which a deploy does not empty.
+const buildId = process.env.GITHUB_SHA ?? Date.now().toString(36);
+
 export default defineConfig({
+  define: { "import.meta.env.BUILD_ID": JSON.stringify(buildId) },
   resolve: {
     alias: {
       "@": fileURLToPath(new URL("./src", import.meta.url)),
