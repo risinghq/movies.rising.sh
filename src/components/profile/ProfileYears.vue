@@ -77,6 +77,11 @@ const pathOf = (year: number) => `/u/${props.username}/${year}`;
   gap: 0.5rem;
 }
 
+/* The years stand on the edge of the page, and their press area reaches past it. */
+.earlier {
+  margin-inline: -0.625rem;
+}
+
 .year {
   display: inline-flex;
   align-items: center;

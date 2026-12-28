@@ -4,7 +4,6 @@ import FilmScreen from "@/components/media/FilmScreen.vue";
 import ButtonLink from "@/components/ui/ButtonLink.vue";
 import type { WrappedSummary } from "@/domain/insights/wrapped";
 import { againstLastYear, formatDay, formatHours, formatShare, joinNames, plural } from "./format";
-import { yearPostersOf } from "./story";
 import YearInFilms from "./YearInFilms.vue";
 
 /** The year in its posters and in one sentence, on a still from the film loved most. */
@@ -59,7 +58,7 @@ const details = computed(() => {
       <div class="sum">
         <h1 class="year">
           <span class="sr-only">{{ displayName }}'s year in films, </span>
-          <YearInFilms :year="wrapped.year" :posters="yearPostersOf(wrapped)" />
+          <YearInFilms :year="wrapped.year" :posters="wrapped.posters" />
         </h1>
         <div class="words">
           <p class="lead">{{ lead }}</p>

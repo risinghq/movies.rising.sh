@@ -15,13 +15,12 @@ import {
   type WrappedMoments,
   type WrappedPlay,
 } from "./wrapped-moments";
+import { yearFavorites, yearPosters } from "./year-favorites";
 
 const ACTOR_LIMIT_PER_TITLE = 5;
 const DIRECTOR_LIMIT_PER_TITLE = 2;
 const CREW_LIMIT_PER_TITLE = 4;
 const TOP_TITLE_LIMIT = 5;
-const FAVORITE_LIMIT = 4;
-const FAVORITE_MIN_SCORE = 70;
 const TOP_GENRE_LIMIT = 6;
 const TOP_PERSON_LIMIT = 5;
 const PERSON_TITLE_LIMIT = 3;
@@ -155,6 +154,7 @@ export type WrappedSummary = {
   formatBreakdown: WrappedFormatStat[];
   topTitles: WrappedTitleStat[];
   favorites: WrappedTitleStat[];
+  posters: string[];
   shape: WrappedShape;
   topGenres: WrappedGenreStat[];
   topActors: WrappedPersonStat[];
@@ -193,6 +193,7 @@ function emptyWrappedSummary(year: number): WrappedSummary {
     ],
     topTitles: [],
     favorites: [],
+    posters: [],
     shape: buildShape([], new Map()),
     topGenres: [],
     topActors: [],
@@ -462,21 +463,6 @@ function finalizeTitles(values: Iterable<WrappedTitleStat>): WrappedTitleStat[] 
   return [...values].sort(compareTitles).slice(0, TOP_TITLE_LIMIT);
 }
 
-const compareFavorites = compareBy<WrappedTitleStat>(
-  (a, b) => numberDesc(a.score100, b.score100),
-  compareTitles,
-);
-
-// Loved titles first, by score. Unrated titles carry no verdict, so they only
-// fill the slots left over; a title rated below the floor never appears.
-function finalizeFavorites(values: WrappedTitleStat[]): WrappedTitleStat[] {
-  const loved = values
-    .filter((title) => title.score100 !== null && title.score100 >= FAVORITE_MIN_SCORE)
-    .sort(compareFavorites);
-  const unrated = values.filter((title) => title.score100 === null).sort(compareTitles);
-  return [...loved, ...unrated].slice(0, FAVORITE_LIMIT);
-}
-
 const compareGenres = compareBy<WrappedGenreAccumulator>(
   (a, b) => numberDesc(a.minutes, b.minutes),
   (a, b) => numberDesc(a.watchCount, b.watchCount),
@@ -713,7 +699,8 @@ export function buildWrappedSummary(input: WrappedBuildInput, year: number): Wra
     ),
   }));
   summary.topTitles = finalizeTitles(titleStats.values());
-  summary.favorites = finalizeFavorites([...titleStats.values()]);
+  summary.favorites = yearFavorites([...titleStats.values()]);
+  summary.posters = yearPosters(input.watchRows);
   summary.shape = buildShape([...titleStats.values()], dayStats);
   summary.topGenres = finalizeGenres(
     genreStats.values(),

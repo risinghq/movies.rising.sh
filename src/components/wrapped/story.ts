@@ -105,12 +105,6 @@ function sentences(...parts: (string | null | undefined | false)[]): string | nu
   return parts.filter(Boolean).join(" ") || null;
 }
 
-/** The posters that stand for a year: the best rated first, and then the most watched. */
-export function yearPostersOf({ favorites, topTitles }: WrappedSummary): string[] {
-  const posters = [...favorites, ...topTitles].flatMap(({ posterPath }) => posterPath ?? []);
-  return [...new Set(posters)];
-}
-
 function filmSlide(
   title: WrappedTitleStat,
   words: Pick<StorySlide, "id" | "title" | "caption">,
@@ -138,7 +132,7 @@ function introSlide(wrapped: WrappedSummary): StorySlide {
         ? `${formatHours(totalMinutes)} on screen`
         : plural(totalWatchCount, "watch", "watches"),
     caption: sentences(scale, againstLastYear(wrapped)),
-    scene: { kind: "year", year, posters: yearPostersOf(wrapped) },
+    scene: { kind: "year", year, posters: wrapped.posters },
     ground: "dark",
     music: wrapped.favorites.slice(0, MUSIC_CHOICES).map(({ title }) => title),
   };
@@ -393,7 +387,7 @@ function finaleSlide(wrapped: WrappedSummary): StorySlide {
     id: "archetype",
     title: name,
     caption: `that was you in ${wrapped.year}. ${line}`,
-    scene: { kind: "finale", posters: yearPostersOf(wrapped) },
+    scene: { kind: "finale", posters: wrapped.posters },
     ground: "accent",
   };
 }
