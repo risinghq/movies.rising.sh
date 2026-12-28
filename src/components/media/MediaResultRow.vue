@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed } from "vue";
-import { Button } from "@risinghq/ui/vue/button";
+import { Button } from "@risinghq/ui/vapor/button";
 import { useResultAction } from "@/composables/useResultAction";
 import MediaRowLink from "./MediaRowLink.vue";
 import { yearOf } from "@/shared/format-media";

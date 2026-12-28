@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { FormField, Input, InputGroup } from "@risinghq/ui/vue/field";
+import { FormField, Input, InputGroup } from "@risinghq/ui/vapor/field";
 
 // Every other attribute goes to the input, not to the box around it.
 defineOptions({ inheritAttrs: false });

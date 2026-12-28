@@ -1,15 +1,16 @@
 <script setup lang="ts">
 import type { Props } from "./preferences.server";
-import AppearanceSection from "@/components/settings/AppearanceSection.vue";
-import PreferencesSection from "@/components/settings/PreferencesSection.vue";
+import AppearanceSection from "@/islands/AppearanceSection.vue";
+import PreferencesSection from "@/islands/PreferencesSection.vue";
 import SettingsShell from "@/components/settings/SettingsShell.vue";
+import { Island } from "@/pages-runtime/Island";
 
 const props = defineProps<Props>();
 </script>
 
 <template>
   <SettingsShell page="preferences">
-    <PreferencesSection v-bind="props" />
-    <AppearanceSection />
+    <Island :of="PreferencesSection" wake="load" v-bind="props" />
+    <Island :of="AppearanceSection" wake="load" />
   </SettingsShell>
 </template>

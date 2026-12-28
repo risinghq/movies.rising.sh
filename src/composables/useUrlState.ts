@@ -1,20 +1,11 @@
-import { onMounted, watch, type Ref } from "vue";
+import { watch, type Ref } from "vue";
 
+/** Keeps filters in the address. The server reads them when the page opens. */
 export function useUrlState(
   state: Record<string, Ref<string>>,
   defaults: Record<string, string> = {},
 ) {
-  function readFromUrl() {
-    if (typeof window === "undefined") return;
-    const params = new URLSearchParams(window.location.search);
-    for (const [key, ref] of Object.entries(state)) {
-      const value = params.get(key);
-      if (value !== null) ref.value = value;
-    }
-  }
-
   function writeToUrl() {
-    if (typeof window === "undefined") return;
     const params = new URLSearchParams(window.location.search);
     for (const [key, ref] of Object.entries(state)) {
       const value = ref.value;
@@ -25,10 +16,5 @@ export function useUrlState(
     window.history.replaceState(window.history.state, "", qs ? `?${qs}` : window.location.pathname);
   }
 
-  onMounted(() => {
-    readFromUrl();
-    watch(Object.values(state), writeToUrl);
-  });
-
-  return { writeToUrl };
+  watch(Object.values(state), writeToUrl);
 }

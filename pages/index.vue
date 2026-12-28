@@ -2,9 +2,10 @@
 import type { Props } from "./index.server";
 import GuestHome from "@/components/home/GuestHome.vue";
 import ImportInvite from "@/components/import/ImportInvite.vue";
-import ContinueCard from "@/components/media/ContinueCard.vue";
-import LibraryBrowser from "@/components/media/LibraryBrowser.vue";
+import ContinueCard from "@/islands/ContinueCard.vue";
+import LibraryBrowser from "@/islands/LibraryBrowser.vue";
 import MediaCollection from "@/components/media/MediaCollection.vue";
+import { Island } from "@/pages-runtime/Island";
 import SectionTitle from "@/components/ui/SectionTitle.vue";
 
 defineProps<Props>();
@@ -17,7 +18,8 @@ defineProps<Props>();
     <section v-if="rotation.length" class="flex flex-col gap-4">
       <SectionTitle>continue watching</SectionTitle>
       <MediaCollection layout="grid">
-        <ContinueCard
+        <Island
+          :of="ContinueCard"
           v-for="item in rotation"
           :key="item.id"
           :media-id="item.media.id"
@@ -34,6 +36,12 @@ defineProps<Props>();
     </section>
 
     <ImportInvite v-if="entries.length === 0" />
-    <LibraryBrowser v-else :entries="entries" :rating-system="ratingSystem" />
+    <Island
+      v-else
+      :of="LibraryBrowser"
+      wake="load"
+      :entries="entries"
+      :rating-system="ratingSystem"
+    />
   </main>
 </template>

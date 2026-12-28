@@ -8,17 +8,25 @@ import WatchChart from "@/components/community/WatchChart.vue";
 import MediaHeader from "@/components/media/MediaHeader.vue";
 import SectionTitle from "@/components/ui/SectionTitle.vue";
 import VoiceTalk from "@/components/voices/VoiceTalk.vue";
-import { useTitleTracker } from "@/composables/useTitleTracker";
+import TitleTracker from "@/islands/TitleTracker.vue";
+import { Island } from "@/pages-runtime/Island";
+import { mediaPagePath } from "@/shared/media-page";
 
 const props = defineProps<Props>();
-const tracker = useTitleTracker({ media: props.media, tracking: props.tracking });
 
 const hasActivity = computed(() => props.timeline.viewers > 0 || props.stats.trackedCount > 0);
 </script>
 
 <template>
   <main class="flex-1">
-    <MediaHeader :media="media" page="talk" :tracker="tracker" />
+    <MediaHeader :media="media" page="talk">
+      <Island
+        :of="TitleTracker"
+        :media="media"
+        :tracking="tracking"
+        :page-path="mediaPagePath(media.slug, 'talk')"
+      />
+    </MediaHeader>
 
     <div class="container flex flex-col gap-10 pt-6 pb-10 font-mono sm:(pt-8 pb-16)">
       <VoiceTalk v-for="voice in talk" :key="voice.slug" :voice="voice" :film="media" />

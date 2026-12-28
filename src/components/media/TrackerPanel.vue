@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { reactive } from "vue";
-import FavoriteButton from "@/components/FavoriteButton.vue";
+import FavoriteButton from "@/islands/FavoriteButton.vue";
 import ButtonLink from "@/components/ui/ButtonLink.vue";
 import type { TitleTracker } from "@/composables/useTitleTracker";
 import { loginHref } from "@/shared/next-path";

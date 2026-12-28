@@ -1,13 +1,9 @@
 <script setup lang="ts">
-import { defineAsyncComponent, ref } from "vue";
-import { Link } from "@void/vue";
-import { useModKey } from "@/composables/useModKey";
+import { useRouter } from "@void/vue";
+import ShortcutsDialog from "@/islands/ShortcutsDialog.vue";
+import { Island } from "@/pages-runtime/Island";
 
-const ShortcutsDialog = defineAsyncComponent(() => import("@/components/ShortcutsDialog.vue"));
-
-const modKey = useModKey();
-/** Null until the first press, which is what loads the window. */
-const isOpen = ref<boolean | null>(null);
+const { path } = useRouter();
 </script>
 
 <template>
@@ -18,20 +14,26 @@ const isOpen = ref<boolean | null>(null);
         type="button"
         aria-haspopup="dialog"
         class="hidden sm:flex items-center gap-3 font-mono text-fg-subtle/60 hover:text-fg-subtle transition-colors focus-ring rounded"
-        @click="isOpen = true"
+        data-press="shortcuts"
       >
         <span><kbd class="font-mono">?</kbd> hints</span>
         <span aria-hidden="true">·</span>
         <span><kbd class="font-mono">/</kbd> search</span>
         <span aria-hidden="true">·</span>
-        <span><kbd class="font-mono">{{ modKey }}K</kbd> palette</span>
+        <span><kbd class="font-mono" data-mod-key>⌘K</kbd> palette</span>
       </button>
       <nav aria-label="site" class="flex items-center gap-3 font-mono">
-        <Link class="quiet-link rounded" href="/about">about</Link>
+        <a
+          class="quiet-link rounded"
+          href="/about"
+          :aria-current="path === '/about' ? 'page' : undefined"
+        >
+          about
+        </a>
         <a class="quiet-link rounded" href="https://rising.sh/privacy/#movies">privacy</a>
       </nav>
     </div>
 
-    <ShortcutsDialog v-if="isOpen !== null" v-model:open="isOpen" />
+    <Island :of="ShortcutsDialog" wake="call" />
   </footer>
 </template>

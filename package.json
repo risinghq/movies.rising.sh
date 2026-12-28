@@ -30,7 +30,7 @@
     "@fontsource/geist": "^5.3.1",
     "@fontsource/geist-mono": "^5.3.1",
     "@resvg/resvg-wasm": "^2.6.2",
-    "@risinghq/ui": "^0.0.43",
+    "@risinghq/ui": "^0.0.44",
     "@void/vue": "^1.14.0",
     "better-auth": "1.7.30",
     "drizzle-orm": "^0.45.4",
@@ -38,7 +38,7 @@
     "satori": "0.33.5",
     "valibot": "^1.6.0",
     "void": "^1.14.0",
-    "vue": "^3.5.47"
+    "vue": "3.6.0-rc.21"
   },
   "devDependencies": {
     "@e18e/eslint-plugin": "0.8.1",

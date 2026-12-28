@@ -79,6 +79,11 @@ defineExpose({ play: () => stage.value?.play() });
   gap: 1.5rem 1rem;
   align-items: start;
   scroll-margin-block-start: 5rem;
+  /* Out of view it costs no layout, and it keeps this height until it was seen once. */
+  content-visibility: auto;
+  contain-intrinsic-block-size: auto 31rem;
+  /* The focus ring of a link at the edge. */
+  overflow-clip-margin: 6px;
 }
 
 .quotes {
@@ -90,6 +95,7 @@ defineExpose({ play: () => stage.value?.play() });
     grid-template-columns: 11rem minmax(0, 1fr);
     grid-template-rows: auto 1fr;
     column-gap: 2rem;
+    contain-intrinsic-block-size: auto 23rem;
   }
 
   .poster {

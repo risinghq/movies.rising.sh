@@ -1,5 +1,4 @@
 <script setup lang="ts">
-import { Link } from "@void/vue";
 import { tmdbImage } from "@/shared/tmdb-image";
 
 defineProps<{
@@ -13,7 +12,7 @@ defineProps<{
 </script>
 
 <template>
-  <Link
+  <a
     :href="`/person/${slug}`"
     class="flex items-center gap-3 rounded-lg px-2 py-1.5 no-underline transition-colors"
     :class="active ? 'bg-bg-elevated' : 'hover:bg-bg-elevated'"
@@ -39,5 +38,5 @@ defineProps<{
         ><span v-if="knownFor.length"> · {{ knownFor.join(", ") }}</span>
       </span>
     </div>
-  </Link>
+  </a>
 </template>

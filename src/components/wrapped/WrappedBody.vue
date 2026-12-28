@@ -1,5 +1,4 @@
 <script setup lang="ts">
-import { Link } from "@void/vue";
 import type { WrappedSummary } from "@/domain/insights/wrapped";
 import type { RatingSystem } from "@/domain/rating";
 import PageSection from "@/components/ui/PageSection.vue";
@@ -35,9 +34,9 @@ const props = defineProps<{
       hint="ranked by the watch time of the titles they worked on."
     >
       <template #aside>
-        <Link :href="`/u/${props.username}/${props.wrapped.year}/people`" class="accent-link">
+        <a :href="`/u/${props.username}/${props.wrapped.year}/people`" class="accent-link">
           see everyone
-        </Link>
+        </a>
       </template>
       <People
         :actors="props.wrapped.topActors"

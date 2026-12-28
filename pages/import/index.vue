@@ -1,13 +1,13 @@
 <script setup lang="ts">
-import { Link } from "@void/vue";
 import type { Props } from "./index.server";
 import ImportDone from "@/components/import/ImportDone.vue";
 import ImportHistory from "@/components/import/ImportHistory.vue";
-import ImportProgress from "@/components/import/ImportProgress.vue";
-import ImportReview from "@/components/import/ImportReview.vue";
-import ImportUndo from "@/components/import/ImportUndo.vue";
-import ImportSources from "@/components/import/ImportSources.vue";
+import ImportProgress from "@/islands/ImportProgress.vue";
+import ImportReview from "@/islands/ImportReview.vue";
+import ImportUndo from "@/islands/ImportUndo.vue";
+import ImportSources from "@/islands/ImportSources.vue";
 import { sourceName } from "@/components/import/format";
+import { Island } from "@/pages-runtime/Island";
 import PageHeader from "@/components/ui/PageHeader.vue";
 
 const props = defineProps<Props>();
@@ -18,13 +18,17 @@ const props = defineProps<Props>();
     <PageHeader title="import">bring your history from another tracker.</PageHeader>
 
     <div v-if="props.selected" class="flex max-w-2xl flex-col gap-8">
-      <ImportReview
+      <Island
+        :of="ImportReview"
+        wake="load"
         v-if="props.selected.state === 'scanned' && props.selected.summary"
         :id="props.selected.id"
         :source-name="sourceName(props.selected.source)"
         :summary="props.selected.summary"
       />
-      <ImportProgress
+      <Island
+        :of="ImportProgress"
+        wake="load"
         v-else-if="props.selected.state === 'importing'"
         :id="props.selected.id"
         :source-name="sourceName(props.selected.source)"
@@ -48,13 +52,13 @@ const props = defineProps<Props>();
             it stopped partway, after three tries. undo it, then import again from the start.
           </p>
         </div>
-        <ImportUndo :id="props.selected.id" />
+        <Island :of="ImportUndo" :id="props.selected.id" />
       </section>
-      <Link href="/import" class="accent-link self-start">all imports</Link>
+      <a href="/import" class="accent-link self-start">all imports</a>
     </div>
 
     <div v-else class="flex max-w-4xl flex-col gap-10">
-      <ImportSources />
+      <Island :of="ImportSources" wake="load" />
       <ImportHistory v-if="props.imports.length" :imports="props.imports" />
     </div>
   </main>

@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed } from "vue";
-import { Button } from "@risinghq/ui/vue/button";
+import { Button } from "@risinghq/ui/vapor/button";
 import type { EpisodeRecord } from "@/domain/catalog/episodes";
 import { dayText } from "@/shared/dates";
 

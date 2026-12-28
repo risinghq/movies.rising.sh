@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed, onBeforeUnmount, ref, watch } from "vue";
 import type { FilmographyView } from "@/shared/types/metadata";
+import { FIRST_BATCH } from "@/domain/catalog/filmography";
 import PosterCard from "@/components/media/PosterCard.vue";
 import SectionTitle from "@/components/ui/SectionTitle.vue";
 
@@ -8,10 +9,8 @@ const props = defineProps<{ department: string; items: FilmographyView[]; clampe
 
 // Cards render a batch at a time as the reader nears the end, so a long
 // career does not mount hundreds of cards up front.
-const BATCH = 24;
-
 const expanded = ref(false);
-const limit = ref(BATCH);
+const limit = ref(FIRST_BATCH);
 const heading = computed(() => `${props.department.toLowerCase()} · ${props.items.length}`);
 const folded = computed(() => props.clamped && !expanded.value);
 const canExpand = computed(() => folded.value && props.items.length > 6);
@@ -36,7 +35,7 @@ watch(sentinel, (el) => {
   observer = new IntersectionObserver(
     (entries) => {
       if (!entries.some((e) => e.isIntersecting)) return;
-      limit.value += BATCH;
+      limit.value += FIRST_BATCH;
       // An observer fires on change only; observing again reports a sentinel
       // that is still in range after the batch rendered.
       observer?.unobserve(el);

@@ -1,5 +1,4 @@
 <script setup lang="ts">
-import { Link } from "@void/vue";
 import type { WrappedTitleStat } from "@/domain/insights/wrapped";
 import { formatScore, type RatingSystem } from "@/domain/rating";
 import PageSection from "@/components/ui/PageSection.vue";
@@ -12,7 +11,7 @@ defineProps<{ titles: WrappedTitleStat[]; ratingSystem: RatingSystem }>();
   <PageSection title="most time" hint="where the hours went, liked or not.">
     <ol class="panel font-mono">
       <li v-for="(title, index) in titles" :key="title.mediaId">
-        <Link
+        <a
           :href="`/media/${title.slug}`"
           class="group flex items-baseline gap-4 px-4 py-3 text-sm focus-ring focus-visible:ring-inset"
         >
@@ -26,7 +25,7 @@ defineProps<{ titles: WrappedTitleStat[]; ratingSystem: RatingSystem }>();
           <span class="shrink-0 text-xs text-fg-subtle">
             {{ formatMetric(title.minutes, title.watchCount) }}
           </span>
-        </Link>
+        </a>
       </li>
     </ol>
   </PageSection>

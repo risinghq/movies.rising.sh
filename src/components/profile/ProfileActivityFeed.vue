@@ -1,5 +1,4 @@
 <script setup lang="ts">
-import { Link } from "@void/vue";
 import type { ProfileActivityItem } from "@/domain/insights/profile";
 import { dayText } from "@/shared/dates";
 
@@ -34,12 +33,12 @@ function activityVerb(item: ProfileActivityItem) {
         />
         <span class="min-w-0">
           {{ activityVerb(item) }}
-          <Link
+          <a
             :href="`/media/${item.slug}`"
             class="rounded text-fg transition-colors hover:text-accent focus-ring"
           >
             {{ item.title }}
-          </Link>
+          </a>
         </span>
       </p>
       <time :datetime="item.watchedOn" class="pl-7 text-xs text-fg-subtle sm:pl-0">

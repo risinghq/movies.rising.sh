@@ -1,23 +1,14 @@
 <script setup lang="ts">
-import { computed, ref } from "vue";
-import { Link } from "@void/vue";
-import { Button } from "@risinghq/ui/vue/button";
+import { computed } from "vue";
 import type { Props } from "./[slug].server";
 import { genderLabel } from "@/domain/catalog/people";
-import {
-  filterFilmography,
-  genreTally,
-  signatureGenres,
-  type FilmographyFilter,
-} from "@/domain/catalog/filmography";
-import { useUrlState } from "@/composables/useUrlState";
-import FavoriteButton from "@/components/FavoriteButton.vue";
+import { filterFilmography, FIRST_BATCH, signatureGenres } from "@/domain/catalog/filmography";
+import FavoriteButton from "@/islands/FavoriteButton.vue";
+import Filmography from "@/islands/Filmography.vue";
 import Poster from "@/components/media/Poster.vue";
-import FilmographyFilters from "@/components/person/FilmographyFilters.vue";
-import FilmographySection from "@/components/person/FilmographySection.vue";
 import GuestEpisodes from "@/components/person/GuestEpisodes.vue";
-import PersonBio from "@/components/person/PersonBio.vue";
-import EmptyState from "@/components/ui/EmptyState.vue";
+import { Island } from "@/pages-runtime/Island";
+import ClippedText from "@/components/ui/ClippedText.vue";
 import PageTitle from "@/components/ui/PageTitle.vue";
 import { lifespanText } from "@/shared/lifespan";
 import { countText } from "@/shared/voices";
@@ -52,40 +43,13 @@ const voiceText = computed(() => {
     : `talks about films on ${name}`;
 });
 
-const seen = ref<string>("all");
-const type = ref<string>("all");
-const genre = ref<string>("");
-useUrlState({ seen, type, genre }, { seen: "all", type: "all", genre: "" });
-
-const filter = computed<FilmographyFilter>(() => ({
-  seen: seen.value === "seen" ? "seen" : "all",
-  type: type.value === "movie" || type.value === "show" ? type.value : "all",
-  genre: genre.value,
-}));
-const filtered = computed(
-  () => filter.value.seen !== "all" || filter.value.type !== "all" || filter.value.genre !== "",
-);
-
-const allItems = computed(() => props.sections.flatMap((s) => s.items));
-const seenCount = computed(
-  () => new Set(allItems.value.filter((i) => i.seen).map((i) => i.slug)).size,
-);
-const hasBothTypes = computed(
-  () =>
-    allItems.value.some((i) => i.mediaType === "movie") &&
-    allItems.value.some((i) => i.mediaType === "show"),
-);
-const genres = computed(() => genreTally(props.sections));
-
-const shownSections = computed(() => filterFilmography(props.sections, filter.value));
-// Two-row previews only help when several departments compete for the page.
-const clamped = computed(() => !filtered.value && shownSections.value.length > 1);
-
-function clearFilters() {
-  seen.value = "all";
-  type.value = "all";
-  genre.value = "";
-}
+// Cards past the first batch arrive as the reader scrolls, so a list that is
+// long and open from the start cannot wait for a touch.
+const filmographyWake = computed(() => {
+  const shown = filterFilmography(props.sections, props.filter);
+  const isOpen = shown.length === 1 && shown[0].items.length > FIRST_BATCH;
+  return isOpen ? "load" : "touch";
+});
 </script>
 
 <template>
@@ -109,11 +73,12 @@ function clearFilters() {
           <p v-if="knownFor" class="font-mono text-xs sm:text-[0.8125rem] text-fg-subtle">
             {{ knownFor }}
           </p>
-          <Link v-if="voice" :href="`/voices/${voice.slug}`" class="accent-link self-start">
+          <a v-if="voice" :href="`/voices/${voice.slug}`" class="accent-link self-start">
             {{ voiceText }}
-          </Link>
+          </a>
         </div>
-        <FavoriteButton
+        <Island
+          :of="FavoriteButton"
           class="shrink-0 max-sm:(-mt-1.5 -mr-1.5 border-transparent)"
           :target="{ type: 'person', personId: person.id }"
           :initial="isFavorited"
@@ -121,7 +86,7 @@ function clearFilters() {
         />
       </div>
 
-      <PersonBio
+      <ClippedText
         v-if="person.biography"
         class="col-span-2 sm:(col-span-1 col-start-2)"
         :text="person.biography"
@@ -131,31 +96,7 @@ function clearFilters() {
     <div class="container flex flex-col gap-8 pt-4 pb-10 sm:pb-16">
       <GuestEpisodes v-if="voice?.episodes.length" :voice="voice" :episodes="voice.episodes" />
 
-      <FilmographyFilters
-        v-model:seen="seen"
-        v-model:type="type"
-        v-model:genre="genre"
-        :seen-count="seenCount"
-        :has-both-types="hasBothTypes"
-        :genres="genres"
-      />
-
-      <FilmographySection
-        v-for="section in shownSections"
-        :key="`${seen}-${type}-${genre}-${section.department}`"
-        v-bind="section"
-        :clamped="clamped"
-      />
-
-      <EmptyState
-        v-if="filtered && !shownSections.length"
-        icon="i-lucide:list-filter"
-        title="nothing matches these filters"
-      >
-        <template #actions>
-          <Button @click="clearFilters">clear filters</Button>
-        </template>
-      </EmptyState>
+      <Island :of="Filmography" :wake="filmographyWake" :sections="sections" :initial="filter" />
     </div>
   </main>
 </template>

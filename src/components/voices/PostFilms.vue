@@ -1,5 +1,4 @@
 <script setup lang="ts">
-import { Link } from "@void/vue";
 import type { FeaturedTalk } from "@/read-models/film-talk";
 import PosterCard from "@/components/media/PosterCard.vue";
 import SectionTitle from "@/components/ui/SectionTitle.vue";
@@ -12,11 +11,10 @@ defineProps<{ talk: FeaturedTalk }>();
   <section class="flex flex-col gap-4">
     <SectionTitle>
       also in
-      <component
-        :is="talk.post.slug ? Link : 'a'"
+      <a
         :href="talk.post.slug ? `/voices/${talk.voice.slug}/${talk.post.slug}` : talk.post.url"
         class="detail-link"
-        >{{ talk.post.title }}</component
+        >{{ talk.post.title }}</a
       >, {{ talk.voice.name }}
     </SectionTitle>
 

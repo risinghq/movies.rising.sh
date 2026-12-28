@@ -1,6 +1,5 @@
 <script setup lang="ts">
 import { computed } from "vue";
-import { Link } from "@void/vue";
 import type { WrappedPersonStat } from "@/domain/insights/wrapped";
 import { tmdbImage } from "@/shared/tmdb-image";
 import { countText } from "@/shared/voices";
@@ -33,7 +32,7 @@ function personFacts(person: WrappedPersonStat) {
 
       <ol v-if="section.items.length > 0" class="panel">
         <li v-for="(person, index) in section.items" :key="person.personId">
-          <Link
+          <a
             :href="`/person/${person.slug}`"
             class="group grid grid-cols-[1rem_2.75rem_minmax(0,1fr)_auto] items-center gap-3 px-4 py-3 focus-ring focus-visible:ring-inset"
           >
@@ -60,7 +59,7 @@ function personFacts(person: WrappedPersonStat) {
             <span class="text-right text-xs text-fg-subtle">
               {{ formatMetric(person.minutes, person.watchCount) }}
             </span>
-          </Link>
+          </a>
         </li>
       </ol>
       <p v-else class="panel-empty">nobody here yet.</p>

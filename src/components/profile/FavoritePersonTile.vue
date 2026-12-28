@@ -1,14 +1,13 @@
 <script setup lang="ts">
-import { Link } from "@void/vue";
 import { tmdbImage } from "@/shared/tmdb-image";
-import { initials } from "./favorites";
+import { initials } from "./initials";
 
 // The caption names the link, so the portrait is decorative.
 defineProps<{ name: string; slug: string; profilePath: string | null }>();
 </script>
 
 <template>
-  <Link
+  <a
     :href="`/person/${slug}`"
     class="group flex flex-col items-center gap-1.5 rounded-lg focus-ring"
   >
@@ -32,5 +31,5 @@ defineProps<{ name: string; slug: string; profilePath: string | null }>();
     >
       {{ name }}
     </span>
-  </Link>
+  </a>
 </template>

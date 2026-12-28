@@ -1,29 +1,20 @@
 <script setup lang="ts">
-import { computed, onMounted, ref } from "vue";
-import { Link } from "@void/vue";
+import { computed } from "vue";
+import ClippedText from "@/components/ui/ClippedText.vue";
 import PageTitle from "@/components/ui/PageTitle.vue";
-import type { TitleTracker } from "@/composables/useTitleTracker";
 import type { MediaSummary } from "@/shared/catalog";
 import { yearOf } from "@/shared/format-media";
+import { MEDIA_PAGES, mediaPagePath, type MediaPage } from "@/shared/media-page";
 import Poster from "./Poster.vue";
-import TrackerPanel from "./TrackerPanel.vue";
 
 const props = defineProps<{
   media: MediaSummary;
-  page: "overview" | "cast" | "crew" | "talk";
-  tracker: TitleTracker;
+  page: MediaPage;
 }>();
-
-const links = computed(() => [
-  { page: "overview", label: "overview", href: `/media/${props.media.slug}` },
-  { page: "cast", label: "cast", href: `/media/${props.media.slug}/cast` },
-  { page: "crew", label: "crew", href: `/media/${props.media.slug}/crew` },
-  { page: "talk", label: "talk", href: `/media/${props.media.slug}/talk` },
-]);
-
-const pagePath = computed(
-  () => links.value.find((link) => link.page === props.page)?.href ?? `/media/${props.media.slug}`,
-);
+defineSlots<{
+  /** Where the viewer is with the title. */
+  default?: () => unknown;
+}>();
 
 const meta = computed(() =>
   [
@@ -32,14 +23,6 @@ const meta = computed(() =>
     props.media.voteAverage ? `TMDB ${props.media.voteAverage.toFixed(1)}/10` : null,
   ].filter(Boolean),
 );
-
-const overview = ref<HTMLElement>();
-const overviewOpen = ref(false);
-const overviewClipped = ref(false);
-onMounted(() => {
-  const el = overview.value;
-  if (el) overviewClipped.value = el.scrollHeight > el.clientHeight + 1;
-});
 </script>
 
 <template>
@@ -55,9 +38,9 @@ onMounted(() => {
 
     <div class="flex flex-col gap-1.5 sm:gap-2 min-w-0 self-end sm:self-start">
       <PageTitle>
-        <Link v-if="page !== 'overview'" :href="`/media/${media.slug}`" class="hover:text-accent">
+        <a v-if="page !== 'overview'" :href="`/media/${media.slug}`" class="hover:text-accent">
           {{ media.title }}
-        </Link>
+        </a>
         <span v-else>{{ media.title }}</span>
       </PageTitle>
       <p v-if="meta.length" class="font-mono text-xs sm:text-[0.8125rem] text-fg-muted">
@@ -68,32 +51,14 @@ onMounted(() => {
       </p>
     </div>
 
-    <div
+    <ClippedText
       v-if="media.overview"
-      class="col-span-2 sm:(col-span-1 col-start-2) flex flex-col items-start gap-2 min-w-0"
-    >
-      <p
-        :id="`overview-${media.id}`"
-        ref="overview"
-        class="max-w-[68ch] font-sans text-[0.9375rem] leading-[1.6] text-fg-muted text-pretty"
-        :class="{ 'media-summary': !overviewOpen }"
-      >
-        {{ media.overview }}
-      </p>
-      <button
-        v-if="overviewClipped"
-        type="button"
-        class="accent-link -my-2 min-h-11 sm:(my-0 min-h-6)"
-        :aria-expanded="overviewOpen"
-        :aria-controls="`overview-${media.id}`"
-        @click="overviewOpen = !overviewOpen"
-      >
-        {{ overviewOpen ? "less" : "more" }}
-      </button>
-    </div>
+      class="col-span-2 sm:(col-span-1 col-start-2)"
+      :text="media.overview"
+    />
 
     <div class="col-span-2 sm:(col-span-1 col-start-2) min-w-0 pt-1">
-      <TrackerPanel :tracker="tracker" :media-id="media.id" :page-path="pagePath" />
+      <slot />
     </div>
   </header>
 
@@ -103,16 +68,16 @@ onMounted(() => {
         aria-label="title navigation"
         class="flex max-w-full gap-4 sm:gap-6 -mb-px overflow-x-auto font-mono text-[0.8125rem] sm:text-[0.9375rem] media-nav"
       >
-        <Link
-          v-for="link in links"
-          :key="link.page"
-          :href="link.href"
-          :aria-current="page === link.page ? 'page' : undefined"
+        <a
+          v-for="tab in MEDIA_PAGES"
+          :key="tab"
+          :href="mediaPagePath(media.slug, tab)"
+          :aria-current="page === tab ? 'page' : undefined"
           class="shrink-0 decoration-none border-b-2 pt-3 pb-2.5 sm:px-0.5 hover:border-accent/50 focus-visible:[outline-offset:-2px]!"
-          :class="page === link.page ? 'border-accent text-accent!' : 'border-transparent'"
+          :class="page === tab ? 'border-accent text-accent!' : 'border-transparent'"
         >
-          {{ link.label }}
-        </Link>
+          {{ tab }}
+        </a>
       </nav>
     </div>
   </div>
@@ -126,12 +91,5 @@ onMounted(() => {
 
 .media-nav::-webkit-scrollbar {
   display: none;
-}
-
-.media-summary {
-  display: -webkit-box;
-  -webkit-line-clamp: 3;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
 }
 </style>

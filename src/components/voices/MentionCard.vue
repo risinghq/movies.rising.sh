@@ -1,8 +1,10 @@
 <script setup lang="ts">
 import { computed } from "vue";
-import { Link } from "@void/vue";
 import type { Props as VoicePage } from "../../../pages/voices/[slug]/index.server";
-import SearchResultCard from "@/components/media/SearchResultCard.vue";
+import MediaCard from "@/components/media/MediaCard.vue";
+import TrackedMark from "@/components/media/TrackedMark.vue";
+import TrackButton from "@/islands/TrackButton.vue";
+import { Island } from "@/pages-runtime/Island";
 import { trackedText } from "@/shared/library-status";
 import { postUrlAt, timestampText } from "@/shared/voices";
 
@@ -30,17 +32,25 @@ const talkHref = computed(() => {
 </script>
 
 <template>
-  <SearchResultCard
+  <MediaCard
     :title="mention.title"
     :media-type="mention.mediaType"
     :poster-path="mention.posterPath"
     :release-date="mention.releaseDate"
     :vote-average="mention.voteAverage"
     :slug="mention.slug"
-    :media="mention.mediaId"
-    :tracked="mention.status !== null"
-    :tracked-label="trackedText(mention.status)"
   >
+    <template #action>
+      <TrackedMark v-if="mention.status" :label="trackedText(mention.status)!" />
+      <Island
+        v-else
+        :of="TrackButton"
+        :title="mention.title"
+        :media-type="mention.mediaType"
+        :media="mention.mediaId"
+      />
+    </template>
+
     <template v-if="linkText || talkHref" #note>
       <p class="flex flex-wrap gap-x-3 gap-y-1 text-xs leading-snug text-fg-muted">
         <a
@@ -50,11 +60,11 @@ const talkHref = computed(() => {
         >
           {{ linkText }}
         </a>
-        <Link v-if="talkHref" :href="talkHref" class="accent-link inline-flex items-center gap-1">
+        <a v-if="talkHref" :href="talkHref" class="accent-link inline-flex items-center gap-1">
           <span class="i-lucide:quote size-3" aria-hidden="true" />
           quote
-        </Link>
+        </a>
       </p>
     </template>
-  </SearchResultCard>
+  </MediaCard>
 </template>

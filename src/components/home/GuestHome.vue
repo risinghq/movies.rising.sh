@@ -1,11 +1,11 @@
 <script setup lang="ts">
-import { Link } from "@void/vue";
 import type { Opinion } from "@/read-models/opinions";
 import type { VoiceRow } from "@/read-models/voice-rows";
 import ButtonLink from "@/components/ui/ButtonLink.vue";
 import PageHeader from "@/components/ui/PageHeader.vue";
 import SectionTitle from "@/components/ui/SectionTitle.vue";
-import OpinionList from "@/components/voices/OpinionList.vue";
+import OpinionList from "@/islands/OpinionList.vue";
+import { Island } from "@/pages-runtime/Island";
 import VoiceRows from "@/components/voices/VoiceRows.vue";
 import { SIGN_UP_HREF } from "@/shared/next-path";
 
@@ -25,9 +25,9 @@ defineProps<{ opinions: readonly Opinion[]; voices: readonly VoiceRow[] }>();
     <section v-if="opinions.length" class="flex flex-col gap-4">
       <header class="flex items-baseline justify-between gap-4">
         <SectionTitle>what they say</SectionTitle>
-        <Link href="/explore" class="accent-link">explore all</Link>
+        <a href="/explore" class="accent-link">explore all</a>
       </header>
-      <OpinionList :opinions="opinions" />
+      <Island :of="OpinionList" :opinions="opinions" />
     </section>
 
     <section v-if="voices.length" class="flex flex-col gap-4">

@@ -4,10 +4,11 @@ import MediaHeader from "@/components/media/MediaHeader.vue";
 import PersonChip from "@/components/PersonChip.vue";
 import EmptyState from "@/components/ui/EmptyState.vue";
 import SectionTitle from "@/components/ui/SectionTitle.vue";
-import { useTitleTracker } from "@/composables/useTitleTracker";
+import TitleTracker from "@/islands/TitleTracker.vue";
+import { Island } from "@/pages-runtime/Island";
+import { mediaPagePath } from "@/shared/media-page";
 
 const props = defineProps<Props>();
-const tracker = useTitleTracker({ media: props.media, tracking: props.tracking });
 
 function caption(episodeCount: number | null): string | null {
   if (props.media.mediaType !== "show" || !episodeCount) return null;
@@ -17,7 +18,14 @@ function caption(episodeCount: number | null): string | null {
 
 <template>
   <main class="flex-1">
-    <MediaHeader :media="media" page="cast" :tracker="tracker" />
+    <MediaHeader :media="media" page="cast">
+      <Island
+        :of="TitleTracker"
+        :media="media"
+        :tracking="tracking"
+        :page-path="mediaPagePath(media.slug, 'cast')"
+      />
+    </MediaHeader>
 
     <section v-if="cast.length" class="container flex flex-col gap-4 pt-6 pb-10 sm:(pt-8 pb-16)">
       <SectionTitle>cast · {{ cast.length }}</SectionTitle>

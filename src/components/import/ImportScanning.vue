@@ -1,10 +1,8 @@
 <script setup lang="ts">
 import { onMounted, ref } from "vue";
-import { Link, useRouter } from "@void/vue";
 import { importMessage, type ApiResult } from "@/composables/useImportApi";
 
 const props = defineProps<{ sourceName: string; scan: () => Promise<ApiResult<{ id: string }>> }>();
-const router = useRouter();
 const error = ref("");
 
 onMounted(async () => {
@@ -13,7 +11,7 @@ onMounted(async () => {
     error.value = importMessage(result.error);
     return;
   }
-  void router.visit(`/import?id=${result.value.id}`, { replace: true });
+  location.replace(`/import?id=${result.value.id}`);
 });
 </script>
 
@@ -32,7 +30,7 @@ onMounted(async () => {
     <template v-else>
       <span class="i-lucide:circle-alert w-8 h-8 text-fg-subtle" aria-hidden="true" />
       <p class="font-mono text-fg-muted" role="alert">{{ error }}</p>
-      <Link href="/import" class="accent-link">back to import</Link>
+      <a href="/import" class="accent-link">back to import</a>
     </template>
   </main>
 </template>

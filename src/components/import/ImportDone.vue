@@ -1,7 +1,8 @@
 <script setup lang="ts">
 import { computed } from "vue";
 import ButtonLink from "@/components/ui/ButtonLink.vue";
-import ImportUndo from "./ImportUndo.vue";
+import ImportUndo from "@/islands/ImportUndo.vue";
+import { Island } from "@/pages-runtime/Island";
 import type { ImportReport } from "@/shared/import";
 import { formatCount } from "./format";
 
@@ -43,6 +44,6 @@ const notes = computed(() => {
       <span class="i-lucide:library size-4" aria-hidden="true" />
       open your library
     </ButtonLink>
-    <ImportUndo :id="props.id" />
+    <Island :of="ImportUndo" :id="props.id" />
   </div>
 </template>

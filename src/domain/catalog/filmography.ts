@@ -8,6 +8,21 @@ export type FilmographyFilter = {
   genre: string;
 };
 
+export const NO_FILTER: FilmographyFilter = { seen: "all", type: "all", genre: "" };
+
+/** Reads a filter from an address. What it does not know filters nothing. */
+export function parseFilmographyFilter(raw: Partial<Record<string, string>>): FilmographyFilter {
+  const { seen, type, genre = "" } = raw;
+  return {
+    seen: seen === "seen" ? "seen" : "all",
+    type: type === "movie" || type === "show" ? type : "all",
+    genre,
+  };
+}
+
+/** How many cards of a department show before the reader scrolls. */
+export const FIRST_BATCH = 24;
+
 type GenreCount = { genre: string; count: number };
 
 // One title counts once even when the person acted in it and directed it.

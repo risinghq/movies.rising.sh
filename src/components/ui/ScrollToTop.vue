@@ -1,37 +1,33 @@
-<script setup lang="ts">
-import { ref, onMounted, onUnmounted } from "vue";
-
-const visible = ref(false);
-
-function onScroll() {
-  visible.value = window.scrollY > 400;
-}
-
-function scrollTop() {
-  window.scrollTo({ top: 0, behavior: "smooth" });
-}
-
-onMounted(() => window.addEventListener("scroll", onScroll, { passive: true }));
-onUnmounted(() => window.removeEventListener("scroll", onScroll));
-</script>
-
 <template>
-  <Transition
-    enter-active-class="transition-all duration-200"
-    enter-from-class="opacity-0 translate-y-2"
-    enter-to-class="opacity-100 translate-y-0"
-    leave-active-class="transition-all duration-200"
-    leave-from-class="opacity-100 translate-y-0"
-    leave-to-class="opacity-0 translate-y-2"
+  <button
+    type="button"
+    class="scroll-to-top fixed bottom-4 inset-ie-4 z-50 w-12 h-12 flex items-center justify-center rounded-full border border-border bg-bg-elevated text-fg-muted hover:text-fg shadow-lg"
+    aria-label="scroll to top"
+    data-press="scroll-top"
   >
-    <button
-      v-show="visible"
-      type="button"
-      class="fixed bottom-4 inset-ie-4 z-50 w-12 h-12 flex items-center justify-center rounded-full border border-border bg-bg-elevated text-fg-muted hover:text-fg transition-colors active:scale-95 shadow-lg"
-      aria-label="scroll to top"
-      @click="scrollTop"
-    >
-      <span class="i-lucide:arrow-up w-5 h-5" aria-hidden="true" />
-    </button>
-  </Transition>
+    <span class="i-lucide:arrow-up w-5 h-5" aria-hidden="true" />
+  </button>
 </template>
+
+<style scoped>
+.scroll-to-top {
+  visibility: hidden;
+  opacity: 0;
+  transform: translateY(0.5rem);
+  transition:
+    color 150ms,
+    opacity 200ms,
+    transform 200ms,
+    visibility 200ms;
+}
+
+html[data-far-down] .scroll-to-top {
+  visibility: visible;
+  opacity: 1;
+  transform: none;
+}
+
+html[data-far-down] .scroll-to-top:active {
+  transform: scale(0.95);
+}
+</style>

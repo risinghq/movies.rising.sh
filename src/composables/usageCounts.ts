@@ -1,6 +1,6 @@
 import { placeOf, type Usage, type UsageEvent } from "@/shared/usage";
 
-// Lives as long as the visit: a page change inside the site keeps it.
+// Lives as long as the page. Nothing is stored to follow a visitor to the next one.
 let heardQuote = false;
 
 /** Sends one count. It outlives a page that closes, and a failure is nobody's concern. */
@@ -21,7 +21,7 @@ export function countQuoteFinished() {
   send("quote_finished");
 }
 
-/** Counts a film that joins a library, when the visitor has heard a quote before. */
+/** Counts a film that joins a library, when a quote was heard on the same page. */
 export function countFilmAdded() {
   if (heardQuote) send("film_added");
 }

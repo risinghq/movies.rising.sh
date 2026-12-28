@@ -1,5 +1,4 @@
 <script setup lang="ts">
-import { Link } from "@void/vue";
 import type { SoundtrackClip } from "./story-music";
 import StoryShare from "./StoryShare.vue";
 import type { StorySlide } from "./story";
@@ -38,14 +37,14 @@ defineProps<{
         :url="shareUrl"
         :footer="shareFooter"
       />
-      <Link
+      <a
         v-if="atEnd"
         :href="overviewHref"
         class="rounded-full border px-4 py-2"
         :style="{ borderColor: tint, color: tint }"
       >
         see everything →
-      </Link>
+      </a>
       <span v-else-if="!shareUrl" class="py-2 text-white/40">tap or use ← →</span>
     </template>
   </footer>

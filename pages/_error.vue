@@ -1,12 +1,9 @@
 <script setup lang="ts">
-import { useRouter } from "@void/vue";
-import { Button } from "@risinghq/ui/vue/button";
 import ButtonLink from "@/components/ui/ButtonLink.vue";
 import EmptyState from "@/components/ui/EmptyState.vue";
 
 // Void's ErrorPageProps, inline: the SFC compiler cannot resolve imported types.
 defineProps<{ error: { status: number; message: string } }>();
-const router = useRouter();
 </script>
 
 <template>
@@ -17,7 +14,7 @@ const router = useRouter();
         error.status >= 500 ? "something failed on our side. try again in a moment." : error.message
       }}
       <template #actions>
-        <Button @click="router.refresh()">try again</Button>
+        <ButtonLink href="">try again</ButtonLink>
         <ButtonLink href="/">home</ButtonLink>
       </template>
     </EmptyState>

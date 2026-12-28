@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed } from "vue";
-import { Button } from "@risinghq/ui/vue/button";
+import { Button } from "@risinghq/ui/vapor/button";
 import type { LibraryStatus } from "@/shared/library-status";
 import type { EpisodeRef } from "@/shared/tracking";
 import { trackingPanelView, type PanelEvent } from "@/shared/tracking-panel";

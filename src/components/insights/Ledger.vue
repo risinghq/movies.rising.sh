@@ -1,6 +1,5 @@
 <script setup lang="ts">
 import { computed } from "vue";
-import { Link } from "@void/vue";
 import type { Ledger } from "@/domain/insights/mirror";
 import PageSection from "@/components/ui/PageSection.vue";
 import { dayText } from "@/shared/dates";
@@ -21,7 +20,7 @@ const hasLedger = computed(() => props.ledger.droppedCount > 0 || props.ledger.g
   >
     <ul v-if="ledger.ghosted.length > 0" class="panel font-mono">
       <li v-for="show in ledger.ghosted" :key="show.mediaId">
-        <Link
+        <a
           :href="`/media/${show.slug}`"
           class="group flex items-center justify-between gap-4 px-4 py-3 focus-ring focus-visible:ring-inset"
         >
@@ -38,7 +37,7 @@ const hasLedger = computed(() => props.ledger.droppedCount > 0 || props.ledger.g
             class="i-lucide:chevron-right size-4 shrink-0 text-fg-subtle transition-colors group-hover:text-accent"
             aria-hidden="true"
           />
-        </Link>
+        </a>
       </li>
     </ul>
 

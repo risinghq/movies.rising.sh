@@ -1,6 +1,5 @@
 <script setup lang="ts">
 import { computed, ref } from "vue";
-import { Link } from "@void/vue";
 import type { Opinion } from "@/read-models/opinions";
 import MediaLink from "@/components/media/MediaLink.vue";
 import Poster from "@/components/media/Poster.vue";
@@ -47,12 +46,12 @@ defineExpose({ play: () => stage.value?.play() });
           {{ yearOf(opinion.film.releaseDate) }}
         </span>
       </h3>
-      <Link
+      <a
         :href="source.href"
         class="accent-link inline-flex min-h-11 max-w-full items-center sm:min-h-6"
       >
         <span class="truncate">{{ source.label }}</span>
-      </Link>
+      </a>
     </header>
 
     <QuoteStage
@@ -89,6 +88,11 @@ defineExpose({ play: () => stage.value?.play() });
   grid-template-rows: auto 1fr;
   gap: 0.75rem 1rem;
   align-items: start;
+  /* Out of view it costs no layout, and it keeps this height until it was seen once. */
+  content-visibility: auto;
+  contain-intrinsic-block-size: auto 18rem;
+  /* The focus ring of a link at the edge. */
+  overflow-clip-margin: 6px;
 }
 
 .quote {
@@ -99,6 +103,7 @@ defineExpose({ play: () => stage.value?.play() });
   .opinion {
     grid-template-columns: 9rem minmax(0, 1fr);
     column-gap: 1.25rem;
+    contain-intrinsic-block-size: auto 14.5rem;
   }
 
   .poster {

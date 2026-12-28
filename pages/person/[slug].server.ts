@@ -6,6 +6,7 @@ import { tmdbImage } from "@/shared/tmdb-image";
 import { getUser } from "void/auth";
 import { findMediaByTmdbIds } from "@/domain/catalog/media";
 import { groupByDepartment } from "@/domain/catalog/credits";
+import { parseFilmographyFilter } from "@/domain/catalog/filmography";
 import { isPersonFavorited } from "@/domain/tracking/favorites";
 import { watchedMediaIds } from "@/domain/tracking/watch-events";
 import { loadPersonVoice } from "@/read-models/voice-page";
@@ -107,6 +108,7 @@ export const loader = defineHandler(async (c) => {
     },
     voice,
     sections,
+    filter: parseFilmographyFilter(c.req.query()),
     isFavorited,
     user: user ?? null,
   };

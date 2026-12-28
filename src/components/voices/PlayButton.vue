@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed, ref } from "vue";
-import { Button } from "@risinghq/ui/vue/button";
+import { Button } from "@risinghq/ui/vapor/button";
 import type { QuoteSequence } from "@/composables/useQuoteSequence";
 
 const props = defineProps<{ sequence: QuoteSequence; filmTitle: string }>();

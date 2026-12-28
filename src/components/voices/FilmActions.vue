@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Button } from "@risinghq/ui/vue/button";
+import { Button } from "@risinghq/ui/vapor/button";
 import { useResultAction } from "@/composables/useResultAction";
 import { trackedText, type LibraryStatus } from "@/shared/library-status";
 

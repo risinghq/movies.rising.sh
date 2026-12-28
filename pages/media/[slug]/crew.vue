@@ -1,16 +1,16 @@
 <script setup lang="ts">
-import { Link } from "@void/vue";
 import type { Props } from "./crew.server";
 import MediaHeader from "@/components/media/MediaHeader.vue";
 import PersonChip from "@/components/PersonChip.vue";
 import EmptyState from "@/components/ui/EmptyState.vue";
 import SectionTitle from "@/components/ui/SectionTitle.vue";
-import { useTitleTracker } from "@/composables/useTitleTracker";
+import TitleTracker from "@/islands/TitleTracker.vue";
+import { Island } from "@/pages-runtime/Island";
+import { mediaPagePath } from "@/shared/media-page";
 
 const props = defineProps<Props>();
-const tracker = useTitleTracker({ media: props.media, tracking: props.tracking });
 
-const crewPath = `/media/${props.media.slug}/crew`;
+const crewPath = mediaPagePath(props.media.slug, "crew");
 
 function departmentHref(department: string) {
   return `${crewPath}?department=${encodeURIComponent(department)}`;
@@ -19,7 +19,14 @@ function departmentHref(department: string) {
 
 <template>
   <main class="flex-1">
-    <MediaHeader :media="media" page="crew" :tracker="tracker" />
+    <MediaHeader :media="media" page="crew">
+      <Island
+        :of="TitleTracker"
+        :media="media"
+        :tracking="tracking"
+        :page-path="mediaPagePath(media.slug, 'crew')"
+      />
+    </MediaHeader>
 
     <EmptyState
       v-if="crewGroups.length === 0"
@@ -40,20 +47,20 @@ function departmentHref(department: string) {
             :subtitle="member.job"
           />
         </div>
-        <Link
+        <a
           v-if="group.members.length < group.total"
           :href="departmentHref(group.department)"
           class="accent-link self-start"
         >
           all {{ group.total }} in {{ group.department.toLowerCase() }}
-        </Link>
-        <Link
+        </a>
+        <a
           v-else-if="group.department === expanded"
           :href="crewPath"
           class="accent-link self-start"
         >
           show fewer
-        </Link>
+        </a>
       </section>
     </div>
   </main>

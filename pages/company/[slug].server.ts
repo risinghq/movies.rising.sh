@@ -30,9 +30,10 @@ export const loader = defineHandler(async (c) => {
   } catch (error) {
     logger.warn("company titles failed", { tmdbId: company.tmdbId, error: String(error) });
     failed = true;
+    c.header("Cache-Control", "no-store"); // The next visitor should get another try.
   }
 
-  return { company, filter, titles, hasMore, failed, signedIn: Boolean(user) };
+  return { company, filter, titles, hasMore, failed };
 });
 
 export const head = defineHead<Props>((c, { company }) =>
