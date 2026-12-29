@@ -18,7 +18,7 @@ const picture = computed(() => {
 
 <template>
   <div class="person-scene" :class="{ mirrored }" aria-hidden="true">
-    <img v-if="picture" :src="picture" alt="" class="face" />
+    <div v-if="picture" class="push"><img :src="picture" alt="" class="face" /></div>
   </div>
 </template>
 
@@ -84,9 +84,26 @@ const picture = computed(() => {
   }
 }
 
+.push {
+  display: block;
+  block-size: 100%;
+}
+
 @media (prefers-reduced-motion: no-preference) {
+  /* The camera goes on moving in, slowly, for as long as the slide is open. */
+  .push {
+    animation: push 16s ease-in-out infinite alternate;
+    transform-origin: 50% 30%;
+  }
+
   .face {
     animation: focus 1.4s var(--ease-out) var(--reveal) backwards;
+  }
+}
+
+@keyframes push {
+  to {
+    transform: scale(1.14);
   }
 }
 

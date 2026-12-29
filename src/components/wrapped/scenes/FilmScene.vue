@@ -11,7 +11,7 @@ const picture = computed(() => filmPicture(props.film));
 
 <template>
   <div class="film-scene" aria-hidden="true">
-    <picture v-if="picture">
+    <picture v-if="picture" class="push">
       <source :media="UPRIGHT" :srcset="picture.upright" />
       <img :src="picture.wide" alt="" class="still" />
     </picture>
@@ -71,9 +71,26 @@ const picture = computed(() => filmPicture(props.film));
   }
 }
 
+.push {
+  display: block;
+  block-size: 100%;
+}
+
 @media (prefers-reduced-motion: no-preference) {
+  /* The camera goes on moving in, slowly, for as long as the slide is open. */
+  .push {
+    animation: push 16s ease-in-out infinite alternate;
+    transform-origin: 50% 30%;
+  }
+
   .still {
     animation: focus 1.4s var(--ease-out) var(--reveal) backwards;
+  }
+}
+
+@keyframes push {
+  to {
+    transform: scale(1.14);
   }
 }
 

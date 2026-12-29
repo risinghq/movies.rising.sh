@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed, nextTick, onBeforeUnmount, onMounted, ref, useTemplateRef, watch } from "vue";
 import type { WrappedSummary } from "@/domain/insights/wrapped";
+import StoryBackdrop from "@/components/wrapped/StoryBackdrop.vue";
 import StorySlide from "@/components/wrapped/StorySlide.vue";
 import StoryFooter, { type StoryMode } from "@/components/wrapped/StoryFooter.vue";
 import { beatsOf, buildStory } from "@/components/wrapped/story";
@@ -43,6 +44,19 @@ async function leaveStage() {
   await stage.value?.animate({ opacity: 0 }, { duration: LEAVE_MS, fill: "forwards" }).finished;
 }
 
+// The backdrop of the slide before stays until the next one has opened over it.
+const backdrops = ref(slide.value ? [slide.value] : []);
+
+function showBackdrop() {
+  const [before, next] = [shown.value, slide.value];
+  if (!before || !next || before === next) return;
+  backdrops.value = isStill.value ? [next] : [before, next];
+}
+
+function dropCovered() {
+  backdrops.value = backdrops.value.slice(-1);
+}
+
 function preloadNext() {
   const next = slides.value[index.value + 1];
   if (next) preloadPictures(next);
@@ -51,6 +65,7 @@ function preloadNext() {
 watch(slide, async () => {
   preloadNext();
   await leaveStage();
+  showBackdrop();
   shown.value = slide.value;
 
   await nextTick();
@@ -83,7 +98,10 @@ const isTelling = computed(() => {
 
 function showAll() {
   const running = stage.value?.getAnimations({ subtree: true }) ?? [];
-  for (const animation of running) animation.finish();
+  for (const animation of running) {
+    const neverEnds = animation.effect?.getComputedTiming().endTime === Infinity;
+    if (!neverEnds) animation.finish();
+  }
 }
 
 function endTelling() {
@@ -202,6 +220,13 @@ onBeforeUnmount(() => {
     @pointerup="swipe.up"
     @pointercancel="swipe.cancel"
   >
+    <StoryBackdrop
+      v-for="(item, position) in backdrops"
+      :key="item.id"
+      :slide="item"
+      :class="[item.ground, { opens: position > 0 }]"
+      @animationend.self="dropCovered"
+    />
     <div class="tap back" @click="go(index - 1)" />
     <div class="tap forward" @click="goOn" />
 
@@ -270,7 +295,6 @@ onBeforeUnmount(() => {
 .story {
   --story-gutter: clamp(1rem, 4vw, 3.5rem);
   --story-inset: 5rem var(--story-gutter) 5.5rem;
-  --story-paper: var(--surface);
   --story-ink: var(--fg);
 
   position: fixed;
@@ -281,7 +305,6 @@ onBeforeUnmount(() => {
   font-family: var(--font-mono, monospace);
   inset: 0;
   touch-action: pan-y pinch-zoom;
-  transition: background-color 0.3s var(--ease-out);
 }
 
 @media (orientation: landscape) and (height < 32rem) {
@@ -294,19 +317,24 @@ onBeforeUnmount(() => {
   --story-ink: oklch(0.17 0.02 270);
 }
 
-.story.blue {
+/* Set on each backdrop too, so the one that leaves keeps its colour. */
+.dark {
+  --story-paper: var(--surface);
+}
+
+.blue {
   --story-paper: var(--accent-fill);
 }
 
-.story.rose {
+.rose {
   --story-paper: oklch(0.74 0.16 12);
 }
 
-.story.gold {
+.gold {
   --story-paper: oklch(0.83 0.15 85);
 }
 
-.story.violet {
+.violet {
   --story-paper: oklch(0.75 0.13 295);
 }
 
@@ -400,11 +428,26 @@ onBeforeUnmount(() => {
   .telling {
     animation: fill linear;
   }
+
+  .opens {
+    animation: iris 0.6s var(--ease-out);
+  }
 }
 
 @keyframes fill {
   from {
     transform: scaleX(0);
+  }
+}
+
+/* The way an old film opens. */
+@keyframes iris {
+  from {
+    clip-path: circle(0);
+  }
+
+  to {
+    clip-path: circle(75%);
   }
 }
 
