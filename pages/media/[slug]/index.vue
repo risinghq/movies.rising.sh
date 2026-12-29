@@ -6,7 +6,6 @@ import TitlePage from "@/components/media/TitlePage.vue";
 import PostFilms from "@/components/voices/PostFilms.vue";
 import FilmTalk from "@/islands/FilmTalk.vue";
 import ShowEpisodes from "@/islands/ShowEpisodes.vue";
-import WhereToWatch from "@/islands/WhereToWatch.vue";
 import { Island } from "@/pages-runtime/Island";
 import { episodeSummary } from "@/shared/format-media";
 import { trackedMedia } from "@/shared/media-page";
@@ -18,23 +17,15 @@ defineProps<Props>();
   <TitlePage :media="media" :tracking="tracking" page="overview">
     <div class="container flex flex-col gap-10 pt-6 sm:pt-8">
       <div class="grid gap-10" :class="{ 'lg:(grid-cols-2 gap-x-16)': talk }">
-        <div class="flex min-w-0 flex-col gap-10">
-          <TitleDetails
-            :media="media"
-            :key-credits="keyCredits"
-            :genres="genres"
-            :companies="companies"
-            :alt-titles="altTitles"
-            :episodes="episodeSummary(media.seasonCount, media.episodeCount)"
-            :next-airing="nextAiring"
-          />
-          <Island
-            :of="WhereToWatch"
-            wake="call"
-            :media-type="media.mediaType"
-            :tmdb-id="media.tmdbId"
-          />
-        </div>
+        <TitleDetails
+          :media="media"
+          :key-credits="keyCredits"
+          :genres="genres"
+          :companies="companies"
+          :alt-titles="altTitles"
+          :episodes="episodeSummary(media.seasonCount, media.episodeCount)"
+          :next-airing="nextAiring"
+        />
         <Island
           v-if="talk"
           :of="FilmTalk"

@@ -85,8 +85,7 @@ Put a component that listens, or that changes after it renders, in
 | `call`  | In idle time, or when `openIsland(name)` asks for it first |
 
 `call` is for a part that a key or another part opens, as the search palette: no
-pointer reaches it beforehand to start it early. It also suits a part that fills
-itself and can wait for the page, as `WhereToWatch`.
+pointer reaches it beforehand to start it early.
 
 A press on a sleeping island is held until it runs, then pressed again. The code
 of sleeping islands is fetched while the browser is idle.
@@ -199,13 +198,6 @@ upstream-to-domain mapping. Valibot projection schemas map or reject upstream
 data. `looseArray` keeps valid rows and drops invalid rows; required fields
 reject a row. The domain never receives invalid TMDB rows. The detail, person,
 search, and season adapters live under `src/integrations/tmdb/`.
-
-Where a title can be watched is JustWatch data that TMDB passes on. TMDB revokes
-the key of a site that shows it without naming JustWatch, so the credit stays
-beside the data and on the about page. TMDB gives no link to a service, only to
-its own page for the title. The answer depends on the country of the visitor,
-and guests of every country share one kept page, so the browser asks
-`/api/media/watch-options` for it. Nothing of it is stored in D1.
 
 ## Hydration
 
