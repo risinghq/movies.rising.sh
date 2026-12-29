@@ -36,6 +36,9 @@ const STYLES_ID = "virtual:component-styles";
 
 const COMPONENTS = ["pages/**/*.vue", "src/**/*.vue"];
 
+/** Stylesheets that components import. The files in `src/styles` have their own order. */
+const SHEETS = ["src/components/**/*.css"];
+
 /** The id the Vue plugin gives a component when it makes ids from file paths. */
 const componentId = (file: string) => createHash("sha256").update(file).digest("hex").slice(0, 8);
 
@@ -59,6 +62,18 @@ function keepStyles({ getModuleInfo }: Rollup.PluginContext) {
   for (const id of imported) delete getModuleInfo(id)?.meta.vite?.cssScopeTo;
 }
 
+/**
+ * Void builds the root layout as a browser entry of its own and every page loads it.
+ * The layout here is only HTML, and that entry would bring all of Vue with it.
+ */
+function withoutLayoutEntry(options: Rollup.InputOptions) {
+  const { input } = options;
+  if (typeof input !== "object" || Array.isArray(input)) return null;
+
+  const { "pages-root-layout": _layout, ...entries } = input;
+  return { ...options, input: entries };
+}
+
 export function vaporPages(): Plugin {
   let root: string;
 
@@ -67,17 +82,22 @@ export function vaporPages(): Plugin {
     configResolved(config) {
       ({ root } = config);
     },
+    options: { order: "post", handler: withoutLayoutEntry },
     resolveId: {
       filter: { id: /^virtual:component-styles$/ },
       handler: () => `\0${STYLES_ID}`,
     },
     load: {
       filter: { id: /^\0virtual:component-styles$/ },
-      handler: () =>
-        globSync(COMPONENTS, { cwd: root })
-          .toSorted()
-          .flatMap((file) => styleImports(root, file))
-          .join("\n"),
+      handler: () => {
+        const sheets = globSync(SHEETS, { cwd: root }).toSorted();
+        const components = globSync(COMPONENTS, { cwd: root }).toSorted();
+
+        return [
+          ...sheets.map((file) => `import ${JSON.stringify(resolve(root, file))};`),
+          ...components.flatMap((file) => styleImports(root, file)),
+        ].join("\n");
+      },
     },
     buildEnd() {
       keepStyles(this);

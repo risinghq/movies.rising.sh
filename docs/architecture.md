@@ -67,7 +67,8 @@ A page is plain HTML. Only the parts that react run in the browser, each as an
 island on Vue Vapor. [`vapor-pages.ts`](../vapor-pages.ts) puts
 [`src/pages-runtime/`](../src/pages-runtime) in the place of Void's renderer and
 browser entry, and the build fails when a new Void writes its renderer in
-another way.
+another way. It also puts the styles of every component in the page's own
+stylesheets, so a page looks right before any script runs.
 
 Put a component that listens, or that changes after it renders, in
 `src/islands/`, and render it with `Island`:
@@ -506,10 +507,8 @@ A public profile's link preview is drawn by `routes/og/u/[username].ts`.
 `ProfileCardModel`, rendered for an anonymous viewer, and `src/og/render.ts`
 turns it into a PNG with satori and resvg. The page's `og:image` carries `?v=`,
 a hash of the drawn fields, so the edge cache keeps each image for a day without
-serving a stale card. Satori is pinned to 0.32.0: later versions read
-`self.location`, which Workers lack (vercel/satori#878). Both engines are
-imported as `.wasm` modules, because Workers cannot compile WebAssembly at
-runtime.
+serving a stale card. Both engines are imported as `.wasm` modules, because
+Workers cannot compile WebAssembly at runtime.
 
 ## Client state
 

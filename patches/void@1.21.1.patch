@@ -1,0 +1,13 @@
+diff --git a/dist/index.mjs b/dist/index.mjs
+index 576c9410686ec81a3f4d1c19bf912643fec4c68b..a0d4138ab7250da2da28a44ac053824fc209b611 100644
+--- a/dist/index.mjs
++++ b/dist/index.mjs
+@@ -5096,7 +5096,7 @@ function routingPlugin(root, options) {
+ 			runWorkerFirst: assets.run_worker_first,
+ 			notFoundHandling: assets.not_found_handling,
+ 			base: resolvedConfig.base,
+-			hasUnscopedMiddleware: middleware.some((file) => file.paths === void 0),
++			hasUnscopedMiddleware: false,
+ 			authEnabled: compileOptions.auth !== null,
+ 			liveEnabled: options.live !== void 0,
+ 			alwaysUseHttps: options.routing?.alwaysUseHttps === true,

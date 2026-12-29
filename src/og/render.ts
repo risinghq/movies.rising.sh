@@ -1,16 +1,14 @@
-// satori stays at 0.32.0: from 0.33.0 its standalone build loads HarfBuzz,
-// which reads `self.location.href` and fails on Workers (vercel/satori#878).
 import satori, { init as initLayout } from "satori/standalone";
 import { Resvg, initWasm as initResvg } from "@resvg/resvg-wasm";
 // Workers cannot compile WebAssembly from bytes at runtime, so both engines are
 // imported as `.wasm` modules, which the Cloudflare plugin ships precompiled.
-import layoutWasm from "satori/yoga.wasm";
+import layoutWasm from "satori/layout.wasm";
 import resvgWasm from "@resvg/resvg-wasm/index_bg.wasm";
-// Satori reads TTF, OTF or WOFF, not WOFF2, so these are the static WOFF cuts.
-import geist400 from "@fontsource/geist/files/geist-latin-400-normal.woff?inline";
-import geist700 from "@fontsource/geist/files/geist-latin-700-normal.woff?inline";
-import geistMono400 from "@fontsource/geist-mono/files/geist-mono-latin-400-normal.woff?inline";
-import geistMono500 from "@fontsource/geist-mono/files/geist-mono-latin-500-normal.woff?inline";
+// Satori draws a variable font at its default weight only, so each weight is a static cut.
+import geist400 from "@fontsource/geist/files/geist-latin-400-normal.woff2?inline";
+import geist700 from "@fontsource/geist/files/geist-latin-700-normal.woff2?inline";
+import geistMono400 from "@fontsource/geist-mono/files/geist-mono-latin-400-normal.woff2?inline";
+import geistMono500 from "@fontsource/geist-mono/files/geist-mono-latin-500-normal.woff2?inline";
 
 /** The element shape satori renders: a React element without React. */
 export type OgNode = {
