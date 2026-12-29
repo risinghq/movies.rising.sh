@@ -18,6 +18,14 @@ import PageSection from "@/components/ui/PageSection.vue";
           This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise
           approved by TMDB.
         </p>
+        <p>
+          Where to watch a title comes from
+          <a
+            href="https://www.justwatch.com"
+            class="text-accent underline underline-offset-3 focus-ring"
+            >JustWatch</a
+          >, through TMDB.
+        </p>
         <p>movies.rising.sh uses Trakt but is not endorsed or certified by Trakt.</p>
       </div>
     </PageSection>
