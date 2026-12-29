@@ -1,7 +1,7 @@
 import { and, asc, count, eq, inArray, isNull, lte, or } from "drizzle-orm";
 import { db } from "void/db";
 import { episodes, media } from "@schema";
-import { insertChunks, selectByIds, type Statement } from "@/db/kernel";
+import { insertChunks, selectByIds, type Statement, type TitleIds } from "@/db/kernel";
 import type { EpisodeInput } from "@/shared/types/metadata";
 import type { EpisodeRef } from "@/shared/tracking";
 import type { EpisodeRecord, SeasonEpisodes, SeasonSummary } from "@/shared/catalog";
@@ -15,21 +15,16 @@ export type EpisodeRuntime = {
   runtime: number | null;
 };
 
-export async function episodeRuntimesByMedia(
-  mediaIds: readonly string[],
-): Promise<EpisodeRuntime[]> {
-  return selectByIds(mediaIds, (batch) =>
-    db
-      .select({
-        mediaId: episodes.mediaId,
-        seasonNumber: episodes.seasonNumber,
-        episodeNumber: episodes.episodeNumber,
-        runtime: episodes.runtime,
-      })
-      .from(episodes)
-      .where(inArray(episodes.mediaId, batch))
-      .orderBy(asc(episodes.mediaId), asc(episodes.seasonNumber), asc(episodes.episodeNumber)),
-  );
+export async function episodeRuntimesByMedia(titles: TitleIds): Promise<EpisodeRuntime[]> {
+  return db
+    .select({
+      mediaId: episodes.mediaId,
+      seasonNumber: episodes.seasonNumber,
+      episodeNumber: episodes.episodeNumber,
+      runtime: episodes.runtime,
+    })
+    .from(episodes)
+    .where(inArray(episodes.mediaId, titles));
 }
 
 export async function listSeasonSummaries(mediaId: string): Promise<SeasonSummary[]> {

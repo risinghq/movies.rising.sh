@@ -1,6 +1,6 @@
 import { beforeEach, describe, expect, it } from "vite-plus/test";
 import { resetDb } from "@/test/d1";
-import { addMedia, addUser, addWatch } from "@/test/fixtures";
+import { addDetails, addMedia, addUser, addWatch } from "@/test/fixtures";
 import { profileRecapPage } from "./profile-recap-page";
 
 const today = new Date("2026-06-15T12:00:00Z");
@@ -42,6 +42,37 @@ describe("profileRecapPage", () => {
       kind: "recap",
       recapAccess: "open",
       wrapped: { year: 2025 },
+    });
+  });
+
+  it("credits the leading actors and the jobs it shows, of that year only", async () => {
+    const cast = ["Ada", "Bo", "Cy", "Di", "Ed", "Flo"];
+    const crew = { Director: "Gus", "Assistant Accountant": "Hal" };
+    const [seen, later] = [await addMedia({ tmdbId: 2 }), await addMedia({ tmdbId: 3 })];
+    await addDetails({ mediaId: seen, cast, crew });
+    await addDetails({ mediaId: later, cast: ["Ivy"], crew: { Director: "Jo" } });
+    await addWatch({ userId: "user-1", mediaId: seen, watchedOn: "2025-04-01" });
+    await addWatch({ userId: "user-1", mediaId: later, watchedOn: "2026-04-01" });
+
+    const page = await viewRecap("2025");
+    const wrapped = page.kind === "recap" ? page.wrapped : null;
+    const namesOf = (people: { name: string }[] = []) => people.map(({ name }) => name).sort();
+
+    expect(namesOf(wrapped?.topActors)).toEqual(["Ada", "Bo", "Cy", "Di", "Ed"]);
+    expect(namesOf(wrapped?.topDirectors)).toEqual(["Gus"]);
+    expect(namesOf(wrapped?.topCrew)).toEqual([]);
+  });
+
+  it("compares the year with the one before, and its genres with every earlier year", async () => {
+    const [older, seen] = [await addMedia({ tmdbId: 2 }), await addMedia({ tmdbId: 3 })];
+    await addDetails({ mediaId: older, genres: ["Drama"] });
+    await addDetails({ mediaId: seen, genres: ["Drama", "Western"] });
+    await addWatch({ userId: "user-1", mediaId: older, watchedOn: "2023-12-31" });
+    await addWatch({ userId: "user-1", mediaId: older, watchedOn: "2024-01-01" });
+    await addWatch({ userId: "user-1", mediaId: seen, watchedOn: "2025-04-01" });
+
+    await expect(viewRecap("2025")).resolves.toMatchObject({
+      wrapped: { history: { previous: { year: 2024, watchCount: 1 }, newGenres: ["Western"] } },
     });
   });
 });

@@ -8,7 +8,7 @@ import type { RatingSystem } from "@/domain/rating";
 import { buildRecapYears, type RecapYear } from "@/domain/recaps";
 import { favoriteMediaForUser, favoritePeopleForUser } from "@/domain/tracking/favorites";
 import { entriesWithProgress } from "@/domain/tracking/library-entries";
-import { listWatchHistory } from "@/domain/tracking/watch-history";
+import { listWatchHistory, watchedTitles } from "@/domain/tracking/watch-history";
 import { getUserSettings, getUserTimeZone } from "@/domain/user";
 import { findViewableProfile } from "./viewable-profile";
 
@@ -49,6 +49,7 @@ export async function profilePage(input: {
     favoritePeople,
     activityYears,
     timeZone,
+    genresOf,
   ] = await Promise.all([
     viewerRatingSystemFor(input.viewerId),
     listWatchHistory(profile.id),
@@ -57,6 +58,7 @@ export async function profilePage(input: {
     favoritePeopleForUser(profile.id),
     wrappedYearsForUser(profile.id),
     getUserTimeZone(profile.id),
+    owner ? genresByMedia(watchedTitles(profile.id)) : null,
   ]);
 
   const library = entries.map((entry) => ({
@@ -86,9 +88,7 @@ export async function profilePage(input: {
       YEAR_DIGITS,
     ),
   }));
-  const insights = owner
-    ? buildMirror(history, await genresForHistory(history), entries, today.getTime())
-    : null;
+  const insights = genresOf ? buildMirror(history, genresOf, entries, today.getTime()) : null;
 
   return {
     kind: "profile",
@@ -120,9 +120,4 @@ function findCover(favorites: Cover[], history: (Cover & { watchedAt: number })[
 async function viewerRatingSystemFor(viewerId: string | null): Promise<RatingSystem> {
   if (!viewerId) return "score100";
   return (await getUserSettings(viewerId)).ratingSystem;
-}
-
-async function genresForHistory(history: { mediaId: string }[]): Promise<Map<string, string[]>> {
-  const mediaIds = [...new Set(history.map((row) => row.mediaId))];
-  return genresByMedia(mediaIds);
 }

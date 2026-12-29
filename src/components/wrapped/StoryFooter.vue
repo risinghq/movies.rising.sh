@@ -4,6 +4,7 @@ export type StoryMode = "cover" | "asks" | "telling" | "told";
 </script>
 
 <script setup lang="ts">
+import { leaveByLink } from "./story-exit";
 import type { SoundtrackClip } from "./story-music";
 import StoryShare from "./StoryShare.vue";
 import type { StorySlide } from "./story";
@@ -44,7 +45,13 @@ defineEmits<{ previous: []; next: []; start: [withSound: boolean] }>();
         :footer="shareFooter"
         :prominent="atEnd"
       />
-      <a v-if="atEnd" :href="overviewHref" class="text-button">see the whole year</a>
+      <a
+        v-if="atEnd"
+        :href="overviewHref"
+        class="text-button"
+        @click="leaveByLink($event, overviewHref)"
+        >see the whole year</a
+      >
       <a
         v-else-if="nowPlaying"
         :href="nowPlaying.link"

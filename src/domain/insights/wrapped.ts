@@ -1,9 +1,15 @@
-import { castByMedia, crewByMedia, type CastRow, type CrewRow } from "@/domain/catalog/credits";
-import { genresByMedia } from "@/domain/catalog/metadata";
+import {
+  crewByMedia,
+  leadingCastByMedia,
+  type CastRow,
+  type CrewRow,
+} from "@/domain/catalog/credits";
+import { genreNames, genresByMedia } from "@/domain/catalog/metadata";
 import { episodeRuntimesByMedia, type EpisodeRuntime } from "@/domain/catalog/episodes";
 import {
   listWatchHistory,
   listWatchYears,
+  watchedTitles,
   type WatchHistoryRow,
 } from "@/domain/tracking/watch-history";
 import type { MediaType } from "@/domain/catalog/media";
@@ -727,23 +733,22 @@ export async function getWrappedSummary(
   const today = opts.today ?? new Date();
   const year = opts.year ?? resolveWrappedYear(today, opts.timeZone ?? null);
   const { since, until } = wrappedYearWindow(year);
+  const { since: previousSince } = wrappedYearWindow(year - 1);
 
-  const watchRows = await listWatchHistory(userId, { since, until });
-  if (watchRows.length === 0) {
-    return emptyWrappedSummary(year);
-  }
-
-  const mediaIds = [...new Set(watchRows.map((row) => row.mediaId))];
-  const [genresOf, castRows, crewRows, episodeRows] = await Promise.all([
-    genresByMedia(mediaIds),
-    castByMedia(mediaIds),
-    crewByMedia(mediaIds),
-    episodeRuntimesByMedia(mediaIds),
+  // Each query finds the titles itself, so none waits for the answer of another.
+  const titles = watchedTitles(userId, { since, until });
+  const [plays, genresOf, castRows, crewRows, episodeRows, genresBefore] = await Promise.all([
+    listWatchHistory(userId, { since: previousSince, until }),
+    genresByMedia(titles),
+    leadingCastByMedia(titles, ACTOR_LIMIT_PER_TITLE),
+    crewByMedia(titles, [...DIRECTOR_JOBS, ...CREW_JOBS]),
+    episodeRuntimesByMedia(watchedTitles(userId, { since: previousSince, until })),
+    genreNames(watchedTitles(userId, { until: since })),
   ]);
 
   const summary = buildWrappedSummary(
     {
-      watchRows,
+      watchRows: plays.filter((play) => play.watchedOn >= since),
       genresByMedia: genresOf,
       castRows,
       crewRows,
@@ -752,52 +757,30 @@ export async function getWrappedSummary(
     },
     year,
   );
-  summary.history = await loadHistory(userId, summary, since);
-  return summary;
-}
-
-async function loadHistory(
-  userId: string,
-  summary: WrappedSummary,
-  since: string,
-): Promise<WrappedHistory> {
-  const priorRows = await listWatchHistory(userId, { until: since });
-  if (priorRows.length === 0) return emptyHistory();
-
-  const priorIds = [...new Set(priorRows.map((row) => row.mediaId))];
-  const [priorGenres, priorEpisodes] = await Promise.all([
-    genresByMedia(priorIds),
-    episodeRuntimesByMedia(priorIds),
-  ]);
-
-  const previousYear = summary.year - 1;
-  const { since: previousSince } = wrappedYearWindow(previousYear);
-  const previous = buildWrappedSummary(
-    {
-      watchRows: priorRows.filter((row) => row.watchedOn >= previousSince),
-      genresByMedia: new Map(),
-      castRows: [],
-      crewRows: [],
-      episodeRows: priorEpisodes,
-    },
-    previousYear,
-  );
+  const playsBefore = plays.filter((play) => play.watchedOn < since);
 
   return {
-    previous:
-      previous.totalWatchCount > 0
-        ? {
-            year: previousYear,
-            minutes: previous.totalMinutes,
-            watchCount: previous.totalWatchCount,
-          }
-        : null,
-    newGenres: newGenresOf(
-      summary.topGenres.map((genre) => genre.name),
-      priorRows,
-      priorGenres,
-    ),
+    ...summary,
+    history: {
+      previous: yearTotals(playsBefore, episodeRows, year - 1),
+      newGenres: newGenresOf(
+        summary.topGenres.map((genre) => genre.name),
+        genresBefore,
+      ),
+    },
   };
+}
+
+function yearTotals(
+  plays: WatchHistoryRow[],
+  episodeRows: EpisodeRuntime[],
+  year: number,
+): WrappedHistory["previous"] {
+  if (plays.length === 0) return null;
+
+  const runtimes = buildEpisodeRuntimeIndex(episodeRows);
+  const minutes = plays.reduce((sum, play) => sum + watchMinutes(play, runtimes), 0);
+  return { year, minutes, watchCount: plays.length };
 }
 
 export async function wrappedYearsForUser(userId: string): Promise<number[]> {

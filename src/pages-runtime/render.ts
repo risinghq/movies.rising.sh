@@ -33,7 +33,7 @@ type PageDocument = {
 
 // A link the pointer rests on is opened ahead, unseen, so the press only shows it.
 // Import pages are left out: opening one can move an import forward. So are tabs, which
-// change inside the page: see `tabs.ts`.
+// change inside the page: see `tabs.ts`. A link marked `data-open-now` waits for no pointer.
 const OPEN_AHEAD = JSON.stringify({
   prerender: [
     {
@@ -47,6 +47,7 @@ const OPEN_AHEAD = JSON.stringify({
       },
       eagerness: "moderate",
     },
+    { where: { selector_matches: "[data-open-now]" }, eagerness: "immediate" },
   ],
 });
 

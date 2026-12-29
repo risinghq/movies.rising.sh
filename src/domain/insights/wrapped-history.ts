@@ -1,5 +1,3 @@
-import type { WatchHistoryRow } from "@/domain/tracking/watch-history";
-
 export type WrappedHistory = {
   previous: { year: number; minutes: number; watchCount: number } | null;
   newGenres: string[];
@@ -13,13 +11,9 @@ export function emptyHistory(): WrappedHistory {
 // With no earlier watches every genre would be new, which says nothing.
 export function newGenresOf(
   yearGenres: readonly string[],
-  priorRows: readonly Pick<WatchHistoryRow, "mediaId">[],
-  genresOf: Map<string, string[]>,
+  genresBefore: readonly string[],
 ): string[] {
-  if (priorRows.length === 0) return [];
-  const seen = new Set<string>();
-  for (const row of priorRows) {
-    for (const name of genresOf.get(row.mediaId) ?? []) seen.add(name);
-  }
+  if (genresBefore.length === 0) return [];
+  const seen = new Set(genresBefore);
   return yearGenres.filter((name) => !seen.has(name));
 }
