@@ -1,0 +1,206 @@
+{
+  "durationSeconds": 1998,
+  "hosts": ["mike-stoklasa", "rich-evans"],
+  "quotes": [
+    {
+      "title": "movie:620",
+      "context": "Why a remake has a problem.",
+      "clip": "performances",
+      "startsAtSeconds": 122,
+      "loudness": "897779786621987999388796876676459879698679989766312132229899626788867778875898873899865733388998886979857948987857743333422977999988863979488887233146479888732197999842775989788862984798879974899877768986978787763228651",
+      "lines": [
+        {
+          "host": "rich-evans",
+          "text": "Here's the problem with remaking Ghostbusters. Ghostbusters isn't just a science fiction film about people who capture ghosts with laser beams.",
+          "starts": [
+            0.02, 0.26, 0.34, 1.21, 1.46, 2.15, 3.22, 4.07, 4.35, 5.82, 6.25,
+            6.83, 7.39, 8.08, 9.13, 9.42, 9.55, 9.98, 10.47, 10.7, 11.03
+          ]
+        },
+        {
+          "host": "rich-evans",
+          "main": true,
+          "text": "It's very specifically three great performances by three great comedians, and also Ernie Hudson.",
+          "starts": [
+            12.28, 12.59, 13.3, 15.13, 16.17, 16.81, 17.97, 18.17, 18.68, 19.17,
+            19.96, 20.14, 20.52, 20.74
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:620",
+      "clip": "vehicle",
+      "startsAtSeconds": 441,
+      "loudness": "8998968798895868888779888586888988888788287787798743",
+      "lines": [
+        {
+          "host": "rich-evans",
+          "main": true,
+          "text": "I think you once described Ghostbusters as a vehicle for Bill Murray to say what he thinks.",
+          "starts": [
+            0.02, 0.09, 0.22, 0.33, 0.6, 1.02, 1.66, 1.78, 1.87, 2.49, 2.67,
+            2.96, 3.29, 3.38, 3.68, 3.9, 3.99
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:620",
+      "clip": "marshmallow",
+      "startsAtSeconds": 569,
+      "loudness": "85997799879779698898886798744439989987529799889578798988888788888588698887677878778874777767767887764",
+      "lines": [
+        {
+          "host": "mike-stoklasa",
+          "text": "It kind of turns into wonderful chaos at the end.",
+          "starts": [0.02, 0.15, 0.35, 0.52, 1.26, 1.61, 2.23, 3.26, 3.37, 3.55]
+        },
+        {
+          "host": "rich-evans",
+          "main": true,
+          "text": "It builds up to the point where you can believe a giant marshmallow man is walking down the streets.",
+          "starts": [
+            4.02, 4.27, 4.58, 4.78, 4.87, 4.96, 5.29, 5.37, 5.51, 5.68, 6.01,
+            6.09, 6.57, 7.16, 7.45, 7.6, 8.15, 8.58, 8.65
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:620",
+      "context": "How other films fight the supernatural.",
+      "clip": "science",
+      "startsAtSeconds": 628,
+      "loudness": "98889968998788889877889889797399888883321998898889968799898659778985976999877332699698787875127949743388798767998787789998888888787788887898878775011066",
+      "lines": [
+        {
+          "host": "rich-evans",
+          "text": "You have to read from the Necronomicon and have the exact phrasing, or you need to find the mystic dagger to stop the ghost and perform the ritual. The Ghostbusters take that and turn it on its head. It's like,",
+          "starts": [
+            0.02, 0.12, 0.23, 0.32, 0.69, 0.88, 0.94, 1.88, 2.2, 2.44, 2.56,
+            2.92, 3.48, 4.1, 4.19, 4.36, 4.44, 4.82, 4.9, 5.39, 5.89, 5.99,
+            6.34, 6.43, 6.81, 6.92, 7.32, 7.4, 8.06, 8.13, 9.43, 9.67, 10.46,
+            10.92, 11.09, 11.18, 11.27, 11.41, 11.56, 11.62
+          ]
+        },
+        {
+          "host": "rich-evans",
+          "main": true,
+          "text": "we're going to use our own damn science to fight these things.",
+          "starts": [
+            11.75, 11.86, 11.93, 12.05, 12.19, 12.33, 12.56, 12.82, 13.67,
+            13.75, 13.99, 14.16
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:620",
+      "clip": "silly",
+      "startsAtSeconds": 705,
+      "loudness": "867998889798899988888889884396997779775321111888664148888461",
+      "lines": [
+        {
+          "host": "rich-evans",
+          "main": true,
+          "text": "The tone is great because they are the only thing that's really silly in the movie.",
+          "starts": [
+            0.02, 0.12, 0.51, 0.7, 0.97, 1.21, 1.58, 1.78, 1.93, 2.18, 2.81,
+            3.03, 3.23, 4.5, 4.61, 4.67
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:620",
+      "clip": "logo",
+      "startsAtSeconds": 834,
+      "loudness": "989899998888964984978431121111889983441011895898887888885889887789888887788869886797748996798322279858983398998888897884589888588765019968958646988530",
+      "lines": [
+        {
+          "host": "mike-stoklasa",
+          "text": "But the logo is perfect.",
+          "starts": [0.02, 0.2, 0.56, 1.5, 1.79]
+        },
+        {
+          "host": "mike-stoklasa",
+          "main": true,
+          "text": "It's a ghost, which is fantastical and paranormal and mythical, mixed with a very mundane symbol of no smoking.",
+          "starts": [
+            3.0, 3.14, 3.21, 4.84, 5.08, 5.21, 6.13, 6.38, 7.67, 8.61, 9.77,
+            10.17, 10.59, 10.69, 11.06, 12.0, 12.72, 13.42, 13.62
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:620",
+      "context": "The street breaks up outside the building.",
+      "clip": "eighties",
+      "startsAtSeconds": 1026,
+      "loudness": "89889888989897974499997987878998869898799897986442211797987698899798886798862111122899968988998998898889533212212221245212123321799998799877988884179998787889788488987452",
+      "lines": [
+        {
+          "host": "rich-evans",
+          "text": "I can't believe someone didn't just say, \"Maybe we don't need the street to break up. Maybe they just walk inside.\" I can't believe like a bean counter didn't say that. Why do we have to build this multi-billion dollar set?",
+          "starts": [
+            0.02, 0.08, 0.31, 0.58, 0.98, 1.18, 1.37, 1.77, 1.99, 2.09, 2.26,
+            2.42, 2.49, 2.78, 2.86, 3.16, 3.39, 3.6, 3.7, 3.91, 4.18, 5.29,
+            5.35, 5.56, 5.99, 6.19, 6.25, 6.53, 6.88, 7.12, 7.32, 8.34, 8.46,
+            8.52, 8.58, 8.77, 8.83, 9.05, 9.22, 9.9, 10.16
+          ]
+        },
+        {
+          "host": "mike-stoklasa",
+          "main": true,
+          "text": "Because it was the eighties, man. And they knew how to make movies back then.",
+          "starts": [
+            12.9, 13.23, 13.29, 13.46, 13.61, 13.96, 14.75, 14.85, 14.95, 15.1,
+            15.2, 15.28, 15.52, 15.89, 16.19
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:620",
+      "clip": "novelty",
+      "startsAtSeconds": 1196,
+      "loudness": "8966987899787878787888996978888987884426979886999686988788987788768778876888587974448989822798998799998673220540",
+      "lines": [
+        {
+          "host": "rich-evans",
+          "text": "Like, part of Ghostbusters is that",
+          "starts": [0.02, 0.34, 0.56, 0.87, 1.4, 1.49]
+        },
+        {
+          "host": "rich-evans",
+          "main": true,
+          "text": "that idea is so novel. Like, catching ghosts with science and the traps and the equipment, that was all, that was, \"Oh, that's neat.\"",
+          "starts": [
+            1.75, 1.9, 2.48, 2.66, 2.9, 3.49, 3.91, 4.59, 5.0, 5.35, 6.21, 6.57,
+            6.66, 7.34, 7.47, 7.58, 8.44, 8.57, 8.7, 9.16, 9.29, 9.39, 9.54, 9.8
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:620",
+      "clip": "etched",
+      "startsAtSeconds": 1966,
+      "loudness": "98979999998888768998985967886989885568888877997987988887877786555555585999665775597898988987898777765554323",
+      "lines": [
+        {
+          "host": "mike-stoklasa",
+          "main": true,
+          "text": "I think every little moment in Ghostbusters is somehow etched into my brain. Almost every little moment. And that's when you know you have a really great film.",
+          "starts": [
+            0.02, 0.11, 0.44, 0.75, 0.99, 1.62, 1.99, 2.75, 2.84, 3.28, 3.58,
+            3.79, 3.96, 4.37, 4.72, 5.15, 5.52, 7.13, 7.28, 8.35, 8.48, 8.56,
+            8.75, 8.92, 9.16, 9.23, 9.51, 9.83
+          ]
+        }
+      ]
+    }
+  ]
+}

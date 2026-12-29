@@ -1,0 +1,182 @@
+{
+  "durationSeconds": 2976,
+  "hosts": ["mike-stoklasa", "jay-bauman"],
+  "quotes": [
+    {
+      "title": "movie:928",
+      "context": "The cable station inside Clamp's tower.",
+      "clip": "satire",
+      "startsAtSeconds": 600,
+      "loudness": "649668687877999977776755865488586776799333310498674233126878899989876786873458968996758789887421078863268986798798737875887762032006886993498888979976472555689789743333193986789675",
+      "lines": [
+        {
+          "host": "jay-bauman",
+          "text": "The first few floors are like a mall, and then there's like a cable TV station up top. And at the time the movie was made,",
+          "starts": [
+            0.02, 0.11, 0.46, 0.57, 0.91, 0.97, 1.1, 1.16, 1.66, 1.78, 1.9,
+            2.08, 2.22, 2.28, 2.66, 3.0, 3.49, 3.62, 5.62, 5.77, 5.83, 5.9,
+            6.08, 6.15, 6.35, 6.49
+          ]
+        },
+        {
+          "host": "jay-bauman",
+          "main": true,
+          "text": "it was like laughable that there would be all these different channels for all these very specific things. But that's not satire anymore. That's just what exists.",
+          "starts": [
+            6.93, 7.0, 7.17, 7.72, 8.41, 8.56, 8.66, 8.78, 8.91, 9.02, 9.74,
+            10.26, 10.77, 10.92, 10.98, 11.19, 11.43, 11.99, 13.15, 13.21,
+            13.48, 13.82, 14.43, 14.86, 15.05, 15.68, 15.88
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:928",
+      "clip": "gag",
+      "startsAtSeconds": 633,
+      "loudness": "8998974887785787677986767842112110285899647651223499878984894101100078452776776778867853656374886662754484879786875",
+      "lines": [
+        {
+          "host": "mike-stoklasa",
+          "text": "One of the big scenes is the introduction of the genetics lab.",
+          "starts": [
+            0.02, 0.22, 0.28, 0.34, 0.59, 1.04, 1.31, 1.65, 2.27, 2.42, 3.59,
+            4.22
+          ]
+        },
+        {
+          "host": "mike-stoklasa",
+          "main": true,
+          "text": "I wouldn't say gag a minute, Jay. I'd say gag every five seconds.",
+          "starts": [
+            7.55, 7.65, 7.88, 8.03, 8.33, 8.39, 8.72, 8.98, 9.14, 9.3, 9.67,
+            9.88, 10.19
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:928",
+      "context": "Daniel Clamp, who owns the tower.",
+      "clip": "clamp",
+      "startsAtSeconds": 1064,
+      "loudness": "98797987875938987656598896777467698875436422489875677969897874778777566665688776412089979968767998553685256778998999889696977487787887586885655859453",
+      "lines": [
+        {
+          "host": "jay-bauman",
+          "text": "On paper, in script form, is clearly meant to be an antagonist. But then they cast John Glover, who was recently seen in Shazam.",
+          "starts": [
+            0.02, 0.19, 0.72, 0.92, 1.26, 1.83, 2.03, 2.35, 2.57, 2.65, 3.0,
+            3.11, 4.47, 4.58, 5.11, 5.2, 5.45, 5.66, 6.18, 6.27, 6.44, 6.82,
+            7.21, 7.33
+          ]
+        },
+        {
+          "host": "jay-bauman",
+          "main": true,
+          "text": "And he just has this like boyish, like excited about everything, that gives the character a different kind of dimension.",
+          "starts": [
+            8.39, 8.52, 8.59, 8.78, 8.94, 9.13, 9.43, 10.16, 10.69, 11.2, 11.42,
+            11.79, 12.23, 12.42, 12.5, 12.94, 13.0, 13.45, 13.57, 13.66
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:928",
+      "context": "The gremlins take over a bar in the first film.",
+      "clip": "barscene",
+      "startsAtSeconds": 1529,
+      "loudness": "7687858774748863885763000488767466772339855543768988898996685301",
+      "lines": [
+        {
+          "host": "jay-bauman",
+          "text": "The sequel to me, when I first saw it, it felt like",
+          "starts": [
+            0.02, 0.11, 0.49, 0.62, 0.75, 0.86, 0.92, 1.14, 1.36, 1.45, 1.57,
+            1.86
+          ]
+        },
+        {
+          "host": "jay-bauman",
+          "main": true,
+          "text": "an elaboration of that bar scene where it's like, \"Oh, that's just the whole movie.\"",
+          "starts": [
+            2.56, 2.66, 3.27, 3.42, 3.87, 4.11, 4.59, 4.67, 4.75, 4.85, 4.94,
+            5.11, 5.23, 5.31, 5.46
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:928",
+      "clip": "filmbreak",
+      "startsAtSeconds": 1803,
+      "loudness": "7798888599876777986400008899887887973545868778869876557666416611011659998769997879968789754477477775001056888988547987856665540000000",
+      "lines": [
+        {
+          "host": "jay-bauman",
+          "text": "I remember vividly that moment in the film where the film breaks and people in the theater being like, \"Oh, fuck.\" He pulled a joke on the audience,",
+          "starts": [
+            0.02, 0.13, 0.7, 1.29, 1.53, 2.39, 2.51, 2.57, 2.86, 2.97, 3.05,
+            3.37, 3.96, 4.15, 4.49, 4.64, 4.72, 5.06, 5.22, 5.38, 5.85, 6.71,
+            6.82, 7.11, 7.98, 8.35, 8.51, 8.64
+          ]
+        },
+        {
+          "host": "jay-bauman",
+          "main": true,
+          "text": "and that's something that you can't get away with very often in movies.",
+          "starts": [
+            9.2, 9.29, 9.43, 9.81, 10.4, 10.49, 10.72, 10.82, 11.04, 11.51,
+            11.74, 12.03, 12.14
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:928",
+      "clip": "newyorkers",
+      "startsAtSeconds": 2491,
+      "loudness": "9998883496787963324697958737828976868886128699788861167897865300279799887779497398534",
+      "lines": [
+        {
+          "host": "mike-stoklasa",
+          "main": true,
+          "text": "There is a winged lizard monster attacking Dick Miller in broad daylight. And New Yorkers are just... One guy doesn't even look up.",
+          "starts": [
+            0.02, 0.25, 0.78, 0.93, 1.85, 2.37, 2.83, 3.28, 3.57, 4.18, 4.34,
+            4.64, 5.35, 5.48, 5.56, 5.94, 6.0, 6.48, 6.8, 7.01, 7.22, 7.51, 7.71
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:928",
+      "clip": "standard",
+      "startsAtSeconds": 2235,
+      "loudness": "7888989778686984599878898877688889986657798785858877887965765197204877799899635398666998756977521283889968865396777858744879966878867774775587611212497777576677630",
+      "lines": [
+        {
+          "host": "jay-bauman",
+          "text": "You could do a version of this exact story without all like the meta gags and without going so far with the Looney Tunes stuff, and",
+          "starts": [
+            0.02, 0.12, 0.27, 0.41, 0.47, 0.8, 0.9, 1.1, 1.55, 2.06, 2.46, 2.61,
+            2.85, 2.91, 3.19, 3.84, 4.05, 4.31, 4.52, 4.72, 4.9, 5.02, 5.09,
+            5.37, 5.68, 7.04
+          ]
+        },
+        {
+          "host": "jay-bauman",
+          "main": true,
+          "text": "you would have a pretty standard sequel. And I think that's what makes it special and what makes it stand out, is all the extra stuff that went into it.",
+          "starts": [
+            7.16, 7.24, 7.39, 7.79, 7.86, 8.22, 8.94, 9.99, 10.08, 10.17, 10.3,
+            10.5, 10.62, 10.84, 10.93, 11.34, 11.53, 11.71, 11.93, 12.0, 12.29,
+            12.64, 12.9, 13.16, 13.72, 14.75, 15.02, 15.15, 15.26, 15.59
+          ]
+        }
+      ]
+    }
+  ]
+}
