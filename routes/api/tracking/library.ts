@@ -6,17 +6,28 @@ import { httpStatusFor } from "@/domain/errors";
 import { entriesWithProgress } from "@/domain/tracking/library-entries";
 import { removeEntry, saveEntry } from "@/domain/tracking/commands";
 import { parseMediaRef, resolveMediaId, resolveMediaRef } from "@/services/media-catalog";
-import type { MediaRef } from "@/shared/tracking";
+import { NOTE_MAX_LENGTH, type MediaRef } from "@/shared/tracking";
 import { parseLibraryStatus, type LibraryStatus } from "@/shared/library-status";
 
-// A patch: status and score are independently optional, so the score control can
-// post a score without resending status (and vice versa). Both omitted is a
+// A patch: status, score and note are independently optional, so the score control
+// can post a score without resending the rest. All omitted is a
 // no-op-shaped request the domain still treats as "ensure tracked".
 type LibraryBody = {
   media: MediaRef;
   filedStatus?: LibraryStatus;
   score100?: number | null;
+  notes?: string | null;
 };
+
+/** An empty note is no note. */
+function parseNote(value: unknown): Result<string | null, TrackingError> {
+  if (value === null) return ok(null);
+  if (typeof value !== "string" || value.length > NOTE_MAX_LENGTH) {
+    const reason = `must be null or text of at most ${NOTE_MAX_LENGTH} characters`;
+    return err({ kind: "invalid_payload", field: "note", reason });
+  }
+  return ok(value.trim() || null);
+}
 
 function parseLibraryBody(body: Record<string, unknown>): Result<LibraryBody, TrackingError> {
   const ref = parseMediaRef(body.media);
@@ -42,6 +53,12 @@ function parseLibraryBody(body: Record<string, unknown>): Result<LibraryBody, Tr
     }
     parsed.score100 = body.score100;
   }
+
+  if (body.note !== undefined) {
+    const note = parseNote(body.note);
+    if (!note.ok) return note;
+    parsed.notes = note.value;
+  }
   return ok(parsed);
 }
 
@@ -60,11 +77,11 @@ export const POST = defineHandler(async (c) => {
     return c.json({ error: parsed.error }, httpStatusFor(parsed.error));
   }
 
-  const { media, filedStatus, score100 } = parsed.value;
+  const { media, ...patch } = parsed.value;
   const resolved = await resolveMediaId(media);
   if (!resolved.ok) return c.json({ error: resolved.error }, httpStatusFor(resolved.error));
 
-  const result = await saveEntry(user.id, resolved.value, { filedStatus, score100 });
+  const result = await saveEntry(user.id, resolved.value, patch);
   if (!result.ok) {
     return c.json({ error: result.error }, httpStatusFor(result.error));
   }

@@ -178,6 +178,15 @@ export function useTracking(options: Options) {
     });
   }
 
+  /** Not optimistic: the text stays in its box until the server has it. */
+  function setNote(note: string) {
+    return mutate({
+      method: "POST",
+      url: "/api/tracking/library",
+      body: { media: options.mediaId, note },
+    });
+  }
+
   // A play on a paused or dropped title refiles it as watching, as the server does.
   function playPatch(watchedEpisodeCount: number): Partial<TrackedEntry> {
     const filed = entry.value?.filedStatus;
@@ -238,6 +247,7 @@ export function useTracking(options: Options) {
     canLogEpisode,
     setStatus,
     setScore,
+    setNote,
     logWatch,
     logEpisode,
     unwatch,

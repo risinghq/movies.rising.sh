@@ -19,6 +19,7 @@ function createTitleTracker({ media, tracking }: Options) {
 
   const showProgress = ref<ShowProgressDto | null>(tracking?.showProgress ?? null);
   const movieTally = ref({ plays: 0, lastWatchedOn: null, ...tracking?.movieTally });
+  const note = ref(tracking?.entry?.notes ?? null);
   const episodeCount = ref(media.episodeCount);
   const refreshing = ref(false);
   const showViewListeners = new Set<(view: ShowViewDto) => void>();
@@ -99,8 +100,15 @@ function createTitleTracker({ media, tracking }: Options) {
     else if (movieTally.value.plays === 0) movieTally.value = { plays: 1, lastWatchedOn: null };
   }
 
+  async function saveNote(text: string): Promise<boolean> {
+    if (!(await request.setNote(text))) return false;
+    note.value = text.trim() || null;
+    return true;
+  }
+
   async function remove() {
     if (!(await request.untrack())) return;
+    note.value = null;
     movieTally.value = { plays: 0, lastWatchedOn: null };
     if (isShow) await refreshShowView();
     void notify("info", "removed from your library");
@@ -115,6 +123,7 @@ function createTitleTracker({ media, tracking }: Options) {
     scoreMax: request.scoreMax,
     watchedCount: request.watchedCount,
     movieTally,
+    note,
     // The panel counts aired episodes: an announced episode cannot be watched yet.
     airedCount: computed(() => showProgress.value?.airedEpisodeCount ?? episodeCount.value),
     nextEpisode: computed(() => showProgress.value?.nextEpisode ?? null),
@@ -126,6 +135,7 @@ function createTitleTracker({ media, tracking }: Options) {
     unlogEpisode,
     setStatus,
     rate: request.setScore,
+    saveNote,
     remove,
     fetchShowView,
     applyShowView,

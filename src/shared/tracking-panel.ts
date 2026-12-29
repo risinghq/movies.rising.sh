@@ -13,11 +13,13 @@ export type PanelState = {
   /** The viewer's calendar day, YYYY-MM-DD; null when no play is dated. */
   lastWatchedOn: string | null;
   score: number | null;
+  hasNote: boolean;
 };
 
 export type PanelEvent =
   | { type: "log" }
   | { type: "setStatus"; status: LibraryStatus }
+  | { type: "writeNote" }
   | { type: "remove" };
 
 type PanelConfirm = { question: string; yes: string; danger: boolean };
@@ -99,16 +101,19 @@ function primaryLabel(s: PanelState): string | null {
 // Remove wipes watches and "watched all" logs many episodes at once, so both
 // confirm; every other action is one tap.
 function removeQuestion(s: PanelState): string {
-  if (s.isShow && s.watchedCount > 0) {
-    const episodes = s.watchedCount === 1 ? "episode" : "episodes";
-    return `remove it and ${s.watchedCount} watched ${episodes}?`;
+  const lost = [playsText(s), s.hasNote ? "its note" : null].filter((part) => part !== null);
+  if (lost.length === 0) return "remove it from your library?";
+  return lost.length === 1 ? `remove it and ${lost[0]}?` : `remove it, ${lost.join(" and ")}?`;
+}
+
+/** The plays that go with the title, or null when it has none. */
+function playsText(s: PanelState): string | null {
+  if (s.isShow) {
+    if (s.watchedCount === 0) return null;
+    return `${s.watchedCount} watched ${s.watchedCount === 1 ? "episode" : "episodes"}`;
   }
-  if (!s.isShow && s.moviePlays > 0) {
-    return s.moviePlays === 1
-      ? "remove it and its watch?"
-      : `remove it and ${s.moviePlays} watches?`;
-  }
-  return "remove it from your library?";
+  if (s.moviePlays === 0) return null;
+  return s.moviePlays === 1 ? "its watch" : `${s.moviePlays} watches`;
 }
 
 function watchedAllAction(s: PanelState): PanelAction {
@@ -145,7 +150,11 @@ function quietActions(s: PanelState): PanelAction[] {
     event: { type: "remove" },
     confirm: { question: removeQuestion(s), yes: "yes, remove", danger: true },
   };
-  return [...stepActions(s), remove];
+  const writeNote: PanelAction = {
+    label: s.hasNote ? "edit note" : "add a note",
+    event: { type: "writeNote" },
+  };
+  return [...stepActions(s), writeNote, remove];
 }
 
 export function trackingPanelView(s: PanelState, now = new Date()): PanelView {
