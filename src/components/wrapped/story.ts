@@ -306,7 +306,7 @@ function genreSlide({ topGenres, history, year }: WrappedSummary): StorySlide[] 
     {
       id: "genres",
       lead: null,
-      title: "you kept going back to",
+      title: "it always came back to",
       caption: fresh.length > 0 ? `new this year: ${joinNames(fresh)}.` : null,
       scene: { kind: "words", words },
       ground: "rose",
@@ -377,9 +377,14 @@ function personSlide(
   };
 }
 
+/** The director of a single long show says nothing about the year. */
+function directorOf({ topDirectors }: WrappedSummary): WrappedPersonStat | undefined {
+  return topDirectors.find(({ titleCount }) => titleCount > 1);
+}
+
 function peopleSlides(wrapped: WrappedSummary): StorySlide[] {
   const [actor] = wrapped.topActors;
-  const [director] = wrapped.topDirectors;
+  const director = directorOf(wrapped);
   const slides: StorySlide[] = [];
 
   if (actor) {
@@ -399,14 +404,14 @@ function peopleSlides(wrapped: WrappedSummary): StorySlide[] {
   return slides;
 }
 
-function hotTakeSlide({ moments: { hotTake } }: WrappedSummary): StorySlide[] {
+function hotTakeSlide({ moments: { hotTake } }: WrappedSummary, name: string): StorySlide[] {
   if (!hotTake) return [];
   const [yours, crowd] = [hotTake.yours, hotTake.crowd].map(Math.round);
   return [
     filmSlide(hotTake.title, {
       id: "hot-take",
-      lead: "you against the crowd, over",
-      caption: `the crowd gave it ${crowd}. you gave it ${yours}.`,
+      lead: "one against the crowd, over",
+      caption: `the crowd gave it ${crowd}. ${name} gave it ${yours}.`,
     }),
   ];
 }
@@ -449,7 +454,7 @@ function archetypeSlide(wrapped: WrappedSummary): StorySlide {
 }
 
 function recapRows(wrapped: WrappedSummary): StoryRow[] {
-  const { totalMinutes, totalWatchCount, topGenres, topActors, topDirectors } = wrapped;
+  const { totalMinutes, totalWatchCount, topGenres, topActors } = wrapped;
   const favorite = wrapped.favorites.find(({ score100 }) => score100 !== null);
   const rows: [label: string, value: string | null | undefined][] = [
     ["on screen", totalMinutes > 0 ? formatHours(totalMinutes) : null],
@@ -457,7 +462,7 @@ function recapRows(wrapped: WrappedSummary): StoryRow[] {
     ["favorite", favorite?.title],
     ["genre", topGenres[0]?.name.toLowerCase()],
     ["face", topActors[0]?.name],
-    ["director", topDirectors[0]?.name],
+    ["director", directorOf(wrapped)?.name],
     ["best day", busiestWeekdays(wrapped.shape.weekdays)],
     ["kind", archetypeOf(wrapped).name],
   ];
@@ -492,7 +497,7 @@ export function buildStory(wrapped: WrappedSummary, name: string): StorySlide[] 
     ...rhythmSlide(wrapped),
     ...rewatchSlide(wrapped),
     ...peopleSlides(wrapped),
-    ...hotTakeSlide(wrapped),
+    ...hotTakeSlide(wrapped, name),
     ...favoritesSlide(wrapped),
     archetypeSlide(wrapped),
     recapSlide(wrapped),
