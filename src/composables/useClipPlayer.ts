@@ -39,6 +39,8 @@ function createElement(): HTMLAudioElement {
   audio.addEventListener("error", () => {
     if (now.src) now.state = "failed";
   });
+  // The quote goes out of sight with its tab.
+  addEventListener("panelleave", stopClip);
   audio.addEventListener("ended", () => {
     now.state = "ended";
     startsOver = true;

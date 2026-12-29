@@ -1,19 +1,13 @@
 import { createVaporSSRApp, type VaporComponent } from "vue";
-import { ISLAND_PROPS_ID, islandIdPrefix } from "./contract";
-
-let propsOfPage: Record<string, unknown>[] | undefined;
-
-/** The page holds the props of all its islands in one place, in their order. */
-function propsOf(index: number) {
-  propsOfPage ??= JSON.parse(document.getElementById(ISLAND_PROPS_ID)!.textContent!);
-  return propsOfPage![index];
-}
+import { islandIdPrefix } from "./contract";
+import { propsOf } from "./island-props";
 
 /** Runs a component on the HTML the server made of it. */
 export function hydrate(island: Element, component: VaporComponent) {
+  const app = createVaporSSRApp(component, propsOf(island));
   const index = Number(island.getAttribute("index"));
-  const app = createVaporSSRApp(component, propsOf(index));
-  app.config.idPrefix = islandIdPrefix(index);
+  app.config.idPrefix = islandIdPrefix(island.getAttribute("name")!, index);
   // The Worker types merge their own `append` into `Element`, so it no longer fits `ParentNode`.
   app.mount(island as Node as HTMLElement & ParentNode);
+  return app;
 }

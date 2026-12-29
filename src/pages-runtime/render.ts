@@ -32,7 +32,8 @@ type PageDocument = {
 };
 
 // A link the pointer rests on is opened ahead, unseen, so the press only shows it.
-// Import pages are left out: opening one can move an import forward.
+// Import pages are left out: opening one can move an import forward. So are tabs, which
+// change inside the page: see `tabs.ts`.
 const OPEN_AHEAD = JSON.stringify({
   prerender: [
     {
@@ -41,7 +42,7 @@ const OPEN_AHEAD = JSON.stringify({
           { href_matches: "/*" },
           { not: { href_matches: "/api/*" } },
           { not: { href_matches: "/import*" } },
-          { not: { selector_matches: "[download], [target]" } },
+          { not: { selector_matches: "[download], [target], [data-tabs] a, [data-tab]" } },
         ],
       },
       eagerness: "moderate",

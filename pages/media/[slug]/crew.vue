@@ -1,11 +1,9 @@
 <script setup lang="ts">
 import type { Props } from "./crew.server";
-import MediaHeader from "@/components/media/MediaHeader.vue";
+import TitlePage from "@/components/media/TitlePage.vue";
 import PersonChip from "@/components/PersonChip.vue";
 import EmptyState from "@/components/ui/EmptyState.vue";
 import SectionTitle from "@/components/ui/SectionTitle.vue";
-import TitleTracker from "@/islands/TitleTracker.vue";
-import { Island } from "@/pages-runtime/Island";
 import { mediaPagePath } from "@/shared/media-page";
 
 const props = defineProps<Props>();
@@ -18,23 +16,14 @@ function departmentHref(department: string) {
 </script>
 
 <template>
-  <main class="flex-1">
-    <MediaHeader :media="media" page="crew">
-      <Island
-        :of="TitleTracker"
-        :media="media"
-        :tracking="tracking"
-        :page-path="mediaPagePath(media.slug, 'crew')"
-      />
-    </MediaHeader>
-
+  <TitlePage :media="media" :tracking="tracking" page="crew">
     <EmptyState
       v-if="crewGroups.length === 0"
       icon="i-lucide:users"
       title="no crew recorded for this title"
     />
 
-    <div v-else class="container flex flex-col gap-10 pt-6 pb-10 sm:(pt-8 pb-16)">
+    <div v-else class="container flex flex-col gap-10 pt-6 sm:pt-8">
       <section v-for="group in crewGroups" :key="group.department" class="flex flex-col gap-4">
         <SectionTitle>{{ group.department.toLowerCase() }} · {{ group.total }}</SectionTitle>
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2">
@@ -51,6 +40,7 @@ function departmentHref(department: string) {
           v-if="group.members.length < group.total"
           :href="departmentHref(group.department)"
           class="accent-link self-start"
+          data-tab
         >
           all {{ group.total }} in {{ group.department.toLowerCase() }}
         </a>
@@ -58,10 +48,11 @@ function departmentHref(department: string) {
           v-else-if="group.department === expanded"
           :href="crewPath"
           class="accent-link self-start"
+          data-tab
         >
           show fewer
         </a>
       </section>
     </div>
-  </main>
+  </TitlePage>
 </template>

@@ -38,7 +38,8 @@ export function showLeaving() {
   addEventListener("pageshow", () => delete root.dataset.leaving);
 }
 
-const lastWrite = () =>
+/** Changes with everything this browser saves on the server. */
+export const lastWrite = () =>
   document.cookie.split("; ").find((cookie) => cookie.startsWith(`${LAST_WRITE_COOKIE}=`));
 
 /**
