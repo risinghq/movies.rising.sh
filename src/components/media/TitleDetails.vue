@@ -3,9 +3,11 @@ import { computed } from "vue";
 import type { Props as TitlePage } from "../../../pages/media/[slug]/index.server";
 import SectionTitle from "@/components/ui/SectionTitle.vue";
 import { companySlug, type CompanyKind } from "@/shared/company";
+import { dayText } from "@/shared/dates";
 import { airedText, runtimeText } from "@/shared/format-media";
 import { languageName } from "@/shared/locale";
 import { mediaStatusLabel } from "@/shared/media-status";
+import { episodeText } from "@/shared/tracking";
 import CompanyLinks from "./CompanyLinks.vue";
 import DetailRow from "./DetailRow.vue";
 
@@ -17,6 +19,7 @@ const props = defineProps<{
   altTitles: TitlePage["altTitles"];
   /** How many seasons and episodes a show has. */
   episodes: string | null;
+  nextAiring: TitlePage["nextAiring"];
 }>();
 
 const isShow = computed(() => props.media.mediaType === "show");
@@ -60,6 +63,9 @@ const texts = computed(() => {
         </template>
       </DetailRow>
       <DetailRow v-if="texts.episodes" label="episodes">{{ texts.episodes }}</DetailRow>
+      <DetailRow v-if="nextAiring" label="next episode">
+        {{ dayText(nextAiring.airDate) }} · {{ episodeText(nextAiring) }}
+      </DetailRow>
       <DetailRow v-if="texts.runtime" label="runtime">{{ texts.runtime }}</DetailRow>
       <DetailRow v-if="texts.genres" label="genres">{{ texts.genres }}</DetailRow>
       <DetailRow v-if="networks.length" label="network">

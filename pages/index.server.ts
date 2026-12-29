@@ -6,6 +6,7 @@ import { userRatingSystem } from "@/domain/user";
 import { loadOpinions } from "@/read-models/opinions";
 import { listVoices } from "@/domain/voices/voices";
 import { voiceTiles } from "@/read-models/voice-tiles";
+import { loadComingUp } from "@/read-models/coming-up";
 import { continueWatching } from "@/shared/continue-watching";
 import { readChoice } from "@/shared/view-choices";
 
@@ -35,12 +36,18 @@ export const loader = defineHandler(async (c) => {
   const user = getUser();
   const entries = user ? await entriesWithProgress(user.id) : [];
 
+  const [comingUp, guest] = await Promise.all([
+    loadComingUp(entries),
+    user ? null : loadGuestHome(),
+  ]);
+
   // The rotation is cut here so the server's clock decides the window once.
   return {
     user,
     entries,
     rotation: continueWatching(entries, Date.now()),
-    guest: user ? null : await loadGuestHome(),
+    comingUp,
+    guest,
     ratingSystem: userRatingSystem(user),
     view: savedView(c.req.header("cookie")),
   };

@@ -1,5 +1,5 @@
 import type { LibraryStatus } from "./library-status";
-import type { EpisodeRef } from "./tracking";
+import { episodeText, type EpisodeRef } from "./tracking";
 
 /** What the tracking panel knows about the viewer and one title. */
 export type PanelState = {
@@ -54,7 +54,6 @@ function dayText(day: string, now: Date): string {
   return (sameYear ? dayFormat : yearDayFormat).format(at).toLowerCase();
 }
 
-const episodeText = (e: EpisodeRef) => `s${e.seasonNumber} e${e.episodeNumber}`;
 const isShelved = (s: PanelState) => s.status === "paused" || s.status === "dropped";
 
 function progressText(s: PanelState): string {

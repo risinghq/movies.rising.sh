@@ -1,7 +1,8 @@
-import { and, asc, count, eq, inArray, isNull, lte, or } from "drizzle-orm";
+import { and, asc, count, eq, gt, inArray, isNull, lte, or } from "drizzle-orm";
 import { db } from "void/db";
 import { episodes, media } from "@schema";
 import { insertChunks, selectByIds, type Statement, type TitleIds } from "@/db/kernel";
+import { todayUtc } from "@/shared/dates";
 import type { EpisodeInput } from "@/shared/types/metadata";
 import type { EpisodeRef } from "@/shared/tracking";
 import type { EpisodeRecord, SeasonEpisodes, SeasonSummary } from "@/shared/catalog";
@@ -53,12 +54,35 @@ export async function listSeasonEpisodes(
     .orderBy(asc(episodes.episodeNumber));
 }
 
-// An episode counts as aired when its air date has passed, or is unknown. ISO
-// They sort correctly as strings.
+/** An episode with a known day on which it airs. */
+export type Airing = EpisodeRef & { airDate: string };
+
+/** The first episode of each show that has not aired yet. A show without one is absent. */
+export async function nextAirings(mediaIds: readonly string[]): Promise<Map<string, Airing>> {
+  const rows = await selectByIds(mediaIds, (batch) =>
+    db
+      .select({
+        mediaId: episodes.mediaId,
+        seasonNumber: episodes.seasonNumber,
+        episodeNumber: episodes.episodeNumber,
+        airDate: episodes.airDate,
+      })
+      .from(episodes)
+      .where(and(inArray(episodes.mediaId, batch), gt(episodes.airDate, todayUtc())))
+      .orderBy(asc(episodes.airDate), asc(episodes.seasonNumber), asc(episodes.episodeNumber)),
+  );
+
+  const next = new Map<string, Airing>();
+  for (const { mediaId, airDate, ...episode } of rows) {
+    if (airDate !== null && !next.has(mediaId)) next.set(mediaId, { ...episode, airDate });
+  }
+  return next;
+}
+
+// An episode counts as aired from its air date on, or when that date is unknown.
 export async function airedEpisodeRefs(
   mediaIds: readonly string[],
 ): Promise<Map<string, EpisodeRef[]>> {
-  const today = new Date().toISOString().slice(0, 10);
   const rows = await selectByIds(mediaIds, (batch) =>
     db
       .select({
@@ -70,7 +94,7 @@ export async function airedEpisodeRefs(
       .where(
         and(
           inArray(episodes.mediaId, batch),
-          or(isNull(episodes.airDate), lte(episodes.airDate, today)),
+          or(isNull(episodes.airDate), lte(episodes.airDate, todayUtc())),
         ),
       )
       .orderBy(asc(episodes.mediaId), asc(episodes.seasonNumber), asc(episodes.episodeNumber)),
