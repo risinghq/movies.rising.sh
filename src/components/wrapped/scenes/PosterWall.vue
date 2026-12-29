@@ -5,19 +5,26 @@ import { wallPicture } from "../story-pictures";
 /** Every poster of the year, dim, behind what the slide tells. A short year repeats itself. */
 const props = defineProps<{ posters: string[] }>();
 
-const TILES = 30;
+const COLUMNS = 5;
+const ROWS = 6;
 
-const tiles = computed(() =>
-  Array.from({ length: props.posters.length ? TILES : 0 }, (_, tile) =>
-    wallPicture(props.posters[tile % props.posters.length]!),
-  ),
-);
+const columns = computed(() => {
+  const { posters } = props;
+  if (!posters.length) return [];
+
+  const pictureAt = (tile: number) => wallPicture(posters[tile % posters.length]!);
+  return Array.from({ length: COLUMNS }, (_, column) =>
+    Array.from({ length: ROWS }, (_, row) => pictureAt(row * COLUMNS + column)),
+  );
+});
 </script>
 
 <template>
   <div class="poster-wall" aria-hidden="true">
     <div class="tiles">
-      <img v-for="(src, tile) in tiles" :key="tile" :src="src" alt="" class="tile" />
+      <div v-for="(column, position) in columns" :key="position" class="column">
+        <img v-for="(src, tile) in column" :key="tile" :src="src" alt="" class="tile" />
+      </div>
     </div>
   </div>
 </template>
@@ -34,7 +41,7 @@ const tiles = computed(() =>
 
 .poster-wall::after {
   position: absolute;
-  background: oklch(from var(--surface) l c h / 0.82);
+  background: oklch(from var(--surface) l c h / 0.8);
   content: "";
   inset: 0;
 }
@@ -47,6 +54,11 @@ const tiles = computed(() =>
   rotate: -8deg;
 }
 
+.column {
+  display: grid;
+  gap: 0.5rem;
+}
+
 .tile {
   inline-size: 100%;
   aspect-ratio: 2 / 3;
@@ -57,6 +69,25 @@ const tiles = computed(() =>
 @media (prefers-reduced-motion: no-preference) {
   .tiles {
     animation: drift 7s var(--ease-out) backwards;
+  }
+
+  /* Neighbours pass each other. */
+  .column {
+    animation: pass 14s ease-in-out infinite alternate;
+  }
+
+  .column:nth-child(even) {
+    animation-direction: alternate-reverse;
+  }
+}
+
+@keyframes pass {
+  from {
+    transform: translateY(-7%);
+  }
+
+  to {
+    transform: translateY(7%);
   }
 }
 
