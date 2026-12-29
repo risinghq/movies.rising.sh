@@ -152,10 +152,11 @@ export function isHeard<Quote extends { clip: unknown }>(
   return quote.clip !== null;
 }
 
-/** The quoted part of what is said. */
+/** The quoted part of what is said. It stands alone, so it opens with a capital. */
 export function mainText(lines: readonly { main: boolean; text: string }[]): string {
-  return lines
+  const quoted = lines
     .filter((line) => line.main)
     .map((line) => line.text)
     .join(" ");
+  return quoted.charAt(0).toUpperCase() + quoted.slice(1);
 }
