@@ -22,7 +22,16 @@ defineEmits<{ pick: [option: number] }>();
 /** A title up to this long is set in the largest size. */
 const SHORT_TITLE = 22;
 
+/** A word up to this long fits a phone in the largest size, so its hyphen need not break. */
+const WHOLE_WORD = 10;
+const WORD_JOINER = "\u2060";
+
+function keepWhole(word: string): string {
+  return word.length <= WHOLE_WORD ? word.replaceAll("-", `-${WORD_JOINER}`) : word;
+}
+
 const scene = computed(() => props.slide.scene);
+const title = computed(() => props.slide.title.split(" ").map(keepWhole).join(" "));
 const isShort = computed(() => props.slide.title.length <= SHORT_TITLE);
 const lead = computed(() => reactionTo(props.slide.guess, props.pick) ?? props.slide.lead);
 const beats = computed(() => beatsOf(props.slide));
@@ -77,7 +86,7 @@ const filmHref = computed(() =>
         :delay="beats.reveal"
         :duration="beats.detail - beats.reveal"
       />
-      <h2 class="title" :class="{ short: isShort }">{{ slide.title }}</h2>
+      <h2 class="title" :class="{ short: isShort }">{{ title }}</h2>
       <div v-if="slide.caption || stops.length" class="caption" :style="stopStyle">
         <span
           v-for="({ cheer }, index) in stops"

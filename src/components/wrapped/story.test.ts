@@ -185,6 +185,27 @@ describe("buildStory", () => {
     expect(slides.some((slide) => slide.guess)).toBe(false);
   });
 
+  it("names a director only when the year holds more than one of their titles", () => {
+    const director = (name: string, titleCount: number) => ({
+      personId: name,
+      name,
+      slug: name,
+      subtitle: null,
+      watchCount: titleCount,
+      profilePath: null,
+      titleCount,
+      minutes: 100,
+      titles: [],
+    });
+    const wrapped = build([row("a", null, "2021-03-01", "2026-03-02")]);
+
+    wrapped.topDirectors = [director("one show", 1)];
+    expect(byId(wrapped).directors).toBeUndefined();
+
+    wrapped.topDirectors = [director("one show", 1), director("two films", 2)];
+    expect(byId(wrapped).directors?.title).toBe("two films");
+  });
+
   it("offers the soundtracks of the titles a slide shows", () => {
     const slides = byId(
       build([row("a", 95, "1994-05-01", "2026-01-05"), row("b", 80, "1994-05-01", "2026-01-06")]),
