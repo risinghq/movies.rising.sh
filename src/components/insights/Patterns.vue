@@ -33,11 +33,11 @@ const headline = computed(() => {
     days.value,
     byWeekday.map(({ label }) => `${label}s`),
   );
-  if (!names) return "you watch on any day of the week";
+  if (!names) return "something watched on any day of the week";
 
-  if (weekendShare >= WEEKEND_SHARE) return `you watch most on ${names}, at the weekend`;
-  if (weekendShare <= WEEKNIGHT_SHARE) return `you watch most on ${names}, on weeknights`;
-  return `you watch most on ${names}`;
+  if (weekendShare >= WEEKEND_SHARE) return `most is watched on ${names}, at the weekend`;
+  if (weekendShare <= WEEKNIGHT_SHARE) return `most is watched on ${names}, on weeknights`;
+  return `most is watched on ${names}`;
 });
 
 function formatHour(hour: number) {

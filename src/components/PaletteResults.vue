@@ -29,7 +29,7 @@ const remoteStart = () => props.local.length + props.people.length;
       :release-date="item.releaseDate"
       :slug="item.slug"
       :media="item.id"
-      :tracked="item.inLibrary"
+      :status="item.libraryStatus"
       :active="activeIndex === index"
       @mouseenter="$emit('hover', index)"
     />
@@ -54,7 +54,7 @@ const remoteStart = () => props.local.length + props.people.length;
       :release-date="item.releaseDate"
       :slug="item.slug"
       :media="item"
-      :tracked="item.inLibrary"
+      :status="item.libraryStatus"
       :active="activeIndex === remoteStart() + index"
       @mouseenter="$emit('hover', remoteStart() + index)"
     />

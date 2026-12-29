@@ -2,10 +2,9 @@
 import { computed } from "vue";
 import type { Props as VoicePage } from "../../../pages/voices/[slug]/index.server";
 import MediaCard from "@/components/media/MediaCard.vue";
-import TrackedMark from "@/components/media/TrackedMark.vue";
+import StatusMark from "@/components/media/StatusMark.vue";
 import TrackButton from "@/islands/TrackButton.vue";
 import { Island } from "@/pages-runtime/Island";
-import { trackedText } from "@/shared/library-status";
 import { postUrlAt, timestampText } from "@/shared/voices";
 
 type VoicePost = VoicePage["posts"][number];
@@ -41,7 +40,7 @@ const talkHref = computed(() => {
     :slug="mention.slug"
   >
     <template #action>
-      <TrackedMark v-if="mention.status" :label="trackedText(mention.status)!" />
+      <StatusMark v-if="mention.status" :status="mention.status" />
       <Island
         v-else
         :of="TrackButton"

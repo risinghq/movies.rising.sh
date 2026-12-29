@@ -1,4 +1,7 @@
 <script setup lang="ts" generic="T extends string">
+import StatusMark from "@/components/media/StatusMark.vue";
+import type { LibraryStatus } from "@/shared/library-status";
+
 // One filter choice. An option with an href is a link to another page state
 // (aria-current); without one it toggles local state (aria-pressed). An option
 // with an icon shows only the icon and uses the label as its name.
@@ -8,6 +11,8 @@ export type ChipOption<V extends string = string> = {
   count?: number;
   href?: string;
   icon?: string;
+  /** The library state the option stands for, shown as its mark before the label. */
+  status?: LibraryStatus;
 };
 
 defineProps<{
@@ -45,7 +50,10 @@ function select(opt: ChipOption<T>) {
       @click="select(opt)"
     >
       <span v-if="opt.icon" :class="opt.icon" class="size-4" aria-hidden="true" />
-      <template v-else>{{ opt.label }}</template>
+      <template v-else>
+        <StatusMark v-if="opt.status" :status="opt.status" captioned />
+        {{ opt.label }}
+      </template>
       <span v-if="opt.count !== undefined" class="text-fg-subtle tabular-nums">{{
         opt.count
       }}</span>

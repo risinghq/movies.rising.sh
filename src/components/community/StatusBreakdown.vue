@@ -2,7 +2,8 @@
 import { computed } from "vue";
 import type { MediaStats } from "@/domain/insights/title-stats";
 import { STATS_MIN_TRACKED } from "@/shared/community";
-import { LIBRARY_STATUSES, statusBg } from "@/shared/library-status";
+import StatusMark from "@/components/media/StatusMark.vue";
+import { LIBRARY_STATUSES, statusBg, statusLabel } from "@/shared/library-status";
 
 const props = defineProps<{ stats: MediaStats }>();
 
@@ -29,13 +30,13 @@ const statuses = computed(() =>
           :key="s.status"
           :class="statusBg(s.status)"
           :style="{ flexGrow: s.count }"
-          :title="`${s.status} ${s.count}`"
+          :title="`${statusLabel(s.status)} ${s.count}`"
         />
       </div>
       <ul class="flex flex-wrap gap-x-5 gap-y-2 text-xs text-fg-muted">
         <li v-for="s in statuses" :key="s.status" class="flex items-center gap-1.5">
-          <span class="size-2 rounded-sm" :class="statusBg(s.status)" aria-hidden="true" />
-          {{ s.status }} <span class="text-fg tabular-nums">{{ s.count }}</span>
+          <StatusMark :status="s.status" captioned />
+          {{ statusLabel(s.status) }} <span class="text-fg tabular-nums">{{ s.count }}</span>
         </li>
       </ul>
     </template>

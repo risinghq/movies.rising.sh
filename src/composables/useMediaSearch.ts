@@ -1,4 +1,5 @@
 import { ref } from "vue";
+import type { LibraryStatus } from "@/shared/library-status";
 import type { MediaSearchCandidate } from "@/shared/tracking";
 
 export type LocalResult = {
@@ -9,10 +10,10 @@ export type LocalResult = {
   releaseDate?: string | null;
   voteAverage?: number | null;
   slug?: string | null;
-  inLibrary: boolean;
+  libraryStatus: LibraryStatus | null;
 };
 
-export type RemoteResult = MediaSearchCandidate & { inLibrary: boolean };
+export type RemoteResult = MediaSearchCandidate & { libraryStatus: LibraryStatus | null };
 
 export type PersonResult = {
   tmdbId: number;

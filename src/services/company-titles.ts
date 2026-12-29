@@ -1,10 +1,10 @@
 import { findMediaByTmdbIds, type MediaType } from "@/domain/catalog/media";
-import { libraryMediaIds } from "@/domain/tracking/library-entries";
+import { libraryStatuses } from "@/domain/tracking/library-entries";
 import { discoverCompanyTitles } from "@/integrations/tmdb";
-import type { MediaSearchResult } from "@/services/media-catalog";
+import type { InLibrary, MediaSearchResult } from "@/services/media-catalog";
 import type { CompanyFilter, CompanyKind } from "@/shared/company";
 
-export type CompanyTitle = MediaSearchResult & { inLibrary: boolean };
+export type CompanyTitle = MediaSearchResult & InLibrary;
 
 function companyMediaTypes(kind: CompanyKind, filter: CompanyFilter): MediaType[] {
   const types: MediaType[] = kind === "network" ? ["show"] : ["movie", "show"];
@@ -36,12 +36,12 @@ export async function listCompanyTitles(input: {
 
   const cached = await findMediaByTmdbIds(results);
   const rowByKey = new Map(cached.map((row) => [`${row.mediaType}:${row.tmdbId}`, row]));
-  const inLibrary = input.userId
-    ? await libraryMediaIds(
+  const statuses = input.userId
+    ? await libraryStatuses(
         input.userId,
         cached.map((row) => row.id),
       )
-    : new Set<string>();
+    : null;
 
   return {
     titles: results.map((item) => {
@@ -50,7 +50,7 @@ export async function listCompanyTitles(input: {
         ...item,
         slug: row?.slug ?? item.slug,
         cachedMediaId: row?.id ?? null,
-        inLibrary: row ? inLibrary.has(row.id) : false,
+        libraryStatus: (row && statuses?.get(row.id)) ?? null,
       };
     }),
     hasMore: pages.some((p) => input.page < p.totalPages),

@@ -2,7 +2,7 @@ import { defineHandler } from "void";
 import { requireAuth } from "void/auth";
 import { err, ok, type Result } from "@/result";
 import { httpStatusFor, type TrackingError } from "@/domain/errors";
-import { recordWatch, unwatchEpisode } from "@/domain/tracking/commands";
+import { recordWatch, undoWatch, unwatchEpisode } from "@/domain/tracking/commands";
 import { resolveMediaRef } from "@/services/media-catalog";
 import type { EpisodeRef } from "@/shared/tracking";
 
@@ -11,7 +11,17 @@ type Body = {
   seasonNumber?: unknown;
   episodeNumber?: unknown;
   watchedAt?: unknown;
+  watchId?: unknown;
 };
+
+/** What a DELETE takes back: one play by its id, or every play of an episode. */
+type Unwatch = { watchId: string } | { episode: EpisodeRef };
+
+function parseUnwatch(body: Body): Result<Unwatch, TrackingError> {
+  if (typeof body.watchId === "string") return ok({ watchId: body.watchId });
+  const episode = parseEpisode(body);
+  return episode.ok ? ok({ episode: episode.value }) : episode;
+}
 
 function parseEpisode(body: Body): Result<EpisodeRef, TrackingError> {
   if (typeof body.seasonNumber !== "number" || typeof body.episodeNumber !== "number") {
@@ -52,6 +62,7 @@ export const POST = defineHandler(async (c) => {
     ok: true,
     entry: result.value.entry,
     watchedEpisodeCount: result.value.watchedEpisodeCount,
+    watchId: result.value.watchId,
   });
 });
 
@@ -59,12 +70,15 @@ export const DELETE = defineHandler(async (c) => {
   const user = requireAuth(c);
   const body = await c.req.json<Body>();
 
-  const episode = parseEpisode(body);
-  if (!episode.ok) return c.json({ error: episode.error }, httpStatusFor(episode.error));
+  const target = parseUnwatch(body);
+  if (!target.ok) return c.json({ error: target.error }, httpStatusFor(target.error));
   const resolved = await resolveMediaRef(body.media);
   if (!resolved.ok) return c.json({ error: resolved.error }, httpStatusFor(resolved.error));
 
-  const result = await unwatchEpisode(user.id, resolved.value, episode.value);
+  const result =
+    "watchId" in target.value
+      ? await undoWatch(user.id, resolved.value, target.value.watchId)
+      : await unwatchEpisode(user.id, resolved.value, target.value.episode);
   if (!result.ok) return c.json({ error: result.error }, httpStatusFor(result.error));
 
   return c.json({

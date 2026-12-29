@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import TrackButton from "@/islands/TrackButton.vue";
 import MediaCard from "./MediaCard.vue";
+import type { LibraryStatus } from "@/shared/library-status";
 import type { MediaRef } from "@/shared/tracking";
 
 defineProps<{
@@ -11,7 +12,7 @@ defineProps<{
   voteAverage?: number | null;
   slug?: string | null;
   media: MediaRef;
-  tracked?: boolean;
+  status?: LibraryStatus | null;
 }>();
 </script>
 
@@ -25,7 +26,7 @@ defineProps<{
     :slug="slug"
   >
     <template #action>
-      <TrackButton :title="title" :media-type="mediaType" :media="media" :tracked="tracked" />
+      <TrackButton :title="title" :media-type="mediaType" :media="media" :status="status" />
     </template>
   </MediaCard>
 </template>

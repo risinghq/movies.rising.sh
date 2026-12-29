@@ -11,7 +11,7 @@ import {
 } from "@/domain/voices/voices";
 import { guestsOf, hostsOf, listPeople, listPostsWith } from "@/domain/voices/people";
 import { listPostQuotes } from "@/domain/voices/quotes";
-import { filedStatuses } from "@/domain/tracking/library-entries";
+import { libraryStatuses } from "@/domain/tracking/library-entries";
 import type { LibraryStatus } from "@/shared/library-status";
 import { mainText } from "@/shared/spoken-words";
 import { secondsOnEach, type PostFilter } from "@/shared/voices";
@@ -33,14 +33,8 @@ type StatusLookup = (mediaIds: string[]) => Promise<ReadonlyMap<string, LibraryS
 
 const signedOutStatuses: StatusLookup = async () => new Map();
 
-/** What a member filed each title as. A title they played counts as completed. */
-function memberStatuses(userId: string, seenIds: ReadonlySet<string>): StatusLookup {
-  return async (mediaIds) => {
-    const statuses = await filedStatuses(userId, mediaIds);
-    for (const id of mediaIds) if (seenIds.has(id)) statuses.set(id, "completed");
-    return statuses;
-  };
-}
+const statusesFor = (userId: string | null): StatusLookup =>
+  userId ? (mediaIds) => libraryStatuses(userId, mediaIds) : signedOutStatuses;
 
 /** The titles of these posts, each with what the voice says about it there. */
 async function quotedTitles(postIds: readonly string[], statusesOf: StatusLookup) {
@@ -77,11 +71,8 @@ export type ListedPost = Awaited<ReturnType<typeof withTitles>>[number];
 
 /** One post with its titles, and who was there. */
 export async function loadPostPage(voice: Voice, post: Post, userId: string | null) {
-  const statusesOf = userId
-    ? memberStatuses(userId, memberProgress(await listVoiceProgress(voice.slug, userId)).seenIds)
-    : signedOutStatuses;
   const [titles, people] = await Promise.all([
-    quotedTitles([post.id], statusesOf),
+    quotedTitles([post.id], statusesFor(userId)),
     listPeople(voice, [post.id]),
   ]);
   const talkSeconds = secondsOnEach(
@@ -98,11 +89,6 @@ const pageCountOf = (postCount: number) => Math.max(1, Math.ceil(postCount / POS
 
 type Viewer = { userId: string | null; filter: PostFilter; page: number };
 
-async function loadProgress(voice: Voice, userId: string) {
-  const progress = memberProgress(await listVoiceProgress(voice.slug, userId));
-  return { ...progress, statusesOf: memberStatuses(userId, progress.seenIds) };
-}
-
 /** The voice behind a person's page, with the episodes of someone who came as a guest. */
 export async function loadPersonVoice(personTmdbId: number, userId: string | null) {
   const found = await findVoiceOfPerson(personTmdbId);
@@ -110,23 +96,19 @@ export async function loadPersonVoice(personTmdbId: number, userId: string | nul
 
   const { voice, role } = found;
   const guestPosts = role === "guest" ? await listPostsWith(voice.slug, personTmdbId) : [];
-  const statusesOf =
-    userId && guestPosts.length > 0
-      ? (await loadProgress(voice, userId)).statusesOf
-      : signedOutStatuses;
   return {
     slug: voice.slug,
     name: voice.name,
     titleCount: voice.titleCount,
     role,
-    episodes: await withTitles(voice, guestPosts, statusesOf),
+    episodes: await withTitles(voice, guestPosts, statusesFor(userId)),
   };
 }
 
 /** Someone who is not a member has no progress, so for them `ready` lists every post. */
 export async function loadVoicePage(voice: Voice, viewer: Viewer) {
   const [member, quotedCount] = await Promise.all([
-    viewer.userId ? loadProgress(voice, viewer.userId) : null,
+    viewer.userId ? listVoiceProgress(voice.slug, viewer.userId).then(memberProgress) : null,
     countQuotedPosts(voice.slug),
   ]);
   const readyPostIds = member?.readyPostIds ?? [];
@@ -150,7 +132,7 @@ export async function loadVoicePage(voice: Voice, viewer: Viewer) {
   return {
     hosts: hostsOf(voice),
     guests: guestsOf(voice),
-    posts: await withTitles(voice, await load(), member?.statusesOf ?? signedOutStatuses),
+    posts: await withTitles(voice, await load(), statusesFor(viewer.userId)),
     pageCount: pageCountOf(count),
     filter,
     quotedCount,

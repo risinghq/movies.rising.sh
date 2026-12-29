@@ -1,4 +1,5 @@
 <script lang="ts">
+import type { LibraryStatus } from "@/shared/library-status";
 import type { MediaRef } from "@/shared/tracking";
 
 /** A search title, from the catalog or from TMDB. */
@@ -11,7 +12,7 @@ export type SearchItem = {
   voteAverage: number | null;
   slug: string | null;
   media: MediaRef;
-  tracked: boolean;
+  status: LibraryStatus | null;
 };
 </script>
 
@@ -39,7 +40,7 @@ defineProps<{ items: SearchItem[]; layout: MediaLayout; heading?: boolean }>();
           :vote-average="item.voteAverage"
           :slug="item.slug"
           :media="item.media"
-          :tracked="item.tracked"
+          :status="item.status"
         />
       </template>
       <template v-else>
@@ -52,7 +53,7 @@ defineProps<{ items: SearchItem[]; layout: MediaLayout; heading?: boolean }>();
           :release-date="item.releaseDate"
           :slug="item.slug"
           :media="item.media"
-          :tracked="item.tracked"
+          :status="item.status"
         />
       </template>
     </MediaCollection>

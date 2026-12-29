@@ -52,10 +52,10 @@ describe("listCompanyTitles", () => {
       userId: "u1",
     });
 
-    expect(titles.map((t) => [t.title, t.slug, t.cachedMediaId, t.inLibrary])).toEqual([
-      ["Big Show", "show-2", showId, true],
-      ["Film", "film-1", null, false],
-      ["Small Show", "show-3", "tmdb:show:3", false],
+    expect(titles.map((t) => [t.title, t.slug, t.cachedMediaId, t.libraryStatus])).toEqual([
+      ["Big Show", "show-2", showId, "completed"],
+      ["Film", "film-1", null, null],
+      ["Small Show", "show-3", "tmdb:show:3", null],
     ]);
     expect(hasMore).toBe(true);
     const url = requestUrl(fetchMock.mock.calls[0]?.[0]);
@@ -73,7 +73,7 @@ describe("listCompanyTitles", () => {
 
     expect(requested()).toEqual(["/3/discover/tv"]);
     expect(requestUrl(fetchMock.mock.calls[0]?.[0]).searchParams.get("with_networks")).toBe("1");
-    expect(titles.every((t) => !t.inLibrary)).toBe(true);
+    expect(titles.every((t) => t.libraryStatus === null)).toBe(true);
   });
 
   it("returns nothing for movies of a network without asking TMDB", async () => {

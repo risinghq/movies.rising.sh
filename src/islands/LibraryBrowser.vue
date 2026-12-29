@@ -11,7 +11,7 @@ import FilterBar from "@/components/ui/FilterBar.vue";
 import FilterChoice from "@/components/ui/FilterChoice.vue";
 import SectionTitle from "@/components/ui/SectionTitle.vue";
 import { useViewChoice } from "@/composables/useViewChoice";
-import { LIBRARY_STATUSES, LIBRARY_STATUS_LABELS } from "@/shared/library-status";
+import { LIBRARY_STATUSES, statusLabel } from "@/shared/library-status";
 import type { LibraryEntryWithProgress } from "@/domain/tracking/library-entries";
 import type { RatingSystem } from "@/domain/rating";
 import type { EntryUpdate } from "@/composables/useTracking";
@@ -63,7 +63,8 @@ const statusOptions = computed<ChipOption<ChoiceValue<"library-status">>[]>(() =
   );
   const statuses = LIBRARY_STATUSES.map((status) => ({
     value: status,
-    label: LIBRARY_STATUS_LABELS[status],
+    status,
+    label: statusLabel(status),
     count: ofType.filter((e) => e.status === status).length,
   })).filter((opt) => opt.count > 0 || opt.value === filterStatus.value);
   return [{ value: "all", label: "any status", count: ofType.length }, ...statuses];

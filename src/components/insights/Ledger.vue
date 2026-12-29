@@ -8,7 +8,7 @@ defineProps<{ ledger: Ledger }>();
 </script>
 
 <template>
-  <PageSection v-if="ledger.ghosted.length" title="shows you drifted away from">
+  <PageSection v-if="ledger.ghosted.length" title="shows left halfway">
     <ul class="shows">
       <li v-for="show in ledger.ghosted" :key="show.mediaId">
         <PosterCard
@@ -20,7 +20,7 @@ defineProps<{ ledger: Ledger }>();
       </li>
     </ul>
     <p v-if="ledger.droppedCount" class="font-mono text-sm text-fg-muted">
-      you dropped {{ countText(ledger.droppedCount, "title") }} on purpose.
+      {{ countText(ledger.droppedCount, "title") }} dropped on purpose.
     </p>
   </PageSection>
 </template>

@@ -3,7 +3,9 @@ import { computed } from "vue";
 import { Button } from "@risinghq/ui/vapor/button";
 import { useResultAction } from "@/composables/useResultAction";
 import MediaRowLink from "./MediaRowLink.vue";
+import StatusWord from "./StatusWord.vue";
 import { yearOf } from "@/shared/format-media";
+import type { LibraryStatus } from "@/shared/library-status";
 import type { MediaRef } from "@/shared/tracking";
 
 const props = defineProps<{
@@ -13,16 +15,16 @@ const props = defineProps<{
   releaseDate?: string | null;
   slug?: string | null;
   media: MediaRef;
-  tracked?: boolean;
+  status?: LibraryStatus | null;
   active?: boolean;
 }>();
 
 const year = computed(() => yearOf(props.releaseDate));
 
-const { state, doneLabel, action, act } = useResultAction({
+const { saving, current, action, act } = useResultAction({
   media: props.media,
   mediaType: props.mediaType,
-  tracked: props.tracked,
+  status: props.status ?? null,
 });
 </script>
 
@@ -40,16 +42,10 @@ const { state, doneLabel, action, act } = useResultAction({
       :slug="slug"
     />
 
-    <span
-      v-if="state === 'done'"
-      class="shrink-0 inline-flex items-center gap-1 px-2 py-1 font-mono text-xs text-fg-subtle"
-    >
-      <span class="i-lucide:check size-3.5 text-status-completed" aria-hidden="true" />
-      {{ doneLabel }}
-    </span>
-    <Button v-else focusable-when-disabled :disabled="state === 'saving'" @click="act">
+    <StatusWord v-if="current" :status="current" class="shrink-0 px-2 py-1 font-mono" />
+    <Button v-else focusable-when-disabled :disabled="saving" @click="act">
       <span :class="action.icon" class="w-3.5 h-3.5" aria-hidden="true" />
-      {{ state === "saving" ? "..." : action.label }}
+      {{ saving ? "..." : action.label }}
     </Button>
   </div>
 </template>

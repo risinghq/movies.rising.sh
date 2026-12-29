@@ -1,11 +1,11 @@
 <script setup lang="ts">
 import { computed } from "vue";
-import CardAction from "./CardAction.vue";
 import MediaCard from "./MediaCard.vue";
 import MediaRowLink from "./MediaRowLink.vue";
+import StatusMark from "./StatusMark.vue";
 import type { MediaLayout } from "@/shared/view-choices";
 import { yearOf } from "@/shared/format-media";
-import { LIBRARY_STATUSES, statusBg, type LibraryStatus } from "@/shared/library-status";
+import { LIBRARY_STATUSES, statusLabel, type LibraryStatus } from "@/shared/library-status";
 import type { RatingSystem } from "@/domain/rating";
 import { useTracking, type EntryUpdate } from "@/composables/useTracking";
 
@@ -31,55 +31,41 @@ const emit = defineEmits<{
   update: [entry: EntryUpdate];
 }>();
 
-const { entry, saving, displayStatus, displayScore, scoreMax, canLogEpisode, setStatus, logWatch } =
-  useTracking({
-    mediaId: props.mediaId,
-    mediaType: props.mediaType,
-    episodeTotal: props.episodeTotal,
-    ratingSystem: props.ratingSystem,
-    initialEntry: {
+const { entry, saving, displayStatus, displayScore, scoreMax, setStatus } = useTracking({
+  mediaId: props.mediaId,
+  mediaType: props.mediaType,
+  episodeTotal: props.episodeTotal,
+  ratingSystem: props.ratingSystem,
+  initialEntry: {
+    id: props.id,
+    filedStatus: props.filedStatus,
+    score100: props.score100 ?? null,
+    watchedEpisodeCount: props.watchedEpisodeCount,
+    updatedAt: Date.now(),
+  },
+  onUpdate: (next) =>
+    emit("update", {
       id: props.id,
-      filedStatus: props.filedStatus,
-      score100: props.score100 ?? null,
-      watchedEpisodeCount: props.watchedEpisodeCount,
-      updatedAt: Date.now(),
-    },
-    onUpdate: (next) =>
-      emit("update", {
-        id: props.id,
-        filedStatus: next.filedStatus,
-        status: displayStatus.value ?? props.status,
-        score100: next.score100,
-        watchedEpisodeCount: next.watchedEpisodeCount,
-        updatedAt: next.updatedAt,
-      }),
-  });
+      filedStatus: next.filedStatus,
+      status: displayStatus.value ?? props.status,
+      score100: next.score100,
+      watchedEpisodeCount: next.watchedEpisodeCount,
+      updatedAt: next.updatedAt,
+    }),
+});
 
 const status = computed(() => displayStatus.value ?? props.status);
-const statusDot = computed(() => statusBg(status.value));
 const year = computed(() => yearOf(props.releaseDate));
+
+/** How far a show is. One seen to the end has nothing left to count. */
 const progress = computed(() => {
-  if (props.mediaType !== "show") return null;
+  if (props.mediaType !== "show" || status.value === "completed") return null;
   const c = entry.value?.watchedEpisodeCount ?? 0;
   if (props.episodeTotal !== null) return `${c}/${props.episodeTotal}`;
   return c > 0 ? `${c} ep` : null;
 });
 
-const scoreText = computed(() =>
-  displayScore.value === null ? null : `you ${displayScore.value}/${scoreMax}`,
-);
-
-const isShow = computed(() => props.mediaType === "show");
-const logAvailable = computed(() => !isShow.value || canLogEpisode.value);
-const logLabel = computed(() => (isShow.value ? "log next episode" : "mark watched"));
-const logTitle = computed(() =>
-  logAvailable.value ? logLabel.value : "every episode is already logged",
-);
-const logIcon = computed(() => (isShow.value ? "i-lucide:plus" : "i-lucide:eye"));
-
-function logOnce() {
-  if (!saving.value) logWatch();
-}
+const scoreTitle = computed(() => `your rating: ${displayScore.value} out of ${scoreMax}`);
 
 async function onStatusChange(e: Event) {
   const target = e.target as HTMLSelectElement;
@@ -99,23 +85,15 @@ async function onStatusChange(e: Event) {
     :slug="slug"
   >
     <template #meta>
-      <span class="inline-flex items-center gap-1.5 text-fg-muted">
-        <span class="size-1.5 rounded-full" :class="statusDot" aria-hidden="true" />
-        {{ status }}
-      </span>
+      <StatusMark :status="status" />
       <span v-if="progress" class="tabular-nums">{{ progress }}</span>
       <span v-else-if="year">{{ year }}</span>
-      <span v-if="scoreText" title="your rating">{{ scoreText }}</span>
     </template>
 
-    <template #action>
-      <CardAction
-        :icon="logIcon"
-        :label="`${logTitle}: ${title}`"
-        :busy="saving"
-        :disabled="!logAvailable"
-        @click="logOnce"
-      />
+    <template v-if="displayScore !== null" #action>
+      <span class="score" role="img" :aria-label="scoreTitle" :title="scoreTitle">
+        {{ displayScore }}
+      </span>
     </template>
   </MediaCard>
 
@@ -131,14 +109,20 @@ async function onStatusChange(e: Event) {
       :slug="slug"
     >
       <span v-if="progress"> · {{ progress }}</span>
-      <!-- A phone has no room for both the title and the status box. -->
-      <span class="sm:hidden"> · {{ status }}</span>
     </MediaRowLink>
 
-    <span v-if="scoreText" class="shrink-0 font-mono text-xs text-fg-muted" title="your rating">{{
-      scoreText
-    }}</span>
+    <span
+      v-if="displayScore !== null"
+      class="score"
+      role="img"
+      :aria-label="scoreTitle"
+      :title="scoreTitle"
+    >
+      {{ displayScore }}
+    </span>
+    <StatusMark :status="status" />
 
+    <!-- A phone has no room for the title and this box. -->
     <select
       :value="status"
       :disabled="saving"
@@ -146,15 +130,17 @@ async function onStatusChange(e: Event) {
       :aria-label="`status of ${title}`"
       @change="onStatusChange"
     >
-      <option v-for="s in LIBRARY_STATUSES" :key="s" :value="s">{{ s }}</option>
+      <option v-for="s in LIBRARY_STATUSES" :key="s" :value="s">{{ statusLabel(s) }}</option>
     </select>
-
-    <CardAction
-      :icon="logIcon"
-      :label="`${logTitle}: ${title}`"
-      :busy="saving"
-      :disabled="!logAvailable"
-      @click="logOnce"
-    />
   </div>
 </template>
+
+<style scoped>
+.score {
+  flex: none;
+  color: var(--fg);
+  font-family: var(--font-mono, monospace);
+  font-size: 0.75rem;
+  font-variant-numeric: tabular-nums;
+}
+</style>
