@@ -93,10 +93,18 @@ of sleeping islands is fetched while the browser is idle.
 - Props travel as JSON at the end of the document, so they hold data only: no
   listeners and no slots. Send the fields the island reads, not the whole row.
 - An island cannot hold another. Import that component instead.
-- A link is a document load. The speculation rules in
-  [`render.ts`](../src/pages-runtime/render.ts) open the page ahead while the
-  pointer rests on its link, so a `GET` page must change nothing. Leave out the
-  address of one that does.
+- Islands with the same `group` start together, for parts that show the same
+  state. The header of a title and its episodes share one tracker this way.
+- A link is a document load, except between the tabs of a title. The speculation
+  rules in [`render.ts`](../src/pages-runtime/render.ts) open the page ahead
+  while the pointer rests on its link, so a `GET` page must change nothing.
+  Leave out the address of one that does.
+- The tabs of a title share all but their panel, so
+  [`tabs.ts`](../src/pages-runtime/tabs.ts) changes only the `data-tab-panel`
+  and keeps the header and its state. Each tab is still a page of its own: after
+  a failed request or a new release, or in a browser without the Navigation API,
+  it loads whole. Render a tab with `TitlePage`, and mark a link to one with
+  `data-tab`, which keeps the browser from also opening it ahead.
 - What every page shares, the header menu and the shortcuts, is plain TypeScript
   in `src/shell/`.
 - Rows and cards of a long list carry `content-visibility: auto` with the height
