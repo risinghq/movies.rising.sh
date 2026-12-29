@@ -152,7 +152,7 @@ describe("loading a voice", () => {
     expect(post.titles[0]).toMatchObject({
       title: "Catalogue title",
       posterPath: "/1.jpg",
-      quote: "it's great",
+      quote: "It's great",
     });
   });
 

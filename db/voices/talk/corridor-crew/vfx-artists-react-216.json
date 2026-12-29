@@ -1,0 +1,257 @@
+{
+  "durationSeconds": 1574,
+  "hosts": ["niko-pueringer"],
+  "quotes": [
+    {
+      "title": "movie:8839",
+      "context": "On set, trying to note where every light is.",
+      "clip": "ball",
+      "startsAtSeconds": 554,
+      "loudness": "78889898687889788888898999889898888899886899889786978888686898878898898858989999998886987888899896887886897543",
+      "lines": [
+        {
+          "host": "joe-letteri",
+          "text": "And I'm sitting there trying to take my measurements and I've got my light meter there with a little ball and I could see all the light reflected in it.",
+          "starts": [
+            0.02, 0.1, 0.2, 0.44, 0.54, 0.76, 0.83, 1.06, 1.21, 1.84, 1.94,
+            2.07, 2.26, 2.38, 2.65, 2.92, 3.05, 3.17, 3.25, 3.5, 3.81, 3.93,
+            4.01, 4.19, 4.4, 4.5, 4.57, 4.83, 5.32, 5.4
+          ]
+        },
+        {
+          "host": "joe-letteri",
+          "main": true,
+          "text": "And I thought, if I just take a picture of that and do the math, I'll know where the lights are coming from.",
+          "starts": [
+            5.47, 5.53, 5.63, 5.9, 5.96, 6.02, 6.14, 6.32, 6.39, 6.71, 6.81,
+            7.44, 7.61, 7.75, 7.87, 8.83, 9.0, 9.13, 9.29, 9.39, 9.66, 9.72,
+            10.04
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:329",
+      "context": "Every artist used to animate and light their own shots.",
+      "clip": "pipeline",
+      "startsAtSeconds": 668,
+      "loudness": "8888988896878987788878776788878888887866987887745488988988888988888878885388898586897879889998958898796879899987753",
+      "lines": [
+        {
+          "host": "joe-letteri",
+          "text": "So they assigned us a couple of shots and they assigned Eric a couple of shots. And I just basically said, you know,",
+          "starts": [
+            0.02, 0.16, 0.29, 0.72, 0.87, 0.93, 1.21, 1.27, 1.64, 1.72, 1.78,
+            2.1, 2.34, 2.4, 2.66, 2.72, 3.06, 3.14, 3.24, 3.44, 3.95, 4.26, 4.35
+          ]
+        },
+        {
+          "host": "joe-letteri",
+          "main": true,
+          "text": "how about if you animate my shots and I'll light yours?",
+          "starts": [
+            5.0, 5.11, 5.29, 5.43, 5.57, 5.91, 6.06, 6.41, 6.49, 6.61, 6.85
+          ]
+        },
+        {
+          "host": "joe-letteri",
+          "text": "And he said, okay.",
+          "starts": [7.39, 7.54, 7.66, 8.0]
+        },
+        {
+          "host": null,
+          "text": "Was that the birth of a pipeline?",
+          "starts": [9.6, 9.79, 9.94, 10.01, 10.3, 10.37, 10.44]
+        }
+      ]
+    },
+    {
+      "title": "movie:334",
+      "context": "Paul Thomas Anderson had never made an effects film.",
+      "clip": "frog",
+      "startsAtSeconds": 818,
+      "loudness": "88889878887737988888899888878748989988888889979978889888888888897879898988888742",
+      "lines": [
+        {
+          "host": "joe-letteri",
+          "text": "And I just said, okay, just tell me what you want to see. And he goes,",
+          "starts": [
+            0.02, 0.15, 0.24, 0.39, 0.66, 1.0, 1.36, 1.53, 1.65, 1.84, 1.9,
+            2.01, 2.08, 2.38, 2.46, 2.52
+          ]
+        },
+        {
+          "host": "joe-letteri",
+          "main": true,
+          "text": "Yeah, this frog just landed. He survived. He looks over and his buddy splats next to him and it's dead.",
+          "starts": [
+            2.78, 3.12, 3.36, 3.64, 3.84, 4.19, 4.32, 4.88, 4.99, 5.23, 5.47,
+            5.55, 5.64, 5.98, 6.49, 6.74, 6.81, 6.92, 6.99, 7.18
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:121",
+      "context": "Light through Gollum's skin.",
+      "clip": "ears",
+      "startsAtSeconds": 928,
+      "loudness": "78788789969877888887967878778596388889888588756878683868777777888889999989999988676888778887988789588988787887787398998988899998586879787886788652",
+      "lines": [
+        {
+          "host": "joe-letteri",
+          "text": "You know, there's physics and then there's visual effects. Once we got it working, we definitely pushed it a little bit on this one, just to make it pop a little.",
+          "starts": [
+            0.02, 0.11, 0.25, 0.51, 1.27, 1.46, 1.66, 2.15, 2.63, 3.29, 3.55,
+            3.63, 3.82, 3.95, 4.62, 4.84, 5.18, 5.5, 5.56, 5.62, 5.83, 6.0,
+            6.12, 6.36, 7.31, 7.6, 7.69, 7.93, 8.06, 8.3, 8.36
+          ]
+        },
+        {
+          "host": "joe-letteri",
+          "main": true,
+          "text": "Anytime there was a backlit sun, we took advantage of it. It made those ears glow.",
+          "starts": [
+            8.84, 9.38, 9.47, 9.55, 9.61, 10.07, 10.35, 10.45, 10.66, 11.09,
+            11.25, 11.82, 11.92, 12.07, 12.24, 12.46
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:121",
+      "context": "Why Gollum's face became Andy Serkis's.",
+      "clip": "mirror",
+      "startsAtSeconds": 974,
+      "loudness": "889898798988898988888998888898886886798888688878999898888898898888387872868799988788788888878886778878988899899687877798889978897887888997858489877787899878878888867788887678787774530",
+      "lines": [
+        {
+          "host": "joe-letteri",
+          "text": "As animators do when they're doing facial, they have a mirror on their desk and they try to recreate the expressions. And we're looking at that and just thinking,",
+          "starts": [
+            0.02, 0.18, 0.67, 0.83, 0.9, 0.99, 1.23, 1.64, 1.74, 1.89, 1.96,
+            2.33, 2.43, 2.56, 2.95, 3.31, 3.62, 3.89, 3.99, 4.52, 4.6, 5.25,
+            5.4, 5.6, 5.93, 6.02, 6.25, 6.4, 6.73
+          ]
+        },
+        {
+          "host": "joe-letteri",
+          "main": true,
+          "text": "I can see who the animators are in each of the shots because they're copying themselves. And it's like, so we decided that we really needed to go with Andy.",
+          "starts": [
+            7.21, 7.3, 7.58, 8.19, 8.42, 8.69, 9.2, 9.37, 9.44, 9.63, 9.7, 9.78,
+            10.43, 11.01, 11.12, 11.62, 13.26, 13.42, 13.59, 14.25, 14.76,
+            14.94, 15.49, 15.62, 15.77, 16.06, 16.39, 16.51, 16.87, 17.25
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:120",
+      "clip": "hacks",
+      "startsAtSeconds": 1080,
+      "loudness": "99798989888988978988789699886889888885787769888878877878888888888996986554395899988989648978988688868858889888863588999989888898889688883885631",
+      "lines": [
+        {
+          "host": "niko-pueringer",
+          "text": "And like these days, now you have a much more streamlined pipeline with established tools like, you know, depth compositing and physically based rendering, all that kind of stuff. But back then, like none of that stuff exists.",
+          "starts": [
+            0.02, 0.15, 0.29, 0.47, 0.69, 0.83, 0.93, 1.04, 1.1, 1.34, 1.54,
+            2.08, 2.73, 2.93, 3.35, 3.61, 3.74, 3.8, 3.87, 4.11, 4.78, 4.88,
+            5.23, 5.55, 5.88, 5.98, 6.05, 6.16, 6.25, 6.43, 6.53, 6.78, 7.51,
+            7.71, 7.93, 7.99, 8.08, 8.24
+          ]
+        },
+        {
+          "host": "niko-pueringer",
+          "main": true,
+          "text": "Every single thing is like an invention of hacks to get you to something that looks real.",
+          "starts": [
+            8.84, 9.21, 9.53, 9.97, 10.1, 10.32, 10.39, 11.58, 11.72, 12.12,
+            12.21, 12.4, 12.46, 12.54, 12.82, 12.96, 13.3
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:254",
+      "context": "Asking Peter Jackson which New York he wants.",
+      "clip": "new-york",
+      "startsAtSeconds": 1133,
+      "loudness": "7878598878988798889886888898989978988788888787887888887968787888987886789888799888988797888888687888878798887888868888878787889999999988895998888897889776887878888878988888878877640",
+      "lines": [
+        {
+          "host": "joe-letteri",
+          "text": "I went to Peter and I said, okay, can you tell me, are you going to do modern day or 1931? He said 1931. It's like, okay, great. So I went back and I said to the guys,",
+          "starts": [
+            0.02, 0.09, 0.27, 0.38, 0.84, 0.91, 0.97, 1.13, 1.34, 1.58, 1.7,
+            1.94, 2.19, 2.25, 2.31, 2.37, 2.44, 2.54, 2.92, 3.33, 3.57, 4.41,
+            4.53, 4.7, 5.42, 5.55, 5.7, 5.99, 6.33, 6.44, 6.51, 6.7, 6.97, 7.1,
+            7.17, 7.42, 7.53, 7.63
+          ]
+        },
+        {
+          "host": "joe-letteri",
+          "main": true,
+          "text": "We have to build New York in 1931 because we don't know what Peter's going to do.",
+          "starts": [
+            8.07, 8.2, 8.44, 8.51, 8.77, 8.92, 9.18, 9.26, 10.22, 10.72, 10.94,
+            11.13, 11.24, 11.4, 11.69, 11.82, 11.9
+          ]
+        },
+        {
+          "host": "joe-letteri",
+          "text": "So we did. We sent photographers to New York, we scanned everything.",
+          "starts": [
+            13.9, 14.19, 14.44, 14.88, 14.94, 15.2, 15.84, 15.95, 16.1, 16.47,
+            16.56, 17.06
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:19995",
+      "context": "The first meeting with James Cameron.",
+      "clip": "year",
+      "startsAtSeconds": 1232,
+      "loudness": "78998884888788788888788897588988888477899998888888788999899899897988968998999989999999799989979899888689897888868888898752",
+      "lines": [
+        {
+          "host": "joe-letteri",
+          "text": "He said, great, when do you think you can show me something?",
+          "starts": [
+            0.02, 0.24, 0.5, 0.81, 1.0, 1.06, 1.12, 1.36, 1.42, 1.56, 1.73, 1.85
+          ]
+        },
+        {
+          "host": "joe-letteri",
+          "main": true,
+          "text": "And I said, it'll be about a year. And he said, okay. But it did, it took us a year to actually get it all together.",
+          "starts": [
+            2.23, 2.3, 2.36, 2.74, 2.87, 2.98, 3.17, 3.23, 5.85, 5.99, 6.05,
+            6.31, 8.67, 8.83, 9.1, 9.29, 9.39, 9.58, 9.74, 9.8, 10.12, 10.27,
+            10.71, 10.88, 10.98, 11.12
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:19995",
+      "clip": "seamless",
+      "startsAtSeconds": 1537,
+      "loudness": "8987989998989999998989899899974442889999778898079889888886688852005989874879878988597765888750",
+      "lines": [
+        {
+          "host": "niko-pueringer",
+          "main": true,
+          "text": "And frankly, I don't think there's been another movie, even today, that has achieved as seamless of a blend with like photographic people and CG characters.",
+          "starts": [
+            0.02, 0.29, 0.68, 0.79, 0.9, 1.02, 1.21, 1.33, 1.77, 2.28, 2.53,
+            3.4, 3.52, 3.63, 4.16, 4.74, 5.16, 5.23, 5.29, 5.88, 6.04, 6.61,
+            7.23, 7.75, 7.87, 8.21
+          ]
+        }
+      ]
+    }
+  ]
+}
