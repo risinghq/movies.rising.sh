@@ -54,6 +54,9 @@ export type MediaSearchCandidate = {
   cachedMediaId?: string | null;
 };
 
+/** What a note on a title holds at most, in characters. */
+export const NOTE_MAX_LENGTH = 1000;
+
 export type MediaRef = string | MediaSearchCandidate;
 
 export type TrackedEntryDto = {

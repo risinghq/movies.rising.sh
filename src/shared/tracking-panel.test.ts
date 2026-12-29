@@ -13,6 +13,7 @@ const untracked: PanelState = {
   moviePlays: 0,
   lastWatchedOn: null,
   score: null,
+  hasNote: false,
 };
 
 const showMidway: PanelState = {
@@ -32,7 +33,7 @@ describe("trackingPanelView", () => {
     [
       "planned movie",
       { ...untracked, status: "planned" as const },
-      ["remove"],
+      ["add a note", "remove"],
       "i watched it",
       "want to watch",
     ],
@@ -44,21 +45,21 @@ describe("trackingPanelView", () => {
         moviePlays: 2,
         lastWatchedOn: "2026-11-28",
       },
-      ["watched again", "remove"],
+      ["watched again", "add a note", "remove"],
       null,
       "watched twice · last 28 nov",
     ],
     [
       "show midway",
       showMidway,
-      ["pause", "drop", "watched all", "remove"],
+      ["pause", "drop", "watched all", "add a note", "remove"],
       "watched s1 e2",
       "1 / 40 · next s1 e2",
     ],
     [
       "planned show",
       { ...showMidway, status: "planned" as const, watchedCount: 0 },
-      ["watched all", "remove"],
+      ["watched all", "add a note", "remove"],
       "watched s1 e2",
       "want to watch",
     ],
@@ -71,14 +72,14 @@ describe("trackingPanelView", () => {
         nextEpisode: null,
         canLogEpisode: false,
       },
-      ["remove"],
+      ["add a note", "remove"],
       null,
       "watched all 40",
     ],
     [
       "paused show",
       { ...showMidway, status: "paused" as const },
-      ["resume", "remove"],
+      ["resume", "add a note", "remove"],
       "watched s1 e2",
       "paused · 1 / 40",
     ],
@@ -121,6 +122,12 @@ describe("trackingPanelView", () => {
     expect(question({ ...showMidway, watchedCount: 1 })).toBe("remove it and 1 watched episode?");
     expect(question({ ...untracked, status: "completed", moviePlays: 1 })).toBe(
       "remove it and its watch?",
+    );
+    expect(question({ ...untracked, status: "planned", hasNote: true })).toBe(
+      "remove it and its note?",
+    );
+    expect(question({ ...showMidway, watchedCount: 2, hasNote: true })).toBe(
+      "remove it, 2 watched episodes and its note?",
     );
     expect(question({ ...untracked, status: "planned" })).toBe("remove it from your library?");
   });
