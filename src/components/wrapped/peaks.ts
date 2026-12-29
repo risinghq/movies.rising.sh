@@ -1,6 +1,13 @@
 import type { WrappedBucket } from "@/domain/insights/wrapped";
 import { formatNumber, joinNames, MONTHS, plural, type Unit, WEEKDAYS } from "./format";
 
+/** Once is not a pattern: a headline needs a bar of at least two. */
+const MIN_PATTERN = 2;
+
+export function hasPattern(buckets: readonly { count: number }[]): boolean {
+  return buckets.some(({ count }) => count >= MIN_PATTERN);
+}
+
 /** More names than this make no headline: then nothing stood out. */
 const MAX_NAMES = 3;
 
@@ -21,7 +28,7 @@ export function peakNames(
   names: readonly string[],
 ): string | null {
   const peaks = peaksOf(buckets);
-  if (peaks.length === 0 || peaks.length > MAX_NAMES) return null;
+  if (!hasPattern(buckets) || peaks.length > MAX_NAMES) return null;
   return joinNames(peaks.map((index) => names[index] ?? ""));
 }
 
@@ -33,11 +40,20 @@ export function busiestMonths(months: WrappedBucket[], whose: "the" | "your"): s
     : `${names} were ${whose} busiest months`;
 }
 
-/** "Fridays and Saturdays", or null when too many days share the top. */
+/** "Fridays and Saturdays", or null when no day or too many stand out. */
 export function busiestWeekdays(weekdays: WrappedBucket[]): string | null {
   return peakNames(
     weekdays,
     WEEKDAYS.map((day) => `${day}s`),
+  );
+}
+
+/** "Fridays" or "Fri and Sat", for a place with room for one full name. */
+export function busiestWeekdaysInShort(weekdays: WrappedBucket[]): string | null {
+  if (peaksOf(weekdays).length === 1) return busiestWeekdays(weekdays);
+  return peakNames(
+    weekdays,
+    WEEKDAYS.map((day) => day.slice(0, 3)),
   );
 }
 
@@ -49,6 +65,6 @@ export function usualScores(scores: WrappedBucket[]): string | null {
   if (first === undefined || last === undefined) return null;
 
   const isOneRun = last - first === peaks.length - 1;
-  if (!isOneRun || peaks.length > MAX_NAMES) return null;
+  if (!hasPattern(scores) || !isOneRun || peaks.length > MAX_NAMES) return null;
   return `${first * 10 + 1} and ${last * 10 + 10}`;
 }

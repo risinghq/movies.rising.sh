@@ -17,7 +17,8 @@ import {
   plural,
   type Unit,
 } from "./format";
-import { busiestMonths, busiestWeekdays } from "./peaks";
+import { leadingGenre } from "./leading-genre";
+import { busiestMonths, busiestWeekdays, busiestWeekdaysInShort, hasPattern } from "./peaks";
 
 export type StoryFilm = Pick<WrappedTitleStat, "title" | "slug" | "posterPath" | "backdropPath">;
 /** `share` is the part of the largest one, from 0 to 1. */
@@ -259,7 +260,7 @@ function bingeSlide({ moments: { binge } }: WrappedSummary): StorySlide[] {
   ];
 }
 
-function runSlide({ busiestDay, longestStreak }: WrappedSummary): StorySlide[] {
+function runSlide({ busiestDay, longestStreak, watchDays }: WrappedSummary): StorySlide[] {
   const busiest = busiestDay && busiestDay.minutes > 0 ? busiestDay : null;
 
   if (longestStreak >= MIN_STREAK) {
@@ -276,7 +277,7 @@ function runSlide({ busiestDay, longestStreak }: WrappedSummary): StorySlide[] {
       },
     ];
   }
-  if (!busiest) return [];
+  if (!busiest || busiest.watchCount === 1 || watchDays === 1) return [];
 
   const { figure, unit } = timeFigure(busiest.minutes);
   return [
@@ -291,8 +292,9 @@ function runSlide({ busiestDay, longestStreak }: WrappedSummary): StorySlide[] {
   ];
 }
 
-function genreSlide({ topGenres, history, year }: WrappedSummary): StorySlide[] {
-  const [first] = topGenres;
+function genreSlide(wrapped: WrappedSummary): StorySlide[] {
+  const { topGenres, history, year } = wrapped;
+  const first = leadingGenre(wrapped);
   if (!first) return [];
 
   const words = topGenres.slice(0, WORDS).map(({ name, share }) => ({
@@ -326,18 +328,22 @@ function usualHour(clock: readonly number[]): string | null {
   return isHabit ? hourName(peak) : null;
 }
 
-function rhythmSlide({ watchDays, shape, moments }: WrappedSummary): StorySlide[] {
-  if (watchDays === 0) return [];
+function rhythmSlide({ shape, moments }: WrappedSummary): StorySlide[] {
   const { weekdays, months } = shape;
-
   const days = busiestWeekdays(weekdays);
+  const isEveryDay = weekdays.every(({ count }) => count > 0);
+  if (!hasPattern(weekdays) || (!days && !isEveryDay)) return [];
+
   const hour = usualHour(moments.clock);
   return [
     {
       id: "rhythm",
       lead: days ? "some days are made for it." : "no day was safe.",
       title: `${days ?? "all days"} were for watching`,
-      caption: sentences(hour && `usually around ${hour}.`, `${busiestMonths(months, "the")}.`),
+      caption: sentences(
+        hour && `usually around ${hour}.`,
+        hasPattern(months) && `${busiestMonths(months, "the")}.`,
+      ),
       scene: { kind: "bars", buckets: weekdays, unit: ["day", "days"] },
       ground: "gold",
     },
@@ -377,18 +383,19 @@ function personSlide(
   };
 }
 
-/** The director of a single long show says nothing about the year. */
-function directorOf({ topDirectors }: WrappedSummary): WrappedPersonStat | undefined {
-  return topDirectors.find(({ titleCount }) => titleCount > 1);
+/** The people of a single long show say nothing about the year. */
+function returning(people: WrappedPersonStat[]): WrappedPersonStat[] {
+  return people.filter(({ titleCount }) => titleCount > 1);
 }
 
 function peopleSlides(wrapped: WrappedSummary): StorySlide[] {
-  const [actor] = wrapped.topActors;
-  const director = directorOf(wrapped);
+  const actors = returning(wrapped.topActors);
+  const [actor] = actors;
+  const [director] = returning(wrapped.topDirectors);
   const slides: StorySlide[] = [];
 
   if (actor) {
-    const faces = wrapped.topActors.map(({ name, profilePath }) => ({
+    const faces = actors.map(({ name, profilePath }) => ({
       label: name,
       image: profilePath,
     }));
@@ -441,30 +448,33 @@ function favoritesSlide({ favorites, posters }: WrappedSummary): StorySlide[] {
   ];
 }
 
-function archetypeSlide(wrapped: WrappedSummary): StorySlide {
-  const { name, line } = archetypeOf(wrapped);
-  return {
-    id: "archetype",
-    lead: "so who watches like that?",
-    title: name,
-    caption: line,
-    scene: { kind: "posters", posters: wrapped.posters.slice(0, POSTERS) },
-    ground: "violet",
-  };
+function archetypeSlide(wrapped: WrappedSummary): StorySlide[] {
+  const archetype = archetypeOf(wrapped);
+  if (!archetype) return [];
+  return [
+    {
+      id: "archetype",
+      lead: "so who watches like that?",
+      title: archetype.name,
+      caption: archetype.line,
+      scene: { kind: "posters", posters: wrapped.posters.slice(0, POSTERS) },
+      ground: "violet",
+    },
+  ];
 }
 
 function recapRows(wrapped: WrappedSummary): StoryRow[] {
-  const { totalMinutes, totalWatchCount, topGenres, topActors } = wrapped;
+  const { totalMinutes, totalWatchCount, topActors, topDirectors, shape } = wrapped;
   const favorite = wrapped.favorites.find(({ score100 }) => score100 !== null);
   const rows: [label: string, value: string | null | undefined][] = [
     ["on screen", totalMinutes > 0 ? formatHours(totalMinutes) : null],
     ["watched", plural(totalWatchCount, "time")],
     ["favorite", favorite?.title],
-    ["genre", topGenres[0]?.name.toLowerCase()],
-    ["face", topActors[0]?.name],
-    ["director", directorOf(wrapped)?.name],
-    ["best day", busiestWeekdays(wrapped.shape.weekdays)],
-    ["kind", archetypeOf(wrapped).name],
+    ["genre", leadingGenre(wrapped)?.name.toLowerCase()],
+    ["face", returning(topActors)[0]?.name],
+    ["director", returning(topDirectors)[0]?.name],
+    ["mostly on", busiestWeekdaysInShort(shape.weekdays)],
+    ["kind", archetypeOf(wrapped)?.name],
   ];
   return rows.flatMap(([label, value]) => (value ? [{ label, value }] : []));
 }
@@ -499,7 +509,7 @@ export function buildStory(wrapped: WrappedSummary, name: string): StorySlide[] 
     ...peopleSlides(wrapped),
     ...hotTakeSlide(wrapped, name),
     ...favoritesSlide(wrapped),
-    archetypeSlide(wrapped),
+    ...archetypeSlide(wrapped),
     recapSlide(wrapped),
   ];
 }

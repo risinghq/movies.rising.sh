@@ -4,6 +4,7 @@ import PosterCard from "@/components/media/PosterCard.vue";
 import PageSection from "@/components/ui/PageSection.vue";
 import type { WrappedSummary, WrappedTitleStat } from "@/domain/insights/wrapped";
 import { formatHours, formatMetric, formatShare } from "./format";
+import { leadingGenre } from "./leading-genre";
 import RankedBars from "./RankedBars.vue";
 import YearCharts from "./YearCharts.vue";
 import YearPeople from "./YearPeople.vue";
@@ -18,6 +19,16 @@ function verdict({ score100, minutes, watchCount }: WrappedTitleStat) {
   return score100 === null ? formatMetric(minutes, watchCount) : `rated ${Math.round(score100)}`;
 }
 
+// Unrated titles fill the places left over, so a year without scores has no favorites.
+const favoritesTitle = computed(() =>
+  props.wrapped.favorites.some(({ score100 }) => score100 !== null)
+    ? "the favorites"
+    : "what was watched",
+);
+
+/** With one title, a ranking has nothing to rank. */
+const isRanked = computed(() => props.wrapped.topTitles.length > 1);
+
 const hours = computed(() => {
   const titles = props.wrapped.topTitles.filter(({ minutes }) => minutes > 0);
   const longest = titles[0]?.minutes ?? 1;
@@ -28,6 +39,11 @@ const hours = computed(() => {
     share: minutes / longest,
     film: { slug, posterPath },
   }));
+});
+
+const genresTitle = computed(() => {
+  const leader = leadingGenre(props.wrapped);
+  return leader ? `${leader.name.toLowerCase()} above all` : "the genres";
 });
 
 const genres = computed(() => {
@@ -43,7 +59,7 @@ const genres = computed(() => {
 </script>
 
 <template>
-  <PageSection v-if="wrapped.favorites.length" title="the favorites">
+  <PageSection v-if="wrapped.favorites.length" :title="favoritesTitle">
     <ol class="grid grid-cols-2 gap-x-4 gap-y-8 sm:grid-cols-4">
       <li v-for="title in wrapped.favorites" :key="title.mediaId">
         <PosterCard
@@ -63,11 +79,11 @@ const genres = computed(() => {
     <YearPeople :people="wrapped.topActors" />
   </PageSection>
 
-  <div v-if="hours.length || genres.length" class="year-pair">
+  <div v-if="isRanked && (hours.length || genres.length)" class="year-pair">
     <PageSection v-if="hours.length" title="where the hours went">
       <RankedBars :bars="hours" />
     </PageSection>
-    <PageSection v-if="genres.length" :title="`${genres[0]?.label} above all`">
+    <PageSection v-if="genres.length" :title="genresTitle">
       <RankedBars :bars="genres" />
     </PageSection>
   </div>
