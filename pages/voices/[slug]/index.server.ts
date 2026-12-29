@@ -42,7 +42,14 @@ export const loader = defineHandler(async (c) => {
     isOpening ? openingOpinions(voice) : [],
   ]);
   if (page > view.pageCount) return c.notFound();
-  return { voice, page, opinions, ...view, guests: isOpening ? view.guests : [] };
+  return {
+    voice,
+    page,
+    opinions,
+    ...view,
+    made: isOpening ? view.made : [],
+    guests: isOpening ? view.guests : [],
+  };
 });
 
 export const head = defineHead<Props>((c, { voice }) =>

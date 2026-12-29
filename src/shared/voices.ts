@@ -2,8 +2,8 @@ export type VoiceKind = "show" | "person";
 
 /** Someone who was on a show. `face` is a path on TMDB or the name of our own file. */
 export type VoicePerson = { name: string; face: string | null; personTmdbId: number };
-/** Someone who speaks on a show, by the slug its quotes use. */
-export type Host = VoicePerson & { slug: string };
+/** Someone whom the quotes of a show name, by the slug they use. */
+export type QuotedPerson = VoicePerson & { slug: string };
 
 /** A piece of a sentence, with a link when it names someone who has a page. */
 export type TextPart = { text: string; href: string | null };

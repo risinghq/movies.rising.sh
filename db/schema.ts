@@ -5,7 +5,7 @@ import type { MediaStatus } from "@/shared/media-status";
 import type { LibraryStatus } from "@/shared/library-status";
 import type { ImportSource, ImportState } from "@/shared/import";
 import type { UsageEvent, UsagePlace } from "@/shared/usage";
-import type { Host, QuoteLine, TextPart, VoiceKind, VoicePerson } from "@/shared/voices";
+import type { QuotedPerson, QuoteLine, TextPart, VoiceKind, VoicePerson } from "@/shared/voices";
 
 export const media = sqliteTable(
   "media",
@@ -377,9 +377,13 @@ export const voices = sqliteTable(
     postCount: integer("post_count").notNull(),
     titleCount: integer("title_count").notNull(),
     posterPaths: text("poster_paths", { mode: "json" }).$type<string[]>().notNull(),
-    hosts: text("hosts", { mode: "json" }).$type<Host[]>().notNull().default([]),
+    hosts: text("hosts", { mode: "json" }).$type<VoicePerson[]>().notNull().default([]),
     // Who came to a show, the newest guest first.
     guests: text("guests", { mode: "json" }).$type<VoicePerson[]>().notNull().default([]),
+    // The hosts and the guests whom a quote names. A show has far more guests than these.
+    speakers: text("speakers", { mode: "json" }).$type<QuotedPerson[]>().notNull().default([]),
+    // The ids of the films and shows its people made, the newest first.
+    made: text("made", { mode: "json" }).$type<string[]>().notNull().default([]),
   },
   (t) => [uniqueIndex("uq_voices_person").on(t.personTmdbId)],
 );

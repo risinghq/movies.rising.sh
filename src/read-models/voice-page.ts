@@ -10,6 +10,7 @@ import {
   type Voice,
 } from "@/domain/voices/voices";
 import { guestsOf, hostsOf, listPeople, listPostsWith } from "@/domain/voices/people";
+import { listTitles } from "@/domain/catalog/media";
 import { listPostQuotes } from "@/domain/voices/quotes";
 import { libraryStatuses } from "@/domain/tracking/library-entries";
 import type { LibraryStatus } from "@/shared/library-status";
@@ -85,6 +86,16 @@ export async function loadPostPage(voice: Voice, post: Post, userId: string | nu
   };
 }
 
+/** The films and shows the people of a voice made, in the order of its file. */
+async function loadMade(voice: Voice, statusesOf: StatusLookup) {
+  const [titles, statuses] = await Promise.all([listTitles(voice.made), statusesOf(voice.made)]);
+  const byId = new Map(titles.map((title) => [title.id, title]));
+  return voice.made.flatMap((id) => {
+    const title = byId.get(id);
+    return title ? { ...title, status: statuses.get(id) ?? null } : [];
+  });
+}
+
 const pageCountOf = (postCount: number) => Math.max(1, Math.ceil(postCount / POSTS_PER_PAGE));
 
 type Viewer = { userId: string | null; filter: PostFilter; page: number };
@@ -129,10 +140,17 @@ export async function loadVoicePage(voice: Voice, viewer: Viewer) {
   };
   const { count, load } = lists[filter];
 
+  const statusesOf = statusesFor(viewer.userId);
+  const [pagePosts, made] = await Promise.all([
+    load().then((found) => withTitles(voice, found, statusesOf)),
+    loadMade(voice, statusesOf),
+  ]);
+
   return {
     hosts: hostsOf(voice),
     guests: guestsOf(voice),
-    posts: await withTitles(voice, await load(), statusesFor(viewer.userId)),
+    made,
+    posts: pagePosts,
     pageCount: pageCountOf(count),
     filter,
     quotedCount,

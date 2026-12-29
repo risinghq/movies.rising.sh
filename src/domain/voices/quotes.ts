@@ -55,7 +55,7 @@ async function selectQuotes(where: SQL | undefined) {
     .select({
       quote: quotes,
       postSlug: posts.slug,
-      voice: { slug: voices.slug, hosts: voices.hosts },
+      voice: { slug: voices.slug, speakers: voices.speakers },
     })
     .from(quotes)
     .innerJoin(posts, eq(quotes.postId, posts.id))

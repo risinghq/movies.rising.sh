@@ -4,13 +4,14 @@ import { appearances, posts } from "@schema";
 import { selectByIds } from "@/db/kernel";
 import { slugify } from "@/shared/slug";
 import { tmdbImage } from "@/shared/tmdb-image";
-import { voiceFileUrl, type Host, type VoicePerson } from "@/shared/voices";
+import { voiceFileUrl, type QuotedPerson, type VoicePerson } from "@/shared/voices";
 import type { Post } from "./voices";
 
 /** Someone a page shows. `face` is an image's URL, `href` their own page. */
 export type Speaker = { name: string; face: string | null; href: string };
 
-type HostedVoice = { slug: string; hosts: readonly Host[] };
+type HostedVoice = { slug: string; hosts: readonly VoicePerson[] };
+type QuotedVoice = { slug: string; speakers: readonly QuotedPerson[] };
 type PeopledVoice = HostedVoice & { guests: readonly VoicePerson[] };
 
 /** A face is a path on TMDB, which starts with a slash, or the name of our own file. */
@@ -26,9 +27,9 @@ function toSpeaker(voiceSlug: string, person: VoicePerson): Speaker {
   };
 }
 
-export function speakerOf(voice: HostedVoice, hostSlug: string | null): Speaker | null {
-  const host = voice.hosts.find((candidate) => candidate.slug === hostSlug);
-  return host ? toSpeaker(voice.slug, host) : null;
+export function speakerOf(voice: QuotedVoice, slug: string | null): Speaker | null {
+  const speaker = voice.speakers.find((candidate) => candidate.slug === slug);
+  return speaker ? toSpeaker(voice.slug, speaker) : null;
 }
 
 export function hostsOf(voice: HostedVoice): Speaker[] {

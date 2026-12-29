@@ -32,7 +32,45 @@
       "personTmdbId": 1331711
     }
   ],
+  "made": [
+    "movie:1078744",
+    "movie:875419",
+    "movie:421792",
+    "movie:75638",
+    "movie:26388",
+    "movie:48453"
+  ],
   "titles": {
+    "movie:1078744": {
+      "title": "Escape",
+      "releaseDate": "2024-10-31",
+      "posterPath": "/9yTWVCapYo63Mc93CHxEyIdSEqo.jpg"
+    },
+    "movie:875419": {
+      "title": "Love Gets a Room",
+      "releaseDate": "2021-11-26",
+      "posterPath": "/bfzXouYUfnIfEK9l7neFV3nFrjz.jpg"
+    },
+    "movie:421792": {
+      "title": "Down a Dark Hall",
+      "releaseDate": "2018-08-01",
+      "posterPath": "/r3zuws3fT9zC7s8LILqEY9smjN0.jpg"
+    },
+    "movie:75638": {
+      "title": "Red Lights",
+      "releaseDate": "2012-03-02",
+      "posterPath": "/sukxYMaUTNizM7bcEJ4YeH80e8h.jpg"
+    },
+    "movie:26388": {
+      "title": "Buried",
+      "releaseDate": "2010-09-24",
+      "posterPath": "/lQP2sZngXzjh3NDIWzo9OVK5YVh.jpg"
+    },
+    "movie:48453": {
+      "title": "The Contestant",
+      "releaseDate": "2007-03-16",
+      "posterPath": "/qCkAaDWTwrkUDZUORKcTpuxUVYi.jpg"
+    },
     "movie:601": {
       "title": "E.T. the Extra-Terrestrial",
       "releaseDate": "1982-06-11",

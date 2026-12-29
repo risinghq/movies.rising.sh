@@ -104,6 +104,22 @@ export async function listIndexedSlugs(limit: number): Promise<string[]> {
   return rows.map((row) => row.slug);
 }
 
+/** What a poster needs, for each of these ids that the catalogue holds. */
+export async function listTitles(mediaIds: readonly string[]) {
+  return selectByIds(mediaIds, (batch) =>
+    db
+      .select({
+        id: media.id,
+        slug: media.slug,
+        title: media.title,
+        posterPath: media.posterPath,
+        releaseDate: media.releaseDate,
+      })
+      .from(media)
+      .where(inArray(media.id, batch)),
+  );
+}
+
 export async function findMediaByTmdbIds(items: Array<{ mediaType: MediaType; tmdbId: number }>) {
   if (items.length === 0) return [];
 

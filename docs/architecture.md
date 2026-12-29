@@ -274,6 +274,9 @@ that speaks; `publishedBy` names the channel when that is someone else's. A
 voice with a `personTmdbId` is also on TMDB, and its page and the person page
 link to each other.
 
+A show can list in `made` the films its hosts wrote or directed. Its page shows
+them, and they do not count as titles the show talks about.
+
 A show can name its hosts and its guests. Each has a TMDB id, so their name
 links to their person page. A host's page links back to the show, and a guest's
 page also lists the posts they are in.
@@ -285,11 +288,13 @@ stores the text with its links in `posts.lineup` and one row per person in
 without a certain match on TMDB is left out of the guests file and stays plain
 text.
 
-A voice with `postPages` has a page for each post at `/voices/<voice>/<post>`,
-whose address comes from the post's title. A quote there has an audio clip and
-the lines heard in it, in spoken order. The main lines are what the quote is
-about; the rest is what others say around them. A line whose speaker is unknown
-has no host, and the page shows it without a name.
+A post with quotes to hear has a page at `/voices/<voice>/<post>`, whose address
+comes from the post's title. `postPages` gives every post of a voice one. A
+quote there has an audio clip and the lines heard in it, in spoken order. A line
+names its speaker by slug: every host has one, and so does a guest who is
+quoted. The main lines are what the quote is about; the rest is what others say
+around them. A line whose speaker is unknown has no host, and the page shows it
+without a name.
 
 `/explore`, the guest's home page and the first page of a hosted show open with
 opinions: a film and what one post said about it, taken in turn from the newest
