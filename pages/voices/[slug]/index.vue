@@ -9,6 +9,7 @@ import PageTitle from "@/components/ui/PageTitle.vue";
 import SectionTitle from "@/components/ui/SectionTitle.vue";
 import EpisodeRow from "@/components/voices/EpisodeRow.vue";
 import GuestGrid from "@/components/voices/GuestGrid.vue";
+import MadeFilms from "@/components/voices/MadeFilms.vue";
 import MentionCard from "@/components/voices/MentionCard.vue";
 import OpinionReel from "@/islands/OpinionReel.vue";
 import { Island } from "@/pages-runtime/Island";
@@ -93,6 +94,8 @@ const filters = computed(() => {
         <Island :of="OpinionReel" :opinions="opinions" />
       </div>
     </section>
+
+    <MadeFilms v-if="made.length" :titles="made" />
 
     <GuestGrid v-if="guests.length" :guests="guests" />
 

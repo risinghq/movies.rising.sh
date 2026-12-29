@@ -17,13 +17,18 @@ type TimedLine = { text: string; starts: readonly number[] };
 const LONGEST_ROW = 28;
 const COMFORTABLE_PHRASE = 38;
 const SCRAP = 22;
-// Spanish words that open a clause, so a phrase can end before one.
-const JOINING_WORDS = new Set(["y", "pero", "que", "porque", "como", "cuando", "donde"]);
+// Words that open a clause, so a phrase can end before one. The shows speak Spanish or English.
+const JOINING_WORDS = new Set(
+  "y pero que porque como cuando donde and but that because when where which who if so".split(" "),
+);
 // Words that belong to the one after them, so a full phrase does not end on one.
 const LEANING_WORDS = new Set(
   (
     "y pero que porque como cuando donde o a al de del en con por para sin " +
-    "el la los las lo un una unos unas su sus se no muy más es ha"
+    "el la los las lo un una unos unas su sus se no muy más es ha " +
+    "and but that because when where which who if so or to of in on at for with from by as " +
+    "the an my your his her its our their this i you he she it we they " +
+    "i'm it's is are was were be not very just like"
   ).split(" "),
 );
 

@@ -5,7 +5,82 @@
   "about": "Red Letter Media talks through one older film or show an episode.",
   "url": "https://www.youtube.com/playlist?list=PLJ_TJFLc25JSmtBkyIYqgD5KabbU57yzY",
   "language": "en",
+  "made": [
+    "show:295067",
+    "movie:1486357",
+    "movie:1504830",
+    "movie:1887242",
+    "movie:137746",
+    "movie:202576"
+  ],
+  "hosts": [
+    {
+      "slug": "mike-stoklasa",
+      "name": "Mike Stoklasa",
+      "aliases": ["Mike"],
+      "face": "/vhVXLOfKYnCCHWq05Ei31z1o6hk.jpg",
+      "personTmdbId": 229164
+    },
+    {
+      "slug": "jay-bauman",
+      "name": "Jay Bauman",
+      "aliases": ["Jay"],
+      "face": "/3sYyMa8z3zHw4Yixg5GphLlChYo.jpg",
+      "personTmdbId": 1035398
+    },
+    {
+      "slug": "rich-evans",
+      "name": "Rich Evans",
+      "aliases": ["Rich"],
+      "face": "/cdNIgtVpEMDFYhifV2BfaHCZGx8.jpg",
+      "personTmdbId": 1035399
+    },
+    {
+      "slug": "josh-davis",
+      "name": "Josh Davis",
+      "aliases": ["Josh"],
+      "face": "/2AfspxfOBgoUtGJn1X71QlHgaXI.jpg",
+      "personTmdbId": 2238735
+    },
+    {
+      "slug": "jack-packard",
+      "name": "Jack Packard",
+      "aliases": ["Jack"],
+      "face": "/2pKgGXU7VHcUSEIkCBJc7ThtdaB.jpg",
+      "personTmdbId": 1035406
+    }
+  ],
   "titles": {
+    "movie:1486357": {
+      "title": "Space Cop",
+      "releaseDate": "2016-01-08",
+      "posterPath": "/SUvYFLkYHrXjcgSnqR4zFnT4la.jpg"
+    },
+    "movie:1504830": {
+      "title": "Feeding Frenzy",
+      "releaseDate": "2010-10-11",
+      "posterPath": "/mpdkmHIQM4IsrjcqLkZiKenTEnB.jpg"
+    },
+    "movie:137746": {
+      "title": "The Recovered",
+      "releaseDate": "2008-08-01",
+      "posterPath": "/xkfOosoVsZkCKQ2JRXdbL86e1La.jpg"
+    },
+    "movie:202576": {
+      "title": "Oranges: Revenge of the Eggplant",
+      "releaseDate": "2004-05-29",
+      "posterPath": "/3uhX4iRKSUpO9X0An2KIS8YxitF.jpg"
+    },
+    "movie:1887242": {
+      "title": "The Western Ore Musical",
+      "releaseDate": "2009-06-20",
+      "posterPath": "/5OKgrxpxCcGw6O74yh936l4PdlT.jpg"
+    },
+    "show:295067": {
+      "title": "The Nerd Crew",
+      "releaseDate": "2017-01-05",
+      "posterPath": "/4yffLpMFNmTOmN7XiXvMn8HyA9h.jpg"
+    },
     "movie:24739": {
       "title": "Miracle Mile",
       "releaseDate": "1988-11-23",
@@ -536,6 +611,8 @@
     {
       "title": "Miracle Mile (1988)",
       "url": "https://www.youtube.com/watch?v=-dkiUZdlBR0",
+      "publishedOn": "2026-11-10",
+      "featuring": "Mike and Jay",
       "mentions": [
         {
           "title": "movie:24739"
@@ -545,6 +622,8 @@
     {
       "title": "The Texas Chainsaw Massacre 2",
       "url": "https://www.youtube.com/watch?v=DBHffDrLZbY",
+      "publishedOn": "2026-10-17",
+      "featuring": "Jay and Josh",
       "mentions": [
         {
           "title": "movie:16337"
@@ -554,6 +633,8 @@
     {
       "title": "The Texas Chain Saw Massacre",
       "url": "https://www.youtube.com/watch?v=TkyHs9-PpvQ",
+      "publishedOn": "2026-10-01",
+      "featuring": "Jay and Josh",
       "mentions": [
         {
           "title": "movie:30497"
@@ -563,6 +644,8 @@
     {
       "title": "Mystery Men",
       "url": "https://www.youtube.com/watch?v=Ip7oe0vswH0",
+      "publishedOn": "2026-09-11",
+      "featuring": "Mike and Jay",
       "mentions": [
         {
           "title": "movie:9824"
@@ -572,6 +655,8 @@
     {
       "title": "Wet Hot American Summer",
       "url": "https://www.youtube.com/watch?v=4fN2jl_8sKc",
+      "publishedOn": "2026-06-12",
+      "featuring": "Mike, Jay, and guest Jack Quaid",
       "mentions": [
         {
           "title": "movie:2171"
@@ -593,6 +678,8 @@
     {
       "title": "Freddy vs. Jason",
       "url": "https://www.youtube.com/watch?v=3NhQVm7uZXA",
+      "publishedOn": "2025-10-01",
+      "featuring": "Jay and Mike",
       "mentions": [
         {
           "title": "movie:6466"
@@ -602,6 +689,8 @@
     {
       "title": "Street Trash",
       "url": "https://www.youtube.com/watch?v=sqJpoWE0jaY",
+      "publishedOn": "2025-07-27",
+      "featuring": "Jay and guest Josh Robert Thompson",
       "mentions": [
         {
           "title": "movie:22172"
@@ -611,6 +700,8 @@
     {
       "title": "Back to the Future",
       "url": "https://www.youtube.com/watch?v=DD-KzLF9pxc",
+      "publishedOn": "2025-06-23",
+      "featuring": "Mike and Jay",
       "mentions": [
         {
           "title": "movie:105"
@@ -620,6 +711,8 @@
     {
       "title": "Color of Night (1994)",
       "url": "https://www.youtube.com/watch?v=KzfQEZoF8jk",
+      "publishedOn": "2025-05-12",
+      "featuring": "Jay and Mike",
       "mentions": [
         {
           "title": "movie:2124"
@@ -629,6 +722,8 @@
     {
       "title": "Possession (1981)",
       "url": "https://www.youtube.com/watch?v=fd87WmRZKCY",
+      "publishedOn": "2025-03-20",
+      "featuring": "Jay and Josh",
       "mentions": [
         {
           "title": "movie:21484"
@@ -638,6 +733,7 @@
     {
       "title": "Breakdown (1997)",
       "url": "https://www.youtube.com/watch?v=dd8_b_kuZb0",
+      "publishedOn": "2025-02-08",
       "mentions": [
         {
           "title": "movie:2163"
@@ -647,6 +743,8 @@
     {
       "title": "Star Trek: Section 31",
       "url": "https://www.youtube.com/watch?v=wIp8vQxDS-M",
+      "publishedOn": "2025-01-28",
+      "featuring": "Mike and Rich",
       "mentions": [
         {
           "title": "movie:1114894"
@@ -656,6 +754,8 @@
     {
       "title": "The Last Starfighter",
       "url": "https://www.youtube.com/watch?v=I4Xc8Gfh82c",
+      "publishedOn": "2024-12-16",
+      "featuring": "Josh and Tim",
       "mentions": [
         {
           "title": "movie:11884"
@@ -665,6 +765,7 @@
     {
       "title": "Demonic Toys (and a lil' more Puppet Master)",
       "url": "https://www.youtube.com/watch?v=ZStCYenenT8",
+      "publishedOn": "2024-10-31",
       "mentions": [
         {
           "title": "movie:40649"
@@ -674,6 +775,8 @@
     {
       "title": "The Fly (1986)",
       "url": "https://www.youtube.com/watch?v=uBT9K4q6phg",
+      "publishedOn": "2024-08-15",
+      "featuring": "Colin and Jay",
       "mentions": [
         {
           "title": "movie:9426"
@@ -683,6 +786,8 @@
     {
       "title": "The Acolyte",
       "url": "https://www.youtube.com/watch?v=X-6WBWmoVEY",
+      "publishedOn": "2024-06-26",
+      "featuring": "Mike and Rich",
       "mentions": [
         {
           "title": "show:114479"
@@ -692,6 +797,8 @@
     {
       "title": "Popeye",
       "url": "https://www.youtube.com/watch?v=pygCruE-EJs",
+      "publishedOn": "2024-06-22",
+      "featuring": "Rich and Jay",
       "mentions": [
         {
           "title": "movie:11335"
@@ -701,6 +808,8 @@
     {
       "title": "Predator 2",
       "url": "https://www.youtube.com/watch?v=EqDwu-0m_mA",
+      "publishedOn": "2024-04-13",
+      "featuring": "Colin and Jay",
       "mentions": [
         {
           "title": "movie:169"
@@ -710,6 +819,8 @@
     {
       "title": "Andor",
       "url": "https://www.youtube.com/watch?v=uWhCZmPpYy0",
+      "publishedOn": "2024-03-29",
+      "featuring": "Rich and Mike",
       "mentions": [
         {
           "title": "show:83867"
@@ -719,6 +830,8 @@
     {
       "title": "The Dark Backward",
       "url": "https://www.youtube.com/watch?v=-jiZMaMa8gs",
+      "publishedOn": "2024-03-04",
+      "featuring": "Jay and Josh",
       "mentions": [
         {
           "title": "movie:69342"
@@ -728,6 +841,7 @@
     {
       "title": "Showgirls",
       "url": "https://www.youtube.com/watch?v=kL8Ol0C76dQ",
+      "publishedOn": "2024-01-28",
       "mentions": [
         {
           "title": "movie:10802"
@@ -737,6 +851,8 @@
     {
       "title": "Raising Arizona",
       "url": "https://www.youtube.com/watch?v=eQFdsYVD4eI",
+      "publishedOn": "2023-11-21",
+      "featuring": "Mack and Rich",
       "mentions": [
         {
           "title": "movie:378"
@@ -746,6 +862,8 @@
     {
       "title": "Pee-Wee's Big Adventure",
       "url": "https://www.youtube.com/watch?v=mqwTELBPQOc",
+      "publishedOn": "2023-10-01",
+      "featuring": "Mike, Jay, and guest Macaulay Culkin",
       "mentions": [
         {
           "title": "movie:5683"
@@ -755,6 +873,8 @@
     {
       "title": "Little Shop of Horrors",
       "url": "https://www.youtube.com/watch?v=cPub1mjfPHk",
+      "publishedOn": "2023-09-09",
+      "featuring": "Colin and Jay",
       "mentions": [
         {
           "title": "movie:10776"
@@ -764,6 +884,8 @@
     {
       "title": "Robocop 2",
       "url": "https://www.youtube.com/watch?v=hxM44sp2_MI",
+      "publishedOn": "2023-08-21",
+      "featuring": "Colin and Mike",
       "mentions": [
         {
           "title": "movie:5549"
@@ -773,6 +895,8 @@
     {
       "title": "Indiana Jones and the Temple of Doom",
       "url": "https://www.youtube.com/watch?v=vAPOojRLY2U",
+      "publishedOn": "2023-06-27",
+      "featuring": "Mike and Rich",
       "mentions": [
         {
           "title": "movie:87"
@@ -782,6 +906,7 @@
     {
       "title": "Mars Attacks!",
       "url": "https://www.youtube.com/watch?v=4ShFN7Htz_A",
+      "publishedOn": "2023-05-23",
       "mentions": [
         {
           "title": "movie:75"
@@ -791,6 +916,8 @@
     {
       "title": "Teenage Mutant Ninja Turtles (1990)",
       "url": "https://www.youtube.com/watch?v=eZZbXDA3uRQ",
+      "publishedOn": "2022-12-13",
+      "featuring": "Rich, Jay, and guest Freddie Williams",
       "mentions": [
         {
           "title": "movie:1498"
@@ -800,6 +927,7 @@
     {
       "title": "The Garbage Pail Kids Movie",
       "url": "https://www.youtube.com/watch?v=dRCOSZEtREI",
+      "publishedOn": "2022-11-09",
       "mentions": [
         {
           "title": "movie:14443"
@@ -809,6 +937,8 @@
     {
       "title": "Creepshow 2",
       "url": "https://www.youtube.com/watch?v=SID3CDYgRJw",
+      "publishedOn": "2022-10-14",
+      "featuring": "Jay and Josh",
       "mentions": [
         {
           "title": "movie:16288"
@@ -818,6 +948,8 @@
     {
       "title": "Dahmer re:View - Monster: The Review of Dahmer",
       "url": "https://www.youtube.com/watch?v=Dws2bppMo0E",
+      "publishedOn": "2022-10-07",
+      "featuring": "Mike and Jay",
       "mentions": [
         {
           "title": "show:113988"
@@ -827,6 +959,8 @@
     {
       "title": "Creepshow",
       "url": "https://www.youtube.com/watch?v=BfN1elvwtGk",
+      "publishedOn": "2022-10-01",
+      "featuring": "Jay and Josh",
       "mentions": [
         {
           "title": "movie:16281"
@@ -836,6 +970,8 @@
     {
       "title": "The Good, The Bad and the Ugly",
       "url": "https://www.youtube.com/watch?v=17N8_E40Nl0",
+      "publishedOn": "2022-08-18",
+      "featuring": "Rich and Jay",
       "mentions": [
         {
           "title": "movie:429"
@@ -845,6 +981,8 @@
     {
       "title": "Kids in the Hall: Brain Candy",
       "url": "https://www.youtube.com/watch?v=ELcY7nWaZVE",
+      "publishedOn": "2022-07-14",
+      "featuring": "Jay and Josh",
       "mentions": [
         {
           "title": "movie:18414"
@@ -854,6 +992,8 @@
     {
       "title": "Obi-Wan Kenobi: Episodes 5 and 6",
       "url": "https://www.youtube.com/watch?v=_h2pU6lLW4g",
+      "publishedOn": "2022-06-28",
+      "featuring": "Mike, Jay, and Rich",
       "mentions": [
         {
           "title": "show:92830"
@@ -863,6 +1003,8 @@
     {
       "title": "Who Framed Roger Rabbit",
       "url": "https://www.youtube.com/watch?v=RgnN62S02xg",
+      "publishedOn": "2022-06-22",
+      "featuring": "Rich and Jay",
       "mentions": [
         {
           "title": "movie:856"
@@ -872,6 +1014,8 @@
     {
       "title": "Obi-Wan Kenobi: Episodes 1-4",
       "url": "https://www.youtube.com/watch?v=OFIpmRoRAGU",
+      "publishedOn": "2022-06-16",
+      "featuring": "Mike, Jay, and Rich",
       "mentions": [
         {
           "title": "show:92830"
@@ -881,6 +1025,8 @@
     {
       "title": "Darkman",
       "url": "https://www.youtube.com/watch?v=U8Wqvq3BrYg",
+      "publishedOn": "2022-03-31",
+      "featuring": "Jay and Rich",
       "mentions": [
         {
           "title": "movie:9556"
@@ -890,6 +1036,8 @@
     {
       "title": "Near Dark",
       "url": "https://www.youtube.com/watch?v=JCU21cRMGgk",
+      "publishedOn": "2022-02-15",
+      "featuring": "Rich and Jay",
       "mentions": [
         {
           "title": "movie:11879"
@@ -899,6 +1047,7 @@
     {
       "title": "Total Recall",
       "url": "https://www.youtube.com/watch?v=jHxpFHY1z-A",
+      "publishedOn": "2022-01-29",
       "mentions": [
         {
           "title": "movie:861"
@@ -908,6 +1057,7 @@
     {
       "title": "Blood Beat",
       "url": "https://www.youtube.com/watch?v=bN-vjBGpqeA",
+      "publishedOn": "2021-12-15",
       "mentions": [
         {
           "title": "movie:84999"
@@ -917,6 +1067,8 @@
     {
       "title": "Dune (1984) and Dune (2021)",
       "url": "https://www.youtube.com/watch?v=4ClY9yo7-9o",
+      "publishedOn": "2021-11-29",
+      "featuring": "Jay and Colin",
       "mentions": [
         {
           "title": "movie:841"
@@ -929,6 +1081,8 @@
     {
       "title": "Enemy Mine",
       "url": "https://www.youtube.com/watch?v=BuIemfjmIak",
+      "publishedOn": "2021-11-09",
+      "featuring": "Mike and Jay",
       "mentions": [
         {
           "title": "movie:11864"
@@ -938,6 +1092,8 @@
     {
       "title": "Ice Pirates",
       "url": "https://www.youtube.com/watch?v=1fXACfkyvLc",
+      "publishedOn": "2021-06-22",
+      "featuring": "Jay and Rich",
       "mentions": [
         {
           "title": "movie:10179"
@@ -947,6 +1103,8 @@
     {
       "title": "Bram Stoker's Dracula",
       "url": "https://www.youtube.com/watch?v=mESbAwiCaTw",
+      "publishedOn": "2021-06-08",
+      "featuring": "Mike and Jay",
       "mentions": [
         {
           "title": "movie:6114"
@@ -956,6 +1114,8 @@
     {
       "title": "Spacehunter: Adventures in the Forbidden Zone",
       "url": "https://www.youtube.com/watch?v=eTeLD5KVtHE",
+      "publishedOn": "2021-05-01",
+      "featuring": "Rich and Jay",
       "mentions": [
         {
           "title": "movie:26978"
@@ -965,6 +1125,8 @@
     {
       "title": "Event Horizon",
       "url": "https://www.youtube.com/watch?v=jm0aYVYJrfQ",
+      "publishedOn": "2021-04-12",
+      "featuring": "Jay and Mike",
       "mentions": [
         {
           "title": "movie:8413"
@@ -974,6 +1136,8 @@
     {
       "title": "The Blob (1988)",
       "url": "https://www.youtube.com/watch?v=hBOrprigQu8",
+      "publishedOn": "2021-01-15",
+      "featuring": "Jay and Mike",
       "mentions": [
         {
           "title": "movie:9599"
@@ -983,6 +1147,8 @@
     {
       "title": "Bill and Ted's Excellent Adventure & Bogus Journey",
       "url": "https://www.youtube.com/watch?v=Gwrl6P5c1R0",
+      "publishedOn": "2020-08-26",
+      "featuring": "Mike and Jay",
       "mentions": [
         {
           "title": "movie:1648"
@@ -995,6 +1161,8 @@
     {
       "title": "UHF",
       "url": "https://www.youtube.com/watch?v=WcFlmIR02Uw",
+      "publishedOn": "2020-07-04",
+      "featuring": "Jay and Josh",
       "mentions": [
         {
           "title": "movie:11959"
@@ -1004,6 +1172,8 @@
     {
       "title": "Willy Wonka and the Chocolate Factory",
       "url": "https://www.youtube.com/watch?v=h5htSJ1C7ts",
+      "publishedOn": "2020-06-16",
+      "featuring": "Mike and Jay",
       "mentions": [
         {
           "title": "movie:252"
@@ -1013,6 +1183,8 @@
     {
       "title": "Freaked",
       "url": "https://www.youtube.com/watch?v=Q-gk8cHCo4Y",
+      "publishedOn": "2020-04-12",
+      "featuring": "Jay and Josh",
       "mentions": [
         {
           "title": "movie:17796"
@@ -1022,6 +1194,8 @@
     {
       "title": "Cabin Fever",
       "url": "https://www.youtube.com/watch?v=7uSkQq3NbO8",
+      "publishedOn": "2020-03-28",
+      "featuring": "Mike and Jay",
       "mentions": [
         {
           "title": "movie:11547"
@@ -1031,6 +1205,8 @@
     {
       "title": "Star Trek: Picard Episodes 6,7, and 8",
       "url": "https://www.youtube.com/watch?v=GyGGW3tqNPY",
+      "publishedOn": "2020-03-19",
+      "featuring": "Mike and Rich",
       "mentions": [
         {
           "title": "show:85949"
@@ -1040,6 +1216,8 @@
     {
       "title": "Star Trek: Picard Episodes 4 and 5",
       "url": "https://www.youtube.com/watch?v=Uv-wmixiiMA",
+      "publishedOn": "2020-02-27",
+      "featuring": "Mike and Rich",
       "mentions": [
         {
           "title": "show:85949"
@@ -1049,6 +1227,8 @@
     {
       "title": "Star Trek: Picard Episodes 2 and 3",
       "url": "https://www.youtube.com/watch?v=GkDmRy6SP28",
+      "publishedOn": "2020-02-17",
+      "featuring": "Rich and Mike",
       "mentions": [
         {
           "title": "show:85949"
@@ -1058,6 +1238,8 @@
     {
       "title": "Star Trek: Picard",
       "url": "https://www.youtube.com/watch?v=hfQdf93e63I",
+      "publishedOn": "2020-01-27",
+      "featuring": "Mike and Rich",
       "mentions": [
         {
           "title": "show:85949"
@@ -1067,6 +1249,8 @@
     {
       "title": "Tron and Tron: Legacy",
       "url": "https://www.youtube.com/watch?v=UMkMSoBdFAc",
+      "publishedOn": "2020-01-19",
+      "featuring": "Jay and Jack",
       "mentions": [
         {
           "title": "movie:97"
@@ -1079,6 +1263,8 @@
     {
       "title": "The Mandalorian",
       "url": "https://www.youtube.com/watch?v=Efskcq_mqv4",
+      "publishedOn": "2020-01-07",
+      "featuring": "Mike and Rich",
       "mentions": [
         {
           "title": "show:82856"
@@ -1088,6 +1274,8 @@
     {
       "title": "The Last Dragon",
       "url": "https://www.youtube.com/watch?v=f07ZuJmRRQw",
+      "publishedOn": "2019-11-18",
+      "featuring": "Mike and guest Macaulay Culkin",
       "mentions": [
         {
           "title": "movie:13938"
@@ -1097,6 +1285,8 @@
     {
       "title": "Exorcist III",
       "url": "https://www.youtube.com/watch?v=NIC6D77YYgY",
+      "publishedOn": "2019-10-11",
+      "featuring": "Mike and Jay",
       "mentions": [
         {
           "title": "movie:11587"
@@ -1106,6 +1296,8 @@
     {
       "title": "The Exorcist",
       "url": "https://www.youtube.com/watch?v=lb3hIEcRu34",
+      "publishedOn": "2019-10-01",
+      "featuring": "Jay and Josh",
       "mentions": [
         {
           "title": "movie:9552"
@@ -1115,6 +1307,8 @@
     {
       "title": "Gremlins 2: The New Batch",
       "url": "https://www.youtube.com/watch?v=A-RoBdHHkcQ",
+      "publishedOn": "2019-09-18",
+      "featuring": "Mike and Jay",
       "mentions": [
         {
           "title": "movie:928"
@@ -1124,6 +1318,8 @@
     {
       "title": "Bone Tomahawk",
       "url": "https://www.youtube.com/watch?v=WNYF6XmsRJM",
+      "publishedOn": "2019-08-17",
+      "featuring": "Jay and Jim",
       "mentions": [
         {
           "title": "movie:294963"
@@ -1133,6 +1329,8 @@
     {
       "title": "In the Mouth of Madness",
       "url": "https://www.youtube.com/watch?v=e6VNAcd1Dgs",
+      "publishedOn": "2019-07-10",
+      "featuring": "Jay and Colin",
       "mentions": [
         {
           "title": "movie:2654"
@@ -1142,6 +1340,8 @@
     {
       "title": "The Warriors",
       "url": "https://www.youtube.com/watch?v=jwFRNeTfIR0",
+      "publishedOn": "2019-05-27",
+      "featuring": "Jay and guest Macaulay Culkin",
       "mentions": [
         {
           "title": "movie:11474"
@@ -1151,6 +1351,7 @@
     {
       "title": "The Rocketeer",
       "url": "https://www.youtube.com/watch?v=GpmJkPNJ2VM",
+      "publishedOn": "2019-03-31",
       "mentions": [
         {
           "title": "movie:10249"
@@ -1160,6 +1361,8 @@
     {
       "title": "Suspiria (re:Make)",
       "url": "https://www.youtube.com/watch?v=-CLsXiIkWs8",
+      "publishedOn": "2019-03-16",
+      "featuring": "Jay and Josh",
       "mentions": [
         {
           "title": "movie:361292"
@@ -1169,6 +1372,8 @@
     {
       "title": "Suspiria (1977)",
       "url": "https://www.youtube.com/watch?v=GgHNfOrislI",
+      "publishedOn": "2019-03-08",
+      "featuring": "Jay and Josh",
       "mentions": [
         {
           "title": "movie:11906"
@@ -1178,6 +1383,8 @@
     {
       "title": "Top Secret",
       "url": "https://www.youtube.com/watch?v=pVC5n6hYTFY",
+      "publishedOn": "2019-02-14",
+      "featuring": "Jay and Colin",
       "mentions": [
         {
           "title": "movie:8764"
@@ -1187,6 +1394,8 @@
     {
       "title": "Return of the Living Dead",
       "url": "https://www.youtube.com/watch?v=dMtE9keNEr0",
+      "publishedOn": "2019-01-17",
+      "featuring": "Jay and guest Freddie Williams",
       "mentions": [
         {
           "title": "movie:10925"
@@ -1196,6 +1405,8 @@
     {
       "title": "Short Treks",
       "url": "https://www.youtube.com/watch?v=6d4iCa6h29c",
+      "publishedOn": "2019-01-03",
+      "featuring": "Mike and Rich",
       "mentions": [
         {
           "title": "show:82491"
@@ -1205,6 +1416,8 @@
     {
       "title": "Star Trek: The Motion Picture",
       "url": "https://www.youtube.com/watch?v=WUxZmen6G2U",
+      "publishedOn": "2018-11-19",
+      "featuring": "Mike and Jim",
       "mentions": [
         {
           "title": "movie:152"
@@ -1214,6 +1427,8 @@
     {
       "title": "Predator",
       "url": "https://www.youtube.com/watch?v=ruMLUFmSO4k",
+      "publishedOn": "2018-08-23",
+      "featuring": "Jay and Jack",
       "mentions": [
         {
           "title": "movie:106"
@@ -1223,6 +1438,8 @@
     {
       "title": "Strange Brew",
       "url": "https://www.youtube.com/watch?v=nRJathIYgLQ",
+      "publishedOn": "2018-07-25",
+      "featuring": "Jim and Colin",
       "mentions": [
         {
           "title": "movie:12921"
@@ -1232,6 +1449,8 @@
     {
       "title": "John Carpenter's The Thing",
       "url": "https://www.youtube.com/watch?v=wSFXYKl_rf0",
+      "publishedOn": "2018-07-13",
+      "featuring": "Jay and Colin",
       "mentions": [
         {
           "title": "movie:1091"
@@ -1241,6 +1460,8 @@
     {
       "title": "Critters",
       "url": "https://www.youtube.com/watch?v=OvcYqeukasM",
+      "publishedOn": "2018-05-24",
+      "featuring": "Mike and Jay",
       "mentions": [
         {
           "title": "movie:3980"
@@ -1250,6 +1471,8 @@
     {
       "title": "The Guest",
       "url": "https://www.youtube.com/watch?v=oAQe1NEeXBc",
+      "publishedOn": "2018-05-11",
+      "featuring": "Jay and guest Simon Barrett",
       "mentions": [
         {
           "title": "movie:241848"
@@ -1259,6 +1482,8 @@
     {
       "title": "Freddy Got Fingered",
       "url": "https://www.youtube.com/watch?v=gEn3wcpNsg8",
+      "publishedOn": "2018-03-24",
+      "featuring": "Mike and Jay",
       "mentions": [
         {
           "title": "movie:13166"
@@ -1268,6 +1493,8 @@
     {
       "title": "Pink Flamingos",
       "url": "https://www.youtube.com/watch?v=xKiYBoIgGAc",
+      "publishedOn": "2018-02-05",
+      "featuring": "Jay and Josh",
       "mentions": [
         {
           "title": "movie:692"
@@ -1277,6 +1504,8 @@
     {
       "title": "Ed Wood",
       "url": "https://www.youtube.com/watch?v=Rm09nLK-Pg8",
+      "publishedOn": "2017-12-07",
+      "featuring": "Mike and Jay",
       "mentions": [
         {
           "title": "movie:522"
@@ -1286,6 +1515,8 @@
     {
       "title": "Nothing But Trouble",
       "url": "https://www.youtube.com/watch?v=Lz_NLJXcMiE",
+      "publishedOn": "2017-11-25",
+      "featuring": "Jack and Rich",
       "mentions": [
         {
           "title": "movie:11933"
@@ -1295,6 +1526,8 @@
     {
       "title": "Re-Animator and From Beyond",
       "url": "https://www.youtube.com/watch?v=NAPeMftLe_o",
+      "publishedOn": "2017-10-18",
+      "featuring": "Jay and Jack",
       "mentions": [
         {
           "title": "movie:1694"
@@ -1307,6 +1540,8 @@
     {
       "title": "Star Trek Discovery (Pilot Episodes)",
       "url": "https://www.youtube.com/watch?v=2RVf01en-YA",
+      "publishedOn": "2017-09-29",
+      "featuring": "Mike and Rich",
       "mentions": [
         {
           "title": "show:67198"
@@ -1316,6 +1551,8 @@
     {
       "title": "Joe Versus the Volcano",
       "url": "https://www.youtube.com/watch?v=aw0z9kK7ssQ",
+      "publishedOn": "2017-09-24",
+      "featuring": "Josh and Jim",
       "mentions": [
         {
           "title": "movie:2565"
@@ -1325,6 +1562,8 @@
     {
       "title": "Blind Fury",
       "url": "https://www.youtube.com/watch?v=2vPRZ8enOoU",
+      "publishedOn": "2017-08-26",
+      "featuring": "Rich and guest Len Kabasinski",
       "mentions": [
         {
           "title": "movie:19124"
@@ -1334,6 +1573,8 @@
     {
       "title": "George A. Romero's Martin",
       "url": "https://www.youtube.com/watch?v=C47zRs6SPZM",
+      "publishedOn": "2017-07-21",
+      "featuring": "Jay and Josh",
       "mentions": [
         {
           "title": "movie:26517"
@@ -1343,6 +1584,8 @@
     {
       "title": "Blade Runner",
       "url": "https://www.youtube.com/watch?v=adjfTktpIzg",
+      "publishedOn": "2017-07-02",
+      "featuring": "Jay and Colin",
       "mentions": [
         {
           "title": "movie:78"
@@ -1352,6 +1595,8 @@
     {
       "title": "Twin Peaks: Fire Walk With Me",
       "url": "https://www.youtube.com/watch?v=Bd1bbjXCfyY",
+      "publishedOn": "2017-05-19",
+      "featuring": "Jay and Josh",
       "mentions": [
         {
           "title": "movie:1923"
@@ -1361,6 +1606,8 @@
     {
       "title": "The Mist",
       "url": "https://www.youtube.com/watch?v=1asq06rh2qo",
+      "publishedOn": "2017-04-27",
+      "featuring": "Mike and Jay",
       "mentions": [
         {
           "title": "movie:5876"
@@ -1370,6 +1617,8 @@
     {
       "title": "Demolition Man",
       "url": "https://www.youtube.com/watch?v=NUPJBL1nGW4",
+      "publishedOn": "2017-04-06",
+      "featuring": "Rich and Jack",
       "mentions": [
         {
           "title": "movie:9739"
@@ -1388,6 +1637,8 @@
     {
       "title": "True Stories",
       "url": "https://www.youtube.com/watch?v=m_vze4K-x5g",
+      "publishedOn": "2017-01-09",
+      "featuring": "Jay and Josh",
       "mentions": [
         {
           "title": "movie:24798"
@@ -1397,6 +1648,8 @@
     {
       "title": "Dawn of the Dead",
       "url": "https://www.youtube.com/watch?v=EdTNuZWA4mY",
+      "publishedOn": "2016-10-25",
+      "featuring": "Mike and Jay",
       "mentions": [
         {
           "title": "movie:923"
@@ -1406,6 +1659,8 @@
     {
       "title": "The Gate",
       "url": "https://www.youtube.com/watch?v=3lEpSofvkdo",
+      "publishedOn": "2016-10-13",
+      "featuring": "Jay and Josh",
       "mentions": [
         {
           "title": "movie:6917"
@@ -1415,6 +1670,8 @@
     {
       "title": "Blade",
       "url": "https://www.youtube.com/watch?v=CQZY5sEr31M",
+      "publishedOn": "2016-09-10",
+      "featuring": "Jay and Jack",
       "mentions": [
         {
           "title": "movie:36647"
@@ -1424,6 +1681,8 @@
     {
       "title": "The Blair Witch Project",
       "url": "https://www.youtube.com/watch?v=nCjbevNlLXE",
+      "publishedOn": "2016-09-02",
+      "featuring": "Mike and Jay",
       "mentions": [
         {
           "title": "movie:2667"
@@ -1433,6 +1692,8 @@
     {
       "title": "Mad Max 2: The Road Warrior",
       "url": "https://www.youtube.com/watch?v=bYLk6nMB23o",
+      "publishedOn": "2016-07-23",
+      "featuring": "Jay and Rich",
       "mentions": [
         {
           "title": "movie:8810"
@@ -1442,6 +1703,8 @@
     {
       "title": "Ghostbusters (1984)",
       "url": "https://www.youtube.com/watch?v=8PS7CgXHxps",
+      "publishedOn": "2016-07-12",
+      "featuring": "Rich and Mike",
       "mentions": [
         {
           "title": "movie:620"
@@ -1451,6 +1714,8 @@
     {
       "title": "Eraserhead",
       "url": "https://www.youtube.com/watch?v=UmvNJ3YuH9o",
+      "publishedOn": "2016-07-03",
+      "featuring": "Jay and Josh",
       "mentions": [
         {
           "title": "movie:985"
@@ -1460,6 +1725,8 @@
     {
       "title": "Independence Day (1996)",
       "url": "https://www.youtube.com/watch?v=4_LJGPph4SM",
+      "publishedOn": "2016-06-19",
+      "featuring": "Jay and Mike",
       "mentions": [
         {
           "title": "movie:602"
@@ -1469,6 +1736,8 @@
     {
       "title": "Escape from New York",
       "url": "https://www.youtube.com/watch?v=ff2YU6XtZ9o",
+      "publishedOn": "2016-06-07",
+      "featuring": "Mike and Jay",
       "mentions": [
         {
           "title": "movie:1103"
@@ -1478,6 +1747,8 @@
     {
       "title": "Tremors",
       "url": "https://www.youtube.com/watch?v=PK7-tBuEoq4",
+      "publishedOn": "2016-05-24",
+      "featuring": "Mike and Jay",
       "mentions": [
         {
           "title": "movie:9362"

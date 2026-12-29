@@ -34,13 +34,15 @@ const voiceFile = v.strictObject({
   language: v.string(),
   personTmdbId: v.optional(v.number()),
   /**
-   * Gives each post a page. Its address comes from the post's title, so
-   * changing a title moves its page.
+   * Gives each post a page. Without it, only a post with quotes to hear has one.
+   * The address comes from the post's title, so changing a title moves its page.
    */
   postPages: v.optional(v.boolean(), false),
   /** Who speaks on a show. */
   hosts: v.optional(v.array(v.strictObject({ slug, ...personFields })), []),
-  /** Every title the posts mention, by "movie:603". */
+  /** The films and shows its people made, the newest first. */
+  made: v.optional(v.array(titleKey), []),
+  /** Every title above and in the posts, by "movie:603". */
   titles: v.record(
     titleKey,
     v.strictObject({
@@ -73,7 +75,13 @@ const voiceFile = v.strictObject({
 });
 
 /** The guests who are on TMDB. The voice's posts name them in `featuring`. */
-const guestsFile = v.array(v.strictObject(personFields));
+const guestsFile = v.array(
+  v.strictObject({
+    /** Set for a guest whom a quote names. */
+    slug: v.optional(slug),
+    ...personFields,
+  }),
+);
 
 /**
  * The second at which each title comes up in a post, by the post's address. A
@@ -96,11 +104,11 @@ const talkLine = v.pipe(
   v.check((line) => wordsOf(line.text).length === line.starts.length, "a word lacks its start"),
 );
 
-/** What the hosts say in one post. The file is named after the post's page. */
+/** What is said in one post. The file is named after the post's page. */
 const talkFile = v.strictObject({
   durationSeconds: seconds,
-  /** The hosts who were there. */
-  hosts: v.array(slug),
+  /** The hosts who were there, for a post that does not say it in `featuring`. */
+  hosts: v.optional(v.array(slug), []),
   /** In the order they play, which is chosen by hand for each title. */
   quotes: v.array(
     v.strictObject({
@@ -132,9 +140,8 @@ export type VoiceSource = VoiceFile & {
   talks: ReadonlyMap<string, Talk>;
 };
 
-/** The last part of the post's address, or null when it has no page. */
-export function pageSlug(voice: VoiceFile, post: Post): string | null {
-  if (!voice.postPages) return null;
+/** The last part of a post's address on the site. */
+function addressOf(post: Post): string {
   return post.title
     .normalize("NFD")
     .replace(/\p{Mark}/gu, "")
@@ -143,11 +150,29 @@ export function pageSlug(voice: VoiceFile, post: Post): string | null {
     .replace(/^-|-$/g, "");
 }
 
+/** The address of a post that has a page. */
+export function pageSlug(voice: VoiceSource, post: Post): string | null {
+  const address = addressOf(post);
+  return voice.postPages || voice.talks.has(address) ? address : null;
+}
+
+/** Everyone a quote of this voice can name. */
+export function speakersOf(voice: Pick<VoiceSource, "hosts" | "guests">) {
+  return [...voice.hosts, ...voice.guests].flatMap((person) =>
+    person.slug ? { ...person, slug: person.slug } : [],
+  );
+}
+
 /** Two posts with one address are a wrong link: each post is its own video. */
 function assertOwnAddresses(voice: VoiceFile) {
   const urls = voice.posts.map((post) => post.url);
   const shared = urls.find((url, index) => urls.indexOf(url) !== index);
   if (shared) throw new Error(`${voice.slug}: two posts have the address ${shared}`);
+}
+
+function assertMadeFits(voice: VoiceFile) {
+  const stray = voice.made.find((title) => !voice.titles[title]);
+  if (stray) throw new Error(`${voice.slug}: made has ${stray}, which titles lacks`);
 }
 
 function assertStartsFit(voice: VoiceFile, starts: Starts) {
@@ -186,18 +211,23 @@ function assertGuestsFit(voice: VoiceFile, guests: readonly NamedPerson[]) {
   if (absent) throw new Error(`${voice.slug}: no post names the guest ${absent.name}`);
 }
 
-function assertTalkFits(voice: VoiceFile, page: string, talk: Talk) {
-  const post = voice.posts.find((candidate) => pageSlug(voice, candidate) === page);
+function assertTalkFits(
+  voice: VoiceFile,
+  guests: readonly NamedPerson[],
+  page: string,
+  talk: Talk,
+) {
+  const post = voice.posts.find((candidate) => addressOf(candidate) === page);
   if (!post) throw new Error(`${voice.slug}: no post has the page ${page}`);
 
   const titles = new Set(post.mentions.map((mention) => mention.title));
   const stray = talk.quotes.find((quote) => !titles.has(quote.title));
   if (stray) throw new Error(`${page}: ${stray.clip} is about a title the post does not mention`);
 
-  const hosts = new Set(voice.hosts.map((host) => host.slug));
-  const speakers = talk.quotes.flatMap(({ lines }) => lines.flatMap((line) => line.host ?? []));
-  const stranger = [...talk.hosts, ...speakers].find((host) => !hosts.has(host));
-  if (stranger) throw new Error(`${page}: ${stranger} is not a host of ${voice.slug}`);
+  const known = new Set(speakersOf({ hosts: voice.hosts, guests }).map((person) => person.slug));
+  const named = talk.quotes.flatMap(({ lines }) => lines.flatMap((line) => line.host ?? []));
+  const stranger = [...talk.hosts, ...named].find((slug) => !known.has(slug));
+  if (stranger) throw new Error(`${page}: nobody in ${voice.slug} has the slug ${stranger}`);
 }
 
 function readJson<Schema extends v.GenericSchema>(schema: Schema, path: string) {
@@ -230,6 +260,7 @@ function readTalks(voiceSlug: string): Map<string, Talk> {
 function readVoice(name: string): VoiceSource {
   const voice = readJson(voiceFile, join(VOICES_DIR, name));
   assertOwnAddresses(voice);
+  assertMadeFits(voice);
 
   const starts = readStarts(voice.slug);
   assertStartsFit(voice, starts);
@@ -238,7 +269,7 @@ function readVoice(name: string): VoiceSource {
   assertGuestsFit(voice, guests);
 
   const talks = readTalks(voice.slug);
-  for (const [page, talk] of talks) assertTalkFits(voice, page, talk);
+  for (const [page, talk] of talks) assertTalkFits(voice, guests, page, talk);
 
   return { ...withStarts(voice, starts), guests, talks };
 }

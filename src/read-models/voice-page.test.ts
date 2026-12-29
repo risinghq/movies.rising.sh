@@ -49,6 +49,7 @@ function voiceFile(slug: string, posts: number[][]): VoiceSource {
     postPages: false,
     hosts: [],
     guests: [],
+    made: [],
     talks: new Map(),
   };
 }
@@ -364,6 +365,59 @@ describe("the people in a post", () => {
     expect(guest).toMatchObject({ slug: "show", role: "guest" });
     expect(guest?.episodes.map((post) => post.title)).toEqual(["post 1", "post 3"]);
     expect(host).toMatchObject({ slug: "show", role: "host", episodes: [] });
+  });
+});
+
+describe("a guest who is quoted", () => {
+  it("speaks under their own name, on a page only their post has", async () => {
+    const show = guestShow();
+    const talk: Talk = {
+      durationSeconds: 60,
+      hosts: [],
+      quotes: [
+        {
+          title: movieKey(3),
+          clip: "zoe",
+          startsAtSeconds: 5,
+          loudness: "5",
+          lines: [{ host: "zoe-bell", main: true, text: "my stunt", starts: [0, 0.5] }],
+        },
+      ],
+    };
+    const [zoe, ed] = show.guests;
+    const voice = await load({
+      ...show,
+      guests: [{ ...zoe, slug: "zoe-bell" }, ed],
+      talks: new Map([["post-3", talk]]),
+    });
+
+    const { posts } = await pageFor(voice, "all");
+    const page = await loadPostPage(voice, posts[2], null);
+
+    expect(posts.map((post) => post.slug)).toEqual([null, null, "post-3"]);
+    expect(page.people.map((person) => person.name)).toEqual(["Zoë Bell", "Edward Lee"]);
+    expect(page.titles[0].quotes[0].lines[0].speaker?.name).toBe("Zoë Bell");
+  });
+});
+
+describe("what the people of a show made", () => {
+  it("keeps the order of the file, and none of it counts as talked about", async () => {
+    const show = voiceFile("show", [[1]]);
+    const own = voiceFile("own", [[8, 9]]).titles;
+    const voice = await load({
+      ...show,
+      titles: { ...show.titles, ...own },
+      made: [movieKey(9), movieKey(8)],
+    });
+    await addEntry({ userId: "u1", mediaId: "tmdb:movie:8" });
+
+    const page = await pageFor(voice, "all");
+
+    expect(page.made.map(({ title, status }) => [title, status])).toEqual([
+      ["Film 9", null],
+      ["Film 8", "completed"],
+    ]);
+    expect(voice.titleCount).toBe(1);
   });
 });
 

@@ -48,7 +48,45 @@
       "personTmdbId": 962303
     }
   ],
+  "made": [
+    "movie:1606009",
+    "show:224192",
+    "show:75753",
+    "show:74451",
+    "movie:1217239",
+    "movie:37816"
+  ],
   "titles": {
+    "show:74451": {
+      "title": "RUSH: Inspired by Battlefield",
+      "releaseDate": "2016-09-20",
+      "posterPath": "/tuEcK7Wb3IeHtBWVpHseURr60yC.jpg"
+    },
+    "show:224192": {
+      "title": "Son of a Dungeon",
+      "releaseDate": "2021-09-29",
+      "posterPath": "/4B88CTxq8OqEofylNpfow9nbyXJ.jpg"
+    },
+    "movie:37816": {
+      "title": "Dark Island",
+      "releaseDate": "2010-05-22",
+      "posterPath": "/s2eTKF5WxgTUtGU3HBGcCFUqE8a.jpg"
+    },
+    "movie:1606009": {
+      "title": "Graymatter",
+      "releaseDate": "2024-06-09",
+      "posterPath": "/iCe0gKm3QqnUlP20nD62WD1oDZp.jpg"
+    },
+    "movie:1217239": {
+      "title": "The Division: Agent Origins",
+      "releaseDate": "2016-01-19",
+      "posterPath": "/evTDInb3gxjEPNxs1WYqSU8trRq.jpg"
+    },
+    "show:75753": {
+      "title": "Anime Crimes Division",
+      "releaseDate": "2017-11-16",
+      "posterPath": "/uPaFjwn1zYqjrmfr3ljkf2Fmr4e.jpg"
+    },
     "show:1399": {
       "title": "Game of Thrones",
       "releaseDate": "2011-04-17",

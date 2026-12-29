@@ -1,7 +1,14 @@
 // The SQL that loads one voice.
 import { slugify } from "../src/shared/slug";
 import { deleteWhere, insertRows } from "./sql";
-import { pageSlug, type NamedPerson, type Post, type Talk, type VoiceSource } from "./voice-file";
+import {
+  pageSlug,
+  speakersOf,
+  type NamedPerson,
+  type Post,
+  type Talk,
+  type VoiceSource,
+} from "./voice-file";
 import { linkPeople, peopleIn } from "./voice-people";
 
 const COVER_POSTERS = 4;
@@ -94,10 +101,12 @@ function postRow(voice: VoiceSource, post: Post, position: number, talk: Talk | 
 
 const peopleOf = (voice: VoiceSource) => [...voice.hosts, ...voice.guests];
 
-/** Who was in a post: the hosts its talk names, or else the people in its text. */
+/** Who was in a post: the people in its text, or else the hosts its talk names. */
 function presentIn(voice: VoiceSource, post: Post, talk: Talk | undefined): NamedPerson[] {
-  if (!talk) return peopleIn(post.featuring ?? "", peopleOf(voice));
-  return talk.hosts.flatMap((slug) => voice.hosts.find((host) => host.slug === slug) ?? []);
+  if (post.featuring) return peopleIn(post.featuring, peopleOf(voice));
+  return (talk?.hosts ?? []).flatMap(
+    (slug) => voice.hosts.find((host) => host.slug === slug) ?? [],
+  );
 }
 
 function appearanceRows(present: readonly NamedPerson[], postId: string) {
@@ -121,7 +130,10 @@ function mentionRows(post: Post, postId: string) {
 
 /** Replaces everything the database holds for this voice. */
 export function voiceStatements(voice: VoiceSource, now: number): string[] {
-  const talkOf = (post: Post) => voice.talks.get(pageSlug(voice, post) ?? "");
+  const talkOf = (post: Post) => {
+    const page = pageSlug(voice, post);
+    return page === null ? undefined : voice.talks.get(page);
+  };
   const posts = voice.posts.map((post, index) => postRow(voice, post, index, talkOf(post)));
   const mentions = voice.posts.flatMap((post, index) => mentionRows(post, posts[index].id));
   const present = voice.posts.map((post) => presentIn(voice, post, talkOf(post)));
@@ -144,8 +156,12 @@ export function voiceStatements(voice: VoiceSource, now: number): string[] {
     post_count: posts.length,
     title_count: new Set(mentions.map((mention) => mention.media_id)).size,
     poster_paths: JSON.stringify(coverPosters(voice)),
-    hosts: JSON.stringify(voice.hosts.map((host) => ({ slug: host.slug, ...personJson(host) }))),
+    hosts: JSON.stringify(voice.hosts.map(personJson)),
     guests: JSON.stringify(guests.map(personJson)),
+    speakers: JSON.stringify(
+      speakersOf(voice).map((person) => ({ slug: person.slug, ...personJson(person) })),
+    ),
+    made: JSON.stringify(voice.made.map(mediaIdOf)),
   };
   return [
     ...titleStatements(voice, now),
