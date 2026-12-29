@@ -5,12 +5,9 @@ import CommunityStats from "@/components/community/CommunityStats.vue";
 import RecentDays from "@/components/community/RecentDays.vue";
 import StatusBreakdown from "@/components/community/StatusBreakdown.vue";
 import WatchChart from "@/components/community/WatchChart.vue";
-import MediaHeader from "@/components/media/MediaHeader.vue";
+import TitlePage from "@/components/media/TitlePage.vue";
 import SectionTitle from "@/components/ui/SectionTitle.vue";
 import VoiceTalk from "@/components/voices/VoiceTalk.vue";
-import TitleTracker from "@/islands/TitleTracker.vue";
-import { Island } from "@/pages-runtime/Island";
-import { mediaPagePath } from "@/shared/media-page";
 
 const props = defineProps<Props>();
 
@@ -18,17 +15,8 @@ const hasActivity = computed(() => props.timeline.viewers > 0 || props.stats.tra
 </script>
 
 <template>
-  <main class="flex-1">
-    <MediaHeader :media="media" page="talk">
-      <Island
-        :of="TitleTracker"
-        :media="media"
-        :tracking="tracking"
-        :page-path="mediaPagePath(media.slug, 'talk')"
-      />
-    </MediaHeader>
-
-    <div class="container flex flex-col gap-10 pt-6 pb-10 font-mono sm:(pt-8 pb-16)">
+  <TitlePage :media="media" :tracking="tracking" page="talk">
+    <div class="container flex flex-col gap-10 pt-6 font-mono sm:pt-8">
       <VoiceTalk v-for="voice in talk" :key="voice.slug" :voice="voice" :film="media" />
 
       <section class="flex flex-col gap-4">
@@ -46,5 +34,5 @@ const hasActivity = computed(() => props.timeline.viewers > 0 || props.stats.tra
         </div>
       </section>
     </div>
-  </main>
+  </TitlePage>
 </template>

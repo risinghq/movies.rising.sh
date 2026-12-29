@@ -10,22 +10,33 @@ const loaders = import.meta.glob<Module>("../islands/*.vue");
 const loadComponent = (island: Element) =>
   loaders[`../islands/${island.getAttribute("name")}.vue`]();
 
-const started = new WeakMap<Element, Promise<void>>();
+type App = { unmount: () => void };
 
-function start(island: Element) {
-  const known = started.get(island);
+const running = new WeakMap<Element, Promise<App>>();
+
+function run(island: Element) {
+  const known = running.get(island);
   if (known) return known;
 
-  const starting = Promise.all([import("./hydrate"), loadComponent(island)]).then(
-    ([{ hydrate }, component]) => {
-      hydrate(island, component.default);
-      island.setAttribute("ready", "");
-    },
+  const app = Promise.all([import("./hydrate"), loadComponent(island)]).then(
+    ([{ hydrate }, component]) => hydrate(island, component.default),
   );
   // A lost connection must not leave the part dead: the next touch tries again.
-  starting.catch(() => started.delete(island));
-  started.set(island, starting);
-  return starting;
+  app.catch(() => running.delete(island));
+  running.set(island, app);
+  return app;
+}
+
+function groupOf(island: Element) {
+  const group = island.getAttribute("group");
+  return group ? [...document.querySelectorAll(`x-island[group="${group}"]`)] : [island];
+}
+
+/** Presses are held until every island of the group runs, so none misses what another changes. */
+async function start(island: Element) {
+  const group = groupOf(island);
+  await Promise.all(group.map(run));
+  for (const member of group) member.setAttribute("ready", "");
 }
 
 const asleep = ({ target }: Event) =>
@@ -80,22 +91,42 @@ function prepareNext(asleep: Element[]) {
 }
 
 /** Gets the code a tap will need before the tap, which a slow network would hold up. */
-function prepareAhead() {
-  const asleep = [...document.querySelectorAll("x-island:not([ready])")];
+function prepareAhead(root: Document | Element) {
+  const asleep = [...root.querySelectorAll("x-island:not([ready])")];
   const onePerName = new Map(asleep.map((island) => [island.getAttribute("name"), island]));
 
   const next = () => whenIdle(() => prepareNext([...onePerName.values()]));
   import("./hydrate").then(next, next);
 }
 
+function startAwake(root: Document | Element) {
+  for (const island of root.querySelectorAll("x-island:not([ready])")) {
+    const joinsRunning = groupOf(island).some((member) => member.hasAttribute("ready"));
+    if (joinsRunning || island.getAttribute("wake") === "load") void start(island);
+  }
+}
+
+/** Starts the islands of a part that joins the page after its load. */
+export function startIslandsIn(part: Element) {
+  startAwake(part);
+  whenIdle(() => prepareAhead(part));
+}
+
+/** Ends the islands of a part that will not be shown again. */
+export function stopIslandsIn(part: Element) {
+  for (const island of part.querySelectorAll("x-island")) {
+    void running.get(island)?.then((app) => app.unmount());
+  }
+}
+
 export function startIslands() {
-  for (const island of document.querySelectorAll('x-island[wake="load"]')) void start(island);
+  startAwake(document);
 
   const passive = { capture: true, passive: true };
   for (const type of ["pointerover", "touchstart", "focusin"])
     addEventListener(type, wake, passive);
   addEventListener("click", keepPress, { capture: true });
 
-  if (document.readyState === "complete") whenIdle(prepareAhead);
-  else addEventListener("load", () => whenIdle(prepareAhead), { once: true });
+  if (document.readyState === "complete") whenIdle(() => prepareAhead(document));
+  else addEventListener("load", () => whenIdle(() => prepareAhead(document)), { once: true });
 }

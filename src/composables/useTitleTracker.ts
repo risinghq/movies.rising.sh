@@ -1,28 +1,27 @@
-import { computed, ref } from "vue";
+import { computed, onMounted, onUnmounted, ref } from "vue";
 import { notify } from "@/composables/notify";
 import { useTracking } from "@/composables/useTracking";
 import { instantFor } from "@/domain/instant";
 import type { TitleTracking } from "@/domain/tracking/title-view";
-import type { MediaSummary } from "@/shared/catalog";
 import type { LibraryStatus } from "@/shared/library-status";
+import type { TrackedMedia } from "@/shared/media-page";
 import type { ShowProgressDto, ShowViewDto } from "@/shared/tracking";
 
 type Options = {
-  media: MediaSummary;
+  media: TrackedMedia;
   /** Null for a guest, who has nothing to track. */
   tracking: TitleTracking;
-  /** Runs when the server sends a show's episodes and marks again. */
-  onShowView?: (view: ShowViewDto) => void;
 };
 
 /** Where the viewer is with one title, and every action that changes it. */
-export function useTitleTracker({ media, tracking, onShowView }: Options) {
+function createTitleTracker({ media, tracking }: Options) {
   const isShow = media.mediaType === "show";
 
   const showProgress = ref<ShowProgressDto | null>(tracking?.showProgress ?? null);
   const movieTally = ref({ plays: 0, lastWatchedOn: null, ...tracking?.movieTally });
   const episodeCount = ref(media.episodeCount);
   const refreshing = ref(false);
+  const showViewListeners = new Set<(view: ShowViewDto) => void>();
 
   const request = useTracking({
     mediaId: media.id,
@@ -51,7 +50,13 @@ export function useTitleTracker({ media, tracking, onShowView }: Options) {
   function applyShowView(view: ShowViewDto) {
     episodeCount.value = view.episodeCount;
     showProgress.value = view.progress;
-    onShowView?.(view);
+    for (const listener of showViewListeners) listener(view);
+  }
+
+  /** While the calling part is on, runs when the server sends the episodes and marks again. */
+  function onShowView(listener: (view: ShowViewDto) => void) {
+    onMounted(() => showViewListeners.add(listener));
+    onUnmounted(() => showViewListeners.delete(listener));
   }
 
   // The server owns which episode is next and which marks a play resolves onto,
@@ -124,7 +129,23 @@ export function useTitleTracker({ media, tracking, onShowView }: Options) {
     remove,
     fetchShowView,
     applyShowView,
+    onShowView,
   };
 }
 
-export type TitleTracker = ReturnType<typeof useTitleTracker>;
+export type TitleTracker = ReturnType<typeof createTitleTracker>;
+
+const trackers = new Map<string, TitleTracker>();
+
+/** The islands of a page share one tracker for a title, so each shows what another changes. */
+export function useTitleTracker(options: Options): TitleTracker {
+  // A Worker serves many viewers from one memory.
+  if (import.meta.env.SSR) return createTitleTracker(options);
+
+  const known = trackers.get(options.media.id);
+  if (known) return known;
+
+  const tracker = createTitleTracker(options);
+  trackers.set(options.media.id, tracker);
+  return tracker;
+}

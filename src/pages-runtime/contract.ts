@@ -3,8 +3,9 @@
 /** The id of the script that holds the props of every island. */
 export const ISLAND_PROPS_ID = "island-props";
 
-/** Keeps the ids Vue makes in one island apart from those of the others. */
-export const islandIdPrefix = (index: number) => `i${index}`;
+/** Keeps the ids Vue makes in one island apart from those of the others. The name is in it
+ * because a panel of another document can join the page. See `tabs.ts`. */
+export const islandIdPrefix = (name: string, index: number) => `${name}-${index}`;
 
 /** When the browser starts an island. A page is readable before any of them. */
 export type Wake =

@@ -37,12 +37,7 @@ const meta = computed(() =>
     />
 
     <div class="flex flex-col gap-1.5 sm:gap-2 min-w-0 self-end sm:self-start">
-      <PageTitle>
-        <a v-if="page !== 'overview'" :href="`/media/${media.slug}`" class="hover:text-accent">
-          {{ media.title }}
-        </a>
-        <span v-else>{{ media.title }}</span>
-      </PageTitle>
+      <PageTitle>{{ media.title }}</PageTitle>
       <p v-if="meta.length" class="font-mono text-xs sm:text-[0.8125rem] text-fg-muted">
         {{ meta.join(" · ") }}
       </p>
@@ -66,6 +61,7 @@ const meta = computed(() =>
     <div class="w-full container">
       <nav
         aria-label="title navigation"
+        data-tabs
         class="flex max-w-full gap-4 sm:gap-6 -mb-px overflow-x-auto font-mono text-[0.8125rem] sm:text-[0.9375rem] media-nav"
       >
         <a
@@ -73,8 +69,7 @@ const meta = computed(() =>
           :key="tab"
           :href="mediaPagePath(media.slug, tab)"
           :aria-current="page === tab ? 'page' : undefined"
-          class="shrink-0 decoration-none border-b-2 pt-3 pb-2.5 sm:px-0.5 hover:border-accent/50 focus-visible:[outline-offset:-2px]!"
-          :class="page === tab ? 'border-accent text-accent!' : 'border-transparent'"
+          class="tab shrink-0 decoration-none border-b-2 pt-3 pb-2.5 sm:px-0.5 focus-visible:[outline-offset:-2px]!"
         >
           {{ tab }}
         </a>
@@ -91,5 +86,21 @@ const meta = computed(() =>
 
 .media-nav::-webkit-scrollbar {
   display: none;
+}
+
+.tab {
+  border-color: transparent;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .tab:hover {
+    border-color: color-mix(in oklab, var(--accent) 50%, transparent);
+  }
+}
+
+/* `src/pages-runtime/tabs.ts` moves the attribute, so the look hangs on it alone. */
+.tab[aria-current="page"] {
+  border-color: var(--accent);
+  color: var(--accent);
 }
 </style>
