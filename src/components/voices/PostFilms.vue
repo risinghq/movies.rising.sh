@@ -14,8 +14,7 @@ defineProps<{ talk: FeaturedTalk }>();
       <a
         :href="talk.post.slug ? `/voices/${talk.voice.slug}/${talk.post.slug}` : talk.post.url"
         class="detail-link"
-        >{{ talk.post.title }}</a
-      >, {{ talk.voice.name }}
+        >{{ talk.post.title }}</a>, {{ talk.voice.name }}
     </SectionTitle>
 
     <ul class="grid grid-cols-3 gap-x-4 gap-y-6 sm:grid-cols-4 lg:grid-cols-8">

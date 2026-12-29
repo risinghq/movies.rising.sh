@@ -24,8 +24,7 @@ const rows = computed(() => {
       <template v-for="{ word, index } in row" :key="index">
         <span class="word" :class="{ said: index < wordIndex, now: index === wordIndex }">{{
           word
-        }}</span
-        >{{ " " }}
+        }}</span>{{ " " }}
       </template>
     </span>
   </p>

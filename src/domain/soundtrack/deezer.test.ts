@@ -1,4 +1,4 @@
-import { describe, expect, it } from "vitest";
+import { describe, expect, it } from "vite-plus/test";
 import { pickSoundtrackAlbum } from "./deezer";
 
 const album = (title: string) => ({ id: 1, title, link: `https://www.deezer.com/${title}` });

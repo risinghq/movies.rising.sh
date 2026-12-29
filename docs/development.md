@@ -166,19 +166,23 @@ the live site does not answer, the deploy goes on without them.
 
 The Worker runs in `aws:us-east-1`, next to D1, so a request that reaches it
 crosses to that region. Void lets Cloudflare serve hashed JS files without the
-Worker, but only in apps without middleware. `patches/void@1.14.0.patch` lifts
-that check and adds the stylesheets and fonts, because no middleware has work to
-do for a build file and each name in `/assets/` carries a hash of its content. A
-Void upgrade drops the patch without an error, so `bun run build` runs
-`scripts/check-asset-routing.ts`, which fails when a file of `/assets/` has no
-`!/assets/...` rule under `runWorkerFirst`. Carry the patch forward with
-`bun patch void`.
+Worker, but only when every middleware lists the paths it covers. Paths take no
+exclusions, so a page missing from such a list would lose its signed-in member
+without an error. `patches/void@1.21.1.patch` lifts the check instead, because
+no middleware has work to do for a build file. A Void upgrade drops the patch
+without an error, so `bun run build` runs `scripts/check-asset-routing.ts`,
+which fails when a file of `/assets/` has no `!/assets/...` rule under
+`runWorkerFirst`. Carry the patch forward with `bun patch void`.
 
-The check also fails when the build needs more than Cloudflare takes: 100 rules
-of 100 characters each. Void writes one rule per file, and none at all past
-those limits, so `vite.config.ts` groups the modules pages share. When the count
-nears 100, raise `entriesAwareMergeThreshold` there. A higher value also makes a
-page load more code it does not use.
+`bun run build` then runs `scripts/check-share-image.ts`, which asks the built
+Worker for a profile's share image. The engines that draw it are WebAssembly,
+and a release of them can work in Node and fail in a Worker.
+
+The asset check also fails when the build needs more than Cloudflare takes: 100
+rules of 100 characters each. Void writes one rule per file, and none at all
+past those limits, so `vite.config.ts` groups the modules pages share. When the
+count nears 100, raise `entriesAwareMergeThreshold` there. A higher value also
+makes a page load more code it does not use.
 
 ```sh
 bun run release

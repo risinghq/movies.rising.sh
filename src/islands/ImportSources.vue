@@ -154,8 +154,7 @@ async function upload(source: FileSource, event: Event) {
         <template #note>
           <a :href="source.href" target="_blank" rel="noopener" class="accent-link">{{
             source.exportLink
-          }}</a
-          >, {{ source.thenChoose }}
+          }}</a>, {{ source.thenChoose }}
         </template>
         <label
           data-slot="button"
