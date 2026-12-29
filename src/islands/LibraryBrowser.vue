@@ -11,6 +11,15 @@ import FilterBar from "@/components/ui/FilterBar.vue";
 import FilterChoice from "@/components/ui/FilterChoice.vue";
 import SectionTitle from "@/components/ui/SectionTitle.vue";
 import { useViewChoice } from "@/composables/useViewChoice";
+import {
+  ANY,
+  countValues,
+  FILM_LENGTHS,
+  filterLibrary,
+  type FilterFacet,
+  type GenresById,
+  type LibraryFilter,
+} from "@/shared/library-filter";
 import { LIBRARY_STATUSES, statusLabel } from "@/shared/library-status";
 import type { LibraryEntryWithProgress } from "@/domain/tracking/library-entries";
 import type { RatingSystem } from "@/domain/rating";
@@ -19,6 +28,7 @@ import type { ChoiceValue } from "@/shared/view-choices";
 
 const props = defineProps<{
   entries: LibraryEntryWithProgress[];
+  genres: GenresById;
   ratingSystem: RatingSystem;
   /** The list as this browser left it. */
   view: {
@@ -34,10 +44,25 @@ const layout = useViewChoice("library-layout", props.view.layout);
 
 const filterStatus = useViewChoice("library-status", props.view.status);
 const filterType = useViewChoice("library-type", props.view.type);
+// These three answer what to watch tonight, so a new visit starts without them.
+const filterGenre = ref(ANY);
+const filterDecade = ref(ANY);
+const filterLength = ref(ANY);
+
+const filter = computed<LibraryFilter>(() => ({
+  status: filterStatus.value,
+  type: filterType.value,
+  genre: filterGenre.value,
+  decade: filterDecade.value,
+  length: filterLength.value,
+}));
 
 function showEverything() {
   filterStatus.value = "all";
   filterType.value = "all";
+  filterGenre.value = ANY;
+  filterDecade.value = ANY;
+  filterLength.value = ANY;
 }
 
 const sortKey = useViewChoice("library-sort", props.view.sort);
@@ -55,19 +80,46 @@ const typeOptions: ChipOption<ChoiceValue<"library-type">>[] = [
   { value: "show", label: "shows" },
 ];
 
-// Status counts follow the type filter, so each chip says what it would show.
-// An empty status is left out unless it is the one selected.
+// The counts of a filter follow the other filters, so each choice says what it would show.
+const countsOf = (facet: FilterFacet) =>
+  countValues(localEntries.value, filter.value, props.genres, facet);
+
 const statusOptions = computed<ChipOption<ChoiceValue<"library-status">>[]>(() => {
-  const ofType = localEntries.value.filter(
-    (e) => filterType.value === "all" || e.media.mediaType === filterType.value,
-  );
-  const statuses = LIBRARY_STATUSES.map((status) => ({
+  const { total, counts } = countsOf("status");
+  const statuses = LIBRARY_STATUSES.filter((status) => counts.has(status)).map((status) => ({
     value: status,
     status,
     label: statusLabel(status),
-    count: ofType.filter((e) => e.status === status).length,
-  })).filter((opt) => opt.count > 0 || opt.value === filterStatus.value);
-  return [{ value: "all", label: "any status", count: ofType.length }, ...statuses];
+    count: counts.get(status),
+  }));
+  return [{ value: "all", label: "any status", count: total }, ...statuses];
+});
+
+const genreOptions = computed<ChipOption[]>(() => {
+  const genres = [...countsOf("genre").counts].sort(([a], [b]) => a.localeCompare(b));
+  return [
+    { value: ANY, label: "any genre" },
+    ...genres.map(([value, count]) => ({ value, label: value.toLowerCase(), count })),
+  ];
+});
+
+const decadeOptions = computed<ChipOption[]>(() => {
+  const decades = [...countsOf("decade").counts].sort(([a], [b]) => b.localeCompare(a));
+  return [
+    { value: ANY, label: "any decade" },
+    ...decades.map(([value, count]) => ({ value, label: value, count })),
+  ];
+});
+
+const lengthOptions = computed<ChipOption[]>(() => {
+  const { counts } = countsOf("length");
+  return [
+    { value: ANY, label: "any length" },
+    ...FILM_LENGTHS.filter(({ value }) => counts.has(value)).map((length) => ({
+      ...length,
+      count: counts.get(length.value),
+    })),
+  ];
 });
 
 const statusOrder: Record<string, number> = {
@@ -79,16 +131,9 @@ const statusOrder: Record<string, number> = {
 };
 
 const filteredEntries = computed(() => {
-  let entries = localEntries.value;
+  const entries = filterLibrary(localEntries.value, filter.value, props.genres);
 
-  if (filterStatus.value !== "all") {
-    entries = entries.filter((e) => e.status === filterStatus.value);
-  }
-  if (filterType.value !== "all") {
-    entries = entries.filter((e) => e.media.mediaType === filterType.value);
-  }
-
-  return [...entries].sort((a, b) => {
+  return entries.sort((a, b) => {
     if (sortKey.value === "title") return a.media.title.localeCompare(b.media.title);
     if (sortKey.value === "rating") return (b.score100 ?? -1) - (a.score100 ?? -1);
     if (sortKey.value === "status")
@@ -101,7 +146,7 @@ const filteredEntries = computed(() => {
 // the page blank for seconds. 48 fills whole rows at every grid width.
 const PAGE_SIZE = 48;
 const shownCount = ref(PAGE_SIZE);
-watch([filterStatus, filterType, sortKey], () => {
+watch([filter, sortKey], () => {
   shownCount.value = PAGE_SIZE;
 });
 const shownEntries = computed(() => filteredEntries.value.slice(0, shownCount.value));
@@ -122,30 +167,37 @@ function onEntryUpdate(update: EntryUpdate) {
 <template>
   <section class="flex flex-col gap-5">
     <!-- Sort and layout arrange the list, so they sit with the heading; the filters
-         below decide what is in it. On a phone, sort joins the filters. -->
-    <div
-      class="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-2 gap-y-3 sm:(grid-cols-[minmax(0,1fr)_auto_auto] gap-x-4)"
-    >
+         below decide what is in it. -->
+    <div class="grid grid-cols-[minmax(0,1fr)_auto_auto] items-center gap-x-2 gap-y-3 sm:gap-x-4">
       <SectionTitle>
         library
         <span class="ml-1 text-fg-subtle">({{ filteredEntries.length }})</span>
       </SectionTitle>
-      <div class="col-start-2 row-start-2 flex items-center self-start gap-1.5 sm:row-start-1">
+      <div class="flex items-center gap-1.5">
         <span class="text-xs font-mono text-fg-subtle max-sm:hidden" aria-hidden="true">sort</span>
         <FilterChoice
           v-model="sortKey"
           label="sort by"
           icon="i-lucide:arrow-up-down"
+          icon-only
           :options="sortOptions"
         />
       </div>
-      <LayoutToggle
-        v-model="layout"
-        class="col-start-2 row-start-1 justify-self-end sm:col-start-3"
-      />
-      <FilterBar class="row-start-2 sm:col-span-3">
+      <LayoutToggle v-model="layout" />
+      <FilterBar class="col-span-3">
         <FilterChoice v-model="filterType" label="type" :options="typeOptions" />
         <FilterChoice v-model="filterStatus" label="status" :options="statusOptions" />
+        <div class="contents sm:(flex flex-wrap gap-2)">
+          <FilterChoice v-model="filterGenre" menu label="genre" :options="genreOptions" />
+          <FilterChoice v-model="filterDecade" menu label="decade" :options="decadeOptions" />
+          <FilterChoice
+            v-if="lengthOptions.length > 1"
+            v-model="filterLength"
+            menu
+            label="length"
+            :options="lengthOptions"
+          />
+        </div>
       </FilterBar>
     </div>
 
