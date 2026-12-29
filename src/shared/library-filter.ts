@@ -4,7 +4,7 @@ import type { LibraryStatus } from "./library-status";
 export const ANY = "all";
 
 /** What a filter reads of a title in the library. */
-export type FilterableEntry = {
+type FilterableEntry = {
   status: LibraryStatus;
   media: {
     id: string;
