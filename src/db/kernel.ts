@@ -1,4 +1,5 @@
 import { db } from "void/db";
+import type { SQLWrapper } from "drizzle-orm";
 import type { BatchItem } from "drizzle-orm/batch";
 import { chunk } from "@/shared/chunk";
 
@@ -8,6 +9,9 @@ import { chunk } from "@/shared/chunk";
 export const PARAM_CAP = 90;
 
 export type Statement = BatchItem<"sqlite">;
+
+/** A query for the ids of titles, to use inside another query. */
+export type TitleIds = SQLWrapper;
 
 // The caller's `build` owns the conflict clause.
 // The kernel owns only the chunk math.

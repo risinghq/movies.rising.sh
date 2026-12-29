@@ -34,7 +34,12 @@ export async function profileRecapPage(input: {
 
   const { profile, owner } = visible;
   const today = input.today ?? new Date();
-  const activityYears = await wrappedYearsForUser(visible.profile.id);
+
+  // Asked for together: a locked year is rare, and a wait for the years first is not.
+  const [activityYears, wrapped] = await Promise.all([
+    wrappedYearsForUser(profile.id),
+    getWrappedSummary(profile.id, { year, personLimit: input.personLimit }),
+  ]);
   const recapYears = buildRecapYears({ activityYears, profile, owner, today });
   const recap = recapYears.find((item) => item.year === year);
   if (!recap) return { kind: "not_found" };
@@ -46,10 +51,7 @@ export async function profileRecapPage(input: {
     year,
     recapAccess: recap.access,
     recapYears,
-    wrapped:
-      recap.access === "locked"
-        ? null
-        : await getWrappedSummary(profile.id, { year, personLimit: input.personLimit }),
+    wrapped: recap.access === "locked" ? null : wrapped,
   };
 }
 

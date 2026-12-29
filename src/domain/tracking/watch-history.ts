@@ -1,6 +1,7 @@
 import { and, eq, gte, isNotNull, lt, sql } from "drizzle-orm";
 import { db } from "void/db";
 import { libraryEntries, media, watchEvents } from "@schema";
+import type { TitleIds } from "@/db/kernel";
 import type { MediaType } from "@/domain/catalog/media";
 
 export type WatchHistoryRow = {
@@ -24,18 +25,33 @@ export type WatchHistoryRow = {
   voteCount: number | null;
 };
 
-// Dated plays only: every reader (heatmap, feed, recaps, mirror) places a play
-// in time, and an undated play has no place there.
-// Filters on local watch day (YYYY-MM-DD): `since` inclusive, `until` exclusive.
+// Local watch days (YYYY-MM-DD): `since` inclusive, `until` exclusive.
 // A year window is [`{year}-01-01`, `{year+1}-01-01`). Omit both for all-time.
+type WatchWindow = { since?: string; until?: string };
+
+// Every reader (heatmap, feed, recaps, mirror) places a play in time, and an
+// undated play has no place there.
+function datedPlays(userId: string, { since, until }: WatchWindow) {
+  return and(
+    eq(watchEvents.userId, userId),
+    isNotNull(watchEvents.watchedAt),
+    since ? gte(watchEvents.watchedOn, since) : undefined,
+    until ? lt(watchEvents.watchedOn, until) : undefined,
+  );
+}
+
+/** The titles of the dated plays, as a query for another query to use. */
+export function watchedTitles(userId: string, window: WatchWindow = {}): TitleIds {
+  return db
+    .select({ mediaId: watchEvents.mediaId })
+    .from(watchEvents)
+    .where(datedPlays(userId, window));
+}
+
 export async function listWatchHistory(
   userId: string,
-  window?: { since?: string; until?: string },
+  window: WatchWindow = {},
 ): Promise<WatchHistoryRow[]> {
-  const filters = [eq(watchEvents.userId, userId), isNotNull(watchEvents.watchedAt)];
-  if (window?.since) filters.push(gte(watchEvents.watchedOn, window.since));
-  if (window?.until) filters.push(lt(watchEvents.watchedOn, window.until));
-
   return db
     .select({
       id: watchEvents.id,
@@ -63,7 +79,7 @@ export async function listWatchHistory(
       libraryEntries,
       and(eq(libraryEntries.userId, userId), eq(libraryEntries.mediaId, watchEvents.mediaId)),
     )
-    .where(and(...filters));
+    .where(datedPlays(userId, window));
 }
 
 export async function listWatchYears(userId: string): Promise<number[]> {

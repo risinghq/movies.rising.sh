@@ -1,7 +1,7 @@
-import { and, asc, desc, eq, inArray, sql } from "drizzle-orm";
+import { and, asc, desc, eq, inArray, lte, sql } from "drizzle-orm";
 import { db } from "void/db";
 import { castCredits, crewCredits, people } from "@schema";
-import { insertChunks, PARAM_CAP, selectByIds, type Statement } from "@/db/kernel";
+import { insertChunks, PARAM_CAP, type Statement, type TitleIds } from "@/db/kernel";
 import { chunk } from "@/shared/chunk";
 import type { CastInput, CrewInput } from "@/shared/types/metadata";
 import type { MediaType } from "./media";
@@ -232,26 +232,54 @@ export async function listAllCrew(mediaId: string): Promise<CrewRow[]> {
     .orderBy(asc(crewCredits.department), desc(crewCredits.episodeCount), asc(crewCredits.job));
 }
 
-// Bulk reads for aggregation across a set of titles (the wrapped recap). Raw and
-// unordered; the caller ranks and limits per title.
-export async function castByMedia(mediaIds: readonly string[]): Promise<CastRow[]> {
-  return selectByIds(mediaIds, (batch) =>
-    db
-      .select(castColumns)
-      .from(castCredits)
-      .innerJoin(people, eq(castCredits.personId, people.id))
-      .where(inArray(castCredits.mediaId, batch)),
-  );
+// Bulk reads for the wrapped recap, unordered. A title lists hundreds of people and a year
+// holds hundreds of titles, so both leave out what the recap never shows.
+
+/** The first `perTitle` actors of each title. */
+export async function leadingCastByMedia(titles: TitleIds, perTitle: number): Promise<CastRow[]> {
+  const place = sql<number>`row_number() over (
+    partition by ${castCredits.mediaId}
+    order by ${castCredits.episodeCount} desc nulls last,
+      ${castCredits.billingOrder} asc nulls last,
+      ${castCredits.id}
+  )`;
+  const ranked = db
+    .select({
+      id: castCredits.id,
+      mediaId: castCredits.mediaId,
+      personId: castCredits.personId,
+      character: castCredits.character,
+      billingOrder: castCredits.billingOrder,
+      episodeCount: castCredits.episodeCount,
+      place: place.as("place"),
+    })
+    .from(castCredits)
+    .where(inArray(castCredits.mediaId, titles))
+    .as("ranked");
+
+  return db
+    .select({
+      id: ranked.id,
+      mediaId: ranked.mediaId,
+      personId: ranked.personId,
+      name: people.name,
+      slug: people.slug,
+      profilePath: people.profilePath,
+      character: ranked.character,
+      billingOrder: ranked.billingOrder,
+      episodeCount: ranked.episodeCount,
+    })
+    .from(ranked)
+    .innerJoin(people, eq(ranked.personId, people.id))
+    .where(lte(ranked.place, perTitle));
 }
 
-export async function crewByMedia(mediaIds: readonly string[]): Promise<CrewRow[]> {
-  return selectByIds(mediaIds, (batch) =>
-    db
-      .select(crewColumns)
-      .from(crewCredits)
-      .innerJoin(people, eq(crewCredits.personId, people.id))
-      .where(inArray(crewCredits.mediaId, batch)),
-  );
+export async function crewByMedia(titles: TitleIds, jobs: readonly string[]): Promise<CrewRow[]> {
+  return db
+    .select(crewColumns)
+    .from(crewCredits)
+    .innerJoin(people, eq(crewCredits.personId, people.id))
+    .where(and(inArray(crewCredits.mediaId, titles), inArray(crewCredits.job, [...jobs])));
 }
 
 // TMDB's department names, in the order a viewer looks for them: who made the

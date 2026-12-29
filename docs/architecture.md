@@ -98,7 +98,8 @@ of sleeping islands is fetched while the browser is idle.
 - A link is a document load, except between the tabs of a title. The speculation
   rules in [`render.ts`](../src/pages-runtime/render.ts) open the page ahead
   while the pointer rests on its link, so a `GET` page must change nothing.
-  Leave out the address of one that does.
+  Leave out the address of one that does. `data-open-now` on a link opens its
+  page at once: keep it for the one page a visitor goes to next.
 - The tabs of a title share all but their panel, so
   [`tabs.ts`](../src/pages-runtime/tabs.ts) changes only the `data-tab-panel`
   and keeps the header and its state. Each tab is still a page of its own: after

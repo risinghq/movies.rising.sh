@@ -6,6 +6,7 @@ import StoryFooter, { type StoryMode } from "@/components/wrapped/StoryFooter.vu
 import { beatsOf, buildStory } from "@/components/wrapped/story";
 import { preloadPictures } from "@/components/wrapped/story-pictures";
 import { firstSoundtrack, type SoundtrackClip } from "@/components/wrapped/story-music";
+import { leaveByLink, leaveStory, whenOpenedElsewhere } from "@/components/wrapped/story-exit";
 import { createSwipe, type SwipeStep } from "@/components/wrapped/story-swipe";
 import {
   playFinishSound,
@@ -155,7 +156,7 @@ const KEYS: Record<string, () => void> = {
   ArrowRight: goOn,
   ArrowLeft: () => go(index.value - 1),
   " ": goOn,
-  Escape: () => location.assign(props.overviewHref),
+  Escape: () => leaveStory(props.overviewHref),
 };
 
 function onKey(event: KeyboardEvent) {
@@ -166,7 +167,11 @@ function onKey(event: KeyboardEvent) {
   act();
 }
 
+// The year page is opened ahead when Back cannot show it.
+const opensYearAhead = ref(false);
+
 onMounted(() => {
+  whenOpenedElsewhere(props.overviewHref, () => (opensYearAhead.value = true));
   isStill.value = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   const start = slides.value.findIndex((item) => `#${item.id}` === location.hash);
@@ -228,7 +233,13 @@ onBeforeUnmount(() => {
       >
         <span :class="sound ? 'i-lucide:volume-2' : 'i-lucide:volume-x'" aria-hidden="true" />
       </button>
-      <a :href="props.overviewHref" class="control" aria-label="close the story">
+      <a
+        :href="props.overviewHref"
+        :data-open-now="opensYearAhead ? '' : null"
+        class="control"
+        aria-label="close the story"
+        @click="leaveByLink($event, props.overviewHref)"
+      >
         <span class="i-lucide:x" aria-hidden="true" />
       </a>
     </header>

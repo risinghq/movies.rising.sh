@@ -1,7 +1,7 @@
 import { asc, eq, inArray, sql } from "drizzle-orm";
 import { db } from "void/db";
 import { companies, genres, mediaCompanies, mediaGenres, mediaTitles } from "@schema";
-import { insertChunks, selectByIds, type Statement } from "@/db/kernel";
+import { insertChunks, type Statement, type TitleIds } from "@/db/kernel";
 import type { AltTitleInput, CompanyInput, GenreInput } from "@/shared/types/metadata";
 import type { CompanyKind } from "@/shared/company";
 
@@ -17,14 +17,22 @@ export function listMediaGenres(mediaId: string): Promise<GenreView[]> {
     .where(eq(mediaGenres.mediaId, mediaId));
 }
 
-export async function genresByMedia(mediaIds: readonly string[]): Promise<Map<string, string[]>> {
-  const rows = await selectByIds(mediaIds, (batch) =>
-    db
-      .select({ mediaId: mediaGenres.mediaId, genreName: genres.name })
-      .from(mediaGenres)
-      .innerJoin(genres, eq(mediaGenres.genreId, genres.id))
-      .where(inArray(mediaGenres.mediaId, batch)),
-  );
+/** Every genre the titles have between them. */
+export async function genreNames(titles: TitleIds): Promise<string[]> {
+  const rows = await db
+    .selectDistinct({ name: genres.name })
+    .from(mediaGenres)
+    .innerJoin(genres, eq(mediaGenres.genreId, genres.id))
+    .where(inArray(mediaGenres.mediaId, titles));
+  return rows.map(({ name }) => name);
+}
+
+export async function genresByMedia(titles: TitleIds): Promise<Map<string, string[]>> {
+  const rows = await db
+    .select({ mediaId: mediaGenres.mediaId, genreName: genres.name })
+    .from(mediaGenres)
+    .innerJoin(genres, eq(mediaGenres.genreId, genres.id))
+    .where(inArray(mediaGenres.mediaId, titles));
 
   const byMedia = new Map<string, string[]>();
   for (const row of rows) {

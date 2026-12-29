@@ -2,6 +2,10 @@ import { db } from "void/db";
 import { libraryEntries, media, watchEvents } from "@schema";
 import { userTable } from "@/db/auth-schema";
 import { toMediaId, type MediaTier, type MediaType } from "@/domain/catalog/media";
+import { mediaCreditsWrite } from "@/domain/catalog/credits";
+import { mediaGenresWrite } from "@/domain/catalog/metadata";
+import { personStubsWrite } from "@/domain/catalog/people";
+import { runBatch } from "@/db/kernel";
 import type { RatingSystem } from "@/domain/rating";
 import type { Visibility } from "@/shared/types/identity";
 
@@ -64,6 +68,62 @@ export async function addEntry(input: { userId: string; mediaId: string; score10
     createdAt: 0,
     updatedAt: 0,
   });
+}
+
+/** Credits name each person once per role: `cast` in billing order, `crew` by job. */
+export async function addDetails(input: {
+  mediaId: string;
+  genres?: string[];
+  cast?: string[];
+  crew?: Record<string, string>;
+}) {
+  const { mediaId, genres = [], cast = [], crew = {} } = input;
+  const names = [...new Set([...cast, ...Object.values(crew)])];
+
+  await runBatch(
+    personStubsWrite(
+      names.map((name) => ({
+        tmdbId: numberOf(name),
+        name,
+        profilePath: null,
+        gender: null,
+        knownForDepartment: null,
+        popularity: null,
+      })),
+    ),
+  );
+  await runBatch([
+    ...mediaGenresWrite(
+      mediaId,
+      genres.map((name) => ({ tmdbId: numberOf(name), name })),
+    ),
+    ...(await mediaCreditsWrite(
+      mediaId,
+      cast.map((name, billingOrder) => ({
+        creditId: `${mediaId}:cast:${name}`,
+        personTmdbId: numberOf(name),
+        character: null,
+        billingOrder,
+        episodeCount: null,
+      })),
+      Object.entries(crew).map(([job, name]) => ({
+        creditId: `${mediaId}:${job}:${name}`,
+        personTmdbId: numberOf(name),
+        department: job,
+        job,
+        episodeCount: null,
+      })),
+    )),
+  ]);
+}
+
+const numbers = new Map<string, number>();
+
+/** The same name gets the same number in every title. */
+function numberOf(name: string) {
+  const number = numbers.get(name) ?? numbers.size + 1;
+  numbers.set(name, number);
+  return number;
 }
 
 // A dated movie play at noon UTC on `watchedOn` (YYYY-MM-DD).
