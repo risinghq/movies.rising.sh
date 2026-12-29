@@ -36,12 +36,13 @@ function formatSplit({ formatBreakdown }: WrappedSummary) {
 }
 
 const details = computed(() => {
-  const { busiestDay, longestStreak } = props.wrapped;
+  const { busiestDay, longestStreak, watchDays } = props.wrapped;
   return [
     againstLastYear(props.wrapped),
     formatSplit(props.wrapped),
     longestStreak >= MIN_STREAK && `${longestStreak} days in a row at best.`,
-    busiestDay?.minutes &&
+    watchDays > 1 &&
+      busiestDay?.minutes &&
       `${formatHours(busiestDay.minutes)} on ${formatDay(busiestDay.date)} alone.`,
   ]
     .filter(Boolean)
@@ -62,7 +63,7 @@ const details = computed(() => {
         </h1>
         <div class="words">
           <p class="lead">{{ lead }}</p>
-          <p class="details">{{ details }}</p>
+          <p v-if="details" class="details">{{ details }}</p>
           <ButtonLink :href="storyHref" variant="primary">
             <span class="i-lucide:play size-3.5" aria-hidden="true" />
             play the story
@@ -117,9 +118,12 @@ const details = computed(() => {
   text-wrap: balance;
 }
 
+.words > :last-child {
+  margin-block-start: 0.75rem;
+}
+
 .details {
   max-inline-size: 60ch;
-  margin-block-end: 0.75rem;
   color: var(--fg-muted);
   font-size: 0.875rem;
   line-height: 1.6;
