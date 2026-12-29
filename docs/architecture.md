@@ -369,6 +369,14 @@ per statement, and 2 MB per row. The 30-second limit applies to a whole
 to `.values({})`; omitted keys become literals, while a passed `null` is still
 bound. `db.batch()` is one atomic transaction.
 
+## Export
+
+`GET /api/user/export` sends a member everything they recorded as one JSON file.
+[`src/read-models/library-export.ts`](../src/read-models/library-export.ts)
+builds it: each title that was filed, watched or favorited, with its TMDB and
+IMDb ids, score, note and every play, undated ones included. Raise `version`
+when a field changes its name or meaning.
+
 ## Imports
 
 An import moves another tracker's data into one user's library. It runs in four
