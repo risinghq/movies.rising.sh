@@ -7,6 +7,7 @@ import { loadMedia } from "@/services/media-hydration";
 import { listKeyCredits } from "@/domain/catalog/credits";
 import { nextAirings } from "@/domain/catalog/episodes";
 import { listMediaCompanies, listMediaGenres, listMediaTitles } from "@/domain/catalog/metadata";
+import { loadFilmSeries } from "@/read-models/film-series";
 import { loadFilmTalk } from "@/read-models/film-talk";
 
 export type Props = InferProps<typeof loader>;
@@ -19,13 +20,14 @@ export const loader = defineHandler(async (c) => {
 
   // Everything below needs only the media row and the viewer, so nothing waits
   // for another.
-  const [keyCredits, genres, companies, altTitles, talk, airings, { show, tracking }] =
+  const [keyCredits, genres, companies, altTitles, talk, series, airings, { show, tracking }] =
     await Promise.all([
       listKeyCredits(item.id, item.mediaType),
       listMediaGenres(item.id),
       listMediaCompanies(item.id),
       listMediaTitles(item.id),
       loadFilmTalk(item.id),
+      loadFilmSeries(item, user?.id ?? null),
       nextAirings(item.mediaType === "show" ? [item.id] : []),
       loadTitleView(user, item),
     ]);
@@ -37,6 +39,7 @@ export const loader = defineHandler(async (c) => {
     companies,
     altTitles,
     talk,
+    series,
     nextAiring: airings.get(item.id) ?? null,
     show,
     tracking,

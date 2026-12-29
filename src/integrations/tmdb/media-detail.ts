@@ -71,6 +71,7 @@ const MovieDetail = v.object({
   popularity: NullNum,
   genres: looseArray(Genre),
   production_companies: looseArray(Company),
+  belongs_to_collection: v.fallback(v.nullable(v.object({ id: Id })), null),
   credits: v.optional(v.object({ cast: looseArray(MovieCast), crew: looseArray(MovieCrew) }), {
     cast: [],
     crew: [],
@@ -252,6 +253,7 @@ export function parseMovieDetail(raw: unknown): MediaDetail {
     crew,
     titles: pickTitles(movie.translations, movie.original_language),
     seasonNumbers: [],
+    seriesTmdbId: movie.belongs_to_collection?.id ?? null,
   };
 }
 
@@ -342,5 +344,6 @@ export function parseShowDetail(raw: unknown): MediaDetail {
     seasonNumbers: show.seasons
       .map((s) => s.season_number)
       .filter((n): n is number => n !== null && n >= 1),
+    seriesTmdbId: null,
   };
 }

@@ -216,6 +216,12 @@ Media hydration has two tiers:
 2. Tier 2 fans out season episode runtime work through
    `queues/media-hydration.ts`.
 
+A film that belongs to a TMDB collection takes one more request in tier 1, for
+the films of that collection in release order. They are one `film_series` row,
+written only when TMDB changed it, and `media.series_tmdb_id` links each stored
+film to it. If that request fails, the film keeps the series it had
+(`src/services/media-hydration.ts`).
+
 Media loaders block only on a bare stub. The queue handles background hydration.
 [`crons/reconcile.ts`](../crons/reconcile.ts) runs every 15 minutes and enqueues
 a bounded stale, failed, or unhydrated backlog. Refreshing is not done per page

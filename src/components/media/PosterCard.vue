@@ -8,6 +8,8 @@ defineProps<{
   posterPath?: string | null;
   slug: string;
   seen?: boolean;
+  /** Never cuts the title, for films whose names differ only at the end. */
+  wholeTitle?: boolean;
 }>();
 </script>
 
@@ -25,7 +27,8 @@ defineProps<{
     </Poster>
     <div class="flex flex-1 flex-col gap-0.5 min-w-0">
       <span
-        class="font-mono text-xs leading-snug line-clamp-2 text-fg group-hover:text-accent transition-colors"
+        class="font-mono text-xs leading-snug text-fg group-hover:text-accent transition-colors"
+        :class="wholeTitle ? 'wrap-anywhere' : 'line-clamp-2'"
       >
         {{ title }}
       </span>

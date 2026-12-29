@@ -21,6 +21,7 @@ describe("TMDB detail parsing", () => {
       vote_count: 29000,
       popularity: 90,
       genres: [{ id: 18, name: "Drama" }],
+      belongs_to_collection: { id: 9, name: "Fight Collection" },
       production_companies: [{ id: 508, name: "Regency", logo_path: "", origin_country: "US" }],
       credits: {
         cast: [
@@ -118,6 +119,7 @@ describe("TMDB detail parsing", () => {
     ]);
     expect(detail.people.map((person) => person.tmdbId)).toEqual([819, 7467]);
     expect(detail.titles).toEqual([{ languageCode: "es", title: "El club de la pelea" }]);
+    expect(detail.seriesTmdbId).toBe(9);
   });
 
   it("caps TV cast by credit rows and keeps only hydrated people", () => {
