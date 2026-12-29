@@ -12,6 +12,9 @@ import { listWatchHistory } from "@/domain/tracking/watch-history";
 import { getUserSettings, getUserTimeZone } from "@/domain/user";
 import { findViewableProfile } from "./viewable-profile";
 
+/** The latest year is written in digits cut from its posters. */
+const YEAR_DIGITS = 4;
+
 type Cover = { posterPath: string | null; backdropPath: string | null };
 
 export type ProfilePageModel =
@@ -78,7 +81,10 @@ export async function profilePage(input: {
   const { stats, activity } = buildProfileActivity(library, history, today, finished, timeZone);
   const recapYears = buildRecapYears({ activityYears, profile, owner, today }).map((recap) => ({
     ...recap,
-    posters: yearPosters(history.filter(({ watchedOn }) => watchedOn.startsWith(`${recap.year}-`))),
+    posters: yearPosters(
+      history.filter(({ watchedOn }) => watchedOn.startsWith(`${recap.year}-`)),
+      YEAR_DIGITS,
+    ),
   }));
   const insights = owner
     ? buildMirror(history, await genresForHistory(history), entries, today.getTime())

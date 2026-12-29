@@ -24,6 +24,8 @@ const TOP_TITLE_LIMIT = 5;
 const TOP_GENRE_LIMIT = 6;
 const TOP_PERSON_LIMIT = 5;
 const PERSON_TITLE_LIMIT = 3;
+/** Enough for the wall of posters in the story. */
+const POSTER_LIMIT = 24;
 
 const DIRECTOR_JOBS = ["Director", "Creator"] as const;
 const CREW_JOBS = [
@@ -700,7 +702,7 @@ export function buildWrappedSummary(input: WrappedBuildInput, year: number): Wra
   }));
   summary.topTitles = finalizeTitles(titleStats.values());
   summary.favorites = yearFavorites([...titleStats.values()]);
-  summary.posters = yearPosters(input.watchRows);
+  summary.posters = yearPosters(input.watchRows, POSTER_LIMIT);
   summary.shape = buildShape([...titleStats.values()], dayStats);
   summary.topGenres = finalizeGenres(
     genreStats.values(),

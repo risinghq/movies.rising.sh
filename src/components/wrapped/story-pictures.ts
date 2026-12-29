@@ -29,6 +29,14 @@ export function posterPicture(posterPath: string): string {
   return tmdbImage(posterPath, "w342");
 }
 
+export function podiumPicture(posterPath: string): string {
+  return tmdbImage(posterPath, "w500");
+}
+
+export function wallPicture(posterPath: string): string {
+  return tmdbImage(posterPath, "w185");
+}
+
 export function guessPicture(image: string, show: StoryGuess["show"]): string {
   return show === "face" ? facePicture(image) : tmdbImage(image, "w500");
 }
@@ -42,8 +50,13 @@ function scenePictures(scene: StoryScene, isUpright: boolean): (string | null | 
       return scene.columns.map(({ film }) => columnPicture(film)?.[side]);
     case "person":
       return [scene.profilePath && facePicture(scene.profilePath)];
-    case "finale":
+    case "posters":
       return scene.posters.map(posterPicture);
+    case "podium":
+      return [
+        ...scene.ranks.map(({ film }) => film.posterPath && podiumPicture(film.posterPath)),
+        ...scene.wall.map(wallPicture),
+      ];
     default:
       return [];
   }

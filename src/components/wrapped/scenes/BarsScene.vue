@@ -80,7 +80,17 @@ const bars = computed(() => {
 @media (prefers-reduced-motion: no-preference) {
   .bar {
     transform-origin: bottom;
-    animation: grow 0.6s var(--ease-out) calc(var(--i) * 25ms) backwards;
+    animation: grow 0.6s var(--ease-out) calc(500ms + var(--i) * 110ms) backwards;
+  }
+
+  .count {
+    animation: show 0.4s var(--ease-out) var(--reveal) backwards;
+  }
+}
+
+@keyframes show {
+  from {
+    opacity: 0;
   }
 }
 

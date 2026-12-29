@@ -75,15 +75,26 @@ const picture = computed(() => {
   }
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .face {
-    animation: settle 6s var(--ease-out) both;
+/* On a short screen the words stand over the middle of the picture. */
+@media (orientation: portrait) and (height < 42rem) {
+  .person-scene::after {
+    background:
+      linear-gradient(to top, var(--surface) 25%, transparent 95%),
+      linear-gradient(to bottom, oklch(from var(--surface) l c h / 0.7), transparent 8rem);
   }
 }
 
-@keyframes settle {
+@media (prefers-reduced-motion: no-preference) {
+  .face {
+    animation: focus 1.4s var(--ease-out) var(--reveal) backwards;
+  }
+}
+
+/* A close-up nobody can name, until the lens finds it. */
+@keyframes focus {
   from {
-    transform: scale(1.06);
+    filter: blur(16px) brightness(0.6);
+    transform: scale(1.7);
   }
 }
 </style>

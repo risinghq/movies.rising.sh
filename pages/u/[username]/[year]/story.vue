@@ -15,6 +15,7 @@ const props = defineProps<Props>();
     wake="load"
     v-if="props.recapAccess !== 'locked' && props.wrapped && props.wrapped.totalWatchCount > 0"
     :wrapped="props.wrapped"
+    :display-name="props.profile.displayName"
     :overview-href="`/u/${props.profile.username}/${props.year}`"
     :share-url="
       props.profile.visibility === 'public'
