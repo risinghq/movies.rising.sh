@@ -76,7 +76,18 @@ export type MediaDetail = {
   crew: CrewInput[];
   titles: AltTitleInput[];
   seasonNumbers: number[];
+  /** The film series it belongs to. */
+  seriesTmdbId: number | null;
 };
+
+export type FilmSeriesFilm = {
+  tmdbId: number;
+  title: string;
+  posterPath: string | null;
+  releaseDate: string | null;
+};
+
+export type FilmSeriesInput = { tmdbId: number; name: string; films: FilmSeriesFilm[] };
 
 export type MediaDetailsRefreshMessage = { kind: "media-details"; mediaId: string };
 

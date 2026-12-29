@@ -1,7 +1,7 @@
 import { eq } from "drizzle-orm";
 import { db } from "void/db";
 import { beforeEach, describe, expect, it, vi } from "vite-plus/test";
-import { castCredits, media, people } from "@schema";
+import { castCredits, filmSeries, media, people } from "@schema";
 import { resetDb } from "@/test/d1";
 import { addMedia } from "@/test/fixtures";
 import type { MediaDetail } from "@/shared/types/metadata";
@@ -10,6 +10,7 @@ import { loadMedia, reconcileMediaDetails, runHydrationMessage } from "./media-h
 const tmdb = vi.hoisted(() => ({
   fetchMovieDetail: vi.fn<(tmdbId: number) => Promise<unknown>>(),
   fetchShowDetail: vi.fn<(tmdbId: number) => Promise<unknown>>(),
+  fetchFilmSeries: vi.fn<(tmdbId: number) => Promise<unknown>>(),
 }));
 vi.mock("@/integrations/tmdb", () => ({ ...tmdb, tmdbToken: () => "token" }));
 const catalog = vi.hoisted(() => ({
@@ -66,6 +67,7 @@ function detail(overrides: Partial<MediaDetail>): MediaDetail {
     crew: [],
     titles: [],
     seasonNumbers: [],
+    seriesTmdbId: null,
     ...overrides,
   };
 }
@@ -143,6 +145,41 @@ describe("media details refresh", () => {
     ]);
     expect(credits.find((c) => c.id === "a")?.updatedAt).toBe(1);
     expect(credits.find((c) => c.id === "b")?.updatedAt).not.toBe(1);
+  });
+});
+
+describe("film series", () => {
+  beforeEach(resetDb);
+
+  const film = (tmdbId: number) => ({
+    tmdbId,
+    title: `Film ${tmdbId}`,
+    posterPath: null,
+    releaseDate: null,
+  });
+  const series = { tmdbId: 9, name: "Saga", films: [film(1), film(2), film(3)] };
+
+  async function seriesOfFilms() {
+    const rows = await db.select().from(media).orderBy(media.tmdbId);
+    return rows.map((row) => row.seriesTmdbId);
+  }
+
+  it("links every stored film, keeps them when TMDB fails, and lets one leave", async () => {
+    const first = await addMedia({ tmdbId: 1 });
+    await addMedia({ tmdbId: 2, tier: "known" });
+    await addMedia({ tmdbId: 4 });
+
+    tmdb.fetchFilmSeries.mockResolvedValue(series);
+    await refresh(first, detail({ seriesTmdbId: 9 }));
+    expect(await db.select().from(filmSeries)).toEqual([series]);
+    expect(await seriesOfFilms()).toEqual([9, 9, null]);
+
+    tmdb.fetchFilmSeries.mockRejectedValue(new Error("down"));
+    await refresh(first, detail({ seriesTmdbId: 9 }));
+    expect(await seriesOfFilms()).toEqual([9, 9, null]);
+
+    await refresh(first, detail({ seriesTmdbId: null }));
+    expect(await seriesOfFilms()).toEqual([null, 9, null]);
   });
 });
 

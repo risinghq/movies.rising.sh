@@ -1,6 +1,7 @@
 import { queues } from "void/queues";
 import { logger } from "void/log";
 import {
+  fetchFilmSeries,
   fetchMovieDetail,
   fetchSeasonEpisodes,
   fetchShowDetail,
@@ -15,6 +16,7 @@ import {
   promoteMedia,
   type MediaRecord,
 } from "@/domain/catalog/media";
+import { filmSeriesWrite, leaveFilmSeriesWrite } from "@/domain/catalog/film-series";
 import { personStubsWrite } from "@/domain/catalog/people";
 import { mediaCreditsWrite } from "@/domain/catalog/credits";
 import { mediaCompaniesWrite, mediaGenresWrite, mediaTitlesWrite } from "@/domain/catalog/metadata";
@@ -67,11 +69,13 @@ async function hydrateMediaDetails(item: MediaRecord): Promise<HydrationOutcome>
   const detail = fetched.value;
   const digest = await contentDigest(relationsOf(detail));
   const unchanged = digest === item.detailsDigest;
+  const seriesWrites = await filmSeriesWrites(item, detail.seriesTmdbId);
   const written = await attempt(
     (async () =>
       runBatch([
         ...mediaScalarsWrite(item.id, detail.scalars, digest),
         ...(unchanged ? [] : await relationWrites(item.id, detail)),
+        ...seriesWrites,
       ]))(),
     (cause): HydrationError => ({ kind: "persistence_failed", cause }),
   );
@@ -90,6 +94,20 @@ async function hydrateMediaDetails(item: MediaRecord): Promise<HydrationOutcome>
     });
   }
   return { ok: true, skipped: false };
+}
+
+// The series is a second fetch. When it fails the title keeps the series it has,
+// and its next refresh asks again.
+async function filmSeriesWrites(
+  item: MediaRecord,
+  seriesTmdbId: number | null,
+): Promise<Statement[]> {
+  if (seriesTmdbId === null) return leaveFilmSeriesWrite(item.id);
+
+  const series = await attempt(fetchFilmSeries(seriesTmdbId), (cause) => cause);
+  if (series.ok) return filmSeriesWrite(series.value);
+  logger.warn("film series fetch failed", { mediaId: item.id, cause: series.error });
+  return [];
 }
 
 // Everything a title links to. Person popularity drifts between fetches and a

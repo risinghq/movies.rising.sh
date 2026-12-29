@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import type { Props } from "./index.server";
+import FilmSeries from "@/components/media/FilmSeries.vue";
 import TitleDetails from "@/components/media/TitleDetails.vue";
 import TitlePage from "@/components/media/TitlePage.vue";
 import PostFilms from "@/components/voices/PostFilms.vue";
@@ -32,6 +33,8 @@ defineProps<Props>();
           :film="{ slug: media.slug, title: media.title, posterPath: media.posterPath }"
         />
       </div>
+
+      <FilmSeries v-if="series" :series="series" />
 
       <!-- Without a season to show, it asks for the episodes at once. -->
       <Island

@@ -5,6 +5,7 @@ import type { MediaStatus } from "@/shared/media-status";
 import type { LibraryStatus } from "@/shared/library-status";
 import type { ImportSource, ImportState } from "@/shared/import";
 import type { UsageEvent, UsagePlace } from "@/shared/usage";
+import type { FilmSeriesFilm } from "@/shared/types/metadata";
 import type { QuotedPerson, QuoteLine, TextPart, VoiceKind, VoicePerson } from "@/shared/voices";
 
 export const media = sqliteTable(
@@ -40,6 +41,7 @@ export const media = sqliteTable(
     episodesHydratedAt: integer("episodes_hydrated_at"),
     episodesError: text("episodes_error"),
     episodesDigest: text("episodes_digest"),
+    seriesTmdbId: integer("series_tmdb_id"),
     createdAt: integer("created_at").notNull(),
     updatedAt: integer("updated_at").notNull(),
   },
@@ -206,6 +208,14 @@ export const mediaTitles = sqliteTable(
   },
   (t) => [uniqueIndex("uq_media_title_lang").on(t.mediaId, t.languageCode)],
 );
+
+// The films are stored whole, in release order, because the catalogue does not
+// hold every film of a series.
+export const filmSeries = sqliteTable("film_series", {
+  tmdbId: integer("tmdb_id").primaryKey(),
+  name: text("name").notNull(),
+  films: text("films", { mode: "json" }).$type<FilmSeriesFilm[]>().notNull(),
+});
 
 // Immutable behavior log. Movies store null season/episode. Shows store episode
 // identity by [seasonNumber, episodeNumber]. Progress is derived from this log.
