@@ -43,7 +43,7 @@ const loudness = computed(() =>
 </script>
 
 <template>
-  <div class="flex flex-col gap-3">
+  <div class="spoken-quote flex flex-col gap-3">
     <SpeakerFaces :lines="quote.lines" :spoken-line="spokenLine" :loudness="loudness" />
 
     <slot name="controls" />
@@ -70,10 +70,15 @@ const loudness = computed(() =>
 </template>
 
 <style scoped>
+/* The words take their size from this width. */
+.spoken-quote {
+  container-type: inline-size;
+}
+
 .words {
   display: grid;
-  /* The most lines that a phrase takes. */
-  min-block-size: calc(var(--phrase-lines, 2) * 1.3 * var(--phrase-size, 1.5rem));
+  /* The two rows of a phrase. */
+  min-block-size: calc(2 * 1.3 * min(var(--phrase-size, 1.5rem), 100cqi / 15));
 }
 
 .words > * {

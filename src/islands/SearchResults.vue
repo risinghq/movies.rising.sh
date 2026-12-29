@@ -70,7 +70,7 @@ function fromLocal(r: LocalResult): SearchItem {
     voteAverage: r.voteAverage ?? null,
     slug: r.slug ?? null,
     media: r.id,
-    tracked: r.inLibrary,
+    status: r.libraryStatus,
   };
 }
 
@@ -84,7 +84,7 @@ function fromRemote(r: RemoteResult): SearchItem {
     voteAverage: r.voteAverage,
     slug: r.slug,
     media: r,
-    tracked: r.inLibrary,
+    status: r.libraryStatus,
   };
 }
 

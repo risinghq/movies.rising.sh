@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vite-plus/test";
-import { lastStarted, loudnessAt, mainText, openingOf, phrasesOf } from "./spoken-words";
+import { lastStarted, loudnessAt, mainText, openingOf, phrasesOf, rowsOf } from "./spoken-words";
 
 /** A line whose words start one second apart. */
 function line(text: string) {
@@ -18,18 +18,28 @@ describe("phrasesOf", () => {
   });
 
   it("splits a long clause before a joining word", () => {
-    expect(phraseTexts("uno dos tres cuatro cinco seis siete ocho que diez once doce")).toEqual([
-      "uno dos tres cuatro cinco seis siete ocho",
-      "que diez once doce",
-    ]);
+    expect(
+      phraseTexts("uno dos tres cuatro cinco seis siete ocho que diez once doce trece"),
+    ).toEqual(["uno dos tres cuatro cinco seis siete ocho", "que diez once doce trece"]);
+  });
+
+  it("sets a remark in one row, and every phrase of a longer line in two", () => {
+    const talk =
+      "Bueno, a ver. Yo creo que es una película que se tiene que ver en el cine, sin duda. " +
+      "Me gustó. Y además la música es de las mejores que ha hecho este hombre en su vida.";
+
+    expect(phrasesOf([line("Es una maravilla.")])[0].turnsAt).toBe(null);
+    const turns = phrasesOf([line(talk)]).map((phrase) => phrase.turnsAt);
+    expect(turns.length).toBeGreaterThan(2);
+    expect(turns).not.toContain(null);
   });
 
   it("keeps a phrase to two short lines, and leaves no word on its own", () => {
     const long = "extraordinariamente cinematográfica interpretación protagonista de una actriz";
 
     expect(phraseTexts(long)).toEqual([
-      "extraordinariamente cinematográfica interpretación",
-      "protagonista de una actriz",
+      "extraordinariamente cinematográfica",
+      "interpretación protagonista de una actriz",
     ]);
   });
 
@@ -74,6 +84,15 @@ describe("openingOf", () => {
 
   it("gives a short text whole", () => {
     expect(openingOf("Es una maravilla.")).toBe("Es una maravilla.");
+  });
+});
+
+describe("rowsOf", () => {
+  it("turns where the two rows are most even", () => {
+    expect(rowsOf("Es la mejor película que he visto nunca.")).toEqual([
+      "Es la mejor película",
+      "que he visto nunca.",
+    ]);
   });
 });
 

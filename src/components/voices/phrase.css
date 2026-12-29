@@ -1,0 +1,12 @@
+/* A quote's words, resting or spoken: one or two rows that always fit their stage.
+   The stage is the nearest container; a row holds 28 letters, about 15em. */
+.phrase {
+  font-family: var(--font-sans, sans-serif);
+  font-size: min(var(--phrase-size, 1.5rem), 100cqi / 15);
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+.phrase-row {
+  display: block;
+}

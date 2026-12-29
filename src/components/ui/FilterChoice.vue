@@ -1,5 +1,6 @@
 <script setup lang="ts" generic="T extends string">
 import { computed } from "vue";
+import StatusMark from "@/components/media/StatusMark.vue";
 import ChipGroup, { type ChipOption } from "./ChipGroup.vue";
 
 /** One filter: a menu on a phone, where chips would not fit, and chips on a wider screen. */
@@ -22,6 +23,7 @@ const menuText = (option: ChipOption<T>) =>
   <div class="min-w-0">
     <div class="menu flex sm:hidden">
       <span v-if="icon" :class="icon" class="size-3.5 shrink-0 text-fg-subtle" aria-hidden="true" />
+      <StatusMark v-if="picked?.status" :status="picked.status" captioned />
       <span class="truncate" aria-hidden="true">{{ picked?.label }}</span>
       <span class="i-lucide:chevron-down size-3.5 shrink-0 text-fg-subtle" aria-hidden="true" />
       <select v-model="model" :aria-label="label">

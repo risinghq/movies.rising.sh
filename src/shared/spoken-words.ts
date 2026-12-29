@@ -5,15 +5,18 @@ export type Phrase = {
   /** The line's place in the clip. */
   line: number;
   words: string[];
+  /** Where the second row starts, or null for a remark of one row. */
+  turnsAt: number | null;
   starts: number[];
 };
 
 type TimedLine = { text: string; starts: readonly number[] };
 
-// Two lines on a narrow card.
-const LONGEST_PHRASE_TEXT = 56;
-const CLAUSE_PHRASE = 8;
-const SHORT_PHRASE = 4;
+// In letters. A remark that fits one row takes one. Anything longer is set in two rows,
+// phrase after phrase, so the words keep one shape for as long as someone talks.
+const LONGEST_ROW = 28;
+const COMFORTABLE_PHRASE = 38;
+const SCRAP = 22;
 // Spanish words that open a clause, so a phrase can end before one.
 const JOINING_WORDS = new Set(["y", "pero", "que", "porque", "como", "cuando", "donde"]);
 // Words that belong to the one after them, so a full phrase does not end on one.
@@ -35,50 +38,87 @@ export function wordsOf(text: string): string[] {
   return text.split(/\s+/).filter(Boolean);
 }
 
-function fitsPhrase(words: readonly string[]): boolean {
-  return words.join(" ").length <= LONGEST_PHRASE_TEXT;
+const lengthOf = (words: readonly string[]) => words.join(" ").length;
+
+const isRemark = (words: readonly string[]) => lengthOf(words) <= LONGEST_ROW;
+
+/** The best place to turn into a second row, or null where two rows cannot hold it. */
+function turnOf(words: readonly string[]): number | null {
+  let best: { turn: number; cost: number } | null = null;
+  for (let turn = 1; turn < words.length; turn += 1) {
+    const [top, foot] = [lengthOf(words.slice(0, turn)), lengthOf(words.slice(turn))];
+    if (Math.max(top, foot) > LONGEST_ROW) continue;
+    const cost = Math.abs(top - foot) + stopCost(words[turn - 1], words[turn]) / 4;
+    if (!best || cost < best.cost) best = { turn, cost };
+  }
+  return best?.turn ?? null;
 }
 
-/** How many of the words, from the first, one phrase can take. */
-function mostWords(words: readonly string[]): number {
-  if (fitsPhrase(words)) return words.length;
-  const fitting = words.findIndex((_, index) => !fitsPhrase(words.slice(0, index + 1)));
-  const lastStrong = words.slice(0, fitting).findLastIndex((word) => !LEANING_WORDS.has(word));
-  return Math.max(1, lastStrong + 1);
+function fitsPhrase(words: readonly string[]): boolean {
+  return isRemark(words) || turnOf(words) !== null;
+}
+
+/** A text no longer than a phrase, as the one or two rows it is set in. */
+export function rowsOf(text: string): string[] {
+  const words = wordsOf(text);
+  const turn = isRemark(words) ? null : turnOf(words);
+  if (turn === null) return [text];
+  return [words.slice(0, turn).join(" "), words.slice(turn).join(" ")];
 }
 
 /** The start of a text, as long as a phrase may be. */
 export function openingOf(text: string): string {
   const words = wordsOf(text);
   if (fitsPhrase(words)) return text;
-  const opening = words.slice(0, mostWords(words)).join(" ");
+
+  const cutAfter = (index: number) => [...words.slice(0, index), `${words[index]}…`];
+  const tooLong = words.findIndex((_, index) => !fitsPhrase(cutAfter(index)));
+  const lastStrong = words.slice(0, tooLong).findLastIndex((word) => !LEANING_WORDS.has(word));
+  const opening = words.slice(0, Math.max(1, lastStrong + 1)).join(" ");
   return `${opening.replace(/[.,;:…]+$/, "")}…`;
 }
 
-/** Whether the phrase that opens at `first` ends with the word at `index`. */
-function endsPhrase(words: readonly string[], first: number, index: number): boolean {
-  const length = index - first + 1;
-  const wordsLeft = words.length - index - 1;
-  if (wordsLeft === 0) return true;
-  if (length >= mostWords(words.slice(first))) return true;
-  // Ends early when the rest would not fit, so no word is left on its own.
-  if (wordsLeft === SHORT_PHRASE && !fitsPhrase(words.slice(first))) return true;
-  if (length < SHORT_PHRASE || wordsLeft < SHORT_PHRASE) return false;
-  if (/[.!?…:»,]$/.test(words[index])) return true;
-  return length >= CLAUSE_PHRASE && JOINING_WORDS.has(words[index + 1]);
+/** How badly a phrase or a row reads when it stops between these two words. */
+function stopCost(last: string, next: string | undefined): number {
+  if (next === undefined || /[.!?…]$/.test(last)) return 0;
+  if (/[:;»,]$/.test(last)) return 10;
+  if (LEANING_WORDS.has(last.toLowerCase())) return 100;
+  return JOINING_WORDS.has(next) ? 15 : 40;
+}
+
+/** A phrase costs something in itself, so a line has few, and more when it is short. */
+function phraseCost(words: readonly string[], next: string | undefined): number {
+  const length = lengthOf(words);
+  const shortness = Math.max(0, COMFORTABLE_PHRASE - length) + (length < SCRAP ? 200 : 0);
+  return 25 + shortness + stopCost(words[words.length - 1], next);
+}
+
+/** Where each phrase of a long line ends, chosen for the line as a whole. */
+function phraseEnds(words: readonly string[]): number[] {
+  const best: { cost: number; ends: number[] }[] = [{ cost: 0, ends: [] }];
+  for (let end = 1; end <= words.length; end += 1) {
+    for (let first = end - 1; first >= 0; first -= 1) {
+      const phrase = words.slice(first, end);
+      if (phrase.length > 1 && !fitsPhrase(phrase)) break;
+      const cost = best[first].cost + phraseCost(phrase, words[end]);
+      if (!best[end] || cost < best[end].cost) {
+        best[end] = { cost, ends: [...best[first].ends, end] };
+      }
+    }
+  }
+  return best[words.length].ends;
 }
 
 function linePhrases({ text, starts }: TimedLine, line: number): Phrase[] {
   const words = wordsOf(text);
-  const phrases: Phrase[] = [];
-  let first = 0;
-  for (let index = 0; index < words.length; index += 1) {
-    if (!endsPhrase(words, first, index)) continue;
-    const next = index + 1;
-    phrases.push({ line, words: words.slice(first, next), starts: starts.slice(first, next) });
-    first = next;
-  }
-  return phrases;
+  if (isRemark(words)) return [{ line, words, turnsAt: null, starts: [...starts] }];
+
+  const ends = phraseEnds(words);
+  return ends.map((end, index) => {
+    const first = index === 0 ? 0 : ends[index - 1];
+    const phrase = words.slice(first, end);
+    return { line, words: phrase, turnsAt: turnOf(phrase), starts: starts.slice(first, end) };
+  });
 }
 
 export function phrasesOf(lines: readonly TimedLine[]): Phrase[] {

@@ -5,7 +5,7 @@ import {
   type MediaType,
   upsertMediaFromTmdb,
 } from "@/domain/catalog/media";
-import { libraryMediaIds } from "@/domain/tracking/library-entries";
+import { libraryStatuses } from "@/domain/tracking/library-entries";
 import {
   fetchTmdbShowTotals,
   fetchTmdbTitle,
@@ -16,16 +16,20 @@ import {
 } from "@/integrations/tmdb";
 import { attempt, err, ok, type Result } from "@/result";
 import type { TrackingError } from "@/domain/errors";
+import type { LibraryStatus } from "@/shared/library-status";
 import type { MediaRef } from "@/shared/tracking";
 
 export type MediaSearchResult = TmdbMediaResult & {
   cachedMediaId: string | null;
 };
 
+/** What a title is to the member who looks; null outside their library. */
+export type InLibrary = { libraryStatus: LibraryStatus | null };
+
 export type CatalogSearch = {
   remoteEnabled: boolean;
-  local: Array<MediaRecord & { inLibrary: boolean }>;
-  remote: Array<MediaSearchResult & { inLibrary: boolean }>;
+  local: Array<MediaRecord & InLibrary>;
+  remote: Array<MediaSearchResult & InLibrary>;
   /** TMDB people matching the query; each slug opens /person/{slug}. */
   people: TmdbPersonResult[];
 };
@@ -51,23 +55,20 @@ export async function searchCatalog(input: {
     remote.map((item) => ({ mediaType: item.mediaType, tmdbId: item.tmdbId })),
   );
   const cachedMap = new Map(cachedRows.map((row) => [`${row.mediaType}:${row.tmdbId}`, row.id]));
-  const inLibrary = input.userId
-    ? await libraryMediaIds(input.userId, [
+  const statuses = input.userId
+    ? await libraryStatuses(input.userId, [
         ...local.map((row) => row.id),
         ...cachedRows.map((row) => row.id),
       ])
-    : new Set<string>();
+    : null;
+  const statusOf = (mediaId: string | null) => (mediaId && statuses?.get(mediaId)) || null;
 
   return {
     remoteEnabled,
-    local: local.map((row) => ({ ...row, inLibrary: inLibrary.has(row.id) })),
+    local: local.map((row) => ({ ...row, libraryStatus: statusOf(row.id) })),
     remote: remote.map((item) => {
       const cachedMediaId = cachedMap.get(`${item.mediaType}:${item.tmdbId}`) ?? null;
-      return {
-        ...item,
-        cachedMediaId,
-        inLibrary: cachedMediaId !== null && inLibrary.has(cachedMediaId),
-      };
+      return { ...item, cachedMediaId, libraryStatus: statusOf(cachedMediaId) };
     }),
     people,
   };

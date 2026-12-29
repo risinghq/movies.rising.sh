@@ -4,34 +4,41 @@ import { notify } from "@/composables/notify";
 import { addToPlan, logWatch, removeFromLibrary } from "@/composables/useMediaActions";
 import { reportTrackingError } from "@/composables/trackingError";
 import { countFilmAdded } from "@/composables/usageCounts";
+import type { LibraryStatus } from "@/shared/library-status";
 import type { MediaRef } from "@/shared/tracking";
 
-const LOG = {
+type ResultAction = {
+  label: string;
+  /** What the title is once the action is done. */
+  becomes: LibraryStatus;
+  success: string;
+  icon: string;
+  run: typeof addToPlan;
+};
+
+const LOG: ResultAction = {
   label: "watched",
-  done: "watched",
+  becomes: "completed",
   success: "watch logged",
   icon: "i-lucide:eye",
   run: logWatch,
 };
 
-const ADD = {
+const ADD: ResultAction = {
   label: "add",
-  done: "added",
+  becomes: "planned",
   success: "added to your library",
   icon: "i-lucide:plus",
   run: addToPlan,
 };
 
-type ResultAction = typeof LOG;
-
 export function useResultAction(args: {
   media: MediaRef;
   mediaType: "movie" | "show";
-  tracked?: boolean;
-  trackedLabel?: string;
+  status: LibraryStatus | null;
 }) {
-  const state = ref<"idle" | "saving" | "done">(args.tracked ? "done" : "idle");
-  const doneLabel = ref(args.tracked ? (args.trackedLabel ?? "saved") : "");
+  const current = ref(args.status);
+  const saving = ref(false);
 
   /** The one action of a place with room for a single button. */
   const action = computed(() => (args.mediaType === "movie" ? LOG : ADD));
@@ -39,32 +46,31 @@ export function useResultAction(args: {
   async function undo() {
     const result = await removeFromLibrary(args.media);
     if (!result.ok) {
-      reportTrackingError(result.error ?? "failed");
+      reportTrackingError(result.error);
       return;
     }
-    state.value = "idle";
-    doneLabel.value = "";
+    current.value = null;
     void notify("info", "removed from your library");
   }
 
   async function perform(chosen: ResultAction) {
-    if (state.value !== "idle") return;
-    state.value = "saving";
+    if (saving.value || current.value) return;
+    saving.value = true;
     const result = await chosen.run(args.media);
-    if (result.ok) {
-      state.value = "done";
-      doneLabel.value = chosen.done;
-      countFilmAdded();
-      void notify("success", chosen.success, { action: { label: "undo", onAction: undo } });
+    saving.value = false;
+    if (!result.ok) {
+      reportTrackingError(result.error);
       return;
     }
-    state.value = "idle";
-    reportTrackingError(result.error ?? "failed");
+    current.value = chosen.becomes;
+    countFilmAdded();
+    void notify("success", chosen.success, { action: { label: "undo", onAction: undo } });
   }
 
   return {
-    state,
-    doneLabel,
+    /** What the title is to the member now; null outside the library. */
+    current,
+    saving,
     action,
     act: () => perform(action.value),
     add: () => perform(ADD),

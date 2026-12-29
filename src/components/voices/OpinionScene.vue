@@ -63,8 +63,7 @@ defineExpose({ play: () => stage.value?.play() });
 <style scoped>
 .opinion {
   --face-size: 3rem;
-  --phrase-lines: 3;
-  --phrase-size: 1.625rem;
+  --phrase-size: 2.5rem;
   --unsaid: oklch(0.72 0 0);
 
   display: flex;
@@ -101,17 +100,12 @@ defineExpose({ play: () => stage.value?.play() });
   margin: 0;
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 4;
-  font-size: var(--phrase-size);
+  font-size: clamp(1.375rem, 0.75rem + 3vw, 2.5rem);
   font-weight: 500;
   line-height: 1.3;
 }
 
 @media (width >= 48rem) {
-  .opinion {
-    --phrase-lines: 2;
-    --phrase-size: 2.5rem;
-  }
-
   .source {
     min-block-size: 1.75rem;
   }

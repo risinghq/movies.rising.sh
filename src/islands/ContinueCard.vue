@@ -2,8 +2,10 @@
 import { computed, ref } from "vue";
 import CardAction from "@/components/media/CardAction.vue";
 import MediaCard from "@/components/media/MediaCard.vue";
-import TrackedMark from "@/components/media/TrackedMark.vue";
-import { logWatch } from "@/composables/useMediaActions";
+import StatusMark from "@/components/media/StatusMark.vue";
+import { notify } from "@/composables/notify";
+import { reportTrackingError } from "@/composables/trackingError";
+import { logWatch, undoWatch } from "@/composables/useMediaActions";
 
 const props = defineProps<{
   mediaId: string;
@@ -35,14 +37,30 @@ const atEnd = computed(
 async function bump() {
   if (saving.value) return;
   saving.value = true;
-  if (props.mediaType === "show") count.value += 1;
+  move(1);
   const result = await logWatch(props.mediaId);
   saving.value = false;
   if (!result.ok) {
-    if (props.mediaType === "show") count.value -= 1;
+    move(-1);
+    reportTrackingError(result.error);
     return;
   }
-  if (props.mediaType === "movie") completed.value = true;
+
+  const { watchId } = result;
+  void notify("success", `${props.title}: ${progress.value ?? "watched"}`, {
+    action: watchId ? { label: "undo", onAction: () => takeBack(watchId) } : undefined,
+  });
+}
+
+async function takeBack(watchId: string) {
+  const result = await undoWatch(props.mediaId, watchId);
+  if (result.ok) move(-1);
+  else reportTrackingError(result.error);
+}
+
+function move(plays: 1 | -1) {
+  if (props.mediaType === "show") count.value += plays;
+  else completed.value = plays === 1;
 }
 </script>
 
@@ -61,7 +79,7 @@ async function bump() {
     </template>
 
     <template #action>
-      <TrackedMark v-if="completed" label="watched" />
+      <StatusMark v-if="completed" status="completed" />
       <CardAction
         v-else
         :icon="mediaType === 'show' ? 'i-lucide:plus' : 'i-lucide:eye'"

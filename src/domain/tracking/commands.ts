@@ -26,6 +26,9 @@ import { episodeKey, type EpisodeRef } from "@/shared/tracking";
 
 export type WatchOutcome = { entry: LibraryEntryRecord; watchedEpisodeCount: number };
 
+/** The id of the play lets the user take that one back. */
+type LoggedWatch = WatchOutcome & { watchId: string };
+
 async function resolveInstant(userId: string, watchedAt?: number): Promise<WatchInstant> {
   const timeZone = await getUserTimeZone(userId);
   return instantFor(watchedAt ?? Date.now(), timeZone);
@@ -117,7 +120,7 @@ export async function recordWatch(
   mediaId: string,
   episode?: EpisodeRef,
   watchedAt?: number,
-): Promise<Result<WatchOutcome, TrackingError>> {
+): Promise<Result<LoggedWatch, TrackingError>> {
   const media = await findMedia(mediaId);
   if (!media.ok) return media;
   if (episode && media.value.mediaType !== "show") return err(notAShow(media.value));
@@ -131,7 +134,7 @@ export async function recordWatch(
     const event = buildWatchEvent(userId, media.value, instant, null);
     const written = await write([entryWrite, watchEventInsertWrite(event)]);
     if (!written.ok) return written;
-    return ok({ entry, watchedEpisodeCount: 1 });
+    return ok({ entry, watchedEpisodeCount: 1, watchId: event.id });
   }
 
   // Load refs once: derive pre-write progress to pick the next episode, then
@@ -150,7 +153,7 @@ export async function recordWatch(
   const event = buildWatchEvent(userId, media.value, instant, picked.value);
   const written = await write([entryWrite, watchEventInsertWrite(event)]);
   if (!written.ok) return written;
-  return ok({ entry, watchedEpisodeCount: after.watchedEpisodeCount });
+  return ok({ entry, watchedEpisodeCount: after.watchedEpisodeCount, watchId: event.id });
 }
 
 export async function unwatchEpisode(
@@ -180,6 +183,40 @@ export async function unwatchEpisode(
   ]);
   if (!removed.ok) return removed;
 
+  const { watched, aired, provisionalCount } = await loadShowEpisodes(userId, mediaId);
+  const after = deriveShowProgress(watched, aired, provisionalCount);
+  return ok({ entry, watchedEpisodeCount: after.watchedEpisodeCount });
+}
+
+/** Takes back one play. A play that is already gone leaves everything as it is. */
+export async function undoWatch(
+  userId: string,
+  mediaId: string,
+  watchId: string,
+): Promise<Result<WatchOutcome, TrackingError>> {
+  const media = await findMedia(mediaId);
+  if (!media.ok) return media;
+  const prev = await findEntry(userId, mediaId);
+  if (!prev.ok) return prev;
+
+  const removed = await write([
+    db
+      .delete(watchEvents)
+      .where(
+        and(
+          eq(watchEvents.id, watchId),
+          eq(watchEvents.userId, userId),
+          eq(watchEvents.mediaId, mediaId),
+        ),
+      ),
+  ]);
+  if (!removed.ok) return removed;
+
+  const entry = prev.value ?? buildEntry(userId, mediaId, null, {});
+  if (media.value.mediaType === "movie") {
+    const stillWatched = await hasWatch(userId, mediaId);
+    return ok({ entry, watchedEpisodeCount: Number(stillWatched) });
+  }
   const { watched, aired, provisionalCount } = await loadShowEpisodes(userId, mediaId);
   const after = deriveShowProgress(watched, aired, provisionalCount);
   return ok({ entry, watchedEpisodeCount: after.watchedEpisodeCount });

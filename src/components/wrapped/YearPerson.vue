@@ -5,11 +5,7 @@ import type { WrappedPersonStat } from "@/domain/insights/wrapped";
 import { tmdbImage } from "@/shared/tmdb-image";
 import { plural } from "./format";
 
-const props = defineProps<{
-  person: WrappedPersonStat;
-  /** The width of the portrait, as the `sizes` of an image. */
-  sizes: string;
-}>();
+const props = defineProps<{ person: WrappedPersonStat }>();
 
 const portrait = computed(() => {
   const { profilePath } = props.person;
@@ -32,7 +28,7 @@ const facts = computed(() => [props.person.subtitle, work.value].filter(Boolean)
       <img
         v-if="portrait"
         v-bind="portrait"
-        :sizes="sizes"
+        sizes="10rem"
         alt=""
         loading="lazy"
         decoding="async"
@@ -57,7 +53,7 @@ const facts = computed(() => [props.person.subtitle, work.value].filter(Boolean)
 .frame {
   position: relative;
   display: grid;
-  flex: var(--portrait-grow, 0) 0 auto;
+  flex: none;
   place-items: center;
   overflow: hidden;
   aspect-ratio: 4 / 5;
@@ -80,7 +76,7 @@ const facts = computed(() => [props.person.subtitle, work.value].filter(Boolean)
 
 .name {
   margin-block-start: 0.625rem;
-  font-size: max(0.875rem, 1em);
+  font-size: 0.875rem;
   line-height: 1.3;
   overflow-wrap: anywhere;
   transition: color 150ms ease-out;

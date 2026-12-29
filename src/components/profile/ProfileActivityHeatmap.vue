@@ -119,6 +119,7 @@ function utcWeekday(date: string): number {
 
 .week {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 0.1875rem;
 }
 

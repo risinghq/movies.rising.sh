@@ -6,8 +6,8 @@ import { resetDb } from "@/test/d1";
 import { addMedia, addUser } from "@/test/fixtures";
 import { runBatch } from "@/db/kernel";
 import { mediaEpisodesWrite } from "@/domain/catalog/episodes";
-import { recordWatch, saveEntry, unwatchEpisode } from "./commands";
-import { findEntry } from "./library-entries";
+import { recordWatch, saveEntry, undoWatch, unwatchEpisode } from "./commands";
+import { findEntry, libraryStatuses } from "./library-entries";
 
 const episode = (seasonNumber: number, episodeNumber: number) => ({
   seasonNumber,
@@ -123,6 +123,40 @@ describe("recordWatch", () => {
       error: { kind: "wrong_media_type", expected: "show", actual: "movie" },
     });
     expect(await plays(movieId)).toEqual([]);
+  });
+});
+
+describe("undoWatch", () => {
+  it("takes back the one play it names, and only from its owner", async () => {
+    await addUser({ id: "u2" });
+    const showId = await addMedia({ mediaType: "show", tmdbId: 9 });
+    await runBatch(mediaEpisodesWrite(showId, [episode(1, 1), episode(1, 2)]));
+    await recordWatch("u1", showId);
+    const second = await recordWatch("u1", showId);
+    if (!second.ok) throw new Error("the play was not logged");
+
+    const byOther = await undoWatch("u2", showId, second.value.watchId);
+    expect(byOther.ok).toBe(true);
+    expect(await plays(showId)).toHaveLength(2);
+
+    const undone = await undoWatch("u1", showId, second.value.watchId);
+    expect(undone.ok && undone.value.watchedEpisodeCount).toBe(1);
+    expect((await plays(showId)).map((row) => row.episodeNumber)).toEqual([1]);
+  });
+});
+
+describe("libraryStatuses", () => {
+  it("gives what the plays say, not only what was filed", async () => {
+    const film = await addMedia({ tmdbId: 10 });
+    const show = await addMedia({ mediaType: "show", tmdbId: 11 });
+    const outside = await addMedia({ tmdbId: 12 });
+    await runBatch(mediaEpisodesWrite(show, [episode(1, 1), episode(1, 2)]));
+    await recordWatch("u1", film);
+    await recordWatch("u1", show);
+
+    const statuses = await libraryStatuses("u1", [film, show, outside]);
+
+    expect(Object.fromEntries(statuses)).toEqual({ [film]: "completed", [show]: "watching" });
   });
 });
 

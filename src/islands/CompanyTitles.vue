@@ -68,7 +68,7 @@ function buttonText() {
       :vote-average="t.voteAverage"
       :slug="t.slug"
       :media="t"
-      :tracked="t.inLibrary"
+      :status="t.libraryStatus"
     />
   </MediaCollection>
 

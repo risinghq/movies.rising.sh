@@ -1,34 +1,42 @@
 <script setup lang="ts">
+import { computed } from "vue";
 import type { Phrase } from "@/shared/spoken-words";
+import "./phrase.css";
 
-defineProps<{
+const props = defineProps<{
   phrase: Phrase;
   /** The word being said, or -1 before the first. */
   wordIndex: number;
   language: string;
 }>();
+
+/** Each word with its place in the phrase, in the row it is set in. */
+const rows = computed(() => {
+  const words = props.phrase.words.map((word, index) => ({ word, index }));
+  const { turnsAt } = props.phrase;
+  return turnsAt === null ? [words] : [words.slice(0, turnsAt), words.slice(turnsAt)];
+});
 </script>
 
 <template>
   <p :lang="language" class="phrase">
-    <template v-for="(word, index) in phrase.words" :key="index">
-      <span :class="{ said: index < wordIndex, now: index === wordIndex }">{{ word }}</span
-      >{{ " " }}
-    </template>
+    <span v-for="(row, place) in rows" :key="place" class="phrase-row">
+      <template v-for="{ word, index } in row" :key="index">
+        <span class="word" :class="{ said: index < wordIndex, now: index === wordIndex }">{{
+          word
+        }}</span
+        >{{ " " }}
+      </template>
+    </span>
   </p>
 </template>
 
 <style scoped>
 .phrase {
   color: var(--unsaid, color-mix(in oklab, var(--fg) 45%, var(--bg)));
-  font-family: var(--font-sans, sans-serif);
-  font-size: var(--phrase-size, 1.5rem);
-  font-weight: 500;
-  line-height: 1.3;
-  text-wrap: pretty;
 }
 
-span {
+.word {
   transition: color 120ms ease-out;
 }
 

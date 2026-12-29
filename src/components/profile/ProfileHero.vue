@@ -78,7 +78,7 @@ const facts = computed(() => {
 }
 
 .pictured .inner {
-  padding-block-start: 11rem;
+  padding-block: 11rem 1.5rem;
 }
 
 .who {
@@ -128,7 +128,7 @@ const facts = computed(() => {
   }
 
   .pictured .inner {
-    padding-block-start: 12rem;
+    padding-block: 12rem 0;
   }
 
   .who {

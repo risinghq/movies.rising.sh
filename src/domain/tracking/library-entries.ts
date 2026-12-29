@@ -162,31 +162,61 @@ async function watchSummaries(
   return new Map(rows.map((row) => [row.mediaId, { lastWatchedAt: row.lastWatchedAt }]));
 }
 
-export async function libraryMediaIds(
-  userId: string,
-  mediaIds: readonly string[],
-): Promise<Set<string>> {
-  const rows = await selectByIds(mediaIds, (batch) =>
-    db
-      .select({ mediaId: libraryEntries.mediaId })
-      .from(libraryEntries)
-      .where(and(eq(libraryEntries.userId, userId), inArray(libraryEntries.mediaId, batch))),
-  );
-  return new Set(rows.map((r) => r.mediaId));
+type Title = Pick<MediaRecord, "id" | "mediaType">;
+
+/** How far the user is with each of these titles, from their plays. */
+async function loadPlays(userId: string, titles: readonly Title[]) {
+  const showIds = titles.filter((title) => title.mediaType === "show").map((title) => title.id);
+  const [progress, summaries] = await Promise.all([
+    listShowProgress(userId, showIds),
+    watchSummaries(
+      userId,
+      titles.map((title) => title.id),
+    ),
+  ]);
+
+  return ({ id, mediaType }: Title) => {
+    const summary = summaries.get(id);
+    const show = progress.get(id);
+    const isMovie = mediaType === "movie";
+    return {
+      watchedEpisodeCount: isMovie
+        ? Number(summary !== undefined)
+        : (show?.watchedEpisodeCount ?? 0),
+      complete: isMovie ? summary !== undefined : (show?.allAiredWatched ?? false),
+      airedEpisodeCount: show?.airedEpisodeCount ?? null,
+      lastWatchedAt: summary?.lastWatchedAt ?? null,
+    };
+  };
 }
 
-// The status the user filed each title under; ids outside the library are absent.
-export async function filedStatuses(
+/** The status the user sees on each title; ids outside the library are absent. */
+export async function libraryStatuses(
   userId: string,
   mediaIds: readonly string[],
 ): Promise<Map<string, LibraryStatus>> {
   const rows = await selectByIds(mediaIds, (batch) =>
     db
-      .select({ mediaId: libraryEntries.mediaId, filedStatus: libraryEntries.filedStatus })
+      .select({
+        id: media.id,
+        mediaType: media.mediaType,
+        filedStatus: libraryEntries.filedStatus,
+      })
       .from(libraryEntries)
+      .innerJoin(media, eq(libraryEntries.mediaId, media.id))
       .where(and(eq(libraryEntries.userId, userId), inArray(libraryEntries.mediaId, batch))),
   );
-  return new Map(rows.map((row) => [row.mediaId, row.filedStatus]));
+  const playsOf = await loadPlays(userId, rows);
+
+  return new Map(
+    rows.map((row) => {
+      const { complete, watchedEpisodeCount } = playsOf(row);
+      return [
+        row.id,
+        resolveStatus(row.filedStatus, { complete, watchedCount: watchedEpisodeCount }),
+      ];
+    }),
+  );
 }
 
 export async function entriesWithProgress(userId: string): Promise<LibraryEntryWithProgress[]> {
@@ -197,31 +227,14 @@ export async function entriesWithProgress(userId: string): Promise<LibraryEntryW
     .where(eq(libraryEntries.userId, userId))
     .orderBy(desc(libraryEntries.updatedAt));
 
-  const showIds = rows.filter((r) => r.media.mediaType === "show").map((r) => r.media.id);
-  const [progress, summaries] = await Promise.all([
-    listShowProgress(userId, showIds),
-    watchSummaries(
-      userId,
-      rows.map((r) => r.media.id),
-    ),
-  ]);
+  const playsOf = await loadPlays(
+    userId,
+    rows.map((row) => row.media),
+  );
 
   return rows.map(({ entry, media }) => {
-    const summary = summaries.get(media.id) ?? null;
-    const show = progress.get(media.id);
-
-    const watchedEpisodeCount =
-      media.mediaType === "movie" ? (summary ? 1 : 0) : (show?.watchedEpisodeCount ?? 0);
-    const complete =
-      media.mediaType === "movie" ? summary !== null : (show?.allAiredWatched ?? false);
-
-    return {
-      ...entry,
-      media,
-      status: resolveStatus(entry.filedStatus, { complete, watchedCount: watchedEpisodeCount }),
-      watchedEpisodeCount,
-      airedEpisodeCount: show?.airedEpisodeCount ?? null,
-      lastWatchedAt: summary?.lastWatchedAt ?? null,
-    };
+    const { complete, ...plays } = playsOf(media);
+    const progress = { complete, watchedCount: plays.watchedEpisodeCount };
+    return { ...entry, media, status: resolveStatus(entry.filedStatus, progress), ...plays };
   });
 }

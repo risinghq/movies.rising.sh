@@ -74,14 +74,16 @@ describe("searchCatalog", () => {
     await addMedia({ tmdbId: 8, title: "Dune Two", popularity: 1 });
 
     const signedIn = await searchCatalog({ query: "dune", userId: "u1" });
-    expect(signedIn.local.map((r) => [r.title, r.inLibrary])).toEqual([
-      ["Dune", true],
-      ["Dune Two", false],
+    expect(signedIn.local.map((r) => [r.title, r.libraryStatus])).toEqual([
+      ["Dune", "completed"],
+      ["Dune Two", null],
     ]);
-    expect(signedIn.remote.map((r) => [r.title, r.cachedMediaId !== null, r.inLibrary])).toEqual([
-      ["Dune", true, true],
-      ["Dune Two", true, false],
-      ["Dune Show", false, false],
+    expect(
+      signedIn.remote.map((r) => [r.title, r.cachedMediaId !== null, r.libraryStatus]),
+    ).toEqual([
+      ["Dune", true, "completed"],
+      ["Dune Two", true, null],
+      ["Dune Show", false, null],
     ]);
     expect(signedIn.people).toEqual([
       {
@@ -95,7 +97,7 @@ describe("searchCatalog", () => {
     ]);
 
     const anonymous = await searchCatalog({ query: "dune", userId: null });
-    expect([...anonymous.local, ...anonymous.remote].some((r) => r.inLibrary)).toBe(false);
+    expect([...anonymous.local, ...anonymous.remote].some((r) => r.libraryStatus)).toBe(false);
   });
 
   it("finds a title longer than D1 allows in a LIKE pattern", async () => {
