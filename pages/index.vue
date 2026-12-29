@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import type { Props } from "./index.server";
 import GuestHome from "@/components/home/GuestHome.vue";
+import ComingUpList from "@/components/home/ComingUpList.vue";
 import ImportInvite from "@/components/import/ImportInvite.vue";
 import ContinueCard from "@/islands/ContinueCard.vue";
 import LibraryBrowser from "@/islands/LibraryBrowser.vue";
@@ -33,6 +34,11 @@ defineProps<Props>();
           :aired-episode-count="item.airedEpisodeCount"
         />
       </MediaCollection>
+    </section>
+
+    <section v-if="comingUp.length" class="flex flex-col gap-4">
+      <SectionTitle>coming up</SectionTitle>
+      <ComingUpList :items="comingUp" />
     </section>
 
     <ImportInvite v-if="entries.length === 0" />

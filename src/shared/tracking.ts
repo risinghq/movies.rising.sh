@@ -8,6 +8,11 @@ export function episodeKey(seasonNumber: number, episodeNumber: number): string 
   return `${seasonNumber}:${episodeNumber}`;
 }
 
+/** "s3 e1" */
+export function episodeText({ seasonNumber, episodeNumber }: EpisodeRef): string {
+  return `s${seasonNumber} e${episodeNumber}`;
+}
+
 export function seasonName(seasonNumber: number): string {
   return seasonNumber === 0 ? "specials" : `season ${seasonNumber}`;
 }

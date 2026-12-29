@@ -7,6 +7,11 @@ const dayFormat = new Intl.DateTimeFormat("en-US", {
   timeZone: "UTC",
 });
 
+/** The current calendar day, YYYY-MM-DD. Days in this form sort and compare as text. */
+export function todayUtc(now = new Date()): string {
+  return now.toISOString().slice(0, 10);
+}
+
 /** "Dec 25, 2026", from a calendar day or an instant. */
 export function dayText(day: string | number | Date): string {
   return dayFormat.format(new Date(day));

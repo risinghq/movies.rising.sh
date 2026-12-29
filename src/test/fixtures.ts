@@ -7,6 +7,7 @@ import { mediaGenresWrite } from "@/domain/catalog/metadata";
 import { personStubsWrite } from "@/domain/catalog/people";
 import { runBatch } from "@/db/kernel";
 import type { RatingSystem } from "@/domain/rating";
+import type { LibraryStatus } from "@/shared/library-status";
 import type { Visibility } from "@/shared/types/identity";
 
 // Seeds rows straight into the test D1. Each helper fills only the columns a
@@ -40,6 +41,7 @@ export async function addMedia(input: {
   title?: string;
   tier?: MediaTier;
   popularity?: number;
+  releaseDate?: string;
 }) {
   const mediaType = input.mediaType ?? "movie";
   const title = input.title ?? `Title ${input.tmdbId}`;
@@ -52,18 +54,24 @@ export async function addMedia(input: {
     title,
     tier: input.tier ?? "indexed",
     popularity: input.popularity ?? null,
+    releaseDate: input.releaseDate ?? null,
     createdAt: 0,
     updatedAt: 0,
   });
   return id;
 }
 
-export async function addEntry(input: { userId: string; mediaId: string; score100?: number }) {
+export async function addEntry(input: {
+  userId: string;
+  mediaId: string;
+  score100?: number;
+  filedStatus?: LibraryStatus;
+}) {
   await db.insert(libraryEntries).values({
     id: crypto.randomUUID(),
     userId: input.userId,
     mediaId: input.mediaId,
-    filedStatus: "completed",
+    filedStatus: input.filedStatus ?? "completed",
     score100: input.score100 ?? null,
     createdAt: 0,
     updatedAt: 0,

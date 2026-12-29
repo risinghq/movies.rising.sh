@@ -23,6 +23,7 @@ defineProps<Props>();
           :companies="companies"
           :alt-titles="altTitles"
           :episodes="episodeSummary(media.seasonCount, media.episodeCount)"
+          :next-airing="nextAiring"
         />
         <Island
           v-if="talk"

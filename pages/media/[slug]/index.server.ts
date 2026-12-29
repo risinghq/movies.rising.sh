@@ -5,6 +5,7 @@ import { getUser } from "void/auth";
 import { loadTitleView } from "@/domain/tracking/title-view";
 import { loadMedia } from "@/services/media-hydration";
 import { listKeyCredits } from "@/domain/catalog/credits";
+import { nextAirings } from "@/domain/catalog/episodes";
 import { listMediaCompanies, listMediaGenres, listMediaTitles } from "@/domain/catalog/metadata";
 import { loadFilmTalk } from "@/read-models/film-talk";
 
@@ -18,16 +19,28 @@ export const loader = defineHandler(async (c) => {
 
   // Everything below needs only the media row and the viewer, so nothing waits
   // for another.
-  const [keyCredits, genres, companies, altTitles, talk, { show, tracking }] = await Promise.all([
-    listKeyCredits(item.id, item.mediaType),
-    listMediaGenres(item.id),
-    listMediaCompanies(item.id),
-    listMediaTitles(item.id),
-    loadFilmTalk(item.id),
-    loadTitleView(user, item),
-  ]);
+  const [keyCredits, genres, companies, altTitles, talk, airings, { show, tracking }] =
+    await Promise.all([
+      listKeyCredits(item.id, item.mediaType),
+      listMediaGenres(item.id),
+      listMediaCompanies(item.id),
+      listMediaTitles(item.id),
+      loadFilmTalk(item.id),
+      nextAirings(item.mediaType === "show" ? [item.id] : []),
+      loadTitleView(user, item),
+    ]);
 
-  return { media: item, keyCredits, genres, companies, altTitles, talk, show, tracking };
+  return {
+    media: item,
+    keyCredits,
+    genres,
+    companies,
+    altTitles,
+    talk,
+    nextAiring: airings.get(item.id) ?? null,
+    show,
+    tracking,
+  };
 });
 
 export const head = defineHead<Props>((c, props) => mediaHead(props.media, c.req.path));
