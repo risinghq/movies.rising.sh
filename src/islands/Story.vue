@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { computed, onBeforeUnmount, onMounted, ref, useTemplateRef, watch } from "vue";
+import { computed, nextTick, onBeforeUnmount, onMounted, ref, useTemplateRef, watch } from "vue";
 import type { WrappedSummary } from "@/domain/insights/wrapped";
 import StorySlide from "@/components/wrapped/StorySlide.vue";
-import StoryFooter from "@/components/wrapped/StoryFooter.vue";
-import { buildStory } from "@/components/wrapped/story";
+import StoryFooter, { type StoryMode } from "@/components/wrapped/StoryFooter.vue";
+import { beatsOf, buildStory } from "@/components/wrapped/story";
 import { preloadPictures } from "@/components/wrapped/story-pictures";
 import { firstSoundtrack, type SoundtrackClip } from "@/components/wrapped/story-music";
 import {
@@ -18,6 +18,7 @@ import {
 // `shareUrl` is null for a profile that is not public: its link would show a lock.
 const props = defineProps<{
   wrapped: WrappedSummary;
+  displayName: string;
   overviewHref: string;
   shareUrl: string | null;
   shareFooter: string;
@@ -25,7 +26,7 @@ const props = defineProps<{
 
 const LEAVE_MS = 140;
 
-const slides = computed(() => buildStory(props.wrapped));
+const slides = computed(() => buildStory(props.wrapped, props.displayName));
 const index = ref(0);
 const last = computed(() => slides.value.length - 1);
 const slide = computed(() => slides.value[index.value]);
@@ -33,10 +34,10 @@ const slide = computed(() => slides.value[index.value]);
 // The slide on stage. It fades before the next one takes its place.
 const shown = ref(slide.value);
 const stage = useTemplateRef<HTMLElement>("stage");
+const isStill = ref(false);
 
 async function leaveStage() {
-  const isStill = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  if (isStill) return;
+  if (isStill.value) return;
   await stage.value?.animate({ opacity: 0 }, { duration: LEAVE_MS, fill: "forwards" }).finished;
 }
 
@@ -49,6 +50,9 @@ watch(slide, async () => {
   preloadNext();
   await leaveStage();
   shown.value = slide.value;
+
+  await nextTick();
+  if (!isTelling.value) showAll();
 });
 
 const sound = ref(false);
@@ -65,6 +69,31 @@ const picks = ref<Record<string, number>>({});
 const asks = computed(
   () => Boolean(slide.value?.guess) && picks.value[slide.value!.id] === undefined,
 );
+
+// A slide tells itself in beats, once. The step at the top fills meanwhile, and its animation is
+// the clock. Then the slide waits for the viewer.
+const told = ref<Record<string, true>>({});
+const isTelling = computed(() => {
+  const current = slide.value;
+  if (!current || asks.value || isStill.value) return false;
+  return beatsOf(current).end > 0 && !told.value[current.id];
+});
+
+function showAll() {
+  const running = stage.value?.getAnimations({ subtree: true }) ?? [];
+  for (const animation of running) animation.finish();
+}
+
+function endTelling() {
+  if (slide.value) told.value = { ...told.value, [slide.value.id]: true };
+}
+
+const mode = computed<StoryMode>(() => {
+  if (index.value === 0) return "cover";
+  if (asks.value) return "asks";
+  return isTelling.value ? "telling" : "told";
+});
+
 const pick = computed(() => picks.value[shown.value?.id ?? ""] ?? null);
 
 function choose(option: number) {
@@ -85,8 +114,19 @@ watch([slide, sound, asks], async ([current, on, isAsking]) => {
   setMusic(clip?.src ?? null);
 });
 
+function goOn() {
+  if (asks.value) return choose(-1);
+  if (!isTelling.value) return go(index.value + 1);
+  endTelling();
+  showAll();
+}
+
+function start(withSound: boolean) {
+  if (withSound !== sound.value) toggleSound();
+  go(1);
+}
+
 function go(next: number) {
-  if (next > index.value && asks.value) return choose(-1);
   const target = Math.min(Math.max(next, 0), last.value);
   if (sound.value) {
     startAmbient();
@@ -98,9 +138,9 @@ function go(next: number) {
 }
 
 const KEYS: Record<string, () => void> = {
-  ArrowRight: () => go(index.value + 1),
+  ArrowRight: goOn,
   ArrowLeft: () => go(index.value - 1),
-  " ": () => go(index.value + 1),
+  " ": goOn,
   Escape: () => location.assign(props.overviewHref),
 };
 
@@ -113,6 +153,8 @@ function onKey(event: KeyboardEvent) {
 }
 
 onMounted(() => {
+  isStill.value = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
   const start = slides.value.findIndex((item) => `#${item.id}` === location.hash);
   if (start > 0) index.value = start;
   else preloadNext();
@@ -138,7 +180,7 @@ onBeforeUnmount(() => {
     aria-label="your year as a story"
   >
     <div class="tap back" @click="go(index - 1)" />
-    <div class="tap forward" @click="go(index + 1)" />
+    <div class="tap forward" @click="goOn" />
 
     <div :key="shown.id" ref="stage" class="stage" aria-live="polite">
       <StorySlide :slide="shown" :pick="pick" @pick="choose" />
@@ -146,12 +188,17 @@ onBeforeUnmount(() => {
 
     <header class="top">
       <ol class="progress" aria-hidden="true">
-        <li
-          v-for="(item, position) in slides"
-          :key="item.id"
-          class="step"
-          :class="{ seen: position <= index }"
-        />
+        <li v-for="(item, position) in slides" :key="item.id" class="step">
+          <span
+            class="fill"
+            :class="{
+              seen: position < index || (position === index && !asks),
+              telling: position === index && isTelling,
+            }"
+            :style="{ animationDuration: `${beatsOf(item).end}ms` }"
+            @animationend="endTelling"
+          />
+        </li>
       </ol>
       <p class="sr-only">slide {{ index + 1 }} of {{ slides.length }}</p>
       <button
@@ -170,15 +217,16 @@ onBeforeUnmount(() => {
 
     <StoryFooter
       :slide="slide"
-      :asks="asks"
-      :at-start="index === 0"
+      :mode="mode"
       :at-end="index === last"
+      :sound="sound"
       :now-playing="nowPlaying"
       :overview-href="props.overviewHref"
       :share-url="props.shareUrl"
       :share-footer="props.shareFooter"
       @previous="go(index - 1)"
-      @next="go(index + 1)"
+      @next="goOn"
+      @start="start"
     />
   </section>
 </template>
@@ -190,7 +238,6 @@ onBeforeUnmount(() => {
   scrollbar-gutter: auto;
 }
 
-/* `accent-color` paints nothing here. It hands the resolved accent to the share card. */
 .story {
   --story-gutter: clamp(1rem, 4vw, 3.5rem);
   --story-inset: 5rem var(--story-gutter) 5.5rem;
@@ -200,7 +247,6 @@ onBeforeUnmount(() => {
   position: fixed;
   z-index: 50;
   overflow: hidden;
-  accent-color: var(--accent);
   background-color: var(--story-paper);
   color: var(--story-ink);
   font-family: var(--font-mono, monospace);
@@ -214,9 +260,24 @@ onBeforeUnmount(() => {
   }
 }
 
-.story.accent {
+.story:not(.dark) {
+  --story-ink: oklch(0.17 0.02 270);
+}
+
+.story.blue {
   --story-paper: var(--accent-fill);
-  --story-ink: var(--on-accent);
+}
+
+.story.rose {
+  --story-paper: oklch(0.74 0.16 12);
+}
+
+.story.gold {
+  --story-paper: oklch(0.83 0.15 85);
+}
+
+.story.violet {
+  --story-paper: oklch(0.75 0.13 295);
 }
 
 /* The controls inside the stage take the pointer back. */
@@ -262,16 +323,23 @@ onBeforeUnmount(() => {
 }
 
 .step {
+  overflow: hidden;
   block-size: 3px;
   flex: 1;
   border-radius: 999px;
+  background: color-mix(in oklab, currentColor 30%, transparent);
+}
+
+.fill {
+  display: block;
+  block-size: 100%;
   background: currentColor;
-  opacity: 0.3;
-  transition: opacity 0.3s var(--ease-out);
+  transform: scaleX(0);
+  transform-origin: 0;
 }
 
 .seen {
-  opacity: 1;
+  transform: none;
 }
 
 .control {
@@ -297,6 +365,16 @@ onBeforeUnmount(() => {
 @media (prefers-reduced-motion: no-preference) {
   .stage {
     animation: appear 0.2s var(--ease-out);
+  }
+
+  .telling {
+    animation: fill linear;
+  }
+}
+
+@keyframes fill {
+  from {
+    transform: scaleX(0);
   }
 }
 

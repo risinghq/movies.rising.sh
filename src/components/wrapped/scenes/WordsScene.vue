@@ -22,7 +22,7 @@ const fit = computed(() => ({
 </script>
 
 <template>
-  <ol class="words-scene" :style="fit">
+  <ol class="words-scene" :style="{ ...fit, '--count': words.length }">
     <li
       v-for="({ label, value, scale, lines }, index) in sized"
       :key="label"
@@ -89,7 +89,8 @@ const fit = computed(() => ({
 
 @media (prefers-reduced-motion: no-preference) {
   .row {
-    animation: rise 0.5s var(--ease-out) calc(var(--i) * 60ms) backwards;
+    animation: rise 0.5s var(--ease-out) calc(var(--reveal) + (var(--count) - var(--i)) * 220ms)
+      backwards;
   }
 }
 

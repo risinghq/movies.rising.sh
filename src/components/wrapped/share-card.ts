@@ -1,8 +1,9 @@
 import { proxiedImage, type TmdbImageSize } from "@/shared/tmdb-image";
 import { type StoryScene, type StorySlide, wordLines, wordScale } from "./story";
+import { formatNumber } from "./format";
 import { peakLabel, peaksOf } from "./peaks";
 
-export type ShareInks = { paper: string; ink: string; accent: string };
+export type ShareInks = { paper: string; ink: string };
 
 type Painter = CanvasRenderingContext2D;
 type Box = { x: number; y: number; width: number; height: number };
@@ -104,11 +105,13 @@ function titleSize(title: string): number {
 }
 
 /** Here something else on the card is the largest thing. */
-const QUIET_TITLE: StoryScene["kind"][] = ["year", "figure", "words"];
+const QUIET_TITLE: StoryScene["kind"][] = ["figure", "words", "podium", "recap"];
 
-function wordsOf(ctx: Painter, { title, caption, scene }: StorySlide): TextBlock[] {
+function wordsOf(ctx: Painter, { lead, title, caption, scene }: StorySlide): TextBlock[] {
   const size = QUIET_TITLE.includes(scene.kind) ? LONG_TITLE_SIZE : titleSize(title);
   const blocks = [textBlock(ctx, title, size, 700)];
+  // The number of a figure stands between its lead and its title.
+  if (lead && scene.kind !== "figure") blocks.unshift(textBlock(ctx, lead, 48, 400));
   if (caption) blocks.push(textBlock(ctx, caption, 44, 400));
   return blocks;
 }
@@ -126,7 +129,7 @@ function paintWords(ctx: Painter, blocks: TextBlock[], top: number): number {
 function paintShade(ctx: Painter, paper: string, from: number) {
   const shade = ctx.createLinearGradient(0, from, 0, HEIGHT);
   shade.addColorStop(0, "transparent");
-  shade.addColorStop(0.7, paper);
+  shade.addColorStop(0.6, paper);
   shade.addColorStop(1, paper);
   ctx.fillStyle = shade;
   ctx.fillRect(0, from, WIDTH, HEIGHT - from);
@@ -155,30 +158,81 @@ function paintDigit(ctx: Painter, digit: string, poster: HTMLImageElement | null
   ctx.drawImage(cutout, box.x, box.y);
 }
 
-async function paintYear(ctx: Painter, scene: SceneOf<"year">, end: number) {
-  const { posters, year } = scene;
+/** The year in one row across the card. Returns where it ends. */
+async function paintYear(
+  ctx: Painter,
+  { posters, year }: SceneOf<"recap">,
+  top: number,
+): Promise<number> {
   const digits = String(year).split("");
   const images = await Promise.all(
     digits.map((_, index) => loadImage(posters[index % posters.length] ?? null, "w500")),
   );
 
-  const rowHeight = Math.min(620, (end - TOP) / 2);
-  const height = rowHeight - 40;
-  const width = Math.min(INNER / 2, (height / 0.76) * LETTER);
+  const width = INNER / digits.length;
+  const height = (width / LETTER) * 0.78;
   digits.forEach((digit, index) => {
-    const x = PAD + (index % 2) * width;
-    const y = end - rowHeight * (index < 2 ? 2 : 1);
-    paintDigit(ctx, digit, images[index] ?? null, { x, y, width, height });
+    const box = { x: PAD + index * width, y: top, width, height };
+    paintDigit(ctx, digit, images[index] ?? null, box);
+  });
+  return top + height;
+}
+
+async function paintRecap(ctx: Painter, scene: SceneOf<"recap">, box: Box) {
+  const top = (await paintYear(ctx, scene, box.y)) + 70;
+  const step = Math.min(120, (box.y + box.height - top) / scene.rows.length);
+
+  scene.rows.forEach(({ label, value }, index) => {
+    const y = top + index * step;
+    ctx.save();
+    ctx.globalAlpha = 0.25;
+    ctx.fillRect(box.x, y, box.width, 2);
+    ctx.globalAlpha = 0.75;
+    setFont(ctx, 36);
+    ctx.fillText(label, box.x, y + step * 0.65);
+    ctx.restore();
+
+    setFont(ctx, 44, 700);
+    ctx.fillText(value, box.x + 250, y + step * 0.65, box.width - 250);
   });
 }
 
-function paintFigure(ctx: Painter, { figure }: SceneOf<"figure">, accent: string, end: number) {
-  const size = Math.min(INNER / (figure.length * LETTER), 900);
-  ctx.save();
-  setFont(ctx, size, 800);
-  ctx.fillStyle = accent;
-  ctx.fillText(figure, PAD, end - 100, INNER);
-  ctx.restore();
+async function paintPodium(ctx: Painter, { ranks }: SceneOf<"podium">, box: Box) {
+  const [first, ...others] = await Promise.all(
+    ranks.map(({ film }) => loadImage(film.posterPath, "w780")),
+  );
+  const listHeight = ranks.length * 90;
+  const height = Math.min(box.height - listHeight - 60, 1000);
+  const middle = { x: box.x + box.width / 2, y: box.y + height / 2 };
+
+  const paintCard = (image: HTMLImageElement | null | undefined, side: number) => {
+    const scale = side === 0 ? 1 : 0.8;
+    const card = { width: ((height * 2) / 3) * scale, height: height * scale };
+    ctx.save();
+    ctx.translate(middle.x + side * card.width * 0.42, middle.y);
+    ctx.rotate(side * 0.14);
+    if (image) paintCover(ctx, image, { x: -card.width / 2, y: -card.height / 2, ...card }, 24);
+    ctx.restore();
+  };
+  paintCard(others[1], -1);
+  paintCard(others[0], 1);
+  paintCard(first, 0);
+
+  ranks.forEach(({ film, score }, index) => {
+    const baseline = box.y + box.height - listHeight + (index + 0.7) * 90;
+    setFont(ctx, index === 0 ? 52 : 42, index === 0 ? 700 : 400);
+    ctx.fillText(String(index + 1), box.x, baseline);
+    ctx.fillText(film.title, box.x + 70, baseline, box.width - 210);
+    ctx.textAlign = "right";
+    ctx.fillText(String(score), box.x + box.width, baseline);
+    ctx.textAlign = "left";
+  });
+}
+
+function paintFigure(ctx: Painter, { figure }: SceneOf<"figure">, end: number) {
+  const text = formatNumber(figure);
+  setFont(ctx, Math.min(INNER / (text.length * LETTER), 900), 800);
+  ctx.fillText(text, PAD, end - 100, INNER);
 }
 
 async function paintColumns(ctx: Painter, { columns }: SceneOf<"columns">, box: Box) {
@@ -204,7 +258,8 @@ async function paintColumns(ctx: Painter, { columns }: SceneOf<"columns">, box: 
   });
 }
 
-function paintGenres(ctx: Painter, { words }: SceneOf<"words">, box: Box) {
+/** The genres stand on the foot of the box. Returns where the first one starts. */
+function paintGenres(ctx: Painter, { words }: SceneOf<"words">, box: Box): number {
   const rows = words.flatMap((word) => {
     const lines = wordLines(word);
     return lines.map((text, index) => ({
@@ -217,7 +272,8 @@ function paintGenres(ctx: Painter, { words }: SceneOf<"words">, box: Box) {
   const stacked = rows.reduce((sum, { scale }) => sum + scale, 0);
   const unit = Math.min((box.width - 130) / (widest * LETTER), box.height / stacked);
 
-  let baseline = box.y + box.height - stacked * unit;
+  const top = box.y + box.height - stacked * unit;
+  let baseline = top;
   for (const { text, scale, value } of rows) {
     const size = unit * scale;
     baseline += size;
@@ -227,6 +283,7 @@ function paintGenres(ctx: Painter, { words }: SceneOf<"words">, box: Box) {
     setFont(ctx, 34);
     ctx.fillText(value, end + 24, baseline);
   }
+  return top;
 }
 
 function paintBars(ctx: Painter, { buckets, unit }: SceneOf<"bars">, box: Box) {
@@ -258,8 +315,8 @@ function paintBars(ctx: Painter, { buckets, unit }: SceneOf<"bars">, box: Box) {
   ctx.restore();
 }
 
-async function paintPosters(ctx: Painter, { posters }: SceneOf<"finale">, box: Box) {
-  const loaded = await Promise.all(posters.slice(0, 6).map((path) => loadImage(path, "w342")));
+async function paintPosters(ctx: Painter, { posters }: SceneOf<"posters">, box: Box) {
+  const loaded = await Promise.all(posters.map((path) => loadImage(path, "w342")));
   const images = loaded.filter((image) => image !== null);
   const gap = 24;
   const columns = Math.min(3, images.length);
@@ -288,18 +345,18 @@ async function paintAbove(ctx: Painter, scene: StoryScene, inks: ShareInks, end:
     await paintPicture(ctx, scene.profilePath ?? scene.films[0]?.posterPath ?? null, "h632");
   }
   if (scene.kind === "film" || scene.kind === "person") paintShade(ctx, inks.paper, HEIGHT * 0.35);
-  if (scene.kind === "year") await paintYear(ctx, scene, end - 50);
-  if (scene.kind === "figure") paintFigure(ctx, scene, inks.accent, end);
+  if (scene.kind === "figure") paintFigure(ctx, scene, end);
 }
 
 async function paintBelow(ctx: Painter, scene: StoryScene, box: Box) {
   if (scene.kind === "columns") await paintColumns(ctx, scene, box);
-  if (scene.kind === "words") paintGenres(ctx, scene, box);
   if (scene.kind === "bars") paintBars(ctx, scene, box);
-  if (scene.kind === "finale") await paintPosters(ctx, scene, box);
+  if (scene.kind === "posters") await paintPosters(ctx, scene, box);
+  if (scene.kind === "podium") await paintPodium(ctx, scene, box);
+  if (scene.kind === "recap") await paintRecap(ctx, scene, box);
 }
 
-const WORDS_LAST: StoryScene["kind"][] = ["film", "person", "year", "figure"];
+const WORDS_LAST: StoryScene["kind"][] = ["film", "person", "figure"];
 
 /** Paints a slide of the story from the same data the page shows, so the two cannot disagree. */
 export async function paintShareCard(
@@ -318,7 +375,12 @@ export async function paintShareCard(
   ctx.fillStyle = inks.ink;
 
   const words = wordsOf(ctx, slide);
-  if (WORDS_LAST.includes(slide.scene.kind)) {
+  if (slide.scene.kind === "words") {
+    const y = TOP + wordsHeight(words) + 40;
+    const box = { x: PAD, y, width: INNER, height: WORDS_END - y };
+    const top = paintGenres(ctx, slide.scene, box);
+    paintWords(ctx, words, top - wordsHeight(words) - 40);
+  } else if (WORDS_LAST.includes(slide.scene.kind)) {
     const top = WORDS_END - wordsHeight(words);
     await paintAbove(ctx, slide.scene, inks, top);
     ctx.fillStyle = inks.ink;

@@ -1,3 +1,8 @@
+<script lang="ts">
+/** What the viewer can do now: start, answer, watch the slide being told, or share it and go on. */
+export type StoryMode = "cover" | "asks" | "telling" | "told";
+</script>
+
 <script setup lang="ts">
 import type { SoundtrackClip } from "./story-music";
 import StoryShare from "./StoryShare.vue";
@@ -5,26 +10,35 @@ import type { StorySlide } from "./story";
 
 defineProps<{
   slide: StorySlide;
-  /** The slide still shows its question. */
-  asks: boolean;
-  atStart: boolean;
+  mode: StoryMode;
   atEnd: boolean;
+  sound: boolean;
   nowPlaying: SoundtrackClip | null;
   overviewHref: string;
   shareUrl: string | null;
   shareFooter: string;
 }>();
-defineEmits<{ previous: []; next: [] }>();
+defineEmits<{ previous: []; next: []; start: [withSound: boolean] }>();
 </script>
 
 <template>
   <footer class="story-footer">
-    <button v-if="asks" type="button" class="text-button" @click="$emit('next')">
+    <template v-if="mode === 'cover'">
+      <button type="button" class="start" @click="$emit('start', true)">
+        <span class="i-lucide:volume-2" aria-hidden="true" />
+        start with sound
+      </button>
+      <button v-if="!sound" type="button" class="text-button" @click="$emit('start', false)">
+        without
+      </button>
+    </template>
+    <button v-else-if="mode === 'asks'" type="button" class="text-button" @click="$emit('next')">
       show the answer
     </button>
-    <template v-else>
+    <template v-else-if="mode === 'told'">
       <StoryShare
         v-if="shareUrl"
+        :key="slide.id"
         :slide="slide"
         :url="shareUrl"
         :footer="shareFooter"
@@ -45,21 +59,21 @@ defineEmits<{ previous: []; next: [] }>();
       </a>
     </template>
 
-    <div class="arrows">
+    <div v-if="mode !== 'cover'" class="arrows">
       <button
         type="button"
-        class="arrow"
+        class="arrow previous"
         aria-label="previous slide"
-        :disabled="atStart"
         @click="$emit('previous')"
       >
         <span class="i-lucide:arrow-left" aria-hidden="true" />
       </button>
       <button
+        v-if="!atEnd && mode !== 'asks'"
         type="button"
-        class="arrow"
+        class="arrow next"
+        :class="{ ready: mode === 'told' }"
         aria-label="next slide"
-        :disabled="atEnd"
         @click="$emit('next')"
       >
         <span class="i-lucide:arrow-right" aria-hidden="true" />
@@ -109,8 +123,23 @@ defineEmits<{ previous: []; next: [] }>();
   white-space: nowrap;
 }
 
+/* Filled like the share button of the last slide: both are the next thing to do. */
+.start {
+  display: flex;
+  min-block-size: 2.75rem;
+  align-items: center;
+  border-radius: 999px;
+  background: var(--story-ink);
+  color: var(--story-paper);
+  font-weight: 600;
+  gap: 0.5rem;
+  padding-inline: 1.25rem;
+}
+
 .arrows {
-  display: none;
+  display: flex;
+  gap: 0.5rem;
+  margin-inline-start: auto;
 }
 
 .arrow {
@@ -123,10 +152,21 @@ defineEmits<{ previous: []; next: [] }>();
   place-items: center;
 }
 
-.arrow:disabled {
-  opacity: 0.35;
+.previous {
+  display: none;
 }
 
+/* While a slide is being told, the arrow skips to its end. */
+.next {
+  opacity: 0.45;
+  transition: opacity 0.3s var(--ease-out);
+}
+
+.next.ready {
+  opacity: 1;
+}
+
+.start:focus-visible,
 .text-button:focus-visible,
 .playing:focus-visible,
 .arrow:focus-visible {
@@ -134,15 +174,13 @@ defineEmits<{ previous: []; next: [] }>();
   outline-offset: 2px;
 }
 
-/* A finger taps the sides of the screen. A pointer gets something to aim at. */
+/* A finger taps the side of the screen to go back. A pointer gets something to aim at. */
 @media (hover: hover) and (pointer: fine) and (width >= 32rem) {
-  .arrows {
-    display: flex;
-    gap: 0.5rem;
-    margin-inline-start: auto;
+  .previous {
+    display: grid;
   }
 
-  .arrow:not(:disabled):hover {
+  .arrow:hover {
     background: color-mix(in oklab, currentColor 15%, transparent);
   }
 }

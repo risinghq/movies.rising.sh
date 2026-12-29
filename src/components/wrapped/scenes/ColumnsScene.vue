@@ -104,7 +104,7 @@ const bars = computed(() =>
 
 @media (prefers-reduced-motion: no-preference) {
   .bar {
-    animation: grow-right 0.6s var(--ease-out) calc(var(--i) * 60ms) backwards;
+    animation: grow-right 0.6s var(--ease-out) calc(var(--reveal) + var(--i) * 90ms) backwards;
   }
 
   @media (orientation: landscape) {

@@ -14,8 +14,8 @@ const props = defineProps<{
 type Progress = "ready" | "painting" | "saved" | "failed";
 
 const LABELS: Record<Progress, string> = {
-  ready: "share this card",
-  painting: "making the card…",
+  ready: "share",
+  painting: "making a card…",
   saved: "card saved",
   failed: "that failed, try again",
 };
@@ -27,7 +27,7 @@ const whatsapp = computed(() => `https://wa.me/?text=${encodeURIComponent(props.
 // The stage names its colours. A computed style gives them as values a canvas can paint with.
 function inksOnStage(): ShareInks {
   const stage = getComputedStyle(button.value!.closest("[data-story]")!);
-  return { paper: stage.backgroundColor, ink: stage.color, accent: stage.accentColor };
+  return { paper: stage.backgroundColor, ink: stage.color };
 }
 
 function download(file: File) {

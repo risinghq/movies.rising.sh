@@ -5,13 +5,11 @@ import { posterPicture } from "../story-pictures";
 /** The films of the year, side by side. */
 const props = defineProps<{ posters: string[] }>();
 
-const MOST = 6;
-
-const shown = computed(() => props.posters.slice(0, MOST).map(posterPicture));
+const shown = computed(() => props.posters.map(posterPicture));
 </script>
 
 <template>
-  <div class="finale-scene" :style="{ '--count': shown.length }" aria-hidden="true">
+  <div class="posters-scene" :style="{ '--count': shown.length }" aria-hidden="true">
     <img
       v-for="(src, index) in shown"
       :key="src"
@@ -24,7 +22,7 @@ const shown = computed(() => props.posters.slice(0, MOST).map(posterPicture));
 </template>
 
 <style scoped>
-.finale-scene {
+.posters-scene {
   --columns: min(var(--count), 3);
   --rows: round(up, calc(var(--count) / 3), 1);
   --gap: 0.75rem;
@@ -48,7 +46,7 @@ const shown = computed(() => props.posters.slice(0, MOST).map(posterPicture));
 }
 
 @media (orientation: landscape) {
-  .finale-scene {
+  .posters-scene {
     --columns: var(--count);
     --rows: 1;
   }
@@ -56,7 +54,7 @@ const shown = computed(() => props.posters.slice(0, MOST).map(posterPicture));
 
 @media (prefers-reduced-motion: no-preference) {
   .poster {
-    animation: rise 0.5s var(--ease-out) calc(var(--i) * 45ms) backwards;
+    animation: rise 0.5s var(--ease-out) calc(300ms + var(--i) * 130ms) backwards;
   }
 }
 

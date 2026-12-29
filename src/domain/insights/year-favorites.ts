@@ -5,9 +5,6 @@ type Watched = { title: string; score100: number | null; watchCount: number };
 const FAVORITE_LIMIT = 4;
 const FAVORITE_MIN_SCORE = 70;
 
-/** The story ends on six posters. The digits of a year take the first four. */
-const POSTER_LIMIT = 6;
-
 const isDisliked = ({ score100 }: Watched) => score100 !== null && score100 < FAVORITE_MIN_SCORE;
 
 /** Loved titles, then the unrated, then the disliked. */
@@ -33,9 +30,10 @@ export function yearFavorites<T extends Watched>(titles: readonly T[]): T[] {
     .slice(0, FAVORITE_LIMIT);
 }
 
-/** The posters that stand for a year, from the plays of that year. The favorites come first. */
+/** The posters of a year, from the plays of that year. The favorites come first. */
 export function yearPosters(
   plays: readonly Pick<WatchHistoryRow, "mediaId" | "title" | "posterPath" | "score100">[],
+  limit: number,
 ): string[] {
   const titles = new Map<string, Watched & { posterPath: string }>();
 
@@ -48,6 +46,6 @@ export function yearPosters(
 
   return [...titles.values()]
     .sort(byFavor)
-    .slice(0, POSTER_LIMIT)
+    .slice(0, limit)
     .map(({ posterPath }) => posterPath);
 }
