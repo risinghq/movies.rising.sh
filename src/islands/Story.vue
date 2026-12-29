@@ -6,6 +6,7 @@ import StoryFooter, { type StoryMode } from "@/components/wrapped/StoryFooter.vu
 import { beatsOf, buildStory } from "@/components/wrapped/story";
 import { preloadPictures } from "@/components/wrapped/story-pictures";
 import { firstSoundtrack, type SoundtrackClip } from "@/components/wrapped/story-music";
+import { createSwipe, type SwipeStep } from "@/components/wrapped/story-swipe";
 import {
   playFinishSound,
   rememberSound,
@@ -137,6 +138,19 @@ function go(next: number) {
   history.replaceState(null, "", `#${slides.value[index.value]?.id ?? ""}`);
 }
 
+// A swipe asks for the next slide, so it does not stop to finish this one. A question still
+// answers first.
+function step(by: SwipeStep) {
+  if (by === 1 && asks.value) return choose(-1);
+  go(index.value + by);
+}
+
+const swipe = createSwipe({
+  stage: () => stage.value,
+  leaves: (by) => !(by === 1 && asks.value) && Boolean(slides.value[index.value + by]),
+  onStep: step,
+});
+
 const KEYS: Record<string, () => void> = {
   ArrowRight: goOn,
   ArrowLeft: () => go(index.value - 1),
@@ -178,6 +192,10 @@ onBeforeUnmount(() => {
     data-story
     aria-roledescription="story"
     aria-label="your year as a story"
+    @pointerdown="swipe.down"
+    @pointermove="swipe.move"
+    @pointerup="swipe.up"
+    @pointercancel="swipe.cancel"
   >
     <div class="tap back" @click="go(index - 1)" />
     <div class="tap forward" @click="goOn" />
@@ -251,6 +269,7 @@ onBeforeUnmount(() => {
   color: var(--story-ink);
   font-family: var(--font-mono, monospace);
   inset: 0;
+  touch-action: pan-y pinch-zoom;
   transition: background-color 0.3s var(--ease-out);
 }
 
