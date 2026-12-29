@@ -1,7 +1,7 @@
 import { defineHandler } from "void";
 import type { InferProps } from "void";
 import { getUser } from "void/auth";
-import { entriesWithProgress } from "@/domain/tracking/library-entries";
+import { entriesWithProgress, libraryGenres } from "@/domain/tracking/library-entries";
 import { userRatingSystem } from "@/domain/user";
 import { loadOpinions } from "@/read-models/opinions";
 import { listVoices } from "@/domain/voices/voices";
@@ -34,7 +34,9 @@ function savedView(cookies: string | undefined) {
 
 export const loader = defineHandler(async (c) => {
   const user = getUser();
-  const entries = user ? await entriesWithProgress(user.id) : [];
+  const [entries, genres] = user
+    ? await Promise.all([entriesWithProgress(user.id), libraryGenres(user.id)])
+    : [[], {}];
 
   const [comingUp, guest] = await Promise.all([
     loadComingUp(entries),
@@ -45,6 +47,7 @@ export const loader = defineHandler(async (c) => {
   return {
     user,
     entries,
+    genres,
     rotation: continueWatching(entries, Date.now()),
     comingUp,
     guest,

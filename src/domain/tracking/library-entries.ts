@@ -4,6 +4,7 @@ import { libraryEntries, media, watchEvents } from "@schema";
 import { attempt, ok, type Result } from "@/result";
 import { selectByIds, type Statement } from "@/db/kernel";
 import type { MediaRecord } from "@/domain/catalog/media";
+import { genresByMedia } from "@/domain/catalog/metadata";
 import type { TrackingError } from "@/domain/errors";
 import { listShowProgress } from "./progress";
 import { resolveStatus, type LibraryStatus } from "@/shared/library-status";
@@ -21,6 +22,7 @@ const libraryMediaColumns = {
   releaseDate: media.releaseDate,
   voteAverage: media.voteAverage,
   episodeCount: media.episodeCount,
+  runtime: media.runtime,
 };
 
 export type LibraryMedia = Pick<MediaRecord, keyof typeof libraryMediaColumns>;
@@ -39,6 +41,15 @@ export type EntryPatch = {
   score100?: number | null;
   notes?: string | null;
 };
+
+/** The genres of each title in the library, by the id of the title. */
+export async function libraryGenres(userId: string): Promise<Record<string, string[]>> {
+  const titles = db
+    .select({ id: libraryEntries.mediaId })
+    .from(libraryEntries)
+    .where(eq(libraryEntries.userId, userId));
+  return Object.fromEntries(await genresByMedia(titles));
+}
 
 export function buildEntry(
   userId: string,
