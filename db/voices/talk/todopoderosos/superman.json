@@ -1,114 +1,56 @@
 {
   "durationSeconds": 7403,
-  "hosts": ["arturo-gonzalez-campos", "juan-gomez-jurado", "javier-cansado"],
+  "hosts": ["arturo-gonzalez-campos", "juan-gomez-jurado"],
   "quotes": [
     {
       "title": "show:12662",
-      "context": "Sobre la muerte de George Reeves, el actor de la serie.",
-      "clip": "reeves-arturo-muerto",
+      "context": "La muerte de George Reeves, el Superman de la tele, y cómo quisieron sustituirlo",
+      "clip": "adventures-of-superman-7060-7122",
       "startsAtSeconds": 7060,
-      "loudness": "86899989998878898837886666796100585767889899847657888879688687884678732575100045",
+      "loudness": "85898989888778888837885555786000485756789889846557788879678687884677722575100069799427276969787787861847882378666778951000044888987827767488973685888679694678708785879520007879769829896889860000007886978878776554787757355887878777768677666525788300008841798775497510000000400358888999799699987473698997959796958654365638888989846799899946676674346789887764346252678838974352199998696579979779788798948888878788879968872866978997311188696978579887962796497899395388976889997969999624679786894171887667888998967989989689878998888799889989842679885899777878678998888889887796799798736798887287897869788876557888989688588743",
       "lines": [
         {
           "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "Los periódicos de todo el mundo, como titulan es: «Ha muerto Superman». Porque realmente había la sensación de que ya no podía haber un Superman.",
+          "text": "Los periódicos de todo el mundo como titulan es: ha muerto Superman. Porque realmente había la sensación de que ya no podía haber un Superman. Fijaos hasta dónde llega la cosa de la identificación. Y por eso digo que uno es fruto de su tiempo, pero hay que ponerse allí. Que cuando acaba el serial, se sienten tan incapaces cuando muere George Reeves, se sienten tan incapaces de buscar un actor que le sustituya, que lo sustituyen por perros. Vienen por muñecos de perros porque dicen: es que nadie se va a creer que alguien que no sea George Reeves sea Superman.",
           "starts": [
             0.02, 0.14, 0.54, 0.61, 0.77, 0.83, 1.03, 1.24, 1.67, 1.92, 1.99,
             2.3, 3.27, 3.74, 4.21, 4.44, 4.52, 5.07, 5.13, 5.25, 5.45, 5.73,
-            6.19, 6.31, 6.43
-          ]
-        }
-      ]
-    },
-    {
-      "title": "show:12662",
-      "context": "Lo sustituyen por perros.",
-      "clip": "reeves-arturo-perros",
-      "startsAtSeconds": 7098,
-      "loudness": "8898878968798787978487768879788846838859795111788888877297888834975896997974396947889988788997216788868981657977668887989869798988798789887878898989988621788550",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "Vienen por muñecos de perros porque dicen: «Es que nadie se va a creer que sea alguien que no sea George Reeves, sea Superman».",
-          "starts": [
-            0.02, 0.19, 0.35, 0.88, 0.97, 1.38, 1.62, 1.86, 1.96, 2.07, 2.32,
-            2.47, 2.53, 2.59, 3.34, 3.5, 3.86, 4.64, 4.73, 4.86, 5.06, 5.29,
-            5.52, 5.72
+            6.19, 6.31, 6.43, 7.86, 8.48, 8.9, 9.19, 9.45, 9.57, 10.34, 10.43,
+            10.76, 12.34, 12.4, 12.6, 12.8, 13.47, 13.79, 14.06, 14.5, 14.8,
+            14.87, 15.0, 15.4, 15.59, 15.67, 15.98, 16.45, 17.23, 17.35, 17.93,
+            18.32, 18.42, 19.54, 19.74, 20.14, 20.29, 20.98, 21.19, 21.46,
+            21.68, 21.9, 22.02, 22.36, 22.49, 22.98, 23.05, 23.33, 23.42, 23.66,
+            23.77, 23.86, 24.96, 25.06, 25.17, 25.79, 25.97, 38.58, 38.75,
+            38.91, 39.44, 39.53, 39.94, 40.18, 40.42, 40.52, 40.63, 40.88,
+            41.03, 41.09, 41.15, 41.9, 42.42, 43.2, 43.29, 43.42, 43.62, 43.85,
+            44.08, 44.28
           ]
         },
         {
           "host": "juan-gomez-jurado",
-          "text": "Es un piloto, es un piloto que nunca se vio. Solo hay imágenes pequeñas. Porque ni siquiera eran perros.",
+          "text": "Es un piloto que nunca se vio. Solo hay imágenes pequeñas porque había...",
           "starts": [
-            6.4, 6.72, 6.94, 7.69, 7.9, 8.08, 8.42, 8.51, 8.85, 9.1, 9.52, 9.76,
-            9.87, 10.62, 11.44, 13.83, 13.97, 14.41, 14.7
+            46.25, 46.46, 46.64, 46.98, 47.07, 47.41, 47.66, 48.08, 48.32,
+            48.43, 49.18, 50.0, 50.23
           ]
-        }
-      ]
-    },
-    {
-      "title": "show:12662",
-      "context": "Sobre el piloto que se rodó tras la muerte de George Reeves.",
-      "clip": "reeves-juan-ejecutivos",
-      "startsAtSeconds": 7135,
-      "loudness": "89888859867799896213877887898778753776188988785997469888731386789998300749778872398999949798698853000000000389962241000069977848998731878777788868893682758699797753",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "La idea que tienen brillante los ejecutivos del cine y la televisión es decir: «Sustituyamos a Superman por enanos dentro de perros». Perros grandes, claro, pero como desde la Plaza Mayor, o sea, era de ese estilo.",
-          "starts": [
-            0.02, 0.13, 0.46, 0.59, 1.01, 1.99, 2.16, 3.53, 3.78, 4.12, 4.19,
-            4.3, 5.17, 5.37, 5.92, 7.1, 7.2, 8.07, 8.23, 8.79, 9.12, 9.2, 10.84,
-            12.05, 12.39, 13.38, 13.52, 13.67, 13.81, 13.88, 14.1, 14.35, 14.42,
-            14.54, 14.69, 15.29, 15.41
-          ]
-        }
-      ]
-    },
-    {
-      "title": "show:12662",
-      "context": "Sobre el mismo piloto.",
-      "clip": "reeves-juan-enanos",
-      "startsAtSeconds": 7112,
-      "loudness": "788889898989862478987898877878678999889879896887789889845797988578889878898876556886988788679877898987552463677988898432397849889988989758898988888888737659899889978798888666",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "text": "Ni siquiera eran perros.",
-          "starts": [0.02, 0.16, 0.6, 0.89]
         },
         {
-          "host": "javier-cansado",
-          "text": "Están exagerados, que dicen: «No, no puede ser».",
-          "starts": [1.58, 1.85, 2.34, 2.4, 2.58, 2.74, 2.83, 3.01]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "text": "No, es que no eran perros. O sea, quiero decir,",
-          "starts": [3.36, 4.64, 4.8, 4.94, 5.05, 5.21, 5.61, 5.67, 5.78, 5.88]
+          "host": null,
+          "text": "Por los perros que no creen que se dieron. Porque ni siquiera eran perros. Están exagerados que dicen: no, no puede ser.",
+          "starts": [
+            50.43, 50.53, 50.79, 51.2, 51.36, 51.53, 51.83, 51.9, 52.03, 52.19,
+            52.39, 52.53, 52.97, 53.26, 53.95, 54.22, 54.71, 54.77, 54.95,
+            55.11, 55.2, 55.38
+          ]
         },
         {
           "host": "juan-gomez-jurado",
           "main": true,
-          "text": "eran enanos metidos dentro de perros. O sea, era todavía peor.",
+          "text": "No, es que no eran perros. O sea, quiero decir, eran enanos metidos dentro de perros. O sea, era todavía peor.",
           "starts": [
-            6.09, 6.46, 6.92, 7.3, 7.52, 7.59, 7.94, 8.0, 8.13, 8.29, 8.74
-          ]
-        },
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "Era don Donato.",
-          "starts": [9.11, 9.3, 9.54]
-        },
-        {
-          "host": "javier-cansado",
-          "text": "Gracias a que ahora no tengamos tiempo. Qué pena haber tirado este programa.",
-          "starts": [
-            14.37, 14.47, 14.68, 14.74, 14.82, 14.9, 15.16, 15.47, 15.59, 15.8,
-            15.97, 16.29, 16.51
+            55.73, 57.01, 57.17, 57.31, 57.42, 57.58, 57.98, 58.04, 58.15,
+            58.25, 58.46, 58.83, 59.29, 59.67, 59.89, 59.96, 60.31, 60.37, 60.5,
+            60.66, 61.11
           ]
         }
       ]

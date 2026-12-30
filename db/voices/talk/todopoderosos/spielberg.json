@@ -1,486 +1,235 @@
 {
   "durationSeconds": 7490,
-  "hosts": [
-    "arturo-gonzalez-campos",
-    "rodrigo-cortes",
-    "juan-gomez-jurado",
-    "javier-cansado"
-  ],
+  "hosts": ["rodrigo-cortes", "juan-gomez-jurado"],
   "quotes": [
     {
       "title": "movie:839",
-      "context": "Sobre el encargo de la televisión.",
-      "clip": "duel-rodrigo-diez",
+      "context": "El acuerdo para rodar dentro del coche y el plazo de diez días",
+      "clip": "duel-5672-5712",
       "startsAtSeconds": 5672,
-      "loudness": "879948998887456788734100026898948889968779998854076888733000057797862895206665588722315878861055679999998310008878897788499984669766651444467686884989878640321087665569656679876897887544656896986853",
+      "loudness": "879947898887456778734100026897948889968779998854076888733000057797862795205665588722315878861055679998998310008878897778499983669765651444456676884989878640321077665569656679876897877544656896987887776659998885887882210579887873787977630000000057666788999897777999757776699997488876778576798612236898877677676567689963006765665599767778676601576362222220006999728889689557757747789998698600889557761112999000",
       "lines": [
         {
           "host": "rodrigo-cortes",
-          "text": "Pero, claro, tiene que hacer cosas en diez días.",
-          "starts": [0.02, 0.19, 0.5, 0.66, 0.73, 0.86, 1.35, 1.52, 1.7]
-        },
-        {
-          "host": "rodrigo-cortes",
           "main": true,
-          "text": "Tiene que hacer una película de setenta y pico minutos en diez días. En diez días no se puede rodar esa película.",
+          "text": "Tiene que hacer cosas en diez días. Tiene que hacer una película de setenta y pico minutos en diez días. En diez días no se puede rodar esa película. Además, el estudio le dice que tiene que rodar primero los fondos y luego hacer retroproyecciones. Y él dice que no, que eso no va a encajar, que eso es un coñazo, que eso en el fondo es más lento, que queda falso, que quiere rodar dentro del coche. Llega a una especie de acuerdo en el que le dicen: «Mira, rueda los fondos durante medio día, luego empiezas a hacer la peli como tú quieres. Si vemos que te mantienes en calendario, la hacemos como tú quieres y si no, nos vamos al estudio». Y lo cierto es que la puede hacer como él quiere, pero hacerla como él quiere es imposible.",
           "starts": [
-            2.69, 2.83, 2.89, 3.17, 3.35, 3.6, 3.66, 3.91, 3.98, 4.28, 4.93,
-            5.11, 5.35, 6.13, 6.2, 6.34, 6.54, 6.66, 6.81, 7.41, 7.63, 7.82
-          ]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "Además, el estudio le dice que tiene que rodar primero los fondos y luego hacer retroproyecciones. Y él dice que no, que eso no va a encajar, que eso es un coñazo.",
-          "starts": [
-            8.66, 9.38, 9.57, 10.01, 10.12, 10.97, 11.07, 11.3, 11.41, 11.63,
-            11.91, 12.05, 12.6, 12.68, 13.78, 14.05, 16.03, 16.09, 16.15, 16.37,
-            16.54, 16.92, 17.0, 17.17, 17.3, 17.36, 17.42, 17.94, 18.04, 18.18,
-            18.58, 18.73
+            0.5, 0.66, 0.73, 0.86, 1.35, 1.52, 1.7, 2.69, 2.83, 2.89, 3.17,
+            3.35, 3.6, 3.66, 3.91, 3.98, 4.28, 4.93, 5.11, 5.35, 6.13, 6.2,
+            6.34, 6.54, 6.66, 6.81, 7.41, 7.63, 7.82, 8.66, 9.38, 9.57, 10.01,
+            10.12, 10.97, 11.07, 11.3, 11.41, 11.63, 11.91, 12.05, 12.6, 12.68,
+            13.78, 14.05, 16.03, 16.09, 16.15, 16.37, 16.54, 16.92, 17.0, 17.17,
+            17.3, 17.36, 17.42, 17.94, 18.04, 18.18, 18.58, 18.73, 19.27, 19.37,
+            19.58, 19.71, 19.79, 20.01, 20.07, 20.28, 20.61, 20.71, 20.94, 21.9,
+            22.0, 22.23, 22.87, 23.16, 23.29, 24.51, 24.59, 24.68, 24.75, 24.99,
+            25.05, 25.37, 25.44, 25.5, 25.58, 25.71, 25.84, 26.04, 26.36, 26.52,
+            26.8, 27.08, 27.37, 27.65, 27.8, 28.1, 28.16, 28.25, 28.34, 28.51,
+            28.72, 28.83, 29.55, 29.75, 29.99, 30.09, 30.21, 30.66, 30.99,
+            31.98, 32.05, 32.37, 32.55, 32.68, 33.03, 33.09, 33.2, 33.3, 33.46,
+            33.7, 34.38, 35.66, 35.79, 36.12, 36.42, 36.49, 36.57, 36.66, 36.87,
+            37.04, 37.26, 37.37, 37.72, 37.83, 38.1, 38.3, 38.39, 39.06, 39.22
           ]
         }
       ]
     },
     {
       "title": "movie:839",
-      "clip": "duel-rodrigo-mamut",
-      "startsAtSeconds": 5485,
-      "loudness": "8889889689987688683989567668899976887401008988998988876275775469798689789998887665378878589977488877575104787555231867989778877892757878888837789998679997641",
+      "context": "La caída del camión y la presencia invisible de su conductor",
+      "clip": "duel-5933-6001",
+      "startsAtSeconds": 5933,
+      "loudness": "9763785987488981899787088587505688688998762000067666667899300000465660000038866569874556654446665576766646866467676679687646755546565764627676566789223321089898886588989879989500319699779797200000005776877698798899758885751667578857877526410001110575654688776676995968765767989987898988789937888868878889810999504998868986110588368987610006999999775867984100006666766630110029599979777897978755740001000979453002666567666400598888889617798100099787874599716869858830058958675035549998992867640000000997963898886988897789987500000007688999888507897750224336375778886988985788620000048858878889998788978986889989876730008968887858763578610000467887966666616569632677776787578683463552",
       "lines": [
         {
           "host": "rodrigo-cortes",
-          "text": "Para que toda su capacidad metafórica emerja por sí sola y resuene en el cerebro de cada uno de los espectadores.",
+          "main": true,
+          "text": "Bien, sucede que el jefe de especialistas tiene que bloquear el acelerador para que siga avanzando, porque tiene un sistema de seguridad, como tienen los trenes, de hombre muerto, para que si dejas de hacer presión se pare automáticamente el motor.",
           "starts": [
-            0.02, 0.17, 0.26, 0.45, 0.59, 1.06, 1.88, 2.34, 2.57, 2.75, 3.09,
-            3.2, 4.22, 4.34, 4.45, 4.77, 4.85, 5.04, 5.18, 5.25, 5.42
+            0.02, 0.37, 0.87, 0.96, 1.02, 1.33, 1.4, 2.29, 2.51, 3.16, 3.7, 5.3,
+            6.46, 6.65, 7.21, 7.77, 8.44, 8.64, 8.86, 9.03, 9.5, 9.57, 9.95,
+            10.11, 10.33, 10.48, 11.03, 11.26, 11.56, 11.97, 12.14, 12.22, 12.4,
+            12.68, 12.86, 13.06, 13.49, 13.77, 13.89, 14.43, 14.6
+          ]
+        },
+        {
+          "host": null,
+          "text": "Pues esto al revés, cuando deja de hacer presión, sí. Y como falla...",
+          "starts": [
+            15.5, 15.64, 15.81, 15.93, 16.35, 16.66, 16.82, 16.88, 17.04, 17.35,
+            18.01, 18.12, 18.43
           ]
         },
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "No hay que forzar el simbolismo en ningún sentido, basta con concentrarse en el camión y en el coche, nada más. Que se convierte de repente en un mamut persiguiendo a un hombre.",
+          "text": "El especialista no tiene más remedio que quedarse en el camión hasta el último instante. Y al final abre la puerta, salta, está montado literalmente desde el fotograma siguiente al que se ve el culo saliendo de cuadro del especialista, y lo único que se ve es la puerta abierta del camión cayendo. Y Spielberg decía: «Es la puerta a una secuela». Lo decía de broma, claro. Digo, pues en realidad no, porque puedes pensar: «Mira, el conductor se ha escapado», pero ningún espectador piensa que haya conductor ninguno, aunque lo haya. El que se cae es la ballena, que es el malo. El que se cae es el dinosaurio. Que la puerta está abierta o cerrada es absolutamente irrelevante. Y de hecho nadie se da cuenta de eso, porque ha muerto el malvado, que no es el conductor. El conductor no existe.",
           "starts": [
-            6.23, 6.36, 6.42, 6.54, 6.91, 7.0, 7.48, 7.55, 7.74, 8.3, 8.52,
-            8.67, 9.27, 9.35, 9.43, 9.77, 9.83, 9.91, 10.05, 10.62, 10.88,
-            11.47, 11.56, 11.65, 11.99, 12.05, 12.33, 12.4, 12.58, 13.0, 13.48,
-            13.54, 14.11
+            20.14, 20.48, 20.82, 20.88, 21.03, 21.11, 21.4, 21.52, 22.31, 22.46,
+            22.6, 22.94, 23.14, 23.2, 23.5, 24.77, 25.03, 25.15, 25.89, 26.02,
+            26.15, 26.57, 27.14, 27.39, 27.84, 28.55, 28.79, 29.01, 29.57,
+            30.01, 30.09, 30.2, 30.33, 30.4, 30.67, 31.21, 31.65, 31.73, 32.56,
+            32.73, 33.97, 34.03, 34.09, 34.27, 34.36, 34.49, 34.56, 34.69,
+            34.79, 35.11, 36.08, 36.2, 36.5, 37.49, 37.59, 37.94, 38.33, 38.64,
+            38.74, 38.88, 39.02, 39.15, 41.33, 41.44, 41.56, 41.67, 41.95,
+            42.47, 42.59, 42.73, 42.84, 43.17, 43.55, 44.33, 44.57, 45.16,
+            45.66, 45.8, 46.69, 46.92, 46.98, 47.99, 48.15, 48.51, 49.92, 50.51,
+            50.6, 50.77, 51.25, 51.73, 51.97, 52.14, 53.11, 53.21, 53.33, 53.49,
+            53.59, 53.67, 53.78, 54.33, 54.4, 54.48, 54.58, 55.49, 55.64, 55.77,
+            55.98, 56.47, 56.7, 56.82, 58.48, 58.64, 58.78, 59.02, 59.19, 59.48,
+            59.54, 60.01, 60.16, 60.8, 61.83, 61.93, 61.99, 62.17, 62.38, 62.49,
+            62.61, 63.17, 63.33, 64.03, 64.27, 64.33, 64.84, 65.4, 66.05, 66.15,
+            66.27, 66.37, 66.45, 66.83, 66.9, 67.18, 67.28
           ]
-        },
-        {
-          "host": "javier-cansado",
-          "text": "Salvaje.",
-          "starts": [14.31]
         }
       ]
     },
     {
       "title": "movie:839",
-      "context": "Sobre el final, cuando el camión ya ha caído.",
-      "clip": "duel-juan-incredulidad",
-      "startsAtSeconds": 5579,
-      "loudness": "877989778876620086960058899985000088989886787878627500099779787767989788787795998208898768677577994750088898777666838888988787876787643010798662",
+      "context": "El sonido y el montaje de la caída del camión",
+      "clip": "duel-6290-6375",
+      "startsAtSeconds": 6290,
+      "loudness": "8899777887888877688867868587400867887567763776798876375878886760007999977996576678777354058777421130168206878756558976765664374785774779878969886453010099988760000059899987646777756677887798888998868755576788776666689753010009775566763466788997847558765565210355466856777397876656666665547888551023667677667774566565655667788411110798876577656445652899998993899999979992886999997789898975788885666888777686000000000889799979898578888878997758597776769997995367678867775477675689768888455104003887878879889729641589962747766865400598999894966889965987867978969797879888868879979678852886976788977636787755765001083798879968974006489852788998898998899876875889988984665777788886887776569866766540047677788644467876344545568887555786677568400010009961867766596736766677565568776856676558623075876666688400577653656773000076867787768877775767663656451000000",
       "lines": [
         {
           "host": "juan-gomez-jurado",
-          "text": "Casi desde la incredulidad. Porque él se mueve al borde de ese risco...",
+          "text": "¿Cómo lo hace? Poniendo cinco cámaras y finalmente dejando un solo plano. Es muy interesante que nos paremos solo en ese minuto, el minuto que dura la agonía del monstruo, ¿no, Rodrigo?",
           "starts": [
-            0.02, 0.31, 0.52, 0.6, 1.62, 1.85, 2.21, 2.41, 3.41, 3.59, 3.95,
-            4.36, 4.61
+            0.02, 0.27, 0.38, 0.62, 0.87, 1.15, 1.53, 1.59, 1.99, 2.27, 2.33,
+            2.52, 3.13, 3.3, 3.51, 4.0, 4.08, 4.23, 4.58, 4.84, 4.93, 5.6, 6.63,
+            6.73, 7.12, 7.27, 7.66, 7.82, 8.2, 8.33, 8.93, 9.1
           ]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Levanta los brazos, pero no llega a alzarlos del todo, los vuelve a bajar diciendo: «Pero lo he hecho, lo he hecho de verdad».",
-          "starts": [
-            5.61, 5.94, 6.12, 6.5, 6.73, 6.9, 7.12, 7.18, 7.61, 7.75, 8.32, 8.5,
-            8.68, 8.74, 8.96, 9.43, 9.56, 9.69, 9.76, 10.29, 10.36, 10.42, 10.6,
-            10.68
-          ]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "text": "Es precioso.",
-          "starts": [10.99, 11.27]
         },
         {
           "host": "rodrigo-cortes",
-          "text": "Es muy frágil, es muy bonita.",
-          "starts": [11.9, 12.0, 12.16, 12.51, 12.97, 13.09]
-        }
-      ]
-    },
-    {
-      "title": "movie:839",
-      "context": "Sobre si la puerta del camión está abierta o cerrada al caer.",
-      "clip": "duel-rodrigo-ballena",
-      "startsAtSeconds": 5986,
-      "loudness": "7598999889617998860215337485778886988985798730000008867887899998888988986889899977740008978887849774579620000367897976666626669642677776598678683464563",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "El que se cae es la ballena, que es el malo. El que se cae es el dinosaurio. Que la puerta está abierta o cerrada es absolutamente irrelevante. Y, de hecho, nadie se da cuenta de eso. Porque ha muerto el malvado, que no es el conductor, el conductor no existe.",
+          "text": "Sí, además, ya nos hemos parado. Coloca un sonido de dinosaurio, precisamente, escondido entre el retorcimiento de hierros, que rescatará en la muerte del escualo en Tiburón, oculto también en la banda sonora, con otra serie de sonidos que forman parte del diseño de sonido, pero que encierran ese dinosaurio.",
           "starts": [
-            0.02, 0.12, 0.24, 0.4, 0.5, 0.58, 0.69, 1.24, 1.31, 1.39, 1.49, 2.4,
-            2.55, 2.68, 2.89, 3.38, 3.61, 3.73, 5.39, 5.55, 5.69, 5.93, 6.1,
-            6.39, 6.45, 6.92, 7.07, 7.71, 8.74, 8.84, 8.9, 9.08, 9.29, 9.4,
-            9.52, 10.08, 10.24, 10.94, 11.18, 11.24, 11.75, 12.31, 12.96, 13.06,
-            13.18, 13.28, 13.36, 13.74, 13.81, 14.09, 14.19
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:839",
-      "clip": "duel-cansado-maldad",
-      "startsAtSeconds": 6001,
-      "loudness": "467789987798668768888558798168989986687379986978689976787746766858556798486993218899888666667775766635778831885688875578998635666506547762011358882788866665146667876777646999989997779999798868998498998847898998797867666876479989886761",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "text": "Es que es un camión, que es el malo.",
-          "starts": [0.02, 0.12, 0.73, 0.82, 0.89, 1.2, 1.65, 1.74, 2.44]
-        },
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "Tú ves ese camión y dices: «malo». Esos ojos son maldad, esos faros solo comunican maldad. Maldad, maldad.",
-          "starts": [
-            2.81, 2.91, 3.08, 3.14, 3.39, 3.45, 3.59, 5.23, 5.41, 5.88, 6.25,
-            7.24, 7.43, 7.97, 8.16, 8.63, 9.05, 9.35
-          ]
-        },
-        {
-          "host": "javier-cansado",
-          "text": "Y echando humo por la cabeza.",
-          "starts": [10.78, 11.65, 11.99, 12.19, 13.19, 13.32]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "Un montón de matrículas de diferentes estados, colocadas casi a modo de muescas en el revólver.",
-          "starts": [
-            17.31, 17.44, 17.78, 17.85, 18.44, 18.52, 18.95, 19.52, 20.34, 20.6,
-            20.67, 20.95, 21.02, 21.48, 21.58, 21.76
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:839",
-      "context": "Sobre el tren eléctrico de Spielberg cuando era niño.",
-      "clip": "duel-juan-trenes",
-      "startsAtSeconds": 6255,
-      "loudness": "7977798899886265767786778965668868999971005650799646558998611037478706799897505768899996740659988889830004567666789633074989823978887899630000000000349886304987409697887697888840798867565666798877876885789878764891106779876670",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "text": "Con seis o siete años, porque además esa película se conserva,",
-          "starts": [
-            0.02, 0.44, 0.65, 0.71, 0.96, 1.34, 1.69, 2.15, 2.32, 2.62, 2.74
+            10.06, 13.45, 14.1, 14.21, 14.34, 14.52, 15.19, 16.47, 16.59, 16.93,
+            17.01, 17.75, 18.79, 19.42, 19.63, 19.79, 20.68, 21.46, 22.46,
+            22.66, 23.57, 23.66, 23.77, 24.18, 25.07, 25.96, 26.26, 26.96,
+            27.49, 27.86, 27.93, 28.03, 28.66, 29.2, 29.57, 29.8, 30.19, 30.36,
+            30.91, 31.04, 31.34, 31.62, 31.76, 32.14, 32.21, 33.15, 33.35,
+            33.57, 34.42, 34.59
           ]
         },
         {
           "host": "juan-gomez-jurado",
           "main": true,
-          "text": "Él rodó el tren acercándose por un lado y el tren, el mismo tren, ¿no?, yendo desde el otro, hasta que consiguió hacerlo chocar contra sí mismo.",
+          "text": "También es un milagro que él ponga cinco cámaras a grabar cómo cae, porque obviamente el camión solo lo pueden tirar una vez, y que después descarte y diga: «No, me voy a quedar solo con este plano», con ese suave tilt que va haciendo la cámara de arriba abajo mientras va representando esa muerte. Bueno, en yidis no. Esa muerte que podía haber dicho: «Oye, corto, corto, corto», pero deja un minuto la cámara quieta.",
           "starts": [
-            3.33, 3.52, 4.24, 4.63, 4.86, 5.36, 5.52, 5.59, 6.26, 6.37, 6.46,
-            6.89, 7.01, 7.3, 7.84, 8.13, 8.41, 8.54, 8.64, 9.11, 9.36, 10.95,
-            11.9, 12.65, 12.98, 13.25, 13.4
-          ]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "text": "Eso es esa energía primaria que luego representará de alguna forma esa necesidad de que el metal resuene.",
-          "starts": [
-            15.68, 16.2, 16.47, 16.65, 17.12, 17.8, 17.92, 18.28, 19.15, 19.22,
-            19.48, 19.82, 20.01, 20.57, 20.64, 20.76, 20.87, 21.64
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:839",
-      "context": "Sobre el ruido del camión al caer.",
-      "clip": "duel-rodrigo-dinosaurio",
-      "startsAtSeconds": 6306,
-      "loudness": "8889987555667655667597689787997977572667688877666679873100008776365775066687999867608876566311155566774778699777666666666546898763013666777666775556675666567788611101089687376766545764799999875",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Un sonido de dinosaurio, precisamente, escondido entre el retorcimiento de hierros. Que rescatará en la muerte del escualo en Tiburón.",
-          "starts": [
-            0.02, 0.14, 0.48, 0.56, 1.3, 2.34, 2.97, 3.18, 3.34, 4.23, 5.01,
-            6.01, 6.21, 7.12, 7.21, 7.32, 7.73, 8.62, 9.51, 9.81
-          ]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "Oculto también en la banda sonora, con otra serie de sonidos que forman parte del diseño de sonido, pero que encierran ese dinosaurio.",
-          "starts": [
-            10.51, 11.04, 11.41, 11.48, 11.58, 12.21, 12.75, 13.12, 13.35,
-            13.74, 13.91, 14.46, 14.59, 14.89, 15.17, 15.31, 15.69, 15.76, 16.7,
-            16.9, 17.12, 17.58, 18.14
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:839",
-      "clip": "duel-cansado-volante",
-      "startsAtSeconds": 7172,
-      "loudness": "8867796997877688889468788888711089898878696968887400897787774997988898939689889987899899888809715989879786988778775588788554323179884997877798988959785799898878888889865677679797787886888948647878640874110",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "text": "Que la vi hace unas semanas,",
-          "starts": [0.02, 0.31, 0.47, 0.58, 1.11, 1.3]
-        },
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "Me quedé flipado lo bien que conduce Dennis Weaver. O sea, por fin veo a un conductor que, en una recta, el volante va sin tocarlo.",
-          "starts": [
-            2.13, 2.25, 2.47, 3.19, 3.44, 3.72, 3.83, 4.26, 4.69, 5.51, 5.58,
-            5.76, 5.98, 6.4, 6.59, 6.66, 6.82, 7.34, 8.49, 8.65, 9.03, 9.66,
-            9.83, 10.32, 10.46, 10.77
-          ]
-        },
-        {
-          "host": "javier-cansado",
-          "text": "Sí, señor.",
-          "starts": [11.52, 11.69]
-        },
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "No hace esos giros raros que a ti te ponen muy nervioso. Es odioso.",
-          "starts": [
-            13.89, 14.56, 14.79, 15.07, 15.41, 15.71, 15.78, 15.84, 15.94,
-            16.02, 16.22, 16.34, 17.26, 17.39
-          ]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "¿Pero sabes por qué, Javi? Porque está conduciendo.",
-          "starts": [17.94, 18.07, 18.32, 18.45, 18.57, 18.81, 19.08, 19.26]
-        }
-      ]
-    },
-    {
-      "title": "movie:85483",
-      "clip": "evil-rodrigo-colombo",
-      "startsAtSeconds": 6625,
-      "loudness": "786564389898656559797998788637885898877898568788798996887500000009967678862320999977715499899887887786888467678407728988748663043776766661756246764897122211079864",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "text": "No es nada interesante, no tiene apenas nada rastreable, ni siquiera posterior.",
-          "starts": [
-            0.02, 0.81, 0.93, 1.2, 1.73, 1.81, 1.99, 2.44, 2.98, 3.62, 3.73,
-            4.08
+            35.22, 35.8, 35.94, 36.05, 36.5, 36.72, 37.03, 37.23, 37.55, 37.92,
+            37.98, 38.22, 38.4, 38.64, 38.86, 39.22, 39.34, 39.64, 39.8, 39.9,
+            40.1, 40.3, 40.49, 41.54, 41.62, 41.77, 42.08, 42.5, 42.56, 42.79,
+            42.95, 43.04, 43.12, 43.18, 43.4, 43.78, 43.96, 44.19, 44.55, 44.68,
+            44.83, 45.33, 45.76, 45.93, 46.01, 46.32, 46.42, 47.25, 47.39,
+            47.92, 49.27, 49.76, 49.88, 51.17, 51.38, 51.93, 52.1, 52.3, 52.51,
+            52.99, 53.25, 54.04, 54.17, 54.39, 54.74, 55.25, 55.45, 55.91,
+            56.31, 56.65, 56.84, 57.08, 57.27, 57.66, 57.77, 58.15
           ]
         },
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Es más interesante ver Colombo que ver Something Evil.",
-          "starts": [4.6, 4.67, 4.82, 5.21, 5.31, 6.47, 6.61, 6.74, 7.14]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "Tiene un inicio a cámara lenta muy interesante, que más pareciera de De Palma que de los gustos posteriores de Spielberg.",
+          "text": "Es que es hipnótico ese plano. Y él no puede saberlo a priori. Él hace lo que tiene que hacer, lo decide en montaje. Que es lo que hace en el segundo Indiana Jones cuando vuelan el puente colgante, que es colocar ochenta mil cámaras porque solo lo van a volar una vez. Pero cuando llega a montaje y ve ese plano, ese plano lo cuenta absolutamente todo, cuenta la agonía del animal mucho mejor de lo que lo habría hecho un montaje fragmentado.",
           "starts": [
-            7.76, 7.91, 8.02, 8.63, 8.73, 9.11, 9.5, 9.62, 10.13, 10.24, 11.31,
-            11.87, 12.0, 12.1, 12.86, 13.02, 13.16, 13.45, 14.19, 14.55, 14.62
+            58.97, 59.11, 59.21, 59.67, 60.2, 60.39, 61.28, 61.44, 61.65, 61.74,
+            61.99, 62.73, 62.81, 63.42, 63.57, 63.8, 63.89, 63.96, 64.13, 64.19,
+            64.27, 64.39, 64.76, 65.13, 65.5, 65.58, 65.67, 65.78, 65.91, 66.38,
+            66.54, 66.63, 66.96, 67.28, 67.6, 68.36, 68.72, 69.7, 69.97, 70.53,
+            70.6, 70.67, 71.08, 71.48, 71.89, 72.39, 72.61, 72.82, 72.91, 73.03,
+            73.1, 73.32, 73.51, 74.39, 74.77, 75.01, 75.22, 75.28, 75.9, 76.02,
+            76.14, 76.35, 76.74, 76.9, 77.15, 77.27, 77.56, 78.22, 78.75, 79.07,
+            79.31, 80.32, 80.77, 81.82, 82.07, 82.36, 82.42, 82.5, 82.58, 82.67,
+            82.99, 83.21, 83.31, 84.02
           ]
         }
       ]
     },
     {
       "title": "movie:85483",
-      "clip": "evil-rodrigo-angulos",
-      "startsAtSeconds": 6649,
-      "loudness": "5974797587787687688401057698950005988973987759886868787788977686865556899872111000109798599888836657798997887478797687867778787778677878861688775105899964788999898786572247743",
+      "context": "Un telefilme de posesiones posterior a Duel",
+      "clip": "something-evil-6586-6633",
+      "startsAtSeconds": 6585,
+      "loudness": "58979779872110006988796874666899754577787767986021100699886697775098988966987978868410589885787565562000008677764887008888969867469730000697299440138759653687989889778710000289878614566675979999857978987666657777567766540358678874777563667885765066968556675545677766666763300255858984511104866567666659976430079777764655876668875556867476654774687867765563000006889898876388977101100007996788751188678656448889755556879698778862788589787788845878879899688740000001996757986141499752",
       "lines": [
         {
           "host": "rodrigo-cortes",
-          "text": "Que aquí lumínicamente tienen interés.",
-          "starts": [0.02, 0.22, 0.77, 1.37, 1.59]
+          "main": true,
+          "text": "Something Evil, algo que en español creo que no se ha estrenado, que es «algo malvado», sorprende, porque es una película cien mil veces menos interesante. Incluso en lo visual llama mucho la atención lo floja que resulta.",
+          "starts": [
+            0.02, 0.66, 1.65, 2.3, 2.56, 2.66, 3.01, 3.14, 3.21, 3.27, 3.34,
+            3.4, 3.86, 3.93, 4.02, 4.22, 5.51, 6.57, 6.69, 6.79, 6.89, 7.23,
+            7.7, 7.95, 8.64, 9.19, 10.61, 10.94, 11.0, 11.08, 11.78, 12.1,
+            12.48, 12.57, 13.75, 13.94, 14.84, 14.9
+          ]
+        },
+        {
+          "host": null,
+          "text": "Que de hecho, sin ganas, a lo mejor.",
+          "starts": [15.51, 15.59, 15.65, 15.8, 15.99, 16.31, 16.37, 16.44]
         },
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "La parte de angulaciones extrañas no funciona, es mucho más amateur que en Duel. El trabajo de sonido no funciona, oye como gritos y llantos de un niño y no acabas de ubicarlos.",
-          "starts": [
-            2.36, 2.49, 3.44, 3.52, 4.31, 4.86, 5.01, 5.46, 5.55, 5.79, 5.97,
-            6.34, 6.5, 7.46, 8.41, 8.54, 8.98, 9.05, 9.58, 9.76, 10.3, 10.5,
-            11.18, 11.62, 11.69, 12.11, 12.17, 12.29, 12.55, 12.61, 12.72,
-            13.03, 13.09
-          ]
+          "text": "No lo sé.",
+          "starts": [17.44, 17.65, 17.76]
+        },
+        {
+          "host": null,
+          "text": "Decepcionado.",
+          "starts": [18.12]
         },
         {
           "host": "rodrigo-cortes",
-          "text": "Es muy extraño. Y para esto nos has parado, ¿no?",
+          "text": "El guion no es muy buen material. Ya no tenemos material de Matheson. Sucede en una zona rural, como el otro que se está rodando en ese momento, que ha sido un gran éxito literario, con posesiones, como en El exorcista, que se está rodando en ese momento y todavía no se ha estrenado, y que ha sido otro gran éxito literario de William Peter Blatty. No es nada interesante, no tiene apenas nada rastreable ni siquiera posterior, y es más interesante ver Colombo que ver Something Evil.",
           "starts": [
-            14.31, 14.74, 15.18, 15.66, 15.75, 15.96, 16.13, 16.27, 16.34, 16.66
+            18.82, 19.22, 19.62, 19.77, 19.88, 20.11, 20.27, 20.81, 20.89,
+            20.97, 21.27, 21.67, 22.23, 22.78, 23.26, 23.35, 23.52, 23.79,
+            24.11, 24.61, 24.81, 25.1, 25.19, 25.25, 25.43, 25.73, 25.81, 26.0,
+            26.34, 26.41, 26.52, 26.59, 26.65, 27.57, 27.86, 28.95, 29.46,
+            30.96, 31.25, 31.34, 31.72, 32.22, 32.31, 32.38, 32.59, 32.84,
+            32.91, 33.05, 33.47, 33.54, 33.76, 33.83, 33.89, 33.95, 34.37,
+            34.46, 34.54, 34.65, 34.73, 34.96, 35.14, 36.13, 36.71, 36.85,
+            37.08, 37.31, 39.91, 40.7, 40.82, 41.09, 41.62, 41.7, 41.88, 42.33,
+            42.87, 43.51, 43.62, 43.97, 44.43, 44.49, 44.56, 44.71, 45.1, 45.2,
+            46.36, 46.5, 46.63, 47.03
           ]
         }
       ]
     },
     {
       "title": "movie:5121",
-      "context": "Sobre quien juzga una película solo por su historia.",
-      "clip": "sugarland-juan-velazquez",
-      "startsAtSeconds": 7017,
-      "loudness": "69899788500777898970000006789488200007995950009686897405875888888740078589998820000009884988797850000000000059797997983698849770099667584877897376766377878765456215405267758781146640",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Que es lo mismo que ponerle a Velázquez nota en función de si está contando una batalla o si está sacando el cuarto de atrás de unas infantas. «Ay, a mí es que los cuadros con infantas, es que ahí no hay nada que contar». Hay que ser imbécil.",
-          "starts": [
-            0.02, 0.15, 0.27, 0.37, 1.14, 1.24, 2.51, 3.11, 3.71, 4.61, 4.75,
-            5.59, 5.67, 5.79, 5.99, 7.2, 7.39, 8.53, 8.64, 8.86, 9.08, 10.88,
-            11.03, 11.39, 11.45, 11.97, 12.03, 12.21, 12.89, 13.11, 13.18,
-            13.32, 13.43, 13.53, 13.66, 13.99, 14.15, 14.8, 14.92, 15.03, 15.13,
-            15.23, 15.32, 15.56, 15.69, 16.63, 16.73, 16.84, 17.01
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:5121",
-      "clip": "sugarland-cansado-cuadros",
-      "startsAtSeconds": 7057,
-      "loudness": "998699987776205888778988987778997689799954589989667677966721228418887656565788999865599969889778898888888999976677878989998877886675531",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "Vendíamos cuadros del Museo del Prado. Vendíamos conceptualmente, claro, no soy tonto, no era ilegal, pero vendíamos, bueno, es igual. Vendíamos a lo mejor una lanza que era del cuadro de Las lanzas, que la habíamos conservado. Era una cosa muy conceptual.",
-          "starts": [
-            0.02, 0.37, 0.65, 0.72, 0.97, 1.04, 1.46, 1.68, 2.3, 2.72, 2.8,
-            2.92, 3.32, 4.3, 4.46, 4.96, 5.09, 5.67, 6.14, 6.23, 7.7, 8.04, 8.1,
-            8.21, 8.46, 8.63, 9.05, 9.14, 9.27, 9.37, 9.53, 9.59, 9.65, 9.97,
-            10.06, 10.13, 10.28, 10.98, 11.06, 11.12, 11.21, 11.29
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:5121",
-      "context": "Sobre los regalos de la gente a la pareja que huye.",
-      "clip": "sugarland-juan-cerdo",
-      "startsAtSeconds": 7200,
-      "loudness": "999798969997888778887700999842213343498887988888987878401100002199898744899998988897099897796986885799859996887887887878788872988898498730000059989868585889866657557340279388994007789447663885987007477997778578979678662",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "text": "Cuando llegan al pueblo, son agasajados por todos los lugareños.",
-          "starts": [0.02, 0.32, 0.61, 0.74, 1.1, 1.3, 2.39, 3.68, 4.04, 4.22]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Le dan pañales para el niño, le dan una plancha, de repente le meten un paquete de seis cervezas, le meten un cerdo dentro del coche.",
-          "starts": [
-            6.55, 6.66, 7.23, 7.71, 7.86, 7.96, 8.51, 8.79, 9.04, 9.22, 10.79,
-            10.86, 11.12, 11.2, 11.42, 11.49, 11.78, 11.84, 12.03, 12.58, 12.74,
-            13.02, 13.17, 14.31, 14.67, 14.84
-          ]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "text": "Y siguen con el secuestrado todavía, sí. O sea, que están secuestrando a un señor.",
-          "starts": [
-            15.16, 15.22, 15.47, 15.59, 15.73, 16.2, 16.56, 19.19, 19.31, 19.7,
-            19.78, 20.07, 20.62, 20.71, 21.04
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:5121",
-      "clip": "sugarland-rodrigo-primera",
-      "startsAtSeconds": 7258,
-      "loudness": "89887978864875768989897947686898779820001987677688758874787719876430299889557568644100588899876457868978968698998757668766765756787448842",
+      "context": "El humor visual de Spielberg en el encuentro con un policía",
+      "clip": "the-sugarland-express-7339-7406",
+      "startsAtSeconds": 7338,
+      "loudness": "8888988964888657888878788499979989676876876878887686667566757667756678867587778661221100098858105556500214848776798871000369989988877766878875746400000008868878797778867875587479776404437657687778778757996667301221075678986897200665667368887455655689861000000304777636684777766479878867758986443534676478866757777677676665878776678786899837544699676767968675454566675777676652223321008999889994689969958888899926656558986868868210889988697777768778888888996110000079684778995776388776657676200000676878989787778898766987666888765410146655667666889742207898676869998876535779987898988778768765531455677786775311089998897998469389999730079996778710000799997876887778876610899864",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Llevamos dos horas hablando. Estamos empezando. Normalmente empezaríamos a hablar por la primera película, pero con Spielberg no puedes. Todo el mundo ha hecho cosas antes. Nadie nace y le dice «haz tu primera película», y la hace con 19 años.",
+          "text": "Narrativamente, además, demuestra muchas veces un humor muy especial que es estrictamente visual y que usa muchas veces en su carrera. No sé si recordáis al principio un momento en el que está la pareja, el matrimonio, y hay un oficial de policía, y supones que la cosa va a acabar a favor del oficial de policía. No sabes cuál va a ser el resultado de ese encuentro. Y hace un plano vacío, hecho contra el objetivo de una especie de terraplén. Están debajo de una loma o algo por el estilo. Dices: «Pues ahora emergerá alguien y sabremos quién ha ganado». Y de repente aparecen dos manos, sin más, levantadas. Y al subir, con el teleobjetivo, aparece el oficial de policía con las manos en alto. Y eso resulta muy divertido, estrictamente por yuxtaposición, que se parece mucho a ese momento en Encuentros en la tercera fase del que hablaremos el próximo día, cuando se ve en la cima de una montaña a alguien hablando de que han venido luces o un dios de más allá, y preguntan: «¿De dónde ha venido?». Y de repente, en primer término, aparecen un montón de manos señalando hacia arriba. En fin, esa capacidad de crear significado simplemente jugando con los valores de plano.",
           "starts": [
-            0.02, 0.29, 0.45, 0.67, 1.11, 1.4, 1.7, 2.54, 3.29, 3.35, 4.07,
-            4.22, 4.35, 4.68, 5.21, 5.34, 5.59, 5.84, 5.99, 6.87, 7.04, 7.11,
-            7.33, 7.39, 7.54, 7.86, 8.71, 9.7, 10.23, 10.32, 10.42, 10.62,
-            10.78, 10.87, 11.17, 11.69, 11.79, 11.91, 12.14, 12.49, 12.91
+            0.02, 0.97, 1.42, 1.79, 2.06, 2.28, 2.6, 2.95, 3.34, 3.98, 4.05,
+            4.15, 4.77, 5.1, 5.16, 5.26, 5.41, 5.67, 5.89, 5.96, 6.11, 6.43,
+            6.53, 6.66, 6.77, 7.18, 7.26, 7.58, 7.68, 8.9, 9.08, 9.21, 9.63,
+            9.92, 10.47, 10.87, 10.99, 12.27, 12.42, 12.61, 13.56, 14.02, 14.1,
+            15.3, 15.39, 16.04, 16.13, 16.23, 16.5, 16.56, 16.77, 17.44, 17.5,
+            17.91, 18.32, 18.75, 18.82, 19.2, 19.27, 19.41, 19.6, 19.67, 19.78,
+            19.84, 19.92, 20.36, 20.42, 20.54, 21.53, 21.59, 21.73, 21.81,
+            22.13, 22.91, 23.11, 23.35, 23.44, 23.95, 24.02, 24.11, 24.43,
+            24.49, 26.17, 26.74, 27.24, 27.32, 27.8, 28.2, 28.33, 28.47, 28.6,
+            28.67, 29.38, 29.62, 29.79, 29.92, 30.34, 30.51, 30.57, 30.88,
+            31.01, 31.09, 31.39, 31.48, 31.54, 31.77, 32.18, 32.35, 32.75,
+            32.95, 33.17, 33.87, 33.97, 34.08, 34.6, 34.74, 34.81, 35.27, 35.86,
+            35.98, 36.37, 36.44, 36.83, 36.92, 37.03, 37.31, 37.41, 38.41,
+            38.54, 38.76, 39.45, 39.91, 40.33, 40.78, 41.34, 41.89, 41.97,
+            42.07, 42.35, 42.99, 43.05, 43.21, 43.48, 43.56, 43.87, 43.95,
+            44.04, 44.35, 44.61, 44.68, 44.77, 45.06, 45.13, 45.46, 46.41, 46.9,
+            47.23, 47.52, 47.7, 47.8, 48.17, 48.23, 48.36, 48.99, 49.62, 50.01,
+            50.48, 50.56, 50.69, 50.87, 51.71, 52.07, 52.13, 52.29, 52.64,
+            54.26, 54.44, 55.24, 55.32, 55.89, 56.07, 56.44, 56.54, 57.01,
+            57.09, 57.17, 57.47, 57.57, 57.89, 58.23, 58.56, 58.63, 58.95,
+            59.02, 59.79, 60.26, 60.43, 61.11, 61.18, 61.34, 61.53, 62.4, 62.51,
+            63.51, 64.94, 65.67, 66.01, 66.11, 66.24, 66.55, 66.62
           ]
-        }
-      ]
-    },
-    {
-      "title": "movie:5121",
-      "clip": "sugarland-juan-wilder",
-      "startsAtSeconds": 7302,
-      "loudness": "568898998998999889978378862987999999887778867987878887973238997887898998878286949998885878859755774747865776415658639767400102898742",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "A mí me parece que es heredera también.",
-          "starts": [0.02, 0.1, 0.23, 0.37, 0.5, 0.64, 0.74, 1.13]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "text": "Es muy heredera de El gran carnaval también, ¿eh? Al mismo tiempo.",
-          "starts": [
-            2.07, 2.96, 3.19, 3.34, 3.5, 3.65, 3.83, 4.32, 4.77, 4.92, 5.04,
-            5.34
-          ]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Está recogiendo a Billy Wilder y prefigurando lo que van a hacer.",
-          "starts": [
-            6.17, 6.4, 6.81, 6.87, 7.09, 7.6, 7.72, 8.72, 8.84, 8.95, 9.05, 9.12
-          ]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "Después, los Coen también.",
-          "starts": [11.07, 11.4, 11.59, 11.78]
-        }
-      ]
-    },
-    {
-      "title": "movie:5121",
-      "clip": "sugarland-rodrigo-manos",
-      "startsAtSeconds": 7365,
-      "loudness": "7576346765776665589778757619874434536765578757667777666677568787775788875999557345898767568877273555367663776665532123210058988689972789879878578889726645549875531",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "text": "Están debajo de una loma o algo por el estilo. Dices: pues ahora emergerá alguien y sabremos quién ha ganado.",
-          "starts": [
-            0.02, 0.59, 1.09, 1.17, 1.65, 2.05, 2.18, 2.32, 2.45, 2.52, 3.23,
-            3.47, 3.64, 3.77, 4.19, 4.36, 4.42, 4.73, 4.86, 4.94
-          ]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "De repente aparecen dos manos, sin más, levantadas. Y al subir con el teleobjetivo aparece el oficial de policía con las manos en alto.",
-          "starts": [
-            5.33, 5.39, 5.62, 6.03, 6.2, 6.6, 6.8, 7.02, 7.72, 7.82, 7.93, 8.45,
-            8.59, 8.66, 9.12, 9.71, 9.83, 10.22, 10.29, 10.68, 10.77, 10.88,
-            11.16, 11.26
-          ]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "Y eso resulta muy divertido, estrictamente por yuxtaposición.",
-          "starts": [12.26, 12.39, 12.61, 13.3, 13.76, 14.18, 14.63, 15.48]
         }
       ]
     }

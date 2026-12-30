@@ -9,843 +9,669 @@
   "quotes": [
     {
       "title": "movie:381",
-      "clip": "ladron-rodrigo-elegante",
-      "startsAtSeconds": 424,
-      "loudness": "68998879843955800438887865678988678665798658898876255776126775654822688867076666557667768850010087899989999899899879998876486898867623878885100057846659573000300555897879864445876298576555675740000057640",
+      "context": "La fotografía en color y el tono ligero de Atrapa a un ladrón",
+      "clip": "to-catch-a-thief-403-495",
+      "startsAtSeconds": 402,
+      "loudness": "8898897998859999877667788871027888559876888774787700027233527757668985105779973958886899641306649846675435766642154440873895786698637765979877662677630004342337296879988796899986889810079888787719999810074328999786978988879743946800458888865578978677566798658997875254775126664746822698867076675667567768740010087899989989898799879988876685897867523868874100058746659472000300655897879863454775298566565685740000068856899999857498873412665446558877687687976665455544330336777772999877773214887767664558999621000769999988541001244444789998588889886000005999978885777788766666644540575494989875389898720000002986888589887776358687876647848753000998998997984988989789688766656405566677766544765678687577867777656758888677897887878300000028977600267757868655666888657668999778664678877663100003877987666747758981000008995989989698688868673839800795533687878588779883020089997298457755430075112766677679878875774777676557885866430",
       "lines": [
         {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Película elegante que pretende ser sofisticada, una comedia sofisticada.",
-          "starts": [0.02, 0.31, 1.07, 1.88, 2.2, 2.64, 3.08, 3.21, 3.47]
+          "host": "arturo-gonzalez-campos",
+          "text": "¿Os gusta esta peli? Aparte de que, bueno, yo creo que tiene una de las fotografías más bonitas, no lo sé, más en cuanto a los colores.",
+          "starts": [
+            0.02, 0.19, 0.42, 0.61, 0.92, 1.29, 1.37, 1.65, 1.88, 2.0, 2.11,
+            2.2, 2.36, 2.5, 2.58, 3.03, 3.77, 3.99, 4.33, 4.41, 4.5, 4.81, 5.98,
+            6.1, 6.31, 6.37, 6.5
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Óscar a Robert Burks por esta peli, sí, sí, señor.",
+          "starts": [
+            7.47, 8.45, 8.58, 9.26, 9.94, 10.02, 10.21, 10.43, 10.59, 10.74
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Es preciosa verla, no sé, verla porque además están dos tíos muy guapos todo el rato, siendo plenamente seductores.",
+          "starts": [
+            11.29, 11.86, 12.82, 13.21, 13.34, 13.59, 13.89, 14.13, 14.4, 15.91,
+            16.1, 16.28, 16.46, 16.91, 17.08, 17.25, 17.65, 18.55, 19.14
+          ]
         },
         {
           "host": "rodrigo-cortes",
-          "text": "No creo que sea de las mejores de Hitchcock. Tampoco creo que como mejor funcione sea como comedia. Efectivamente, está muy elegantemente realizada, muy elegantemente fotografiada. Tiene unas noches maravillosas y consigue unos cielos muy bonitos de noche.",
+          "main": true,
+          "text": "Es una película elegante que pretende ser sofisticada, una comedia sofisticada. No creo que sea de las mejores de Hitchcock. Tampoco creo que como mejor funcione sea como comedia. Efectivamente, está muy elegantemente realizada, muy elegantemente fotografiada. Tiene unas noches maravillosas y consigue unos cielos muy bonitos de noche. Hay alguna escena más memorable, más interesante, como la de la conducción por los bordes del acantilado, esta intriga juguetona de ladrón contra ladrón y un culpable inesperado, y esta historia de amor nuevamente juguetona. Pero creo que la película no se toma muy en serio a sí misma, lo cual no tiene nada de malo. Muchas grandes películas, grandes comedias no se toman en serio a sí mismas. En este caso es más bien que no es seria. No está planteada con seriedad, no necesariamente para bien, no es sólida como otras obras de él. Y realmente es una de esas películas que dejan poco. Uno cuando piensa en ella, piensa en los dos actores mirándose, o los dos actores besándose, o un cielo azul detrás de los dos actores.",
           "starts": [
-            4.25, 4.4, 4.56, 4.63, 4.75, 4.83, 5.09, 5.85, 6.14, 6.79, 7.07,
-            7.24, 7.49, 7.69, 7.92, 8.16, 8.39, 8.6, 9.61, 10.05, 10.2, 10.32,
-            10.86, 11.36, 11.63, 12.17, 12.75, 12.96, 15.07, 16.13, 17.36,
-            17.56, 17.76, 17.95, 18.27, 18.42, 18.8, 18.87
+            20.31, 21.36, 21.51, 21.8, 22.56, 23.37, 23.69, 24.13, 24.57, 24.7,
+            24.96, 25.74, 25.89, 26.05, 26.12, 26.24, 26.32, 26.58, 27.34,
+            27.63, 28.28, 28.56, 28.73, 28.98, 29.18, 29.41, 29.65, 29.88,
+            30.09, 31.1, 31.54, 31.69, 31.81, 32.35, 32.85, 33.12, 33.66, 34.24,
+            34.45, 36.56, 37.62, 38.85, 39.05, 39.25, 39.44, 39.76, 39.91,
+            40.29, 40.36, 41.69, 41.96, 42.58, 43.57, 44.05, 44.62, 44.84,
+            45.47, 47.14, 47.24, 47.31, 47.41, 48.21, 48.34, 49.0, 49.45, 49.75,
+            53.21, 53.42, 53.8, 55.32, 55.74, 56.14, 56.45, 56.98, 58.06, 58.35,
+            58.86, 60.96, 61.1, 61.26, 62.4, 62.46, 62.74, 63.22, 64.34, 64.51,
+            64.66, 64.73, 64.83, 65.11, 65.34, 65.59, 65.86, 66.07, 66.14,
+            66.35, 66.41, 66.54, 66.85, 66.95, 67.17, 67.5, 67.69, 67.88, 67.97,
+            68.24, 68.83, 69.08, 69.49, 69.76, 70.14, 70.25, 70.36, 70.65,
+            70.73, 70.92, 70.98, 71.21, 71.44, 71.54, 71.72, 71.97, 72.05,
+            72.23, 72.38, 72.5, 72.66, 73.47, 74.28, 74.58, 74.75, 75.19, 75.35,
+            76.4, 76.68, 77.44, 77.7, 77.98, 78.16, 79.14, 79.57, 79.79, 80.1,
+            80.39, 80.53, 81.67, 81.87, 82.26, 82.37, 82.46, 82.52, 82.66,
+            83.02, 83.13, 83.45, 84.66, 84.95, 85.32, 85.7, 85.8, 86.58, 86.75,
+            86.81, 86.91, 87.04, 87.55, 88.87, 88.97, 89.11, 89.23, 89.53,
+            90.12, 90.18, 90.33, 90.53, 90.77, 91.04, 91.1, 91.25, 91.38
           ]
         }
       ]
     },
     {
       "title": "movie:381",
-      "clip": "ladron-juan-gallina",
-      "startsAtSeconds": 742,
-      "loudness": "98889786756384877988956220485779865578841597877999679768400088687386887788519887589979760000677678771894077546676682355447620031056668989887678899399988798989788786600",
+      "context": "La escena de los cuatro policías buscando a Cary Grant",
+      "clip": "to-catch-a-thief-855-914",
+      "startsAtSeconds": 855,
+      "loudness": "77973763449998859888737666277657776467257773577555878516788875666562699799988787577523166889827158769514767588687877799646869897677576156987868777550000888777768765567646877755655303555777437768876845878866658869856446610000069788769898789735977882643763598778987889873000988888997200995372887610009886777851588587488327768776542618898972089697847557676686878886798769877697875688988589734534277994778419961795888776578786899885647967786322599888876886898849988879998999464879889876899887868888988997879799998986868689999999797997887589899998699627799889996989968889947886777966638986777777767885320",
       "lines": [
         {
-          "host": "juan-gomez-jurado",
+          "host": "javier-cansado",
           "main": true,
-          "text": "Lo que me divierte es que Hitchcock se permite el lujo de sacar a la gallina sobreviviendo al accidente, para que instantáneamente después el siguiente plano sea que James Stewart se está comiendo una gallina. James Stewart, que Cary Grant se está comiendo un pollo asado.",
+          "text": "Bueno, ahí el segundo principio de la termodinámica, ¿vale? Se cumple, pero de una manera radical. Hay una escena que eso no lo he visto, os lo juro, jamás lo he visto en otra película, nunca, ni antes ni después, y solo lo ha hecho en esa película. Llegan a buscar al Gato, a Cary Grant, llega la policía, llegan cuatro policías, un jefe y tres policías, ¿vale? Y entonces se bifurcan por allí y el jefe dice, señalando a cada uno: \"Tú vas por allí, tú vas por allí y tú vas por ahí\". Ole, porque en las películas que se hacen se oye uno que dice: \"Tú y tú por aquí, tú por allí, los demás seguidme\".",
           "starts": [
-            0.02, 0.11, 0.2, 0.3, 0.69, 0.79, 0.91, 1.35, 1.49, 1.89, 1.99,
-            2.72, 2.8, 3.2, 3.29, 3.46, 4.07, 4.92, 4.99, 6.02, 6.2, 6.32, 7.33,
-            7.84, 7.95, 8.43, 9.21, 9.54, 9.66, 9.98, 10.68, 10.8, 11.02, 11.68,
-            11.94, 12.57, 12.73, 14.14, 14.68, 14.9, 15.08, 15.16, 15.35, 15.56,
-            15.63, 15.81
+            0.02, 0.19, 0.54, 0.89, 1.53, 2.72, 2.9, 2.99, 3.6, 3.87, 4.0, 5.54,
+            5.65, 5.71, 5.79, 6.16, 7.79, 7.85, 7.99, 8.72, 8.8, 8.98, 9.08,
+            9.15, 9.23, 9.62, 9.79, 9.88, 10.3, 10.75, 10.88, 10.94, 11.14,
+            11.22, 11.39, 11.69, 12.09, 12.51, 12.9, 13.06, 13.53, 13.6, 13.93,
+            14.01, 14.07, 14.25, 14.31, 14.45, 15.2, 15.69, 15.78, 16.07, 16.98,
+            17.7, 18.43, 18.6, 19.25, 19.4, 19.48, 20.0, 20.19, 20.41, 20.79,
+            20.88, 21.11, 21.17, 21.27, 21.71, 22.5, 22.77, 23.11, 23.24, 23.69,
+            23.8, 24.15, 24.21, 24.29, 24.6, 27.11, 27.65, 27.71, 27.92, 28.42,
+            28.8, 28.94, 29.11, 29.82, 30.03, 30.21, 30.34, 30.79, 30.87, 31.02,
+            31.14, 31.29, 31.5, 31.91, 31.99, 32.08, 32.18, 32.48, 32.57, 32.68,
+            33.06, 33.19, 33.35, 33.52, 33.58, 33.95, 34.05, 34.11, 34.3, 34.45,
+            34.86, 34.97, 35.1, 35.37, 35.55, 35.78
+          ]
+        },
+        {
+          "host": null,
+          "text": "Es verdad.",
+          "starts": [36.2, 36.29]
+        },
+        {
+          "host": "javier-cansado",
+          "text": "¿Y cómo te pones de acuerdo? O sea, ¿cómo te pones de acuerdo? Aquí dice: \"Ole, ole\".",
+          "starts": [
+            36.63, 36.69, 36.85, 36.94, 37.13, 37.21, 37.5, 37.57, 37.74, 37.87,
+            37.93, 38.0, 38.22, 39.35, 39.84, 40.3, 40.74
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Y luego hay otra cosa que me impresiona de esta película. Estabais despreciando una película que está claro ahora que es una obra maestra.",
+          "starts": [
+            44.06, 44.12, 44.19, 44.27, 44.43, 44.51, 44.58, 44.64, 45.0, 45.07,
+            45.14, 45.55, 45.96, 46.47, 46.59, 46.99, 47.14, 47.36, 47.74, 48.0,
+            48.07, 48.19, 48.33, 48.66
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Hombre, claro. Claro, es así el tommyleejonesismo: \"Quiero un control en cada caseta de perro de aquí al fugitivo, se llama Richard Kimble\". Y entonces se miran todos entre ellos diciendo: \"¿Este tío qué está pidiendo?\"",
+          "starts": [
+            49.06, 49.26, 49.54, 49.86, 49.98, 50.25, 50.89, 51.53, 51.97,
+            52.49, 52.88, 52.99, 53.19, 53.61, 53.68, 54.03, 54.1, 54.35, 54.57,
+            55.13, 55.23, 55.53, 55.88, 56.22, 56.29, 56.71, 56.9, 57.16, 57.24,
+            57.33, 57.63, 57.88, 58.07, 58.22, 58.29, 58.44
           ]
         }
       ]
     },
     {
       "title": "movie:381",
-      "clip": "ladron-arturo-vacaciones",
-      "startsAtSeconds": 787,
-      "loudness": "5677776988686747678899511187648999400762426989950067578885487158727664688636676566757567877885104676557620134644766776875579610596999988867848898998888877898787520",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "Es la película de un tío que se lo está pasando bien de vacaciones con sus colegas, trabajando con los actores con los que mejor se lleva,",
-          "starts": [
-            0.02, 0.17, 0.45, 0.85, 0.91, 1.03, 1.17, 1.24, 1.34, 1.4, 1.57,
-            1.96, 2.59, 2.7, 3.71, 3.9, 4.13, 5.0, 5.52, 5.63, 5.77, 6.25, 6.41,
-            6.55, 6.66, 6.92, 7.07
-          ]
-        },
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "porque él con Grace Kelly se llevaba muy bien, y con Cary Grant ya ha quedado claro que sí. Y es una peli autorregalo, ¿no?",
-          "starts": [
-            7.32, 7.54, 7.61, 8.16, 8.33, 8.5, 8.62, 8.91, 9.11, 9.66, 9.76,
-            10.12, 10.48, 10.84, 10.96, 11.02, 11.36, 11.68, 12.14, 12.74,
-            14.07, 14.25, 14.39, 14.93, 15.72
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:381",
-      "clip": "ladron-cansado-policias",
-      "startsAtSeconds": 874,
-      "loudness": "8789776498798564467200010799888599988798439689836517633978789958798740009878879983109953758877200099776778615796775894277678765426279989740595958576076766878888877887789877988745540",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "text": "Llegan cuatro policías, un jefe y tres policías, ¿vale? Y entonces se bifurcan por allí, y el jefe dice,",
-          "starts": [
-            0.02, 0.21, 0.43, 0.81, 0.9, 1.13, 1.19, 1.29, 1.73, 2.52, 2.79,
-            3.13, 3.26, 3.71, 3.82, 4.17, 4.23, 4.31, 4.62
-          ]
-        },
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "señalando a cada uno: «Tú vas por allí. Tú vas por allí y tú vas por ahí». Ole, porque en las películas que se hacen se oye uno que dice: «Tú y tú por aquí, tú por allí, los demás seguidme».",
-          "starts": [
-            7.13, 7.67, 7.73, 7.94, 8.44, 8.82, 8.96, 9.13, 9.84, 10.05, 10.23,
-            10.36, 10.81, 10.89, 11.04, 11.16, 11.31, 11.52, 11.93, 12.02, 12.1,
-            12.2, 12.5, 12.59, 12.7, 13.08, 13.21, 13.37, 13.54, 13.6, 13.97,
-            14.07, 14.13, 14.32, 14.47, 14.88, 14.99, 15.12, 15.39, 15.57, 15.8
-          ]
-        },
-        {
-          "host": "javier-cansado",
-          "text": "Es verdad. ¿Y cómo te pones de acuerdo?",
-          "starts": [16.22, 16.31, 16.65, 16.71, 16.87, 16.96, 17.15, 17.23]
-        }
-      ]
-    },
-    {
-      "title": "movie:381",
-      "clip": "ladron-arturo-fuegos",
-      "startsAtSeconds": 1130,
-      "loudness": "476787787678896899887778766788400067898898899610497888767578779888589766359999765577544545777887887776688987677526787798998989986889889788852",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "Se tumban uno encima del otro y, bueno, la cosa se pone muy calentita. Pues",
-          "starts": [
-            0.02, 0.17, 0.55, 0.76, 1.17, 1.28, 1.77, 2.07, 2.26, 2.36, 2.57,
-            2.69, 3.4, 3.94, 4.85
-          ]
-        },
-        {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "lo que hace es enseñarte unos fuegos artificiales como metáfora del orgasmo.",
-          "starts": [
-            5.05, 5.17, 5.31, 5.49, 5.61, 6.4, 6.67, 7.01, 8.19, 8.45, 9.61,
-            9.73
-          ]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "Esa no es la más sofisticada de la actualidad. No, no es la más elegante de la actualidad.",
-          "starts": [
-            10.36, 10.55, 10.66, 10.72, 10.83, 10.95, 11.55, 11.61, 11.68,
-            11.76, 11.95, 12.08, 12.16, 12.26, 12.47, 12.95, 13.03, 13.12
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:381",
-      "context": "Sobre la escena del tejado. Habla como el personaje.",
-      "clip": "ladron-juan-miedo",
-      "startsAtSeconds": 1222,
-      "loudness": "479889697886200896867546785640007876735665884005745717686008896888887878867788887997778998588789586986777879989786888748778758888889310039999999876765001233",
+      "context": "El miedo de Hitchcock en lo alto del decorado con Robert Burks",
+      "clip": "to-catch-a-thief-1205-1257",
+      "startsAtSeconds": 1204,
+      "loudness": "485878288871686478998255778787787606897888620678787873200000189899865657877867866987643000000000000768595168876640100478777745788775558664626105614235400338985676567776663000000864997977889750068858765377736100087757166578700266076577840488887888868868486897879878799978878797878867888999898877867778877788897982000799999988867620045689676653656441089643222012100046878576579788968799772009699499788876628200768987889667300779999999679838878786200000297987989388786676000000000287766893188775441456567598986778888996964544540",
       "lines": [
         {
           "host": "juan-gomez-jurado",
           "main": true,
-          "text": "Estoy muerto de miedo. No sé cómo bajar de aquí. Y me gustaría saber si usted podría, primero, echarme una mano y, segundo, tranquilizarme un poco. Y mientras tanto, usted y yo fingimos que estamos haciendo algo como súper importante para que la gente no note el miedo que yo estoy pasando.",
+          "text": "Hitchcock está subido a la parte alta del decorado y llama a Robert Burks, y le pide al operador de fotografía que suba allí con él. Y entonces Robert Burks le dice: \"¿Qué es lo que necesita, señor Hitchcock?\" Y le dice: \"Pues mire, es que no me hace falta absolutamente nada, pero estoy muerto de miedo, no sé cómo bajar de aquí. Y me gustaría saber si usted podría, primero, echarme una mano y, segundo, tranquilizarme un poco. Y mientras tanto, usted y yo fingimos que estamos haciendo algo como súper importante para que la gente no note el miedo que yo estoy pasando\".",
           "starts": [
-            0.02, 0.27, 0.76, 0.85, 1.51, 1.72, 1.91, 2.15, 2.49, 2.58, 3.24,
-            3.36, 3.58, 4.1, 4.65, 4.86, 5.19, 5.9, 6.18, 6.46, 6.55, 6.79,
-            6.85, 7.17, 7.82, 7.92, 8.43, 8.77, 9.06, 9.27, 9.42, 9.49, 9.61,
-            10.17, 10.25, 10.54, 10.9, 11.12, 11.34, 11.58, 12.14, 12.28, 12.34,
-            12.41, 12.69, 12.81, 13.68, 13.86, 14.2, 14.27, 14.38, 14.52
+            0.02, 0.51, 1.5, 2.18, 2.29, 2.37, 2.61, 2.82, 2.94, 3.53, 3.89,
+            4.37, 4.85, 5.47, 6.09, 6.17, 6.29, 6.56, 6.67, 6.98, 7.04, 7.9,
+            7.98, 8.22, 8.38, 8.59, 9.91, 10.0, 11.83, 12.07, 12.31, 12.37,
+            12.56, 12.74, 12.84, 12.93, 13.03, 13.53, 13.73, 14.29, 14.35,
+            14.43, 14.67, 14.87, 15.36, 15.47, 15.58, 15.66, 15.73, 15.89,
+            16.18, 16.84, 17.68, 17.88, 18.13, 18.62, 18.71, 19.37, 19.58,
+            19.77, 20.01, 20.35, 20.44, 21.1, 21.22, 21.44, 21.96, 22.51, 22.72,
+            23.05, 23.76, 24.04, 24.32, 24.41, 24.65, 24.71, 25.03, 25.68,
+            25.78, 26.29, 26.63, 26.92, 27.13, 27.28, 27.35, 27.47, 28.03,
+            28.11, 28.4, 28.76, 28.98, 29.2, 29.44, 30.0, 30.14, 30.2, 30.27,
+            30.55, 30.67, 31.54, 31.72, 32.06, 32.13, 32.24, 32.38
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Mientras no tuviera que bajar en brazos.",
+          "starts": [33.14, 33.38, 33.58, 33.88, 33.99, 34.27, 34.39]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Robert Burks aceptó la partida y tomó el control y ya consiguió distraer a la gente para que Hitchcock bajara con cierta elegancia. ¿A ti te pasa alguna vez que hayas pasado miedo y has tenido que pedir ayuda a alguien?",
+          "starts": [
+            36.54, 36.71, 36.87, 37.04, 37.1, 37.47, 37.53, 37.83, 37.93, 38.33,
+            38.41, 38.87, 39.22, 39.48, 39.54, 39.64, 39.91, 40.04, 40.13,
+            40.85, 41.17, 41.31, 41.59, 42.31, 42.44, 42.55, 42.65, 42.85,
+            43.11, 43.3, 43.43, 43.64, 43.95, 45.09, 45.39, 45.55, 45.75, 45.91,
+            46.17, 46.46, 46.52
+          ]
+        },
+        {
+          "host": null,
+          "text": "¿En un set? En un set, en un set. Por eso, porque Hitchcock tenía mucho vértigo.",
+          "starts": [
+            47.81, 47.97, 48.27, 48.68, 48.78, 48.88, 49.11, 49.2, 49.26, 49.5,
+            49.6, 49.75, 49.98, 50.83, 51.08, 51.39
           ]
         }
       ]
     },
     {
       "title": "movie:11219",
-      "clip": "harry-rodrigo-pluma",
-      "startsAtSeconds": 1458,
-      "loudness": "899840479687767684767776778767757876511110888876616788856984995336389995269889588889987787598998758887863000068999977958899995108989767896778874666566788764",
+      "context": "El guion afilado de Pero ¿quién mató a Harry? y el debut de Shirley MacLaine",
+      "clip": "the-trouble-with-harry-1430-1505",
+      "startsAtSeconds": 1430,
+      "loudness": "898885798895878888847877867688788687652066777685789666644774764787694755666768767778877775566856410015578689969821008777988998479996749887210687788798567777537667887646699988867455667676687776504636648887656678787773110298968688777878665762000089676999988951075659977883888697776787678987303786876666836676756776577578664111007888765156777469838853253899952698895898899877875989987588878630000689999779698999952099897778967788747666777998998999899979866787647877776873687666878841777777765006877678999878778776788787786876566765227689877674757200888896755689579999878788879799662258797889998876877765304574758999888874566545644466898698877668776420888999797997288877677666658759789999999888998999978888878987877768986668876877886100687764777646676445885764",
       "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "text": "De réplica contra réplica, no es el de Katharine Hepburn contra James Stewart. Sin embargo,",
-          "starts": [
-            0.02, 0.79, 1.15, 1.52, 2.05, 2.27, 2.41, 2.56, 2.86, 3.16, 5.03,
-            5.62, 5.96, 6.58, 6.74
-          ]
-        },
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "esta película está escrita con una sofisticación muy especial y con grandes réplicas de pluma muy afinada y muy afilada.",
+          "text": "Es verdad que es una peli sorprendentemente bien escrita, porque además no es lo habitual en la carrera de Hitchcock. No porque estén mal escritas, sino porque no busca ese tipo de comedia de réplica y contrarréplica. El suyo es un universo cinematográfico, visual, de corte, e incluso el humor está muchas veces en el sentido de la imagen, cómo contradice una insinuación o cómo se consigue crear una paradoja visual interesante para el espectador. Pero su cine no es el de escritura, no es el de screwball comedy, no es el de réplica contra réplica, no es el de Katharine Hepburn contra James Stewart. Sin embargo, esta película está escrita con una sofisticación muy especial y con grandes réplicas de pluma muy afinada y muy afilada.",
           "starts": [
-            6.94, 7.36, 7.61, 7.75, 8.13, 8.28, 8.51, 9.21, 9.49, 10.08, 10.14,
-            10.94, 11.71, 12.26, 12.79, 13.37, 13.67, 14.39, 14.47, 14.62
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:11219",
-      "clip": "harry-cansado-dia",
-      "startsAtSeconds": 1596,
-      "loudness": "87888777653104667763266478999767978686874327878878772005555455345565677877667877888979567984579989778475222688998697528889998888999987897777788886400025957745762679796954676466521641686798875533",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "text": "Hay algunos diálogos que me han impactado. Ya están hablando, dice:",
-          "starts": [
-            0.02, 0.11, 0.3, 0.51, 0.58, 0.66, 0.73, 2.1, 2.26, 2.47, 2.78
+            0.02, 0.09, 0.39, 0.47, 0.65, 0.77, 0.93, 1.7, 1.84, 2.24, 2.48,
+            2.76, 2.97, 3.12, 3.21, 3.55, 4.02, 4.17, 4.51, 4.57, 4.88, 4.97,
+            5.15, 5.36, 5.5, 5.89, 6.11, 6.34, 6.66, 6.99, 7.19, 7.69, 7.89,
+            8.4, 8.55, 8.86, 8.92, 10.16, 10.24, 10.46, 10.57, 10.73, 11.56,
+            12.52, 13.23, 13.31, 14.16, 14.22, 14.56, 14.64, 15.08, 15.77,
+            16.06, 16.33, 16.45, 16.63, 17.04, 17.13, 17.42, 17.94, 18.16, 18.8,
+            19.46, 20.23, 20.3, 20.5, 20.62, 21.02, 21.22, 21.97, 22.45, 22.76,
+            23.2, 23.34, 23.41, 24.43, 24.6, 24.77, 25.06, 25.2, 25.33, 25.46,
+            25.94, 26.47, 26.56, 26.66, 26.78, 27.04, 27.3, 27.81, 28.03, 28.27,
+            28.42, 29.19, 29.55, 29.92, 30.45, 30.67, 30.81, 30.96, 31.26,
+            31.56, 33.43, 34.02, 34.36, 34.98, 35.14, 35.34, 35.76, 36.01,
+            36.15, 36.53, 36.68, 36.91, 37.61, 37.89, 38.48, 38.54, 39.34,
+            40.11, 40.66, 41.19, 41.77, 42.07, 42.79, 42.87, 43.02
           ]
         },
         {
           "host": "javier-cansado",
-          "main": true,
-          "text": "«¡Qué día tan maravilloso!». Y dice la otra: «Pero ayer fue también un día muy bueno y no dijo usted nada». A mí me parece una delicia.",
+          "text": "A mí me recuerda un poco algunos diálogos de los Marx, de Groucho Marx con Margaret Dumont, que Margaret Dumont no contesta, simplemente es la receptora de los chistes, y me recuerda mucho a eso.",
           "starts": [
-            4.26, 4.4, 4.5, 4.64, 5.5, 5.57, 5.79, 5.89, 6.36, 6.54, 6.73, 6.93,
-            7.52, 7.69, 7.82, 7.96, 8.19, 8.26, 8.36, 8.53, 8.7, 10.89, 10.97,
-            11.81, 11.95, 12.23, 12.45
-          ]
-        },
-        {
-          "host": "javier-cansado",
-          "text": "Dice: «¿Cómo se llama? Si no me lo quiere decir, invéntese su nombre». Todo es así.",
-          "starts": [
-            13.94, 14.08, 14.24, 14.34, 16.0, 16.18, 16.26, 16.32, 16.4, 16.56,
-            16.96, 17.35, 17.48, 18.8, 18.92, 19.03
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:11219",
-      "clip": "harry-rodrigo-ingles",
-      "startsAtSeconds": 1648,
-      "loudness": "85888689889988878998876577867658988889759898778389788987799888758988856898763041069799998788799841100076889898899799983579866678765740",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "text": "Esos pequeños cuentos que tienen esa visión irónica que es absolutamente natural y que es deliciosa, y en los que nadie se ríe particularmente porque simplemente",
-          "starts": [
-            0.02, 0.16, 0.59, 0.91, 1.0, 1.24, 1.41, 1.63, 1.96, 2.05, 2.16,
-            2.92, 3.42, 3.49, 3.6, 3.69, 4.21, 4.27, 4.38, 4.48, 4.77, 5.01,
-            5.21, 5.39, 6.19, 6.37
+            43.45, 43.51, 43.58, 43.69, 43.94, 44.0, 44.18, 44.46, 44.86, 44.98,
+            45.11, 45.23, 46.13, 47.02, 47.92, 48.3, 48.57, 49.54, 49.65, 49.91,
+            50.31, 50.42, 50.88, 51.28, 51.39, 53.01, 53.75, 53.82, 53.94,
+            54.61, 54.67, 54.76, 55.04, 55.14, 55.24
           ]
         },
         {
           "host": "rodrigo-cortes",
-          "main": true,
-          "text": "constituyen la naturalidad de la mirada inglesa. Y sin embargo, en Estados Unidos eso no acaba de funcionar.",
+          "text": "Pero está muy bien interpretada, ¿eh? De hecho, el personaje de ella, de Shirley MacLaine... Creo que es la primera película de Shirley MacLaine.",
           "starts": [
-            6.77, 7.41, 8.11, 8.72, 8.78, 8.88, 9.18, 10.26, 10.32, 10.42,
-            10.63, 10.69, 10.98, 11.32, 11.51, 11.92, 12.22, 12.28
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:11219",
-      "clip": "harry-juan-mal",
-      "startsAtSeconds": 1870,
-      "loudness": "988797758667778868767768755776200000089797698885386768597167306365664000489978978878688777987788864778888766765976773676610998886887886882878686556776699896299888769787888888978969695998899988653",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "text": "Vibran todos los personajes y la propia película en una frecuencia muy extraña, en que",
-          "starts": [
-            0.02, 0.32, 0.47, 0.58, 1.07, 1.13, 1.2, 1.46, 1.78, 1.86, 1.93,
-            2.34, 2.52, 3.73, 3.94
+            55.69, 55.92, 56.09, 56.23, 56.34, 57.01, 57.21, 57.27, 60.3, 60.41,
+            60.88, 60.97, 62.35, 63.12, 64.59, 66.07, 66.2, 66.26, 66.32, 66.39,
+            66.64, 66.88, 66.94, 67.27
           ]
         },
         {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "el mal en esta película no existe. No hay. Lo ha borrado por completo. Es la única película de Hitchcock",
-          "starts": [
-            4.26, 4.43, 4.88, 4.99, 5.21, 5.85, 6.22, 6.59, 6.73, 7.32, 7.56,
-            7.65, 8.24, 8.44, 8.85, 8.95, 9.04, 9.32, 9.63, 9.69
-          ]
+          "host": null,
+          "text": "Sí, es su primera película como actriz.",
+          "starts": [67.59, 67.74, 67.8, 67.92, 68.32, 68.68, 68.82]
         },
-        {
-          "host": "juan-gomez-jurado",
-          "text": "en donde no hay ningún personaje que sea negativo.",
-          "starts": [
-            10.08, 10.17, 12.3, 12.39, 12.47, 12.71, 13.07, 13.13, 13.27
-          ]
-        },
-        {
-          "host": "javier-cansado",
-          "text": "Hay un policía, ¿no? Un policía un poquito.",
-          "starts": [13.82, 13.89, 13.96, 14.35, 14.52, 14.62, 14.87, 14.95]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "text": "Pero no es negativo. Él está haciendo lo que debe.",
-          "starts": [
-            15.21, 15.32, 15.69, 15.94, 17.87, 17.98, 18.15, 18.47, 18.56, 18.71
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:11219",
-      "context": "Sobre las comunidades pequeñas.",
-      "clip": "harry-rodrigo-tacano",
-      "startsAtSeconds": 1980,
-      "loudness": "739864885499878886100067288988666883536699688588655766666867678888787955657756898887862676776787767899899889959989789578647888897776777685775740577752",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "En las que uno puede ser el egoísta y otro puede ser el tacaño y otro puede ser el bondadoso, pero todos son buenos.",
-          "starts": [
-            2.24, 2.32, 2.45, 2.54, 2.64, 2.87, 3.1, 3.21, 3.8, 3.86, 4.22,
-            4.49, 4.77, 4.93, 5.38, 5.44, 5.62, 5.83, 5.96, 6.06, 6.63, 6.79,
-            7.02, 7.2
-          ]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "Simplemente es que el papel del tacaño le ha tocado a uno.",
-          "starts": [
-            7.75, 8.23, 8.31, 8.41, 8.69, 8.97, 9.08, 9.29, 9.51, 9.57, 9.9,
-            9.97
-          ]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "text": "Una buena parte del cine de Wes Anderson, que espero que algún día le hagamos un Todopoderosos.",
-          "starts": [
-            10.03, 10.2, 10.49, 10.8, 10.91, 11.15, 11.23, 11.47, 12.0, 12.08,
-            12.37, 12.44, 12.65, 12.77, 12.84, 13.18, 13.53
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:11219",
-      "clip": "harry-arturo-hojas",
-      "startsAtSeconds": 2075,
-      "loudness": "8577654788575100079789986888897872000098874678777689789968696989868677639956776877885766001785886889426788776889787898310988888728887397772784976730028996887799995560",
-      "lines": [
         {
           "host": "arturo-gonzalez-campos",
-          "text": "Él necesitaba esos colores de las hojas para reflejar ese otoño.",
+          "text": "Él la ve en un musical, en The Pajama Game, y la contrata para hacerla.",
           "starts": [
-            0.02, 0.33, 1.73, 1.98, 2.5, 2.56, 2.86, 3.79, 4.67, 5.67, 5.94
+            69.25, 69.36, 69.49, 70.76, 70.87, 71.09, 71.63, 71.93, 72.22,
+            72.52, 73.79, 73.89, 74.23, 74.67, 74.77
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:11219",
+      "context": "La ausencia del mal en Pero ¿quién mató a Harry? y su parecido con Berlanga",
+      "clip": "the-trouble-with-harry-1864-1915",
+      "startsAtSeconds": 1863,
+      "loudness": "79886877799776277776678786778867686466887787655614768873578715888797747567668867667657753776300000089898598885186768697158406365665100589988979888688877987798955788888856866986774676620998986887997982889787656776699897399998869788889998988959793999999999877889628877556798998994998885597678774878640019789658699868799978588868767676777876645766871007577787840078758748876877667247667677677728988767898899956066776776567766417868876677777999867776465775895638877410688875866886876677888767787987567657759866777649757663",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Creo que en esta película lo que decide, y por eso creo que antes Rodrigo ha acertado perfectamente cuando ha dicho que vibran todos los personajes y la propia película en una frecuencia muy extraña, es que el mal en esta película no existe. No hay. Lo ha borrado por completo. Es la única película de Hitchcock en donde no hay ningún personaje que sea negativo.",
+          "starts": [
+            0.02, 0.19, 0.29, 0.39, 0.59, 1.01, 1.13, 1.29, 1.79, 1.85, 1.99,
+            2.17, 2.35, 2.44, 2.67, 2.98, 3.04, 3.38, 4.0, 4.19, 4.25, 4.55,
+            6.23, 6.53, 6.68, 6.79, 7.28, 7.34, 7.41, 7.67, 7.99, 8.07, 8.14,
+            8.55, 8.73, 9.44, 10.15, 10.47, 10.64, 11.09, 11.2, 11.42, 12.06,
+            12.43, 12.8, 12.94, 13.53, 13.77, 13.86, 14.45, 14.65, 15.06, 15.16,
+            15.25, 15.53, 15.84, 15.9, 16.29, 16.38, 18.51, 18.6, 18.68, 18.92,
+            19.28, 19.34, 19.48
+          ]
+        },
+        {
+          "host": "javier-cansado",
+          "text": "Hay un policía, ¿no? Un policía un poquito... pero no es negativo, sí, cumple su deber y tal.",
+          "starts": [
+            20.03, 20.1, 20.17, 20.56, 20.73, 20.83, 21.08, 21.16, 21.42, 21.53,
+            21.9, 22.15, 22.52, 22.75, 22.99, 23.11, 23.4, 23.46
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Él está haciendo lo que debe.",
+          "starts": [24.08, 24.19, 24.36, 24.68, 24.77, 24.92]
+        },
+        {
+          "host": null,
+          "text": "Sí, sí, sí, cumple su deber.",
+          "starts": [25.18, 25.27, 25.37, 25.62, 25.87, 26.0]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Está haciendo lo que debe, pero no de una forma, digamos, procaz o haciendo de perseguidor implacable, que es un personaje que a Hitchcock le gusta muchísimo. No, es simplemente una persona que está ahí un poco diciendo: \"¿Aquí qué pasa, de qué no me estoy enterando?\".",
+          "starts": [
+            26.68, 26.83, 27.06, 27.14, 27.27, 27.83, 28.04, 28.53, 28.59,
+            28.75, 29.32, 30.07, 30.66, 30.74, 31.01, 31.08, 31.74, 32.34,
+            32.42, 32.52, 32.6, 32.88, 33.0, 33.1, 33.5, 33.58, 33.81, 34.36,
+            34.91, 35.1, 36.03, 36.19, 36.52, 36.6, 36.79, 36.94, 37.06, 37.38,
+            37.66, 37.86, 37.98, 38.63, 38.7, 38.81, 38.89, 38.97, 39.15
           ]
         },
         {
           "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "Y lo que hizo fue recoger todas las hojas, llevárselas al plató y tener a un montón de operadores pegando en árboles falsos",
+          "text": "Recuerda un poco a esas comedias de la Ealing, de Pasaporte para Pimlico y tal, incluso al primer Berlanga, ¿no? Cuando hablábamos de que no había personajes negativos en Berlanga.",
           "starts": [
-            6.53, 6.61, 6.73, 6.85, 7.11, 7.5, 8.07, 8.3, 8.48, 9.03, 9.57,
-            9.63, 10.23, 10.31, 10.55, 10.61, 10.67, 11.04, 11.15, 12.11, 12.61,
-            12.89, 13.33
+            39.65, 40.01, 40.1, 40.34, 40.46, 43.13, 43.54, 43.6, 43.75, 44.23,
+            44.51, 44.94, 45.69, 46.43, 46.5, 46.67, 47.03, 47.1, 47.42, 47.92,
+            48.03, 48.25, 48.64, 48.71, 48.82, 49.0, 49.25, 49.87, 50.48, 50.59
           ]
-        },
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "las hojas del otoño de Vermont.",
-          "starts": [13.93, 14.24, 15.05, 15.6, 16.04, 16.34]
         }
       ]
     },
     {
-      "title": "movie:574",
-      "clip": "sabia-juan-platillos",
-      "startsAtSeconds": 2838,
-      "loudness": "879826896778898799888477587483029886897889888897287696964669987588876540598556687758757993100779856878556756968585885541008677546473931000879999968950278715677998467783883747679483000666651",
+      "title": "movie:11219",
+      "context": "El tono teatral y la comunidad sin maldad de Pero ¿quién mató a Harry?",
+      "clip": "the-trouble-with-harry-1915-1991",
+      "startsAtSeconds": 1915,
+      "loudness": "767899797897566896879866577655876153379524555366557864567766774202566235567888777466757551000288799885202976879999768777564888888877665523653653100000775897878837586555402255488967828889978799998999910399998387697300006888551000008825705877982399982876587563888876355346653210443447798773530546888854000006998377695766895987778979848868787663535459887896976376578677888745340059988898767783676465576667687786773330000058995899846998997888887855646646597478973000010057779987889858665878758751138877678979989998899885899998476567550477797799696788207879777866888799752048998999511077867977579997588401798988838776766756778774205445898836899888986687787748843006588767871999888873000575889878667955465898885887456656567666778977858656557467988848736667657876577998862",
       "lines": [
         {
-          "host": "juan-gomez-jurado",
-          "text": "Desde esos títulos de crédito en los que dice:",
-          "starts": [0.02, 0.86, 1.1, 1.46, 1.53, 2.2, 2.32, 2.43, 2.57]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "«¿Cómo un choque de platillos va a cambiar por completo la vida de una familia americana?».",
+          "host": "rodrigo-cortes",
+          "text": "Es muy teatral, no en el sentido de que pudiera hacerse en teatro, que también, porque prácticamente no se cambia de escena; sí se hace, pero se podría adaptar perfectamente al teatro. No tanto en eso como en que cada uno de los personajes representa un papel en el teatro de las cosas.",
           "starts": [
-            3.19, 3.4, 3.51, 3.73, 3.81, 4.3, 4.36, 4.42, 4.88, 5.0, 5.66, 5.9,
-            6.12, 6.19, 6.28, 6.63
+            0.02, 0.4, 0.63, 1.39, 1.53, 1.62, 1.71, 2.15, 2.23, 2.37, 2.69,
+            2.88, 2.96, 3.35, 3.45, 4.15, 4.28, 5.03, 5.32, 5.46, 5.76, 5.83,
+            6.49, 6.65, 6.8, 7.06, 7.23, 7.34, 7.71, 8.04, 8.5, 8.57, 9.38, 9.5,
+            9.74, 9.82, 10.47, 10.56, 10.65, 10.76, 11.0, 11.22, 11.29, 11.41,
+            11.98, 12.56, 12.67, 12.94, 13.03, 13.21, 13.79, 13.85, 14.05
           ]
         },
         {
           "host": "juan-gomez-jurado",
-          "text": "Y esa metáfora visual, que puede ser quizás la más poderosa de toda la filmografía de Hitchcock, que es que en realidad estamos encontrándonos con dos fuerzas contrapuestas.",
+          "main": true,
+          "text": "Y eso incluye al policía, por lo tanto. Entonces, en el momento que tú eliminas el mal, lo eliminas para todo. Porque ojo, lo que él plantea constantemente en sus películas es que o el problema viene o del sexo o de la muerte, de quién ha matado a quién o quién se quiere acostar con quién. En el momento en el que los personajes hablan con naturalidad del sexo, no le dan ninguna importancia a las cosas que están haciendo los unos con los otros, y el muerto, quien lo haya matado, en definitiva da igual, de repente la película la ves de otra forma.",
           "starts": [
-            7.26, 7.66, 7.91, 8.45, 9.27, 9.38, 9.56, 9.74, 10.09, 10.49, 10.69,
-            11.28, 12.15, 12.28, 12.34, 12.87, 12.93, 13.79, 13.88, 13.98,
-            14.07, 14.16, 14.47, 15.55, 16.25, 16.57, 16.75, 17.23
+            15.3, 15.44, 15.6, 15.92, 16.02, 16.5, 16.61, 16.74, 17.49, 18.18,
+            18.29, 18.35, 18.63, 18.72, 19.0, 19.45, 19.56, 20.18, 20.32, 20.73,
+            21.0, 21.87, 22.1, 23.6, 23.87, 24.05, 24.92, 25.5, 26.54, 26.7,
+            28.0, 28.58, 28.75, 29.09, 29.16, 29.24, 29.71, 30.98, 31.08, 31.2,
+            31.54, 31.66, 31.73, 31.82, 32.18, 32.26, 32.45, 32.51, 32.79,
+            32.85, 33.2, 33.39, 33.58, 33.66, 33.81, 34.13, 34.32, 34.66, 34.75,
+            34.81, 35.15, 35.23, 35.33, 35.45, 35.6, 36.09, 36.34, 36.47, 36.91,
+            36.98, 37.64, 37.82, 37.89, 38.03, 38.31, 39.02, 39.38, 39.6, 39.87,
+            39.94, 40.13, 40.39, 40.56, 40.77, 40.93, 41.07, 42.02, 42.98,
+            43.18, 43.58, 43.72, 43.79, 43.9, 44.34, 44.77, 45.43, 45.5, 46.74,
+            46.83, 47.17, 47.28, 47.71, 48.32, 48.49, 48.55, 48.73
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Es así, porque aquí con toda naturalidad alguien podría decir: \"Se le ha caído a usted un muerto\" o algo parecido.",
+          "starts": [
+            49.38, 49.54, 49.73, 49.91, 50.07, 50.25, 50.42, 50.85, 51.06,
+            51.32, 51.48, 51.65, 51.72, 51.78, 52.07, 52.15, 52.39, 52.64,
+            53.14, 53.27, 53.48
+          ]
+        },
+        {
+          "host": null,
+          "text": "Sí, total.",
+          "starts": [54.0, 54.27]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Y tendría sentido, y sería gente buena, y tiene mucho que ver con esas películas en el fondo de pueblos alejados en los que cada uno tiene, sea El hombre tranquilo o sea Local Hero, estas comunidades en las que uno puede ser el egoísta y otro puede ser el tacaño y otro puede ser el bondadoso, pero todos son buenos. Todos son buenos. Simplemente es que el papel del tacaño le ha tocado a uno.",
+          "starts": [
+            54.84, 54.91, 55.23, 55.66, 55.72, 55.97, 56.26, 56.88, 56.95,
+            57.14, 57.36, 57.47, 57.99, 58.13, 58.32, 58.66, 58.76, 58.83,
+            59.17, 60.0, 60.53, 61.16, 61.25, 61.4, 61.61, 61.86, 62.07, 62.85,
+            63.54, 63.72, 63.91, 64.4, 64.48, 64.89, 65.64, 66.39, 66.88, 68.17,
+            68.25, 68.38, 68.47, 68.57, 68.8, 69.03, 69.14, 69.73, 69.79, 70.15,
+            70.42, 70.7, 70.86, 71.31, 71.37, 71.55, 71.76, 71.89, 71.99, 72.56,
+            72.72, 72.95, 73.13, 73.37, 73.46, 73.53, 73.68, 74.16, 74.24,
+            74.34, 74.62, 74.9, 75.01, 75.22, 75.44, 75.5, 75.83, 75.9
           ]
         }
       ]
     },
     {
       "title": "movie:574",
-      "clip": "sabia-cansado-miradas",
-      "startsAtSeconds": 3237,
-      "loudness": "749998876686657786355410067851055496996487877774588883678784987736257788899778877751006879766298756778889877504865575963206863045777698578898889978999999888887740",
+      "context": "La metáfora visual de los platillos en los títulos de crédito",
+      "clip": "the-man-who-knew-too-much-2829-2895",
+      "startsAtSeconds": 2829,
+      "loudness": "7878857997199421597888985300898987676871664788884000000000000058999708989877158797641000000005989756987758998799497477786771149978888689788995777887836679876688764520787264786678638971005687826877166628878776875530068576546668810000849989868730577506668887177861866566587761000728988899876000000066377887889999898888888674668887774054200000779968777977687889679687757727874000645555679998200068758998777867677799513000659527865797798861000876224759899976466988866710000000000000996971788794870009996697599876787775387989877886877784647269667006857777415799864887200377689986577877877666536655425553100797779957898957889962108789958779752777274765884375310265764760011000",
       "lines": [
         {
-          "host": "javier-cansado",
-          "text": "Descubren a la que está, la mala, digamos. Y",
-          "starts": [0.02, 0.53, 1.03, 1.21, 1.28, 1.43, 1.53, 1.89, 3.38]
-        },
-        {
-          "host": "javier-cansado",
+          "host": "juan-gomez-jurado",
           "main": true,
-          "text": "son todo ojos mirando a derecha, a izquierda, mirando de reojo unos a otros, y te cuenta todo lo que está pasando con miradas de los personajes.",
+          "text": "Me gustaría que consideráramos todo lo que vayamos a decir a partir de ahora desde el arranque de la película, desde esos títulos de crédito en los que dice: \"¿Cómo un choque de platillos va a cambiar por completo la vida de una familia americana?\" Y esa metáfora visual, que puede ser quizás la más poderosa de toda la filmografía de Hitchcock, es que en realidad nos estamos encontrando con dos fuerzas contrapuestas que pillan en el medio a este matrimonio y, muy concretamente, al personaje de la madre. Y cómo nosotros vemos que esos dos platillos que van a chocar son el asesino y esa familia que intenta recuperar al niño, y cómo ahí entre medias se encuentran ellos, ¿no? Creo que a partir de aquí toda la película la puedes analizar como esa fuerza imparable de los padres contra ese objeto inamovible de los asesinos que quieren por encima de todo cumplir su misión y que están dispuestos a todo por salirse con la suya.",
           "starts": [
-            3.9, 4.14, 4.36, 4.85, 5.4, 5.47, 5.78, 5.85, 6.99, 7.37, 7.47,
-            7.77, 7.93, 8.0, 8.6, 8.68, 8.8, 9.28, 9.51, 9.6, 9.67, 9.85, 10.24,
-            10.44, 11.09, 11.19, 11.31
-          ]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "Eso es cine, porque eso no está en el guion ni puede estar en el guion.",
-          "starts": [
-            12.94, 13.1, 13.2, 13.52, 13.74, 13.89, 13.97, 14.1, 14.17, 14.44,
-            14.71, 14.83, 15.05, 15.31, 15.48, 15.86
+            0.23, 0.39, 1.07, 1.94, 2.82, 2.98, 3.05, 3.15, 3.48, 3.54, 4.01,
+            4.1, 4.4, 4.51, 6.36, 6.92, 7.07, 7.78, 7.84, 7.94, 9.38, 10.22,
+            10.46, 10.82, 10.89, 11.56, 11.68, 11.79, 11.93, 12.55, 12.76,
+            12.87, 13.09, 13.17, 13.66, 13.72, 13.78, 14.24, 14.36, 15.02,
+            15.26, 15.48, 15.55, 15.64, 15.99, 16.62, 17.02, 17.27, 17.81,
+            18.63, 18.74, 18.92, 19.1, 19.45, 19.85, 20.05, 20.64, 20.7, 20.92,
+            21.7, 22.23, 22.29, 23.24, 23.34, 23.43, 23.52, 23.67, 23.83, 24.72,
+            25.61, 25.93, 26.11, 26.59, 27.69, 27.81, 28.17, 28.3, 28.46, 29.92,
+            30.01, 30.22, 30.73, 30.79, 31.0, 31.79, 31.94, 32.53, 32.59, 32.7,
+            34.06, 34.27, 34.47, 34.88, 35.09, 35.19, 35.46, 35.61, 36.12,
+            36.22, 36.31, 36.37, 36.81, 37.59, 38.01, 39.23, 39.35, 39.53,
+            39.77, 40.0, 40.34, 40.8, 40.95, 41.85, 42.17, 42.5, 42.82, 43.06,
+            45.47, 45.6, 45.96, 46.27, 47.82, 48.03, 48.45, 48.54, 48.82, 48.88,
+            49.51, 51.46, 51.59, 51.97, 52.09, 52.29, 52.75, 53.22, 54.25,
+            54.72, 55.61, 55.68, 55.82, 56.55, 56.78, 57.27, 57.72, 60.14,
+            60.22, 60.38, 60.84, 60.97, 61.25, 61.37, 61.71, 61.77, 62.39,
+            62.91, 63.08, 63.42, 63.48, 63.57, 63.91, 64.45, 64.53, 64.95,
+            65.48, 65.86, 65.96, 66.04
           ]
         }
       ]
     },
     {
       "title": "movie:574",
-      "context": "Compara la película con un chiste.",
-      "clip": "sabia-rodrigo-platillos",
-      "startsAtSeconds": 3297,
-      "loudness": "5895785877566742045549795778899799898888688451000038897997237776664106667799988898997668855776676788678375654888720007774776638975365839798963100068779876567610000598774",
+      "context": "El hombre de los platillos y la partitura en el Albert Hall",
+      "clip": "the-man-who-knew-too-much-3258-3333",
+      "startsAtSeconds": 3257,
+      "loudness": "89999988886878888577658788657851000889746989987640766543728888887326566856634555673748884631487879889989988866641004695768999788776540000573628896568787758767975566555404787518882000006999611003879985000000789951687777878694100000457765154466648998877665122105775664899897200146798754679888745666766553477756479871066568889899775884466769889953210068699888998996646688786777656677565200021688789789688557576655662105342889488689979899788877825100003898699616777666413766789979798899767876487567779767827665588861000777276654997526687979995210027877987747750100069999999876888972664335665658988877458887781000004799999899798554767889623689888620007788878655777679867200276758614888884763004766877666775665898865778897758867578777876400027765466674200140387654",
       "lines": [
         {
           "host": "rodrigo-cortes",
-          "text": "Pues bien, ese chiste en el fondo tiene mucho que ver con esto.",
-          "starts": [
-            2.11, 2.27, 2.55, 2.74, 2.98, 3.05, 3.13, 3.36, 3.55, 3.81, 3.92,
-            4.04, 4.19
-          ]
-        },
-        {
-          "host": "rodrigo-cortes",
           "main": true,
-          "text": "Plantea al hombre de los platillos como el verdadero asesino, el verdadero asesino involuntario, porque cuando suene ese platillo va a morir el embajador.",
+          "text": "Hay otro elemento que diferencia las dos grandes escenas del Albert Hall, que también tiene que ver con el propio platillista, con el percusionista, que tiene que ver con el chistecillo que todos hemos visto varias veces, que es tan propio de Quino, de ese músico que coge su maletín, va a su concierto, se coloca en su sillita, empieza a sonar la gran sinfonía y, llegado el momento, saca su triángulo, golpea con la varita, hace su nota, lo vuelve a guardar en el maletín y se va a su casa a dormir con su mujer. Pues bien, ese chiste en el fondo tiene mucho que ver con esto. Plantea al hombre de los platillos como el verdadero asesino, el verdadero asesino involuntario, porque cuando suene ese platillo va a morir el embajador. Y además nos lo enseña didácticamente, porque para que lo podamos aprender, decía Hitchcock que lo ideal sería que el espectador supiera leer papel pautado, que supiera leer música, porque de hecho hay planos en los que la cámara avanza por la partitura para que entendamos el compás en el que va a llegar el platillazo.",
           "starts": [
-            5.24, 7.17, 7.31, 7.51, 7.57, 7.7, 8.1, 8.31, 8.43, 8.84, 9.41,
-            9.54, 9.92, 10.41, 11.72, 12.02, 12.45, 13.11, 13.41, 14.69, 14.75,
-            14.81, 15.1, 15.21
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:574",
-      "context": "Sobre la canción que sube por la casa.",
-      "clip": "sabia-juan-escaleras",
-      "startsAtSeconds": 3196,
-      "loudness": "48888699887779999988477587677587684868630000696769897544399997998578988999898997989887727568766798867878877786557788677687665755868540555789867776888887267757776684675667768775001",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "text": "Y ahora dice: no, es que",
-          "starts": [5.71, 5.81, 6.0, 6.23, 6.58, 6.7]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "la manera de contar que la música está físicamente subiendo poco a poco...",
-          "starts": [
-            6.81, 6.94, 7.37, 7.45, 7.9, 8.03, 8.16, 8.51, 8.7, 9.44, 9.91,
-            10.14, 10.2
-          ]
-        },
-        {
-          "host": "javier-cansado",
-          "text": "Baja el volumen cada vez un poquito. O sea, es muy cuco. Se va alejando, se va alejando.",
-          "starts": [
-            11.06, 11.25, 11.32, 11.61, 11.68, 11.85, 11.93, 12.19, 12.25,
-            12.68, 12.81, 12.93, 14.14, 14.29, 14.36, 15.26, 15.41, 15.47
+            0.02, 0.2, 0.37, 0.79, 0.9, 1.34, 1.54, 1.79, 2.07, 2.39, 2.45,
+            2.77, 3.48, 3.58, 4.06, 4.25, 4.33, 4.98, 5.13, 5.58, 6.73, 7.63,
+            7.78, 7.98, 11.98, 12.06, 12.28, 12.43, 12.55, 12.76, 13.69, 14.67,
+            14.76, 15.01, 15.21, 15.45, 15.75, 16.03, 16.12, 16.18, 16.94,
+            17.25, 17.43, 18.54, 21.65, 21.77, 23.16, 23.71, 23.91, 24.05,
+            24.82, 25.94, 26.22, 26.39, 27.54, 27.74, 28.1, 28.17, 28.31, 28.91,
+            29.15, 29.21, 29.55, 30.41, 30.64, 31.54, 31.6, 31.92, 32.0, 33.21,
+            33.47, 33.61, 34.8, 35.28, 35.45, 35.57, 36.21, 36.43, 36.59, 37.13,
+            37.24, 37.47, 37.53, 38.96, 39.09, 39.23, 39.74, 39.8, 39.96, 40.03,
+            40.09, 40.24, 40.49, 40.56, 40.83, 40.95, 41.08, 41.89, 42.05,
+            42.33, 42.52, 42.76, 42.83, 42.91, 43.14, 43.33, 43.59, 43.7, 43.82,
+            43.97, 45.02, 46.95, 47.09, 47.29, 47.35, 47.48, 47.88, 48.09,
+            48.21, 48.62, 49.19, 49.32, 49.7, 50.19, 51.5, 51.8, 52.23, 52.89,
+            53.19, 54.47, 54.53, 54.59, 54.88, 54.99, 56.14, 56.25, 56.6, 56.81,
+            57.03, 57.48, 58.26, 58.48, 58.65, 58.74, 58.87, 59.17, 59.7, 59.97,
+            61.12, 61.24, 61.39, 61.68, 62.02, 62.15, 62.45, 63.35, 63.81,
+            64.61, 64.88, 65.4, 65.48, 65.82, 66.0, 66.86, 67.1, 67.16, 67.34,
+            67.72, 68.05, 68.14, 68.26, 68.88, 69.01, 69.35, 69.69, 69.81,
+            70.04, 70.58, 70.76, 70.87, 71.61, 71.74, 72.12, 72.19, 72.26,
+            72.38, 72.45, 72.51, 72.79, 74.12
           ]
         }
       ]
     },
     {
       "title": "show:5273",
-      "clip": "presenta-juan-caja",
-      "startsAtSeconds": 3955,
-      "loudness": "687786888488777477876486421997887969982879888887886896878677768868775400000000156664555479999789997949776252655411345578983357898411138677772959898878999997888888988886587845998899988786422000000",
+      "context": "Episodios memorables: Bang! You're Dead y El hombre del sur",
+      "clip": "alfred-hitchcock-presents-4410-4488",
+      "startsAtSeconds": 4409,
+      "loudness": "6787986878798748993300586788675787878876378878777858662769787567777851000678877898689784667888878777776777777778747400003888776277766687865893874778777699797477848788677797516999999999976998865000088641288112123421099988978678898687777768768899764667877767640000888688731327887888878762164688579589699896999844288766775087899799799956999569999669988568989656387677768749998846741089998989888899885478899798878767866638877475656565567615662466456741089837868498566778876988865273577876543455457655656776466578777877666656777465868676768756876764110079885378787305555844657768785777450100099998787677989978998749895687788877867788777677630000067662675766100886787665876416764866477750645787773688977777637776776455200000000099957786554224334899998989876379899899934799898899989996887689864622",
       "lines": [
         {
-          "host": "juan-gomez-jurado",
-          "text": "Se entierra un señor y es muy angustioso, muy angustioso. ¿Sabes",
-          "starts": [
-            0.02, 0.12, 0.45, 0.53, 1.02, 1.12, 1.22, 1.35, 1.8, 1.91, 2.65
-          ]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "cuánto tiempo de los 56 minutos del episodio, cuánto tiempo pasa el señor dentro de la caja?",
-          "starts": [
-            2.92, 3.22, 3.63, 3.69, 3.84, 4.49, 4.88, 4.94, 5.3, 5.59, 5.85,
-            6.04, 6.1, 6.3, 6.53, 6.6, 6.68
-          ]
-        },
-        {
           "host": "arturo-gonzalez-campos",
-          "text": "No, no lo recuerdo.",
-          "starts": [7.92, 8.43, 8.59, 8.7]
+          "main": true,
+          "text": "Yo creo que todos tenemos algún episodio que nos ha marcado, ¿no? El mío es el de Bang! You're Dead, que es este niño que está vestido de vaquero y está obsesionado con el western y de repente coge una pistola pensando que es de mentira, pero la pistola está cargada con una bala.",
+          "starts": [
+            0.02, 0.12, 0.24, 0.33, 0.6, 0.9, 1.19, 2.8, 2.92, 3.08, 3.14, 3.59,
+            3.75, 4.42, 4.64, 4.75, 4.91, 4.99, 5.31, 5.64, 5.96, 6.03, 6.11,
+            6.3, 7.34, 7.42, 7.65, 8.04, 8.12, 8.44, 8.52, 8.68, 9.48, 9.78,
+            11.11, 12.81, 12.94, 13.02, 13.31, 13.6, 13.73, 14.11, 14.72, 14.8,
+            14.9, 14.98, 15.37, 15.52, 15.61, 15.93, 16.12, 16.58, 16.74, 16.98
+          ]
+        },
+        {
+          "host": null,
+          "text": "¿Cuál es el género? El western. Western.",
+          "starts": [17.45, 17.59, 17.68, 17.76, 18.81, 18.92, 19.71]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Mira, Matheson sí que escribió varios de La hora de Alfred Hitchcock, y el de la serpiente, que era el de Veneno, era de Roald Dahl, era un relato breve de Roald Dahl. El más conocido de todos estos quizás sea el del mechero, ¿no?, el del Hombre del sur. Que además mucha gente lo conoce por un remake no muy memorable, pero interpretado por John Huston y con Kim Novak, que eran estos que hicieron después en blanco y negro, que coloreaban sus presentaciones y que no estaban particularmente bien rodados; tiene mucho que ver con la televisión del momento de los 80 y no había mucho vocabulario, mucho lenguaje cinematográfico detrás, quiero decir. Pero la premisa de la historia del mechero es tan poderosa, tan impactante, que ha marcado a muchísima gente. Y de hecho lo homenajeó Tarantino en su episodio de Four Rooms, es verdad.",
+          "starts": [
+            21.51, 21.8, 22.1, 22.22, 22.3, 22.68, 22.97, 23.04, 23.12, 23.32,
+            23.66, 23.72, 24.23, 24.32, 24.42, 24.48, 24.55, 24.97, 25.05,
+            25.12, 25.24, 25.36, 26.22, 26.45, 26.57, 26.82, 27.3, 27.39, 27.49,
+            27.79, 28.02, 28.11, 28.72, 29.58, 29.69, 29.86, 33.89, 34.45, 34.7,
+            34.91, 35.16, 35.27, 35.39, 35.69, 36.13, 36.27, 36.35, 36.43,
+            36.66, 36.82, 38.0, 38.07, 38.32, 38.53, 38.68, 38.75, 38.94, 39.03,
+            39.18, 39.79, 40.0, 40.19, 40.72, 40.84, 41.27, 41.44, 41.74, 42.04,
+            42.69, 42.88, 43.08, 44.9, 44.98, 45.28, 45.56, 45.65, 45.96, 46.21,
+            46.29, 46.5, 46.56, 46.72, 46.83, 47.34, 47.54, 48.4, 48.47, 48.56,
+            48.64, 48.93, 49.62, 49.8, 50.22, 50.41, 50.65, 50.74, 50.85, 50.93,
+            51.17, 51.54, 51.65, 51.99, 52.06, 52.39, 52.84, 52.9, 53.43, 53.57,
+            53.79, 56.08, 56.29, 56.72, 57.36, 57.69, 57.95, 58.74, 59.29,
+            59.47, 60.04, 60.1, 60.17, 60.57, 60.69, 61.15, 61.31, 61.58, 62.12,
+            62.25, 62.81, 62.91, 62.97, 64.11, 64.35, 64.82, 65.51, 65.64, 65.7,
+            65.87, 65.96, 66.94, 67.54, 67.6, 68.23, 68.74, 69.07, 69.4, 69.73,
+            69.87
+          ]
+        },
+        {
+          "host": null,
+          "text": "Es verdad. Four Rooms, cuatro habitaciones.",
+          "starts": [70.49, 71.0, 71.51, 72.03, 72.54, 72.86]
         },
         {
           "host": "juan-gomez-jurado",
-          "text": "Minuto y medio, Hitchcock. ¿Nos habías vendido a lo mejor que era un episodio en toda una caja y no? Minuto y medio pasa dentro de la caja.",
-          "starts": [
-            8.95, 9.4, 9.49, 9.83, 14.46, 14.64, 14.92, 15.23, 15.29, 15.37,
-            15.68, 15.77, 15.83, 15.91, 16.31, 16.39, 16.58, 16.7, 16.97, 17.03,
-            17.35, 17.67, 17.73, 18.05, 18.27, 18.44, 18.5, 18.58
-          ]
+          "text": "Muchas gracias por la traducción simultánea, Javier.",
+          "starts": [75.42, 75.77, 76.35, 76.46, 76.61, 77.08, 78.07]
         }
       ]
     },
     {
-      "title": "show:5273",
-      "clip": "presenta-rodrigo-marca",
-      "startsAtSeconds": 4026,
-      "loudness": "789978499888787898687656467688978499965888578836241000000268867488768887997646758765678998577899487577867757789896200000887330",
+      "title": "movie:22527",
+      "context": "El estilo casi naturalista y anti-hitchcockiano de Falso culpable",
+      "clip": "the-wrong-man-4638-4693",
+      "startsAtSeconds": 4637,
+      "loudness": "78999897888778888500000001047897398985988655545655766261000007897988778888778877788787059887858778976664668589666888688887676685102029698999832978767277678542000000597667756655875774676788867662000798588977885972000001867884888883541027876665562876665773000087976476564384840000007996788617267855795211000000026999796699969775666400000788989987788565000057765274978778766889685100765699899875000007669484895586898787664674320889999898999688889797799999858688988899986887830008986878669587665400005776888979858767779888468977887787748600008877757766775100886662",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Una de sus obras maestras era él mismo, es decir, él era un genio del automarketing. Y él no solamente hacía películas, sino que sabía cómo empaquetarlas, venderlas, convertirlas en acontecimientos.",
+          "text": "En cualquier caso, Falso culpable es una película muy extraña de código en el cine de Hitchcock. No es una película redondísima y es una película llena de hallazgos, sin embargo, impresionantes, que tiene momentos absolutamente maravillosos. Pero está en un código casi anti-hitchcockiano a veces, en elección de actores, en elección de lugares; tiene un acercamiento casi naturalista al arte, a la interpretación, a la narración, que no es habitual en él. De hecho, él es el gran estilizador, a él le preocupa muy poco la realidad, y no solo no es naturalista, sino que casi abomina del naturalismo para crear un universo estricta y exclusivamente cinematográfico.",
           "starts": [
-            0.02, 0.33, 0.42, 0.71, 1.0, 1.49, 1.66, 1.85, 2.37, 2.51, 2.75,
-            2.86, 3.18, 3.3, 3.94, 4.08, 5.78, 5.93, 6.1, 6.28, 6.7, 6.91, 7.41,
-            7.59, 7.65, 7.93, 8.21, 9.08, 9.63, 10.35, 10.43
-          ]
-        }
-      ]
-    },
-    {
-      "title": "show:5273",
-      "clip": "presenta-cansado-gag",
-      "startsAtSeconds": 4292,
-      "loudness": "689888725799518988988407787788777686878674767667887784198678879876876667452654101058888997987788876656899762667799778887688421889988899967986897630",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "Siempre con un gag, siempre todas las películas, las mini películas, los mediometrajes, todos comienzan con un gag de Hitchcock, siempre. Él metido dentro de una cacerola que se está hirviendo, lo que sea, preparando una horca,",
-          "starts": [
-            0.02, 0.27, 0.4, 0.55, 0.78, 2.42, 2.57, 2.68, 3.1, 3.17, 3.34,
-            4.37, 4.72, 5.47, 5.79, 6.13, 6.25, 6.36, 6.61, 7.02, 7.42, 7.96,
-            8.51, 8.82, 9.02, 9.08, 9.8, 10.53, 10.62, 10.69, 11.0, 11.87,
-            11.99, 12.08, 12.57, 12.92, 13.45
+            0.02, 0.11, 0.38, 0.59, 0.84, 1.13, 1.22, 1.34, 2.91, 3.1, 3.63,
+            3.73, 4.58, 4.71, 4.87, 5.08, 5.14, 6.1, 6.35, 6.47, 6.79, 7.23,
+            7.96, 8.05, 8.15, 8.25, 8.74, 9.01, 9.07, 9.5, 9.62, 10.05, 10.71,
+            10.78, 11.12, 11.56, 12.03, 13.28, 13.4, 13.56, 13.62, 13.72, 14.28,
+            14.52, 15.37, 15.45, 16.85, 16.97, 17.37, 17.43, 17.9, 17.96, 18.28,
+            18.35, 20.06, 20.19, 20.31, 21.78, 22.12, 23.48, 23.63, 23.85,
+            23.91, 23.97, 24.57, 24.63, 24.76, 25.79, 25.91, 26.04, 26.15,
+            26.58, 26.72, 26.99, 27.06, 28.06, 28.22, 28.39, 28.56, 28.89,
+            30.98, 31.09, 31.17, 31.26, 31.75, 32.11, 32.44, 32.62, 33.49,
+            33.56, 33.66, 33.9, 34.1, 34.22, 35.39, 35.77, 35.92, 36.26, 36.83,
+            36.95, 38.02, 38.2, 38.42, 38.56, 39.75, 40.41, 40.53, 41.5
           ]
         },
         {
-          "host": "javier-cansado",
-          "text": "siempre.",
-          "starts": [14.11]
-        }
-      ]
-    },
-    {
-      "title": "show:5273",
-      "clip": "presenta-arturo-vaquero",
-      "startsAtSeconds": 4413,
-      "loudness": "98987897886686998865888698200008798579989987747598895988877768777777793862000089987656787668688669878687787879979967868879867889862099976",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "El mío es el de «Bang, estás muerto», que es este niño que está vestido de vaquero y está obsesionado con el western, y de repente coge una pistola pensando que es de mentira, pero la pistola está cargada con una bala.",
+          "host": "juan-gomez-jurado",
+          "text": "Es una peli que a lo mejor te la imaginas más dirigida por Sidney Lumet, ¿no? Si a mí me dicen que es de Lumet esta peli...",
           "starts": [
-            0.02, 0.15, 0.37, 0.48, 0.64, 0.72, 1.08, 1.36, 1.69, 1.76, 1.84,
-            2.03, 2.3, 3.15, 3.38, 3.77, 3.85, 4.17, 4.25, 4.41, 5.21, 5.51,
-            6.84, 8.54, 8.67, 8.75, 9.04, 9.33, 9.46, 9.84, 10.45, 10.53, 10.63,
-            10.71, 11.1, 11.25, 11.34, 11.66, 11.85, 12.31, 12.47, 12.71
+            42.49, 42.64, 42.77, 42.95, 43.02, 43.11, 43.19, 43.34, 43.43,
+            43.54, 44.03, 44.19, 44.54, 44.65, 44.99, 45.36, 45.51, 45.62,
+            45.68, 45.78, 45.86, 46.04, 46.1, 46.18, 46.27, 46.57, 46.78
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Claro, es más propia de Lumet. Sin embargo, no está dirigida como una película de Lumet y tiene esos momentos de estilización que casi sorprenden.",
+          "starts": [
+            47.54, 47.91, 48.06, 48.28, 48.74, 48.87, 49.63, 49.87, 50.22,
+            50.38, 50.56, 50.92, 51.05, 51.21, 51.46, 51.53, 51.94, 52.01,
+            52.18, 52.34, 52.67, 52.73, 53.76, 53.87, 54.15
           ]
         }
       ]
     },
     {
       "title": "movie:22527",
-      "clip": "culpable-juan-lumet",
-      "startsAtSeconds": 4680,
-      "loudness": "779889878999778789788779998847678978899887878860004977868719887765500003576888998878777769987746976878887677730008788676865776200695650",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "text": "Es una peli que a lo mejor",
-          "starts": [0.02, 0.17, 0.3, 0.48, 0.55, 0.64, 0.72]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "te la imaginas más dirigida por Sidney Lumet,",
-          "starts": [0.87, 0.96, 1.07, 1.56, 1.72, 2.07, 2.18, 2.52]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "text": "¿no? Si a mí me dicen que es de Lumet esta peli.",
-          "starts": [
-            2.89, 3.04, 3.15, 3.21, 3.31, 3.39, 3.57, 3.63, 3.71, 3.8, 4.1, 4.31
-          ]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "Claro, es más propia de Lumet. Sin embargo, no está dirigida como una película de Lumet, y tiene esos momentos de estilización que casi sorprenden.",
-          "starts": [
-            5.07, 5.44, 5.59, 5.81, 6.27, 6.4, 7.16, 7.4, 7.75, 7.91, 8.09,
-            8.45, 8.58, 8.74, 8.99, 9.06, 9.47, 9.54, 9.71, 9.87, 10.2, 10.26,
-            11.29, 11.4, 11.68
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:22527",
-      "clip": "culpable-cansado-parecen",
-      "startsAtSeconds": 4804,
-      "loudness": "5558989889767656687663787986115788978846679988730565557767400158899775510755236744640007788957961362286932489898678867976888899886799899998988785789998658998673",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "Le confunden con un asesino, con uno que ha cometido un crimen, y luego aparece el verdadero culpable y no se parecen.",
-          "starts": [
-            0.02, 0.11, 0.53, 0.59, 0.68, 1.08, 1.23, 1.38, 1.63, 2.15, 2.41,
-            2.52, 3.04, 3.1, 3.24, 3.86, 3.99, 4.32, 4.91, 5.25, 5.33, 5.44
-          ]
-        },
-        {
-          "host": "javier-cansado",
-          "text": "Pero, por favor, toda la película Henry Fonda pasando las canutas.",
-          "starts": [
-            7.3, 7.46, 7.6, 8.67, 8.88, 8.98, 10.6, 10.89, 11.16, 11.5, 11.61
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:22527",
-      "clip": "culpable-juan-gafas",
-      "startsAtSeconds": 4832,
-      "loudness": "799989998997777744795277847756265962010599788987986998889684649886767788838540078856231100477898844300100887526478866587676597205589779799872005863740010559698997733102335471",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "Cuando ves que no se parece, dices: es que encima a este tío le han podido matar.",
-          "starts": [
-            0.02, 0.28, 0.51, 0.64, 0.78, 0.9, 1.37, 1.7, 1.82, 1.94, 2.43,
-            2.92, 3.17, 3.92, 4.05, 4.18, 4.62
-          ]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "La principal testigo tiene unas gafas de culo de vaso. Como las que tiene la testigo de esta película. Yo, si soy el jurado, sospecharía un poco.",
-          "starts": [
-            6.58, 6.67, 7.11, 7.86, 8.04, 8.3, 9.15, 9.26, 9.56, 9.64, 10.51,
-            10.74, 10.96, 11.09, 11.37, 11.5, 11.93, 11.99, 12.15, 13.0, 13.16,
-            13.31, 13.47, 13.54, 15.41, 16.07, 16.18
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:22527",
-      "clip": "culpable-rodrigo-picado",
-      "startsAtSeconds": 5210,
-      "loudness": "895789862102567797998989977400787767698696445998410078888878897889762100000175565676699766667779864178972100688775200069968887648310479764977476898756579883653848576458729724267766666547432",
+      "context": "El punto de vista enfático y la escena de la prisión",
+      "clip": "the-wrong-man-5198-5280",
+      "startsAtSeconds": 5197,
+      "loudness": "8799989885654000000019859676878798400879888888677576666400000006578897687776255456588786897857662567663648882003877866512000007988317987788721004567878979889774106677567896864259986100688887788878788640000000654656666998576674798740678821005777762000189588776474104487638774666977365398856538475765477598242476763665476667465331051889899999420006887877878787730000009858889988699687988768888678562107876589874568640000689759978888899962059979858897884899588866755677888776885110059988884987398899687686985689888786555787578888775768786866787776565221679967999799888589644887778697868888867995225554884987656977734656676586987758999659986210289889874798897686878874000899887889897878889997777795623108578999731518988989758889798730007997958758977752687847776389877856597756468476466455201004789889884774775465435214466678844551",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Dado que este hombre se ve disminuido en esa situación que lo supera, a él lo vemos muchas veces de arriba abajo, que es esta posición de picado, de cámara en picado, que a él lo empequeñece, mientras que los enemigos potenciales, los policías que lo pueden acusar, el juez, se ven de abajo arriba.",
+          "text": "Concluye lo que ha dicho Juan. Él dice, y tiene toda la razón, que aquí muy pocas veces la cámara está a la altura del ojo. En este caso, ya no es una posición ni subjetiva del personaje ni objetiva para el espectador, sino que es enfática. Entonces, dado que este hombre se ve disminuido en esa situación que lo supera, a él lo vemos muchas veces de arriba abajo, que es esta posición de picado, de cámara en picado, que a él lo empequeñece, mientras que los enemigos potenciales, los policías que lo pueden acusar, el juez, se ven de abajo arriba. Es una posición enfática. Pero uno de los momentos más interesantes de la película es el momento de vergüenza absoluta que siente este personaje cuando por fin llega a la prisión. Vemos todo como lo vive él, con una vergüenza máxima y en silencio absoluto, y además con esa precisión de Henry Fonda que no exagera ni un milímetro. Es alguien que trata de no llamar la atención y entendemos perfectamente sus reacciones, y se le ve hasta encogido dentro del cárdigan. Vemos cómo se acerca y vemos lo que él ve: ve la cárcel, ve las verjas, ve cómo traspasa eso, mira al suelo. Durante gran parte de esa parte del metraje no vemos a sus compañeros porque no se atreve a levantar la cabeza, así que vemos cómo atraviesa las sombras de las rejas, cómo sube las zonas de cemento, sube un escalón, atraviesa una puerta sin atreverse a levantar la mirada. Y nuevamente eso es manejo del punto de vista, es maravilloso.",
           "starts": [
-            0.02, 0.21, 0.32, 0.49, 1.13, 1.57, 1.81, 2.98, 3.16, 3.36, 3.91,
-            4.05, 4.2, 5.2, 5.3, 5.36, 5.46, 5.71, 6.0, 6.27, 6.33, 6.59, 7.56,
-            7.66, 7.78, 7.94, 8.26, 8.32, 8.88, 8.96, 9.26, 9.34, 9.96, 10.05,
-            10.14, 10.82, 12.17, 13.34, 13.7, 13.9, 14.2, 14.81, 15.42, 15.55,
-            16.03, 16.13, 16.2, 16.46, 16.83, 16.94, 17.43, 17.59, 17.75, 17.81,
-            18.1
-          ]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "Es una posición enfática.",
-          "starts": [18.37, 18.52, 18.62, 18.94]
-        }
-      ]
-    },
-    {
-      "title": "movie:426",
-      "clip": "vertigo-juan-entenderla",
-      "startsAtSeconds": 5569,
-      "loudness": "9998779728698576768785156731016998668776636788827850026887100688786200578997865435773668977589984886546559830687889849987545514000008988678798378883129987769979779785300",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "text": "Muy arrepentido de todo lo que dije, quiero que eso vaya por delante. Y segundo,",
-          "starts": [
-            0.02, 0.24, 0.94, 1.02, 1.21, 1.32, 1.82, 3.02, 3.42, 3.52, 3.7,
-            4.1, 4.29, 4.82, 5.34
-          ]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "esta película sigo sin entenderla. Me parece que intelectualmente está muy por encima de mí.",
-          "starts": [
-            7.03, 7.23, 7.54, 7.75, 7.91, 8.49, 8.57, 8.8, 8.88, 9.59, 9.78,
-            9.94, 10.08, 10.43, 10.49
-          ]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "text": "Entonces, te voy a pedir a ti, Arturo, que me hagas un favor.",
-          "starts": [
-            10.89, 11.15, 11.23, 11.31, 11.37, 11.48, 11.51, 11.54, 11.83,
-            11.92, 12.03, 12.18, 12.3
-          ]
-        },
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "Que te la explique yo. No. Has cogido al intelectual, ¿no?",
-          "starts": [
-            13.91, 13.99, 14.09, 14.17, 14.5, 14.99, 15.31, 15.4, 15.67, 15.76,
-            16.38
+            0.02, 0.44, 0.53, 0.62, 0.68, 0.91, 2.09, 2.24, 2.49, 2.56, 2.75,
+            2.93, 3.03, 3.7, 3.77, 3.93, 4.05, 4.32, 4.51, 4.6, 4.87, 5.03,
+            5.09, 5.37, 5.44, 5.5, 6.31, 6.41, 6.56, 6.8, 6.91, 6.98, 7.08,
+            7.18, 7.74, 7.9, 8.44, 8.55, 9.27, 9.51, 9.98, 10.11, 10.19, 11.11,
+            11.37, 11.45, 11.52, 12.59, 13.25, 13.44, 13.55, 13.72, 14.36, 14.8,
+            15.04, 16.21, 16.39, 16.59, 17.14, 17.28, 17.43, 18.43, 18.53,
+            18.59, 18.69, 18.94, 19.23, 19.5, 19.56, 19.82, 20.79, 20.89, 21.01,
+            21.17, 21.49, 21.55, 22.11, 22.19, 22.49, 22.57, 23.19, 23.28,
+            23.37, 24.05, 25.4, 26.57, 26.93, 27.13, 27.43, 28.04, 28.65, 28.78,
+            29.26, 29.36, 29.43, 29.69, 30.06, 30.17, 30.66, 30.82, 30.98,
+            31.04, 31.33, 31.6, 31.75, 31.85, 32.17, 33.1, 33.21, 33.35, 33.42,
+            33.53, 34.52, 34.83, 35.36, 35.42, 35.51, 36.64, 36.89, 37.0, 37.34,
+            37.46, 38.02, 38.51, 38.61, 38.83, 38.98, 39.92, 40.17, 40.28,
+            40.49, 40.68, 40.75, 40.83, 41.95, 42.25, 42.53, 42.82, 43.0, 43.29,
+            43.7, 43.88, 44.45, 44.84, 45.23, 45.32, 45.4, 45.79, 46.28, 46.37,
+            46.61, 46.73, 46.89, 48.0, 48.24, 48.6, 48.98, 49.21, 49.75, 50.52,
+            50.73, 51.0, 51.61, 51.74, 51.93, 52.02, 52.27, 52.35, 52.44, 52.72,
+            52.8, 53.23, 53.32, 53.67, 54.12, 54.28, 55.0, 55.06, 55.17, 55.25,
+            55.45, 55.66, 56.15, 56.42, 56.78, 57.13, 57.38, 57.57, 57.69,
+            58.24, 58.35, 58.58, 58.68, 58.79, 58.94, 59.47, 59.62, 59.75,
+            60.34, 60.44, 60.66, 61.34, 61.45, 61.7, 62.25, 62.67, 63.04, 63.15,
+            64.09, 64.45, 64.95, 65.27, 65.33, 65.53, 65.78, 65.88, 66.68,
+            66.91, 67.11, 67.17, 67.32, 67.87, 68.12, 68.2, 68.29, 68.53, 68.59,
+            68.95, 69.04, 69.92, 70.16, 70.32, 71.08, 71.24, 71.75, 71.94,
+            72.47, 72.54, 73.33, 73.64, 73.96, 74.25, 74.42, 74.65, 74.72, 75.2,
+            75.45, 75.56, 76.08, 76.52, 76.63, 76.94, 77.14, 77.61, 77.67, 78.0,
+            78.11, 78.97, 79.05, 79.59, 79.74, 79.89, 80.28, 80.39, 80.68,
+            80.78, 81.05, 81.5
           ]
         }
       ]
     },
     {
       "title": "movie:426",
-      "context": "Sobre James Stewart y las indicaciones de Hitchcock.",
-      "clip": "vertigo-rodrigo-necrofilo",
-      "startsAtSeconds": 6440,
-      "loudness": "77659889798684860010788888877877300765567488887968666749963347667889998669969899851211099888899878987778998634777769837685676587848884886998987654345427598899867548989967755678778876200110554797798787487411100996630",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "text": "Se daba cuenta de que había una perversión extraña y que",
-          "starts": [
-            1.97, 2.11, 2.27, 2.38, 2.49, 2.67, 2.86, 3.51, 4.0, 4.56, 4.63
-          ]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "su personaje, en el fondo, era un necrófilo que además estaba doblegando a una mujer contra su voluntad",
-          "starts": [
-            4.8, 5.01, 5.96, 6.13, 6.25, 6.56, 6.67, 7.25, 8.71, 8.79, 9.12,
-            9.75, 10.95, 11.04, 11.25, 11.8, 12.12, 12.28
-          ]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "y la estaba convirtiendo casi en un objeto de satisfacción de sus propios deseos y perversiones.",
-          "starts": [
-            12.73, 12.79, 12.9, 13.3, 15.07, 15.38, 15.51, 16.0, 16.63, 16.8,
-            18.86, 18.92, 19.05, 19.36, 19.66, 20.59
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:426",
-      "clip": "vertigo-arturo-enfermiza",
-      "startsAtSeconds": 6491,
-      "loudness": "37987211999869877667276778757767734200499869689989996868720023644378956585776676657789778856778874100779989888748865666667766766355788684110866456976675518865677767568888586587456856088688988986630",
+      "context": "Por qué James Stewart no estuvo cómodo rodando Vértigo",
+      "clip": "vertigo-6429-6473",
+      "startsAtSeconds": 6428,
+      "loudness": "799998888687653862333287267789897988895877678979763233223479798899731899978789899799898689887999999758788876777687866558778686473750000787888867766200764466477887958556648853337466778877468859898731101099777899778887668987524666678727674676587738775785888887544344427697888757458889866655578578775200000554797698787477311100998788899986589986498877589777888877667518877587896871000004788768989866666656464653000006667978689554555776778887468720878750",
       "lines": [
         {
           "host": "juan-gomez-jurado",
-          "text": "Tú sientes, viéndola hoy, con tus cincuenta y muchísimos años, ¿sientes esa aura tenebrosa, Arturo?",
-          "starts": [
-            0.02, 0.13, 0.79, 1.07, 1.45, 1.83, 2.17, 2.52, 2.58, 3.08, 3.8,
-            4.47, 4.65, 4.85, 5.34
-          ]
+          "text": "En Vértigo no estaba cómodo, ¿no?",
+          "starts": [0.02, 0.1, 0.37, 0.44, 0.68, 0.98]
         },
         {
-          "host": "arturo-gonzalez-campos",
-          "text": "Hombre,",
-          "starts": [6.06]
-        },
-        {
-          "host": "arturo-gonzalez-campos",
+          "host": "rodrigo-cortes",
           "main": true,
-          "text": "es una película enfermiza desde que empieza, ¿no? Yo creo que no hay ningún momento en el que te relajes,",
-          "starts": [
-            6.27, 6.43, 6.54, 6.86, 8.05, 8.24, 8.32, 8.75, 8.88, 9.01, 9.15,
-            9.29, 9.5, 10.1, 10.46, 10.91, 11.0, 11.13, 11.89, 12.02
-          ]
+          "text": "No, en Vértigo no estaba cómodo.",
+          "starts": [2.21, 2.53, 2.65, 3.01, 3.14, 3.47]
         },
         {
-          "host": "arturo-gonzalez-campos",
-          "text": "¿no? Simplemente esa persecución, nada más empezar, en la que James Stewart se queda colgado.",
+          "host": null,
+          "text": "Dictadores, pero...",
+          "starts": [3.67, 4.31]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Ya era todo confuso desde el principio, un guion difícil de entender y ver hacia dónde quería aterrizar, pero cuando recibe las indicaciones de Hitchcock se daba cuenta de que había una perversión extraña y que su personaje, en el fondo, era un necrófilo que además estaba doblegando a una mujer contra su voluntad y la estaba convirtiendo casi en un objeto de satisfacción de sus propios deseos y perversiones. Y por mucho que le gustara jugar con su imagen y llegar a zonas más fronterizas, se daba cuenta de que estaba interpretando un personaje muy complejo y muy difícil de defender.",
           "starts": [
-            12.47, 12.96, 13.39, 14.02, 15.89, 16.12, 16.33, 16.81, 16.92,
-            17.02, 17.32, 17.7, 18.03, 18.3, 18.54
+            5.89, 6.93, 7.09, 7.31, 7.76, 7.91, 7.97, 8.33, 8.48, 8.64, 9.05,
+            9.11, 9.64, 9.75, 9.99, 10.17, 10.35, 10.81, 11.37, 11.51, 11.71,
+            12.0, 12.13, 12.54, 12.62, 13.46, 13.6, 13.76, 13.87, 13.98, 14.16,
+            14.35, 15.0, 15.49, 16.05, 16.12, 16.29, 16.5, 17.45, 17.62, 17.74,
+            18.05, 18.16, 18.74, 20.2, 20.28, 20.61, 21.24, 22.44, 22.53, 22.74,
+            23.29, 23.61, 23.77, 24.22, 24.28, 24.39, 24.79, 26.56, 26.87, 27.0,
+            27.49, 28.12, 28.29, 30.35, 30.41, 30.54, 30.85, 31.15, 31.9, 32.65,
+            32.73, 32.91, 33.18, 33.26, 33.37, 34.27, 34.59, 34.83, 35.02, 35.4,
+            35.46, 35.72, 36.37, 36.73, 36.92, 38.28, 38.5, 38.69, 38.83, 38.98,
+            39.05, 39.4, 39.98, 40.1, 41.32, 41.8, 42.63, 42.77, 43.23, 43.6,
+            43.74
           ]
         }
       ]
     },
     {
       "title": "movie:426",
-      "clip": "vertigo-cansado-ternura",
-      "startsAtSeconds": 6586,
-      "loudness": "556899789756777765644579778667665058786778999886888766875102787868998776578776516664699765665658896210567557896999668887777898556761",
+      "context": "El aura enfermiza de la persecución inicial y su homenaje en Matrix",
+      "clip": "vertigo-6489-6538",
+      "startsAtSeconds": 6488,
+      "loudness": "878899630078978879997887876764668872009997588776473667777577677442003988697899989978687200036534679765857766764667796788666788761007899998798588756665678667664557887862108765659865765288637777776779786865874558761787889889979887656346768867486567636676987453068454465587776787986986997722158766777858689988778988776763258589899831699997978888851668879984200586999876798887678897678779987799888668888867557888201006899897899767667678877466995200063476663789878898885989799831015544244344586646487630",
       "lines": [
         {
-          "host": "javier-cansado",
-          "text": "Recuperar un amor, no que haya muerto, claro, obviamente. Pero",
-          "starts": [0.02, 0.48, 0.59, 1.11, 2.03, 2.12, 2.22, 2.52, 2.7, 3.46]
-        },
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "recuperar algo que habéis perdido en vuestra vida, de pronto poderlo volver a tener o vivir, es una emoción indescriptible.",
+          "host": "juan-gomez-jurado",
+          "text": "¿Vosotros veis esa misma aura tenebrosa? ¿Tú sientes, viéndola hoy, con tus cincuenta y muchísimos años, esa aura tenebrosa, Arturo?",
           "starts": [
-            3.87, 4.23, 4.55, 4.64, 4.77, 5.09, 5.16, 5.42, 5.99, 6.07, 6.37,
-            7.26, 7.97, 8.35, 8.95, 9.5, 10.52, 10.71, 10.84, 11.88
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:426",
-      "clip": "vertigo-rodrigo-bunuel",
-      "startsAtSeconds": 6640,
-      "loudness": "76549898697346899954788566466677501004879678999887799962038598405677557652666766577786521366676699886210000998385639777989862006768899985426587367864100001",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "text": "Pienso en Buñuel.",
-          "starts": [0.39, 0.61, 0.7]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Es una película que casi podría ser de Buñuel. Y uno entiende por qué Hitchcock ama «Tristana», por ejemplo, con esa pierna ortopédica.",
-          "starts": [
-            1.26, 1.43, 1.54, 1.81, 1.97, 2.32, 2.62, 2.83, 2.91, 3.74, 3.87,
-            4.22, 4.8, 4.98, 5.69, 6.42, 6.67, 7.43, 7.53, 7.98, 8.15, 9.03,
-            9.32
+            0.02, 0.44, 0.99, 1.19, 1.69, 2.05, 3.04, 3.15, 3.81, 4.09, 4.47,
+            4.85, 5.2, 5.54, 5.6, 6.1, 7.49, 7.67, 7.87, 8.36
           ]
         },
         {
-          "host": "rodrigo-cortes",
-          "text": "La película de Buñuel tan hitchcockiana.",
-          "starts": [12.75, 12.85, 13.1, 13.17, 13.68, 14.19]
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Hombre, es una película enfermiza desde que empieza, ¿no? Yo creo que no hay ningún momento en el que te relajes, ¿no? Simplemente esa persecución...",
+          "starts": [
+            9.08, 9.29, 9.45, 9.56, 9.88, 10.5, 10.72, 11.34, 11.77, 11.9,
+            12.03, 12.17, 12.31, 12.52, 13.12, 13.48, 14.56, 14.68, 14.8, 14.91,
+            15.04, 15.49, 15.98, 16.41, 17.04
+          ]
+        },
+        {
+          "host": null,
+          "text": "Persecución, sí.",
+          "starts": [17.77, 18.14]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Nada más empezar, en la que James Stewart se queda colgado, que luego se reproduciría, por ejemplo, en el principio de Matrix, incluso con los mismos tonos verdes, reflejando exactamente un homenaje a esa película y una de las maneras de reflejar la irrealidad en el cine. Yo creo que lo que te está diciendo ya con esa escena es: nada de esto es real, vamos a entrar en un sitio muy oscuro, muy peligroso, y la película sigue siendo enfermiza.",
+          "starts": [
+            18.91, 19.14, 19.35, 19.83, 19.94, 20.04, 20.34, 20.72, 21.05,
+            21.32, 21.56, 23.24, 23.33, 23.53, 23.68, 24.21, 24.32, 24.58,
+            24.66, 24.73, 25.12, 25.18, 27.02, 27.32, 27.45, 27.58, 27.89,
+            28.23, 29.7, 30.4, 31.08, 31.17, 31.95, 32.05, 32.25, 33.01, 36.05,
+            36.3, 36.37, 36.53, 36.96, 37.1, 37.51, 37.67, 38.44, 38.55, 38.65,
+            38.91, 39.01, 39.07, 39.17, 39.24, 39.32, 39.42, 39.6, 39.91, 40.02,
+            40.15, 40.3, 40.64, 41.34, 41.63, 41.69, 41.86, 41.97, 42.38, 42.77,
+            42.84, 43.23, 43.37, 43.5, 44.91, 45.13, 46.09, 46.39, 47.58, 47.66,
+            47.8, 48.2, 48.44, 48.74
+          ]
         }
       ]
     }

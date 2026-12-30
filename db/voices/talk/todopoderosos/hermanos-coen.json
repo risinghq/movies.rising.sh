@@ -9,902 +9,864 @@
   "quotes": [
     {
       "title": "movie:11368",
-      "context": "Sobre el pase de la película en un festival.",
-      "clip": "sangre-cansado-festival",
-      "startsAtSeconds": 1914,
-      "loudness": "776899884119999789887988875630001277727985798967874889888621048779789999997324689987887879751110877985988687777789999674886321688639987742575540",
+      "context": "El estreno de Sangre fácil en Madrid cuando el público se marchó enfadado",
+      "clip": "blood-simple-1883-1962",
+      "startsAtSeconds": 1883,
+      "loudness": "62989999878877654688687844799888768888988798877739547786787327889786997789887757869832272899989888988887376848799987956887698898788779879884642233207899877366886467699987887687556698687785777577865438753657499848621465310089998876967879879798985987178776899578589848837559898886778686859986319699989999888898221000767899886119999879887987884640001077726996698976874788878731118859788999988324489986887859861101867876897787677679999775777221588748997742576778995774365479974116788879787788887313872899889898987377887868655467987876612178688888776789888885897876305552315893879988798572996997876666299877756543187588777789588874774989888888798788868751889789889987655577999978959988985426899898886988998688666746588867888477698785868997998888677668866889989797887898798999786595668964310886400",
       "lines": [
         {
           "host": "javier-cansado",
           "main": true,
-          "text": "Os aseguro que mínimo 40 personas se fueron del cine. O sea, además protestando, se fueron absolutamente, vamos a decir, enfadados del cine, porque esa escena les parecía inverosímil, les parecía extraña,",
+          "text": "Os cuento una anécdota de Sangre fácil. En Madrid había un festival que se llamaba Imagfic, no sé si recordaréis.",
           "starts": [
-            0.02, 0.17, 0.59, 1.1, 1.54, 1.92, 2.21, 2.3, 2.44, 2.59, 3.35,
-            3.51, 4.4, 4.69, 6.64, 6.77, 7.03, 7.86, 7.99, 8.06, 8.15, 8.69,
-            8.79, 9.57, 9.94, 10.08, 10.31, 10.37, 10.91, 11.61, 11.73, 12.93
+            0.02, 0.15, 0.56, 0.68, 1.68, 1.75, 2.04, 3.48, 3.61, 3.86, 3.98,
+            4.04, 4.39, 4.47, 4.58, 4.69, 5.2, 5.31, 5.38, 5.44
           ]
         },
         {
+          "host": null,
+          "text": "Sí, sí, sí. Cine fantástico.",
+          "starts": [6.07, 6.49, 6.7, 6.87, 7.06]
+        },
+        {
           "host": "javier-cansado",
-          "text": "y se fueron.",
-          "starts": [13.78, 13.84, 14.25]
+          "text": "Cine imaginativo y ciencia ficción, Imagfic. Y ahí yo trabajaba eventualmente en ese festival y se proyectó, se estrenó Sangre fácil. Yo estuve en el estreno. Y ahí, no sé si tenéis presente la película, hay una escena en que hay un supuesto muerto que revive y que va al otro lado con una pala, una escena así muy atrabiliaria... Os aseguro que mínimo cuarenta personas se fueron del cine. Además protestando, se fueron enfadados del cine, porque esa escena les parecía inverosímil, les parecía extraña, y se fueron enfadados. Entonces yo digo, qué cosa tan curiosa, ¿no? Que alguien, sin tener una información concreta de nada en este caso, lo asuma como algo absolutamente negativo y no lo soporte. Si esas mismas personas, después de unos años, les dicen: «No, son los hermanos Coen», dicen: «Hostia, qué genios, qué grandes eran».",
+          "starts": [
+            8.79, 10.66, 11.8, 11.86, 12.79, 13.71, 14.85, 14.92, 15.23, 15.58,
+            16.19, 17.7, 17.76, 17.83, 18.32, 18.4, 18.52, 18.96, 19.08, 19.82,
+            20.09, 20.5, 20.57, 20.82, 20.88, 20.97, 22.23, 22.32, 22.84, 22.91,
+            23.04, 23.13, 23.23, 23.66, 23.74, 24.16, 24.25, 24.36, 24.63,
+            24.91, 25.4, 25.53, 25.71, 26.16, 26.67, 26.97, 27.58, 27.68, 27.86,
+            27.97, 28.06, 28.19, 28.26, 28.41, 28.53, 29.19, 29.31, 29.5, 29.58,
+            29.68, 31.44, 31.59, 32.01, 32.52, 32.93, 33.34, 33.63, 33.72,
+            33.86, 34.01, 35.82, 36.11, 38.06, 38.19, 39.57, 40.11, 40.21,
+            40.99, 41.36, 41.5, 41.73, 41.79, 42.33, 43.03, 43.15, 44.35, 45.47,
+            45.54, 45.67, 45.89, 46.84, 46.92, 47.01, 47.54, 47.63, 47.85, 48.0,
+            48.34, 48.45, 48.66, 49.36, 49.67, 49.87, 50.25, 50.96, 52.23,
+            52.31, 52.51, 52.59, 52.78, 53.45, 53.58, 53.91, 54.14, 54.44, 54.9,
+            55.37, 55.43, 55.55, 55.62, 56.77, 57.24, 57.47, 57.68, 58.22,
+            58.47, 58.54, 58.69, 58.8, 58.91, 59.05, 59.16, 59.28, 59.42, 59.79,
+            60.15, 60.52, 61.27, 61.36, 61.85, 62.2, 62.6
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Pues estás describiendo Twitter.",
+          "starts": [63.63, 63.77, 64.03, 64.53]
+        },
+        {
+          "host": "javier-cansado",
+          "text": "Tal cual. Qué lástima que se haya perdido esa especie de sensación prístina de ver algo sin tener ni idea de nada de lo que está pasando, y a ver cómo reaccionas frente a eso.",
+          "starts": [
+            65.6, 65.76, 67.52, 67.68, 68.55, 68.61, 68.7, 68.8, 69.11, 69.32,
+            70.52, 70.89, 71.27, 72.01, 72.27, 72.37, 72.72, 72.9, 73.11, 73.26,
+            73.63, 73.71, 73.86, 73.92, 73.98, 74.06, 74.17, 74.84, 74.93,
+            74.99, 75.07, 75.3, 75.53, 75.77, 75.84
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Ante lo diferente, protestar, lo primero.",
+          "starts": [75.93, 76.14, 76.27, 77.05, 77.61, 77.72]
         }
       ]
     },
     {
       "title": "movie:11368",
-      "clip": "sangre-rodrigo-borracho",
-      "startsAtSeconds": 2292,
-      "loudness": "878978889887767899995248988777753588798888888969999988622220887887888789889989989697577689979888798989889699887963868878798855",
+      "context": "Las constantes de los hermanos Coen que ya aparecen en Sangre fácil",
+      "clip": "blood-simple-2153-2236",
+      "startsAtSeconds": 2153,
+      "loudness": "888966898769689943877878510458775888776576678982773757574787868787898897779888786749998762857286778488488423207888878986685857377111028887987844677877775666653866211136866878589777586402645416525869799877665567430006888988888878888565656542478776766789857987986766611221059898895788877878979677788787877677876788799863100777776568899885222100885984977887779876556668627666638688669730431000879999987989887889999832000000369968877388999998968897959877897997688889885111088942107979887759728984989998987358759839887867588412218879789999689999994887696231877786985757838879888787621110697987967888656448799987888944765766300057999999999998751979968777766887878663110697988877974998888886877998588699878869787788878895888877998787838877789874298722322108997898999868888887577687688887778721109978877789885888578746667777659865766677764",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "La cámara hace un travelling sobre la barra del bar, hay un borracho desfallecido sobre la barra, y la cámara, que avanza en línea, al llegar al borracho asciende para rebasarlo y después vuelve a bajar. Salta al borracho.",
+          "text": "De hecho, no es posible ver Fargo sin pensar en Sangre fácil. Es prácticamente una revisitación o una mejora o un perfeccionamiento estilístico del universo de Sangre fácil. Pero además, ya hay muchas constantes que surgen en Sangre fácil: el crimen chapucero. Por ejemplo, sus criminales siempre son chapuceros. Prácticamente nunca tenemos verdaderos profesionales. Incluso cuando los tenemos, las cosas no les salen bien. Y otra cosa que vemos constantemente en Sangre fácil y que será también recurrente en su obra es que las cosas sucedan por casualidad, por ejemplo, o por error, o que algo vaya a suceder de determinado modo y una intervención del destino absolutamente atrabiliaria cambie completamente la dirección que llevaba la historia por alguna estupidez, o que se averigüe algo por error, o que se saque una conclusión equivocada sobre algo. Esa confusión sucede desde el primer instante. Siempre hay una mirada humorística sobre las cosas. Siempre. No tiene por qué ser divertido, no tiene por qué hacerte reír, pero esa distancia es necesariamente humorística, en el sentido de que no se toman en serio lo que sucede y son unos maestros en congelarte la sonrisa, por ejemplo, o en provocártela después de una escena absolutamente terrible.",
           "starts": [
-            0.02, 0.13, 0.41, 0.57, 0.81, 1.06, 1.27, 1.41, 1.69, 1.86, 2.26,
-            3.38, 3.71, 4.26, 4.87, 5.04, 5.17, 5.98, 6.07, 6.2, 6.54, 6.68,
-            6.99, 7.06, 7.48, 7.55, 7.74, 7.84, 8.52, 9.13, 9.4, 10.11, 10.22,
-            10.58, 10.8, 10.86, 11.31, 11.64, 11.72
+            0.02, 0.11, 1.03, 1.15, 1.25, 1.85, 1.95, 2.71, 3.04, 3.43, 4.14,
+            4.68, 5.25, 5.62, 6.64, 6.92, 7.62, 7.75, 8.01, 8.56, 8.76, 8.98,
+            9.85, 11.01, 11.21, 11.74, 11.91, 12.22, 12.62, 13.4, 13.71, 13.82,
+            13.91, 14.2, 14.64, 14.72, 15.1, 15.49, 15.82, 17.3, 17.43, 17.71,
+            18.56, 18.71, 19.42, 19.6, 20.09, 20.33, 20.49, 21.55, 22.09, 22.31,
+            22.71, 23.16, 24.07, 24.44, 24.64, 24.79, 25.15, 25.33, 25.71,
+            25.86, 25.97, 26.33, 27.17, 27.3, 27.52, 27.92, 28.05, 28.31, 29.19,
+            29.38, 29.56, 29.92, 29.98, 30.3, 30.55, 30.87, 32.09, 32.69, 33.06,
+            34.25, 34.44, 34.83, 35.08, 35.37, 35.8, 35.96, 36.81, 36.92, 37.42,
+            37.52, 37.77, 39.01, 39.1, 39.21, 39.43, 39.61, 39.67, 40.09, 40.18,
+            40.76, 42.98, 43.25, 43.45, 44.2, 44.38, 44.79, 45.53, 46.88, 47.66,
+            48.79, 48.93, 49.32, 49.42, 50.25, 50.39, 50.81, 51.04, 51.37,
+            52.44, 52.56, 52.75, 53.46, 53.95, 54.21, 54.49, 55.19, 55.29, 55.4,
+            55.51, 55.83, 56.01, 56.45, 57.07, 57.4, 58.46, 58.71, 59.85, 60.29,
+            60.48, 60.54, 61.18, 62.21, 62.57, 62.67, 62.8, 63.91, 64.63, 64.86,
+            65.07, 65.56, 66.36, 66.52, 66.74, 66.88, 66.99, 67.19, 67.77,
+            67.85, 68.04, 68.19, 68.28, 68.68, 69.1, 69.37, 69.62, 70.16, 70.27,
+            71.0, 71.66, 71.76, 71.83, 72.11, 72.18, 72.31, 72.51, 72.69, 73.04,
+            73.17, 73.46, 73.56, 73.67, 74.93, 75.4, 75.72, 76.06, 76.58, 76.67,
+            77.23, 77.32, 77.79, 77.91, 78.8, 78.93, 79.06, 79.89, 80.2, 80.26,
+            80.35, 80.94, 81.61
           ]
         }
       ]
     },
     {
       "title": "movie:11368",
-      "clip": "sangre-rodrigo-chapucero",
-      "startsAtSeconds": 2167,
-      "loudness": "9989557878878867767648773222378768886897876874126465275259698998877756674310078889988889788896756676535787778677898689889977676112210698865",
+      "context": "El travelling sobre la barra del bar y los gags de cámara en Sangre fácil",
+      "clip": "blood-simple-2289-2368",
+      "startsAtSeconds": 2289,
+      "loudness": "89999898668799987877767874103899889788878898887677999962289877777535787987978879799999887222208878878887999889999997986777899898887989899897999879738688786989787837888985896788999768987998878898888878887888853216997989888859798688697767878777888897787865878747869777799989877888862221587887897789988898898795267651799998588987889888899778768773999986756777897677657788413348998797786878886887987677788868768758866653277777636867889888887899888788766888788765968988777673861107877786210287398986210078587879887974300055567589878985887898978852189999889987978897798867888788632698899998899888778671368787487999776878311076676665786888888998787778862248998678788785110361088887610077887988767788899887678899797889988886787822678989888997897212899758888774002578879988699796289969784758887768646886721",
       "lines": [
         {
           "host": "rodrigo-cortes",
-          "text": "Hay muchas constantes que surgen en «Sangre fácil»: el",
-          "starts": [0.02, 0.11, 0.4, 0.84, 0.92, 1.3, 1.69, 2.02, 3.5]
-        },
-        {
-          "host": "rodrigo-cortes",
           "main": true,
-          "text": "crimen chapucero. Por ejemplo, sus criminales siempre son chapuceros. Prácticamente nunca tenemos verdaderos profesionales. Incluso cuando los tenemos, las cosas no les salen bien.",
+          "text": "Hay un momento en que hace humor directamente con la cámara. Hay un momento en que la cámara hace un travelling sobre la barra del bar; hay un borracho desfallecido sobre la barra y la cámara, que avanza en línea recta, al llegar al borracho asciende para rebasarlo y después vuelve a bajar. Salta al borracho y sigue su camino, algo que ya no volverían a hacer nunca, que de hecho te hace pensar en la cámara y en lo que Joel Coen hasta el último instante estuvo pensando si tenía sentido montar esa toma o no. Al final se decantó por ella, todos la recordamos, no estamos nadie tan seguros de que sea buena idea o no, pero ahí está, queda en la memoria y te habla de hasta qué punto puedes no tomarte en serio algo.",
           "starts": [
-            3.63, 3.91, 4.76, 4.91, 5.62, 5.8, 6.29, 6.53, 6.69, 7.75, 8.29,
-            8.51, 8.91, 9.36, 10.27, 10.64, 10.84, 10.99, 11.35, 11.53, 11.91,
-            12.06, 12.17, 12.53
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:11368",
-      "clip": "sangre-cansado-minutos",
-      "startsAtSeconds": 2270,
-      "loudness": "9998889979897749867687753222158989898778777789988966878678875754778878987788766556563107962746787861257877979899988432756557644486774",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "text": "Es mi película favorita de los hermanos Coen, ya os lo digo. Entonces,",
-          "starts": [
-            0.02, 0.44, 0.57, 0.82, 1.1, 1.16, 1.26, 1.61, 1.97, 2.11, 2.21,
-            2.32, 2.96
+            0.02, 0.22, 0.3, 0.85, 0.96, 1.05, 1.21, 1.43, 1.88, 2.06, 2.18,
+            2.87, 2.98, 3.04, 3.29, 3.35, 3.43, 3.54, 3.82, 3.98, 4.22, 4.47,
+            4.68, 4.82, 5.1, 5.27, 5.67, 6.79, 7.12, 7.67, 8.28, 8.45, 8.58,
+            9.39, 9.48, 9.61, 9.95, 10.09, 10.4, 10.47, 10.68, 10.89, 10.96,
+            11.15, 11.25, 11.93, 12.54, 12.81, 13.52, 13.63, 13.99, 14.21,
+            14.27, 14.72, 15.05, 15.13, 15.5, 15.56, 16.28, 16.49, 17.0, 17.22,
+            17.36, 17.47, 17.56, 17.97, 18.03, 18.42, 18.95, 19.15, 19.22,
+            19.43, 19.53, 19.69, 20.02, 20.15, 20.25, 21.15, 21.24, 21.34,
+            21.43, 21.54, 21.84, 22.14, 22.32, 22.38, 22.64, 22.94, 23.21,
+            23.68, 23.79, 24.03, 24.36, 24.64, 24.83, 25.36, 25.49, 25.72,
+            25.81, 26.08, 26.26, 26.52, 26.73, 26.98, 27.24, 27.37, 28.45,
+            28.57, 28.95, 29.21, 29.37, 29.72, 29.78, 29.85, 30.01, 30.2, 30.49,
+            30.59, 31.46, 32.27, 32.41, 32.68, 32.91, 32.98, 33.06, 33.65,
+            34.31, 34.46, 35.03, 35.09, 35.25, 35.35, 35.55, 35.82, 35.93,
+            36.28, 36.36, 36.67
           ]
         },
         {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "esos cuatro minutos desde que desaparece el cadáver del asiento de atrás del coche hasta que vuelven a hablar, esos cuatro minutos son espectaculares.",
+          "host": "juan-gomez-jurado",
+          "text": "Pero ahí, mira, fíjate, antes de que salgas de ahí, porque ahora que hablas de manejar la cámara, los directores normalmente no suelen utilizar el movimiento de la cámara explícito, como acabas de decir, como parte de su lenguaje. Es decir, si lo hacen, lo incluyen de una forma un poco más natural. Sin embargo, yo creo que a lo largo de su cine sí que vemos que muchas veces ellos incluyen una broma de este tipo. La tienes en Arizona Baby, por ejemplo. En Sangre fácil incluso vuelven a replicar también esa famosa cámara agitada de Sam Raimi, que se acerca mucho a la cara de un personaje. Esa especie de gag de la cámara forma parte de la historia.",
           "starts": [
-            4.08, 4.32, 4.57, 5.25, 5.53, 6.36, 6.76, 6.82, 7.12, 7.19, 7.47,
-            7.67, 7.76, 7.89, 8.03, 8.22, 8.74, 9.59, 9.66, 10.58, 10.82, 11.03,
-            11.38, 11.83
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:11368",
-      "clip": "sangre-juan-grifo",
-      "startsAtSeconds": 2057,
-      "loudness": "89898887788887898988688998998845210067899865678847878661399988653646798888657787543999998989979988989798977877989977887643",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "text": "Podría haber sido peor, porque",
-          "starts": [0.02, 0.15, 0.21, 0.39, 0.58]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "«Sangre fácil» se podía haber llamado «Morir mirando un grifo».",
-          "starts": [0.8, 1.08, 1.34, 1.45, 1.64, 1.73, 2.09, 2.43, 2.75, 2.88]
-        },
-        {
-          "host": "javier-cansado",
-          "text": "Pero un desagüe, porque realmente el final es el desagüe.",
-          "starts": [5.66, 5.81, 5.92, 6.53, 6.78, 7.38, 7.51, 7.72, 7.82, 7.91]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "text": "Bueno, mira la parte de abajo del grifo, que es un desagüe. Me he equivocado.",
-          "starts": [
-            8.29, 8.49, 8.69, 8.82, 9.09, 9.15, 9.49, 9.91, 10.33, 10.51, 10.62,
-            10.74, 11.05, 11.12, 11.18
+            37.34, 37.53, 37.74, 37.95, 38.39, 38.64, 38.71, 38.81, 39.18,
+            39.25, 39.38, 39.67, 39.85, 39.96, 40.28, 40.56, 40.98, 41.14,
+            41.96, 42.48, 42.98, 43.52, 43.65, 44.01, 44.47, 44.59, 45.1, 45.16,
+            45.25, 45.55, 46.2, 46.34, 46.53, 46.6, 50.06, 50.25, 50.54, 50.6,
+            50.74, 51.6, 51.7, 51.87, 52.0, 52.08, 52.29, 52.38, 52.73, 52.8,
+            52.89, 53.14, 53.29, 53.4, 53.6, 54.27, 54.44, 54.67, 54.78, 54.93,
+            55.02, 55.08, 55.19, 55.45, 55.51, 55.65, 55.89, 56.03, 56.18,
+            56.46, 56.58, 56.97, 57.56, 57.75, 58.16, 58.39, 58.82, 58.92,
+            59.13, 59.66, 59.74, 59.97, 60.06, 60.47, 60.82, 60.96, 62.03,
+            62.51, 62.81, 63.11, 63.48, 63.78, 63.94, 64.86, 65.35, 65.55,
+            66.88, 68.01, 68.78, 68.94, 69.2, 69.68, 69.8, 69.89, 70.2, 70.51,
+            70.57, 70.65, 70.93, 71.07, 71.41, 75.56, 75.74, 76.11, 76.2, 76.53,
+            76.74, 77.13, 77.41, 77.81, 78.27, 78.44, 78.54
           ]
         }
       ]
     },
     {
       "title": "movie:21627",
-      "clip": "crimenes-rodrigo-warner",
-      "startsAtSeconds": 2520,
-      "loudness": "87986848899688889997589728886899852215888868887889799999988698869888896999876878985222001888887767678888884888898885321089977777889765999997752",
+      "context": "El tono de dibujos animados de Ola de crímenes, ola de risas y la huella de Sam Raimi",
+      "clip": "crimewave-2503-2585",
+      "startsAtSeconds": 2503,
+      "loudness": "89878886799877784588774888789435888877387877585102376286774887888888788776566556557879998658869998971279798310278888886888899885989889999997899889988988988678997787889644430878868488996888899965897287868888512158878588877897999999886988688888868988768789851220017888776665688887748887988843200788776778887659999888887988788789888787679878688888758988699988798778768799733213789887888898686665988635552888879987888858867676784866878676872872111069677758778888876665655689999877877389699743210987355887868978898899588788878966662676888988777886799977887987879732128988768688986887785997777986537676879854320099984376007898987999889998978789978999632069868579998769899989968966889998887526899898888777666898875762872668886107784998688872122179887785986858988879987771888999768948999999899796776849986678849798687663887310000",
       "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Ola de crímenes, ola de risas ya apunta un poco a eso que decías tú, ¿no?, a lo que va a ser el tono cartoon de Arizona Baby.",
+          "starts": [
+            0.13, 0.26, 0.34, 0.73, 1.13, 1.27, 1.72, 2.13, 2.52, 2.62, 3.15,
+            3.24, 3.4, 3.51, 3.85, 4.01, 4.12, 4.18, 4.26, 4.35, 4.42, 4.48,
+            5.08, 5.29, 5.6, 6.77, 7.86, 8.21
+          ]
+        },
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Es una acumulación de payasadas en las que destaca por encima de todo la técnica, ese deseo de acercarse a la animación de la Warner con un humor absurdo.",
+          "text": "Aún más, ¿no? De hecho, es una película divertida de ver, también aburrida, yo creo que vista hoy, ¿no? Porque es una acumulación de payasadas en las que destaca por encima de todo la técnica, ese deseo de acercarte a la animación de la Warner con un humor absurdo, y con un uso de la técnica y de la narración de cámara volante y todo menos invisible, que tiene algunos momentos delirantes estupendos, que se parece a cosas de los Coen según qué aspectos, esas fugas de la cárcel que nos pueden recordar lo que veremos después en Arizona Baby y en otras películas. Pero en fin, es otra de esas películas que llaman la atención en el inicio de una carrera, en este caso la de Sam Raimi. Uno puede entender la asociación que tenían y cómo se están influyendo en esos inicios, pero salvo en el caso de Arizona Baby, incluso en el caso de Arizona Baby, desde el principio los Coen tienen otro peso. Nunca diría gravedad. Hablo de un peso indeterminado, porque ellos, insisto, recorren y recurren siempre a lo más bajo y popular de la cultura, pero con un inevitable peso que surge de lo que quiera que ellos sean, de sus cerebros.",
           "starts": [
-            0.02, 0.18, 0.5, 2.16, 2.49, 3.77, 3.88, 4.01, 4.12, 4.46, 4.6,
-            4.95, 5.03, 5.6, 5.94, 6.57, 6.88, 7.36, 8.79, 10.21, 10.28, 10.34,
-            10.85, 10.91, 11.06, 12.4, 12.66, 12.8, 13.13
+            8.47, 8.72, 9.06, 9.38, 9.44, 9.72, 10.5, 11.92, 12.82, 13.5, 13.61,
+            13.93, 14.23, 14.75, 14.87, 15.07, 15.44, 15.72, 16.02, 16.27,
+            17.32, 17.48, 17.8, 18.89, 19.79, 21.07, 21.18, 21.31, 21.42, 21.76,
+            21.9, 22.25, 22.33, 22.9, 23.24, 23.87, 24.18, 24.66, 24.72, 26.2,
+            27.58, 27.64, 28.15, 28.21, 28.36, 29.7, 29.96, 30.1, 30.43, 31.05,
+            31.18, 31.43, 31.55, 31.85, 31.91, 32.02, 32.42, 32.49, 32.56,
+            32.95, 33.73, 33.81, 34.63, 35.29, 35.63, 35.9, 36.27, 37.38, 37.47,
+            37.65, 37.96, 38.36, 38.86, 40.11, 40.21, 40.46, 40.89, 40.95,
+            41.24, 41.31, 41.46, 41.72, 41.98, 42.08, 42.66, 42.86, 43.18,
+            43.25, 43.36, 44.71, 44.84, 45.04, 45.27, 45.59, 45.71, 45.8, 46.07,
+            46.35, 46.43, 46.82, 47.21, 47.33, 47.43, 48.0, 49.11, 49.57, 49.66,
+            49.95, 50.46, 50.63, 50.71, 50.82, 51.28, 51.39, 51.69, 51.76,
+            52.29, 52.43, 52.7, 53.02, 53.08, 53.2, 53.49, 53.55, 53.71, 53.92,
+            53.99, 54.15, 54.31, 54.76, 54.98, 55.27, 56.24, 56.35, 56.95,
+            57.06, 57.39, 57.45, 57.68, 57.75, 57.94, 59.18, 59.28, 59.57,
+            60.58, 61.64, 62.06, 62.12, 62.24, 62.48, 62.54, 62.91, 63.1, 63.4,
+            63.46, 63.52, 63.75, 63.81, 64.17, 64.89, 65.08, 65.15, 65.58,
+            65.92, 66.27, 66.56, 67.02, 67.38, 67.68, 67.93, 68.53, 68.77,
+            68.83, 68.95, 69.2, 69.9, 70.16, 70.38, 71.34, 72.15, 72.3, 72.82,
+            73.8, 73.9, 74.06, 74.37, 74.69, 74.76, 75.7, 75.8, 76.37, 77.25,
+            77.42, 77.63, 77.77, 78.48, 78.88, 79.0, 79.42, 79.84, 79.96, 80.1,
+            80.35, 80.44, 80.64, 80.93, 80.99, 81.15
           ]
         }
       ]
     },
     {
       "title": "movie:378",
-      "clip": "arizona-arturo-pelo",
-      "startsAtSeconds": 2622,
-      "loudness": "7889859878768788676324997678988887858569963186888998322100009978879787998787988587999997999888877786888589987888964611001878898678669978779888765846973100010",
+      "context": "La obsesión de Nicolas Cage por su pelo en Arizona Baby y los peinados de los Coen",
+      "clip": "raising-arizona-2613-2664",
+      "startsAtSeconds": 2613,
+      "loudness": "888688878888965555599888668788999888889888888868744434888988899887799768888888787894767847886888867884874878857321888576988785875868983218797899731200006984978867899686889778899998699988888678786878888698986551100678899568858998779969874866895210046675810071877997899621078788767996697211088789599698888799968488977787777987737999897888989999779989686789988888998998885858894978863288566685778868898522104068988798777897878887763456599786665567766898688887969998977778778879888786877899698643266999878989966211388775",
       "lines": [
         {
           "host": "arturo-gonzalez-campos",
-          "text": "Llegaron los Coen a estar bastante hartos de la obsesión de Nicolas Cage por su pelo,",
-          "starts": [
-            0.02, 0.4, 0.58, 0.77, 0.83, 1.06, 1.49, 2.19, 2.28, 2.4, 2.92,
-            3.12, 3.33, 3.55, 3.71, 3.84
-          ]
-        },
-        {
-          "host": "arturo-gonzalez-campos",
           "main": true,
-          "text": "porque él quería parecerse al Pájaro Loco lo más posible en el pelo, a medida que su personaje estuviera más neurótico.",
+          "text": "Bueno, pero sabéis que esto es verdad, que además separó de alguna manera la vida de los Coen y la de Nicolas Cage, porque llegaron los Coen a estar bastante hartos de la obsesión de Nicolas Cage por su pelo, porque él quería parecerse al Pájaro Loco lo más posible en el pelo a medida que su personaje estuviera más neurótico. Y entonces él estaba solo preocupado por su pelo. No sé por qué.",
           "starts": [
-            4.42, 4.69, 4.8, 6.02, 6.63, 6.75, 7.16, 7.54, 7.72, 7.93, 8.5,
-            8.61, 8.74, 9.1, 9.16, 9.52, 9.63, 9.78, 10.27, 10.7, 10.93
+            0.02, 0.17, 0.33, 0.61, 0.71, 0.91, 1.03, 1.86, 2.05, 2.54, 3.13,
+            3.22, 3.5, 5.91, 6.09, 6.35, 6.41, 6.74, 7.07, 7.29, 7.54, 7.83,
+            8.12, 8.39, 9.28, 9.66, 9.84, 10.03, 10.09, 10.32, 10.75, 11.45,
+            11.54, 11.66, 12.18, 12.38, 12.59, 12.81, 12.97, 13.1, 13.68, 13.95,
+            14.06, 15.28, 15.89, 16.01, 16.42, 16.8, 16.98, 17.19, 17.76, 17.87,
+            18.0, 18.36, 18.42, 18.78, 18.89, 19.04, 19.53, 19.96, 20.19, 21.36,
+            21.43, 21.75, 21.99, 22.34, 22.69, 23.23, 23.86, 24.0, 24.76, 24.86,
+            24.98, 25.15
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Ellos podrán quejarse de lo que sea, pero desde luego fue la inauguración de su propia obsesión por el pelo, porque en las películas de los Coen sus personajes destacan precisamente por sus estrafalarios peinados.",
+          "starts": [
+            27.17, 27.36, 27.62, 27.98, 28.05, 28.14, 28.24, 28.93, 29.06,
+            29.23, 29.38, 29.79, 29.88, 30.56, 30.64, 30.89, 31.31, 31.75,
+            31.88, 32.01, 32.79, 33.0, 33.08, 33.26, 33.82, 34.05, 34.33, 34.6,
+            34.87, 35.46, 35.86, 36.36, 36.54, 36.74, 37.43
           ]
         },
         {
           "host": "arturo-gonzalez-campos",
-          "text": "Y entonces él estaba solo preocupado por su pelo.",
+          "text": "Y hasta hay una película con peluqueros, protagonizada por peluqueros. Efectivamente.",
           "starts": [
-            12.1, 12.17, 12.49, 12.73, 13.08, 13.43, 13.97, 14.6, 14.74
+            38.21, 38.33, 38.73, 38.88, 38.99, 39.29, 39.46, 40.67, 41.37,
+            41.52, 41.87
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Barton Fink tiene un pelo difícilmente descriptible. Pensemos en el Bardem de No es país para viejos, Anton Chigurh.",
+          "starts": [
+            42.91, 43.24, 43.58, 43.76, 44.64, 44.87, 45.41, 46.13, 46.58,
+            46.68, 46.81, 47.3, 47.77, 47.86, 47.94, 48.19, 48.43, 49.46, 50.58
           ]
         }
       ]
     },
     {
       "title": "movie:378",
-      "clip": "arizona-rodrigo-peinados",
-      "startsAtSeconds": 2640,
-      "loudness": "786977679868952112987978988978878897776989778867699784598998849889899885888984868689588898895977767679788786316974747748887788973210240798887977779878788577425564987766555667388858888888999986653",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "text": "Desde luego fue la inauguración de su propia obsesión por el pelo. Porque en las películas de los Coen",
-          "starts": [
-            1.91, 2.08, 2.23, 2.64, 2.73, 3.41, 3.49, 3.74, 4.16, 4.6, 4.73,
-            4.86, 5.64, 5.85, 5.93, 6.11, 6.67, 6.9, 7.18
-          ]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "sus personajes destacan precisamente por sus estrafalarios peinados.",
-          "starts": [7.45, 7.72, 8.31, 8.71, 9.21, 9.39, 9.59, 10.28]
-        },
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "Y hasta hay una película protagonizada por peluqueros.",
-          "starts": [11.06, 11.18, 11.58, 11.73, 11.84, 13.52, 14.22, 14.37]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "Efectivamente. Y Barton Fink tiene un pelo difícilmente descriptible.",
-          "starts": [
-            14.72, 15.37, 15.76, 16.09, 16.43, 16.61, 17.49, 17.72, 18.26
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:378",
-      "clip": "arizona-rodrigo-palabra",
+      "context": "Cómo escriben y dibujan cada plano los hermanos Coen para blindar el montaje",
+      "clip": "raising-arizona-2773-2846",
       "startsAtSeconds": 2773,
-      "loudness": "99986210778998998958686788889988787872000798899698969997899888762007889988889753898988877718897889832210998888888778687778788721288888797887977974887699752210988240",
+      "loudness": "8997610076898898895867668878887778787200069889869786898778978876200678987887875388898887661788778983220088888888877768777778872128888879777797797478768975221099959978895768875258957879485775279978788888799788878686741215884999678876788973268698875966222203989998631001988998799778869897988849998639866874557777999789899969995987679986898766494510122107988653353899979788789878758987787647779888888998888868777857897612310888861010887569876899744899888959997894762086888710007797699998948698878887597776889847861205898899888999852069988787657965522107577987986787887977665973224888893898788987677761068987676783522107875749998799898999999788888797782867676788863277877572379887788889788777876388988878875967674667649879731887640",
       "lines": [
         {
           "host": "rodrigo-cortes",
-          "text": "Ellos escriben la película exactamente del modo en que se va a rodar.",
+          "main": true,
+          "text": "Ellos escriben la película exactamente del modo en que se va a rodar. Los actores después no cambian ni una palabra. Ni una sola palabra, da igual que sea una interjección, que sea un taco aparentemente improvisado, no se permite la improvisación en absoluto. Y dibujan las películas completas, desde el principio hasta el fin, tal y como se van a rodar, el orden de planos que se va a hacer, y se ciñen a rajatabla a ese orden. Por otro lado, esa caligrafía hace que sea muy poco manipulable el montaje, es decir, muy poco manipulable desde el punto de vista del estudio, en el deseo que suelen tener de reescribir las cosas, que se rueden de una forma neutra para que después sean reescribibles. Cuando la voluntad de manejo del lenguaje es tan radicalmente cercana al arte secuencial, como en el caso de los Coen, no hay manera de alterar el orden de los planos, porque simplemente la secuencia deja de tener sentido. No está todo cubierto desde doce puntos de vista. Cada acción está cubierta desde el ángulo y movimiento exacto en que tiene algún sentido.",
           "starts": [
             0.02, 0.82, 1.27, 1.37, 1.94, 2.68, 2.78, 2.98, 3.06, 3.16, 3.31,
-            3.4, 3.46
+            3.4, 3.46, 4.17, 4.32, 4.65, 4.99, 5.11, 5.61, 5.74, 5.94, 6.73,
+            6.98, 7.22, 7.48, 7.97, 8.07, 8.26, 8.38, 8.5, 8.62, 9.43, 9.55,
+            10.38, 10.67, 11.32, 11.98, 12.88, 13.03, 13.16, 13.72, 13.82,
+            14.62, 14.74, 15.81, 15.93, 16.29, 16.42, 16.83, 17.68, 17.86,
+            17.92, 18.34, 18.53, 18.64, 19.14, 19.33, 19.4, 19.61, 19.71, 19.81,
+            19.88, 20.19, 20.35, 20.61, 20.67, 21.0, 21.1, 21.23, 21.29, 21.35,
+            21.97, 22.04, 22.18, 22.74, 22.94, 23.95, 24.05, 24.67, 25.56,
+            25.69, 25.91, 26.78, 27.03, 27.73, 27.97, 28.09, 28.3, 28.52, 28.78,
+            29.69, 29.86, 30.55, 30.64, 30.88, 31.63, 31.84, 32.49, 32.68,
+            32.75, 33.13, 33.23, 33.53, 33.8, 36.09, 36.24, 36.42, 36.71, 36.81,
+            37.08, 37.34, 37.51, 38.05, 38.26, 38.66, 38.76, 38.92, 39.21,
+            39.27, 39.37, 39.67, 40.12, 40.29, 40.37, 40.62, 40.86, 42.11, 43.0,
+            43.47, 44.61, 44.85, 45.41, 45.54, 46.39, 46.57, 47.46, 48.5, 48.97,
+            49.05, 49.26, 49.84, 50.04, 50.11, 50.17, 50.43, 50.5, 50.93, 51.36,
+            51.5, 51.57, 51.92, 51.98, 53.05, 53.19, 53.56, 53.63, 54.05, 54.89,
+            55.13, 55.64, 55.81, 56.33, 56.53, 56.61, 56.83, 57.67, 57.8, 57.98,
+            58.21, 58.72, 59.55, 60.37, 60.66, 60.76, 61.5, 61.89, 62.32, 62.52,
+            62.94, 63.16, 63.26, 63.82, 63.92, 64.48, 65.07, 65.22, 65.34,
+            66.23, 66.52
           ]
         },
         {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Los actores después no cambian ni una palabra. Ni una sola palabra, da igual que sea una interjección, que sea un taco aparentemente improvisado, no se permite la improvisación en absoluto.",
+          "host": "arturo-gonzalez-campos",
+          "text": "Bueno, durante un tiempo al tío que les hacía los storyboards lo metieron en casa. O sea, este era el nivel.",
           "starts": [
-            4.17, 4.32, 4.65, 4.99, 5.11, 5.61, 5.74, 5.94, 6.73, 6.98, 7.22,
-            7.48, 7.97, 8.07, 8.26, 8.38, 8.5, 8.62, 9.43, 9.55, 10.38, 10.67,
-            11.32, 11.98, 12.88, 13.03, 13.16, 13.72, 13.82, 14.62, 14.74
+            67.1, 67.31, 67.69, 67.81, 68.13, 68.22, 68.37, 68.46, 68.61, 68.87,
+            69.22, 69.58, 69.75, 70.12, 70.25, 70.54, 70.61, 71.24, 71.43,
+            71.51, 71.59
           ]
         }
       ]
     },
     {
       "title": "movie:378",
-      "clip": "arizona-rodrigo-gritar",
-      "startsAtSeconds": 3204,
-      "loudness": "89899988988786961688283077688999788877763558871578899956788996797999877976787788776961210587876779877897987897777775476543",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "text": "Muchas veces vemos a sus personajes que reaccionan gritando ante algo, gritando una vez y otra vez y otra vez,",
-          "starts": [
-            0.02, 0.31, 0.54, 0.79, 0.85, 1.0, 2.39, 2.52, 3.05, 3.58, 3.84,
-            4.76, 5.07, 5.23, 5.51, 5.66, 5.92, 6.21, 6.34, 6.57
-          ]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "y su forma de expresar emoción es gritar sin parar.",
-          "starts": [6.75, 6.82, 6.93, 7.14, 7.2, 7.58, 7.99, 8.15, 8.88, 9.12]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "Y en este caso, muchas veces al alimón, los dos hermanos, ¿no? Gritando.",
-          "starts": [
-            9.36, 9.44, 9.52, 9.69, 9.89, 10.14, 10.37, 10.61, 10.84, 11.01,
-            11.16, 11.68, 11.92
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:378",
-      "clip": "arizona-cansado-parto",
-      "startsAtSeconds": 3222,
-      "loudness": "7876899884898979883888888987877386988758788998997796369757878899797978457999989987879799998888798876688998686557750",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "Cuando se escapan de la cárcel y aparecen, que nacen a la vida, que por el estado del suelo embarrado parece que están naciendo. Que es un parto,",
-          "starts": [
-            0.02, 0.16, 0.25, 0.59, 0.65, 0.75, 1.11, 1.17, 1.89, 1.99, 2.33,
-            2.39, 2.5, 2.72, 3.58, 3.69, 3.79, 4.1, 4.18, 4.37, 4.82, 5.04,
-            5.59, 5.99, 6.48, 6.56, 6.67, 6.82
-          ]
-        },
-        {
-          "host": "javier-cansado",
-          "text": "parece que están naciendo.",
-          "starts": [7.16, 7.43, 7.5, 7.73]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "Los primeros 20 minutos son de escuela de cine.",
-          "starts": [8.16, 8.6, 8.96, 9.2, 9.61, 10.15, 10.21, 10.5, 10.58]
-        }
-      ]
-    },
-    {
-      "title": "movie:378",
-      "context": "Sobre los bebés del rodaje.",
-      "clip": "arizona-arturo-bebes",
-      "startsAtSeconds": 3309,
-      "loudness": "7899999976779989730000458488666686512456666556443625599999558998689699787997868788987985868768999532498888868998848698888867858779776776778775878777664362486743",
+      "context": "La anécdota de los bebés en el rodaje de Arizona Baby cuando aprendían a andar",
+      "clip": "raising-arizona-3288-3328",
+      "startsAtSeconds": 3287,
+      "loudness": "78889899749988976576888788942448868888889879978798478611000676889679985304784888311007898866738868874787887989877768848878871111005498899974211101111189736898878887888997889869688887984587888999973210656898766998787848887888989866779889730000358488666686612556666556443525599998558998789699787997878798987985878768999642499898968999959798989878858789877776878876878788665362487967898699898989899998969887672000000",
       "lines": [
         {
           "host": "arturo-gonzalez-campos",
           "main": true,
-          "text": "Cuando uno de ellos aprendía a andar, lo echaban del rodaje. Qué envidia. Y dice Ethan Coen que hacía el paseíllo de la vergüenza, o sea, que se iba de la mano de su madre y todos le miraban como diciendo: «Mira que ponerte a andar ahora, en pleno rodaje».",
+          "text": "Oye, cuentan los Coen también, porque esto sí que lo han contado, una anécdota maravillosa de la película: necesitaban muchos niños, muchos bebés. En el set de rodaje había como una especie de corralillo lleno de niños y madres sentadas alrededor, y entonces ellos iban seleccionando niños según necesitaban, y dicen que cuando uno de ellos aprendía a andar lo echaban del rodaje. Qué envidia. Y dice Joel Coen que hacía el pasillo de la vergüenza, que se iba de la mano de su madre y todos le miraban como diciendo: «Mira, qué ponerte a andar ahora en pleno rodaje».",
           "starts": [
-            0.02, 0.3, 0.57, 0.64, 0.87, 1.31, 1.37, 2.37, 2.48, 2.96, 3.15,
-            5.28, 5.38, 6.06, 6.33, 6.56, 6.8, 7.03, 7.13, 7.45, 7.79, 8.14,
-            8.21, 8.33, 8.84, 8.91, 9.09, 9.19, 9.35, 10.09, 10.16, 10.29,
-            10.62, 10.7, 10.87, 11.39, 11.53, 11.78, 11.89, 12.24, 12.44, 12.87,
-            13.0, 13.14, 13.47, 13.53, 13.78, 14.05, 14.16, 14.53
+            0.02, 0.33, 0.65, 0.96, 1.27, 1.52, 1.68, 1.84, 1.97, 2.09, 2.23,
+            2.34, 3.08, 3.52, 3.92, 4.35, 4.42, 4.52, 5.96, 6.43, 6.7, 7.36,
+            7.7, 9.84, 9.91, 10.0, 10.22, 10.3, 10.76, 11.06, 11.17, 11.26,
+            11.64, 11.71, 13.19, 13.46, 13.53, 15.02, 15.46, 15.93, 16.4, 17.46,
+            17.56, 17.85, 18.14, 18.48, 19.2, 20.16, 20.49, 21.68, 21.75, 21.93,
+            22.02, 22.3, 22.57, 22.64, 22.87, 23.31, 23.37, 24.37, 24.48, 24.96,
+            25.15, 27.28, 27.38, 28.06, 28.33, 28.56, 28.8, 29.03, 29.13, 29.45,
+            29.8, 30.14, 30.21, 30.33, 31.09, 31.19, 31.35, 32.09, 32.16, 32.29,
+            32.62, 32.7, 32.87, 33.39, 33.53, 33.78, 33.89, 34.24, 34.44, 34.87,
+            35.05, 35.14, 35.47, 35.53, 35.78, 36.05, 36.16, 36.53
           ]
-        }
-      ]
-    },
-    {
-      "title": "movie:379",
-      "context": "Sobre el título en español.",
-      "clip": "muerte-cansado-flor",
-      "startsAtSeconds": 2021,
-      "loudness": "78969878879888867688887888788889887796221699888878865889867758998678865578899887564669455688978633227523688988788420497986998888989899787542479888632289522299999786889999988987755",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "Vamos a ver, estabas borracho. ¿Qué te pasó? ¿Qué dice el título? Vale, dices, Miller, «Cruce de Miller», vale, lo acepto. Pues llámalo como quieras. Pero ¿«Muerte entre las flores»? «Muerte entre las flores». Que eres surrealista, o sea, no hay muerte entre las flores en ningún momento.",
-          "starts": [
-            0.02, 0.21, 0.27, 0.62, 0.98, 2.02, 2.11, 2.22, 2.61, 2.97, 3.12,
-            3.42, 4.56, 4.94, 6.16, 7.22, 7.42, 7.49, 7.82, 8.34, 8.42, 8.79,
-            8.94, 9.18, 9.34, 9.97, 10.4, 10.75, 10.91, 11.0, 11.68, 11.91,
-            12.01, 12.1, 12.63, 12.82, 12.97, 14.05, 14.11, 15.59, 15.68, 15.81,
-            16.08, 16.24, 16.33, 16.59, 16.65, 16.8
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:379",
-      "clip": "muerte-rodrigo-caballos",
-      "startsAtSeconds": 3610,
-      "loudness": "7789987788767585757767788967887667887666767575676666678865544110078958748989998899999897987554988650",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "text": "La película es muy superior al «Padrino 3», por ejemplo. Pero, por otro lado,",
-          "starts": [
-            0.02, 0.14, 0.37, 0.46, 0.57, 0.91, 0.99, 1.32, 1.55, 1.68, 2.01,
-            2.17, 2.29, 2.43
-          ]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "las películas no son caballos y no hay que ponerlas a competir.",
-          "starts": [
-            2.55, 2.68, 3.01, 3.09, 3.26, 3.66, 3.72, 3.79, 3.86, 3.95, 4.32,
-            4.38
-          ]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "No hace ninguna falta.",
-          "starts": [4.83, 4.93, 5.08, 5.4]
         },
         {
           "host": "juan-gomez-jurado",
+          "text": "Claro, pero para evitar que el otro pidiera un coche como el perro.",
+          "starts": [
+            38.37, 38.63, 38.79, 38.92, 39.2, 39.27, 39.33, 39.48, 39.73, 39.79,
+            40.07, 40.19, 40.3
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:379",
+      "context": "Por qué Muerte entre las flores pasó desapercibida en su estreno y se volvió un clásico",
+      "clip": "miller-s-crossing-3599-3682",
+      "startsAtSeconds": 3599,
+      "loudness": "97987987787888588888485857778788767888876777876976797322379997587788758967998988877888776667898769999885986221898998987987867776676786889848977768897766766576567676688763542211099858679999999899999889976557998987477888898887699788997889984231089747899998868878788999989887211214976869788779778898887796765878983210574887887777644786899976689875678888776887687877757799722088798876787778986367668498417748878611007867678876288744467787687765440466577798897666678889847878323319988985868877777666577887375568766778798873221215888599848898448788776687774777798751111048688989995895889989852278788887998756385788578874757977476676999786888867867761122087888887999843278889898988969741100998879988674889989788997563798410454958599996687697335968989988886872220776895778898689889999959742047888888998848564297422756288627876465596435543",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Yo creo que cuando se piensa en las pelis de gángster, se nombra El padrino, se nombra Uno de los nuestros, tal. Y yo creo que esta película está como fuera de esa categoría, ¿no?",
+          "starts": [
+            0.02, 0.12, 0.3, 0.44, 0.74, 0.87, 1.2, 1.31, 1.47, 1.77, 1.84,
+            2.43, 2.57, 2.83, 2.89, 3.27, 3.39, 4.24, 4.45, 4.52, 4.66, 5.1,
+            5.67, 5.74, 5.85, 6.0, 6.2, 6.4, 6.75, 6.93, 7.24, 7.64, 8.75, 8.91,
+            9.5
+          ]
+        },
+        {
+          "host": null,
+          "text": "Y en realidad...",
+          "starts": [9.74, 9.81, 9.88]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "...está fuera. Es decir, la película es muy superior a El padrino III, por ejemplo. Pero por otro lado, las películas no son caballos y no hay que ponerlas a competir. No hace ninguna falta.",
+          "starts": [
+            10.13, 10.31, 10.99, 11.06, 11.17, 11.29, 11.52, 11.61, 11.72,
+            11.86, 12.0, 12.14, 12.42, 12.7, 12.83, 13.16, 13.32, 13.44, 13.58,
+            13.7, 13.83, 14.16, 14.24, 14.41, 14.81, 14.87, 14.94, 15.01, 15.1,
+            15.47, 15.53, 15.98, 16.08, 16.23, 16.55
+          ]
+        },
+        {
+          "host": null,
           "text": "Yo no lo hago, ¿eh? Digo que lo hizo el público en su día.",
           "starts": [
-            7.45, 7.58, 7.67, 7.76, 7.97, 8.15, 8.32, 8.4, 8.47, 8.63, 8.7,
-            9.05, 9.11, 9.24
+            18.6, 18.73, 18.82, 18.91, 19.12, 19.3, 19.47, 19.55, 19.62, 19.78,
+            19.85, 20.2, 20.26, 20.39
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "No, no, sí. Si tienes razón y además sucede. Es verdad, es una película saludada con cierta atención, aún no reverencial por la crítica, que el público más cinéfilo vio porque estaba asistiendo al nacimiento de una carrera. Pero si viéramos los números de taquilla, fueron bajos, fueron flojos. Es una película que ha sido reivindicada con el paso del tiempo y que ahora mismo es un clásico directamente, pero evidentemente los clásicos normalmente no son instantáneos y las películas en el momento en que aparecen aún te las puedes sacudir de encima como si fueran caspa en el hombro. Cuando empiezan a solidificarse a sí mismas, veinte años después ya no es tan fácil pelear contra ellas, pero al principio es muy fácil que pasen desapercibidas, sobre todo porque tienen que competir con las teóricas expectativas de cada uno de los espectadores, que espera ver una película, desea ver una película y al final, en lugar de definir la película que ha visto, define su nivel de satisfacción respecto de sus propias expectativas.",
+          "starts": [
+            20.57, 20.68, 20.82, 21.27, 21.45, 21.67, 21.93, 22.0, 22.17, 22.72,
+            22.85, 23.14, 23.27, 23.38, 26.14, 28.09, 28.23, 28.53, 29.12,
+            29.39, 29.56, 30.12, 30.31, 30.43, 31.43, 31.52, 31.63, 32.18,
+            32.77, 33.86, 34.16, 34.43, 35.0, 35.4, 35.47, 35.99, 36.05, 36.34,
+            37.23, 37.36, 37.52, 37.84, 37.98, 38.28, 38.35, 38.91, 39.38,
+            39.91, 40.24, 41.19, 41.49, 41.62, 42.25, 42.44, 42.89, 43.15,
+            44.63, 44.74, 44.81, 45.02, 45.12, 45.32, 45.38, 45.44, 45.56,
+            45.77, 45.85, 45.93, 46.38, 47.48, 47.57, 48.01, 48.13, 48.51,
+            48.94, 49.05, 49.25, 50.08, 50.15, 50.28, 50.69, 50.76, 50.83,
+            51.01, 51.08, 51.16, 52.33, 52.53, 52.61, 52.74, 52.96, 53.79,
+            53.85, 54.25, 54.42, 54.51, 54.81, 55.32, 55.42, 55.55, 56.41,
+            56.61, 56.91, 57.05, 57.8, 57.86, 57.99, 58.56, 59.13, 59.38, 59.7,
+            59.78, 59.89, 60.05, 60.24, 60.91, 61.3, 61.71, 62.04, 62.19, 62.25,
+            62.84, 62.97, 63.12, 64.8, 64.92, 65.21, 66.31, 66.52, 66.63, 66.82,
+            67.07, 67.18, 68.29, 68.48, 68.78, 69.15, 69.99, 70.09, 70.26,
+            70.44, 70.5, 70.66, 71.85, 72.08, 72.54, 72.66, 72.85, 73.68, 74.22,
+            74.34, 74.53, 75.54, 75.6, 75.67, 76.09, 76.22, 76.48, 76.59, 76.93,
+            77.05, 77.38, 77.47, 77.6, 78.37, 78.83, 78.9, 79.25, 79.33, 80.59,
+            81.1, 81.17, 81.33, 81.69
           ]
         }
       ]
     },
     {
       "title": "movie:379",
-      "clip": "muerte-cansado-tejado",
-      "startsAtSeconds": 3953,
-      "loudness": "888988658888888888668778888878888778587575778867726767712178968788888888498787984887388989799778788888998878798986677767679789958799979999889434498855",
+      "context": "La música de Carter Burwell y la escena de Albert Finney al ritmo de Danny Boy",
+      "clip": "miller-s-crossing-4011-4100",
+      "startsAtSeconds": 4011,
+      "loudness": "498998896877886877666789688864565664264435899878838789889695217899989887787676676698541211076877688888889888887999878878989842378789988697678887827777566568765427788978897787776666887686898888789578784937888877753888289995333166588888888877689987775889954787988577779788833078659899977797898879878985331388847789969847889988879987651788788888612288888779577748886986646789767787631365677774778873000387777489722210587678964033998646899988998899875867845335428988898879889988688888986898438877887557679767657987667676997766898898887999888989988888587888997998776646678776567766867899866548899988999987785267778888889999998999777868996898578688996233279789887988788788879877898899998856324569999977798577658999888978866886668777666577886489886778666555767888876437689587888877646888785877989959888989988787789888762888768898988725789994699996758799722268899989998986497687998884865668731089854",
       "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Tiene tal vocación de pastiche que incluso cuando empieza a hablar de ese mundo irlandés y de las mafias italianas, lo hace en ese sentido con una ausencia absoluta de sutileza. Las letras son verdes desde el inicio, la música que oíamos de Carter Burwell, que te hacen ver lo rápido que está madurando este hombre como compositor. En el caso de Sangre fácil, tiene una melodía muy conocida, muy minimalista, casi hip-hop con un piano; en el caso de Arizona Baby, se pone a hacer country de una forma muy interesante, pero aquí llega de repente a zonas mucho más hondas, con unas armonías que se fundamentan directamente en las de Danny Boy. Y esa escena legendaria, que es la que acaba de definir Javi, de Albert Finney.",
+          "starts": [
+            0.02, 0.26, 0.44, 0.75, 0.82, 1.3, 1.38, 1.71, 1.92, 2.45, 2.66,
+            3.07, 3.14, 3.68, 3.94, 4.42, 4.48, 4.54, 4.67, 5.15, 5.6, 5.68,
+            6.23, 6.32, 6.38, 6.71, 6.79, 7.02, 7.41, 7.88, 7.95, 9.11, 9.29,
+            9.56, 9.75, 10.05, 10.24, 10.32, 10.82, 10.93, 11.2, 11.39, 11.59,
+            11.67, 11.99, 12.66, 12.76, 12.85, 13.09, 13.2, 13.36, 13.73, 13.82,
+            13.99, 14.45, 14.64, 14.84, 15.03, 16.12, 16.22, 16.3, 16.51, 16.57,
+            16.86, 17.19, 17.43, 17.69, 18.19, 18.34, 18.85, 19.02, 19.66,
+            19.87, 20.32, 20.49, 21.67, 22.62, 22.72, 22.81, 23.18, 23.86,
+            24.14, 24.43, 24.55, 24.76, 24.82, 25.52, 25.93, 25.99, 26.09,
+            26.35, 26.48, 27.45, 27.59, 27.88, 28.23, 28.34, 28.66, 28.72,
+            29.02, 29.34, 29.57, 30.35, 30.49, 30.79, 31.33, 31.44, 31.6, 32.11,
+            32.73, 33.44, 33.64, 33.76, 34.0, 35.9, 36.0, 36.15, 36.56, 37.28,
+            37.37, 37.45, 38.31, 38.4, 38.7, 38.81, 40.52, 41.74, 41.8, 42.38
+          ]
+        },
+        {
+          "host": null,
+          "text": "La metralleta, Danny Boy de fondo.",
+          "starts": [43.03, 43.11, 44.06, 44.25, 44.5, 44.53]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Fondo, es que es mágico.",
+          "starts": [44.57, 45.04, 45.15, 45.24, 45.51]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Pero usar precisamente Danny Boy no es precisamente la elección más sutil y más sagrada.",
+          "starts": [
+            45.83, 45.96, 46.17, 46.78, 47.02, 47.25, 47.35, 47.42, 48.03,
+            48.33, 49.06, 49.56, 50.2, 50.29, 50.49
+          ]
+        },
+        {
+          "host": null,
+          "text": "Es la de fondo.",
+          "starts": [53.09, 53.22, 53.53, 53.73]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Y poner a Albert Finney en el gramófono, a deleitarse, escuchando precisamente Danny Boy, es como si tienes a un tío de Oviedo y le pones siempre escuchando Asturias, patria querida. No es precisamente la alegría. No, es que como es asturiano, fíjate lo que escucha en el gramófono. Pero da igual, porque funciona maravillosamente bien. Es una versión además bastante hortera, cantada casi como si fuera un aria operística, no es tradicionalista, no es propia.",
+          "starts": [
+            54.7, 54.78, 55.12, 55.18, 55.43, 55.84, 56.28, 56.41, 57.13, 57.25,
+            57.82, 58.33, 59.39, 59.65, 60.46, 60.58, 60.75, 60.81, 61.08,
+            61.14, 61.31, 61.56, 61.84, 62.25, 62.31, 62.4, 62.61, 62.8, 63.19,
+            63.61, 63.95, 64.89, 65.07, 65.16, 65.74, 65.85, 66.05, 66.14,
+            66.21, 66.31, 66.5, 66.6, 67.03, 67.35, 67.42, 67.48, 67.79, 67.93,
+            68.0, 68.92, 69.1, 69.17, 69.56, 70.17, 70.61, 71.69, 72.0, 72.16,
+            72.3, 72.55, 72.83, 73.34, 74.04, 74.42, 74.66, 74.84, 74.92, 75.09,
+            75.59, 76.08, 77.63, 78.13, 78.23, 79.18, 79.28, 79.34
+          ]
+        },
         {
           "host": "javier-cansado",
-          "main": true,
-          "text": "Uno está en un tejado, ¿vale? Claro. Es un especialista, ¿vale? Está en un tejado y entonces llega otro y le dispara. Y entonces le ha matado. Pero claro, es una persona, es un ser humano, es un actor, pero es un ser humano. Y antes de tirarse, dice: «A ver si me han puesto bien ahí el saco».",
-          "starts": [
-            0.02, 0.12, 0.28, 0.36, 0.47, 0.76, 0.99, 1.31, 1.4, 1.47, 1.98,
-            2.1, 2.26, 2.32, 2.39, 2.77, 2.84, 2.91, 3.09, 3.22, 3.43, 3.56,
-            4.25, 4.32, 5.03, 5.13, 5.19, 5.8, 5.88, 6.05, 6.17, 6.31, 6.57,
-            6.66, 6.72, 6.97, 7.06, 7.13, 7.4, 7.47, 7.53, 7.59, 7.65, 7.72,
-            8.27, 8.48, 8.7, 8.78, 9.22, 9.48, 9.55, 9.62, 9.74, 9.82, 9.94,
-            10.23, 10.37, 10.56, 10.64
-          ]
+          "text": "Sí, sí, sí, muy ampulosa.",
+          "starts": [79.95, 80.12, 80.28, 80.51, 80.93]
         },
         {
-          "host": "javier-cansado",
-          "text": "Entonces, fijaos que siempre hace una miradita.",
-          "starts": [12.18, 12.34, 12.78, 12.93, 13.28, 13.43, 13.55]
-        }
-      ]
-    },
-    {
-      "title": "movie:379",
-      "clip": "muerte-cansado-sombra",
-      "startsAtSeconds": 3910,
-      "loudness": "679798898888788445889998888788898998366679888877898985488797866668896877888685742788774485489897999997441018577579999899988888421897760",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "text": "Y de pronto Gabriel Byrne",
-          "starts": [3.06, 3.16, 3.24, 4.79, 5.08]
-        },
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "aparece por detrás sin que se le vea, y es la sombra la que les tapa a los dos. O sea, solamente la sombra. Me parece una metáfora, me parece preciosísimo.",
+          "host": "rodrigo-cortes",
+          "text": "Pero consigue crear algo interesantísimo en esa muerte, una vez más, perfectamente planificada.",
           "starts": [
-            5.38, 5.7, 5.84, 6.17, 6.36, 6.44, 6.55, 6.64, 6.88, 6.97, 7.07,
-            7.15, 7.6, 7.73, 7.84, 7.97, 8.13, 8.29, 8.46, 8.67, 8.73, 9.04,
-            9.43, 9.54, 11.18, 11.25, 11.47, 11.6, 11.91, 12.02, 12.08
+            81.34, 81.56, 82.13, 82.82, 83.47, 85.06, 85.19, 85.39, 85.7, 85.88,
+            86.0, 86.47, 87.57
           ]
         }
       ]
     },
     {
       "title": "movie:379",
-      "clip": "muerte-rodrigo-oviedo",
-      "startsAtSeconds": 4065,
-      "loudness": "4988998899777767778967657874877799886648889988889997786208575878869899998999776777887498677888887223368878888888686878858977788898988775413467999975888577567989888877876687656530",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "text": "Poner a Albert Finney en el gramófono, a deleitarse, escuchando precisamente «Danny Boy».",
-          "starts": [
-            0.02, 0.36, 0.42, 0.67, 1.08, 1.52, 1.65, 2.37, 2.49, 3.06, 3.57,
-            4.63, 4.89
-          ]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Es como si tienes a un tío de Oviedo y le pones siempre escuchando «Asturias, patria querida».",
-          "starts": [
-            5.7, 5.82, 5.99, 6.05, 6.32, 6.38, 6.55, 6.8, 7.08, 7.49, 7.55,
-            7.64, 7.85, 8.04, 8.43, 8.85, 9.19
-          ]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "No es precisamente la alegría. No, es que como es asturiano, fíjate lo que escucha en el gramófono. Pero da igual, porque funciona maravillosamente bien.",
-          "starts": [
-            10.13, 10.31, 10.4, 10.98, 11.09, 11.29, 11.38, 11.45, 11.55, 11.74,
-            11.84, 12.27, 12.59, 12.66, 12.72, 13.03, 13.17, 13.24, 14.16,
-            14.34, 14.41, 14.8, 15.41, 15.85, 16.93
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:379",
-      "clip": "muerte-rodrigo-sombrero",
-      "startsAtSeconds": 4448,
-      "loudness": "78777889841263783898786699610168988699598967887543039896888798998887987679875321796887729998987587886889988798978859987898999883110669988768898888979788986450",
+      "context": "Cuando Gabriel Byrne preguntó a los Coen qué significa el sombrero",
+      "clip": "miller-s-crossing-4433-4485",
+      "startsAtSeconds": 4433,
+      "loudness": "999775316778578977784887576787697777767759994321467735688898751005677877778988998888710888722789989788887877798746783898867878777998622221002999998627776776777787205437728976756874004579676876888668864320788868687989987878866698642107968876699988875888868999787989778699778988988720006698877688887889797789874888521889777979778587679767877657877876712220885767849988511789973310000889878878875887534799997997999898988998888862102289999877797998999988699869996697867897773688897588721012888988998989887664545433879887888997852",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Y la pregunta era: por favor, ¿qué es el sombrero? Decidme, por favor, qué es el sombrero. Porque se pasa la película recuperando el sombrero. Le están partiendo la cara constantemente, pierde el sombrero, lo recupera, se lo vuelve a colocar, le vuelven a partir la cara, vuelve a perderlo.",
+          "text": "Se recoge en Miller's Crossing, en Muerte entre las flores, cuando Gabriel Byrne, después de varias semanas rodando, llegó con esa cara que todos los directores conocen bien en un actor, que es: «Me van a hacer una pregunta». Y la pregunta era: «Por favor, ¿qué es el sombrero? Decidme por favor qué es el sombrero». Porque se pasa la película recuperando el sombrero. Le están partiendo la cara constantemente, pierde el sombrero, lo recupera, se lo vuelve a colocar, le vuelven a partir la cara, vuelve a perderlo, lo recupera. Esa obsesión por recuperar siempre el sombrero como si fuera una parte de sí. Y le preguntó esto a Joel. Y Joel llamó a Ethan y dijo: «Mira, que pregunta que qué es el sombrero».",
           "starts": [
-            0.02, 0.15, 0.27, 0.73, 1.17, 1.29, 1.69, 1.89, 2.02, 2.13, 2.99,
-            3.33, 3.48, 3.78, 3.94, 4.07, 4.17, 5.16, 5.54, 5.75, 6.03, 6.12,
-            6.48, 6.98, 7.04, 8.03, 8.15, 8.47, 9.03, 9.16, 9.37, 10.16, 10.49,
-            10.55, 11.0, 11.18, 11.75, 11.87, 11.98, 12.22, 12.28, 13.13, 13.25,
-            13.58, 13.67, 14.04, 14.21, 14.47, 14.68, 14.74
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:379",
-      "clip": "muerte-juan-identidad",
-      "startsAtSeconds": 4543,
-      "loudness": "67757627757878968997888986897678849988983208878398787897986987978767766859742799786998685549878887665750000000",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "text": "Es lo que hace durante toda la película.",
-          "starts": [0.02, 0.12, 0.2, 0.28, 0.46, 0.69, 0.84, 0.92]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "No es capaz de definir su identidad. ¿Quién es él con respecto a su amante? ¿Quién es él con respecto a su jefe? ¿Dónde está su lealtad? ¿A quién se la debe de verdad?",
-          "starts": [
-            1.28, 1.47, 1.56, 1.85, 1.91, 2.53, 2.74, 3.31, 3.56, 3.77, 4.28,
-            4.45, 4.92, 5.03, 5.23, 5.83, 6.03, 6.19, 6.31, 6.49, 6.86, 6.92,
-            7.05, 7.77, 8.02, 8.21, 8.38, 8.93, 9.02, 9.27, 9.41, 9.57, 9.83,
-            9.93
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:379",
-      "clip": "muerte-rodrigo-esencial",
-      "startsAtSeconds": 4557,
-      "loudness": "7765887521110699899986998889837788877776637553755678887998788866200000000689988886788988975000000188887750002898579735888736688777887776631007888678877757211089989988898599898999786779959777999887785665111688754",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "text": "Yo todo el rato estoy viendo a Byrne",
-          "starts": [1.5, 1.64, 1.82, 1.9, 2.09, 2.27, 2.59, 2.79]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "tratando de no perder algo esencial, que prácticamente sea lo último que le queda.",
-          "starts": [
-            2.98, 3.32, 3.39, 3.49, 3.8, 4.19, 4.85, 4.93, 5.41, 5.56, 5.67,
-            6.01, 6.11, 6.21
+            1.26, 1.72, 2.15, 2.66, 2.96, 3.26, 3.45, 3.66, 3.88, 4.06, 4.83,
+            5.28, 5.91, 6.54, 6.77, 6.84, 7.06, 7.44, 7.83, 8.06, 8.19, 8.7,
+            9.26, 9.36, 9.73, 10.03, 10.44, 10.9, 11.31, 11.44, 11.55, 11.94,
+            12.05, 12.17, 12.28, 12.41, 12.47, 12.6, 12.77, 15.3, 15.43, 15.55,
+            16.01, 16.45, 16.57, 16.97, 17.17, 17.3, 17.41, 18.27, 18.61, 18.76,
+            19.06, 19.22, 19.35, 19.45, 20.44, 20.82, 21.03, 21.31, 21.4, 21.76,
+            22.26, 22.32, 23.31, 23.43, 23.75, 24.31, 24.44, 24.65, 25.44,
+            25.77, 25.83, 26.28, 26.46, 27.03, 27.15, 27.26, 27.5, 27.56, 28.41,
+            28.53, 28.86, 28.95, 29.32, 29.49, 29.75, 29.96, 30.02, 30.53,
+            30.72, 31.55, 31.75, 32.26, 32.46, 32.97, 33.26, 33.33, 33.73,
+            33.91, 34.02, 34.18, 34.31, 34.63, 34.71, 35.41, 35.48, 35.59,
+            36.02, 36.3, 36.99, 38.12, 38.25, 38.39, 38.66, 38.88, 39.1, 39.16,
+            39.58, 40.0, 40.42, 40.87, 41.06, 41.25, 41.44, 41.5
           ]
         },
         {
+          "host": null,
+          "text": "Que qué es el sombrero.",
+          "starts": [41.76, 41.85, 41.93, 42.02, 42.08]
+        },
+        {
           "host": "rodrigo-cortes",
-          "text": "Ese corazón del que le habla Verna, que una vez tuvo, tal vez, y que en algún sitio estará. Bien, no sé si es el corazón o qué, pero da la impresión de que sigue aferrándose a algo que sabe que si pierde ya acaba con todo.",
+          "text": "Y Ethan le miró y le dijo: «Sí, tiene un significado, sí», y volvió a su sitio.",
           "starts": [
-            7.38, 7.92, 8.28, 8.4, 8.5, 8.57, 9.16, 9.76, 10.96, 11.15, 11.33,
-            11.75, 11.94, 12.33, 12.41, 12.83, 12.99, 13.21, 13.45, 14.14,
-            14.31, 14.39, 14.49, 14.59, 14.68, 14.77, 15.19, 15.25, 15.8, 15.92,
-            15.98, 16.04, 16.4, 16.46, 16.57, 16.82, 17.55, 17.62, 18.11, 18.21,
-            18.5, 18.67, 18.87, 19.28, 19.46, 19.8, 20.0
+            43.79, 43.88, 44.23, 44.31, 44.62, 44.68, 44.8, 45.37, 45.96, 46.07,
+            46.14, 46.76, 47.13, 47.26, 47.62, 47.68, 51.47
           ]
         }
       ]
     },
     {
       "title": "movie:290",
-      "clip": "barton-rodrigo-mundo",
-      "startsAtSeconds": 4792,
-      "loudness": "899899977111389899988898758852188428889998688844742888598543226887386999996972979899888888898963775554677897998997988778888767789989878887587774576417758977869878877768778753321867540",
+      "context": "El mesianismo de Barton Fink frente a Los viajes de Sullivan",
+      "clip": "barton-fink-4799-4855",
+      "startsAtSeconds": 4798,
+      "loudness": "678737699998596287989987778888885476455467789689899697877888877778998987888768776457541776897787887887776877865332186979998788899988887677767876669889998478878888999832166989995333211997898886848978888899988799897977848556885889878777878878889888984332288778778997788887878989878668768987988898988799468878988898689787598997888788899873446548973799675683599967857769989978997875263689873077689888743878869833118896877777886524567410899966988753886888789876288888875247973887899843138288899986798989898897888789746988887312217888698985888667868876777767642222299874",
       "lines": [
         {
           "host": "rodrigo-cortes",
-          "text": "Para empezar, si",
-          "starts": [5.12, 5.27, 6.68]
+          "main": true,
+          "text": "Si hay un autor que no ha querido nunca cambiar el mundo son los Coen. No hay ninguna pretensión transformadora detrás de lo que hacen, lo cual los hace enormemente poderosos. Y en cierto modo se ríen de esas pretensiones, que son teóricamente aplaudibles, pero que en la práctica se revelan como inevitablemente ridículas, ya que cualquiera que tenga esa pretensión mesiánica va a acabar enfrentándose necesariamente a la realidad de su propio tamaño.",
+          "starts": [
+            0.47, 0.76, 0.92, 1.05, 1.57, 1.7, 1.85, 1.92, 2.21, 2.44, 2.71,
+            2.78, 2.95, 3.13, 3.6, 4.08, 4.39, 4.6, 5.11, 5.99, 7.01, 7.68,
+            7.75, 7.86, 7.99, 8.71, 8.89, 9.12, 9.29, 10.06, 10.55, 11.5, 11.57,
+            11.64, 11.95, 12.33, 12.59, 12.95, 13.01, 13.64, 14.34, 14.98,
+            15.44, 16.95, 18.31, 18.54, 18.92, 19.04, 19.13, 19.65, 19.97,
+            20.15, 20.34, 21.47, 22.14, 22.29, 22.4, 22.8, 22.89, 23.1, 23.24,
+            23.73, 24.27, 24.37, 24.46, 25.57, 26.19, 26.92, 27.01, 27.14,
+            27.52, 27.58, 27.68, 27.9
+          ]
         },
         {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "hay un autor que no ha querido nunca cambiar el mundo son los Coen. O sea, no hay ninguna pretensión transformadora de nada detrás de lo que hacen.",
+          "host": "javier-cansado",
+          "text": "Cada vez que el personaje de Barton Fink hace una perorata en defensa de esa creatividad, queda ridículo directamente.",
           "starts": [
-            6.97, 7.13, 7.26, 7.78, 7.91, 8.06, 8.13, 8.42, 8.65, 8.92, 8.99,
-            9.16, 9.34, 9.73, 10.12, 10.18, 10.29, 10.6, 10.81, 11.32, 12.2,
-            12.93, 13.01, 13.22, 13.89, 13.96, 14.07, 14.2
+            28.35, 28.55, 28.72, 28.89, 28.97, 29.39, 29.45, 29.76, 30.8, 30.98,
+            31.33, 31.68, 31.77, 32.16, 32.27, 32.88, 34.16, 35.43, 35.99
           ]
         },
         {
           "host": "rodrigo-cortes",
-          "text": "Lo cual los hace, por lo tanto, enormemente poderosos.",
+          "text": "Eso tiene mucho que ver con una de sus películas fetiche, que es Los viajes de Sullivan, en la que vemos también a este director de cine que trata de hablar del hombre normal para llegar al ciudadano, y se da cuenta de que el ciudadano está interesado en los dibujos animados.",
           "starts": [
-            14.92, 15.1, 15.33, 15.5, 15.72, 15.88, 15.99, 16.27, 16.76
+            36.51, 36.69, 36.89, 37.15, 37.28, 37.44, 38.08, 38.3, 38.55, 38.79,
+            39.91, 40.96, 41.06, 41.17, 41.38, 41.76, 41.84, 44.38, 44.5, 44.63,
+            44.78, 45.03, 45.42, 45.51, 46.76, 47.26, 47.34, 48.15, 48.29,
+            48.79, 49.2, 49.56, 49.7, 49.93, 50.32, 50.52, 50.82, 51.02, 52.46,
+            52.53, 52.7, 52.82, 53.11, 53.19, 53.26, 53.32, 53.74, 53.89, 54.28,
+            54.36, 54.51, 54.87
           ]
         }
       ]
     },
     {
       "title": "movie:290",
-      "clip": "barton-juan-bloqueo",
-      "startsAtSeconds": 5060,
-      "loudness": "99799699887858656697876946778987989878859953498677988989978899887899565436856888799977633274988768984313987440",
+      "context": "El bloqueo del escritor como clave de los hermanos Coen",
+      "clip": "barton-fink-5029-5104",
+      "startsAtSeconds": 5029,
+      "loudness": "798889869969878898726697889998578988638877778758878978621068877777503778974998978985998741566886666553000010059979642000699888859998887999789987489998999978887777888844879988778776878678978622999978878789877576553663215788998997777887869787777786887699897883216886278899865537664772100011113089999899899988876997899998996988878686566977678467878889888788499434986789889998888988869994653378568887999676332739887789743139987958889989976998332897333787454223005898899988953299897979853169899899778878998876588766678995328878598898889998498599988798887953228885999987557542464674557889599883316667789996979988888988989878999998787879989998599732113789988745888869878869697688973168887527676588977488853314684788988897888898778899888885678868865798752",
       "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "text": "¿El bloqueo del escritor no existe? Por supuesto que existe.",
-          "starts": [0.02, 0.11, 0.39, 0.46, 0.84, 0.95, 1.36, 1.5, 2.05, 2.13]
-        },
         {
           "host": "juan-gomez-jurado",
           "main": true,
-          "text": "Tú puedes encontrarte en una situación en la que estás delante de la pantalla y no tienes ni la más remota idea de lo que quieres escribir.",
+          "text": "El bloqueo de escritor del cual ellos se han reído públicamente me hizo encontrar una clave de los hermanos Coen, y lo explico. Creo que cada vez que alguien se acerca demasiado al lugar donde ellos quieren dar en la diana, sea de manera consciente o inconsciente, ellos inmediatamente hacen bromas y desvían la atención de ese lugar al que no se quieren acercar porque de alguna forma están protegiendo un núcleo que no quieren que les toquen. Y ellos se ríen mucho diciendo que no, el bloqueo del escritor no existe. Por supuesto que existe. Tú puedes encontrarte en una situación en la que estás delante de la pantalla y no tienes ni la más remota idea de lo que quieres escribir. Puedes tener muy clara la escena, la manera en la que la quieres contar, puedes tener muy claro lo que está sucediendo, a mí me ha pasado en muchas ocasiones, y estar una hora mirando una pantalla en blanco que acaba convirtiéndose en ese infierno privado, ¿no?",
           "starts": [
-            2.59, 2.7, 2.9, 3.4, 3.46, 3.63, 4.47, 4.61, 4.72, 4.81, 5.17, 5.55,
-            5.61, 5.7, 6.19, 6.27, 6.44, 6.93, 7.16, 7.31, 7.6, 7.98, 8.3, 8.37,
-            8.45, 9.06, 9.46
+            0.02, 0.81, 1.22, 1.28, 2.17, 2.37, 3.13, 3.77, 3.96, 4.22, 4.58,
+            6.87, 7.16, 7.67, 8.09, 8.31, 9.28, 9.4, 9.62, 10.3, 10.99, 11.07,
+            11.17, 12.07, 12.24, 12.36, 12.62, 12.77, 12.89, 13.13, 13.23,
+            13.61, 14.46, 14.66, 14.99, 15.21, 15.49, 15.82, 15.94, 16.04,
+            16.17, 16.76, 17.32, 17.42, 17.75, 18.22, 18.29, 19.21, 19.37,
+            19.91, 20.18, 20.58, 20.66, 20.98, 21.06, 21.96, 22.06, 22.26,
+            22.58, 22.74, 22.85, 22.93, 23.05, 23.31, 23.76, 24.01, 24.07,
+            24.28, 24.49, 24.69, 25.16, 25.33, 26.04, 26.16, 26.36, 27.49,
+            28.08, 28.67, 29.26, 29.61, 29.88, 30.01, 30.28, 30.71, 31.12,
+            31.28, 31.51, 31.6, 31.88, 31.95, 32.33, 32.44, 32.85, 32.99, 33.54,
+            33.62, 34.08, 34.19, 34.39, 34.89, 34.95, 35.12, 35.96, 36.1, 36.21,
+            36.3, 36.66, 37.04, 37.1, 37.19, 37.68, 37.76, 37.93, 38.42, 38.65,
+            38.8, 39.09, 39.47, 39.79, 39.86, 39.94, 40.55, 40.95, 41.9, 42.73,
+            42.87, 43.01, 43.21, 43.33, 45.87, 46.16, 46.52, 46.59, 46.68,
+            47.21, 47.39, 47.65, 48.45, 48.63, 48.77, 48.9, 49.13, 49.24, 49.32,
+            49.49, 49.96, 50.02, 50.14, 50.23, 50.29, 50.68, 50.77, 51.03,
+            51.84, 51.93, 52.3, 52.53, 52.81, 53.81, 54.16, 54.53, 54.65, 56.19,
+            57.72, 58.0, 59.54, 59.63, 61.01, 62.14, 62.46
           ]
-        }
-      ]
-    },
-    {
-      "title": "movie:290",
-      "clip": "barton-cansado-malas",
-      "startsAtSeconds": 5096,
-      "loudness": "789898426899854687776898765897542359788898899989699986889998888738888797649898996389988987877558887658878987899755763432213487997764450000000",
-      "lines": [
+        },
         {
           "host": "javier-cansado",
-          "main": true,
-          "text": "A mí se me ocurren cosas malas, o sea, de mala, qué decir, de mala categoría. Cosas que no valen. Cosas que no valen, que luego las tiras.",
+          "text": "Eso te ocurre en nada. Yo sé más o menos a qué te refieres, pero a mí se me ocurren cosas malas, de mala categoría. Cosas que no valen, que luego las tiras.",
           "starts": [
-            0.02, 0.08, 0.15, 0.22, 0.3, 0.82, 1.07, 1.49, 1.66, 2.09, 2.16,
-            2.66, 2.74, 3.83, 3.92, 4.15, 4.64, 4.84, 4.94, 5.06, 5.38, 5.54,
-            5.62, 5.7, 5.9, 5.98, 6.78, 6.91
-          ]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "text": "Hay varios tipos de escritores, ¿no? Iba a decir buenos o malos. Yo soy de los lentos.",
-          "starts": [
-            8.21, 8.34, 8.56, 8.82, 8.88, 9.5, 10.07, 10.19, 10.25, 10.47,
-            10.76, 10.82, 12.42, 12.53, 12.71, 12.78, 12.94
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:290",
-      "clip": "barton-rodrigo-palos",
-      "startsAtSeconds": 5140,
-      "loudness": "688778777887876788888996210699899889898988551127989878986868988887511100768789888777788678768865589757788775679877652646858867898787977679621687775",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "text": "Saben que alguien va a acabar en una picadora de madera. Saben todo eso, pero no saben qué va a pasar.",
-          "starts": [
-            0.02, 0.38, 0.48, 0.72, 0.81, 0.9, 1.19, 1.3, 1.44, 1.9, 1.97, 2.68,
-            3.03, 3.26, 3.4, 3.53, 3.63, 3.87, 3.98, 4.07, 4.16
-          ]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Y empiezan a escribir sin saber a dónde van. Lo cual significa que están constantemente poniéndose palos en las ruedas y que tienen que reaccionar a las decisiones que van tomando, porque no saben a dónde van.",
-          "starts": [
-            4.74, 4.84, 5.14, 5.2, 5.56, 5.8, 6.09, 6.2, 6.47, 7.21, 7.33, 7.48,
-            7.84, 7.92, 8.12, 8.72, 9.14, 9.47, 9.57, 9.74, 10.08, 10.14, 10.24,
-            10.48, 10.63, 11.15, 11.27, 11.71, 12.15, 12.28, 12.44, 12.78,
-            13.03, 13.13, 13.34, 13.42, 13.66
+            62.58, 62.71, 62.79, 63.19, 63.32, 64.47, 65.2, 65.79, 65.88, 65.94,
+            66.11, 66.17, 66.25, 66.34, 66.64, 66.78, 66.84, 66.91, 66.98,
+            67.06, 67.58, 67.83, 70.59, 70.68, 70.91, 71.4, 71.6, 71.7, 71.82,
+            73.36, 73.44, 73.54, 73.67
           ]
         }
       ]
     },
     {
       "title": "movie:11934",
-      "clip": "salto-arturo-hulahop",
-      "startsAtSeconds": 5619,
-      "loudness": "9599995877698276787221000007798886884759767778768755778967778788788788687998320789898787898648784989887789631286869879689877311100995120",
+      "context": "El giro cómico de los Coen tras Barton Fink con la historia del hula-hoop",
+      "clip": "the-hudsucker-proxy-5622-5663",
+      "startsAtSeconds": 5622,
+      "loudness": "77988877857797676787687567889667687877887886979983107898987889987688849898867896315878698896898773111009954899899518646536527899899999998899999999999999999999999999999999999999999999998998988888889898888898898888889889888888888988888898888888988888898888888888888878888888888888688988988888898888887876888877788867587687878756756777787888877778883223848888887477677776777623786866178456787768888787327776665478875677530",
       "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "Dicen: «No nos vais a coger.",
-          "starts": [0.02, 0.44, 0.69, 1.06, 1.39, 1.5]
-        },
         {
           "host": "arturo-gonzalez-campos",
           "main": true,
-          "text": "Acabamos de hacer \"Barton Fink\", que estáis todos ahí diciendo: ¡oh, qué interesante, qué inteligente la creatividad! Pues ahora de repente vamos a hacer la historia del señor que inventó el hula hop».",
+          "text": "Acabamos de hacer Barton Fink, que estáis todos ahí diciendo: \"¡Oh, qué interesante, qué inteligente la creatividad!\". Pues ahora de repente vamos a hacer la historia del señor que inventó el hula-hoop. Y se marcan esta película, El gran salto, que vuelve a la comedia más alocada. Estilísticamente es una maravilla la película. No sé qué os parece El gran salto.",
           "starts": [
-            2.73, 3.21, 3.27, 3.49, 3.79, 4.08, 4.15, 4.41, 4.72, 5.0, 5.38,
-            5.61, 5.71, 6.24, 6.32, 6.89, 7.02, 7.92, 8.12, 8.41, 8.49, 8.89,
-            9.15, 9.21, 9.39, 9.55, 10.06, 10.24, 10.96, 11.04, 11.66, 11.82,
-            12.16
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:11934",
-      "context": "Se guarda una película de los Coen sin ver.",
-      "clip": "salto-cansado-moribundo",
-      "startsAtSeconds": 5675,
-      "loudness": "859897288379977888429999989997388889999969874567998788889999997688999998577687888888878987997674743799758865108888774999799688989997896888998889898876968878588877879796859998689997875640",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "Para tener una emoción.",
-          "starts": [3.12, 3.29, 3.62, 3.84]
-        },
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "Cuando esté moribundo, digo: «Ponedme la película que me falta».",
-          "starts": [5.22, 5.43, 6.53, 7.06, 7.23, 7.68, 7.79, 8.3, 8.4, 8.53]
-        },
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "A ver si te va a pasar como al perro cojo y te va a pillar un día un coche.",
-          "starts": [
-            14.29, 14.39, 14.47, 14.55, 14.61, 14.67, 14.76, 14.92, 15.07,
-            15.14, 15.45, 15.81, 16.13, 16.21, 16.27, 16.33, 16.48, 16.59,
-            16.66, 16.76
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:11934",
-      "clip": "salto-juan-imbecil",
-      "startsAtSeconds": 5806,
-      "loudness": "579899998986422148767789999999999978498969998889887788997588676577886576899979621788787799998798898868868721695763",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "text": "Estamos rodeados de idiotas. Es la única manera en la que puede funcionar el argumento de esta película, que es que",
-          "starts": [
-            0.02, 0.32, 0.72, 0.79, 2.1, 2.24, 2.36, 2.66, 3.06, 3.26, 3.46,
-            3.59, 3.84, 4.28, 4.39, 4.9, 4.96, 5.15, 5.6, 5.69, 5.77
+            0.02, 0.5, 0.56, 0.78, 1.08, 1.37, 1.44, 1.7, 2.01, 2.29, 2.67, 2.9,
+            3.0, 3.53, 3.61, 4.18, 4.31, 5.21, 5.41, 5.7, 5.78, 6.18, 6.44, 6.5,
+            6.68, 6.84, 7.35, 7.53, 8.25, 8.33, 8.95, 9.63, 10.31, 10.59, 10.83,
+            11.5, 11.79, 12.43, 12.6, 19.56, 26.52, 26.63, 27.05, 27.3, 27.94,
+            30.5, 30.71, 31.29, 32.22, 32.84, 33.01, 33.61, 34.06, 36.43, 36.54,
+            36.64, 36.72, 36.8, 37.38, 37.49, 37.64
           ]
         },
         {
           "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "necesitamos a un imbécil para sustituir al imbécil que se acaba de tirar por la ventana.",
-          "starts": [
-            6.05, 6.93, 7.2, 7.33, 8.12, 8.41, 8.89, 9.01, 9.36, 9.49, 9.57,
-            9.78, 9.84, 10.01, 10.13, 10.25
-          ]
+          "text": "Es que es una de mis películas favoritas.",
+          "starts": [38.44, 38.6, 38.76, 39.09, 39.47, 39.55, 40.01, 40.38]
         }
       ]
     },
     {
       "title": "movie:11934",
-      "clip": "salto-rodrigo-chiste",
-      "startsAtSeconds": 5768,
-      "loudness": "36549988865888777999978898866796822220888988678676212327887776788897878798889989898887878889889889987658776898258988777555687365565765455320",
+      "context": "El chiste repetido del círculo y la estupidez de los personajes",
+      "clip": "the-hudsucker-proxy-5732-5817",
+      "startsAtSeconds": 5731,
+      "loudness": "8667688899678795889987898887598889788883859877898883888798420383879879997889987768988899978998867888657898777884239765018576521000157787887889789868899888766645400000685879978846410367679998886687745100689986887778778743777788883513666288597878889999987885863644635676777789886667666763756001100058999972599952589978567876996989986764776885989768888733786888768885554588888764877678999988978756877612215888886478472112218787676888787777787798887798777787798788889684667747886369887766356586466566765667666666766777648989989989789897996878899867899988889997788988687776869978887448768877888699998885438686787886898523898540477525876251968776896438687799999966499999823179489978786977896546478878768798676688675889886977889999999889785999999996999679899998986422158677799999999999978697969998889887788987598676577885676899979421788677699998788897868768720786761",
       "lines": [
         {
-          "host": "rodrigo-cortes",
-          "text": "Es muy obvio que nadie puede entenderte, y noto esa construcción del chiste. Y en lo personal, también,",
+          "host": "juan-gomez-jurado",
+          "text": "El personaje de Tim Robbins va repitiendo, va enseñándonos una y otra vez un círculo apuntado en una hoja de papel que todo el mundo tendríamos que estar entendiendo y viendo, se supone.",
           "starts": [
-            1.62, 1.72, 1.89, 2.12, 2.24, 2.48, 2.72, 3.81, 3.89, 4.14, 4.26,
-            4.66, 4.77, 5.57, 5.8, 5.87, 5.95, 6.42
+            0.02, 0.13, 0.52, 0.58, 0.75, 1.19, 1.4, 1.94, 2.01, 2.9, 3.17,
+            3.33, 3.58, 3.75, 3.9, 4.33, 4.77, 4.85, 5.02, 5.3, 5.37, 6.15,
+            6.43, 6.7, 6.81, 7.23, 7.89, 7.99, 8.23, 8.86, 10.38, 10.64, 10.73
           ]
         },
         {
           "host": "rodrigo-cortes",
-          "main": true,
-          "text": "cuando un chiste no funciona y veo que se convierte además en un running gag y se oye siete veces, a cada vez que lo voy oyendo me empieza a irritar un poco más.",
+          "text": "Y dice: \"For the kids\". Dice, ya sabes, para los niños. Fíjate, a mí eso me irrita un poco, por ejemplo. No me hace gracia. Arizona Baby me hace muchísima gracia. Muchas de sus películas no cómicas me hacen mucha gracia. Y estas cosas tan obviamente cómicas, veo la construcción, veo cómo lo está forzando, veo un círculo perfecto que nadie le entiende y es como: por supuesto que nadie te entiende. Es muy obvio que nadie puede entenderte y noto esa construcción del chiste. Y en lo personal, cuando un chiste no funciona y veo que se convierte además en un running gag y se oye siete veces, cada vez que lo voy oyendo me empieza a irritar un poco más.",
           "starts": [
-            6.75, 6.94, 7.02, 7.24, 7.34, 7.7, 7.78, 7.87, 7.94, 8.03, 8.35,
-            8.55, 8.62, 8.78, 9.02, 9.19, 9.25, 9.35, 9.49, 9.77, 10.14, 10.24,
-            10.48, 10.62, 10.73, 11.2, 11.34, 11.72, 12.16, 12.59, 12.65, 12.96,
-            13.06, 13.28
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:275",
-      "context": "Sobre el dinero enterrado en la nieve.",
-      "clip": "fargo-rodrigo-valla",
-      "startsAtSeconds": 4395,
-      "loudness": "989999999888898521100777987898889686998887895899989989897987999989989878728886999877988589899687875177297978888979989789988787777778868886868863009778888667885988989899888887342",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "text": "Para que veas que no hay referencias físicas.",
-          "starts": [2.13, 2.3, 2.43, 2.61, 2.72, 2.84, 2.95, 3.52]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "A la izquierda hay infinito, a la derecha hay infinito. No hay nada por ningún lado. Pone su rascador rojo, que es la marca más ridícula de la historia",
-          "starts": [
-            4.16, 4.25, 4.34, 4.79, 4.89, 5.29, 5.35, 5.44, 5.71, 5.82, 6.28,
-            6.35, 6.45, 6.72, 6.87, 7.12, 7.42, 7.67, 8.52, 9.11, 9.54, 9.68,
-            10.28, 10.41, 10.77, 10.96, 11.45, 11.52, 11.62
-          ]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "y que evidentemente va a hacer que nadie lo encuentre. Bueno, alguien lo hará, un pobre granjero lo hará.",
-          "starts": [
-            12.22, 12.34, 12.51, 13.08, 13.14, 13.2, 13.33, 13.44, 13.56, 13.69,
-            14.6, 14.76, 15.02, 15.14, 15.65, 15.86, 16.12, 16.68, 16.81
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:275",
-      "clip": "fargo-cansado-favorita",
-      "startsAtSeconds": 4410,
-      "loudness": "7888885778789999999998889787888978876664753469899999989798887768878988889999866876889889898887999997337889688997887655167876658877785886743",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "text": "«Fargo», no lo he dicho, pero",
-          "starts": [4.48, 4.81, 4.98, 5.29, 5.38, 5.75]
-        },
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "es mi película favorita. Absolutamente. Que quede claro, por si acaso había una duda.",
-          "starts": [
-            6.03, 6.14, 6.25, 6.57, 7.12, 8.28, 8.61, 8.8, 9.02, 9.11, 9.19,
-            9.44, 9.61, 9.84
+            11.39, 11.5, 11.97, 12.1, 12.18, 13.1, 13.45, 13.54, 13.81, 13.92,
+            14.01, 14.36, 14.67, 14.73, 14.84, 14.96, 15.07, 15.32, 15.41,
+            15.65, 15.79, 16.62, 17.15, 17.24, 17.5, 18.33, 18.59, 18.85, 18.96,
+            19.14, 19.63, 20.24, 20.52, 20.59, 20.73, 21.09, 21.25, 21.97,
+            22.09, 22.37, 22.7, 23.64, 23.98, 24.26, 24.5, 24.69, 25.23, 31.14,
+            31.29, 31.41, 32.51, 32.65, 32.88, 32.97, 33.12, 33.7, 33.79, 33.91,
+            34.31, 35.43, 35.54, 35.76, 35.83, 36.17, 36.23, 36.31, 36.48,
+            36.62, 37.07, 37.15, 37.35, 37.44, 38.08, 38.18, 38.35, 38.58, 38.7,
+            38.94, 39.18, 40.27, 40.35, 40.6, 40.72, 41.12, 41.23, 42.03, 42.26,
+            42.33, 42.41, 43.21, 43.4, 43.48, 43.7, 43.8, 44.16, 44.24, 44.33,
+            44.4, 44.49, 44.81, 45.01, 45.08, 45.24, 45.48, 45.65, 45.71, 45.81,
+            45.95, 46.23, 46.7, 46.94, 47.08, 47.19, 47.66, 47.8, 48.18, 48.61,
+            49.05, 49.11, 49.42, 49.52, 49.74
           ]
         },
         {
           "host": "arturo-gonzalez-campos",
-          "text": "Bueno, ahora, claro, espérate, porque tenemos que llegar.",
-          "starts": [10.24, 10.39, 11.15, 11.73, 12.14, 12.32, 12.57, 12.97]
-        }
-      ]
-    },
-    {
-      "title": "movie:275",
-      "clip": "fargo-rodrigo-horizonte",
-      "startsAtSeconds": 6788,
-      "loudness": "788999498978983479998486730579998778989878886789888878999689843221088767998298889999885997988897211078499866666667766458689977988898789732200286530",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "En muchos de los planos no se ve el horizonte, no hay ninguna solución de continuidad entre la nieve del suelo y el gris pesado, ceniciento y plomizo del cielo, lo cual genera una sensación inevitablemente opresiva.",
+          "text": "Aquí yo creo que suben el nivel de estupidez de sus personajes, ¿no? Habitualmente los personajes de los Coen son, no voy a decir estúpidos, pero sí imprevisibles, absurdos. Y aquí en esta película está sobredimensionado, ¿no?",
           "starts": [
-            0.02, 0.13, 0.41, 0.48, 0.64, 1.06, 1.51, 1.73, 1.81, 1.9, 2.74,
-            3.06, 3.28, 3.72, 4.19, 4.26, 4.9, 5.14, 5.25, 5.59, 5.73, 6.7, 6.8,
-            7.11, 7.61, 8.35, 8.87, 8.93, 10.01, 10.2, 10.64, 10.76, 10.94,
-            11.24, 11.44, 12.15, 13.01
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:275",
-      "context": "Sobre Frances McDormand.",
-      "clip": "fargo-rodrigo-minuto",
-      "startsAtSeconds": 6889,
-      "loudness": "678998877898877978769865898787788898889986989967878986567887786798776478898889499999898988877784867550677747655677757687858999865545598989798879874887751",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Entra en escena en el minuto 34. Sale poco, sí. Algo que habla también del desequilibrio de los Coen, de cómo les importa una mierda todo eso. Si recibieran una nota de estudio, les diría: «Tiene que aparecer antes Frances McDormand». Como no tienen con quién discutir, la sacan cuando les da la gana.",
-          "starts": [
-            0.02, 0.43, 0.66, 0.99, 1.1, 1.27, 1.6, 2.37, 2.61, 2.85, 3.03,
-            3.26, 3.38, 3.55, 3.81, 3.92, 4.46, 4.53, 4.7, 4.87, 4.94, 5.14,
-            5.37, 5.77, 5.89, 6.21, 6.45, 6.62, 6.76, 7.29, 7.43, 7.69, 7.75,
-            8.3, 8.49, 8.66, 8.85, 8.93, 9.28, 9.89, 10.51, 11.04, 11.21, 11.3,
-            11.53, 11.71, 12.0, 13.29, 13.45, 13.84, 14.11, 14.25, 14.33, 14.43
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:275",
-      "clip": "fargo-rodrigo-caos",
-      "startsAtSeconds": 6964,
-      "loudness": "76888866232086899898831898987988749878689978576896977972889859993858788888983233098987777699889979979985721110788886679888897289972887875160057787998989887789979888888888888887789995322109999898789988753",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "text": "Ni siquiera tiene la valentía suficiente para hacer eso.",
-          "starts": [1.2, 1.31, 1.69, 2.34, 2.54, 3.06, 3.6, 3.8, 4.04]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Consigue que el caos florezca a su alrededor y que las consecuencias de todo aquello que él hace acaben pagadas por otros.",
-          "starts": [
-            4.48, 4.93, 5.26, 5.61, 6.01, 6.71, 6.79, 6.98, 8.1, 8.19, 8.35,
-            8.57, 9.27, 9.35, 9.6, 9.95, 10.06, 10.18, 11.64, 12.0, 12.62, 13.13
+            53.05, 53.52, 53.63, 53.75, 53.83, 54.37, 54.92, 55.38, 55.48,
+            56.13, 56.21, 58.01, 58.55, 58.69, 59.98, 60.17, 60.74, 60.81,
+            61.18, 61.55, 62.71, 62.78, 62.87, 62.93, 63.2, 63.78, 63.94, 64.49,
+            65.68, 66.82, 66.95, 67.26, 67.37, 67.61, 68.65, 69.68, 70.64
           ]
         },
         {
-          "host": "rodrigo-cortes",
-          "text": "Está constantemente dando patadas adelante, enmierdándose más y más.",
+          "host": null,
+          "text": "Son más tontos que todos.",
+          "starts": [71.0, 71.22, 71.45, 71.82, 72.03]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Estamos hablando de una gran corporación, evidentemente estamos rodeados de idiotas. Es la única manera en la que puede funcionar el argumento de esta película, que es que necesitamos a un imbécil para sustituir al imbécil que se acaba de tirar por la ventana.",
           "starts": [
-            14.18, 14.4, 15.14, 15.37, 15.97, 16.55, 17.13, 17.32, 17.39
+            72.09, 72.16, 72.5, 72.56, 72.69, 72.89, 73.43, 74.51, 74.81, 75.21,
+            75.28, 76.59, 76.73, 76.85, 77.15, 77.55, 77.75, 77.95, 78.08,
+            78.33, 78.77, 78.88, 79.39, 79.45, 79.64, 80.09, 80.18, 80.26,
+            80.54, 81.42, 81.69, 81.82, 82.61, 82.9, 83.38, 83.5, 83.85, 83.98,
+            84.06, 84.27, 84.33, 84.5, 84.62, 84.74
           ]
         }
       ]
     },
     {
       "title": "movie:275",
-      "context": "Sobre Peter Stormare.",
-      "clip": "fargo-rodrigo-feo",
-      "startsAtSeconds": 6923,
-      "loudness": "88899988966987888699552888997878655436887989888898989899997321887797886989898997886983988778878879887636796799688876865668877876887575204786620",
+      "context": "La única discusión de los Coen en el rodaje de Fargo por un plano en la nieve",
+      "clip": "fargo-4345-4414",
+      "startsAtSeconds": 4344,
+      "loudness": "869888898463128898678777887888788687878858882177798769985176510698879877663576676868887100000001767777767999767666766876876677576776767677510100699831089899838888699978749698987566669984100069897689987310687850037664465657977628878767689756666550656643462011158897220677776778878865489769999952999986204989949894899735797787167777650665989998763015578997338398888463497599777611089976388847775888588971004729838850000107589997898998514788798889888898786877468998888798987788899987978999676899988969987678779564188889989978889842100077797889888978899878788489998998989798899998999988861888799987888868989878787518759787888888998978998878777777887788686876300977887866777698898889888888858888777757545510",
       "lines": [
         {
-          "host": "rodrigo-cortes",
-          "text": "Y veréis",
-          "starts": [6.22, 6.35]
-        },
-        {
-          "host": "rodrigo-cortes",
+          "host": "juan-gomez-jurado",
           "main": true,
-          "text": "que se parece tanto a Bruce Willis como a Nicolas Cage, y parece como el hermano feo de ambos.",
+          "text": "Es curioso porque cuenta Frances McDormand que la única vez que les ha visto discutir en serio es durante el rodaje de Fargo, que además había mucha tensión porque ellos venían de un desastre, con lo cual necesitaban que eso saliera bien. Y es la escena en la que Steve Buscemi está en la nieve y mira hacia un lado y ve, como recordaréis, un plano gigantesco de una valla infinita, ¿no?",
           "starts": [
-            6.54, 6.63, 6.73, 7.01, 7.34, 7.46, 7.67, 7.93, 8.08, 8.14, 8.54,
-            8.81, 8.87, 9.11, 9.28, 9.34, 9.59, 9.83, 9.91
+            0.02, 0.14, 0.47, 1.35, 1.75, 2.15, 2.66, 2.74, 2.83, 3.16, 3.32,
+            3.42, 3.57, 3.64, 4.62, 4.99, 5.16, 6.36, 7.56, 7.81, 7.88, 8.19,
+            8.25, 9.64, 9.71, 9.86, 10.05, 10.28, 10.8, 10.98, 11.15, 11.41,
+            11.47, 11.6, 12.17, 12.29, 12.37, 12.54, 13.12, 13.2, 13.33, 13.65,
+            14.47, 15.8, 16.06, 16.15, 16.46, 16.53, 16.62, 16.79, 17.2, 17.62,
+            17.83, 17.98, 18.14, 19.07, 19.23, 19.51, 19.7, 19.8, 20.41, 21.02,
+            21.63, 21.81, 22.49, 22.63, 22.95, 23.62, 23.69, 23.92, 24.6, 25.23
           ]
         },
         {
           "host": "arturo-gonzalez-campos",
-          "text": "Pero ojalá lo fuera de verdad, o sea, fuera de verdad hijo de los dos.",
+          "text": "Esa valla se ha convertido ya en mítica, claro.",
           "starts": [
-            10.43, 10.57, 10.92, 11.02, 11.31, 11.4, 11.71, 11.78, 11.96, 12.22,
-            12.31, 12.56, 12.92, 13.01, 13.21
+            26.68, 26.84, 27.07, 27.14, 27.2, 27.62, 27.73, 27.84, 28.2
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Claro, Joel quería que el plano fuera desde el punto central hacia la derecha, mientras que Ethan quería que fuera desde el punto central hacia la izquierda. Estuvieron discutiéndolo de tal forma que acabaron rodando los dos planos.",
+          "starts": [
+            28.36, 28.88, 29.41, 30.28, 30.52, 30.71, 31.11, 31.87, 33.32,
+            33.48, 34.87, 35.58, 35.99, 36.16, 36.68, 36.98, 37.44, 37.9, 38.27,
+            38.4, 38.96, 39.16, 39.24, 39.62, 40.48, 40.79, 40.86, 41.93, 42.44,
+            43.54, 43.62, 43.76, 44.03, 44.11, 44.46, 44.92, 45.09, 45.21
+          ]
+        },
+        {
+          "host": null,
+          "text": "Y montando los dos.",
+          "starts": [45.76, 45.82, 46.24, 46.43]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Y si recordáis la película, al final acaban los dos planos en la película.",
+          "starts": [
+            46.63, 46.7, 46.9, 47.36, 47.45, 47.94, 48.13, 48.7, 49.21, 49.47,
+            49.66, 50.21, 50.34, 50.46
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Por otro lado, tiene todo el sentido del mundo para que veas que no hay referencias físicas. A la izquierda hay infinito, a la derecha hay infinito, no hay nada por ningún lado. Pone su rascador rojo, que es la marca más ridícula de la historia y que evidentemente va a hacer que nadie lo encuentre. Bueno, alguien lo hará, un pobre granjero lo hará y eso generará otra película.",
+          "starts": [
+            51.21, 51.33, 51.47, 51.57, 51.75, 51.91, 51.97, 52.26, 52.33,
+            53.22, 53.39, 53.52, 53.7, 53.81, 53.93, 54.04, 54.61, 55.25, 55.34,
+            55.43, 55.88, 55.98, 56.38, 56.44, 56.53, 56.8, 56.91, 57.37, 57.44,
+            57.54, 57.81, 57.96, 58.21, 58.51, 58.76, 59.61, 60.2, 60.63, 60.77,
+            61.37, 61.5, 61.86, 62.05, 62.54, 62.61, 62.71, 63.31, 63.43, 63.6,
+            64.17, 64.23, 64.29, 64.42, 64.53, 64.66, 64.78, 65.69, 65.85,
+            66.11, 66.23, 66.74, 66.95, 67.21, 67.77, 67.9, 68.18, 68.31, 68.49,
+            68.95, 69.19
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:275",
+      "context": "El truco visual de borrar la línea del horizonte en la nieve de Minnesota",
+      "clip": "fargo-6786-6841",
+      "startsAtSeconds": 6786,
+      "loudness": "777898878747786788487899848887788336899837664056889867788885887677888787799868884221108866688828778889987588887788721105848976656566776644767987798889777883110028766666207777777677887898676565898999899998887977996951002777456588865666677879863577666628789849888997324100008999654199999988877108899996985310007877869878657766544306569878994999635766676999895399899894279988989889979998999988988448898879847687876771875552865543010676646699512004877958899999988888210055758798877798377485353127788899876885779898898886878898975488788878998897868996640",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Si vemos ahora Fargo, veremos que en muchos de los planos no se ve el horizonte, no hay ninguna solución de continuidad entre la nieve del suelo y el gris pesado, ceniciento y plomizo del cielo, lo cual genera una sensación inevitablemente opresiva que es el leitmotiv de toda la película.",
+          "starts": [
+            0.1, 0.39, 0.75, 0.99, 1.53, 1.82, 1.93, 2.04, 2.32, 2.39, 2.55,
+            2.97, 3.42, 3.64, 3.72, 3.81, 4.65, 4.97, 5.19, 5.63, 6.1, 6.17,
+            6.81, 7.05, 7.16, 7.5, 7.64, 8.61, 8.71, 9.02, 9.52, 10.26, 10.78,
+            10.84, 11.92, 12.11, 12.55, 12.67, 12.85, 13.15, 13.35, 14.06,
+            14.92, 16.05, 16.29, 17.79, 17.96, 18.48, 18.56, 18.76, 18.85
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Habría que explicar también que en cualquier dibujo, en este caso una película no es un dibujo pero el principio activo es el mismo, tú comienzas por la línea de horizonte. Una vez que tú has establecido la línea de horizonte, comienzas a disponer los elementos sobre el terreno. Cuando tú quitas la línea de horizonte, estás perdiendo al espectador.",
+          "starts": [
+            19.22, 19.45, 19.53, 19.86, 20.18, 20.27, 20.37, 20.98, 22.33,
+            22.47, 22.65, 22.88, 23.06, 23.38, 23.48, 23.58, 23.67, 24.0, 24.55,
+            25.1, 25.52, 25.86, 25.95, 26.07, 28.02, 28.18, 29.3, 29.4, 29.52,
+            29.75, 29.81, 36.75, 36.94, 37.19, 37.32, 37.44, 37.55, 38.21,
+            38.34, 38.63, 38.7, 39.46, 40.1, 40.17, 40.59, 40.77, 41.38, 42.95,
+            43.42, 44.34, 44.61, 44.91, 45.23, 45.32, 45.55, 45.61, 46.68,
+            46.93, 47.41, 47.49
+          ]
+        },
+        {
+          "host": null,
+          "text": "Consigues lo que acaba de decir.",
+          "starts": [49.1, 49.44, 49.53, 49.61, 49.73, 49.79]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Como referente, ¿no?",
+          "starts": [49.9, 49.97, 50.47]
+        },
+        {
+          "host": null,
+          "text": "Como una referencia de mirada.",
+          "starts": [50.62, 51.03, 51.4, 51.98, 52.06]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Exactamente, consigues lo que te acaba de decir Rodrigo.",
+          "starts": [
+            52.58, 53.15, 53.48, 53.56, 53.64, 53.72, 53.88, 53.94, 54.09
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:275",
+      "context": "El personaje cobarde e indefendible de William H. Macy",
+      "clip": "fargo-6939-6999",
+      "startsAtSeconds": 6939,
+      "loudness": "889889788887898788888897899977666540000089869857599775686520007598386878779885669997321000888883098416798985999738888999989952997898789988888322687889998999971221678979842110599849997976548556799999888999867893999898888797976898879889888868899879989778685896722207888979885129899789786987876897776779888498378986899767787978889523318698847779799898889898475111058888756897888866998459688616200767889998989575998988879887888877868899743220899988987999999862888889878795664442883876312988818389998722988886789987887867897888688772887622026166785787778777678787776767767677322112234688987999998889988752",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Para mí, el gran papel es el de William H. Macy, que es claustrofóbico en sí mismo. Este personaje indefendible que no hace bien nada, pero que además no tiene ninguna poesía a la hora de cagarla, sino que simplemente es alguien cobarde.",
+          "starts": [
+            0.63, 0.87, 1.57, 1.74, 1.96, 2.28, 2.39, 2.48, 2.56, 2.86, 3.09,
+            4.02, 4.14, 4.3, 5.21, 5.29, 5.45, 6.22, 6.7, 7.36, 9.0, 9.11, 9.25,
+            9.68, 10.11, 11.31, 11.45, 11.57, 11.81, 11.9, 12.06, 12.58, 13.24,
+            13.33, 13.42, 13.57, 13.65, 14.37, 14.64, 14.75, 15.32, 15.43, 16.22
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Peter Stormare. Despreciable.",
+          "starts": [17.51, 18.16, 18.82]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Despreciable, que jamás toma una buena decisión, que ni siquiera es capaz de hacer lo más sensato que en un momento dado debería hacer, que es suicidarse. Ni siquiera tiene la valentía suficiente para hacer eso. Consigue que el caos florezca a su alrededor y que las consecuencias de todo aquello que él hace acaben pagadas por otros, y está constantemente dando patadas adelante, enmierdándose más y más, cuando uno ve que el destino lo va inevitablemente a alcanzar. Y es esa pequeña cosa atormentada por sí misma y por el destino al que uno al final mataría con sus propios dedos solo para acabar con esa angustia general.",
+          "starts": [
+            19.77, 20.4, 20.52, 20.93, 21.19, 21.37, 21.68, 22.13, 22.23, 22.33,
+            22.7, 22.79, 23.07, 23.13, 23.31, 23.42, 23.59, 23.96, 24.06, 24.13,
+            24.2, 24.54, 24.66, 24.9, 25.07, 25.16, 25.22, 26.34, 26.45, 26.83,
+            27.48, 27.68, 28.2, 28.74, 28.94, 29.18, 29.62, 30.07, 30.4, 30.75,
+            31.15, 31.85, 31.93, 32.12, 33.24, 33.33, 33.49, 33.71, 34.41,
+            34.49, 34.74, 35.09, 35.2, 35.32, 36.78, 37.14, 37.76, 38.27, 38.93,
+            39.32, 39.54, 40.28, 40.51, 41.11, 41.69, 42.27, 42.46, 42.53,
+            42.72, 42.95, 43.12, 43.82, 43.99, 44.39, 44.89, 45.18, 45.61,
+            46.79, 46.94, 48.29, 48.38, 48.49, 48.81, 49.75, 50.38, 51.24,
+            51.42, 51.62, 52.11, 52.22, 52.41, 52.57, 53.59, 53.72, 53.94,
+            54.12, 54.19, 54.54, 54.95, 55.06, 55.2, 55.58, 55.83, 55.98, 56.14,
+            56.49, 56.65, 58.41, 58.96
           ]
         }
       ]

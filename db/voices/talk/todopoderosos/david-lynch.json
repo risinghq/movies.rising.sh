@@ -9,2325 +9,962 @@
   "quotes": [
     {
       "title": "movie:985",
-      "clip": "cabeza-arturo-apuesta",
-      "startsAtSeconds": 742,
-      "loudness": "787599869998798697849431078588887778977698787888787999868887877887896799776987199653",
+      "context": "Cómo David Lynch tardó siete años y vivió en el estudio para rodar Cabeza borradora",
+      "clip": "eraserhead-713-794",
+      "startsAtSeconds": 713,
+      "loudness": "97998878586589888747488687899489888545632223275978897999669542799869888888778888887888686127788998998987868889998669967889979888878865665108789898888989837889878888789977988888879758972388697888688887398973237888941698796998788888878878888987889789869738897932105811000088788879967898666568759986889879879896973203868887857797777968787877898977888787788789859986699822987776597798799666656568577730898795788979886740137799888887205887788778887459884867821101024688400000000002556562788988659978587589946499998839999878698979998670078888988565688867898998777778778799858656888898889899878887558888887767888874464097778898868985688899898888988777876988896567778878885898678887235889310069898875359988688787799777778887887888888888776777788851017788567457989888778894788885767717998873298999521089888797764671002000",
       "lines": [
         {
           "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "Yo no entiendo muy bien esa apuesta. Porque no estaba haciendo nada comercial, todo lo contrario. O sea, lo lógico era que esa película acabara en un sitio.",
+          "text": "Vamos con Eraserhead, que es una película que, contra todo pronóstico, triunfa en el mundo del cine porque le cuesta un montón de años sacar adelante. Prácticamente acaba durmiendo en el mismo estudio en el que está rodando porque se gasta toda la pasta en poder hacerla. Tarda como siete años; un amigo suyo se tiene que ir a vivir allí con él, al estudio. En realidad no entiendo muy bien esa apuesta, porque no estaba haciendo nada comercial, todo lo contrario. Lo lógico era que esa película acabara en un sitio olvidado, ¿no?",
           "starts": [
-            0.38, 0.49, 0.59, 1.03, 1.28, 1.48, 1.66, 2.55, 2.85, 3.01, 3.24,
-            3.54, 3.73, 4.2, 4.38, 4.45, 4.83, 4.89, 5.03, 5.2, 5.68, 5.86,
-            5.94, 6.08, 6.4, 6.93, 7.09, 7.25
+            0.02, 0.15, 1.0, 1.84, 1.93, 2.08, 2.31, 2.87, 4.66, 4.97, 5.2,
+            6.25, 7.01, 7.13, 7.81, 8.06, 8.18, 8.45, 10.26, 10.34, 10.62,
+            10.69, 11.01, 11.09, 11.73, 11.97, 13.92, 14.27, 14.58, 15.51,
+            15.69, 15.97, 16.29, 16.65, 16.73, 16.83, 16.91, 17.12, 17.93,
+            18.53, 18.71, 18.98, 19.19, 19.28, 19.59, 19.69, 19.92, 20.81,
+            21.56, 21.74, 22.18, 22.54, 22.61, 22.83, 23.07, 23.19, 23.39,
+            23.49, 23.56, 23.64, 23.9, 24.16, 24.34, 24.96, 25.11, 27.12, 27.29,
+            29.32, 29.42, 29.86, 30.11, 30.31, 30.49, 31.38, 31.68, 31.84,
+            32.07, 32.37, 32.56, 33.03, 33.21, 33.28, 33.86, 34.03, 34.51,
+            34.69, 34.77, 34.91, 35.23, 35.76, 35.92, 36.08, 37.46, 38.08
           ]
-        }
-      ]
-    },
-    {
-      "title": "movie:985",
-      "clip": "cabeza-juan-becas",
-      "startsAtSeconds": 766,
-      "loudness": "78888998565588867899998687788878799858746888898789899888888538888887757888984375097778898876986688899898888988878876988896567787878886798566520",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Le dan 10.000 dólares que le sirven para pagar sus estudios, para hacer ese proyecto inicial. Esos 10.000 dólares, obviamente, no le llegan para prácticamente nada. Y entonces él tiene que invertir todo el dinero que tiene, conseguir otros trabajos, como dices tú, dormir en el estudio.",
-          "starts": [
-            0.02, 0.11, 0.2, 0.5, 0.86, 0.98, 1.07, 1.36, 1.49, 1.66, 1.87,
-            2.34, 2.45, 2.59, 2.72, 3.1, 4.2, 4.31, 4.46, 4.77, 6.07, 6.18,
-            6.29, 6.59, 6.77, 7.32, 8.1, 8.17, 8.4, 8.47, 8.68, 8.79, 9.87,
-            10.08, 10.18, 10.46, 10.57, 10.9, 11.32, 11.57, 12.29, 12.46, 12.7,
-            12.84, 13.12, 13.21, 13.3
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:985",
-      "clip": "cabeza-juan-blanco",
-      "startsAtSeconds": 788,
-      "loudness": "8888788984899895868728998762799999321089988897764770000",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Rodar en blanco y negro no era pose, era simplemente que el celuloide era más barato.",
-          "starts": [
-            0.02, 0.24, 0.33, 0.55, 0.61, 1.02, 1.18, 1.33, 1.7, 2.03, 2.4,
-            2.49, 2.78, 3.79, 4.44, 4.61
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:985",
-      "clip": "cabeza-juan-reacciones",
-      "startsAtSeconds": 805,
-      "loudness": "98898988888857888878699889988888989499899799979724888988787499999878988549798776432100",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Por supuesto, no comprendes lo que te está contando, ¿no? Pero ni siquiera llegas a comprender las propias reacciones que se producen en tu organismo cuando ves «Cabeza borradora».",
-          "starts": [
-            0.02, 0.1, 0.38, 0.45, 0.87, 0.95, 1.19, 1.32, 1.48, 1.9, 2.09,
-            2.23, 2.32, 2.6, 2.85, 2.92, 3.36, 3.54, 3.95, 4.53, 4.64, 4.96,
-            5.35, 5.46, 6.16, 6.66, 6.92, 7.27, 7.58
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:985",
-      "context": "Sobre el bebé de la película",
-      "clip": "cabeza-cansado-rei",
-      "startsAtSeconds": 866,
-      "loudness": "6985899787889886858888758887758512789898789898599987558786868863587979667757887678876677767579865578788777667510",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "Me atribuló tanto... en fin, me enajenó, que me reí con el choto ese, con el bebé. O sea, me reía, tío.",
-          "starts": [
-            0.79, 0.89, 1.29, 2.83, 2.9, 3.49, 4.46, 5.42, 5.51, 5.74, 5.95,
-            6.13, 6.65, 6.98, 7.45, 8.95, 9.17, 9.77, 9.84, 9.92, 10.09, 10.38
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:985",
-      "clip": "cabeza-juan-explicar",
-      "startsAtSeconds": 904,
-      "loudness": "5889986887974597798889998878998788995223899878688888898888889988977789899756579898888876444400",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Si él diera la explicación, esa explicación siempre sería inevitablemente inferior a la experiencia que se produce cuando tú intentas encontrar esa explicación por ti mismo.",
-          "starts": [
-            0.02, 0.17, 0.31, 0.5, 0.59, 1.44, 1.56, 1.97, 2.16, 2.39, 3.08,
-            4.06, 4.46, 4.54, 5.02, 5.09, 5.2, 5.61, 5.88, 6.11, 6.86, 7.15,
-            7.87, 8.27, 8.36, 8.49
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:985",
-      "context": "Sobre cómo se hizo el sonido",
-      "clip": "cabeza-rodrigo-banera",
-      "startsAtSeconds": 977,
-      "loudness": "7778999889898797975545898796998998887879898898898788888678897897878987888576688797689888888896669978888888787868898888666777997999899988779798898799878989975798878886864445741",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Arrastraba en la moqueta de su casa el micrófono, llenaba garrafas de agua o una bañera y ponía el micrófono en su interior para ver. Y arrastraban esta bañera por todo el salón para ver cómo reaccionaba el sonido. Y de esta manera conseguía esas frecuencias graves, muy perturbadoras, extrañas, orgánicas.",
-          "starts": [
-            0.02, 0.57, 0.65, 0.74, 1.17, 1.23, 1.36, 2.26, 2.41, 2.97, 3.34,
-            3.87, 3.94, 4.09, 4.25, 4.47, 4.87, 4.93, 5.65, 5.76, 6.24, 6.31,
-            6.46, 6.89, 7.13, 7.94, 8.06, 8.59, 8.81, 9.41, 9.53, 9.75, 9.82,
-            10.23, 10.41, 10.62, 10.88, 11.38, 11.45, 12.38, 12.53, 12.59,
-            12.77, 13.03, 13.38, 13.6, 14.23, 14.62, 14.79, 15.56, 16.18
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:985",
-      "context": "Sobre el día que vio a Lynch",
-      "clip": "cabeza-rodrigo-trompeta",
-      "startsAtSeconds": 1114,
-      "loudness": "9898866797888888988798768789787685878998877878788876667665656677898697744343433459888788879898557888777654446987997897443444599745444999899867698888998789968897879788875432330",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Y nos dispusimos a entrar allí en plan estrictamente egipcio, mirando al frente y sin buscar el escorzo. Hasta que escuchamos \"Hello, guys\", como diciendo \"a lo mejor podríais saludar\". Y al mirarlo estaba él con su pelazo, como dices tú, con una trompeta en la mano.",
-          "starts": [
-            0.02, 0.12, 0.8, 1.4, 1.47, 1.66, 1.87, 1.96, 2.39, 3.05, 3.57,
-            4.23, 4.37, 4.89, 5.25, 6.29, 6.55, 6.66, 8.07, 8.25, 8.44, 8.97,
-            9.19, 9.52, 9.74, 10.87, 10.94, 11.0, 11.15, 11.43, 13.34, 13.46,
-            13.63, 14.14, 14.43, 14.51, 14.63, 14.76, 15.1, 15.3, 15.55, 15.7,
-            15.84, 15.92, 16.43, 16.5, 16.6
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:985",
-      "clip": "cabeza-rodrigo-pasteles",
-      "startsAtSeconds": 1185,
-      "loudness": "899988789988788698789989898987669888887988889889798588969875317764",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Compraban los pasteles en otro sitio y los sacaban de la bolsa para poder tomárselos allí mismo, porque eran pobres como ratas.",
-          "starts": [
-            0.02, 0.48, 0.61, 1.06, 1.15, 1.34, 1.64, 1.7, 1.79, 2.28, 2.34,
-            2.49, 3.18, 3.36, 3.61, 4.09, 4.25, 4.49, 4.68, 4.86, 5.15, 5.42
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:985",
-      "clip": "cabeza-rodrigo-imperio",
-      "startsAtSeconds": 1203,
-      "loudness": "8998897418889988898669898634887378887228899878968688788999878888868887888769634585887634436899988998887886643589998988736699798999888869842332799983332462",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Mientras, al mirar alrededor veía su imperio, el que había conseguido y construido a lo largo del tiempo y, sobre todo, a partir del éxito de «Twin Peaks». Y fue una experiencia muy interesante estar viendo el momento cero y el momento cien a la vez.",
-          "starts": [
-            0.02, 0.9, 1.06, 1.28, 2.12, 2.63, 3.22, 3.89, 4.0, 4.1, 4.28, 4.67,
-            5.04, 5.41, 5.47, 5.53, 5.77, 5.9, 6.23, 6.29, 6.53, 6.69, 6.75,
-            7.07, 7.19, 8.01, 8.1, 8.4, 9.06, 9.13, 9.26, 9.54, 10.01, 10.19,
-            10.97, 11.29, 11.66, 12.17, 12.56, 12.85, 12.94, 13.0, 13.4, 14.25,
-            14.35, 14.49
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:985",
-      "clip": "cabeza-rodrigo-plata",
-      "startsAtSeconds": 1258,
-      "loudness": "78976878988898788987334699877898886688959988867678987787778788897889866378777898878887477878795687879965544798788989978888888775547988988789529999986888887787787553239888989888888988888988996779986987888878577754888764",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Era una trompeta de verdad, una trompeta de plata. Era una trompeta auténtica. Era una trompeta plateada. Él estaba viendo algo. Nosotros, como mirábamos al frente, no sabíamos lo que se proyectaba. Cuando nos dijo \"Hello, guys\", ya miramos a la derecha. Pero no nos sentimos tan valientes como para mirar también a la izquierda. Así que no sabemos lo que estaba viendo, solamente vimos la trompeta.",
-          "starts": [
-            0.02, 0.11, 0.41, 0.85, 0.93, 2.55, 2.65, 3.02, 3.2, 3.57, 3.7,
-            3.92, 4.31, 4.85, 4.94, 5.06, 5.46, 6.0, 6.1, 6.43, 6.73, 7.18,
-            7.46, 7.64, 8.04, 8.15, 8.69, 8.85, 9.28, 9.4, 9.53, 9.66, 10.73,
-            11.02, 11.17, 11.37, 11.55, 11.74, 11.87, 12.21, 12.27, 12.36,
-            13.06, 13.27, 13.47, 13.59, 14.2, 14.45, 14.84, 15.01, 15.19, 15.4,
-            15.6, 15.66, 15.72, 16.62, 16.87, 16.99, 17.13, 17.55, 17.65, 17.73,
-            18.07, 18.4, 19.82, 20.1, 20.24
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:985",
-      "clip": "cabeza-rodrigo-semilla",
-      "startsAtSeconds": 1343,
-      "loudness": "88985889978887887377978988886885898979876549868888758888887878998978786887832325988889698988778767879988988888998864",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Es el espectador el que tiene que completar la experiencia que ofrece Lynch. Así que imagino que en ese momento él, con su trompeta, lo que hizo fue plantar la semilla. Es decir: \"Cúrratelo, Rodrigo\".",
-          "starts": [
-            0.02, 0.18, 0.3, 0.88, 0.94, 1.04, 1.22, 1.99, 2.43, 3.02, 4.25,
-            4.4, 4.78, 5.19, 5.4, 5.6, 5.99, 6.07, 6.14, 6.28, 6.57, 6.65, 6.83,
-            6.99, 7.99, 8.12, 8.19, 8.36, 8.61, 9.04, 9.17, 9.74, 9.8, 9.94,
-            10.69
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:985",
-      "clip": "cabeza-cansado-apellido",
-      "startsAtSeconds": 1396,
-      "loudness": "87998785967889573768669785887877787856778896885988751",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "Lynch es un desastre, llamarte Lynch, un apellido horrible en Estados Unidos.",
-          "starts": [
-            0.02, 1.09, 2.17, 2.26, 2.63, 2.96, 3.2, 3.3, 3.69, 4.03, 4.1, 4.36
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:985",
-      "clip": "cabeza-arturo-ayudar",
-      "startsAtSeconds": 1455,
-      "loudness": "88886488888989963436888878875869799777888877669878759887768898565641",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "A Lynch le tienes que ayudar. Lynch te plantea una serie de sensaciones, de emociones, de sonidos.",
-          "starts": [
-            0.02, 0.15, 0.57, 0.76, 1.0, 1.11, 2.5, 2.88, 3.0, 3.49, 3.69, 4.04,
-            4.18, 4.88, 4.94, 5.55, 5.7
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:985",
-      "clip": "cabeza-rodrigo-abstracto",
-      "startsAtSeconds": 1483,
-      "loudness": "888997998978887878889798988797789888887976433333889996698598899643535887987327889798887865879885988873643233489898998899977789788878887798488875658896899867698763454434723",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Nunca volvería a ser tan abstracto como lo fue en «Eraserhead», ni siquiera en «Inland Empire». En realidad, su cine tiene una vocación bastante narrativa contra todo pronóstico. Y siempre hay una historia a la que sujetarse y personajes a los que sentirse atado.",
-          "starts": [
-            0.02, 0.63, 0.96, 1.02, 1.18, 1.34, 1.83, 2.05, 2.12, 2.29, 2.62,
-            2.95, 3.04, 3.38, 3.46, 3.7, 4.81, 4.93, 5.32, 5.7, 5.96, 6.07,
-            6.95, 7.77, 8.34, 8.96, 9.5, 9.75, 10.89, 10.95, 11.22, 11.32,
-            11.54, 11.97, 12.03, 12.12, 12.21, 12.89, 13.03, 13.62, 13.68,
-            13.84, 14.5, 15.51
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:985",
-      "clip": "cabeza-rodrigo-ordinario",
-      "startsAtSeconds": 1593,
-      "loudness": "989898898888888974873344998999797887444789999977869798988987986324459797987949869949688797545489899888888877797979888888887765434589764",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "La gente no flota, no aparecen monstruos. Ni seres de ultratumba. En realidad lo más interesante del universo de Lynch es que él siempre consigue profundizar más allá del mundo ordinario, y él siempre parte del mundo ordinario.",
-          "starts": [
-            0.02, 0.12, 0.43, 0.55, 0.92, 1.02, 1.48, 2.4, 2.57, 2.89, 2.95,
-            3.97, 4.09, 4.35, 4.47, 4.68, 5.2, 5.28, 5.72, 5.95, 6.77, 6.92,
-            7.02, 7.09, 7.71, 8.19, 9.43, 9.69, 9.92, 10.05, 10.29, 10.83,
-            10.94, 11.02, 11.38, 11.74, 11.88, 12.11
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:985",
-      "clip": "cabeza-rodrigo-infancia",
-      "startsAtSeconds": 1742,
-      "loudness": "8888897878888696988878787987788875246589987666889796987774998878776798998769987888887777798676555599898899868879876543237898998878699988876579888788889788879887788888888688677786433200",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Todo el mundo cree que seguramente fue atado con un grillete al sótano de alguna casa extraña, con padres probablemente hermanos entre sí, que se fagocitaban, pero lo cierto es que tuvo una infancia absolutamente ejemplar a todos los efectos y absolutamente normal.",
-          "starts": [
-            0.02, 0.15, 0.21, 0.45, 0.64, 0.75, 1.28, 1.46, 1.79, 1.93, 2.08,
-            2.54, 2.74, 3.9, 4.58, 4.92, 5.56, 6.21, 6.75, 7.45, 7.94, 8.56,
-            8.83, 9.8, 9.89, 10.03, 10.79, 10.9, 11.03, 12.07, 12.17, 12.27,
-            12.48, 14.19, 14.5, 15.03, 15.44, 15.51, 15.71, 15.85, 16.26, 16.32,
-            17.34
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:985",
-      "clip": "cabeza-arturo-agujero",
-      "startsAtSeconds": 1813,
-      "loudness": "88698988897989988898888986557985985447899979888650",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "En todos los lugares hay un hoyo, hay un agujero por el que te voy a meter.",
-          "starts": [
-            0.02, 0.25, 0.51, 0.71, 1.1, 1.26, 1.38, 1.75, 1.89, 1.98, 2.86,
-            3.01, 3.14, 3.75, 3.86, 4.06, 4.12
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:985",
-      "clip": "cabeza-rodrigo-smith",
-      "startsAtSeconds": 1867,
-      "loudness": "8888889897888897887888899987877898847698877543452",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Además de ser una película sin la cual el peinado de Robert Smith sería inexplicable.",
-          "starts": [
-            0.02, 0.36, 0.42, 0.53, 0.67, 0.93, 1.16, 1.27, 1.62, 1.94, 2.34,
-            2.43, 2.79, 2.96, 3.28
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:985",
-      "clip": "cabeza-rodrigo-universos",
-      "startsAtSeconds": 1926,
-      "loudness": "9988878998677878845788877658897589988777888698888698642333689988698857884985366995996444326988888888878986788779763333898967847977799899868858877987979888785444315",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Te habla de dos universos sincrónicos y contiguos, cada vez pliega más el espacio y pliega más el tiempo, y te cuenta historias en las que un personaje puede ser interpretado por dos actores... Y en las que lo que sucede dentro de dos días puede suceder dos días antes.",
-          "starts": [
-            0.02, 0.1, 0.29, 0.39, 0.54, 1.02, 1.87, 1.95, 2.65, 2.87, 3.22,
-            3.57, 3.77, 3.86, 4.26, 4.32, 4.62, 4.82, 4.93, 5.87, 5.94, 6.05,
-            6.32, 6.93, 7.04, 7.22, 7.87, 9.26, 9.67, 9.86, 9.99, 10.53, 10.74,
-            10.9, 11.81, 11.92, 12.07, 12.27, 12.64, 12.81, 12.91, 13.3, 13.53,
-            13.62, 13.8, 14.06, 14.31, 14.78, 14.98, 15.23
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:985",
-      "clip": "cabeza-cansado-ratones",
-      "startsAtSeconds": 2427,
-      "loudness": "89887778888878888788868877989898888866888847887778688786521035899988876643497437997688798998974233244222899888967665559855455789897479988988888889889989778798552",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "Una de las cosas que más le marcó en la vida es que en Filadelfia vivía al lado de un depósito de cadáveres. Vivía al lado de la morgue. Y empezó a coleccionar ¡ratones muertos! David Lynch tiene la mejor colección del mundo de ratones muertos.",
-          "starts": [
-            0.02, 0.2, 0.26, 0.43, 0.68, 0.8, 0.97, 1.05, 1.3, 1.36, 1.46, 1.72,
-            1.8, 2.0, 2.09, 2.67, 2.87, 2.97, 3.77, 3.87, 4.79, 5.2, 5.28, 5.83,
-            6.37, 6.46, 6.63, 6.69, 6.79, 7.95, 8.36, 8.76, 8.82, 10.45, 10.9,
-            12.55, 12.82, 13.23, 13.39, 13.49, 13.79, 14.15, 14.27, 14.55,
-            14.68, 15.05
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:985",
-      "clip": "cabeza-cansado-google",
-      "startsAtSeconds": 2448,
-      "loudness": "7597578888666448698796558998897888778989889889799476696797898777886787656888689868767989688777777897377767866534",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "Esto en la página siete de Google. Vas a ver si es verdad, yo cito la fuente. No, no, es que yo esto... Ciencia infusa. No, no, yo lo he mirado en página 7.",
-          "starts": [
-            0.02, 0.42, 0.49, 0.58, 1.45, 1.77, 1.86, 3.67, 3.77, 3.99, 4.07,
-            4.24, 4.3, 4.64, 5.4, 5.66, 5.76, 7.26, 7.4, 7.53, 7.64, 7.75, 7.96,
-            8.43, 8.75, 9.17, 9.29, 9.43, 9.58, 9.65, 9.72, 9.89, 10.01, 10.37
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:985",
-      "clip": "cabeza-rodrigo-trivializar",
-      "startsAtSeconds": 2491,
-      "loudness": "7668985889769979757999897789879787321234999887997850201000039889988798974886887989788988688843334488699989869889885879997777798876314897988888788888778685898641",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Explicar el cine de Lynch en gran medida es trivializarlo y banalizarlo. Tratar de encontrar la explicación detrás de determinadas opciones, en el fondo, además de ser un ejercicio fútil, es un ejercicio contraproducente.",
-          "starts": [
-            0.02, 0.54, 0.64, 1.19, 1.4, 1.84, 1.93, 2.11, 2.39, 2.48, 4.02,
-            4.21, 6.1, 6.44, 6.51, 6.95, 7.08, 7.76, 8.07, 8.13, 8.73, 9.82,
-            9.92, 10.0, 10.4, 10.64, 10.7, 10.89, 11.05, 12.36, 13.35, 13.6,
-            13.69, 14.16
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:985",
-      "clip": "cabeza-rodrigo-raro",
-      "startsAtSeconds": 2519,
-      "loudness": "79898567851825321010199978888687873221212686898833476878889685888589868847998868888765544767879988878779898869888887322210678878675979786999978967874258876798987756667898886788797776679998987763576530",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Ser raro es fácil. Ser raro solamente es hacer rarezas. Elegir personajes vestidos de forma estrafalaria que miran a la pared durante 25 minutos seguidos, mientras explotan cartones de leche y suena música renacentista al doble de revolución.",
-          "starts": [
-            0.02, 0.27, 0.72, 1.05, 2.06, 2.24, 2.42, 2.77, 2.86, 3.12, 4.17,
-            5.26, 6.01, 6.44, 6.5, 6.82, 7.83, 7.97, 9.1, 9.2, 9.31, 9.69,
-            10.01, 10.56, 11.09, 12.42, 12.91, 13.46, 14.17, 14.25, 15.06,
-            15.39, 16.56, 17.0, 18.11, 18.42, 18.66, 18.77
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:985",
-      "clip": "cabeza-rodrigo-bacala",
-      "startsAtSeconds": 2553,
-      "loudness": "999899968788988987322100098988897888899687988778886442389888689748987887879867979887889986888599788788773788995878886877531212985754",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Incluso para el público más bacala, aun cuando no está entendiendo absolutamente nada. Porque Lynch no tiene la intención de que uno entienda de forma racional aquello que cuenta, si no lo contaría de otra manera.",
-          "starts": [
-            0.02, 0.46, 0.64, 0.73, 1.12, 1.34, 2.49, 2.68, 3.01, 3.19, 3.4,
-            3.85, 4.52, 5.56, 5.82, 6.12, 6.45, 6.9, 7.02, 7.81, 7.89, 8.01,
-            8.32, 8.84, 8.91, 9.23, 9.58, 9.87, 9.98, 10.45, 10.68, 10.85,
-            11.01, 11.51, 11.57, 11.77
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:985",
-      "clip": "cabeza-rodrigo-narrar",
-      "startsAtSeconds": 2618,
-      "loudness": "99698878977888977878988799977973685788898798786879963988768441233040",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Uno puede no saber exactamente lo que está sucediendo, pero uno decididamente necesita saber qué va a suceder.",
-          "starts": [
-            0.02, 0.2, 0.49, 0.61, 0.88, 1.41, 1.5, 1.57, 1.73, 2.36, 2.52,
-            3.57, 4.26, 4.8, 5.25, 5.44, 5.5, 5.56
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:1955",
-      "clip": "elefante-rodrigo-brooks",
-      "startsAtSeconds": 2642,
-      "loudness": "899799957968889998998863210000021002159988888779988786309887877787988601317987878988687898649888998888888479596889758777787501108989987688995789887887798897748988888887587977887688685745997641",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Es un empeño decidido de Mel Brooks. Muy fascinado precisamente por la percepción formal de «Cabeza borradora», una película en la que David Lynch explica que aprendió a hacer cine en gran medida. Esa película le enseñó a saber qué se podía hacer con una cámara, porque él era fundamentalmente pintor, era un artista plástico.",
-          "starts": [
-            0.02, 0.16, 0.25, 0.91, 1.55, 1.75, 2.01, 3.77, 4.04, 4.53, 5.61,
-            5.78, 5.95, 6.5, 7.52, 7.69, 8.51, 9.17, 9.34, 9.7, 9.78, 9.88,
-            10.0, 10.25, 10.44, 10.79, 10.94, 11.31, 11.37, 11.56, 11.76, 11.89,
-            12.02, 12.81, 12.97, 13.25, 13.39, 14.1, 14.18, 14.41, 14.51, 14.63,
-            14.84, 15.0, 15.1, 15.26, 15.54, 15.83, 15.9, 16.04, 16.8, 17.32,
-            17.5, 17.63, 18.01
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:1955",
-      "clip": "elefante-juan-muebles",
-      "startsAtSeconds": 2669,
-      "loudness": "969997898886737828899786888868888897748798778877987620",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Diseñó los muebles de sus películas y dispone el mobiliario en todas las escenas.",
-          "starts": [
-            0.21, 0.42, 0.59, 1.02, 1.09, 1.69, 2.18, 2.25, 2.62, 2.89, 3.54,
-            3.93, 4.13, 4.28
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:1955",
-      "clip": "elefante-rodrigo-trompetista",
-      "startsAtSeconds": 2674,
-      "loudness": "8998789888877787875897884798599975575330",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Pues artista plástico y diseñador de muebles. Y trompetista.",
-          "starts": [0.02, 0.18, 0.56, 0.98, 1.06, 1.58, 1.73, 1.88, 1.97]
-        }
-      ]
-    },
-    {
-      "title": "movie:1955",
-      "clip": "elefante-cansado-belleza",
-      "startsAtSeconds": 3122,
-      "loudness": "89995985898875898887886887787759746440",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "En la belleza está la fealdad y en la fealdad está la belleza.",
-          "starts": [
-            0.02, 0.1, 0.2, 0.62, 1.4, 1.48, 1.95, 2.02, 2.08, 2.16, 2.52, 2.7,
-            2.79
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:1955",
-      "clip": "elefante-cansado-padre",
-      "startsAtSeconds": 3132,
-      "loudness": "678986297379878778987676221148758866541899888897857584857397675837758447327798643",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "Pues a mi padre... Se quedó viendo los cinco minutos y dice: \"¡Cómo os come la cabeza!\".",
-          "starts": [
-            0.02, 0.17, 0.25, 0.38, 0.97, 1.13, 1.32, 1.46, 1.52, 1.69, 2.01,
-            2.07, 2.86, 3.03, 3.11, 3.34, 3.45
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:1955",
-      "clip": "elefante-arturo-laberinto",
-      "startsAtSeconds": 2998,
-      "loudness": "888598588998878888789843698888769869897877857977688888853388779978899644479974698788789988987987986898897888988798978876653",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "Meterte en un laberinto que va más allá del camino que está recorriendo ese doctor hacia John Merrick, y lo que te está diciendo es: \"Nos vamos a meter en un lugar donde no has estado nunca\".",
-          "starts": [
-            0.02, 0.75, 0.85, 1.01, 1.45, 1.57, 1.66, 1.88, 2.5, 2.67, 3.02,
-            3.09, 3.34, 4.01, 4.21, 4.73, 5.01, 5.24, 5.79, 5.85, 5.93, 6.01,
-            6.09, 6.31, 6.74, 8.79, 9.0, 9.32, 9.4, 9.87, 9.99, 10.16, 10.45,
-            10.71, 10.89, 11.02, 11.36
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:1955",
-      "clip": "elefante-rodrigo-bunuel",
-      "startsAtSeconds": 3068,
-      "loudness": "69988266898868378996967889875268988777887888859888887301324889883688989974338768888858884667779958747998859888777798998787798989788612313998998987827885077889988788968877547888767885047644",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Siendo posiblemente el único heredero de alguien que no puede tenerlos, como es Buñuel. Sin embargo, a día de hoy, aunque sea algo a veces difícil de creer del todo, o por lo menos difícil de asumir, él asegura no haber visto absolutamente ninguna película de Buñuel.",
-          "starts": [
-            0.02, 0.62, 1.53, 1.72, 2.21, 3.16, 3.26, 3.55, 3.64, 3.75, 3.99,
-            4.55, 4.81, 4.91, 5.81, 6.01, 6.56, 6.71, 6.95, 7.07, 7.59, 7.8,
-            8.09, 8.48, 8.58, 8.89, 9.38, 10.01, 10.36, 10.52, 10.92, 11.26,
-            11.42, 11.51, 12.33, 12.7, 12.77, 13.68, 13.8, 14.16, 14.36, 14.57,
-            15.35, 15.98, 16.32, 17.29, 18.07
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:1955",
-      "clip": "elefante-rodrigo-feria",
-      "startsAtSeconds": 3101,
-      "loudness": "7988888688978859864887678867777987786888677678853327989899984112988699795948959849877112798776889886789887888888888643338998868986978985976888868886889777323279998767787877864413120",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Él, de alguna manera, apuesta por el extraño, él apuesta por el raro, porque es como él se considera. Es voy a explicar cómo detrás de este rostro deforme lo que se alberga es la verdadera normalidad o un corazón puro, de modo que en una feria de freaks es donde él se siente como pez en el agua.",
-          "starts": [
-            0.02, 0.13, 0.19, 0.4, 0.76, 1.5, 1.61, 1.71, 2.29, 2.42, 2.77,
-            2.92, 3.11, 3.35, 3.58, 3.67, 3.94, 4.02, 4.15, 5.17, 5.33, 5.47,
-            5.53, 6.08, 6.62, 7.08, 7.14, 7.5, 7.9, 8.87, 9.05, 9.25, 9.47,
-            10.04, 10.16, 10.34, 10.96, 12.06, 12.62, 12.93, 13.57, 13.96,
-            14.03, 14.29, 14.43, 14.54, 14.71, 15.07, 15.13, 15.86, 15.99,
-            16.17, 16.25, 16.38, 16.66, 16.84, 17.03, 17.11, 17.21
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:1955",
-      "clip": "elefante-juan-trailer",
-      "startsAtSeconds": 3161,
-      "loudness": "4998788799988888999884400009897318899820000299888757988788988889865997878898887849999873339987988797797878878898889899888886864067540",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Tú no te encuentras en ningún momento a John Merrick. Es más, te va contando el tráiler que te va a presentar una cosa absolutamente espectacular, que de verdad que tú necesitas pagar dinero por ir a ver eso.",
-          "starts": [
-            0.02, 0.21, 0.31, 0.4, 0.78, 0.84, 1.05, 1.54, 1.63, 1.85, 2.71,
-            2.85, 3.34, 3.48, 4.42, 4.89, 5.0, 5.53, 5.66, 5.81, 5.88, 5.94,
-            6.66, 6.94, 7.21, 7.79, 8.95, 9.15, 9.25, 9.55, 9.68, 10.05, 10.8,
-            11.24, 11.61, 11.77, 11.88, 12.0, 12.14
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:1955",
-      "clip": "elefante-juan-ferias",
-      "startsAtSeconds": 3179,
-      "loudness": "8897976878989799877599756477599853999979888888888988887799877897988777878888878895324347550",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Los llamantes de las ferias, los callers, que son los que te llevan al público adentro para que tú no vayas a la caseta de la mujer barbuda, sino que vengas a ver al hombre elefante.",
-          "starts": [
-            0.64, 0.82, 1.19, 1.25, 1.4, 1.79, 1.93, 2.37, 2.51, 2.72, 2.84,
-            3.39, 3.47, 3.71, 3.82, 4.16, 4.52, 4.67, 4.79, 4.91, 4.97, 5.23,
-            5.29, 5.39, 5.81, 5.87, 5.95, 6.21, 6.65, 6.86, 6.92, 7.2, 7.27,
-            7.38, 7.49, 7.72
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:793",
-      "clip": "terciopelo-juan-rima",
-      "startsAtSeconds": 2887,
-      "loudness": "88998889988888888776177886988779896775998868889989888887798889988877888988963188988988888887875888877848888888777899888852027878888788888877888889886777778878889988998677877988888476888776878886001210",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Luego lo hace rimar con «Twin Peaks» también. Porque de hecho es exactamente ese lugar idílico, ese pueblo maderero que decía antes Rodrigo. Donde, bueno, pues las niñas se prostituyen para conseguir cocaína. Todo el mundo está liado con todo el mundo, allí no hay nadie fiel a su pareja, la gente se mata y se tira en bolsas al río.",
-          "starts": [
-            0.02, 0.3, 0.42, 0.69, 0.96, 1.11, 1.3, 1.54, 2.18, 2.39, 2.46, 2.8,
-            2.97, 4.48, 4.74, 5.01, 5.48, 5.63, 5.92, 6.47, 6.62, 6.85, 7.07,
-            8.04, 8.71, 8.9, 9.13, 9.5, 9.95, 10.04, 10.71, 10.87, 11.2, 12.68,
-            12.85, 12.91, 13.13, 13.46, 13.8, 13.95, 14.13, 14.19, 14.71, 15.06,
-            15.19, 15.3, 15.58, 15.79, 15.85, 15.97, 16.76, 16.93, 17.18, 17.3,
-            17.71, 17.9, 18.11, 18.31, 18.44, 18.8, 19.03
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:793",
-      "clip": "terciopelo-rodrigo-sonrisa",
-      "startsAtSeconds": 2915,
-      "loudness": "8887878688789986798888757398886779644318998785777679899886987214988988878877889874326979787888867898778878769576899869868788788398426989798868859868889787787675777888859498887874875887888777766221032",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Toda sonrisa perfecta hay una historia no contada. Y él lo que hace es contarla. Y tal y como dice Javi, le interesa mucho más hacerlo ahí que en callejones oscuros de Manhattan, que da la impresión de ser los hábitats adecuados precisamente para este tipo de historias. Él te cuenta: \"Esto puede suceder perfectamente en Miranda de Ebro\".",
-          "starts": [
-            0.02, 0.29, 0.88, 1.65, 1.88, 2.37, 2.87, 3.01, 3.93, 4.03, 4.1,
-            4.19, 4.28, 4.42, 4.5, 5.0, 5.06, 5.22, 5.28, 5.52, 5.71, 6.39,
-            6.48, 6.95, 7.28, 7.48, 7.88, 8.42, 8.54, 8.64, 9.43, 10.16, 10.44,
-            11.19, 11.34, 11.65, 11.78, 12.35, 12.42, 13.44, 13.69, 14.14,
-            14.64, 15.11, 15.25, 15.39, 15.64, 15.7, 16.17, 16.25, 16.35, 16.67,
-            16.89, 17.22, 17.77, 18.41, 18.53, 18.9, 18.98
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:793",
-      "clip": "terciopelo-juan-aburrirse",
-      "startsAtSeconds": 4234,
-      "loudness": "97996998888678773332222399964364149978898569879987868779887888565311079998887788889977688896989778889878988888787111688898897889889979878877221000",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Casi desea dejar de serlo, ¿no? Tiene necesidad de dejar de aburrirse. ¿Por qué? Porque vive en donde vive, ¿no? Vive en ese pueblo completamente abandonado, en donde no pasa absolutamente nada teóricamente.",
-          "starts": [
-            0.02, 0.25, 0.73, 1.02, 1.1, 1.45, 2.43, 3.39, 4.37, 4.46, 4.71,
-            4.77, 5.32, 5.46, 5.65, 5.92, 7.33, 7.94, 8.18, 8.42, 8.72, 8.82,
-            8.91, 9.08, 9.49, 10.04, 11.63, 11.73, 11.91, 12.09, 12.37, 12.96,
-            13.2
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:793",
-      "context": "Sobre la oreja cortada",
-      "clip": "terciopelo-juan-bunuel",
-      "startsAtSeconds": 4252,
-      "loudness": "69889978878898888988878888888898623898886988678898988973469889788788879788862788640",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Yo siempre había creído que eso era un homenaje a Buñuel. Si ahora me dices tú, Rodrigo, que David Lynch dice que jamás ha visto a Buñuel, pues yo tendría que decir que miente.",
-          "starts": [
-            0.02, 0.2, 0.43, 0.6, 0.93, 1.05, 1.22, 1.29, 1.4, 1.79, 1.85, 2.15,
-            2.28, 2.41, 2.49, 2.7, 2.82, 3.5, 3.62, 3.83, 4.14, 4.39, 4.51,
-            4.96, 5.03, 5.78, 5.87, 6.23, 6.42, 6.49, 6.72, 6.82, 7.09, 7.23
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:793",
-      "clip": "terciopelo-arturo-hormigas",
-      "startsAtSeconds": 4269,
-      "loudness": "898977899888877888888877858977688788734589888899987550",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "Sí habla de esa mano llena de hormigas que aparece en «Un perro andaluz» de Buñuel.",
-          "starts": [
-            0.1, 0.19, 0.72, 0.8, 1.01, 1.34, 1.62, 1.7, 2.21, 2.3, 2.78, 2.87,
-            3.04, 3.26, 4.29, 4.37
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:793",
-      "clip": "terciopelo-juan-venda",
-      "startsAtSeconds": 4317,
-      "loudness": "698887798888987785868998785859888987877788988785231998797869732499988852179888889888888932007864",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "\"Yo voy a quitarme la venda de los ojos porque quiero vivir y creo que no voy a vivir hasta que no sea capaz de traspasar esa barrera que me separa de la maldad\".",
-          "starts": [
-            0.02, 0.31, 0.49, 0.55, 0.92, 1.02, 1.25, 1.31, 1.49, 1.77, 2.06,
-            2.35, 2.74, 2.82, 3.03, 3.13, 3.23, 3.34, 3.42, 3.65, 3.89, 3.99,
-            4.13, 4.36, 5.22, 5.39, 6.37, 6.61, 7.34, 7.51, 7.72, 8.22, 8.35,
-            8.46
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:793",
-      "clip": "terciopelo-juan-esfuerzo",
-      "startsAtSeconds": 4336,
-      "loudness": "86998899989885188587897889959998887788202898994989696110376",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Es para que la gente entienda que este esfuerzo que yo he hecho para entender la película es el que ellos tienen que hacer.",
-          "starts": [
-            0.02, 0.15, 0.36, 0.47, 0.57, 0.83, 1.46, 1.65, 1.87, 2.39, 2.47,
-            2.58, 2.64, 2.88, 3.0, 3.29, 3.4, 4.09, 4.19, 4.3, 4.41, 4.65, 4.9,
-            4.97
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:1018",
-      "clip": "mulholland-juan-pitufos",
-      "startsAtSeconds": 1680,
-      "loudness": "894999898898877973299989896988788797888988889988879979694421053",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Los padres de la protagonista aparecen convertidos en pitufos que se cuelan por debajo de la rendija de la puerta.",
-          "starts": [
-            0.02, 0.26, 0.66, 0.72, 0.83, 1.91, 2.28, 2.95, 3.05, 3.56, 3.67,
-            3.8, 4.08, 4.24, 4.5, 4.56, 4.7, 5.07, 5.14, 5.23
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:1018",
-      "clip": "mulholland-juan-lacan",
-      "startsAtSeconds": 1970,
-      "loudness": "999864978987869896979796614543426889987987578886529898788878874773999998973334042",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Lacan es un psicoanalista francés. Es Lacan, Lacan, Lacan. Es un psicoanalista francés, por tanto equivocado.",
-          "starts": [
-            0.02, 0.59, 0.84, 1.14, 1.89, 3.21, 3.65, 4.09, 4.53, 4.97, 5.05,
-            5.11, 5.55, 6.59, 6.7, 6.89
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:1018",
-      "context": "Sobre el nudo borromeo de Lacan y los aros olímpicos",
-      "clip": "mulholland-juan-nudo",
-      "startsAtSeconds": 2020,
-      "loudness": "999899888785454564998896777879858887887776423202000869778876448887838988643899841799866889968638422133389978698868864358640",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Imaginaos que en lugar de cinco hubiese solo tres. Y que esos aros estuviesen unidos, atados, el uno alrededor del otro. Interconectados los tres.",
-          "starts": [
-            0.02, 1.83, 1.93, 2.05, 2.42, 2.55, 3.23, 3.57, 3.83, 5.13, 5.24,
-            5.36, 5.65, 6.18, 6.84, 7.5, 8.1, 8.22, 8.42, 8.88, 9.02, 10.36,
-            11.12, 11.28
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:1018",
-      "context": "Sobre los sueños en el cine normal",
-      "clip": "mulholland-juan-arpa",
-      "startsAtSeconds": 2097,
-      "loudness": "8878769989886897978888878988777899979888878897898888786988686758777658877989788897955599589888887787767887947789897687843588889979747989799878898976410",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "El arpa, y de repente tú estás yéndote a otro sitio, o te enseñan un fotograma que muy claramente te identifica esa secuencia como ocurriendo en el mundo de los sueños. El protagonista tiene el sueño y de repente se despierta empapado en sudor, jadeando.",
-          "starts": [
-            0.02, 0.1, 0.56, 0.66, 0.76, 1.21, 1.47, 1.8, 2.09, 2.15, 2.28,
-            2.69, 2.78, 2.93, 3.4, 3.53, 4.09, 4.24, 4.56, 5.24, 6.88, 7.61,
-            7.78, 8.54, 8.74, 9.18, 9.24, 9.31, 9.5, 9.57, 9.7, 10.05, 10.12,
-            10.77, 10.91, 10.98, 11.35, 11.44, 11.52, 12.26, 12.41, 13.26,
-            13.55, 13.62, 13.99
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:1018",
-      "clip": "mulholland-juan-separacion",
-      "startsAtSeconds": 2118,
-      "loudness": "9989987679978897859783533334998887333895888988898854998889887339798689998886463223974299789977838596297967888787326764",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "En el cine de Lynch esa separación no existe. Lo real influye en lo imaginario, lo imaginario está influyendo en lo real. Y lo simbólico está interfiriéndose.",
-          "starts": [
-            0.02, 0.12, 0.2, 0.42, 0.48, 0.87, 1.14, 1.79, 1.86, 2.81, 3.02,
-            3.75, 4.26, 4.33, 4.39, 5.25, 5.36, 6.32, 6.58, 7.05, 7.11, 7.24,
-            8.19, 8.61, 8.83, 9.59, 10.09
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:1018",
-      "clip": "mulholland-juan-flores",
-      "startsAtSeconds": 2227,
-      "loudness": "997788886988878987787888778877968644888889888675544566769997755668999889887775545788798787557789647888797888777798897887876598772",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Ella se imagina que ella la ha salvado y se la ha llevado a vivir a su casa. Que está regentada por Lola Flores. Entonces... Si veis la película lo entenderéis.",
-          "starts": [
-            0.02, 0.23, 0.35, 0.81, 0.95, 1.14, 1.24, 1.3, 1.76, 1.83, 1.94,
-            2.01, 2.07, 2.35, 2.43, 2.7, 2.78, 2.94, 3.56, 3.65, 3.85, 4.22,
-            4.33, 4.53, 5.63, 6.47, 6.65, 6.8, 6.92, 7.24, 7.33
-          ]
-        },
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "Es Rita Moreno, perdóname, es una grande de Broadway.",
-          "starts": [8.17, 8.35, 8.59, 9.14, 9.57, 9.77, 10.25, 10.57, 10.64]
         },
         {
           "host": "juan-gomez-jurado",
           "main": true,
-          "text": "Es igual que Lola Flores.",
-          "starts": [11.17, 11.38, 11.63, 11.74, 11.93]
-        }
-      ]
-    },
-    {
-      "title": "movie:1018",
-      "context": "Sobre el vagabundo",
-      "clip": "mulholland-juan-muerte",
-      "startsAtSeconds": 2311,
-      "loudness": "9988787888757543323334988889756397753",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Ese hombre sucio es la muerte. Todo es simbólico.",
-          "starts": [0.02, 0.18, 0.4, 0.71, 0.8, 0.91, 2.18, 2.36, 2.47]
-        }
-      ]
-    },
-    {
-      "title": "movie:1018",
-      "clip": "mulholland-juan-tiro",
-      "startsAtSeconds": 2388,
-      "loudness": "9989898969898868887798876444310",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Y entonces ella se despierta, ve unos pitufos y se pega un tiro.",
+          "text": "Bueno, David Lynch obtiene una beca para el American Film Institute.",
           "starts": [
-            0.02, 0.08, 0.45, 0.62, 0.74, 1.19, 1.27, 1.45, 1.85, 1.91, 2.0,
-            2.18, 2.28
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:1018",
-      "clip": "mulholland-arturo-desandar",
-      "startsAtSeconds": 2482,
-      "loudness": "798898978888998889949885331",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "Es una película que hay que desandar una vez vista.",
-          "starts": [0.02, 0.11, 0.22, 0.54, 0.64, 0.7, 0.86, 1.38, 1.57, 1.73]
-        }
-      ]
-    },
-    {
-      "title": "movie:1018",
-      "clip": "mulholland-juan-watts",
-      "startsAtSeconds": 6870,
-      "loudness": "898898988988888978946488888897887779988784876567887665655899989998998987777630",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Y la película que nos regala a Naomi Watts, que para mi gusto es una de las mejores actrices... Al menos la que más en forma está.",
-          "starts": [
-            0.02, 0.1, 0.21, 0.52, 0.6, 0.88, 1.15, 1.3, 1.46, 2.01, 2.11, 2.34,
-            2.51, 2.83, 2.96, 3.08, 3.14, 3.29, 3.79, 5.8, 5.89, 6.01, 6.11,
-            6.19, 6.43, 6.53, 6.8
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:1018",
-      "clip": "mulholland-juan-serie",
-      "startsAtSeconds": 6899,
-      "loudness": "798977898886875498898888778878995455665888869887878898888877777798877687878972651",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Él quería hacer una serie de televisión y los ejecutivos dijeron que no. Y entonces, bueno, pues lo que había rodado lo alargó y lo convirtió en otra cosa.",
-          "starts": [
-            0.02, 0.12, 0.35, 0.52, 0.66, 0.86, 0.93, 1.6, 1.67, 1.85, 2.52,
-            2.86, 2.97, 3.95, 4.13, 4.54, 4.71, 4.84, 4.93, 5.05, 5.39, 5.89,
-            6.06, 6.56, 6.62, 6.71, 7.05, 7.11, 7.31
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:1018",
-      "clip": "mulholland-rodrigo-mirada",
-      "startsAtSeconds": 6952,
-      "loudness": "99868888987799742287787988898778987898568585758868665899888889996885895988875544388889769899789888887888898888888864333888969798998699687887875888789953334750",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Que lo fundamental es la mirada. Que lo fundamental es tener una determinada visión, la perspectiva, aun con determinadas carestías formales. Es capaz, simplemente por tener ese sintonizador que no tiene nadie, de llevarte a un universo fascinante y cautivador.",
-          "starts": [
-            0.02, 0.13, 0.25, 0.85, 0.96, 1.05, 1.77, 1.86, 1.94, 2.39, 2.47,
-            2.68, 2.83, 3.37, 3.93, 4.11, 5.34, 5.67, 5.9, 6.46, 7.03, 8.15,
-            8.29, 8.69, 9.37, 9.55, 9.78, 9.98, 10.66, 10.76, 10.88, 11.09,
-            11.93, 12.01, 12.59, 12.66, 12.76, 13.4, 14.28, 14.37
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:1018",
-      "clip": "mulholland-rodrigo-forma",
-      "startsAtSeconds": 6968,
-      "loudness": "9887888873232799989879898489886886535987998569989998978698997898776666899898887999888989899874458986989798877898887988787774448988877776654466630",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "La demostración de que la parte formal no es gratuita. No es simplemente un envoltorio técnico, sino que cuando se consigue una sintonía plena en el qué y el cómo es cuando se consigue golpear con la mayor fuerza posible.",
-          "starts": [
-            0.02, 0.13, 1.39, 1.46, 1.58, 1.7, 2.02, 2.64, 2.79, 2.9, 4.47,
-            4.61, 4.7, 5.15, 5.24, 6.13, 6.96, 7.22, 7.34, 7.57, 7.69, 8.05,
-            8.18, 8.83, 9.65, 9.78, 9.92, 10.12, 10.23, 10.34, 10.8, 10.91,
-            11.11, 11.23, 11.62, 12.58, 12.74, 12.82, 13.09, 13.39
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:1018",
-      "context": "Sobre el público del teatro",
-      "clip": "mulholland-arturo-sueno",
-      "startsAtSeconds": 6993,
-      "loudness": "98889887988898777988895549998888897575998887788888888987898854445897898889876887789989988889767799798988969998788988698988889889888743",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "Hay un señor que se ha ido corriendo, un señor mayor, que se ha ido corriendo, y la gente, sin embargo, sigue aquí. Yo creo que todos dormidos. O sea, están en un momento en que no saben si lo que están viviendo es un sueño o están viviendo una realidad.",
-          "starts": [
-            0.02, 0.21, 0.28, 0.58, 0.72, 0.83, 0.89, 1.03, 1.47, 1.55, 1.88,
-            2.52, 2.62, 2.73, 2.79, 2.94, 4.45, 4.73, 4.86, 5.12, 5.23, 5.51,
-            5.73, 6.48, 6.57, 6.7, 6.8, 7.15, 7.6, 7.66, 7.96, 8.3, 8.42, 8.52,
-            8.77, 8.83, 8.9, 8.97, 9.54, 9.67, 9.74, 9.81, 10.01, 10.31, 10.43,
-            10.52, 11.26, 11.55, 11.84, 12.13, 12.34
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:841",
-      "clip": "dune-rodrigo-noticia",
-      "startsAtSeconds": 3893,
-      "loudness": "88798888888889765433144896887866797888875434567776887997884572000",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Lo que es una buena o mala noticia es muy difícil de certificar, salvo transcurrido el tiempo.",
-          "starts": [
-            0.02, 0.11, 0.18, 0.29, 0.43, 0.61, 0.67, 0.88, 1.37, 2.31, 2.43,
-            2.78, 2.85, 3.45, 5.02, 5.47, 5.56
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:841",
-      "clip": "dune-rodrigo-control",
-      "startsAtSeconds": 3954,
-      "loudness": "599879988683997896959798588775222210788979896399879614897839988676758858387977865438989798789876888584398498888888998788888758755221697765",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Solamente va a trabajar con absoluto control creativo. Y que no va a aceptar nunca nada que no implique absoluto control creativo, aunque tenga que reducir los presupuestos. O aunque tenga que llegar a mucha menos gente.",
-          "starts": [
-            0.02, 0.56, 0.62, 0.68, 1.1, 1.31, 1.92, 2.43, 3.61, 3.68, 3.81,
-            3.94, 4.0, 4.14, 4.58, 5.38, 5.78, 5.96, 6.06, 6.56, 7.28, 7.65,
-            8.29, 8.51, 8.72, 8.89, 9.25, 9.41, 10.59, 10.66, 10.87, 11.11,
-            11.21, 11.5, 11.58, 12.05, 12.44
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:841",
-      "clip": "dune-cansado-exito",
-      "startsAtSeconds": 3264,
-      "loudness": "888998658869966996898888799867854444444579998546879988786797865799987888898888898332100",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "Dijo que él nunca, nunca buscaba el éxito. Y yo creo que el inconsciente le traicionó haciendo «Dune».",
-          "starts": [
-            0.02, 0.25, 0.49, 0.75, 1.47, 2.32, 2.65, 2.73, 4.04, 4.94, 5.06,
-            5.18, 5.28, 5.36, 6.32, 6.98, 7.4, 7.77
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:841",
-      "clip": "dune-arturo-quema",
-      "startsAtSeconds": 3293,
-      "loudness": "567777889985337878876768776883229987216688768788996858887775875877768863226520",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "Sobre todo si has leído el libro. Te faltan un montón de cosas y tal. Pero yo la salvaría de la quema a la que ha sido sometida.",
-          "starts": [
-            0.02, 0.21, 0.35, 0.47, 0.58, 0.79, 0.88, 1.41, 1.48, 1.8, 1.89,
-            2.19, 2.26, 2.66, 2.72, 3.33, 4.02, 4.15, 4.31, 4.93, 5.03, 5.21,
-            5.71, 5.79, 5.89, 6.1, 6.17, 6.44
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:841",
-      "clip": "dune-rodrigo-ocho",
-      "startsAtSeconds": 3382,
-      "loudness": "688988888987878997887878688953566599988879877888878987888889849888778788888896887886885645887650",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Si ruedas una película de ocho horas, no te puede sorprender que alguien te la mutile. Ya me sorprende qué tipo de guion estás filmando, que debe tener 750 páginas.",
-          "starts": [
-            0.02, 0.16, 0.52, 0.65, 1.1, 1.21, 1.49, 1.81, 1.9, 2.0, 2.23, 3.4,
-            3.47, 3.7, 3.79, 3.87, 4.43, 4.58, 4.71, 5.2, 5.32, 5.65, 5.84,
-            6.03, 6.31, 6.73, 6.82, 6.89, 7.08, 8.17
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:841",
-      "clip": "dune-rodrigo-jedi",
-      "startsAtSeconds": 3337,
-      "loudness": "8979888887888587887989789754668986879986868643588798886888875410",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Lynch fue uno de los directores en los que se pensó para hacer la tercera de «Star Wars». Para hacer «El retorno...».",
-          "starts": [
-            0.02, 0.27, 0.38, 0.52, 0.59, 0.75, 1.14, 1.2, 1.34, 1.48, 1.65,
-            2.03, 2.2, 3.01, 3.34, 3.79, 3.87, 4.12, 4.73, 4.87, 5.11, 5.34
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:841",
-      "clip": "dune-rodrigo-novela",
-      "startsAtSeconds": 3403,
-      "loudness": "689779888862897988788878887888688879988588863687888878887879968868884443699888768895848899689962221988798878777698332230",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Si has leído la novela y ya tienes en tu mente todo ese esqueleto previo y orgánico que define toda su trama, de alguna manera se convierte en una adaptación particularmente ejemplar.",
-          "starts": [
-            0.02, 0.21, 0.36, 0.56, 0.66, 1.2, 1.28, 1.43, 1.74, 1.87, 2.0,
-            2.36, 2.6, 2.92, 4.01, 4.52, 4.86, 5.36, 5.48, 5.81, 6.1, 6.44,
-            7.26, 7.33, 7.54, 7.77, 7.92, 8.58, 8.72, 8.85, 9.92, 10.79
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:841",
-      "clip": "dune-cansado-luz",
-      "startsAtSeconds": 3424,
-      "loudness": "9869998887578998885886537621588877899997877767999954244577878956757533439778579899986689886897878868888886786654",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "Porque él quería hacer una película oscura. Y Dino de Laurentiis decía: \"Luz, más luz\". Y quería que todos los pueblos estuvieran mucho más iluminados.",
-          "starts": [
-            0.02, 1.06, 1.19, 1.31, 1.42, 1.51, 1.76, 2.89, 3.56, 4.24, 4.91,
-            5.58, 5.98, 6.34, 6.59, 8.46, 8.53, 8.85, 9.13, 9.26, 9.36, 9.53,
-            9.75, 9.95, 10.09
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:841",
-      "clip": "dune-cansado-pasta",
-      "startsAtSeconds": 3437,
-      "loudness": "5677888787877889777784988888769988997778898988987667877877997677588668777676778769897698564",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "\"Pero esto es una superproducción, me estoy dejando la pasta\", decía Dino de Laurentiis. \"Se tiene que ver que hay dinero. Tiene que verse que tenemos unos decorados muy chachis\".",
-          "starts": [
-            0.02, 0.11, 0.27, 0.34, 0.47, 1.06, 1.13, 1.29, 1.58, 1.64, 2.02,
-            2.28, 2.54, 2.61, 3.62, 3.79, 3.94, 4.05, 4.21, 4.31, 4.43, 4.86,
-            5.08, 5.2, 5.57, 5.87, 6.15, 6.33, 6.78, 7.06
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:841",
-      "clip": "dune-rodrigo-emperador",
-      "startsAtSeconds": 3469,
-      "loudness": "887869788888897987787887879876488878786788867488778844898887986496388633349987848787888774445999998899899889999898774",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "La imagen que casi más recuerda a cualquiera, aunque solamente haya visto el tráiler, es precisamente ese emperador deforme, lleno de pústulas. Al que iluminarlo no hace precisamente nada.",
-          "starts": [
-            0.02, 0.08, 0.37, 0.45, 0.72, 0.9, 1.2, 1.26, 1.58, 1.8, 2.13, 2.29,
-            2.47, 2.54, 2.9, 3.01, 3.51, 3.71, 4.41, 5.42, 5.97, 6.39, 7.53,
-            7.68, 7.99, 9.43, 9.7, 9.91, 10.6
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:841",
-      "context": "Se va antes de que acabe el programa",
-      "clip": "dune-cansado-neurocirujano",
-      "startsAtSeconds": 3507,
-      "loudness": "88999877677777766788777778998989778977657789898888779968888886877787686687743389754887898886777898868777664799787788667888887568887776599799976",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "Yo soy neurocirujano, ¿lo sabías? Tengo una operación, tengo el resto estéril, tengo que operar a una persona y me han llamado hace un rato que tenía que ser a las ocho y media. Y me voy ahora, ya está todo preparado. Yo llego allí, me dan los instrumentales y traca, traca, traca.",
-          "starts": [
-            0.02, 0.1, 0.62, 1.21, 1.29, 2.56, 2.69, 2.76, 3.34, 3.57, 3.69,
-            3.9, 4.19, 4.34, 4.41, 4.68, 4.77, 4.99, 5.37, 5.65, 5.75, 5.81,
-            6.05, 6.19, 6.25, 6.44, 6.51, 6.69, 6.77, 6.91, 6.98, 7.04, 7.19,
-            7.27, 8.27, 8.39, 8.5, 8.71, 8.95, 9.08, 9.26, 9.37, 9.76, 10.8,
-            10.98, 11.23, 11.38, 11.53, 11.67, 12.58, 12.67, 12.96, 13.2
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:841",
-      "clip": "dune-juan-catorce",
-      "startsAtSeconds": 3611,
-      "loudness": "8999689875578799964887488977746786540",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "He leído «Dune» de Frank Herbert unas 14 veces.",
-          "starts": [0.02, 0.09, 0.56, 1.08, 1.15, 1.37, 1.88, 2.34, 2.72]
-        }
-      ]
-    },
-    {
-      "title": "movie:841",
-      "clip": "dune-juan-fantasia",
-      "startsAtSeconds": 3648,
-      "loudness": "8998889977876987799888887888487678998888877889655797663",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "No es una novela de ciencia ficción, aunque todo el mundo cree que sí, no es una space opera, es una novela de fantasía.",
-          "starts": [
-            0.02, 0.28, 0.42, 0.57, 0.76, 0.82, 1.07, 1.43, 1.65, 1.87, 1.93,
-            2.17, 2.36, 2.45, 2.64, 2.77, 2.91, 3.04, 3.33, 3.56, 3.63, 3.81,
-            4.09, 4.15
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:841",
-      "clip": "dune-juan-estafado",
-      "startsAtSeconds": 3683,
-      "loudness": "887998779888788985286878997777884388988777888888978796972111988878998598974297997387752886879842259969986987888688872797724",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Me sienta... particularmente estafado, porque es una obra que yo quiero muchísimo, la llevo muy dentro del corazón. Y me hubiera gustado ver otra adaptación que no fuera esta que ha hecho Lynch.",
-          "starts": [
-            0.02, 0.17, 0.48, 1.19, 1.9, 2.14, 2.28, 2.45, 2.63, 2.76, 3.56,
-            3.78, 4.25, 4.34, 4.53, 4.78, 5.08, 5.15, 6.02, 6.12, 6.52, 6.8,
-            7.2, 7.62, 8.72, 9.76, 9.85, 9.97, 10.33, 10.65, 10.99, 11.07, 11.29
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:841",
-      "clip": "dune-juan-martin",
-      "startsAtSeconds": 3758,
-      "loudness": "7889797888887888888788878799858889899966889988657899888975698979878987587888678787989788979998744498487389999974797898899732399989799468889988885698763",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Es obvio que George R. R. Martin ha leído muchas veces a Frank Herbert y también es obvio que podríamos estar ahora mismo contando esto como una gran serie de televisión, pero de alguna forma Lynch, que no recaudó prácticamente nada con esa película, se cargó esa posibilidad.",
-          "starts": [
-            0.02, 0.14, 0.36, 0.54, 0.72, 0.9, 1.08, 1.4, 1.46, 1.67, 1.99,
-            2.25, 2.31, 2.5, 2.99, 3.08, 3.34, 3.48, 3.94, 4.05, 4.77, 5.08,
-            5.31, 6.08, 6.48, 7.05, 7.25, 7.45, 7.67, 7.86, 7.92, 8.34, 8.62,
-            8.68, 8.91, 9.19, 10.38, 10.47, 10.59, 11.33, 11.89, 12.49, 12.65,
-            12.83, 13.4, 13.57, 13.84, 14.0
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:841",
-      "clip": "dune-juan-gusanos",
-      "startsAtSeconds": 3779,
-      "loudness": "786888887785666555679998898889887689887589898897528987898885798777755588878798588898786466534",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "La gente debería verla. Hay partes muy disfrutables y muy bonitas. Todo lo que tiene que ver con los gusanos.",
-          "starts": [
-            0.02, 0.21, 0.52, 0.83, 5.04, 5.17, 5.53, 5.81, 6.38, 6.44, 6.56,
-            6.98, 7.16, 7.24, 7.34, 7.54, 7.67, 7.82, 8.19, 8.36
-          ]
-        }
-      ]
-    },
-    {
-      "title": "show:1920",
-      "context": "Sobre «Se ha escrito un crimen»",
-      "clip": "peaks-juan-jubilada",
-      "startsAtSeconds": 3848,
-      "loudness": "99897988989888888888689787889988897244203",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Una serie que era de una jubilada que visitaba a alguien que inevitablemente moría.",
-          "starts": [
-            0.02, 0.17, 0.39, 0.48, 0.6, 0.66, 0.78, 1.23, 1.32, 1.72, 1.78,
-            2.09, 2.28, 3.07
-          ]
-        }
-      ]
-    },
-    {
-      "title": "show:1920",
-      "context": "Sobre el origen de las series de ahora",
-      "clip": "peaks-juan-mosqueteros",
-      "startsAtSeconds": 3868,
-      "loudness": "9863897889987679997979973000879844875111399987400027432799996865434798899851219962188888867664698999887668998867675866650",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "De tres fenómenos muy localizados, que son «Twin Peaks», «Expediente X», «Los Soprano» y «Lost». He dicho tres y eran cuatro, a lo mejor. Como los mosqueteros.",
-          "starts": [
-            0.02, 0.41, 0.69, 1.45, 1.74, 2.82, 2.9, 4.13, 4.3, 5.53, 5.96,
-            6.43, 6.9, 7.79, 7.86, 8.31, 8.38, 8.57, 8.79, 8.85, 8.98, 9.54,
-            9.62, 9.7, 10.52, 10.73, 10.9
-          ]
-        }
-      ]
-    },
-    {
-      "title": "show:1920",
-      "clip": "peaks-juan-personajes",
-      "startsAtSeconds": 5805,
-      "loudness": "8989987547798788858897974998869789898986988584987776888899888655988888888888997886986448998999898887869898588888545498534889998898875543252",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Una historia que esté basada en los personajes, en un espacio muy grande y en el que todas las acciones de los personajes tengan importancia, el peso final en la trama, y que vayamos desarrollando poquito a poco los personajes. Y nadie le dijo que no.",
-          "starts": [
-            0.02, 0.18, 0.93, 1.01, 1.22, 1.56, 1.63, 1.74, 2.51, 2.64, 2.81,
-            3.27, 3.47, 3.97, 4.09, 4.19, 4.33, 4.61, 4.92, 5.08, 5.44, 5.5,
-            5.62, 6.42, 6.63, 7.12, 7.18, 7.39, 7.68, 7.74, 7.84, 8.71, 8.81,
-            8.96, 9.37, 9.95, 10.23, 10.29, 10.51, 10.64, 11.6, 12.26, 12.61,
-            12.72, 12.94, 13.04
-          ]
-        }
-      ]
-    },
-    {
-      "title": "show:1920",
-      "clip": "peaks-rodrigo-mash",
-      "startsAtSeconds": 5828,
-      "loudness": "898878898879788979998884877888899787767887898896756988688779878877546988876567677766688699998889788799975543697988988888964779888887977897997987697688997986344337997989977877977355798753",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "A los ejecutivos de la televisión les parecía que aquello era una locura, o sea, que no lo entendían. Les estalló la cabeza. Ya en la emisión del piloto fue la primera emisión que superaba el capítulo final de «MASH», que fue absolutamente icónico y que concitó a medio país delante del televisor.",
-          "starts": [
-            0.02, 0.09, 0.25, 0.7, 0.76, 0.82, 1.15, 1.27, 1.63, 1.74, 1.92,
-            1.98, 2.17, 2.62, 2.68, 2.82, 2.97, 3.17, 3.25, 3.81, 4.0, 4.35,
-            4.46, 5.09, 5.2, 5.49, 5.59, 5.96, 6.08, 6.76, 8.49, 8.69, 9.29,
-            9.65, 9.74, 10.86, 11.03, 11.46, 11.8, 12.04, 12.28, 12.37, 12.54,
-            13.35, 13.88, 13.94, 14.03, 14.75, 14.97, 15.25, 16.19, 16.69, 17.04
-          ]
-        }
-      ]
-    },
-    {
-      "title": "show:1920",
-      "clip": "peaks-rodrigo-segundon",
-      "startsAtSeconds": 5849,
-      "loudness": "88898978878988799999968744329885888998798888888898899987788889886989979888888779888878787778976778684877898788798877779979888787955544886430",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Nos llegaban las cosas con muchos meses de antelación. Lo que en el fondo ayudaba a crear determinado hype, y uno asumía su condición de segundón y la vivía con absoluta naturalidad. Ahora exigimos que las cosas sucedan en tiempo real en el planeta completo.",
-          "starts": [
-            0.02, 0.19, 0.35, 0.44, 0.74, 0.95, 1.47, 1.77, 1.83, 2.8, 2.91,
-            2.98, 3.05, 3.11, 3.37, 3.71, 3.77, 4.1, 4.66, 5.01, 5.12, 5.44,
-            6.05, 6.2, 6.71, 6.88, 7.48, 7.54, 7.68, 7.99, 8.14, 8.5, 9.12, 9.3,
-            9.83, 9.91, 10.03, 10.26, 10.61, 10.73, 11.08, 11.76, 11.88, 12.02,
-            12.43
-          ]
-        }
-      ]
-    },
-    {
-      "title": "show:1920",
-      "clip": "peaks-rodrigo-enano",
-      "startsAtSeconds": 5949,
-      "loudness": "888989989972889996212424322889799858888877588999868789543325998997878644327955998989788896889996867777879787899788868664310550",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "A recordar también aquel enano, que trabajaba además para la NASA y que tenía la capacidad de hablar hacia atrás. De hablar hacia atrás de verdad, no decir \"tacirupeca\" como si fuera Caperucita.",
-          "starts": [
-            0.02, 0.09, 0.45, 0.76, 1.21, 2.74, 2.83, 3.21, 3.45, 3.68, 3.8,
-            4.27, 4.34, 4.43, 4.65, 4.78, 6.06, 6.18, 6.46, 6.7, 7.78, 7.85,
-            8.02, 8.17, 8.49, 8.6, 9.39, 9.47, 9.99, 10.51, 10.74, 10.88, 11.14
-          ]
-        }
-      ]
-    },
-    {
-      "title": "show:1920",
-      "clip": "peaks-rodrigo-milagros",
-      "startsAtSeconds": 6022,
-      "loudness": "859897864177988796999988888877877987841999989879887877676869827939599884458888748798868888888769869687333189898788797218696985199897987996998887545237661",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Víctor Reyes, el músico, que acaba de ganar además un Emmy, colaborador habitual de Rodrigo Cortés, en su época juvenil, cuando era músico de orquestas, era capaz de cantar hacia atrás, completa e íntegra, «Querida Milagros».",
-          "starts": [
-            0.02, 0.37, 1.04, 1.17, 1.79, 1.88, 2.15, 2.24, 2.44, 2.95, 3.42,
-            3.88, 4.46, 4.88, 4.97, 5.27, 5.68, 5.8, 6.26, 7.3, 7.9, 8.23, 8.37,
-            8.94, 9.59, 10.63, 10.79, 11.07, 11.14, 11.92, 12.17, 12.71, 13.24,
-            13.3, 13.72, 14.09
-          ]
-        }
-      ]
-    },
-    {
-      "title": "show:1920",
-      "clip": "peaks-juan-gaita",
-      "startsAtSeconds": 6055,
-      "loudness": "7998999888988998888764132200",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Rodrigo es capaz de tocar la muñeira con la garganta.",
-          "starts": [0.02, 0.33, 0.4, 0.65, 0.71, 0.92, 1.03, 1.47, 1.57, 1.64]
-        }
-      ]
-    },
-    {
-      "title": "show:1920",
-      "clip": "peaks-arturo-pancho",
-      "startsAtSeconds": 6169,
-      "loudness": "997879678978998787886967668999879877887747698587866776788746677879989878877898778787774669762",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "Pero si no te descubrimos, tú te vas a tu casa tan pancho. Te vas con las manos en los bolsillos y escuchando los secretos, tan feliz. ¿Y nos has metido en un marrón de repente?",
-          "starts": [
-            0.02, 0.19, 0.32, 0.44, 0.56, 1.07, 1.17, 1.29, 1.4, 1.47, 1.59,
-            1.86, 2.06, 2.95, 3.02, 3.2, 3.35, 3.46, 3.69, 3.77, 3.88, 4.38,
-            4.45, 4.85, 4.96, 5.35, 5.5, 6.49, 6.59, 6.81, 6.95, 7.3, 7.38,
-            7.55, 7.98, 8.12
-          ]
-        }
-      ]
-    },
-    {
-      "title": "show:1920",
-      "clip": "peaks-arturo-crisis",
-      "startsAtSeconds": 6214,
-      "loudness": "78798687888998699876777789888898776888898888998889889886668986798878889988798978898897976878878798887889889878898787453",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "Le fuerzan los de la productora o los de la cadena, en este caso, a contar quién mató a Laura Palmer. Y él, en el momento que se ve obligado a contar eso y tal, se desentiende de alguna manera de la serie.",
-          "starts": [
-            0.02, 0.19, 0.78, 1.02, 1.09, 1.21, 1.76, 1.82, 2.0, 2.06, 2.36,
-            2.68, 2.76, 2.94, 3.49, 3.58, 4.01, 4.22, 4.42, 4.85, 5.12, 5.82,
-            5.96, 6.24, 6.53, 6.61, 6.88, 6.94, 7.09, 7.22, 7.77, 7.83, 8.18,
-            8.45, 8.52, 9.05, 9.23, 10.05, 10.12, 10.36, 10.67, 10.73, 10.82
-          ]
-        }
-      ]
-    },
-    {
-      "title": "show:1920",
-      "clip": "peaks-juan-primera",
-      "startsAtSeconds": 6231,
-      "loudness": "9799978888978887655455669999987998858998899799788969987888888889888886888887798789888866667985996899459999888889988886888785655553",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Ved solo la primera temporada de «Twin Peaks». Es la única que importa, lo demás da igual. No veáis tampoco «Fuego camina conmigo», esa película de David Lynch, que David Lynch creo que querría quemar. Y no pretendáis saber quién mató a Laura Palmer, porque da igual.",
-          "starts": [
-            0.09, 0.17, 0.39, 0.49, 0.78, 1.07, 1.14, 1.32, 2.44, 2.59, 2.68,
-            2.95, 3.04, 3.63, 3.72, 3.92, 4.0, 4.4, 4.49, 4.68, 5.01, 5.3, 5.61,
-            5.94, 6.1, 6.4, 6.47, 6.72, 6.97, 7.14, 7.35, 7.61, 7.79, 7.91,
-            8.26, 9.07, 9.73, 10.25, 10.67, 10.8, 10.96, 11.07, 11.19, 11.43,
-            11.73, 11.98, 12.07
-          ]
-        }
-      ]
-    },
-    {
-      "title": "show:1920",
-      "clip": "peaks-rodrigo-laura",
-      "startsAtSeconds": 6268,
-      "loudness": "8888988898558686689788888768778898978877886133887888738688624434489999998698498578598888888867788586897788878787787620",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "La protagonista de unas fotografías, al final no debía tener protagonismo per se. Sin embargo, la usó después en «Fuego camina conmigo» y se convirtió en una actriz que a él le interesó muchísimo.",
-          "starts": [
-            0.02, 0.12, 0.63, 0.69, 1.1, 1.98, 2.05, 2.69, 3.36, 3.79, 4.62,
-            5.39, 5.53, 6.67, 6.84, 7.14, 7.22, 7.49, 8.04, 8.21, 8.46, 8.77,
-            9.12, 9.18, 9.29, 9.46, 9.57, 9.64, 9.92, 10.03, 10.11, 10.17,
-            10.23, 10.61
-          ]
-        }
-      ]
-    },
-    {
-      "title": "show:1920",
-      "clip": "peaks-rodrigo-pionera",
-      "startsAtSeconds": 6324,
-      "loudness": "78989869589998687879699987878888899889987897877877778788878889888874244322999997899888877442331110",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Esta serie fue pionera incluso a la hora de que la gente, al hablar de ella, pudiera decir: \"Lo bueno son los siete primeros episodios, luego es una mierda\". La gente ya empezó a decir eso entonces.",
-          "starts": [
-            0.02, 0.33, 0.61, 0.82, 1.46, 2.07, 2.17, 2.25, 2.45, 2.52, 2.6,
-            2.69, 2.94, 3.01, 3.25, 3.34, 3.51, 3.88, 4.17, 4.75, 4.95, 5.04,
-            5.14, 5.37, 5.62, 6.07, 6.22, 6.31, 6.43, 7.4, 7.5, 7.75, 7.84,
-            8.15, 8.21, 8.45, 8.63
-          ]
-        }
-      ]
-    },
-    {
-      "title": "show:1920",
-      "clip": "peaks-rodrigo-uniformidad",
-      "startsAtSeconds": 6339,
-      "loudness": "688888888988886977778678888698888879844337987888799854888786969978578777998898798989787887878987978876888776566687863",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Si uno ve toda esa temporada entera, se da cuenta de que hay una determinada uniformidad temática. En la que este comentario no es que sea injusto, sino que es fundamentalmente irrelevante, porque la cabeza que hay detrás es exactamente la misma.",
-          "starts": [
-            0.02, 0.14, 0.27, 0.35, 0.58, 0.71, 1.09, 1.4, 1.53, 1.61, 1.71,
-            1.81, 1.88, 1.94, 2.03, 2.47, 3.15, 4.15, 4.25, 4.33, 4.41, 4.56,
-            5.43, 5.5, 5.58, 5.68, 5.83, 6.26, 6.47, 6.56, 6.67, 7.86, 8.56,
-            8.75, 8.87, 9.21, 9.29, 9.37, 9.78, 9.91, 10.46, 10.56
-          ]
-        }
-      ]
-    },
-    {
-      "title": "show:1920",
-      "context": "Sobre «Fuego camina conmigo»",
-      "clip": "peaks-rodrigo-fuego",
-      "startsAtSeconds": 6365,
-      "loudness": "9869999787678878577878776668996888888898886997555656888998755788998787798885988778768869878985858987777588667340",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Es la única película de Lynch que no me interesa nada. Es una película que ni siquiera me pareció bien hecha, era una película que me parecía pobre y que incluso me resultaba forzadamente lynchiana.",
-          "starts": [
-            0.02, 0.29, 0.45, 0.88, 1.26, 1.43, 1.66, 1.76, 1.86, 1.95, 2.32,
-            2.65, 2.77, 3.07, 3.37, 3.46, 3.56, 3.88, 4.0, 5.47, 5.75, 6.13,
-            6.23, 6.35, 6.59, 6.68, 6.76, 7.58, 7.98, 8.05, 8.13, 8.43, 8.83,
-            9.26, 10.25
-          ]
-        }
-      ]
-    },
-    {
-      "title": "show:1920",
-      "clip": "peaks-juan-bigote",
-      "startsAtSeconds": 6430,
-      "loudness": "8889988547988888779888788897888888887877454233466555454432348978999988577898997438987773663777878999788987877988887876425650",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "La manera de crear un malo en «El coche fantástico» era ponerle un bigote a Michael Knight. O sea, de repente ese es el malo. Y el malo es el mismo coche, pero con una raya.",
-          "starts": [
-            0.02, 0.15, 0.48, 0.94, 1.15, 1.31, 1.52, 1.62, 1.73, 1.96, 2.58,
-            2.73, 3.05, 3.15, 3.45, 3.51, 3.78, 5.97, 6.08, 6.27, 6.33, 6.71,
-            6.85, 7.43, 7.53, 8.12, 9.51, 9.64, 9.96, 10.1, 10.18, 10.41, 10.86,
-            11.04, 11.19, 11.42
-          ]
-        }
-      ]
-    },
-    {
-      "title": "show:1920",
-      "clip": "peaks-juan-simpatia",
-      "startsAtSeconds": 6458,
-      "loudness": "888799899999569899888652211001983875888398878889598788587878878887789740002",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "El bueno y el malo son tan parecidos que tú no puedes casi encontrar ni siquiera diferencias en tu simpatía.",
-          "starts": [
-            0.02, 0.37, 0.69, 0.8, 0.9, 1.29, 1.55, 1.72, 2.98, 3.61, 3.74, 4.0,
-            4.21, 4.43, 4.89, 5.07, 5.54, 6.01, 6.14, 6.26
-          ]
-        }
-      ]
-    },
-    {
-      "title": "show:1920",
-      "clip": "peaks-arturo-hijas",
-      "startsAtSeconds": 5462,
-      "loudness": "69899486998979865454343425978988887988688998979887887878887888978979786688888889789788998544689868899789599444489879987988879898877688978887789887889787874879698586753",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "Todas son hijas de «Twin Peaks». Porque antes, como tú decías, antes teníamos a la señorita Fletcher, a Colombo... episodios autoconclusivos, historias en las que realmente había una trama, había un personaje que tenía que resolver una serie de casos y ya está.",
-          "starts": [
-            0.02, 0.3, 0.6, 0.94, 1.03, 1.27, 2.58, 2.93, 3.85, 4.34, 4.45,
-            4.78, 4.97, 5.29, 5.35, 5.43, 5.8, 6.14, 6.36, 7.44, 7.94, 9.66,
-            10.19, 10.29, 10.45, 11.44, 11.96, 12.15, 12.34, 12.75, 12.92, 13.0,
-            13.44, 13.51, 13.76, 13.96, 14.35, 14.51, 14.79, 14.97, 15.5, 15.62,
-            15.77
-          ]
-        }
-      ]
-    },
-    {
-      "title": "show:1920",
-      "clip": "peaks-juan-procedimental",
-      "startsAtSeconds": 5571,
-      "loudness": "59888989889998555388889978799898789958995449988888986597998898877789887798998876899588887898774433333454978899999875444354",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Puedes entrar en cualquier momento. Y no pasa nada que tú veas solo el episodio 1 de «El coche fantástico» y el 127. Porque Michael Knight no ha evolucionado absolutamente nada. Es exactamente lo mismo.",
-          "starts": [
-            0.02, 0.37, 0.58, 0.67, 0.93, 1.82, 1.9, 2.0, 2.2, 2.45, 2.62, 2.75,
-            2.92, 3.15, 3.22, 3.74, 3.96, 4.18, 4.4, 4.61, 5.39, 5.45, 5.51,
-            6.66, 7.14, 7.46, 7.64, 7.72, 7.78, 8.24, 8.9, 10.4, 10.56, 11.07,
-            11.17
-          ]
-        }
-      ]
-    },
-    {
-      "title": "show:1920",
-      "context": "Sobre el actor de «El coche fantástico»",
-      "clip": "peaks-rodrigo-devon",
-      "startsAtSeconds": 5609,
-      "loudness": "5988897698989987889877666655557999878885988788786678889988887777666698864899887598778979757898864",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Todos los putos días de su vida se iba delante de un forillo con libros y se ponía a hablar a la cámara. Y eso es todo lo que hacía.",
-          "starts": [
-            0.02, 0.45, 0.67, 1.18, 1.45, 1.51, 1.73, 3.04, 3.19, 3.36, 3.71,
-            3.77, 3.87, 4.32, 4.53, 4.97, 5.03, 5.16, 5.39, 5.45, 5.6, 5.66,
-            5.78, 6.79, 6.9, 7.01, 7.31, 7.61, 7.85, 8.12
-          ]
-        }
-      ]
-    },
-    {
-      "title": "show:1920",
-      "context": "Sobre Michael Knight",
-      "clip": "peaks-rodrigo-reloj",
-      "startsAtSeconds": 5710,
-      "loudness": "898699898864988888888787788875689886676688998887777777789869989978799878875322102",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Tenía un reloj y hablaba con el reloj para preguntarle a Kitt la hora, incluso. Que eso era como la forma definitiva de rizar el rizo.",
-          "starts": [
-            0.02, 0.4, 0.66, 1.19, 1.29, 1.6, 1.74, 1.86, 2.15, 2.29, 2.73, 2.9,
-            3.06, 3.22, 3.45, 4.02, 4.11, 4.26, 4.39, 5.92, 6.06, 6.34, 6.88,
-            6.96, 7.22, 7.29
-          ]
-        }
-      ]
-    },
-    {
-      "title": "show:1920",
-      "clip": "peaks-rodrigo-turbo",
-      "startsAtSeconds": 5720,
-      "loudness": "88888768889787764789988898788978878877887986788768998777886699887888844398866998878658879899997799887787333210",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Lo bonito no era el turbo, el turbo estaba bien, porque él le daba al turbo y entonces se lanzaba y se proyectaba hacia el respaldo del coche. Pero al aterrizar, indefectiblemente, en todas y cada una de las ocasiones decía...",
-          "starts": [
-            0.02, 0.11, 0.37, 0.45, 0.53, 0.64, 0.83, 0.9, 1.09, 1.37, 1.69,
-            1.85, 1.91, 2.0, 2.13, 2.27, 2.64, 2.72, 3.03, 3.16, 3.6, 3.66,
-            3.75, 4.35, 4.58, 4.73, 5.21, 5.31, 6.02, 6.19, 6.3, 7.21, 8.53,
-            8.76, 8.96, 9.11, 9.25, 9.34, 9.4, 9.53, 9.97
-          ]
-        }
-      ]
-    },
-    {
-      "title": "show:1920",
-      "clip": "peaks-juan-hasselhoff",
-      "startsAtSeconds": 5748,
-      "loudness": "86869975478589857888799996984369998849988447888889789776788878878897887886777798559798798888898887598588778779649972786887878633435549986796888887598888778787787776444331",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Es su clon español, es decir, un tío alto, de pelo rizado, de pelo en pecho.",
-          "starts": [
-            0.02, 0.09, 0.29, 1.03, 1.61, 1.7, 1.92, 2.05, 2.32, 3.12, 3.2,
-            3.48, 4.39, 4.47, 4.69, 4.82
+            39.84, 40.66, 40.87, 41.85, 42.24, 42.45, 43.07, 43.29, 43.42,
+            44.44, 44.88
           ]
         },
         {
-          "host": "arturo-gonzalez-campos",
-          "text": "Yo nunca fui el referente de...",
-          "starts": [5.17, 5.23, 5.53, 5.88, 6.36, 6.94]
+          "host": "javier-cansado",
+          "text": "¿En California?",
+          "starts": [47.51, 47.62]
         },
         {
           "host": "juan-gomez-jurado",
           "main": true,
-          "text": "Que canta así como muy seductor, que también es actor, y es Bertín Osborne. Es decir, Bertín Osborne es el David Hasselhoff español.",
+          "text": "Y a él le dan 10.000 dólares que le sirven para pagar sus estudios, para hacer ese proyecto inicial. Esos 10.000 dólares, obviamente, no le llegan para prácticamente nada. Y entonces él tiene que invertir todo el dinero que tiene, conseguir otros trabajos, como dices tú, dormir en el estudio. A pesar de eso, le lleva siete años rodar esa película, a pesar de que utiliza el blanco y negro. Estamos hablando del año 1977. Con lo cual, obviamente, rodar en blanco y negro no era pose, era simplemente que el celuloide era más barato, ¿no?",
           "starts": [
-            7.8, 8.3, 8.79, 9.05, 9.29, 9.46, 10.14, 10.26, 10.52, 10.65, 11.25,
-            11.36, 12.01, 12.66, 13.31, 13.43, 13.85, 14.26, 14.68, 14.86,
-            15.05, 15.36, 15.9
+            51.08, 51.16, 51.22, 53.11, 53.2, 53.29, 53.59, 53.95, 54.07, 54.16,
+            54.45, 54.58, 54.75, 54.96, 55.43, 55.54, 55.68, 55.81, 56.19,
+            57.29, 57.4, 57.55, 57.86, 59.16, 59.27, 59.38, 59.68, 59.86, 60.41,
+            61.19, 61.26, 61.49, 61.56, 61.77, 61.88, 62.96, 63.17, 63.27,
+            63.55, 63.66, 63.99, 64.41, 64.66, 65.38, 65.55, 65.79, 65.93,
+            66.21, 66.3, 66.39, 66.8, 66.86, 67.11, 67.17, 67.67, 68.48, 69.3,
+            69.58, 69.9, 70.11, 70.28, 70.64, 70.7, 70.89, 70.96, 71.02, 71.3,
+            71.36, 71.59, 71.65, 71.88, 72.12, 72.32, 72.41, 72.6, 74.19, 74.28,
+            74.37, 75.04, 75.44, 75.66, 75.75, 75.97, 76.03, 76.44, 76.6, 76.75,
+            77.12, 77.45, 77.82, 77.91, 78.2, 79.21, 79.86, 80.03, 80.35
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:985",
+      "context": "Cómo diseñaba David Lynch los inquietantes sonidos de Cabeza borradora",
+      "clip": "eraserhead-930-997",
+      "startsAtSeconds": 930,
+      "loudness": "8989866455779988988979888988788998889889887688968888887799887788878867987789434899888798878898898977797988777544476789988776765667668987667767878899878899988899988889987458978686875988898778878888878776768888888886859886688862666866787788774853433477765888799743434467754565899988999899898866997889778998789899699888788888788789788888788788887988775899998998887869897898877779998979978888776777778976888786789877555539997886986444479899899889988878867788877698887588778877677778999888888797975545898896998998887889898898899788988678897897878988888586688797689878888886669978888888787868897888666777997999889988779798898799878989885798878986864546979999886988669886888986877650",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "text": "El diseño de sonido, si escucháis la película atentamente y os fijáis en cómo van sonando esos sonidos industriales, esos sonidos angustiosos, son de verdad espeluznantes. David Lynch...",
+          "starts": [
+            1.21, 1.35, 1.63, 1.83, 2.03, 2.82, 3.18, 3.27, 3.65, 3.96, 4.27,
+            4.38, 4.8, 4.98, 5.28, 5.46, 5.98, 6.21, 6.62, 7.31, 7.88, 8.27,
+            9.13, 9.49, 9.58, 10.1, 11.11, 12.12
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Él siempre se ha encargado de una forma muy directa y personal del diseño de sonido de sus películas, y ha firmado el diseño de sonido de muchas de ellas ya cuando era una vaca sagrada que podía perfectamente llamar a cualquiera. Tratar de conseguir los sonidos de Lynch contratando al diseñador de sonido de una de sus películas es una experiencia bastante fútil e inútil, porque en realidad es él quien está detrás de todo eso. Ya en Cabeza borradora empezó a hacer todo tipo de experimentos precisamente para luchar contra las bibliotecas de sonidos, contra los archivos de sonidos. Arrastraba el micrófono por la moqueta de su casa, llenaba garrafas de agua en una bañera, ponía el micrófono en su interior y arrastraba esa bañera por todo el salón para ver cómo reaccionaba el sonido. Y de esta manera conseguía esas frecuencias graves, muy perturbadoras, extrañas, orgánicas, que usaría en el resto de su carrera.",
+          "starts": [
+            13.13, 14.14, 14.32, 14.38, 14.46, 14.75, 14.81, 14.91, 15.14,
+            15.32, 15.57, 15.63, 16.02, 16.16, 16.57, 16.97, 17.26, 17.33,
+            17.52, 18.08, 18.19, 18.25, 18.66, 18.76, 19.06, 19.13, 19.51,
+            19.57, 19.89, 20.27, 20.64, 20.74, 20.94, 21.09, 21.4, 21.97, 22.59,
+            22.68, 22.97, 23.52, 23.76, 23.82, 27.47, 27.75, 27.82, 28.16, 28.3,
+            28.71, 28.78, 29.17, 29.73, 29.86, 30.34, 30.4, 30.72, 30.78, 30.85,
+            30.95, 31.04, 31.71, 31.84, 32.17, 32.9, 33.37, 33.78, 33.85, 34.97,
+            35.18, 35.26, 35.6, 35.78, 36.02, 36.15, 36.38, 36.69, 36.75, 37.02,
+            37.52, 37.7, 37.8, 38.35, 38.73, 38.98, 39.04, 39.19, 39.37, 39.68,
+            39.79, 40.51, 41.71, 42.06, 43.18, 43.7, 43.93, 44.48, 44.54, 45.01,
+            45.33, 46.26, 46.67, 46.74, 47.41, 47.57, 47.72, 47.88, 48.04,
+            48.13, 48.56, 48.62, 48.75, 50.36, 50.73, 51.26, 51.33, 51.48,
+            51.64, 51.86, 52.32, 53.04, 53.15, 53.63, 53.7, 53.85, 55.33, 55.62,
+            55.91, 56.2, 56.8, 56.92, 57.14, 57.21, 57.62, 57.8, 58.01, 58.27,
+            58.77, 58.84, 59.77, 59.92, 59.98, 60.16, 60.42, 60.77, 60.99,
+            61.62, 62.01, 62.18, 62.95, 63.57, 64.55, 64.67, 65.09, 65.15,
+            65.32, 66.02, 66.32, 66.51
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:985",
+      "context": "Rodrigo recuerda ver los extras de Cabeza borradora en la mansión de Lynch",
+      "clip": "eraserhead-1167-1233",
+      "startsAtSeconds": 1166,
+      "loudness": "889898995888479887637989887877267889778989863322169988851322799898698899987899885962288778877877463358898888858888698997987898888775988588888775976343544399898989855320889938797999888757989987879888878888889988897986779688888888888898888788979863259899878887887841121028899988887699626899774110006998787511542498898779888988988888898859768787898886898878999488884333221899889751888998889866988863488737788722889987886868877888987888886888788776863458487763333689988799888787654358989898873558879899988786884223269898323368799299887879878898898879599987967798888888888768888789988886788888878759757877423336889885898878799878885868888777774222788898821188379876588778984221151",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Me puse a revisar unos extras de Cabeza borradora y se veía precisamente a Lynch hablando de los esfuerzos denodados que tuvo que hacer para poder sacar adelante esa película. Durmiendo no solamente en los estudios, sino a veces en los establos contiguos a los estudios. Iban a tomar café todos los días y compraban los pasteles en otro sitio y los sacaban de la bolsa para poder tomárselos allí mismo porque eran pobres como ratas. Les llevó años hacer todo eso. Y de repente me di cuenta de que estaba viendo a Lynch comentando esos inicios tan duros, tan improbables, tan difíciles, que no garantizaban ningún tipo de futuro, mientras al mirar alrededor veía su imperio, el que había conseguido ir construyendo a lo largo del tiempo y, sobre todo, a partir del éxito de Twin Peaks. Fue una experiencia muy interesante estar viendo el momento cero y el momento cien a la vez: de cómo alguien luchando contra lo improbable y haciendo algo que en principio no tiene ningún mercado ni ninguna capacidad de ser distribuido ni aceptado por nadie, sin embargo, con esa ingobernable confianza en sí mismo, logró todo lo que yo estaba viendo alrededor.",
+          "starts": [
+            0.02, 0.09, 0.29, 0.37, 0.89, 1.14, 1.57, 2.25, 2.7, 3.15, 3.22,
+            3.38, 3.59, 4.13, 4.19, 4.97, 6.14, 6.35, 6.56, 6.98, 7.46, 7.56,
+            7.76, 7.84, 8.03, 8.49, 8.7, 8.95, 9.24, 9.42, 10.1, 10.5, 10.57,
+            11.69, 11.76, 11.85, 12.23, 12.45, 12.56, 12.7, 12.83, 13.0, 13.52,
+            14.0, 14.07, 14.23, 15.53, 16.83, 16.91, 17.32, 17.6, 17.88, 18.05,
+            18.48, 18.58, 19.04, 19.17, 19.62, 19.71, 19.9, 20.2, 20.26, 20.35,
+            20.84, 20.9, 21.05, 21.74, 21.92, 22.17, 22.65, 22.81, 23.05, 23.24,
+            23.42, 23.71, 23.98, 24.78, 24.98, 25.35, 25.72, 25.89, 26.12,
+            26.95, 27.02, 27.13, 27.31, 27.41, 27.49, 27.63, 27.77, 27.88,
+            28.56, 29.36, 30.17, 30.97, 31.63, 31.87, 32.22, 32.41, 32.71,
+            32.85, 33.42, 33.63, 34.19, 34.3, 34.47, 35.04, 35.25, 35.5, 35.69,
+            36.92, 37.8, 37.96, 38.18, 39.02, 39.53, 40.12, 40.79, 40.9, 41.0,
+            41.18, 41.41, 41.63, 42.31, 42.37, 42.43, 42.67, 42.8, 43.13, 43.19,
+            43.43, 43.59, 43.65, 43.97, 44.09, 44.91, 45.0, 45.3, 46.03, 46.16,
+            46.44, 46.91, 47.09, 47.87, 48.19, 48.56, 49.07, 49.46, 49.75,
+            49.84, 49.9, 50.3, 51.15, 51.25, 51.39, 52.13, 52.2, 52.61, 53.14,
+            53.53, 53.79, 53.87, 54.5, 54.56, 54.92, 55.12, 55.23, 55.31, 55.65,
+            55.75, 55.98, 56.34, 56.63, 56.92, 57.19, 57.71, 57.78, 58.04, 58.7,
+            59.04, 59.5, 59.69, 60.48, 60.69, 61.13, 61.31, 61.63, 62.6, 63.2,
+            63.28, 63.43, 64.27, 65.55, 65.72, 65.79, 65.87, 65.95, 66.25, 66.42
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:1955",
+      "context": "El laberinto de cortinas cuando el doctor busca a John Merrick en la feria",
+      "clip": "the-elephant-man-2956-3047",
+      "startsAtSeconds": 2956,
+      "loudness": "89879829778898368788784888888884877887878786877894225986898879484988997772676588789747778889788977687679896223759887498897202861287798778878695898878778883007679987689562279997322136989996879899579868988898878387468779988967886988886878888868888987889978877983159888888888687921497988897872982889889887886211229998687947746789799869969977879988841079699989977899963446998688899987594346988978596359878887888989844337999856988798588998888888889843697998759879997877858967589898843488779878898444489874698888789887987986987888898888988888968877897894438799676984388887986889975447979988999878888688978965544896898979988879778796326997788987699887969878778879888567698897898333889998697878798688897887888645888897688778598979898888998878686767858888878887378799898884972598889786869888888688886987978984357889842786788599888988898878887888798889844432188999788985997898889987777787888888988878875677898787476333250",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Al principio, cuando Anthony Hopkins está dirigiéndose hacia el lugar donde tú sabes que va a acabar encontrando a John Merrick, que está en la feria, están anunciando: «Pasen por aquí, señores, porque aquí hay una serie de fenómenos, de freaks y demás». Y la cámara se coloca a la espalda de Anthony Hopkins y empieza a moverse, un plano que hemos visto mil veces en el cine americano: empieza a seguir al personaje para que se encuentre con John Merrick. Pero la cantidad de giros que da Anthony Hopkins y que da la cámara por él no es natural; esos pasillos no existirían de manera lógica si no fuera porque David Lynch lo que está haciendo es meterte en un laberinto que va más allá del camino que está recorriendo ese doctor hacia John Merrick. Lo que te está diciendo es: vamos a meternos en un lugar donde no has estado nunca, ¿no? Ya estaba esa obsesión de las paredes móviles, que por eso llena sus paredes de cortinas, porque él decía que detrás de una cortina puede haber cualquier cosa, mientras que detrás de una pared hay un muro y eso te protege; si hay una cortina, no. Pues aquí igual: este personaje de Anthony Hopkins va moviéndose por una especie de cortinas y te va introduciendo, ya digo, en una de las películas más aparentemente lineales y más aparentemente cómodas de David Lynch, ¿no?",
+          "starts": [
+            0.4, 0.69, 3.18, 3.82, 4.11, 4.58, 5.32, 6.3, 6.57, 6.71, 7.05,
+            7.29, 7.45, 7.73, 7.83, 7.95, 8.01, 8.51, 9.07, 9.2, 9.47, 9.75,
+            9.85, 10.01, 10.09, 10.17, 11.08, 11.37, 12.91, 13.17, 13.29, 13.47,
+            13.88, 14.15, 14.43, 14.66, 14.87, 15.75, 15.83, 16.36, 16.43,
+            17.15, 17.27, 18.17, 18.23, 18.34, 18.71, 18.9, 19.57, 19.67, 19.77,
+            20.29, 20.42, 20.75, 21.35, 21.44, 21.83, 21.89, 22.47, 22.64,
+            22.88, 22.96, 23.13, 23.36, 23.56, 23.82, 23.9, 24.01, 24.23, 24.68,
+            24.92, 25.53, 26.17, 26.32, 26.79, 26.94, 27.83, 27.95, 28.29,
+            28.47, 28.73, 28.98, 29.29, 29.44, 29.89, 29.99, 30.99, 31.15,
+            31.34, 31.64, 32.21, 32.27, 32.4, 32.49, 32.59, 33.0, 33.18, 33.38,
+            33.56, 33.72, 34.81, 35.01, 35.53, 35.63, 37.22, 37.3, 37.66, 38.51,
+            38.65, 38.76, 39.04, 39.7, 39.95, 40.19, 40.27, 40.36, 40.51, 40.93,
+            42.2, 42.93, 43.03, 43.19, 43.63, 43.75, 43.84, 44.06, 44.68, 44.85,
+            45.2, 45.27, 45.52, 46.19, 46.39, 46.91, 47.19, 47.42, 48.03, 48.11,
+            48.19, 48.27, 48.49, 48.92, 50.08, 50.36, 51.2, 52.05, 52.17, 52.34,
+            52.63, 52.89, 53.07, 53.2, 53.54, 53.88, 57.76, 57.86, 58.86, 59.27,
+            59.77, 59.84, 60.76, 61.29, 62.01, 62.11, 62.24, 63.44, 63.67,
+            63.87, 64.26, 64.33, 65.01, 65.24, 65.36, 66.04, 66.14, 66.42,
+            66.48, 66.58, 67.62, 67.84, 68.03, 68.45, 68.58, 68.72, 68.85,
+            69.08, 69.14, 69.25, 72.34, 72.57, 72.73, 73.03, 73.15, 73.31,
+            73.42, 74.11, 74.29, 74.41, 74.54, 74.97, 75.35, 75.49, 75.75,
+            76.24, 76.77, 77.21, 77.28, 77.54, 77.95, 78.03, 78.64, 78.74,
+            78.84, 79.2, 79.28, 80.17, 80.26, 80.47, 80.95, 81.99, 82.13, 82.35,
+            82.42, 82.61, 82.67, 82.81, 84.02, 84.95, 86.52, 87.24, 87.33,
+            87.52, 88.26, 88.84, 89.68, 89.95, 90.29
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:1955",
+      "context": "El cínico tráiler de El hombre elefante que nunca muestra a John Merrick",
+      "clip": "the-elephant-man-3143-3209",
+      "startsAtSeconds": 3143,
+      "loudness": "8996898898776556987999788789689978766728576747567789898998469886889988488887487989998998487788886885442210198678997520198799877883211332139889975698889887888688789878898621344794100969987877998888889988844000098973188997200002998887579886889888898559978788988878499998733398879886977878688778888898998888868640797889997889789623988746788898889854388738868899877863588989868788988899775997555676988548899898889899789888877989878888896877888888878973243498988788686999841348998879978625212996887888878879698751009895879899789887499987887879778598869967897889873579889788888799686987889624198788886996798488989898977789687869988894985759898897751887886988587352216530",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Oye, ¿sabéis que una cosa que tiene muchísima mala hostia en esta película es el tráiler? No sé si lo habéis visto, pero si tú ves el tráiler, que yo lo he recuperado estos días, no te encuentras en ningún momento a John Merrick. Es más, te va contando el tráiler que te va a presentar una cosa absolutamente espectacular, que de verdad necesitas pagar dinero por ir a ver eso, que es exactamente la misma cantinela que te contaban los llamantes de las ferias, los callers, que son los que llevan al público adentro para que no vayas a la caseta de la mujer barbuda, sino que vengas a ver al hombre elefante. Hace el mismo tipo de artilugio de una forma yo creo que bastante cínica, porque lo están haciendo para que vayas a ver la película porque quieres saber qué es lo que hay ahí detrás de la cortina. Con lo cual, hasta cierto punto, el cinismo está casi insultando al espectador porque le está llamando consumidor de ese tipo de producto.",
+          "starts": [
+            0.02, 0.47, 1.81, 5.05, 5.23, 5.42, 5.51, 7.7, 8.39, 8.66, 9.02,
+            9.26, 9.44, 10.73, 11.06, 11.48, 11.91, 12.02, 12.13, 12.24, 12.31,
+            12.55, 13.82, 13.93, 14.06, 14.21, 14.8, 14.92, 15.36, 15.43, 15.51,
+            15.89, 15.95, 16.39, 16.66, 18.41, 18.51, 18.6, 18.98, 19.04, 19.25,
+            19.74, 19.83, 20.05, 20.91, 21.05, 21.54, 21.68, 22.62, 23.09, 23.2,
+            23.73, 23.86, 24.01, 24.08, 24.14, 24.86, 25.14, 25.41, 25.99,
+            27.15, 27.35, 27.45, 28.25, 29.0, 29.44, 29.81, 29.97, 30.08, 30.2,
+            30.34, 31.05, 31.12, 31.3, 31.82, 31.99, 33.77, 34.73, 35.1, 35.39,
+            37.17, 37.35, 37.72, 37.78, 37.93, 38.32, 38.46, 38.9, 39.04, 39.25,
+            39.37, 40.0, 40.24, 40.35, 40.69, 41.05, 41.2, 41.44, 41.5, 41.76,
+            41.82, 41.92, 42.34, 42.4, 42.48, 42.74, 43.18, 43.39, 43.45, 43.73,
+            43.8, 43.91, 44.02, 44.25, 45.24, 45.48, 45.57, 46.02, 46.45, 47.47,
+            49.02, 49.08, 49.2, 49.46, 49.58, 49.74, 49.84, 50.22, 50.98, 51.56,
+            51.72, 51.93, 52.29, 52.48, 52.84, 53.12, 53.18, 53.26, 53.37,
+            53.78, 54.11, 54.54, 54.89, 55.02, 55.12, 55.21, 55.34, 55.55,
+            56.06, 56.38, 56.44, 56.51, 56.95, 57.06, 57.16, 57.35, 57.59,
+            57.93, 58.73, 58.96, 59.4, 60.22, 60.45, 61.01, 61.09, 61.65, 61.93,
+            62.0, 62.21, 63.3, 64.4, 64.49, 64.68, 65.03, 65.21
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:793",
+      "context": "Por qué el horror de Terciopelo azul inquieta más en un pueblo idílico",
+      "clip": "blue-velvet-2856-2941",
+      "startsAtSeconds": 2856,
+      "loudness": "776989887488887685776988882677878587765000106934662489983887877775887666575998877777767687888661177887998523489689988875898889987748888767869877888956466269988888888788987888887776876200006888876666987766568877886788548865869776677888788888887877887689968741634898778521089888876651126665897678777874311488988855108999998999989989788875287887989888996778999878989999889898899899997879999999952288989999898978877988887877888888878899898841067879888788888887888889986778788788789979998777878989887577888677878874012436641130122799999987889888988499888988689898886777777676769998779898899799796288978887988899977988888574988868797543189987847776799899879872139989888788788898753249797878888758987788787594768998698687888883995259897988788698688896877776766778888684988778718768878887777661221686089889887888877898761100585997788386888789968886995100000",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "text": "El pueblo de Blue Velvet es un pueblo donde no pasa nada. Entonces, lo que te enajena, lo que te intranquiliza, es que pase eso en un pueblo idílico, no en Nueva Jersey o en un barrio de Nueva York horrible, en un sitio duro; eso es lo que le da esa dimensión de extrañeza, de agobio incluso.",
+          "starts": [
+            0.18, 0.26, 1.56, 2.07, 2.21, 2.72, 2.81, 2.91, 3.05, 3.19, 3.3,
+            3.62, 4.47, 7.03, 7.11, 7.2, 7.3, 8.38, 8.47, 8.56, 8.66, 9.71,
+            9.82, 9.85, 9.87, 9.9, 10.02, 10.14, 10.68, 11.21, 11.5, 13.06,
+            14.62, 15.47, 15.61, 15.99, 16.13, 16.4, 16.57, 16.75, 17.84, 20.85,
+            20.98, 21.22, 21.81, 22.47, 23.24, 24.02, 24.11, 24.57, 24.65,
+            24.94, 25.1, 28.66, 28.72, 30.39, 30.46, 30.8
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Luego lo hace rimar con Twin Peaks también, porque es exactamente ese lugar idílico, ese pueblo maderero que decía antes Rodrigo, donde las niñas se prostituyen para conseguir cocaína, todo el mundo está aliado con todo el mundo, allí no hay nadie fiel a su pareja, la gente se mata y se tira en bolsas al río.",
+          "starts": [
+            31.59, 31.87, 31.99, 32.26, 32.53, 32.68, 32.87, 33.11, 33.75,
+            34.37, 34.54, 36.05, 36.31, 36.58, 37.05, 37.2, 37.49, 38.04, 38.19,
+            38.42, 38.64, 39.61, 40.7, 41.07, 41.52, 41.61, 42.28, 42.44, 42.77,
+            44.25, 44.42, 44.48, 44.7, 45.04, 45.37, 45.52, 45.7, 45.76, 46.28,
+            46.63, 46.76, 46.87, 47.15, 47.36, 47.42, 47.54, 48.33, 48.5, 48.75,
+            48.87, 49.28, 49.47, 49.68, 49.88, 50.01, 50.37, 50.6
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "De alguna manera, eso es lo que sucede en los pueblos normales en gran medida. Y de eso te está hablando: detrás de toda sonrisa perfecta hay una historia no contada, y él lo que hace es contarla. Tal y como dice Javi, le interesa mucho más hacerlo ahí que en callejones oscuros de Manhattan, que da la impresión de ser los hábitats adecuados precisamente para este tipo de historias. Él te cuenta que esto puede suceder perfectamente en Miranda de Ebro, y ubica su historia en Miranda de Ebro y te hace tener acceso a una historia impensada.",
+          "starts": [
+            52.69, 52.75, 52.97, 53.43, 53.53, 53.6, 53.69, 53.79, 54.13, 54.21,
+            54.34, 54.71, 55.28, 55.42, 55.58, 57.21, 57.37, 57.44, 57.6, 57.7,
+            57.88, 58.42, 58.88, 59.23, 59.5, 60.09, 60.86, 61.09, 61.58, 62.08,
+            62.22, 63.14, 63.24, 63.31, 63.4, 63.49, 63.63, 63.71, 64.27, 64.43,
+            64.49, 64.73, 64.92, 65.6, 65.69, 66.16, 66.49, 66.69, 67.09, 67.63,
+            67.75, 67.85, 68.64, 69.37, 69.65, 70.4, 70.55, 70.86, 70.99, 71.56,
+            71.63, 72.65, 72.9, 73.35, 73.85, 74.32, 74.46, 74.6, 74.85, 74.91,
+            75.38, 75.46, 75.56, 75.72, 75.88, 76.1, 76.43, 76.98, 77.62, 77.74,
+            78.11, 78.19, 79.31, 79.55, 79.89, 80.0, 80.31, 80.45, 80.82, 80.93,
+            81.67, 81.77, 82.01, 82.23, 82.43, 82.88, 82.96, 83.09, 83.61
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:793",
+      "context": "La oreja cortada de Terciopelo azul y el homenaje a Buñuel",
+      "clip": "blue-velvet-4215-4274",
+      "startsAtSeconds": 4215,
+      "loudness": "989989977659978877866776777766999887898855756445899988888979888886878787988774215787888697867874995336887786699873899887987899888968868898698862110487752122221599898878698888686101987831187896997787677673322222299964364149978898569879887867779877888555311079998887788889977688896988778889878987788786111687898897888889979878877222111227998888998898697987988886988334545544887988987887889888898887888888888862388888697877888887887347988968778888878876288986887787788997787899889877777676889876898887886678987687876416547777757755763798778998977899988878888888867868978688788734589888899987562",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Es apasionante esta película, sobre todo por esa condición órfica de descenso a los infiernos como Orfeo. Nuestro protagonista, Kyle MacLachlan, es una persona inocente pero que casi desea dejar de serlo, ¿no? Tiene necesidad de dejar de aburrirse porque vive en ese pueblo completamente donde no pasa absolutamente nada teóricamente. Pero desde el momento en el que encuentra esa oreja cortada, que yo siempre había creído que era un homenaje a Buñuel, si ahora me dices tú, Rodrigo, que David Lynch dice que jamás ha visto a Buñuel, pues yo tendría que decir que miente.",
+          "starts": [
+            0.02, 0.2, 1.34, 1.54, 2.97, 3.21, 4.86, 4.95, 5.1, 5.85, 6.6, 6.78,
+            8.4, 8.49, 8.64, 9.18, 9.41, 10.58, 11.44, 12.36, 12.89, 13.43,
+            13.54, 13.68, 16.98, 17.99, 18.19, 18.72, 18.95, 19.43, 19.72, 19.8,
+            20.15, 21.13, 22.09, 23.07, 23.16, 23.41, 23.47, 24.35, 27.42,
+            27.52, 27.61, 27.78, 28.19, 30.43, 30.61, 30.79, 31.07, 31.66, 31.9,
+            33.61, 33.76, 33.86, 33.95, 34.26, 34.34, 34.48, 34.7, 35.26, 35.45,
+            35.77, 37.21, 37.41, 37.59, 37.82, 37.99, 38.32, 38.61, 38.68,
+            38.79, 39.18, 39.24, 39.54, 39.67, 39.8, 39.88, 40.09, 40.21, 40.89,
+            41.01, 41.22, 41.53, 41.78, 41.9, 42.35, 42.42, 43.17, 43.26, 43.62,
+            43.81, 43.88, 44.11, 44.21, 44.48, 44.62
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Él lo dice en el libro este que ha sacado, Atrapa el pez dorado: sí nombra a Buñuel y nombra ese homenaje. Lo ha podido poner a posteriori, ¿no? Pero sí habla de esa mano llena de hormigas que aparece en Un perro andaluz de Buñuel.",
+          "starts": [
+            45.13, 45.31, 45.44, 45.75, 45.91, 46.37, 46.69, 47.03, 47.3, 47.38,
+            47.74, 48.02, 48.37, 48.72, 49.0, 49.27, 49.58, 49.64, 50.05, 50.13,
+            50.57, 50.82, 51.76, 51.89, 51.95, 52.3, 52.73, 52.86, 53.44, 53.55,
+            53.72, 53.9, 54.43, 54.51, 54.72, 55.05, 55.33, 55.41, 55.92, 56.01,
+            56.49, 56.58, 56.75, 56.97, 58.0, 58.08
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:1018",
+      "context": "Por qué intentar explicar racionalmente Mulholland Drive es trivializarla",
+      "clip": "mulholland-drive-2473-2539",
+      "startsAtSeconds": 2473,
+      "loudness": "889887788899866886888789988555448878699987767646668865598678498967989978844258647749888679677798797878788988889849884537779986778964359888997558798875433899886378898887246897879888995867898489876987975899989678988978622123499988698774020100003988988879887588688798978888868873333448879998887988978488998776789877621389697889878888877868589988789687521787868888797986232117884998799875398488988997878875997888878969678777433177959769888687888877877885530110233579998568842825221010399979888687863220222786898733567878889684888689879848998868898765544767879988878779898879888886322210778888676989787999978958873268876899997766668898887788897776679998987764676530",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Mulholland Drive es verdad que es una de esas pelis que todo el mundo dice: a ver si la explicáis. Y creo que la explicación que ha dado Juan es lógica, o sea, es una película que hay que desandar una vez vista, ¿no? Esa sería, yo creo, la explicación más simplona del mundo.",
+          "starts": [
+            0.02, 0.3, 0.59, 0.73, 0.95, 1.02, 1.12, 1.24, 1.3, 1.48, 1.77,
+            1.87, 2.02, 2.09, 2.33, 3.18, 3.28, 3.37, 3.5, 3.57, 5.92, 6.0,
+            6.23, 6.32, 6.39, 6.78, 6.85, 6.92, 7.04, 8.76, 8.9, 9.12, 9.2, 9.3,
+            9.39, 9.5, 9.82, 9.92, 9.98, 10.14, 10.66, 10.85, 11.01, 11.41,
+            11.92, 12.1, 12.63, 12.72, 12.87, 13.41, 13.9, 14.28, 15.36, 15.49
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Precisamente lo que quería decirles es que, en mi opinión, explicar el cine de Lynch en gran medida es trivializarlo y banalizarlo. Tratar de encontrar la explicación detrás de determinadas opciones, en el fondo, además de ser un ejercicio fútil, es un ejercicio contraproducente, incluso si esa explicación fuera real, porque todos los deberes a los que te obliga la película son infinitamente más fascinantes que cualquier tipo de conclusión racionalizadora. Ser raro es fácil. Ser raro solamente es hacer rarezas: elegir personajes vestidos de forma estrafalaria que miran a la pared durante 25 minutos seguidos mientras explotan cartones de leche y suena música renacentista al doble de revolución.",
+          "starts": [
+            16.06, 16.47, 16.56, 17.08, 17.31, 17.4, 17.49, 17.59, 17.7, 17.82,
+            18.31, 18.83, 18.93, 19.48, 19.69, 20.13, 20.22, 20.4, 20.68, 20.77,
+            22.31, 22.5, 24.39, 24.73, 24.8, 25.24, 25.37, 26.05, 26.36, 26.42,
+            27.02, 28.11, 28.21, 28.29, 28.69, 28.93, 28.99, 29.18, 29.34,
+            30.65, 31.64, 31.89, 31.98, 32.45, 33.73, 34.21, 34.45, 35.39, 36.0,
+            36.28, 37.15, 37.41, 37.71, 37.88, 38.49, 38.58, 38.73, 38.87,
+            39.02, 39.42, 39.54, 40.08, 40.32, 41.05, 41.28, 42.45, 42.53,
+            42.91, 43.22, 43.55, 44.14, 46.01, 46.26, 46.71, 47.04, 48.05,
+            48.23, 48.41, 48.76, 48.85, 49.11, 50.16, 51.25, 52.0, 52.43, 52.49,
+            52.81, 53.82, 53.96, 55.09, 55.19, 55.3, 55.68, 56.0, 56.55, 57.08,
+            58.41, 58.9, 59.45, 60.16, 60.24, 61.05, 61.38, 62.55, 62.99, 64.1,
+            64.41, 64.65, 64.76
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:1018",
+      "context": "Cómo el origen televisivo de Mulholland Drive condiciona su acabado visual",
+      "clip": "mulholland-drive-6898-6983",
+      "startsAtSeconds": 6898,
+      "loudness": "8887989988889897789888687549889888877887899445566688886988787889889887877889887858887898388888877688998898857779996268988887867779597489869789888878888878887873332798896598898987867979998896888988789875867867868878377878877868578867776668788888749988888767886887888787779779965667998889968988748987778788858988886666988888969887788986668799778888897444798889999986888898987979978989886898857899988767898756666999798899787979999988676987333326998679888986898959988798989888888978888777888743444899887887899878968633349698869888528989839853333999689899887998422878879888998789878985685857588686658998888899969858959888755443889897699997898888879888998888888643348889797989996996878879768887999533459878888888797875222798979788898579877795633887898658978998887788888498877565798988778999888889989874445997998789877599876888587584447988867777654446520",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Bueno, tiene que ver también con que él quería hacer una serie de televisión y los ejecutivos dijeron que no. Y entonces lo que había rodado lo alargó y lo convirtió en otra cosa.",
+          "starts": [
+            0.02, 0.35, 0.51, 0.6, 0.69, 0.88, 1.01, 1.11, 1.21, 1.44, 1.61,
+            1.75, 1.95, 2.02, 2.69, 2.76, 2.94, 3.61, 3.95, 4.06, 5.04, 5.22,
+            5.93, 6.02, 6.14, 6.48, 6.98, 7.15, 7.65, 7.71, 7.8, 8.14, 8.2, 8.4
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Lo adaptó a una película.",
+          "starts": [8.59, 8.66, 10.31, 10.38, 10.51]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Y uno se da cuenta de que los presupuestos son los propios de la televisión en ese momento, cuando formalmente las series no tenían el acabado de, qué sé yo, True Detective, no era ese momento. Entonces uno percibe la velocidad y el descuido, incluso en términos fotográficos, que no percibe en Lost Highway, que es una película formalmente cautivadora y definitiva. Y es verdad que en gran medida es una especie de secuela o de segunda oportunidad de las obsesiones que inició en Lost Highway. Estoy de acuerdo en que es una película absolutamente fascinante, llena de méritos, llena de aciertos, y que en el fondo demuestra que lo fundamental es la mirada, que lo fundamental es tener una determinada visión, la perspectiva: aun con determinadas carestías formales, es capaz, simplemente por tener ese sintonizador que no tiene nadie, de llevarte a un universo fascinante y cautivador. Pero también es la demostración de que la parte formal no es gratuita, no es simplemente un envoltorio técnico, sino que cuando se consigue una sintonía plena en el qué y el cómo es cuando se consigue golpear con la mayor fuerza posible.",
+          "starts": [
+            11.04, 11.18, 11.57, 11.86, 11.96, 12.28, 12.34, 12.43, 12.56,
+            13.37, 13.57, 13.71, 14.11, 14.17, 14.28, 15.02, 15.14, 15.34,
+            16.34, 16.81, 18.05, 18.26, 18.68, 18.92, 19.46, 19.56, 20.21,
+            20.33, 20.54, 20.7, 20.9, 21.09, 25.89, 26.01, 26.1, 26.27, 26.67,
+            26.97, 27.09, 27.94, 28.13, 28.78, 28.93, 29.13, 29.84, 30.14, 30.2,
+            30.54, 31.54, 31.64, 31.75, 32.1, 32.22, 32.34, 32.79, 32.91, 33.01,
+            33.59, 34.02, 35.4, 36.43, 36.55, 37.23, 37.34, 37.47, 37.7, 37.77,
+            37.84, 37.97, 38.2, 38.27, 38.35, 38.7, 38.86, 39.41, 40.89, 41.16,
+            41.91, 42.61, 42.68, 42.9, 44.17, 44.64, 45.41, 45.66, 45.9, 46.42,
+            46.63, 46.69, 46.83, 46.98, 47.05, 47.16, 47.25, 47.56, 48.08,
+            49.36, 49.63, 49.82, 50.31, 50.54, 50.6, 51.6, 51.72, 51.87, 52.0,
+            52.12, 52.88, 54.12, 54.23, 54.35, 54.95, 55.06, 55.15, 55.87,
+            55.96, 56.04, 56.49, 56.57, 56.78, 56.93, 57.47, 58.03, 58.21,
+            59.44, 59.77, 60.0, 60.56, 61.13, 62.25, 62.39, 62.79, 63.47, 63.65,
+            63.88, 64.08, 64.76, 64.86, 64.98, 65.19, 66.03, 66.11, 66.69,
+            66.76, 66.86, 67.5, 68.38, 68.47, 69.58, 69.77, 70.14, 70.25, 70.36,
+            71.62, 71.69, 71.81, 71.93, 72.25, 72.87, 73.02, 73.13, 73.9, 74.06,
+            74.93, 75.38, 75.47, 76.36, 77.19, 77.45, 77.57, 77.8, 77.92, 78.28,
+            78.41, 79.06, 79.88, 80.01, 80.15, 80.35, 80.46, 80.57, 81.03,
+            81.14, 81.34, 81.46, 81.85, 82.81, 82.97, 83.05, 83.32, 83.62
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:841",
+      "context": "Cómo llegó David Lynch a dirigir Dune y por qué se mutiló su montaje",
+      "clip": "dune-3333-3421",
+      "startsAtSeconds": 3332,
+      "loudness": "899979788567668898887688888878898598797573236543897988878788858788798988985466898687898686864357869887688888776778885988879889877874469989869985422249988876568688888577699758989888788879886487979844331399988788777768766567677767778987769898858787668733688898878688687599876599988887968888788868989887989887888857887323343598838886888875868876884995887889898888968789877776973344224398989879987751799998698859898968879768896988675577787895972121018979886887789885865877788788887898752224979987997888987788887898677689877787767787336558998877988688886898887888987988887878788798877887888664579899888789886248888888979888722554435345665999887734546298999879887888698788887888878787858898798889887887888888874221298799889888853897988789887997988599889988388862797888887987889958868883544899888878997869899689962311978898879687797443464997898898688878898848888899998789988998789868987545531577640",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "A mí me gusta mucho Dune, a pesar de que el propio Lynch la detesta. Lynch fue uno de los directores en los que se pensó para hacer la tercera de Star Wars, para hacer El retorno del Jedi, junto a Paul Verhoeven también. Y la cosa no prosperó, pero de alguna manera se le ofreció esa otra space opera que podía ser interesante, basada en la multivendida obra de Frank Herbert. Efectivamente, la producción fue muy compleja. Todo el mundo conoce la historia previa y, si no, puede ver un documental estupendo sobre cuando Jodorowsky fue el director elegido para llevarla adelante y cómo todo eso se frustró. Y sin embargo, con Lynch salió adelante. Él nunca sintió que pudiera hacer lo que de verdad quería hacer, sobre todo a partir del montaje, en el que sintió que todo estaba mutilado. Por otro lado, si ruedas una película de ocho horas, no te puede sorprender que alguien te lo mutile; ya me sorprende qué tipo de guion estás filmando, que debe tener 750 páginas, para que a alguien le sorprenda que la película quede larga.",
+          "starts": [
+            0.02, 0.08, 0.14, 0.27, 1.41, 1.76, 2.21, 2.29, 2.6, 2.67, 2.76,
+            2.83, 3.14, 3.4, 3.5, 4.83, 5.08, 5.19, 5.33, 5.4, 5.56, 5.95, 6.01,
+            6.15, 6.29, 6.46, 6.84, 7.01, 7.82, 8.15, 8.6, 8.68, 8.93, 9.54,
+            9.68, 9.92, 10.15, 10.62, 11.31, 11.71, 11.92, 12.21, 12.5, 12.79,
+            14.89, 15.74, 15.92, 16.18, 16.67, 17.31, 17.45, 17.51, 17.73,
+            17.97, 18.08, 18.14, 18.48, 18.55, 18.84, 19.22, 20.21, 20.29,
+            20.53, 20.69, 21.33, 21.64, 21.76, 21.99, 23.58, 23.92, 24.15,
+            24.38, 25.3, 26.2, 26.43, 27.39, 27.83, 27.96, 28.43, 28.56, 28.62,
+            28.8, 29.09, 29.16, 29.54, 29.81, 29.87, 29.99, 30.09, 30.28, 30.35,
+            30.45, 30.94, 32.02, 32.58, 33.14, 33.7, 33.88, 33.99, 34.49, 35.03,
+            35.17, 35.64, 36.06, 36.12, 36.36, 36.56, 36.72, 36.85, 38.19, 38.3,
+            38.49, 38.84, 39.09, 39.59, 40.26, 40.77, 40.85, 41.15, 41.71,
+            41.83, 42.16, 42.43, 42.59, 43.02, 43.14, 43.39, 43.67, 44.55,
+            44.85, 45.02, 45.08, 45.42, 45.54, 45.99, 46.07, 46.14, 46.32,
+            46.75, 48.59, 48.7, 48.93, 49.43, 49.58, 49.73, 49.95, 50.09, 50.45,
+            50.58, 51.03, 51.14, 51.42, 51.74, 51.83, 51.93, 52.16, 53.33, 53.4,
+            53.63, 53.71, 53.8, 54.36, 54.51, 54.64, 55.13, 55.25, 55.58, 55.77,
+            55.96, 56.24, 56.66, 56.75, 56.82, 57.01, 58.1, 58.96, 59.1, 59.15,
+            59.2, 60.5, 60.59, 60.92, 60.99, 61.05, 61.33, 61.56
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Ahí hubiera rugido la trompeta, para darse cuenta cuando se estaba pasando de tiempo.",
+          "starts": [
+            62.76, 63.96, 65.16, 65.35, 65.45, 66.05, 66.19, 66.4, 66.61, 66.76,
+            66.86, 67.09, 67.44, 67.51
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Y sin embargo, no sé cuál es la experiencia si no has leído la novela, pero si has leído la novela y ya tienes en tu mente todo ese esqueleto previo y orgánico que define toda su trama, de alguna manera se convierte en una adaptación particularmente ejemplar, que personalmente disfruto mucho cada vez que la veo. Y la he revisitado hace no demasiado y he vuelto a disfrutar.",
+          "starts": [
+            67.99, 68.05, 68.17, 68.46, 68.72, 68.86, 69.01, 69.08, 69.15,
+            69.52, 69.63, 69.72, 69.83, 69.98, 70.1, 70.92, 71.1, 71.29, 71.44,
+            71.64, 71.74, 72.28, 72.36, 72.51, 72.82, 72.95, 73.08, 73.44,
+            73.68, 74.0, 75.09, 75.6, 75.94, 76.44, 76.56, 76.89, 77.18, 77.52,
+            78.34, 78.41, 78.62, 78.85, 79.0, 79.66, 79.8, 79.93, 81.0, 81.87,
+            83.07, 83.26, 83.91, 84.31, 84.62, 84.85, 85.06, 85.17, 85.32,
+            85.53, 85.62, 85.78, 85.9, 86.41, 86.63, 86.84, 87.47, 87.57, 87.63,
+            87.86, 87.94
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:841",
+      "context": "La pelea entre David Lynch y Dino de Laurentiis por la luz de Dune",
+      "clip": "dune-3421-3483",
+      "startsAtSeconds": 3421,
+      "loudness": "7878557898898788885367877787855536588489888775688888847855466214777767998968776568998542444678778567575334388785698988855898867978788688888866867798787778879887767554566778677786778876767687887876998898778899999898676887877699777868867878777768878989789878788798999878668978669767489899898998999789899888879749589989987859988888888888977878838828788878676889886877889888877877740571874887889878988745435566899888874777489688998959898850016887288989799798687888767996877879732188787978889889798789798787997748897888688886748877884489888798649638863334997784878778877444599999889989888999889989889979987888877533343688965988630",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "Yo creo que sufrió mucho David Lynch rodando esta película, porque él quería hacer una película oscura y Dino de Laurentiis decía: «¡Luz, más luz!». Quería que todos los planos estuvieran mucho más iluminados, y él sufría mucho porque decía: «No, yo quiero rodarlo así». «Pero esto es una superproducción, me estoy dejando la pasta», decía Dino de Laurentiis.",
+          "starts": [
+            0.02, 0.13, 0.23, 0.5, 0.85, 1.35, 1.61, 2.0, 2.33, 2.48, 3.53,
+            4.57, 4.7, 4.82, 4.93, 5.02, 5.27, 6.4, 7.07, 7.75, 8.42, 9.09,
+            9.49, 9.85, 10.1, 12.04, 12.36, 12.64, 12.77, 12.9, 13.04, 13.26,
+            13.46, 13.6, 14.11, 14.24, 14.31, 14.71, 14.96, 15.14, 15.31, 15.4,
+            15.5, 15.69, 16.04, 16.6, 16.69, 16.85, 16.92, 17.05, 17.64, 17.71,
+            17.87, 18.16, 18.22, 18.6, 18.86, 19.12, 19.19
+          ]
+        },
+        {
+          "host": null,
+          "text": "Se tiene que ver que hay dinero.",
+          "starts": [20.2, 20.37, 20.52, 20.63, 20.79, 20.89, 21.01]
+        },
+        {
+          "host": "javier-cansado",
+          "text": "Tiene que verse que tenemos unos decorados muy chachis, decía Dino de Laurentiis.",
+          "starts": [
+            21.44, 21.66, 21.78, 22.15, 22.45, 22.73, 22.91, 23.36, 23.64,
+            25.17, 25.4, 25.63, 25.71
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Y sin embargo, es una película que va contra lo comercial en muchos aspectos: desde la elección del protagonista, Kyle MacLachlan, que no es precisamente a priori el héroe arquetípico que uno desearía, a tantísimas elecciones que tienen que ver con el cast o con el maquillaje. Por ejemplo, la imagen que casi más recuerda a cualquiera, aunque solamente haya visto el tráiler, es precisamente ese emperador deforme, lleno de pústulas...",
+          "starts": [
+            28.16, 28.24, 28.37, 28.61, 28.71, 28.82, 29.22, 29.4, 29.51, 29.75,
+            29.84, 30.26, 30.44, 30.72, 31.37, 31.51, 31.66, 32.24, 32.37,
+            32.81, 33.26, 33.7, 33.82, 34.0, 34.21, 35.32, 35.42, 36.06, 36.43,
+            37.97, 38.7, 38.82, 39.14, 41.53, 41.87, 42.63, 44.31, 44.4, 44.6,
+            44.71, 44.83, 44.99, 45.13, 45.52, 45.6, 45.81, 45.96, 46.68, 46.83,
+            47.62, 47.68, 47.97, 48.05, 48.32, 48.5, 48.8, 48.86, 49.18, 49.4,
+            49.73, 49.89, 50.07, 50.14, 50.5, 50.61, 51.11, 51.31, 52.01, 53.02,
+            53.57, 53.99
+          ]
+        },
+        {
+          "host": null,
+          "text": "Al que iluminarlo no ayudaba, claro.",
+          "starts": [55.13, 55.28, 55.59, 57.03, 58.91, 59.34]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "El navegante era. El navegante, sí.",
+          "starts": [60.05, 60.22, 60.55, 61.34, 61.4, 61.82]
+        }
+      ]
+    },
+    {
+      "title": "movie:841",
+      "context": "Cómo el trauma de Dune llevó a Lynch a exigir control creativo total",
+      "clip": "dune-3943-3998",
+      "startsAtSeconds": 3943,
+      "loudness": "898887998888898788987888863222089877898887888885787889887637887314888888888589599741696888877897578789788767411005998898978789869888788976978642221167999889827998794068887899787676787766878586652689988875896776967738968987888899884888886586522208979898888566783973287987279884789487888685868654398998799726889777679898989598878788798699886338998988586998867884784984986999877765344699688865999877999998888988758766689888874544333999997942898668636999686868786874448998897698697488655356999786888788887858898788796687489698876588597677887645766465555898854",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Al margen de que a unos les guste más y a otros les guste menos, la experiencia es decisiva en la carrera de Lynch porque es el momento en que decide que, de forma innegociable, a partir de ese momento solamente va a trabajar con absoluto control creativo, y que no va a aceptar nunca nada que no implique absoluto control creativo, aunque tenga que reducir los presupuestos o aunque tenga que llegar a mucha menos gente. Él, al fin y al cabo, es un artista total, es un artista plástico, insisto, que tiene una visión del arte que tiene que ver con la comunicación entre su obra y el número que sea de personas dispuestas a acceder a ese mundo, sea este número largo o pequeño. Y precisamente es después cuando hace la que, en mi opinión, es su mejor película, que no existiría si no como reacción a Dune, que es Terciopelo azul.",
+          "starts": [
+            0.02, 0.13, 0.43, 0.51, 0.63, 0.69, 0.93, 1.08, 1.34, 1.49, 1.55,
+            1.61, 1.8, 1.94, 2.21, 3.11, 3.45, 3.91, 4.05, 4.79, 4.9, 4.99,
+            5.89, 6.05, 6.56, 6.79, 6.92, 7.01, 7.39, 7.51, 7.69, 8.46, 8.56,
+            8.63, 8.92, 9.71, 9.78, 10.11, 10.18, 10.34, 11.28, 11.82, 11.88,
+            11.94, 12.36, 12.57, 13.18, 13.69, 14.87, 14.94, 15.07, 15.2, 15.26,
+            15.4, 15.84, 16.64, 17.04, 17.22, 17.32, 17.82, 18.54, 18.91, 19.55,
+            19.77, 19.98, 20.15, 20.51, 20.67, 21.85, 21.92, 22.13, 22.37,
+            22.47, 22.76, 22.84, 23.31, 23.7, 24.16, 24.63, 24.7, 24.86, 24.93,
+            25.01, 25.14, 25.25, 25.66, 26.5, 27.09, 27.22, 27.28, 27.67, 28.33,
+            29.51, 29.6, 29.76, 29.92, 30.66, 30.8, 31.2, 31.32, 31.53, 31.66,
+            31.79, 31.95, 32.1, 32.93, 33.22, 33.41, 34.1, 34.27, 34.45, 34.79,
+            34.95, 35.29, 35.37, 36.05, 36.72, 36.78, 37.16, 37.22, 37.41,
+            38.09, 38.33, 39.66, 39.97, 40.33, 41.76, 42.9, 42.99, 43.85, 44.03,
+            44.65, 44.9, 45.27, 45.4, 46.57, 46.63, 46.71, 46.87, 47.03, 47.28,
+            47.82, 48.56, 48.67, 48.81, 50.17, 50.38, 50.66, 51.07, 51.59, 52.1,
+            52.62, 52.71, 52.84, 53.97
+          ]
+        }
+      ]
+    },
+    {
+      "title": "show:1920",
+      "context": "Cómo Twin Peaks, Expediente X, Los Soprano y Lost cambiaron la televisión",
+      "clip": "twin-peaks-3809-3880",
+      "startsAtSeconds": 3808,
+      "loudness": "988898758897878976767879879988348998877769842989788742237865157998797266999888798879888899678987778878897858778888888879853189898988898788888758888897778877777223522499878888888888899762787974334567788999641399979735888969875678789986889962288898888888885979788888877888887888786102886887797677746998887110001000329877885998788887888871110179789789871897997898888899896895227679878563122132456996678989788889898887998875987778998889844543895865446688786998988898887889797698599898888888978596969877876149886616999769488999868889778888898876895100132279843752999879866589898879878548889885799879886200279853897889887679997879873000869844875101399987400026432799896865333798898851219962178888867564588999886568988867675856540",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Hoy en día es muy fácil ver, en esta tercera edad dorada de la televisión, dónde está el nuevo talento o donde de verdad está lo que la gente quiere ver, ¿no? Con estas series de televisión que están llegando a sitios donde el cine no toca, donde no puede tocar, ¿no? Pero eso se lo debemos en gran medida a David Lynch, porque en los años noventa, antes de que apareciera o que se hiciera mundialmente famosa Twin Peaks, las series de televisión eran Colombo o Se ha escrito un crimen, que duró hasta 1993.",
+          "starts": [
+            0.02, 0.24, 0.37, 0.59, 0.98, 1.12, 1.51, 2.1, 2.19, 2.4, 2.78,
+            3.18, 3.57, 3.63, 3.75, 6.28, 6.5, 7.16, 7.3, 7.52, 8.01, 8.1, 8.51,
+            8.61, 9.06, 9.36, 9.47, 9.65, 9.77, 10.04, 10.27, 10.45, 10.63,
+            10.87, 11.18, 11.49, 11.57, 12.42, 12.52, 12.84, 13.53, 13.63,
+            13.99, 14.13, 14.21, 14.49, 14.61, 14.88, 15.07, 15.17, 15.37,
+            15.74, 16.65, 16.78, 16.94, 17.04, 17.13, 17.44, 17.56, 17.7, 17.97,
+            18.06, 18.2, 18.65, 19.55, 19.86, 20.07, 20.79, 21.57, 21.9, 21.99,
+            22.54, 23.21, 23.28, 23.36, 23.47, 24.11, 24.76, 25.45, 25.65,
+            31.75, 31.99, 32.36, 32.43, 32.67, 32.92, 33.45, 33.99, 34.11,
+            34.17, 34.43, 34.52, 34.95, 35.37, 35.55, 36.24
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Y se hizo corta.",
+          "starts": [37.58, 37.64, 37.77, 37.94]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Una serie que era de una jubilada que visitaba a alguien que inevitablemente moría. Expediente X, la serie de Chris Carter, existe también en buena medida gracias a que Twin Peaks crea o genera las condiciones necesarias para su aparición. Todas las series de televisión que tenemos ahora vienen dadas de tres fenómenos muy localizados, que son Twin Peaks, Expediente X, Los Soprano y Lost. He dicho tres y eran cuatro, a lo mejor, como los mosqueteros.",
+          "starts": [
+            39.87, 40.02, 40.24, 40.33, 40.45, 40.51, 40.63, 41.08, 41.17,
+            41.57, 41.63, 41.94, 42.13, 42.92, 45.05, 45.64, 45.95, 46.06, 46.3,
+            46.38, 46.61, 46.98, 47.58, 48.0, 48.15, 48.34, 48.8, 49.21, 49.32,
+            50.29, 50.49, 50.95, 51.68, 51.79, 52.2, 52.35, 52.85, 53.4, 53.59,
+            53.7, 55.77, 56.21, 56.74, 57.1, 57.17, 57.71, 58.06, 58.39, 58.91,
+            59.33, 60.22, 60.61, 60.89, 61.65, 61.94, 63.02, 63.1, 64.33, 64.5,
+            65.73, 66.16, 66.63, 67.1, 67.99, 68.06, 68.51, 68.58, 68.77, 68.99,
+            69.05, 69.18, 69.74, 69.82, 69.9, 70.72, 70.93, 71.1
+          ]
+        }
+      ]
+    },
+    {
+      "title": "show:1920",
+      "context": "Cómo nació Twin Peaks y el fenómeno histórico de su estreno",
+      "clip": "twin-peaks-5789-5863",
+      "startsAtSeconds": 5789,
+      "loudness": "998403899989888889787887846324287787985985989899795888759988888788786579565345547799989996688897575864499898899545987599998899857999997888877986987788698797966698999754489999885468988888688989759988696898988859986869887678888798886459888887988789988879864488999998888888698996888885455996347889988898855443889688968637858875776668898998898867866689885867887687868876877898786887774778878875679698887999988979898898898587788899887776887899788673898859868978867654898877657667766669789999797986889986544288878968877985678888888877598698895779678988798433436999798987887595635499988849887878888799888688798889978888896877896889998987864424987689899889888888789888998778888988598997887988878888788878776886778867587788778889887778987888778895554388645",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Estamos hablando de que teníamos un scope gigantesco en el cine y de repente alguien cae en la cuenta: David Lynch dice, junto con Mark Frost, que había sido el creador también de Canción triste de Hill Street: \"Contemos una historia que esté basada en los personajes, en un espacio muy grande y en el que todas las acciones de los personajes tengan importancia y peso final en la trama, y que vayamos desarrollando poquito a poco los personajes\". Y nadie le dijo que no, y gracias a eso pues tenemos Twin Peaks.",
+          "starts": [
+            0.59, 0.89, 1.15, 1.21, 1.28, 1.66, 1.74, 2.07, 3.55, 3.67, 3.79,
+            4.2, 4.34, 4.46, 5.13, 5.61, 5.72, 5.79, 5.89, 6.38, 6.62, 7.09,
+            8.25, 8.57, 10.54, 10.82, 11.8, 11.89, 12.21, 12.83, 13.03, 13.44,
+            13.84, 13.9, 14.34, 14.67, 14.84, 15.0, 15.99, 16.94, 17.1, 17.85,
+            17.93, 18.14, 18.48, 18.55, 18.66, 19.43, 19.56, 19.73, 20.19,
+            20.39, 20.89, 21.01, 21.11, 21.25, 21.53, 21.84, 22.0, 22.36, 22.42,
+            22.54, 23.34, 23.55, 23.83, 24.1, 24.31, 24.6, 24.66, 24.76, 25.63,
+            25.73, 25.88, 26.29, 26.87, 27.15, 27.21, 27.43, 27.56, 28.52,
+            29.18, 29.53, 29.64, 29.86, 29.96, 30.65, 30.76, 31.16, 31.26,
+            31.74, 31.92, 32.42, 32.55
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Y consiguió, contra todo pronóstico, un éxito sin precedentes en la historia de la televisión estadounidense. A los ejecutivos de la televisión les parecía que aquello era una locura, que no lo entendían, les estalló la cabeza. Ya la emisión del piloto fue la primera emisión que superaba el capítulo final de M*A*S*H, que fue absolutamente icónico y que concitó a medio país delante del televisor. Y aun a España nos llegó con esos ecos; en aquella época, recordad, nos llegaban las cosas con muchos meses de retraso, lo que en el fondo ayudaba a crear determinado hype y uno asumía su condición de segundón y la vivía con absoluta naturalidad. Ahora exigimos que las cosas sucedan en tiempo real en el planeta completo.",
+          "starts": [
+            32.95, 33.03, 33.28, 33.52, 33.77, 34.64, 35.13, 35.65, 35.96,
+            36.58, 36.64, 36.71, 37.02, 37.09, 37.17, 38.14, 39.38, 39.45,
+            39.61, 40.06, 40.12, 40.18, 40.51, 40.63, 40.99, 41.1, 41.28, 41.34,
+            41.53, 42.18, 42.33, 42.53, 42.61, 43.17, 43.36, 43.71, 43.82,
+            44.45, 44.85, 44.95, 45.32, 45.44, 46.12, 47.85, 48.05, 48.65,
+            49.01, 49.1, 50.22, 50.39, 50.82, 51.16, 51.4, 51.64, 51.73, 51.9,
+            52.71, 53.24, 53.3, 53.39, 54.11, 54.33, 54.61, 55.55, 56.05, 56.4,
+            57.42, 57.62, 57.81, 57.88, 58.45, 58.65, 58.84, 58.98, 59.19, 59.5,
+            59.63, 59.96, 60.3, 60.8, 60.97, 61.13, 61.22, 61.52, 61.73, 62.25,
+            62.55, 63.06, 63.58, 63.69, 63.76, 63.83, 63.89, 64.15, 64.49,
+            64.55, 64.88, 65.44, 65.79, 65.9, 66.22, 66.83, 66.98, 67.49, 67.66,
+            68.26, 68.32, 68.46, 68.77, 68.92, 69.28, 69.9, 70.08, 70.61, 70.69,
+            70.81, 71.04, 71.39, 71.51, 71.86, 72.54, 72.66, 72.8, 73.21
+          ]
+        }
+      ]
+    },
+    {
+      "title": "show:1920",
+      "context": "Cómo nació el personaje de Laura Palmer y su doble papel",
+      "clip": "twin-peaks-6262-6323",
+      "startsAtSeconds": 6262,
+      "loudness": "8869978788887588787887887887787888778754465997788677778886887655444888887788754767668877888766777779887887788513288787863758852433448999989779859857849888788886778858688777887877779897888887886788888887787887777867899766778899856987897968877659999889897999999888887899788998878899798888878999988788689689997889899888877889898979987898667898889989888888878896995668979986988976886787988788699844489657988896988888997879788769989987798898988887588754389978897777898988888898989878798888897878774888877886988798877877776655888888888574778646886777787577788577755577887889788886698787887888988775553579887889878984777898765",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Es curioso que incluso la elección del personaje de Laura Palmer es lynchiana porque, estando previsto que simplemente fuera la protagonista de unas fotografías, al final no debía tener protagonismo per se. Sin embargo, la usó después en Fuego camina conmigo y se convirtió en una actriz que a él le interesó muchísimo, y la vimos también en Vampiros, por ejemplo, de John Carpenter, cuando al principio era simple figuración.",
+          "starts": [
+            0.02, 0.24, 0.62, 0.7, 1.08, 1.18, 1.51, 1.59, 1.9, 2.21, 2.42,
+            2.78, 3.09, 3.4, 4.15, 4.54, 5.08, 5.17, 5.7, 6.71, 6.81, 7.32,
+            7.38, 7.79, 8.67, 8.74, 9.38, 10.05, 10.48, 11.31, 12.08, 12.22,
+            13.36, 13.53, 13.83, 13.91, 14.18, 14.73, 14.9, 15.15, 15.46, 15.81,
+            15.87, 15.98, 16.15, 16.26, 16.33, 16.61, 16.72, 16.8, 16.86, 16.92,
+            17.3, 17.91, 17.97, 18.1, 18.32, 18.59, 18.84, 19.26, 19.41, 19.89,
+            20.25, 20.49, 20.98, 21.15, 21.22, 21.51, 22.12, 22.76
+          ]
+        },
+        {
+          "host": null,
+          "text": "Ah, es verdad, ella es la que acaba convertida en vampiresa, sí.",
+          "starts": [
+            24.3, 24.36, 24.45, 24.84, 24.97, 25.34, 25.47, 25.56, 25.81, 26.21,
+            26.3, 26.81
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Se inventa el personaje de la prima para que lo haga la misma actriz, pero en moreno, ¿no? Dicen que es homenaje a Vértigo y que era una cosa que hacía muy habitualmente en sus películas, esto de sacar a una actriz haciendo dos papeles completamente distintos, ¿no? De la película que vamos a hablar ahora también se ve eso precisamente.",
+          "starts": [
+            26.99, 27.05, 27.31, 27.38, 27.83, 27.9, 28.01, 28.29, 28.44, 28.53,
+            29.09, 29.3, 29.41, 29.74, 30.92, 30.98, 31.07, 31.42, 31.92, 32.19,
+            32.27, 32.34, 32.74, 33.19, 33.64, 33.72, 33.81, 33.91, 34.04,
+            34.23, 34.32, 34.59, 34.76, 35.27, 35.34, 35.5, 36.82, 37.04, 37.1,
+            37.92, 38.27, 38.4, 38.75, 39.56, 40.19, 41.04, 41.55, 42.02, 42.42,
+            42.51, 42.66, 43.2, 43.4, 43.62, 43.68, 43.86, 44.96, 45.24, 45.41,
+            45.59, 45.79
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Y adonde más llegó precisamente en ese sentido tan hitchcockiano, incluso en la elección de peinados y jugando con la rubia y la morena, fue precisamente más adelante en Mulholland Drive.",
+          "starts": [
+            46.37, 46.63, 46.89, 47.15, 47.58, 48.49, 48.56, 48.66, 48.89,
+            49.05, 49.62, 49.76, 49.9, 49.99, 50.3, 50.36, 50.91, 50.97, 51.37,
+            51.83, 51.99, 52.32, 52.38, 52.49, 57.71, 57.85, 58.36, 58.58,
+            59.66, 59.92, 60.64
           ]
         }
       ]
     },
     {
       "title": "movie:483",
-      "clip": "salvaje-rodrigo-publico",
-      "startsAtSeconds": 4404,
-      "loudness": "99888986887877177544122399989878887888887999978898798977497269898878778987798877778760020798879788999758879875796987886399763",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Ahora no pueden financiar esas películas. No hay manera de conseguir dinero porque no hay manera de conseguir un público, al que hemos entontecido entre todos lo suficiente como para hacer absolutamente imposible que puedan expresarse de ese modo.",
-          "starts": [
-            0.02, 0.22, 0.38, 0.73, 1.19, 1.42, 2.4, 2.51, 2.58, 2.94, 3.02,
-            3.53, 3.89, 4.15, 4.22, 4.28, 4.51, 4.57, 4.88, 5.06, 6.08, 6.2,
-            6.31, 6.51, 7.17, 7.43, 7.74, 7.82, 8.96, 9.11, 9.26, 9.46, 10.03,
-            10.41, 10.52, 10.79, 11.4, 11.46, 11.62
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:483",
-      "clip": "salvaje-rodrigo-oz",
+      "context": "El homenaje al Mago de Oz en Corazón salvaje",
+      "clip": "wild-at-heart-4502-4578",
       "startsAtSeconds": 4502,
-      "loudness": "7999788698958777888772038898998888899869888997857369986288859886887575969899899587858788787887688443322979988997958421068987998798598846888885889899888878788764774101131178898999899754342897744",
+      "loudness": "7999788698958677888772038898998888899869888987857369986288859886886575959899899487858788787887688443322979988997958421068987998798598846888885889898887878788764774101131178898999899744342898878899887596763788788898888759888988888868887778887321578988887543598888698948641688776788884876742259999789886872878988989888564248898897879878688788410048797886998887775788797888889887828868678785798999678888763045988989689899748622108889996569888878779778578998988899998778877876977778877778788889898988998899898788688877424997998639886998897889997230888586989789898689899988689898879888857557888768779888729968888877983279888697898486888788779889775933149987775888989878852109689958778964996886868888848993231389988996898598588698677697647789987887777869972388630",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Es una película que no podría existir sin «El mago de Oz». Y que acaba además mostrando directamente a una de las brujas buenas, apareciendo, con efectos de la época absolutamente primitivos, en su burbuja y con su varita en la mano. Ese es otro de los elementos ordinarios. Y sus chapines de rubíes.",
+          "text": "Corazón salvaje es una película que no podría existir sin El mago de Oz, y que acaba además mostrando directamente a una de las brujas buenas apareciendo, con efectos de la época absolutamente primitivos, en su burbuja y con su varita en la mano.",
           "starts": [
-            0.02, 0.12, 0.22, 0.44, 0.58, 0.72, 1.06, 1.44, 1.6, 1.67, 1.91,
-            1.97, 2.47, 2.55, 2.67, 2.93, 3.24, 3.65, 4.15, 4.21, 4.33, 4.4,
-            4.57, 5.12, 5.6, 6.42, 6.82, 7.42, 7.65, 7.83, 8.24, 9.01, 10.28,
-            10.4, 10.91, 11.97, 12.07, 12.27, 12.78, 13.56, 13.7, 13.8, 14.24,
-            14.4, 14.48, 14.7, 14.77, 14.93, 15.33, 17.07, 17.13, 17.27, 17.69,
-            17.81
+            0.01, 0.01, 0.02, 0.12, 0.22, 0.44, 0.58, 0.72, 1.06, 1.44, 1.6,
+            1.67, 1.91, 1.97, 2.47, 2.55, 2.67, 2.93, 3.24, 3.65, 4.15, 4.21,
+            4.33, 4.4, 4.57, 5.12, 5.6, 6.42, 6.82, 7.42, 7.65, 7.83, 8.24,
+            9.01, 10.28, 10.4, 10.91, 11.97, 12.07, 12.27, 12.78, 13.56, 13.7,
+            13.8
+          ]
+        },
+        {
+          "host": null,
+          "text": "Ese es otro de los elementos ordinarios.",
+          "starts": [14.24, 14.4, 14.48, 14.7, 14.77, 14.93, 15.33]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Y sus chapines de rubíes. Bueno, este es uno de los escasos elementos extraordinarios que además aparece de una forma absolutamente ingenua y naíf, como homenaje directo a una película, creando una especie de suspensión de realidad en que la película se pliega sobre sí misma y acaba convertida en otra cosa, donde un elemento que pertenece sin duda a otro código irrumpe en el nuestro de forma extrañamente orgánica y natural.",
+          "starts": [
+            17.07, 17.13, 17.27, 17.69, 17.81, 18.76, 19.03, 19.21, 19.32,
+            19.47, 19.54, 19.74, 20.51, 21.01, 21.83, 21.92, 22.22, 22.58,
+            22.64, 22.75, 22.95, 23.59, 24.64, 25.16, 25.68, 25.91, 26.4, 27.16,
+            27.78, 28.28, 29.11, 29.4, 29.5, 29.84, 29.93, 30.98, 31.14, 32.09,
+            32.21, 32.33, 32.42, 32.72, 32.86, 33.17, 33.4, 33.57, 34.47, 34.56,
+            34.82, 35.48, 36.23, 36.44, 36.77, 37.09, 37.2, 37.69, 38.04, 38.76,
+            39.06, 39.29, 39.35, 39.56, 40.58, 41.31, 41.45, 41.61, 42.61,
+            42.76, 43.26, 43.98, 44.37, 44.43
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Porque además durante toda la película se están haciendo alusiones a la bruja del norte, a la bruja mala, a la bruja buena. Es decir, David Lynch no esconde el paralelismo de: \"Te estoy contando la manera en la que yo veo El mago de Oz\", y al final lo que vemos es una historia de redención también muy parecida a la de cualquiera de los personajes de El mago de Oz. De hecho, creo, me lo confirmáis, que fue bastante criticado por meterse con una historia que es icónica para los americanos. O sea, El mago de Oz no se lo toques a los americanos.",
+          "starts": [
+            44.96, 45.14, 45.36, 45.66, 45.91, 46.0, 46.31, 46.41, 46.61, 46.96,
+            47.47, 47.55, 48.3, 48.68, 48.82, 49.13, 49.19, 49.28, 49.55, 49.79,
+            49.85, 49.96, 50.23, 50.45, 50.55, 51.67, 51.97, 52.18, 52.29,
+            52.75, 52.83, 53.66, 54.8, 54.87, 55.14, 55.94, 56.23, 56.63, 56.73,
+            56.82, 56.93, 57.15, 57.39, 57.54, 57.83, 57.93, 58.16, 58.26,
+            58.33, 58.56, 58.63, 58.72, 58.98, 59.1, 59.2, 59.52, 59.62, 60.26,
+            60.53, 60.66, 61.43, 61.52, 61.67, 61.93, 62.34, 62.4, 62.52, 63.21,
+            63.43, 63.65, 63.89, 63.97, 64.11, 64.17, 64.76, 65.71, 65.81,
+            65.98, 66.91, 67.02, 67.3, 67.73, 68.42, 68.61, 69.06, 69.26, 69.43,
+            70.36, 70.52, 70.99, 72.16, 72.33, 72.5, 73.08, 73.14, 73.25, 73.33,
+            73.54, 73.62, 73.71, 73.78, 73.89, 73.99, 74.27, 74.33, 74.43
           ]
         }
       ]
     },
     {
       "title": "movie:483",
-      "clip": "salvaje-arturo-icono",
-      "startsAtSeconds": 4569,
-      "loudness": "8779858778964996876868888848893131189988886898598678688676697647789977887677869963378640",
+      "context": "Cómo David Lynch adaptó la novela Sailor y Lula para Corazón salvaje",
+      "clip": "wild-at-heart-4641-4710",
+      "startsAtSeconds": 4640,
+      "loudness": "999888888889887787866988888888777887578689888888988606869889888432889888779988979898888611088998899851888897887698998624688889998888999831588898988787951007879978888878878872888610003200016998988899878875549898895989978888865879797788988887778987548977878888777889799962159998979898888868888878796762003000599779877100099888998850098897898898720077889899878998853768998488669966989989879897798798898787988343479799788898887888788987518879978887878798622313210332334389839866998998720069899889898759887978799983889887644379997207889788887878987888978977776998328869995389689648996353898989877888888596699978888876787298961007999887408979878987987796130976999858788888888874888898988888654413132",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Hay que centrarse en una cosa muy importante, que es cuál es la génesis de esta Corazón salvaje, que inicialmente David Lynch quería llamarla Sailor y Lula, como la novela original en la que está basada y que os recomiendo mucho, es muy buena, no tiene nada que ver con la película. De estas ocasiones en las que la película es mejor que la novela a pesar de que la novela es muy buena, lo cual es extraordinariamente complicado. Yo creo que se pueden contar con los dedos de una mano las veces en las que esto ocurre. Y es curioso porque Lynch, antes de rodar Dune, la película basada en la novela de Frank Herbert, decidió que no iba a leer la novela de Frank Herbert, no sea que se enterase de qué iba. En este caso, sin embargo, es al revés. Está tan fascinado por la novela, al igual que estaba tan fascinado con Terciopelo azul por la canción que decide construir una película alrededor de esa canción, que construye una historia que él pueda contar partiendo de bastantes elementos de la novela, pero cambiando el final.",
+          "starts": [
+            0.02, 0.13, 0.23, 0.62, 0.68, 0.84, 1.06, 1.21, 1.69, 1.81, 2.49,
+            2.64, 2.72, 2.8, 3.75, 3.85, 4.28, 4.6, 5.34, 5.61, 6.76, 7.03,
+            7.28, 7.52, 7.92, 8.32, 8.41, 9.08, 9.33, 9.48, 10.21, 10.73, 10.85,
+            10.96, 11.06, 11.27, 11.97, 12.07, 12.23, 12.34, 12.71, 13.04,
+            13.13, 13.32, 13.87, 13.96, 14.13, 14.32, 14.42, 14.51, 14.62,
+            14.71, 15.78, 15.84, 16.1, 16.66, 16.76, 16.89, 17.04, 20.73, 21.29,
+            21.42, 21.75, 21.86, 21.96, 22.46, 22.58, 23.04, 23.13, 23.23,
+            23.31, 23.54, 23.64, 23.76, 24.13, 24.26, 24.43, 24.56, 25.69,
+            26.23, 26.32, 26.42, 26.48, 27.28, 27.44, 27.73, 27.86, 28.01,
+            28.19, 28.25, 28.39, 28.69, 28.85, 29.1, 29.16, 29.27, 29.37, 29.54,
+            30.68, 30.87, 30.97, 31.88, 37.36, 37.74, 37.98, 38.23, 38.49,
+            38.79, 38.9, 39.21, 39.46, 39.54, 39.63, 39.86, 39.92, 40.13, 41.02,
+            41.42, 41.53, 41.66, 41.8, 41.86, 42.08, 42.22, 42.51, 42.58, 42.79,
+            43.41, 43.61, 43.88, 44.06, 44.22, 44.64, 44.72, 44.83, 46.64, 47.5,
+            47.71, 48.39, 48.58, 48.94, 49.07, 49.25, 49.68, 49.96, 50.26,
+            51.02, 51.19, 52.02, 52.72, 52.85, 53.1, 53.23, 53.5, 53.66, 54.1,
+            54.25, 54.7, 54.95, 55.19, 55.27, 56.02, 56.14, 57.13, 58.22, 58.42,
+            59.04, 59.39, 59.46, 59.58, 61.07, 61.21, 63.22, 63.36, 63.76,
+            63.95, 64.06, 64.37, 65.1, 65.63, 65.94, 66.35, 66.74, 66.82, 67.42,
+            67.75, 67.94, 68.35, 68.41
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:483",
+      "context": "La polémica en Cannes por la violencia de Corazón salvaje",
+      "clip": "wild-at-heart-4746-4799",
+      "startsAtSeconds": 4745,
+      "loudness": "78977988963010087899868888874777885888775799887878885100099996109888878977768888688889988986887777400087798787997678889887789879888720879999843333699988987887788888875986888788879698860189888886988863878888898878978789968877787773321189778998889887889867755667589988887879899878888878968778886887688868887788887868888888588767879694342209789998899986888698877848233788899988888887879987767885423221258798988889987712258889887777689775768988777786787877386231599899779989860200137775998798887686989895989979778788988889986148777787632212136320",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Es una película además recibida en su momento, en su estreno en el Festival de Cannes, con enorme polémica precisamente por su violencia, cuando es una película que vista hoy en día ni siquiera nos parecería particularmente violenta, es La patrulla canina. Y que tuvo dos montajes diferentes, un montaje en Estados Unidos y otro montaje en el resto del mundo; iba a decir en Europa, pero fue en realidad en el resto del mundo. Pero al principio, con ese atraco violento en el que alguien le revienta una cabeza y después aparece el perro mordisqueando una mano en su hocico, fue enormemente polémica, insisto. Y sin embargo, la violencia de esta película no reside ahí. Resulta mucho más violento el personaje de Willem Dafoe, por ejemplo, mucho más inquietante, mucho más oscuro. Y ahí es donde David Lynch tuerce las cosas y aprieta la rosca más allá a veces de lo soportable.",
+          "starts": [
+            0.11, 0.21, 0.32, 0.63, 1.55, 2.02, 2.1, 2.26, 2.92, 3.03, 3.34,
+            3.71, 3.79, 3.86, 4.74, 4.84, 5.69, 6.04, 6.38, 6.83, 7.34, 7.51,
+            7.7, 8.18, 8.36, 8.46, 8.58, 8.86, 9.01, 9.29, 9.47, 9.61, 10.24,
+            10.32, 10.61, 10.76, 11.19, 11.75, 12.31, 12.41, 12.51, 12.85,
+            13.45, 13.53, 13.66, 14.73, 14.88, 15.34, 15.93, 16.0, 16.35, 16.43,
+            17.0, 17.39, 17.45, 17.58, 18.64, 19.05, 19.19, 19.43, 19.54, 19.99,
+            20.05, 20.12, 20.32, 20.41, 20.78, 21.07, 21.36, 21.54, 21.98,
+            22.11, 22.28, 22.52, 22.63, 23.44, 23.54, 23.61, 23.99, 24.1, 24.25,
+            24.41, 24.56, 24.67, 24.77, 27.3, 27.51, 27.68, 28.08, 28.23, 28.64,
+            28.7, 28.95, 29.52, 29.64, 30.88, 31.47, 31.59, 31.91, 32.01, 32.58,
+            33.83, 34.01, 34.95, 35.6, 36.57, 36.63, 36.79, 37.13, 37.28, 37.72,
+            37.78, 37.93, 38.36, 38.55, 38.94, 40.07, 40.44, 40.71, 40.89,
+            41.77, 41.88, 42.32, 42.53, 42.74, 43.11, 43.25, 43.61, 43.92,
+            44.13, 44.65, 44.94, 45.11, 45.87, 45.94, 46.05, 46.16, 46.57,
+            46.81, 48.21, 49.15, 49.36, 49.8, 49.86, 50.29, 50.5, 50.9, 51.12,
+            51.3, 51.37, 51.69, 52.26, 52.44
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:638",
+      "context": "Carretera perdida como precursora de Mulholland Drive y cima formal de Lynch",
+      "clip": "lost-highway-6474-6550",
+      "startsAtSeconds": 6473,
+      "loudness": "7989888888879987775986997758848789857888778888421487977897877978889889888888878879844688787987879888879755987879999787987379899798859853449979998756688785469786999977798797797878975568988688788888988769978787798878567869887888899978588886573288999788877898545544438986789799699877689889867889887788888688874885456448798999878899788799887778878998868688968878788688577766884877545554499788889889717768889887684897887868778968898788888734431989998878998595989848774664989988873799888878755478988774478878644879486878877787699999986988895864444499878869987899733328987787876579899998689858799889999984897498787389788898888888875899738788864444299998399988864788899877899857988899648878887878888667979778788678988887855989433331888889878778978876978868887787587888885553",
       "lines": [
         {
           "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "Que fue bastante criticado por meterse con una historia que es como icónica para los americanos. O sea, «El mago de Oz» no se lo toques a los americanos.",
+          "text": "Os voy a preguntar opinión. A mí me encanta, me parece una película fabulosa y sin embargo está tratada a lo mejor por la fuerza con la que luego vino Mulholland Drive, o porque le pilla en ese bocadillo entre tantas películas interesantes. Y a mí me parece que es casi una precuela de Mulholland Drive. O sea, esa idea que desarrolla en Mulholland Drive, que hace grande allí, está ya en Carretera perdida, ¿no?",
           "starts": [
-            0.02, 0.13, 0.41, 0.84, 1.53, 1.72, 2.17, 2.37, 2.54, 3.47, 3.63,
-            3.8, 4.1, 5.27, 5.44, 5.61, 6.19, 6.25, 6.36, 6.44, 6.65, 6.74,
-            6.82, 6.89, 7.0, 7.1, 7.38, 7.44, 7.54
+            0.14, 0.28, 0.34, 0.4, 0.71, 1.25, 1.35, 1.51, 1.67, 2.34, 2.45,
+            2.72, 2.88, 3.53, 4.08, 4.14, 4.26, 5.08, 5.29, 5.81, 5.87, 5.94,
+            6.18, 6.34, 6.47, 6.81, 6.94, 7.01, 7.13, 7.42, 7.59, 8.07, 8.57,
+            8.64, 8.87, 8.99, 9.11, 9.23, 9.44, 10.01, 10.58, 10.88, 11.28,
+            12.22, 12.33, 12.41, 12.59, 12.73, 13.09, 14.92, 14.99, 15.54,
+            15.74, 16.3, 16.39, 16.93, 17.17, 17.23, 17.39, 17.56, 19.05, 19.21,
+            19.8, 19.9, 20.37, 20.57, 20.65, 20.81, 21.12, 21.64, 22.0, 22.14,
+            22.23, 22.59, 23.01
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Y para mí de forma muy superior. Sé que la que tiene más partidarios es precisamente Mulholland Drive, pero para mí la sagrada trilogía de Lynch está conformada por Terciopelo azul, Corazón salvaje y Lost Highway, que me parece una película absolutamente fascinante desde su primer fotograma hasta el último, y que además desde un punto de vista formalista es la última gran película de David Lynch, insisto, en términos formales, en los que lleva el lenguaje, la fotografía, el sonido a sus últimos límites, algo que no haría después con Mulholland Drive o con Inland Empire. Y es una película que, una vez más, aunque rompe determinada linealidad, sigue contando con determinadas estrellas; está rodada principalmente además en su casa, esa casa que vemos al principio de forma inquietante en esa cinta de vídeo.",
+          "starts": [
+            23.31, 24.28, 24.49, 24.63, 24.71, 24.97, 25.13, 26.78, 27.09,
+            27.24, 27.41, 28.12, 28.37, 28.86, 29.4, 29.49, 29.98, 30.67, 31.48,
+            31.64, 31.84, 31.98, 32.26, 32.8, 33.36, 33.46, 33.75, 33.95, 34.56,
+            34.76, 35.23, 35.48, 35.82, 36.51, 36.86, 37.2, 38.28, 38.59, 38.71,
+            38.95, 39.05, 39.6, 40.61, 41.67, 41.82, 41.93, 42.21, 42.7, 42.88,
+            42.98, 43.91, 43.99, 44.08, 44.38, 44.52, 44.63, 44.9, 45.01, 45.27,
+            46.6, 46.82, 46.94, 47.58, 47.92, 48.96, 49.75, 50.06, 50.48, 51.05,
+            51.19, 51.59, 52.1, 52.18, 52.29, 52.41, 52.87, 53.04, 54.22, 54.46,
+            55.08, 55.17, 56.13, 56.41, 57.21, 58.07, 58.7, 58.9, 59.01, 59.27,
+            59.59, 60.12, 60.72, 61.32, 61.61, 61.67, 62.48, 62.98, 64.09,
+            64.15, 64.23, 64.3, 64.57, 64.76, 64.94, 65.1, 65.53, 65.79, 66.11,
+            66.89, 67.7, 68.01, 68.45, 68.58, 69.18, 69.78, 69.99, 70.31, 70.9,
+            71.2, 71.27, 71.43, 72.42, 72.63, 72.84, 72.96, 73.19, 73.28, 73.66,
+            73.72, 73.93, 75.11, 75.22, 75.41, 75.77, 75.9
           ]
         }
       ]
     },
     {
-      "title": "movie:483",
-      "clip": "salvaje-juan-iconoclasta",
-      "startsAtSeconds": 4589,
-      "loudness": "88879888851688878989988847529856389899888888688788887888887773865543888997999989787878677888967545",
+      "title": "movie:638",
+      "context": "El Hombre Misterioso, el diablo en persona en la fiesta de Carretera perdida",
+      "clip": "lost-highway-6613-6691",
+      "startsAtSeconds": 6612,
+      "loudness": "97449978879898788533998687988677888778868798878787578987599888988738889885012872478878879879786112104997979988287989857997798988786857878889888768742234398587989989979887879999597949799657898899788759974026997897888888878886728512999889987887997896876989997798987768888888878768878883523197989888985858767989898789978655868600878637685888778788875010779899971000000888797499899998687885889747877576533165899997779988868878999879887777643332998899788867889998879799997888988788899776888844878888868798889888699887897688976777785446798898799842788875488599987786867688888787879788949978884688885884998898733989854287888889879974898889578678988787689889876788894318887875778789988764178888878997878988878988987984215888998698997521798878988879888966988988897887698897786964289877897888763",
       "lines": [
         {
-          "host": "juan-gomez-jurado",
+          "host": "rodrigo-cortes",
           "main": true,
-          "text": "Tú coges un icono y empiezas a darle con un martillo en la cabeza hasta que lo aplastas. Pues eso es, eso es lo que hace David Lynch en esta película.",
+          "text": "Consigue una vez más un villano increíble con el que uno siente que ha conseguido contratar al demonio en persona, al diablo en persona. Es esta figura tan inquietante, de muy corta estatura, simplemente un maquillaje claro, que en un momento dado le entrega el teléfono para que llame a su casa y hable consigo mismo, que también está al otro lado. Y cuando uno ve esta escena, uno tiene la sensación de que por los contactos más inconfesables ha conseguido contactar con el diablo en persona, que ha accedido a salir en su película.",
           "starts": [
-            0.02, 0.11, 0.41, 0.51, 3.34, 3.46, 3.73, 3.79, 3.96, 4.07, 4.47,
-            4.82, 4.89, 4.97, 5.32, 5.5, 5.57, 5.64, 6.11, 7.0, 7.23, 7.51,
-            7.66, 7.73, 7.82, 7.92, 8.23, 8.48, 8.7, 8.76, 8.93
+            0.56, 1.12, 1.3, 1.43, 1.99, 2.39, 6.73, 8.47, 8.65, 8.74, 8.84,
+            9.0, 10.06, 10.23, 10.33, 11.08, 11.85, 12.27, 12.76, 12.88, 13.64,
+            13.88, 14.2, 14.31, 15.32, 15.63, 15.86, 16.18, 16.38, 17.22, 17.31,
+            17.6, 17.96, 18.65, 19.18, 19.27, 19.82, 22.96, 23.03, 23.11, 23.17,
+            23.57, 23.88, 23.99, 24.35, 24.46, 25.09, 25.24, 25.34, 25.55,
+            25.61, 25.75, 26.0, 26.08, 26.26, 26.76, 27.08, 27.19, 27.52, 27.73,
+            27.81, 28.02, 28.81, 28.91, 29.23, 29.57, 29.73, 29.95, 30.45,
+            30.64, 30.89, 31.05, 32.05, 32.12, 32.59, 32.81, 33.0, 33.66, 33.87,
+            35.06, 35.14, 36.52, 37.16, 37.3, 37.46, 37.77, 37.86, 38.26, 38.38,
+            38.44, 39.07, 39.13, 39.41, 39.52, 39.69
           ]
-        }
-      ]
-    },
-    {
-      "title": "movie:483",
-      "clip": "salvaje-juan-elvis",
-      "startsAtSeconds": 4599,
-      "loudness": "78789989899889893887898854588888888768888998878867879399889797788884218998437998997638871189898699887888688867788982148878997878778787674288630",
-      "lines": [
+        },
         {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Los protagonistas son directamente Elvis Presley y Marilyn Monroe. Es así como los viste, porque es exactamente eso lo que pretende. Es decir, no os creáis tanto el sueño americano, porque igual esconde muchísimas serpientes dentro de la bota.",
+          "host": null,
+          "text": "Es una película absolutamente fascinante. Y esa escena es terrorífica, ¿eh?",
           "starts": [
-            0.02, 0.21, 0.83, 1.0, 1.69, 1.99, 2.7, 2.8, 3.18, 3.57, 3.7, 3.95,
-            4.16, 4.36, 4.66, 4.9, 5.04, 5.77, 6.04, 6.13, 6.24, 7.01, 7.1,
-            7.64, 7.8, 7.91, 9.03, 9.42, 9.51, 9.78, 10.3, 10.55, 10.93, 11.77,
-            12.45, 12.99, 13.21, 13.27, 13.36
+            40.43, 40.49, 40.65, 41.01, 41.54, 42.14, 42.24, 42.38, 42.59,
+            42.67, 43.32
           ]
-        }
-      ]
-    },
-    {
-      "title": "movie:483",
-      "clip": "salvaje-arturo-cage",
-      "startsAtSeconds": 4621,
-      "loudness": "86689799868879596899898888769654987895968989426887898958858877878999899984219888889998988887798555",
-      "lines": [
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Es absolutamente terrorífica.",
+          "starts": [44.01, 44.12, 44.61]
+        },
         {
           "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "Respetazo a Nicolas Cage, desde ya mismo te lo digo. O sea, respetazo a ese pelo. Y respetazo a una carrera que a mí no deja de darme alegría.",
+          "text": "Pero la presencia de esa persona, que además tiene las cejas depiladas, rapadas y demás, unos ojos que son dos huevos duros... Y es verdad que solamente la presencia, solo el primer plano que le vemos que está en una fiesta, y Lynch se limita prácticamente a poner la cámara y a enseñarnos a ese señor mirando fijamente, ya te genera una ansiedad, una inquietud. No estás entendiendo nada, como es bastante lógico en Lynch y como dice Rodrigo bastante necesario incluso, pero sí que estás percibiendo cosas.",
           "starts": [
-            0.02, 0.73, 0.8, 1.23, 1.51, 1.8, 1.96, 2.26, 2.36, 2.49, 2.68,
-            2.74, 3.2, 3.84, 3.9, 4.07, 4.66, 4.8, 5.49, 6.66, 6.84, 7.57, 7.67,
-            7.73, 7.87, 8.0, 8.25, 8.33, 8.64
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:483",
-      "clip": "salvaje-juan-novela",
-      "startsAtSeconds": 4661,
-      "loudness": "9988896989988888873959697888998897768987757987878888887888899972139989979898888878888887895763013000",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "La película es mejor que la novela a pesar de que la novela es muy buena, lo cual es extraordinariamente complicado. Yo creo que se pueden contar con los dedos de una mano las veces en las que esto ocurre.",
-          "starts": [
-            0.02, 0.15, 0.71, 0.84, 1.17, 1.28, 1.38, 1.88, 2.0, 2.46, 2.55,
-            2.65, 2.73, 2.96, 3.06, 3.18, 3.55, 3.68, 3.85, 3.98, 5.11, 5.65,
-            5.74, 5.84, 5.9, 6.7, 6.86, 7.15, 7.28, 7.43, 7.61, 7.67, 7.81,
-            8.11, 8.27, 8.52, 8.58, 8.69, 8.79, 8.96
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:483",
-      "clip": "salvaje-juan-leer",
-      "startsAtSeconds": 4673,
-      "loudness": "88897798798740067879899877998863777899578659975899979879787798798888787888443078789788898887788587987527879968787778798722301000",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Antes de rodar «Dune»... Lynch, antes de rodar «Dune», la película basada en la novela de Frank Herbert, decidió que no iba a leer la novela de Frank Herbert, no sea que se enterase de qué iba.",
-          "starts": [
-            0.02, 0.32, 0.49, 0.88, 4.28, 4.66, 4.9, 5.15, 5.41, 5.71, 5.82,
-            6.13, 6.38, 6.46, 6.55, 6.78, 6.84, 7.05, 7.94, 8.34, 8.45, 8.58,
-            8.72, 8.78, 9.0, 9.14, 9.43, 9.5, 9.71, 10.33, 10.53, 10.8, 10.98,
-            11.14, 11.56, 11.64, 11.75
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:483",
-      "clip": "salvaje-rodrigo-violencia",
-      "startsAtSeconds": 4772,
-      "loudness": "89978898878978759897887688868887788888848898888678877849695343208889999799994888698774610",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Alguien le revienta una cabeza y después aparece el perro con una mano, mordisqueando una mano en su hocico, fue enormemente polémica.",
-          "starts": [
-            0.02, 0.23, 0.4, 0.8, 0.95, 1.36, 1.42, 1.67, 2.24, 2.36, 2.73,
-            2.89, 3.28, 3.6, 4.19, 4.31, 4.63, 4.73, 5.3, 6.55, 6.73, 7.67
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:483",
-      "clip": "salvaje-rodrigo-ensuciar",
-      "startsAtSeconds": 4884,
-      "loudness": "875888578798889688877987987739989899528775976344310799999978887637999999988679968988787899888888788864898876765431898661",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Acceder a su zona más inocente y de algún modo ensuciarla. Eso es lo que hace, de alguna manera, Lynch, que va mucho más allá de ninguna cabeza reventando.",
-          "starts": [
-            0.02, 0.67, 0.74, 0.92, 1.27, 2.05, 2.9, 2.99, 3.06, 3.33, 3.8,
-            5.17, 5.36, 5.45, 5.57, 5.73, 6.61, 6.67, 6.9, 7.63, 7.99, 8.12,
-            8.21, 8.5, 8.68, 8.89, 8.96, 9.36, 10.49
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:483",
-      "clip": "salvaje-rodrigo-amor",
-      "startsAtSeconds": 4929,
-      "loudness": "89998459898697799988756878548898678886988978988588977768798984887767889975479761",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Logra que brille una vez más ese amor definitivo que consigue trascender las capas más pegajosas de la realidad.",
-          "starts": [
-            0.02, 0.64, 0.86, 1.44, 1.68, 1.84, 2.25, 2.8, 3.38, 3.97, 4.08,
-            4.48, 5.24, 5.47, 5.86, 6.2, 6.81, 6.87, 6.97
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:483",
-      "clip": "salvaje-juan-memento",
-      "startsAtSeconds": 5012,
-      "loudness": "8899788889686778756888774898888841448998498978798864100",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "El que luego exista «Memento», que sin Lynch, «Memento» jamás habría existido.",
-          "starts": [
-            0.02, 0.11, 0.22, 0.37, 0.71, 1.24, 1.37, 2.06, 2.48, 2.86, 3.66,
-            4.37
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:483",
-      "context": "Sobre los americanos y el montaje",
-      "clip": "salvaje-rodrigo-corte",
-      "startsAtSeconds": 5091,
-      "loudness": "8987798425539899889988888888868865489786778333249989889888975413434599877899999897858778788899769988999788898758786877588877888897988268798889663433886630",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Hablan del \"cut\" y nosotros hablamos sin embargo del montaje, que lo que hace es unir, no hace cortar. Digamos que nosotros enfatizamos la yuxtaposición de planos y ellos, sin embargo, el modo en que se oponen y el modo en que combaten.",
-          "starts": [
-            0.02, 0.27, 0.74, 1.22, 1.28, 1.51, 1.73, 1.82, 2.02, 2.08, 2.5,
-            2.58, 2.66, 2.74, 2.86, 2.98, 3.47, 3.68, 3.89, 4.82, 5.06, 5.16,
-            7.5, 7.96, 8.48, 9.0, 9.07, 9.58, 9.67, 9.88, 9.99, 10.42, 10.6,
-            11.08, 11.21, 11.32, 11.73, 12.36, 12.45, 12.59, 12.83, 12.92, 13.85
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:483",
-      "context": "Sobre Hitchcock",
-      "clip": "salvaje-arturo-hitchcock",
-      "startsAtSeconds": 5316,
-      "loudness": "778888899787457899998963334888898778898887788878996974448999876888986988978878889878888887898886994985878869688854766899789968883432",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "Es un director montador que rueda ya de manera que, como ya tiene el montaje en su cabeza, ningún productor le va a poder meter mano, porque lo que hace es rodar las escenas únicas que hacen falta para explicar esa película.",
-          "starts": [
-            0.02, 0.14, 0.22, 0.51, 0.94, 1.46, 1.98, 2.75, 2.85, 3.24, 3.36,
-            3.59, 3.76, 4.03, 4.11, 4.55, 4.63, 4.78, 6.25, 6.6, 7.01, 7.17,
-            7.25, 7.31, 7.65, 7.97, 8.24, 8.5, 8.6, 8.7, 8.86, 8.98, 9.29, 9.47,
-            9.93, 10.33, 10.42, 10.64, 10.96, 11.43, 11.97, 12.16
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:638",
-      "clip": "carretera-arturo-precuela",
-      "startsAtSeconds": 6487,
-      "loudness": "889998656878885489788999877897887797879965569987688688888987789878788888888568789888788999887465",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "Es una que es casi una precuela de «Mulholland Drive». O sea, esa idea que desarrolla en «Mulholland Drive», que hace grande allí, está ya en «Carretera perdida».",
-          "starts": [
-            0.02, 0.18, 0.92, 0.99, 1.06, 1.61, 1.81, 2.37, 2.46, 3.0, 3.24,
-            3.3, 3.46, 3.63, 5.12, 5.28, 5.87, 5.97, 6.44, 6.64, 6.72, 6.88,
-            7.19, 7.71, 8.07, 8.21, 8.3, 8.66
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:638",
-      "clip": "carretera-rodrigo-trilogia",
-      "startsAtSeconds": 6505,
-      "loudness": "99978899889699978678878899787788978888888888777775895887656565489878979889947878998997887899897878878988899979979864441889764",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "La sagrada trilogía de Lynch está conformada por «Terciopelo azul», «Corazón salvaje» y «Lost Highway», que me parece una película absolutamente fascinante desde su primer fotograma hasta el último.",
-          "starts": [
-            0.02, 0.3, 0.84, 1.4, 1.5, 1.79, 1.99, 2.6, 2.8, 3.27, 3.52, 3.86,
-            4.55, 4.89, 5.24, 6.32, 6.63, 6.75, 6.99, 7.09, 7.64, 8.65, 9.3,
-            9.86, 9.97, 10.25, 10.74, 10.92, 11.02
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:638",
-      "clip": "carretera-rodrigo-diablo",
-      "startsAtSeconds": 6643,
-      "loudness": "8969997799877646858405867567594988868789773010879998961000000987896898898897786875889668877666433265998760",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Uno tiene la sensación de que por los contactos más inconfesables ha conseguido contactar con el diablo en persona, que ha accedido a salir en su película.",
-          "starts": [
-            0.02, 0.21, 0.46, 0.62, 1.62, 1.69, 2.16, 2.38, 2.57, 3.23, 3.44,
-            4.63, 4.71, 6.09, 6.73, 6.87, 7.03, 7.34, 7.43, 7.83, 7.95, 8.01,
-            8.64, 8.7, 8.98, 9.09, 9.26
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:638",
-      "clip": "carretera-arturo-cejas",
-      "startsAtSeconds": 6660,
-      "loudness": "6888744878889859898889988799988897788976877795447798899799843889875498699987796958698888887889799949978984688884883998898735989854397888889879965898899588678988797789889886888893318887875868889988863389988878998889977531",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "Tiene las cejas depiladas, rapadas y demás, unos ojos que son dos huevos duros y demás. Y es verdad que solamente la presencia, solo el primer plano que le vemos, que está en una fiesta y demás. Y Lynch se limita prácticamente a poner la cámara y a enseñarnos a ese señor mirando fijamente, ya te genera una ansiedad, una inquietud.",
-          "starts": [
-            0.02, 0.87, 1.39, 2.4, 2.98, 3.46, 3.52, 3.99, 4.25, 4.82, 4.91,
-            5.16, 5.24, 5.57, 6.1, 6.21, 6.77, 7.47, 7.58, 8.03, 8.2, 8.67,
-            8.76, 9.17, 9.38, 9.46, 9.8, 10.12, 10.2, 10.3, 10.53, 10.62, 10.8,
-            10.88, 11.09, 11.66, 11.79, 12.38, 12.54, 13.05, 13.2, 13.51, 13.96,
-            14.02, 14.47, 14.68, 15.19, 15.3, 15.36, 16.11, 16.17, 16.35, 16.67,
-            17.06, 18.71, 18.83, 18.95, 19.34, 20.43, 20.92, 21.09
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:638",
-      "clip": "carretera-rodrigo-video",
-      "startsAtSeconds": 6705,
-      "loudness": "788987778788997997867889888888797433198999899997987897889998888873332998989887989888886868887876786895321587851",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Un personaje en el que se ve a sí mismo durmiendo en su habitación, comprendiendo que alguien ha entrado en su habitación y ha rodado ese vídeo, esto podría pertenecer a los momentos más inquietantes de una película de terror.",
-          "starts": [
-            0.02, 0.11, 0.76, 0.87, 0.96, 1.05, 1.22, 1.32, 1.38, 1.57, 2.07,
-            2.5, 2.56, 2.71, 3.73, 4.26, 4.38, 4.61, 4.67, 4.95, 5.01, 5.11,
-            5.53, 5.63, 5.69, 6.01, 6.19, 6.89, 7.07, 7.36, 7.95, 8.01, 8.13,
-            8.46, 8.68, 9.26, 9.32, 9.44, 9.73, 9.8
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:638",
-      "clip": "carretera-rodrigo-telefono",
-      "startsAtSeconds": 6715,
-      "loudness": "89988888898968740259988969878788899876947469888879886756597787799988885232589898878899799789899588687988789784321888762",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "El momento en que este personaje bajito le pasa el teléfono para que llame a su casa y descubra que él mismo está en su casa y que puede hablar con él. Esto podría pertenecer a una película convencional y ser su giro más brillante.",
-          "starts": [
-            0.02, 0.08, 0.34, 0.41, 0.47, 0.63, 1.1, 1.88, 2.08, 2.35, 2.43,
-            3.03, 3.17, 3.29, 3.53, 3.59, 3.72, 4.24, 4.37, 4.77, 4.97, 5.07,
-            5.52, 5.72, 5.78, 5.91, 6.18, 6.24, 6.35, 6.49, 6.69, 6.87, 7.48,
-            7.65, 7.94, 8.41, 8.47, 8.61, 8.92, 9.57, 9.64, 9.82, 9.98, 10.22,
-            10.47
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:638",
-      "clip": "carretera-rodrigo-celda",
-      "startsAtSeconds": 6728,
-      "loudness": "988788888777886887888767642988798788898857406887997888897738877889885109958998879889878888878898898889989878985899588887983897869972022000",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Alguien está en una celda de máxima seguridad y al día siguiente, cuando va el carcelero por la mañana y retira la compuerta del ventanuco que permite ver el interior, ve que quien hay dentro es otra persona.",
-          "starts": [
-            0.02, 0.28, 0.44, 0.51, 0.67, 1.16, 1.25, 1.69, 2.67, 2.74, 2.85,
-            2.94, 3.37, 3.68, 4.47, 4.55, 5.04, 5.21, 5.31, 5.95, 6.13, 7.99,
-            8.1, 9.26, 9.41, 10.01, 10.1, 10.46, 10.55, 10.63, 11.19, 11.28,
-            11.41, 11.65, 11.78, 12.08, 12.29, 12.53
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:638",
-      "clip": "carretera-juan-hostia",
-      "startsAtSeconds": 6792,
-      "loudness": "88798879998879897334579876547997988889998887888698687879777888798888785776669964599739888998887888886749969897788887128774",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "El protagonista se transmuta, cual hostia consagrada en la consagración, de repente es una persona completamente distinta. Y no hay ninguna explicación a eso, ni tampoco hace falta que la haya.",
-          "starts": [
-            0.02, 0.17, 0.77, 0.91, 2.81, 3.04, 3.34, 3.93, 4.06, 4.31, 5.13,
-            5.2, 5.58, 5.88, 6.09, 6.45, 6.93, 8.1, 8.7, 9.01, 9.14, 9.39, 9.87,
-            9.95, 10.3, 10.52, 10.87, 11.01, 11.27, 11.34, 11.43
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:638",
-      "clip": "carretera-rodrigo-hollywood",
-      "startsAtSeconds": 6818,
-      "loudness": "88987888869888888888886455669989544444446998864589789888788888888768888886876444499988765869987676867878688875787587798874567789988988699775554640",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Preguntas qué opina de Hollywood, él dice: \"Vivo allí\". Nada más. Esa es su única relación con el mundo de Hollywood actual. Y él además considera que acercarse a Hollywood es lo más parecido que hay a acercarse al infierno.",
-          "starts": [
-            0.02, 0.29, 0.56, 0.84, 0.9, 1.43, 1.56, 1.81, 2.01, 2.81, 3.01,
-            4.77, 4.93, 4.99, 5.15, 5.45, 5.73, 5.9, 6.05, 6.67, 6.74, 7.23,
-            8.09, 8.2, 8.28, 8.86, 9.49, 9.81, 10.35, 10.41, 10.98, 11.11,
-            11.18, 11.36, 11.82, 11.94, 12.25, 12.56, 13.12, 13.24
+            45.28, 45.61, 45.73, 46.42, 47.3, 47.44, 47.85, 47.91, 48.13, 48.98,
+            49.5, 50.51, 51.09, 51.57, 51.63, 52.1, 52.36, 52.93, 53.02, 53.27,
+            53.35, 53.68, 54.21, 55.58, 55.69, 56.14, 56.31, 56.78, 56.87,
+            57.28, 57.49, 57.57, 57.91, 58.23, 58.31, 58.41, 58.64, 58.73,
+            58.91, 58.99, 59.2, 59.77, 60.65, 61.16, 61.31, 61.62, 62.07, 62.13,
+            62.58, 62.79, 63.3, 63.41, 63.47, 64.22, 64.28, 64.46, 64.78, 65.17,
+            66.82, 66.94, 67.06, 68.1, 68.54, 69.03, 69.2, 69.54, 69.61, 69.87,
+            70.38, 70.57, 70.8, 71.28, 71.66, 72.1, 72.27, 72.82, 73.55, 73.76,
+            73.98, 74.59, 74.94, 75.71, 76.16, 76.35, 76.5, 76.6, 77.14, 77.89
           ]
         }
       ]
     },
     {
       "title": "movie:1730",
-      "clip": "inland-arturo-dura",
-      "startsAtSeconds": 7014,
-      "loudness": "88899898989979987998858877979754469888988888888786797878889898789945888887787656988788887553",
+      "context": "El rodaje en digital de Inland Empire y su narrativa oculta",
+      "clip": "inland-empire-7008-7096",
+      "startsAtSeconds": 7007,
+      "loudness": "788887888778998898887887889987888888888877888888798888889898556678889899887996996888878886888954448988888887888777788887988888877983878887778655698778888788867998898888767878898779888988488998779687687634699798998788668978866774676666668799888699878988888867488764455899988897788887877655556888999648987489987547788889887864544496997899987878888788887768498877778774888898667897687877786434487899788859844457998884788874455599988733898989888789876877877756698755878877887588788887588976776778888699877779988633223459998889897521122399899799788888798888797899887858763327596889987776459987778789778885887778878888879878777489578438888877769987533546987687888888787885768788778888868848887579576888699764445998989879899858748888786123478788886753335556898887767776696777776776887784306678887988794138998788666599779989898887873368756669998766623444556676665556789899997888698996983796200",
       "lines": [
         {
           "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "\"Aquí voy a poneros todas mis cosas juntas\". Y a darle un poquito de coherencia, pero poco más, ¿no? Es seguramente la más dura de ver.",
+          "text": "Inland Empire es una cosa que él mismo anuncia: \"Aquí voy a poneros todas mis cosas juntas y a darle un poquito de coherencia, pero poco más\", ¿no? Es seguramente la más dura de ver de Lynch.",
           "starts": [
-            0.02, 0.27, 0.42, 0.49, 1.68, 1.94, 2.13, 2.5, 4.28, 4.4, 4.47,
-            4.64, 4.76, 5.18, 5.25, 5.64, 5.79, 5.97, 6.26, 6.77, 6.9, 7.4,
-            7.48, 8.02, 8.3, 8.41
+            0.79, 1.57, 4.12, 4.23, 4.37, 4.57, 4.92, 5.04, 5.33, 6.48, 6.73,
+            6.88, 6.95, 8.14, 8.4, 8.59, 8.96, 10.74, 10.86, 10.93, 11.1, 11.22,
+            11.64, 11.71, 12.1, 12.25, 12.43, 12.72, 13.23, 13.36, 13.86, 13.94,
+            14.48, 14.76, 14.87, 15.12, 15.52
           ]
-        }
-      ]
-    },
-    {
-      "title": "movie:1730",
-      "clip": "inland-rodrigo-digital",
-      "startsAtSeconds": 7026,
-      "loudness": "89885978878764358978889878976697886677567666676888998869987888888887748885445489998989878888787775554453",
-      "lines": [
+        },
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Él anunció el fin del cine. Y él saludó de forma entusiasta al digital, considerando que podía conseguir algo a través de esas texturas. Sin embargo, hoy en día reniega de aquello que dijo.",
+          "text": "Hay una cosa muy interesante, que es que cuando él hizo Inland Empire anunció el fin del cine y saludó de forma entusiasta al digital, considerando que podía conseguir algo a través de esas texturas. Sin embargo, hoy en día reniega de aquello que dijo y considera que el celuloide, los 35 milímetros, consiguen que se vean cosas que ningún otro formato es capaz de hacer visibles, que ningún otro formato es capaz de filmar, que consiga hacer emerger lo escondido. Y aun en el caso de Inland Empire, que es una película de tres horas, teóricamente muy abstracta y muy poliédrica, ese puzle o ese collage del que tú estás hablando, aun ahí detrás de ella, que uno podría saludar como un ejercicio estrictamente experimental, hay una vocación formal y narrativa. Y uno podría seguir determinada historia, la historia de esa Laura Dern o ese director que es Jeremy Irons, y en el que incluso Kyle MacLachlan aparece, aunque sea en este caso con una cabeza de conejo en la mejor tradición de Lynch que después heredaría en Donnie Darko. ¿Cómo se llama el director de Donnie Darko? ¿Os recordáis? María José.",
           "starts": [
-            0.02, 0.14, 0.57, 0.65, 0.86, 0.96, 1.59, 1.7, 1.81, 2.31, 2.38,
-            2.67, 3.59, 3.74, 4.75, 5.28, 5.41, 5.69, 6.06, 6.25, 6.39, 6.53,
-            6.6, 6.79, 7.75, 7.91, 8.19, 8.31, 8.46, 8.69, 9.11, 9.18, 9.43,
-            9.57
+            15.92, 16.05, 16.15, 16.34, 16.44, 17.04, 17.13, 17.21, 17.3, 17.55,
+            17.62, 17.82, 18.06, 19.02, 19.45, 19.53, 19.74, 19.84, 20.47,
+            20.69, 21.19, 21.26, 21.55, 22.47, 22.62, 23.63, 24.16, 24.29,
+            24.57, 24.94, 25.13, 25.27, 25.41, 25.48, 25.67, 26.63, 26.79,
+            27.07, 27.19, 27.34, 27.57, 27.99, 28.06, 28.31, 28.45, 29.13, 29.2,
+            29.85, 30.01, 30.27, 31.08, 31.2, 31.68, 32.75, 33.22, 33.32, 33.55,
+            33.79, 34.1, 34.2, 34.49, 34.67, 35.1, 35.2, 35.67, 35.73, 35.98,
+            36.52, 36.65, 36.88, 37.37, 37.79, 37.87, 38.18, 38.25, 39.13,
+            39.22, 39.55, 39.76, 40.75, 41.17, 42.4, 42.82, 43.24, 43.35, 43.44,
+            43.7, 43.76, 43.98, 44.49, 44.58, 44.68, 44.78, 45.16, 45.47, 45.69,
+            46.18, 46.68, 47.04, 47.56, 47.62, 48.06, 48.74, 49.02, 49.3, 49.36,
+            49.59, 49.82, 49.91, 50.0, 50.09, 50.35, 51.02, 51.69, 51.89, 52.24,
+            52.35, 53.16, 53.27, 53.42, 53.71, 54.0, 54.11, 54.18, 54.52, 54.91,
+            55.52, 55.63, 55.8, 56.19, 57.67, 57.75, 58.35, 58.48, 58.64, 59.07,
+            59.34, 59.83, 60.22, 60.29, 60.64, 60.71, 61.08, 61.36, 61.63,
+            61.74, 61.95, 62.88, 62.97, 63.13, 63.76, 64.75, 64.82, 64.91,
+            64.98, 65.06, 65.45, 65.81, 66.17, 66.75, 66.97, 67.12, 67.18,
+            67.35, 67.59, 67.75, 67.93, 68.43, 68.76, 69.26, 69.38, 69.47,
+            70.93, 71.49, 71.56, 71.86, 72.0, 72.35, 73.37, 74.32, 75.28, 76.23,
+            76.4, 76.55, 77.07, 77.22, 77.5, 77.74, 77.99, 78.23, 78.36, 79.69,
+            79.93
           ]
-        }
-      ]
-    },
-    {
-      "title": "movie:1730",
-      "clip": "inland-rodrigo-celuloide",
-      "startsAtSeconds": 7036,
-      "loudness": "789997479874889975376788888878744443978978899877778887868868595989787487748888997669977868877874345689996989788344579989857888744555998640",
-      "lines": [
+        },
         {
-          "host": "rodrigo-cortes",
+          "host": "juan-gomez-jurado",
           "main": true,
-          "text": "Considera que el celuloide, los 35 milímetros, consiguen que se vean cosas que ningún otro formato es capaz de hacer visibles, que ningún otro formato es capaz de filmar, que consiga hacer emerger lo escondido.",
+          "text": "Yo quiero decir algo de Inland Empire. Venga. No la veáis.",
           "starts": [
-            0.02, 0.67, 0.83, 1.09, 1.9, 2.02, 2.5, 3.57, 4.04, 4.14, 4.37,
-            4.61, 4.92, 5.02, 5.31, 5.49, 5.92, 6.02, 6.49, 6.55, 6.8, 7.34,
-            7.47, 7.7, 8.19, 8.61, 8.69, 9.0, 9.07, 9.95, 10.04, 10.37, 10.58,
-            11.57, 11.99
+            80.85, 81.13, 81.34, 81.54, 81.76, 81.82, 82.07, 82.79, 83.33,
+            83.49, 83.59
           ]
-        }
-      ]
-    },
-    {
-      "title": "movie:1730",
-      "clip": "inland-rodrigo-conejo",
-      "startsAtSeconds": 7066,
-      "loudness": "996888789888997787768888888889978787769858638989887778998734555997878888989788897778878878998988888898678876887664",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Uno podría seguir determinada historia, la historia de esa Laura Dern o ese director que es Jeremy Irons, y en el que incluso Kyle MacLachlan aparece, aunque sea en este caso con una cabeza de conejo.",
-          "starts": [
-            0.02, 0.18, 0.61, 0.88, 1.37, 1.76, 1.83, 2.18, 2.25, 2.62, 2.9,
-            3.17, 3.28, 3.49, 4.42, 4.51, 4.67, 5.3, 6.29, 6.36, 6.45, 6.52,
-            6.6, 6.99, 7.35, 7.71, 8.29, 8.51, 8.66, 8.72, 8.89, 9.13, 9.29,
-            9.47, 9.97, 10.3
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:1730",
-      "clip": "inland-arturo-dejarse",
-      "startsAtSeconds": 7111,
-      "loudness": "868887979957789758884849869898689797786988879988720278968589997878588689788889897778998884988640",
-      "lines": [
+        },
         {
           "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "Hemos conseguido que alguno se coja, uno de estos que dice: \"No, esto es muy raro\" y tal, se coja una peli y se deje llevar por los sentimientos que te provocan las imágenes de Lynch.",
-          "starts": [
-            0.02, 0.14, 0.55, 0.64, 1.05, 1.21, 1.68, 1.9, 1.96, 2.25, 2.41,
-            2.7, 2.93, 3.1, 3.16, 3.35, 3.61, 3.67, 4.08, 4.21, 4.43, 4.58,
-            5.18, 5.26, 5.41, 5.81, 6.2, 6.4, 6.64, 7.36, 7.47, 7.58, 8.08,
-            8.24, 8.6, 8.68
-          ]
+          "text": "Con esto termina tu reflexión sobre esto.",
+          "starts": [85.96, 86.08, 86.25, 86.61, 86.82, 87.26, 87.48]
         }
       ]
     }

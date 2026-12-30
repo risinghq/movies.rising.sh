@@ -5,7 +5,7 @@ import { toMediaId, type MediaTier, type MediaType } from "@/domain/catalog/medi
 import { mediaCreditsWrite } from "@/domain/catalog/credits";
 import { mediaGenresWrite } from "@/domain/catalog/metadata";
 import { personStubsWrite } from "@/domain/catalog/people";
-import { runBatch } from "@/db/kernel";
+import { insertChunks, runBatch } from "@/db/kernel";
 import type { RatingSystem } from "@/domain/rating";
 import type { LibraryStatus } from "@/shared/library-status";
 import type { Visibility } from "@/shared/types/identity";
@@ -35,7 +35,7 @@ export async function addUser(input: {
   });
 }
 
-export async function addMedia(input: {
+type MediaInput = {
   mediaType?: MediaType;
   tmdbId: number;
   title?: string;
@@ -43,12 +43,13 @@ export async function addMedia(input: {
   popularity?: number;
   releaseDate?: string;
   voteCount?: number;
-}) {
+};
+
+function mediaRow(input: MediaInput) {
   const mediaType = input.mediaType ?? "movie";
   const title = input.title ?? `Title ${input.tmdbId}`;
-  const id = toMediaId(mediaType, input.tmdbId);
-  await db.insert(media).values({
-    id,
+  return {
+    id: toMediaId(mediaType, input.tmdbId),
     mediaType,
     tmdbId: input.tmdbId,
     slug: `${mediaType}-${input.tmdbId}`,
@@ -59,8 +60,18 @@ export async function addMedia(input: {
     voteCount: input.voteCount ?? null,
     createdAt: 0,
     updatedAt: 0,
-  });
-  return id;
+  };
+}
+
+export async function addMedia(input: MediaInput) {
+  const row = mediaRow(input);
+  await db.insert(media).values(row);
+  return row.id;
+}
+
+/** Adds many titles in one trip, for a test about how many there are. */
+export async function addManyMedia(inputs: MediaInput[]) {
+  await runBatch(insertChunks(inputs.map(mediaRow), (part) => db.insert(media).values(part)));
 }
 
 export async function addEntry(input: {

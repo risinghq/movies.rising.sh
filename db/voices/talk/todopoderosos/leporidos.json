@@ -1,422 +1,164 @@
 {
   "durationSeconds": 7433,
-  "hosts": [
-    "arturo-gonzalez-campos",
-    "rodrigo-cortes",
-    "juan-gomez-jurado",
-    "javier-cansado"
-  ],
+  "hosts": ["arturo-gonzalez-campos", "rodrigo-cortes", "juan-gomez-jurado"],
   "quotes": [
     {
       "title": "movie:11787",
-      "clip": "harvey-arturo-conejo",
-      "startsAtSeconds": 5348,
-      "loudness": "85256100674489946647998799588876026698831039963203577886655577775787882000007686857699971004676426664000000000585887555614022669988050",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "Es James Stewart, es un señor que afirma que su amigo es un conejo gigante que solamente ve él y que nadie más puede ver. Y así empieza la película.",
-          "starts": [
-            0.02, 0.79, 1.1, 1.42, 1.59, 1.82, 2.33, 3.37, 4.14, 4.92, 5.15,
-            5.61, 5.77, 5.92, 6.35, 7.6, 7.67, 8.37, 8.58, 9.13, 9.19, 9.29,
-            9.53, 9.69, 9.91, 11.07, 11.15, 11.34, 11.71, 11.81
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:11787",
-      "clip": "harvey-rodrigo-verdad",
+      "context": "La hondura y sencillez de la fábula de Harvey",
+      "clip": "harvey-5409-5492",
       "startsAtSeconds": 5409,
-      "loudness": "8989789878889988984868799868776879887500006883799178788446699999774788788899878786677761025688112210089998986589888574877647636760000000",
+      "loudness": "7889679867889988883768789857776879877500006883799178778446688999773688688899878786677761025578112100088998885579888564866546636760000003688667698788645787865367775756676766465400056783004762339944760332068877768766401557867713321000797999938994778787787678998565476986961118789788887762557700211067889978578500000077897766597413543057887699899866786100000767787708888558966886644881076789699947987779868478887688860007788987888820005779720232588989878888600000067899876688760478876589887996588868759697787888500000868999888777496787874779620000869895877998776768867667674968888770001049985866989999949979300056991200786876212085996984000289979983000000698796998779967863001048987798877888989978993998997989970000076883446430799988588989689788820058988998673597959785000789996885417689988988777776765266877587665469876665667477585620",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Esta película tiene una hondura y una complejidad luego extrañas desde la sencillez, porque como sucede en los aspectos más complejos de la vida, muchas cosas son verdad a la vez.",
+          "text": "Esta película tiene una hondura y una complejidad luego extrañas desde la sencillez, porque como sucede en los aspectos más complejos de la vida, muchas cosas son verdad a la vez. La película no es simplemente la definición de si está loco o no. No solamente es si de verdad existirá el tal Harvey, que obviamente no debería poder existir, está claro que tiene un problema mental o no, sino que incluso si descubriéramos que sí que existe, no basta con tener la razón o no, porque este es un hombre encantador. Y a la vez es un hombre alcohólico. Y lo es, y tiene un problema muy serio. Y este conejo podría existir o podría no existir. Pero a la vez él tiene problemas sociales que nos permiten anticipar un pasado de daño muy claro. Y podemos ver que es una persona enormemente amable, enormemente cálida, lo es, afable, hace sentir a todo el mundo alrededor, pero también hay una enorme tristeza detrás de todo eso. Y podemos percibir a una persona rota o que se rompió en su momento y que su daño cerebral puede ser cierto. Por otro lado, es una persona que puede tener, de verdad, problemas psicológicos, y eso es plenamente compatible con el hecho de que tal vez esta criatura exista. Y todo esto es posible a la vez en una fábula muy simple, muy sencilla y muy divertida en que todas esas ramificaciones caben.",
           "starts": [
             0.02, 0.19, 0.41, 0.51, 0.94, 1.45, 1.57, 1.91, 2.39, 2.57, 3.14,
             3.41, 4.23, 5.01, 5.21, 5.61, 6.15, 6.25, 6.53, 6.9, 7.02, 7.36,
-            7.42, 7.5, 7.64, 7.9, 8.14, 8.4, 8.98, 9.08, 9.24
-          ]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "La película no es simplemente la definición de si está loco o no.",
-          "starts": [
-            10.08, 10.18, 10.49, 10.69, 10.92, 11.36, 11.46, 12.01, 12.07,
-            12.18, 12.39, 12.63, 12.69
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:11787",
-      "clip": "harvey-rodrigo-encantador",
-      "startsAtSeconds": 5433,
-      "loudness": "77878778667899846546698795101878978888876256760021107788997868840000107699776679731354306799769989986688610000376554",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Incluso si descubriéramos que sí que existe, no basta con tener la razón o no, porque este es un hombre encantador. Y a la vez es un hombre alcohólico. Y lo es, y tiene un problema muy serio.",
-          "starts": [
-            0.02, 0.45, 0.66, 1.52, 1.63, 1.82, 1.92, 2.89, 3.19, 3.44, 3.59,
-            3.81, 3.97, 4.34, 4.4, 5.16, 5.38, 5.49, 5.56, 5.63, 5.78, 7.0,
-            7.08, 7.14, 7.24, 7.38, 7.46, 7.54, 7.71, 8.87, 8.97, 9.11, 9.28,
-            9.34, 9.49, 9.6, 10.0, 10.15
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:11787",
-      "context": "Sobre su hija pequeña.",
-      "clip": "harvey-cansado-churri",
-      "startsAtSeconds": 5610,
-      "loudness": "799898877556661078877876476777765768799868887576778696501077468869787849684645178799988877777775555698989896997637988853",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "Tenía dos perros invisibles. Y entonces siempre estaba con ellos. Entonces iba al coche y decía: «Espera, que me falta todavía Churri». Entonces abría la puerta, entraba Churri y tal. Y volvía a cerrar la puerta.",
-          "starts": [
-            0.02, 0.19, 0.29, 0.58, 1.63, 1.69, 1.9, 2.37, 2.63, 2.69, 2.74,
-            3.04, 3.56, 3.65, 3.89, 3.95, 4.01, 4.27, 4.35, 4.63, 4.9, 5.15,
-            5.81, 6.04, 6.34, 6.42, 6.71, 7.01, 7.53, 7.63, 7.89, 8.25, 8.46,
-            8.52, 8.72, 8.82
-          ]
-        },
-        {
-          "host": "javier-cansado",
-          "text": "Y volvía a cerrar la puerta.",
-          "starts": [9.01, 9.07, 9.18, 9.34, 9.43, 9.54]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "¿Y la vais a ver los sábados?",
-          "starts": [9.97, 10.07, 10.17, 10.37, 10.44, 10.54, 10.76]
-        }
-      ]
-    },
-    {
-      "title": "movie:11787",
-      "context": "Sobre el puca, el espíritu de la mitología irlandesa.",
-      "clip": "harvey-juan-trickster",
-      "startsAtSeconds": 5725,
-      "loudness": "77677778785668856555589940000988973079948832998797788688998540598839787898878888988838661678986425779861001027640",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "Cambia formas, como de hechizo de Harry Potter. A ver.",
-          "starts": [0.02, 0.24, 0.6, 0.84, 0.97, 1.4, 1.52, 1.74, 2.12, 2.22]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Trickster, Loki, el que te hace todos los trucos y se ríe de ti a tus espaldas.",
-          "starts": [
-            2.89, 3.72, 4.72, 4.97, 5.15, 5.27, 5.46, 5.7, 6.63, 7.14, 7.34,
-            7.54, 7.77, 7.85, 8.12, 8.39, 8.88
-          ]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "text": "El Mago Pop.",
-          "starts": [9.72, 9.89, 10.16]
-        }
-      ]
-    },
-    {
-      "title": "movie:141",
-      "clip": "donnie-rodrigo-disfraces",
-      "startsAtSeconds": 5848,
-      "loudness": "989798888788988786654227984998762577886645776627888860010589885886887898777899687388888887679612212867689986988777884889888776999888777755799577888889998779869740110799889887620078665788653220268677649963077599663000698775",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "La impresión de que atendemos a una criatura mitológica extraña, una especie de ser extraterrenal, o al menos venido de otro plano, de otra dimensión, hasta que vemos que cuando la historia se desarrolla y el pasado se hace futuro, y el futuro pasado, simplemente era alguien disfrazado para una fiesta de disfraces.",
-          "starts": [
-            0.02, 0.09, 0.54, 0.63, 0.74, 1.41, 1.48, 2.34, 3.35, 3.99, 4.46,
-            4.57, 4.95, 5.73, 6.09, 7.01, 7.1, 7.19, 7.45, 7.74, 7.81, 8.08,
-            8.55, 8.61, 8.83, 9.88, 10.17, 10.36, 10.73, 10.9, 11.31, 11.47,
-            12.06, 12.24, 13.05, 14.01, 14.13, 14.55, 14.64, 14.77, 15.14,
-            15.21, 15.29, 15.61, 16.49, 17.06, 17.82, 18.08, 19.52, 19.67,
-            19.92, 20.56, 20.65
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:141",
-      "clip": "donnie-juan-peor",
-      "startsAtSeconds": 5914,
-      "loudness": "8969997897789883787778665430788786776510477600777740058889899816889847888998878887400300078889997999989886885940000010",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "He visto la semana pasada, voy a decir: «Uy, aquí salió un conejo. Voy a verla otra vez». Y me he quedado peor que cuando hablamos de ella en Viajes en el Tiempo. Porque creo que en aquel momento la entendí mejor.",
-          "starts": [
-            0.02, 0.1, 0.5, 0.6, 0.93, 1.32, 1.4, 1.46, 1.67, 1.83, 1.98, 2.17,
-            2.26, 2.85, 2.96, 3.54, 4.11, 4.28, 5.35, 5.46, 5.54, 5.6, 5.8, 6.3,
-            6.4, 6.91, 7.3, 7.38, 7.49, 7.59, 7.82, 7.9, 8.01, 8.96, 9.19, 9.37,
-            9.46, 9.56, 9.84, 10.21, 10.3, 10.67
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:141",
-      "clip": "donnie-juan-rodrigo",
-      "startsAtSeconds": 5925,
-      "loudness": "5598878876897889987989888896988865578500000069998978888858776788788889888898889884013485975549610044799578887586798577777778779998700059898982872767669557897678769977630",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "text": "¿Tienes una idea sobre ella ya?",
-          "starts": [0.02, 0.22, 0.32, 0.46, 0.67, 0.8]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "text": "No.",
-          "starts": [1.02]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Porque tenía que entenderla desde el viaje en el tiempo y yo decía: «Bueno». Y ahora he intentado entenderla desde el conejo y me he quedado como Rodrigo.",
-          "starts": [
-            1.2, 1.43, 1.61, 1.67, 2.13, 2.29, 2.37, 2.58, 2.65, 2.74, 3.01,
-            3.07, 3.19, 3.5, 4.46, 4.54, 4.63, 4.69, 4.97, 5.4, 5.53, 5.61,
-            6.08, 6.15, 6.25, 6.34, 6.4, 6.62
-          ]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "Es que hay películas que no hay que entender. Como las de Lynch, por ejemplo, como Lost Highway. No son películas para entender, son para experimentar.",
-          "starts": [
-            6.93, 7.03, 7.1, 7.16, 7.6, 7.72, 8.58, 8.7, 8.87, 10.91, 11.05,
-            11.19, 11.27, 11.57, 11.71, 12.14, 12.35, 12.55, 13.45, 13.7, 13.84,
-            14.14, 14.5, 15.15, 15.39, 15.62
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:141",
-      "context": "Sobre las películas de David Lynch y esta.",
-      "clip": "donnie-rodrigo-lynch",
-      "startsAtSeconds": 5939,
-      "loudness": "7989997687476758957698848778997988788979988989792112899878877469942279875898487777679650000768888747899957889976886887898767889776769732148867997988879860025642",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "No son películas para entender, son para experimentar o, en todo caso, son para entender desde volantes no necesariamente racionales. Hay otras formas de entender las cosas, de forma emocional o dejándote llevar por determinada sensorialidad o fascinación sin necesidad de intelectualizar.",
-          "starts": [
-            0.02, 0.27, 0.41, 0.71, 1.07, 1.72, 1.96, 2.19, 2.88, 2.97, 3.06,
-            3.26, 3.48, 3.63, 3.74, 4.17, 4.37, 5.19, 5.37, 6.05, 6.82, 6.97,
-            7.26, 7.69, 7.75, 8.11, 8.32, 9.13, 9.2, 9.61, 10.25, 10.36, 11.11,
-            11.44, 11.59, 12.06, 12.68, 12.74, 13.74, 13.92, 14.3, 14.36
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:141",
-      "clip": "donnie-juan-jake",
-      "startsAtSeconds": 5957,
-      "loudness": "989889878787868367895984660889899898075300003828877899399878876867778067786747777305787887323827899868820000005998979888996586432567530",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Que Jake Gyllenhaal es una mala bestia. Que no se puede entender de dónde sale ese chico, que no sé cuántos años tendría ahí, supongo que 19 o por ahí. Y que no ha dejado de serlo desde entonces.",
-          "starts": [
-            1.71, 1.84, 2.08, 2.7, 2.83, 2.98, 3.34, 4.7, 5.02, 5.26, 5.39,
-            5.71, 6.0, 6.07, 6.26, 6.42, 6.58, 7.03, 7.09, 7.17, 7.26, 7.51,
-            7.67, 7.99, 8.28, 8.62, 9.31, 9.93, 10.03, 10.18, 11.08, 11.17,
-            11.3, 11.39, 11.45, 11.7, 11.77, 12.1, 12.27
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:141",
-      "context": "Sobre señalar los fallos de una película.",
-      "clip": "donnie-arturo-cargarse",
-      "startsAtSeconds": 5984,
-      "loudness": "87768776787876859989799986689698886661210000988888869689847987888687697588885888589889764764578775443518885747667367662104857711898752",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "Que por eso es tan fácil decir: «No, pero falla mucho cuando el personaje hace tal», porque es...",
-          "starts": [
-            0.02, 0.11, 0.23, 0.35, 0.43, 0.59, 0.92, 1.17, 1.33, 1.52, 1.84,
-            2.15, 2.4, 2.48, 3.06, 3.23, 3.39, 3.6
+            7.42, 7.5, 7.64, 7.9, 8.14, 8.4, 8.98, 9.08, 9.24, 10.08, 10.18,
+            10.49, 10.69, 10.92, 11.36, 11.46, 12.01, 12.07, 12.18, 12.39,
+            12.63, 12.69, 13.57, 14.16, 14.7, 14.96, 15.16, 15.26, 15.49, 16.07,
+            16.2, 16.5, 16.8, 16.89, 17.34, 17.94, 18.64, 18.85, 19.45, 20.32,
+            20.61, 20.7, 20.87, 20.93, 21.76, 22.12, 22.2, 23.19, 23.91, 24.43,
+            24.86, 25.07, 25.93, 26.04, 26.23, 26.33, 27.3, 27.6, 27.85, 28.0,
+            28.22, 28.38, 28.75, 28.81, 29.57, 29.79, 29.9, 29.97, 30.04, 30.19,
+            31.41, 31.49, 31.55, 31.65, 31.79, 31.87, 31.95, 32.12, 33.28,
+            33.38, 33.52, 33.69, 33.75, 33.9, 34.01, 34.41, 34.56, 35.49, 35.56,
+            35.74, 36.33, 36.64, 37.15, 37.24, 37.55, 37.64, 38.3, 38.38, 38.44,
+            38.55, 38.72, 38.86, 39.3, 39.68, 40.13, 40.22, 40.34, 40.75, 41.19,
+            41.74, 42.24, 42.4, 43.23, 43.4, 44.27, 44.35, 44.69, 44.79, 44.87,
+            44.96, 45.05, 46.17, 46.87, 47.57, 48.13, 48.58, 48.75, 48.97,
+            49.37, 49.55, 49.88, 49.95, 50.07, 50.14, 50.32, 51.4, 51.55, 51.76,
+            51.85, 51.97, 52.28, 53.0, 53.35, 53.42, 53.74, 54.42, 54.51, 54.94,
+            55.43, 55.49, 55.63, 56.08, 56.47, 56.56, 56.65, 56.86, 57.16,
+            57.22, 57.37, 58.47, 58.83, 58.96, 59.19, 59.46, 59.9, 60.2, 60.77,
+            61.63, 61.74, 61.94, 62.63, 62.79, 62.91, 63.77, 63.87, 64.13,
+            65.29, 65.42, 65.7, 66.13, 67.47, 67.64, 67.79, 67.88, 68.42, 68.91,
+            69.07, 69.16, 69.4, 69.47, 69.61, 69.85, 70.0, 70.21, 71.29, 72.47,
+            72.56, 72.82, 72.96, 73.02, 73.32, 73.38, 73.5, 73.69, 73.76, 73.92,
+            74.68, 74.92, 75.75, 75.9, 76.9, 76.99, 77.17, 78.02, 78.15, 78.26,
+            78.61, 78.84, 79.56
           ]
         },
         {
           "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "El resumen más fácil, o la forma más fácil de cargarse algo.",
+          "text": "Es una poesía, es un poema, no una película.",
           "starts": [
-            4.4, 4.59, 5.0, 5.17, 5.85, 6.02, 6.11, 6.39, 6.56, 7.24, 7.65, 8.16
+            80.04, 80.18, 80.3, 80.73, 80.85, 81.21, 81.66, 81.89, 82.09
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:141",
+      "context": "El conejo de Donnie Darko y por qué la película no se puede explicar",
+      "clip": "donnie-darko-5817-5895",
+      "startsAtSeconds": 5817,
+      "loudness": "6779887898788889868378865578988898888847868887678793566768879757775896454446469999841010149989889996998559988999888849974048889878698787886676765534655555677377574000087786688987879996177988756784665205787775674878677546977588874558787687877400000598888677754597788977788688798888967864966887968986887876877998600102889787888887878777766532179769876505778665366665568887300005798738877777877667887866877867765873111057656899889777678718897777669998776776457885688777979977788686201007998798765000775556884531103776765397610765986500006988998758896889888838578787678888876799766799779887887783838853000598867886969887775877500003449986988750488575720788998888877559789887769967477750007877698887500777921110698998989898957200899998999768777275764688989899999999875898868598227976987388730",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Para empezar, es complicado interpretar Donnie Darko, o quizá no, porque hay un millón de interpretaciones en la red, así que tal vez sea muy sencillo. Pero el propio Richard Kelly se ha negado siempre a ofrecer una interpretación. Cuando vemos ese terrible conejo enorme inicialmente, como esa especie de testigo silente del desconcierto de Donnie Darko con ese universo de viajes en el tiempo y de realidad desdoblada, nos da la impresión de que atendemos a una criatura mitológica extraña, una especie de ser extraterrenal, o al menos venido de otro plano, de otra dimensión, hasta que vemos que cuando la historia se desarrolla y el pasado se hace futuro, y el futuro pasado, simplemente era alguien disfrazado para una fiesta de disfraces. Y a la vez, el adverbio simplemente no se compadece demasiado bien con lo que sucede porque eso no le quita un ápice de resonancia y sigue teniendo su ubicación mística, como alguien que de alguna manera anticipa lo que va a suceder de una forma que no se puede eludir. En fin, también presiento que he contado mucho. Y en realidad de Donnie Darko no se puede contar... no se puede contar.",
+          "starts": [
+            0.01, 0.02, 0.38, 0.49, 0.88, 1.27, 1.66, 2.05, 2.33, 2.76, 2.94,
+            3.17, 3.24, 3.37, 3.62, 3.68, 4.65, 4.81, 4.97, 5.25, 5.52, 5.63,
+            5.83, 5.91, 6.23, 6.47, 7.79, 12.39, 12.45, 12.72, 13.04, 13.22,
+            13.41, 13.47, 13.83, 14.73, 15.05, 15.39, 15.5, 17.31, 17.62, 17.82,
+            18.49, 19.21, 20.13, 20.78, 21.47, 21.67, 21.77, 22.06, 22.12,
+            22.93, 25.37, 25.52, 26.4, 26.64, 26.88, 27.12, 27.31, 27.68, 28.31,
+            28.59, 28.89, 28.99, 29.1, 29.45, 29.53, 29.79, 30.39, 31.59, 31.74,
+            31.8, 31.87, 32.32, 32.41, 32.52, 33.19, 33.26, 34.12, 35.13, 35.77,
+            36.24, 36.35, 36.73, 37.51, 37.87, 38.79, 38.88, 38.97, 39.23,
+            39.52, 39.59, 39.86, 40.33, 40.39, 40.61, 41.66, 41.95, 42.14,
+            42.51, 42.68, 43.09, 43.25, 43.84, 44.02, 45.65, 45.79, 45.91,
+            46.33, 46.42, 46.55, 46.92, 46.99, 47.07, 47.39, 48.27, 48.84, 49.6,
+            49.86, 51.3, 51.45, 51.7, 52.34, 52.43, 53.44, 53.54, 53.6, 53.75,
+            54.04, 54.13, 54.6, 55.16, 55.27, 55.41, 56.09, 56.55, 56.69, 56.8,
+            56.88, 56.96, 57.37, 57.59, 57.74, 57.86, 57.99, 58.33, 58.99,
+            60.19, 60.43, 61.04, 61.1, 61.35, 61.76, 62.97, 64.06, 64.89, 65.08,
+            65.28, 65.36, 65.42, 65.63, 65.9, 66.65, 66.77, 66.87, 66.95, 67.39,
+            67.45, 67.51, 67.62, 68.42, 68.54, 68.66, 68.8, 69.69, 70.6, 70.67,
+            70.84, 71.06, 71.28, 71.37, 71.45, 71.74, 72.42, 72.48, 72.54,
+            72.82, 72.95, 73.09, 73.26, 73.33, 73.43, 73.58, 73.98, 74.12,
+            74.21, 74.3
           ]
         },
         {
-          "host": "arturo-gonzalez-campos",
-          "text": "¿No? Y luego están las emociones y estas cosas que ocurren, ¿no? Que van más allá.",
+          "host": null,
+          "text": "Absolutamente nada.",
+          "starts": [74.61, 75.23]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Es que no hay manera de explicar esa película ni de coña.",
           "starts": [
-            8.42, 8.54, 8.64, 8.79, 9.01, 9.16, 9.7, 9.76, 10.01, 10.24, 10.76,
-            11.21, 11.3, 11.49, 12.16, 12.38
+            75.34, 75.4, 75.52, 75.6, 75.74, 75.98, 76.05, 76.53, 76.7, 77.38,
+            77.64, 77.76
           ]
         }
       ]
     },
     {
       "title": "movie:856",
-      "clip": "roger-rodrigo-looney",
+      "context": "Las raíces Looney Tunes de la película y la animación de Richard Williams",
+      "clip": "who-framed-roger-rabbit-6391-6473",
       "startsAtSeconds": 6391,
-      "loudness": "7999999887300088547757815166689588788689878777898400047989877668577776887766784010665888877897005668885644078876999889866565899887768375463779981000066645466879668687878877563",
+      "loudness": "79999998873000885477578152666895887886898787778984000479898786685777768877667840106658888778970056688856440788769998898665658998877683764637799810000666454668796686878788787888750100776996628889996016856888887877684888888578863666796567587777298888788423108688787677567577686998778861864887776886889887867876210689877788567564678767510233410899999500579789978888888848887888988789889985379878979321179989984525669999998879979858779768787789768860110055999998834424447999979875567876989988897867788768776887466775465888500000368888677886665400587697758767886788776887377775019898865003000045778986765889878763766242655428997888868999787776866687612774765865531776648887777788746648874767877554465687678678787650111388749501068787887758877766879968776759987777998798856798967883817777799999887988888850110068867666784130000000",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Siendo del universo Disney, en teoría. Sin embargo, tiene mucho más que ver con el universo de los Looney Tunes, desde Baby Herman hasta el propio Roger Rabbit, que tiene mucho que ver con Bugs Bunny, que tiene que ver con el Happy Rabbit y con esas raíces clásicas.",
+          "text": "Es una película de Disney. Bueno, es lo que prueba Zemeckis, pero siendo del universo Disney en teoría, sin embargo tiene mucho más que ver con el universo de los Looney Tunes, desde Herman hasta el propio Roger Rabbit, que tiene mucho que ver con Bugs Bunny, con el Happy Rabbit y con esas raíces clásicas, aunque lo lleva a otro universo. De hecho, probablemente uno de los personajes menos interesantes de la película sea el propio Roger Rabbit, ¿no? Es la excusa argumental, pero Jessica resulta mucho más interesante y determinado...",
           "starts": [
-            2.75, 3.19, 3.37, 3.92, 4.41, 4.51, 5.28, 5.5, 5.63, 5.81, 6.03,
-            6.2, 6.32, 6.45, 6.63, 6.7, 7.07, 7.13, 7.33, 7.56, 8.25, 8.41,
-            8.58, 8.74, 8.89, 8.95, 9.65, 9.93, 10.71, 10.8, 11.01, 11.25,
-            11.36, 11.58, 11.96, 12.35, 12.77, 12.86, 13.09, 13.22, 13.32,
-            13.52, 13.66, 14.01, 15.52, 15.6, 15.76, 16.15, 16.51
+            0.02, 0.11, 0.21, 0.51, 0.6, 1.43, 1.57, 1.64, 1.72, 1.91, 2.25,
+            2.59, 2.75, 3.19, 3.37, 3.92, 4.41, 4.51, 5.28, 5.5, 5.63, 5.81,
+            6.03, 6.2, 6.32, 6.45, 6.63, 6.7, 7.07, 7.13, 7.33, 7.56, 8.25, 8.5,
+            8.74, 8.89, 8.95, 9.65, 9.93, 10.71, 10.8, 11.01, 11.25, 11.36,
+            11.58, 11.96, 12.35, 13.32, 13.52, 13.66, 14.01, 15.52, 15.6, 15.76,
+            16.15, 16.51, 16.96, 17.12, 17.24, 18.19, 18.26, 18.38, 19.03,
+            19.09, 19.21, 19.93, 20.03, 20.09, 20.16, 20.52, 20.75, 21.52,
+            21.59, 21.67, 21.93, 22.05, 22.11, 22.71, 23.03, 23.33, 23.54,
+            23.68, 24.05, 24.49, 25.57, 25.72, 26.23, 26.54, 26.76, 26.94,
+            27.55, 27.69
           ]
-        }
-      ]
-    },
-    {
-      "title": "movie:856",
-      "clip": "roger-rodrigo-jessica",
-      "startsAtSeconds": 6411,
-      "loudness": "7957889988978894988979689963776997677687877199898788333159688887777577678797999878862864997887986999987878886221799978898577564788878520344420999975",
-      "lines": [
+        },
         {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Uno de los personajes menos interesantes de la película sea el propio Roger Rabbit, ¿no? Es la excusa argumental, pero Jessica resulta mucho más interesante.",
-          "starts": [
-            0.02, 0.12, 0.18, 0.25, 0.61, 0.84, 1.61, 1.68, 1.76, 2.02, 2.14,
-            2.2, 2.8, 3.12, 3.42, 3.63, 3.77, 4.14, 4.58, 5.66, 5.81, 6.32,
-            6.63, 6.85, 7.03
-          ]
+          "host": null,
+          "text": "Baby Herman.",
+          "starts": [28.41, 28.87]
         },
         {
           "host": "rodrigo-cortes",
-          "text": "Y determinado... Baby Herman. Baby Herman y el universo de malvados con Christopher Lloyd a la cabeza.",
+          "text": "Baby Herman y el universo de malvados con Christopher Lloyd a la cabeza. En fin, es una película de la que ya hablaremos cuando nos toque hablar de Zemeckis. En cualquier caso, aquellos balbuceos iniciales en la definición del personaje, en sus primeros bocetos, fueron llevados a su último término con la incorporación como director de animación de Richard Williams. De Richard Williams hablamos en una ocasión, no sé si lo recordáis, cuando hablamos de The Thief and the Cobbler en...",
           "starts": [
-            7.64, 7.78, 8.5, 8.96, 9.41, 9.71, 10.0, 10.07, 10.15, 11.33, 11.61,
-            12.17, 12.42, 12.82, 13.01, 13.07, 13.13
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:856",
-      "clip": "roger-arturo-warner",
-      "startsAtSeconds": 6473,
-      "loudness": "88888888877799887786464241777786993212444458688877866788657378877518778875136777277778577988888768899778868467977868768747852136753772178789986734201035698959998767447499731055677776756998367698753",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "¿No? Están uniendo los personajes de la Warner, que eran los que de verdad Spielberg adoraba. De hecho, en cuanto pudo hizo los Baby Looney Tunes, porque es lo que de verdad le gusta. A él es Chuck Jones, aunque solo tenga un corto bueno.",
-          "starts": [
-            4.92, 5.02, 5.25, 5.5, 5.63, 6.02, 6.09, 6.18, 6.91, 6.99, 7.64,
-            8.03, 8.21, 8.31, 8.6, 9.63, 10.12, 10.18, 10.33, 10.41, 10.71,
-            11.07, 11.33, 11.53, 11.82, 12.05, 12.65, 12.76, 12.9, 13.1, 13.55,
-            13.65, 13.9, 15.44, 15.78, 15.84, 16.01, 16.4, 16.78, 17.43, 17.58,
-            17.77, 18.0, 18.2, 18.46
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:856",
-      "context": "Sobre el libro en que se basa.",
-      "clip": "roger-juan-novela",
-      "startsAtSeconds": 6333,
-      "loudness": "78999845877968648620078898300698558708886002686888735677774876888879749878981128888879899997100777878999887988778788730000000458689974000136877999987885888887777635878721889896978887895000699850000399417887587741",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Era una novela que no se parece nada. Pero nada. Nada, a la película, salvo que se introducen, digamos, los temas de que existe Toontown, de que hay una posibilidad de que los dibujos animados interactúen con la realidad. Sacan dos frases de la novela.",
-          "starts": [
-            0.02, 0.15, 0.29, 0.73, 0.84, 0.93, 1.06, 1.46, 2.14, 2.31, 2.94,
-            3.34, 3.43, 3.71, 4.35, 4.64, 5.22, 5.64, 6.36, 6.74, 6.92, 7.93,
-            8.01, 8.09, 8.43, 9.56, 9.65, 9.92, 10.18, 10.57, 12.74, 12.83,
-            13.01, 14.01, 14.32, 14.88, 15.41, 15.55, 16.35, 16.99, 17.38,
-            17.55, 17.95, 18.02, 18.1
+            29.32, 29.62, 29.91, 29.98, 30.06, 31.24, 31.52, 32.08, 32.33,
+            32.73, 32.92, 32.98, 33.04, 35.06, 35.13, 35.27, 35.37, 35.47,
+            35.83, 35.89, 35.99, 36.1, 36.21, 36.65, 37.21, 37.35, 37.81, 38.15,
+            39.05, 39.94, 40.0, 40.24, 41.04, 41.44, 41.91, 42.36, 42.43, 42.69,
+            43.03, 43.12, 43.51, 43.57, 43.7, 44.06, 44.97, 46.66, 48.03, 48.09,
+            48.25, 48.56, 48.88, 48.96, 49.02, 49.49, 49.66, 49.91, 49.97,
+            50.36, 50.52, 50.8, 51.21, 51.29, 51.53, 52.47, 53.15, 53.24, 54.26,
+            54.66, 54.72, 54.84, 55.02, 55.15, 55.61, 55.82, 56.31, 56.56,
+            56.81, 57.06, 57.31, 57.56, 57.81
           ]
         },
         {
-          "host": "juan-gomez-jurado",
-          "text": "Una vez. ¿Una? La buena.",
-          "starts": [18.86, 19.07, 19.8, 20.19, 20.32]
-        }
-      ]
-    },
-    {
-      "title": "movie:856",
-      "context": "Sobre el guion de J. J. Abrams para una segunda parte.",
-      "clip": "roger-juan-propaganda",
-      "startsAtSeconds": 6613,
-      "loudness": "698958899867788976678884855988978788778968779996584650000000298997289987126998859898638577898566746574677540777987778750277877997789865400177778660352200",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Plantea es que se llevan a Jessica Rabbit a la Alemania nazi y que la obligan a trabajar en cortos de propaganda nazi. Y entonces los dibujos, los toons, se plantean que van a viajar allí para salvarla.",
-          "starts": [
-            0.02, 0.35, 0.44, 0.57, 0.72, 0.86, 1.01, 1.37, 1.66, 1.72, 1.78,
-            2.18, 2.55, 2.64, 2.74, 2.81, 3.08, 3.15, 3.53, 3.62, 3.91, 3.99,
-            4.86, 6.08, 6.18, 6.74, 8.0, 8.59, 9.39, 10.2, 10.8, 11.3, 11.41,
-            11.54, 12.31, 12.71, 13.01, 14.09
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:856",
-      "context": "Sobre el mismo guion.",
-      "clip": "roger-juan-schindler",
-      "startsAtSeconds": 6633,
-      "loudness": "779999899987898241000027987776400000017876669898720000000039887786988999878698645689989567858887798766887257478667656567877556452778777404403364898899989988988787635689898997988889862101650",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "text": "El guion era increíblemente paródico. Con los nazis.",
-          "starts": [0.02, 0.18, 0.35, 0.44, 1.13, 3.83, 4.22, 4.41]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Cuando aterriza de nuevo en manos de Spielberg, después de dar muchas vueltas, Spielberg dice: «Es que ya he hecho La lista de Schindler y entonces es que me viene mal».",
-          "starts": [
-            5.88, 6.2, 6.71, 6.78, 7.03, 7.12, 7.36, 7.43, 7.94, 8.31, 8.38,
-            8.83, 9.62, 10.03, 10.44, 10.65, 10.79, 10.92, 10.98, 11.08, 11.29,
-            11.39, 11.68, 11.74, 12.16, 12.29, 12.64, 12.83, 12.98, 13.07, 13.26
-          ]
+          "host": null,
+          "text": "En nuestro programa hermano.",
+          "starts": [58.95, 59.01, 59.97, 60.29]
         },
         {
           "host": "rodrigo-cortes",
-          "text": "Meter dibujos en La lista de Schindler, ¿no? Se iba a entender raro.",
+          "main": true,
+          "text": "Y Richard Williams es uno de los grandísimos de la animación. Además, tiene uno de los mejores tratados y libros sobre el arte de la animación. Hizo un trabajo absolutamente espectacular, inaudito y muy difícil de explicar en esa época, dotando de verdadera tridimensionalidad a dibujos clásicos.",
           "starts": [
-            14.52, 14.8, 15.19, 15.25, 15.31, 15.54, 15.75, 15.97, 16.57, 16.69,
-            16.77, 16.83, 17.9
+            61.95, 62.61, 62.88, 63.99, 64.12, 64.72, 64.79, 64.98, 65.95,
+            66.01, 66.07, 66.6, 66.9, 67.09, 67.25, 67.31, 67.61, 68.3, 69.02,
+            69.48, 69.86, 70.0, 70.08, 70.49, 70.58, 71.37, 72.36, 72.81, 73.29,
+            73.7, 74.47, 75.26, 75.84, 75.9, 76.03, 76.37, 76.45, 76.89, 77.01,
+            77.58, 78.01, 78.37, 78.47, 78.88, 80.42, 80.86, 81.2
           ]
         }
       ]

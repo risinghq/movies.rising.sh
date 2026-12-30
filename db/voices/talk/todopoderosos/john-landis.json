@@ -9,1777 +9,861 @@
   "quotes": [
     {
       "title": "movie:54123",
-      "clip": "schlock-arturo-mono",
-      "startsAtSeconds": 1128,
-      "loudness": "388787776897738835999768877878798746998478767579835049979888888478777558798400102496896688884004764",
+      "context": "La escena de la chica ciega y las raíces del humor físico de John Landis",
+      "clip": "schlock-1295-1358",
+      "startsAtSeconds": 1294,
+      "loudness": "567787776947715697989897986678798986132210079730279998877888777760002978676799986677778996777896760000788998899977776678887878888887886686989875778776777888615477768545544779886678765775788885788877786776788763217977977798787987755787888767789879975446652998899889879898986998788887887988587878886569789889756510689768999977986497555788875898665301200899997898899497200887507789997789999778878778499686777488979976787765777786365401100078837712218896977784999757789949788998878787888878887877665847997777726398612100499776998999893856487989985868788887899586114168885877986566877687667874100387675331889888877998999888755668865630487212",
       "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "Hace mucho que no veo Schlock, pero quizá la secuencia más divertida o la que más recuerdo ahora es una en la que una chica encantadora, su interés amoroso, le tira un palo y le obliga a devolverlo varias veces.",
+          "starts": [
+            0.02, 0.19, 0.46, 0.54, 0.66, 0.87, 1.08, 1.39, 1.63, 1.71, 2.03,
+            2.17, 2.43, 2.49, 2.58, 2.72, 2.95, 3.35, 4.35, 4.92, 5.32, 5.44,
+            5.56, 5.88, 6.86, 7.14, 8.04, 8.37, 9.04, 10.21, 10.38, 10.61,
+            10.79, 11.21, 11.29, 11.54, 12.23, 12.33, 12.84, 13.16
+          ]
+        },
         {
           "host": "arturo-gonzalez-campos",
           "main": true,
-          "text": "Si hay un mono, es divertida. Esto voy a defenderlo durante todo el programa, ya lo sabéis. Película que tiene un mono, película que está bien. Y que hay que verla.",
+          "text": "Ella es ciega, lo confunde con un perro. Yo es que la vi ayer y antes de ayer y antes de ayer y la veo todo el rato.",
           "starts": [
-            0.02, 0.18, 0.29, 0.37, 0.55, 0.65, 1.22, 1.83, 2.04, 2.11, 2.66,
-            3.0, 3.23, 3.37, 4.01, 4.17, 4.71, 5.26, 5.71, 5.8, 5.95, 6.05,
-            6.46, 6.86, 6.94, 7.2, 8.18, 8.34, 8.51, 8.65, 8.83
+            13.51, 13.67, 13.73, 14.09, 14.18, 14.5, 14.6, 15.22, 15.83, 15.89,
+            15.95, 16.03, 16.12, 16.23, 16.62, 16.71, 16.94, 17.0, 17.35, 17.47,
+            17.66, 17.76, 18.08, 18.18, 18.34, 18.55, 18.75, 18.86
           ]
-        }
-      ]
-    },
-    {
-      "title": "movie:54123",
-      "clip": "schlock-rodrigo-destruccion",
-      "startsAtSeconds": 1186,
-      "loudness": "788898998887769948789574200086999717987888877888997644679786721100008995974385764",
-      "lines": [
+        },
         {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "No soporta el caos y no soporta la destrucción gratuita. Y si algo ama John Landis por encima de todo, es la destrucción gratuita y el caos.",
-          "starts": [
-            0.02, 0.16, 0.43, 0.5, 0.85, 0.91, 1.06, 1.44, 1.52, 1.98, 2.8,
-            2.87, 3.05, 3.51, 3.79, 4.04, 4.28, 4.4, 4.63, 4.73, 4.83, 4.93,
-            5.07, 5.57, 6.8, 7.01, 7.13
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:54123",
-      "clip": "schlock-rodrigo-generacion",
-      "startsAtSeconds": 1257,
-      "loudness": "97589998557884657899877898789887611002999988788988778876877200688896878839699878499887899948475878786657778987688789988877778821100788788877747779899588788887888777778696889769888887887764111058764",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Es algo que les gustaba a chavales de 17 y 19 años, criados delante de la televisión. Con un gusto por la cultura popular muy específico que lo acompañaría a lo largo de toda su carrera y que para los de la generación anterior no significa absolutamente nada. Nadie entendía por qué, nadie se reía de nada.",
-          "starts": [
-            0.02, 0.32, 0.57, 0.68, 0.87, 1.37, 1.47, 1.9, 2.0, 2.4, 2.46, 2.97,
-            3.77, 4.26, 4.6, 4.95, 5.07, 6.23, 6.39, 6.59, 6.85, 7.0, 7.2, 7.86,
-            8.53, 9.09, 9.82, 9.92, 10.0, 11.02, 11.1, 11.2, 11.52, 11.77,
-            12.04, 12.18, 13.15, 13.25, 13.37, 13.68, 13.94, 14.02, 14.11,
-            14.54, 14.99, 15.14, 15.6, 16.27, 16.55, 16.85, 17.28, 17.44, 17.59,
-            17.94, 18.15, 18.43, 18.51
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:54123",
-      "clip": "schlock-arturo-ciega",
-      "startsAtSeconds": 1308,
-      "loudness": "68799997588887778799872558877964554488998758987578679998678997778676520",
-      "lines": [
+          "host": null,
+          "text": "Con mono, no salgo de ahí.",
+          "starts": [19.22, 19.31, 19.58, 19.7, 19.86, 19.95]
+        },
         {
           "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "Ella es ciega, lo confunde con un perro. Yo es que la vi ayer y antes de ayer y antes de ayer y la veo todo el rato. Con mono, no salgo de ahí.",
+          "text": "Claro, él tenía mono. Y al mono le confunde con un perro, le va tirando el palo.",
           "starts": [
-            0.02, 0.18, 0.24, 0.6, 0.69, 1.51, 1.63, 1.73, 2.34, 2.4, 2.46,
-            2.54, 2.63, 2.74, 3.13, 3.22, 3.45, 3.51, 3.86, 3.98, 4.17, 4.27,
-            4.59, 4.69, 4.85, 5.06, 5.26, 5.37, 5.73, 5.82, 6.09, 6.21, 6.37,
-            6.46
+            20.02, 20.29, 20.4, 20.69, 21.24, 22.31, 22.43, 22.75, 22.86, 23.18,
+            23.29, 23.38, 23.61, 23.7, 23.8, 24.15, 24.4
           ]
-        }
-      ]
-    },
-    {
-      "title": "movie:54123",
-      "clip": "schlock-rodrigo-gozosa",
-      "startsAtSeconds": 1340,
-      "loudness": "786899846789959688898878778878887887877665844998777746389722110099877998999895866487989986868888888899786114268886786987562877687757875110088476431899798878898999889765677866640388413",
-      "lines": [
+        },
+        {
+          "host": null,
+          "text": "Y la reacción progresivamente irritada del mono de: ¿por qué coño me estás tirando el palo?",
+          "starts": [
+            25.49, 25.58, 25.72, 26.19, 27.02, 27.51, 27.64, 27.97, 28.05,
+            28.26, 28.38, 28.71, 28.8, 29.02, 29.31, 29.39
+          ]
+        },
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Esa comedia en un cierto sentido blanca, aunque él se irá poniendo más oscuro y más destructivo, pero sobre todo muy gozosa. Siempre es muy gozosa, muy lúdica, y ese espíritu de destrucción también tiene mucho que ver con el cine mudo. Por eso también gran parte del humor de Landis es principalmente físico.",
+          "text": "Es una parodia de Frankenstein. Es muy divertida, sí, efectivamente tiene mucho que ver con eso. Y ya empieza a verse también ese gusto con las comedias que han ido cincelando sus gustos cinematográficos, que tienen mucho que ver, por ejemplo, con lo que hacían Laurel y Hardy. Y esa comedia en un cierto sentido blanca, aunque él se irá poniendo más oscuro y más destructivo, pero sobre todo muy gozosa. Siempre es muy gozosa, muy lúdica, y ese espíritu de destrucción también tiene mucho que ver con el cine mudo. Por eso también gran parte del humor de Landis es principalmente físico.",
           "starts": [
-            0.02, 0.23, 0.78, 1.0, 1.3, 1.64, 2.02, 2.37, 2.6, 2.67, 2.78, 3.18,
-            3.7, 4.22, 4.64, 4.74, 5.13, 6.39, 6.66, 6.89, 7.12, 7.56, 8.11,
-            8.45, 8.55, 8.8, 9.32, 9.85, 10.94, 11.11, 11.27, 11.76, 11.87,
-            12.42, 12.66, 12.87, 13.14, 13.29, 13.86, 14.0, 14.09, 14.39, 14.7,
-            14.81, 15.0, 15.27, 15.45, 15.68, 15.77, 16.04, 16.14, 16.55, 16.68,
-            17.34
+            29.74, 29.89, 30.09, 30.33, 30.39, 31.37, 31.66, 32.0, 32.71, 33.13,
+            33.59, 33.74, 33.98, 34.1, 34.22, 34.39, 35.1, 35.17, 35.28, 35.51,
+            35.57, 35.7, 35.94, 36.16, 36.92, 37.07, 37.42, 38.1, 38.21, 38.31,
+            38.74, 39.29, 39.52, 40.02, 40.51, 40.58, 40.84, 40.93, 41.04,
+            41.17, 41.3, 41.6, 41.72, 41.8, 41.87, 42.76, 43.65, 43.83, 44.01,
+            45.3, 45.51, 46.06, 46.28, 46.58, 46.92, 47.3, 47.65, 47.88, 47.95,
+            48.06, 48.46, 48.98, 49.5, 49.92, 50.02, 50.41, 51.67, 51.94, 52.17,
+            52.4, 52.84, 53.39, 53.73, 53.83, 54.08, 54.6, 55.13, 56.22, 56.39,
+            56.55, 57.04, 57.15, 57.7, 57.94, 58.15, 58.42, 58.57, 59.14, 59.28,
+            59.37, 59.67, 59.98, 60.09, 60.28, 60.55, 60.73, 60.96, 61.05,
+            61.32, 61.42, 61.83, 61.96, 62.62
           ]
         }
       ]
     },
     {
       "title": "movie:54123",
-      "clip": "schlock-cansado-comica",
-      "startsAtSeconds": 1366,
-      "loudness": "688898987686776679866567858975567868888986857526653646668999788220768877997888978975799998555688478876889887565769788740",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "El género comedia es cuando es una relación entre hombre y mujer, bueno, entre hombre y hombre, o sea, una relación de pareja que, en fin, se lleva a cabo y tiene distintas vicisitudes. Es comedia romántica. No, es la comedia. Y el cine cómico es que busca la risa.",
-          "starts": [
-            0.02, 0.08, 0.29, 0.78, 0.91, 1.15, 1.24, 1.34, 1.88, 2.21, 2.39,
-            2.45, 2.7, 2.8, 2.95, 3.14, 3.22, 3.37, 3.43, 3.53, 3.7, 4.03, 4.1,
-            4.67, 4.95, 5.02, 5.19, 5.29, 5.42, 5.48, 5.96, 6.04, 6.61, 6.91,
-            7.54, 7.63, 7.93, 8.47, 8.58, 8.71, 8.79, 9.36, 9.49, 10.05, 10.3,
-            10.7, 10.83, 10.93, 11.17, 11.29
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:54123",
-      "clip": "schlock-cansado-pareja",
-      "startsAtSeconds": 1411,
-      "loudness": "5589998889877847377776898467777387767997448725989744",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "Si hay una relación de pareja entre el mono y la persona, es comedia.",
-          "starts": [
-            0.02, 0.29, 0.41, 0.57, 1.09, 1.16, 1.73, 1.98, 2.17, 2.62, 3.18,
-            3.49, 4.22, 4.6
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:54123",
-      "clip": "schlock-juan-tarjeta",
+      "context": "Cómo Rick Baker hizo el traje de mono para John Landis y el susto al motorista",
+      "clip": "schlock-1496-1570",
       "startsAtSeconds": 1496,
-      "loudness": "797889799867697998688666875779997787778587656677507876498688896760067687988966759685687887734200",
+      "loudness": "797889788867697887587666765779987677768487655576506876488587795650067686978865759685687887635324446899988888566677879678727769687536657686610188876758777688888689877656679889977777778534997988646875510099879884898887788788898987467878558897476666677788766899976847658899836641211099977678887487553774078740878888982544776630220079976000879949847988788999978857588898720108968987556677675798473687668830006886876877678854896778786888887778869784688768785887750049786765218999887788668788767677777576000888678877500008869989887685000000037979896999997786886677578777766778677786536665100778858651000034556678686867656457352432324234353385445744944434667943999985998989897888999589988599989988857987988889778888878987884788875764567787555667677742",
       "lines": [
         {
           "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "John Chambers le da la tarjeta, una tarjeta que había por su estudio, dice: \"Mira, este chaval joven está empezando, a lo mejor él puede ayudarte\". La tarjeta solo ponía: \"Rick Baker, creador de monstruos\".",
+          "text": "John Chambers le da una tarjeta que había por su estudio y dice: mira, este chaval joven está empezando, a lo mejor él puede ayudarte. La tarjeta solo ponía Rick Baker, creador de monstruos. Y hay una llamada de teléfono y un viaje hasta su casa y un encontrarse con un traje.",
           "starts": [
-            0.02, 0.25, 0.66, 0.77, 0.91, 1.02, 1.54, 1.71, 2.13, 2.24, 2.5,
-            2.61, 2.72, 3.16, 3.37, 3.52, 3.68, 3.91, 4.24, 4.4, 5.01, 5.09,
-            5.23, 5.61, 5.74, 5.96, 6.72, 6.81, 7.12, 7.31, 7.77, 7.98, 8.43,
-            8.79, 9.22
+            0.02, 0.25, 0.66, 0.77, 1.54, 1.71, 2.13, 2.24, 2.5, 2.61, 2.72,
+            2.94, 3.16, 3.37, 3.52, 3.68, 3.91, 4.24, 4.4, 5.01, 5.09, 5.23,
+            5.61, 5.74, 5.96, 6.72, 6.81, 7.12, 7.31, 7.77, 7.98, 8.43, 8.79,
+            9.31, 9.84, 10.97, 11.12, 11.24, 11.45, 11.51, 12.18, 12.28, 12.47,
+            12.94, 13.35, 13.52, 14.18, 14.31, 14.41, 14.98, 15.14, 15.29
           ]
-        }
-      ]
-    },
-    {
-      "title": "movie:54123",
-      "clip": "schlock-juan-conduce",
-      "startsAtSeconds": 1530,
-      "loudness": "898878889997885758889872000995998766677777589857378776983001789598787768985699778879488888877896969378886988599775005978777611998862",
-      "lines": [
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Se bajó del tren, ¿no? Se desenganchó del tren.",
+          "starts": [
+            15.5, 15.62, 15.83, 15.96, 16.26, 16.38, 16.52, 17.05, 17.16
+          ]
+        },
         {
           "host": "juan-gomez-jurado",
           "main": true,
-          "text": "John Landis se mete dentro del traje de mono, pero como necesita ahorrar tiempo en el set, se mete dentro del traje de mono antes de ir al set. Con lo cual, cuando conduce al set, va conduciendo dentro del traje de mono.",
+          "text": "Se desengancha del tren. No, esto fue en coche. Y entonces habla con Rick Baker. Rick Baker efectivamente le dice: este traje de mono te lo puedo dejar por 2000 dólares. Y lo sorprendente es, como antes nos contaba Rodrigo adelantándose, que John Landis se mete dentro del traje de mono, pero como necesita ahorrar tiempo en el set, se mete dentro del traje de mono antes de ir al set. Con lo cual, cuando conduce al set, va conduciendo dentro del traje de mono. Con lo cual, ahí es el momento en el que está a punto de matar a su primera persona cuando se encuentra con un motorista, que ve al mono conduciendo, se asusta tanto y se estampa contra un árbol.",
           "starts": [
-            0.02, 0.19, 0.37, 0.56, 0.94, 1.3, 1.42, 1.78, 1.88, 2.72, 2.91,
-            3.22, 3.78, 4.23, 4.94, 5.13, 5.3, 5.96, 6.16, 6.49, 6.77, 6.86,
-            7.16, 7.23, 7.55, 8.0, 8.06, 8.14, 8.23, 8.49, 8.61, 8.69, 8.86,
-            9.15, 9.63, 9.72, 10.07, 10.16, 10.92, 11.66, 11.83, 12.1, 12.17
+            17.37, 17.52, 18.01, 18.11, 19.02, 19.25, 19.45, 19.56, 19.62,
+            20.19, 20.67, 21.65, 21.89, 22.29, 22.45, 22.87, 23.1, 23.42, 24.07,
+            24.26, 24.5, 24.72, 24.97, 25.03, 25.25, 25.36, 25.45, 25.91, 26.17,
+            26.44, 26.76, 27.99, 28.19, 28.34, 28.89, 29.15, 29.66, 30.1, 30.61,
+            30.99, 31.5, 33.78, 34.43, 34.61, 34.78, 34.97, 35.35, 35.71, 35.83,
+            36.19, 36.29, 37.13, 37.32, 37.63, 38.19, 38.64, 39.35, 39.54,
+            39.71, 40.37, 40.57, 40.9, 41.18, 41.27, 41.57, 41.64, 41.96, 42.41,
+            42.47, 42.55, 42.64, 42.9, 43.02, 43.1, 43.27, 43.56, 44.04, 44.13,
+            44.48, 44.57, 45.33, 46.07, 46.24, 46.51, 46.58, 47.01, 47.1, 47.16,
+            47.31, 47.43, 47.53, 47.61, 47.87, 47.94, 48.01, 48.11, 48.25,
+            48.31, 48.52, 48.58, 48.85, 48.91, 49.04, 49.36, 50.09, 50.38,
+            50.49, 51.5, 51.81, 52.08, 53.64, 54.34, 54.48, 54.58, 54.82, 55.46,
+            55.61, 55.95, 56.34, 56.43, 56.54, 56.99, 57.27, 57.39
           ]
-        }
-      ]
-    },
-    {
-      "title": "movie:54123",
-      "clip": "schlock-juan-motorista",
-      "startsAtSeconds": 1564,
-      "loudness": "89999988876896988869878888887987886688884775366788564667567865",
-      "lines": [
+        },
+        {
+          "host": null,
+          "text": "Qué gracioso.",
+          "starts": [58.67, 58.77]
+        },
         {
           "host": "juan-gomez-jurado",
           "main": true,
-          "text": "Todavía vestido de mono, el motorista abandona la moto y el lugar del accidente corriendo despavorido.",
+          "text": "Cuando John Landis intenta bajarse para ayudarle, todavía vestido de mono, el motorista abandona la moto y el lugar del accidente corriendo despavorido.",
           "starts": [
-            0.02, 0.29, 0.59, 0.65, 1.05, 1.39, 1.97, 2.5, 2.62, 2.9, 2.98,
-            3.07, 3.31, 3.4, 4.45, 5.08
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:54123",
-      "clip": "schlock-cansado-simios",
-      "startsAtSeconds": 1573,
-      "loudness": "6899885887500008878656657677464355999997961002787457679966579856876557676689856567300",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "Aquí llamamos mono... Generalmente son grandes simios, son gorilas, joder, no son monos.",
-          "starts": [
-            0.02, 0.2, 0.67, 3.39, 4.55, 5.03, 5.32, 5.67, 5.82, 6.23, 6.56,
-            6.69, 7.6
+            65.38, 65.95, 66.15, 66.46, 66.77, 67.62, 67.73, 68.19, 68.46,
+            68.76, 68.82, 69.22, 69.56, 70.14, 70.67, 70.79, 71.07, 71.15,
+            71.24, 71.48, 71.57, 72.62, 73.25
           ]
         }
       ]
     },
     {
       "title": "movie:8469",
-      "clip": "desmadre-arturo-hombreras",
-      "startsAtSeconds": 1766,
-      "loudness": "878999877897787777888767897768678752217862",
+      "context": "Qué era la revista National Lampoon y su mítica portada del cachorro",
+      "clip": "animal-house-2041-2089",
+      "startsAtSeconds": 2040,
+      "loudness": "699997666666797588998789988972000789988996765338777778598737888887753378868789999589885886695977778787367756896747766879777756789999769989777859999889856567889677798777768667699676985778757788887888301106887747997503655567787874677787977401005888778986745316689873677889599787676877697988875678786886436777787776786565657887641110684888987868988867877771000668985349887559677663687987667783987887988654412007997878899988776523654877872887797525766666778789988754377765633011100799651",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Es un proyecto de National Lampoon. Al fin y al cabo, National Lampoon, y tiene mucho que ver con la película, es una revista muy destroyer hecha por pijos de grandes universidades, Harvard, sí, sí. Gente con muy buena formación, o al menos, si no buena formación, ya que la desaprovecharon toda con todas las oportunidades del mundo para recibirla, y que sin embargo, como auténticos niñatos llenos de talento, hacen algo completamente destroyer que los editores no comprenden y que sin embargo empiezan a vender por encima de sus posibilidades. La portada probablemente más mítica de National Lampoon es la del cachorro, la del perrito, la de: si no compra usted esta revista, lo matamos. Y que creó una reacción inmediata. Se agotaron las revistas y hubo que tirar más y más.",
+          "starts": [
+            0.02, 0.12, 0.22, 0.59, 0.66, 1.01, 1.44, 1.52, 1.7, 1.76, 1.95,
+            2.02, 2.41, 3.31, 3.39, 3.58, 3.83, 3.98, 4.67, 5.04, 5.17, 5.73,
+            5.9, 7.3, 7.62, 8.0, 8.53, 8.78, 8.96, 9.53, 9.63, 9.96, 10.72,
+            11.2, 11.37, 11.68, 12.03, 12.75, 13.35, 13.84, 14.53, 14.64, 14.74,
+            15.33, 15.53, 15.69, 15.93, 16.42, 16.51, 16.59, 16.71, 17.44,
+            18.01, 18.27, 18.51, 18.66, 19.34, 19.46, 20.35, 20.71, 21.59,
+            21.69, 21.81, 22.0, 22.39, 22.59, 23.2, 24.21, 24.66, 24.75, 25.71,
+            25.99, 26.27, 26.91, 27.33, 27.48, 27.67, 28.09, 28.24, 28.81,
+            28.87, 28.96, 29.14, 29.42, 30.16, 30.54, 30.86, 31.0, 31.33, 31.39,
+            31.58, 32.42, 33.05, 33.49, 33.89, 34.07, 34.41, 34.48, 34.91,
+            35.73, 35.87, 36.12, 36.28, 36.55, 36.82, 36.94, 37.35, 37.48,
+            37.55, 37.83, 38.03, 38.29, 38.48, 38.7, 39.22, 39.42, 40.75, 41.22,
+            41.36, 41.77, 42.6, 43.5, 44.26, 44.67, 45.02, 45.16, 45.51, 45.57,
+            45.72, 46.29, 46.53, 46.76, 46.83
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:8469",
+      "context": "El buen rollo de John Landis y unos protagonistas detestables pero divertidos",
+      "clip": "animal-house-2248-2300",
+      "startsAtSeconds": 2248,
+      "loudness": "2686797847887898457649425578658787588777787666798821064677887676489787886767774877667265987999968875477889888766665665888567677677877756776667775653357785546784000566678724665666876577876767710007978678676627476434556999996885668978999989851789987666875779987867789899788867777789898775885011006388699879968897357610075797874177657747867868787885987877766644578754778721110686778878788678639999982000079999885255877777764464745677625398857796888611006997887775444677688766766648572008867789978867768699996458859996766731",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Sin ser la comedia de los ZAZ, esta de una risa cada 20 segundos, sí que te dan una sensación, lo que yo decía antes, ¿no? Como de buen rollo, de: esto que estoy viendo me gusta verlo.",
+          "starts": [
+            0.02, 0.34, 0.65, 0.81, 1.78, 1.85, 2.12, 2.38, 2.97, 3.46, 3.7,
+            4.0, 4.21, 4.47, 5.45, 5.63, 5.75, 5.9, 6.0, 6.15, 6.63, 6.71, 6.79,
+            6.89, 7.09, 7.34, 7.44, 7.67, 7.87, 8.07, 8.38, 8.45, 8.64, 8.71,
+            8.91, 9.21, 9.38, 9.74
+          ]
+        },
+        {
+          "host": "javier-cansado",
+          "text": "Tienes alegría de vivir un poco, esa especie de quitarle importancia a todo, eso es muy sugerente y está muy bien. Pero a mí, en fin, ya sabes que soy muy corporativo, cómico, gracioso.",
+          "starts": [
+            10.06, 10.27, 10.55, 10.62, 10.9, 11.03, 11.38, 11.55, 11.92, 12.34,
+            12.63, 13.04, 13.1, 13.82, 14.0, 14.61, 14.74, 15.37, 15.45, 15.59,
+            15.73, 16.35, 16.65, 16.71, 17.09, 17.18, 17.82, 18.0, 18.13, 18.21,
+            18.35, 18.56, 19.97, 21.25
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "A mí me divierte mucho, quizá no me haga reír a carcajadas, pero me divierte mucho, me divierten los diálogos, me divierte la relación entre estos dos personajes que, por otro lado, son objetivamente detestables, ¿no? Estos pijos que en cualquier otra película serían los malos y que se comportan constantemente como listillos, que tratan a las mujeres como objetos, que serían como su norma de hermandad, en principio, y que sin embargo son personajes divertidos.",
+          "starts": [
+            21.67, 21.76, 21.87, 21.99, 22.37, 22.64, 22.87, 23.41, 23.54,
+            24.14, 24.5, 24.58, 25.22, 25.39, 25.52, 25.82, 26.13, 26.26, 26.65,
+            26.83, 27.3, 27.73, 28.12, 28.27, 29.59, 29.78, 30.01, 30.11, 30.51,
+            30.59, 30.67, 30.86, 31.07, 31.74, 32.28, 32.96, 33.04, 33.25,
+            33.56, 33.64, 33.7, 33.97, 34.25, 34.73, 35.18, 35.75, 36.38, 36.53,
+            37.48, 37.59, 37.98, 38.5, 38.76, 40.12, 41.17, 41.46, 41.53, 42.22,
+            42.57, 43.2, 43.75, 43.84, 44.16, 46.26, 46.55, 46.83, 46.9, 47.39,
+            47.49, 48.3, 48.38, 48.48, 48.67, 49.07, 49.55, 50.66
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:8469",
+      "context": "La escena del aparcamiento y el exceso gratuito de John Landis",
+      "clip": "animal-house-2506-2559",
+      "startsAtSeconds": 2505,
+      "loudness": "787682585588888877877878988878774788676555458667766774796788889678897478877786698886767878788788779878720048858888765766878778777667577666694210888788786766875666546467400767876831069998499979877658788796988757888897788882008786768982699998678999787859899786699978846100168978775669887767866686639494107998874674867788847887897777987878851007888878777786889888898887659678888889872110199234899998986788998979838688777999996987500688889686879878998885849931078998598968788897878778878868988984767795797878397207965895988937897789931036320",
       "lines": [
         {
           "host": "arturo-gonzalez-campos",
           "main": true,
-          "text": "Es un mono con hombreras en «Amazonas en la Luna». O sea, no voy a querer yo a John Landis.",
+          "text": "Claro, es que hay un momento en esta película que yo creo que también marca el resto de lo que vamos a ver. Hay un momento que es justo la escena que tú estabas contando, Rodrigo, cuando ellos salen de ese bar donde se han encontrado con los negros, los negros al final les han dicho: nos vamos a quedar con vuestras mujeres, también una expresión que es de la época, salen corriendo, se meten en un coche y para salir del aparcamiento el coche se da una cantidad de golpes absolutamente absurda. Quiero decir, se ve claramente, no tienes que chocarte con tantos coches. Pero él se echa para atrás, para adelante, tira un coche ya, que de verdad que le falta bajarse del coche y darle una patada, porque dices: este no me lo he dejado roto. Y sin embargo, eso también marca el espíritu de Landis.",
           "starts": [
-            0.02, 0.24, 0.4, 0.62, 0.76, 1.23, 1.31, 1.7, 1.78, 1.9, 2.11, 2.17,
-            2.32, 2.46, 2.57, 2.63, 2.84, 2.96, 3.02, 3.18
+            0.02, 0.25, 0.37, 0.97, 1.09, 1.16, 1.58, 1.69, 1.94, 2.47, 2.55,
+            2.64, 2.74, 2.83, 3.29, 3.92, 4.43, 4.73, 4.92, 5.03, 5.13, 5.38,
+            5.47, 5.71, 5.83, 5.89, 6.2, 6.27, 6.37, 7.51, 7.68, 8.06, 8.16,
+            8.29, 8.58, 8.98, 9.31, 9.56, 9.73, 10.09, 10.83, 11.12, 11.44,
+            11.63, 11.74, 11.81, 12.15, 12.31, 12.43, 12.76, 12.91, 13.14,
+            13.21, 13.46, 13.58, 13.7, 14.41, 14.56, 14.71, 14.8, 15.01, 15.12,
+            15.4, 15.8, 16.04, 16.16, 16.56, 17.11, 17.26, 17.33, 17.45, 18.99,
+            19.28, 19.6, 19.71, 19.97, 20.06, 20.17, 20.48, 20.54, 20.75, 21.18,
+            21.29, 22.42, 22.56, 22.88, 23.08, 23.47, 23.69, 24.31, 24.43,
+            24.89, 25.65, 26.26, 26.45, 27.05, 27.26, 27.38, 27.95, 28.24,
+            28.51, 28.61, 29.01, 29.21, 29.53, 30.27, 30.58, 30.84, 31.22,
+            31.48, 31.62, 32.03, 32.5, 32.86, 33.12, 33.22, 33.53, 34.11, 34.27,
+            34.37, 34.55, 34.61, 34.68, 34.91, 35.26, 35.35, 35.57, 35.63,
+            35.76, 35.9, 36.17, 36.4, 36.69, 37.01, 37.17, 37.27, 37.33, 37.39,
+            37.68, 38.5, 38.87, 39.14, 39.68, 39.95, 40.45, 40.75, 40.83, 41.14,
+            41.45
           ]
-        }
-      ]
-    },
-    {
-      "title": "movie:8469",
-      "clip": "desmadre-juan-simio",
-      "startsAtSeconds": 1770,
-      "loudness": "9997999985879878998779868788988576899888506545546678665527665566588779888637699877668861107988877885556768996365378988868610787784983312054410",
-      "lines": [
+        },
         {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Pero aquí hay lo más parecido a un simio, que es el personaje de John Belushi. Que es efectivamente un... no llega a ser humano, está a punto de la humanidad, como demuestra la escena maravillosa del bufé.",
-          "starts": [
-            0.02, 0.25, 0.48, 0.64, 0.76, 0.96, 1.3, 1.36, 1.43, 1.96, 2.04,
-            2.13, 2.21, 3.22, 3.3, 3.51, 4.2, 4.33, 4.49, 5.14, 6.26, 6.43,
-            6.72, 6.78, 6.97, 7.39, 7.58, 7.64, 8.12, 9.32, 9.42, 9.93, 10.2,
-            10.68, 11.13, 11.51, 12.51, 13.37
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:8469",
-      "clip": "desmadre-cansado-feeling",
-      "startsAtSeconds": 1834,
-      "loudness": "887868878765664468899986875656667757975699989978678686788888588757667778768620566451",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "Yo no tengo feeling con John Belushi, he de decirlo, ¿eh? No tengo ningún feeling con John Belushi. Pero John Belushi mola todo. Mola todo, mola todo y fue la estrella de «Saturday Night Live», lo que quieras.",
-          "starts": [
-            0.02, 0.14, 0.23, 0.4, 0.67, 0.76, 0.89, 1.21, 1.28, 1.34, 1.66,
-            1.72, 1.81, 1.98, 2.26, 2.59, 2.66, 2.72, 2.97, 3.11, 3.22, 3.52,
-            3.79, 4.04, 4.3, 4.59, 4.8, 5.04, 5.1, 5.23, 5.3, 6.49, 6.59, 6.81,
-            6.91, 7.17, 7.25, 7.34
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:8469",
-      "clip": "desmadre-rodrigo-perrito",
-      "startsAtSeconds": 2073,
-      "loudness": "641110684898998878998868887771000769985349987559787663687987767883988888988654412007997878899988776533654877882888797625766667878789988754377776634021100799752",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "La portada probablemente más mítica de «National Lampoon» es la del cachorro, la del perrito, la de \"si no compra usted esta revista, lo matamos\". Y que creó una reacción inmediata. Se agotaron las revistas y hubo que tirar más y más.",
-          "starts": [
-            0.02, 0.65, 1.09, 1.49, 1.67, 2.01, 2.08, 2.51, 3.33, 3.47, 3.72,
-            3.88, 4.15, 4.42, 4.54, 4.95, 5.08, 5.15, 5.43, 5.63, 5.89, 6.08,
-            6.3, 6.82, 7.02, 8.35, 8.82, 8.96, 9.37, 10.2, 11.1, 11.86, 12.27,
-            12.62, 12.76, 13.11, 13.17, 13.32, 13.89, 14.13, 14.36, 14.43
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:8469",
-      "clip": "desmadre-juan-pego",
-      "startsAtSeconds": 2145,
-      "loudness": "8499987999889988848888999988867986455778878677787667542",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Es que le probó la ropa y dijo: \"No, es que no das el pego de universitario\", cuando allí todo el mundo tiene 150 años.",
-          "starts": [
-            0.02, 0.14, 0.35, 0.63, 0.89, 1.04, 1.26, 1.32, 1.52, 1.65, 1.74,
-            1.84, 1.95, 2.08, 2.16, 2.51, 2.61, 3.27, 3.44, 3.61, 3.74, 3.8,
-            4.0, 4.16, 4.72
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:8469",
-      "clip": "desmadre-rodrigo-edad",
-      "startsAtSeconds": 2188,
-      "loudness": "88598996884116899999899868997677120120887888889998643998888798888999499999438989887787265657686888778888788888876877753321288788985858788788727886888848777661899872",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "La cuestión no es lo que pone en tu carnet de identidad, sino lo que pareces. Y hay gente como Michael J. Fox que han parecido jóvenes siempre. Otros, pues como tantos futbolistas que tenemos en la cabeza, con 27 años parecen hombres con 5 hijos y 42 tacos a sus espaldas.",
-          "starts": [
-            0.02, 0.11, 0.39, 0.45, 0.53, 0.61, 0.72, 1.37, 1.52, 1.64, 1.9,
-            1.96, 2.42, 2.67, 2.8, 2.92, 3.82, 3.88, 3.94, 4.19, 4.39, 4.96,
-            5.55, 6.14, 6.21, 6.29, 6.8, 7.53, 8.23, 8.69, 8.83, 9.08, 9.41,
-            9.88, 9.95, 10.25, 10.33, 10.42, 10.79, 10.97, 11.48, 12.31, 12.68,
-            13.04, 13.23, 13.58, 13.85, 14.26, 15.06, 15.35, 15.42, 15.61
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:8469",
-      "clip": "desmadre-arturo-rollo",
-      "startsAtSeconds": 2253,
-      "loudness": "3777888676698785976767866877666563988999958865666652",
-      "lines": [
+          "host": null,
+          "text": "El exceso.",
+          "starts": [41.98, 42.14]
+        },
         {
           "host": "arturo-gonzalez-campos",
           "main": true,
-          "text": "Sí que te dan una sensación, lo que yo decía antes, ¿no? Como de buen rollo, de esto que estoy viendo, me gusta verlo.",
+          "text": "El exceso porque sí, no lo necesito. Podía contar esta escena mucho más rápido. El coche acelera, se van y ya está, y ya tiene gracia. Pero que se dé con quince coches a la vez.",
           "starts": [
-            0.02, 0.2, 0.32, 0.47, 0.57, 0.72, 1.2, 1.28, 1.36, 1.46, 1.66,
-            1.91, 2.01, 2.24, 2.44, 2.64, 2.95, 3.02, 3.21, 3.28, 3.48, 3.78,
-            3.95, 4.31
+            42.96, 43.1, 43.47, 43.86, 44.26, 44.51, 44.63, 45.74, 46.27, 46.56,
+            46.79, 47.13, 47.41, 47.59, 48.04, 48.15, 48.38, 48.77, 48.95,
+            49.24, 49.34, 49.47, 49.77, 49.85, 50.01, 50.26, 50.95, 51.12,
+            51.22, 51.43, 51.51, 51.77, 52.18, 52.56, 52.62, 52.72
           ]
         }
       ]
     },
     {
-      "title": "movie:8469",
-      "clip": "desmadre-cansado-importancia",
-      "startsAtSeconds": 2258,
-      "loudness": "678999898775766678997686787788787766866788875664477986466882100665430",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "Tienes alegría de vivir un poco, esa especie de quitarle importancia a todo, eso sí que es, eso es muy sugerente y está muy bien.",
-          "starts": [
-            0.02, 0.23, 0.51, 0.58, 0.86, 0.99, 1.34, 1.51, 2.21, 2.3, 2.59,
-            3.0, 3.06, 3.34, 3.49, 3.58, 3.67, 3.78, 3.96, 4.57, 4.7, 5.33,
-            5.41, 5.55, 5.69
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:8469",
-      "clip": "desmadre-rodrigo-detestables",
-      "startsAtSeconds": 2279,
-      "loudness": "7778886408766773785786878688797787776664567865587871111078687886888878762999997200008988887515687777776446474567652539785788688840000799688777544567768876676564856102886778987885766849999546872999576662",
+      "title": "movie:525",
+      "context": "Cómo Granujas a todo ritmo relanzó a las leyendas del blues y el soul pese al estudio",
+      "clip": "the-blues-brothers-2915-2987",
+      "startsAtSeconds": 2915,
+      "loudness": "668958677779858789978877777779734839798998982066698768587600000899997887547400076982868979998776885100699879986876510005899977888987576652899768777998879879985887877758789588667476787775640011000899888889820365775425430004989767778879777500784998889887698877777620018799999878887887896878986000079977777877776888477666889776787774637502107777789888878887668665688678785000008777898798966667888689887316798889999788787888668878888758576400000059992697998589688877996777640197448577750000587889887876848875788676876677767568336668886986786878687878878451000008796796876998776686999485888878785878737310110004987637899973667677857888758888889988984639866667777787655114779776676666666677663753110778778766768877677656765534899452",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Objetivamente detestables, ¿no? Estos pijos que en cualquier otra película serían los malos y que se comportan constantemente como listillos. Que tratan a las mujeres como objetos, que serían como su normal de hermandad, en principio, y que sin embargo son personajes divertidos.",
+          "text": "La película, si es algo, es una declaración de amor por la música y además supuso una ayuda objetivísima al mundo del blues y del soul, que estaba absolutamente de capa caída. No lo recordamos. No le importaba a nadie Aretha Franklin, no le importaba a nadie Otis Redding, no le importaba a nadie John Lee Hooker, nadie sabía quién cojones era John Lee Hooker. Y los devolvió al mapa. Tuvo que enfrentarse absolutamente a todo el mundo. El estudio encontraba que la película era demasiado negra, que solamente le iba a interesar a los negros y ellos no querían a un montón de negros llenando los cines; lo consideraban potencialmente conflictivo. Incluso la banda sonora que querían sacar acabó en Atlantic porque tenía un perfil más negro, pero ni siquiera pudo poner a John Lee Hooker en la portada como deseaba. Y relanzó la carrera de toda esa gente. Es sorprendente. La razón por la que existen los Blues Brothers tiene que ver con Saturday Night Live e inicialmente es por el amor absoluto que siente por el blues Dan Aykroyd y por su deseo de transmitir todo esto a una generación que ya no lo escucha. John Belushi, que no estaba interesado en el blues, sin embargo, a través de Aykroyd, acaba haciéndose un verdadero fan.",
           "starts": [
-            0.02, 0.56, 1.24, 1.32, 1.53, 1.84, 1.92, 1.98, 2.25, 2.53, 3.01,
-            3.46, 4.03, 4.66, 4.81, 5.76, 5.87, 6.26, 6.78, 7.04, 8.4, 9.45,
-            9.74, 9.81, 10.5, 10.85, 11.48, 12.03, 12.12, 12.44, 14.54, 14.77,
-            15.11, 15.18, 15.67, 15.77, 16.58, 16.66, 16.76, 16.95, 17.35,
-            17.83, 18.94
+            0.02, 0.11, 0.33, 0.54, 0.67, 0.92, 1.04, 1.22, 1.73, 1.79, 1.95,
+            2.11, 2.24, 2.74, 2.81, 3.17, 3.89, 4.06, 4.62, 6.3, 6.43, 6.69,
+            6.82, 7.05, 7.12, 7.28, 7.91, 7.99, 8.38, 9.21, 9.28, 9.52, 10.22,
+            10.38, 10.94, 11.94, 12.23, 12.31, 12.69, 12.79, 12.97, 13.21,
+            13.78, 13.92, 13.99, 14.43, 14.49, 14.8, 15.11, 15.49, 15.58, 15.65,
+            15.96, 16.03, 16.3, 16.49, 16.58, 16.89, 17.1, 17.39, 17.58, 18.02,
+            18.18, 18.39, 18.47, 19.53, 19.67, 19.94, 20.78, 20.96, 22.17,
+            22.34, 22.43, 22.82, 23.25, 23.34, 23.44, 23.5, 24.02, 24.13, 24.53,
+            24.92, 25.0, 25.09, 25.34, 25.47, 25.88, 26.58, 26.72, 27.11, 27.18,
+            27.26, 27.32, 27.6, 27.66, 27.83, 28.2, 28.26, 28.46, 28.64, 29.51,
+            29.58, 29.71, 30.07, 30.16, 30.86, 31.1, 31.27, 31.53, 31.61, 32.14,
+            32.77, 33.81, 34.17, 34.28, 34.47, 34.76, 34.87, 35.39, 35.8, 36.15,
+            36.25, 37.42, 37.68, 37.91, 38.0, 38.63, 39.39, 40.27, 40.43, 40.54,
+            40.88, 41.09, 41.29, 41.36, 41.52, 41.6, 41.86, 41.92, 41.99, 42.46,
+            43.07, 44.27, 45.01, 45.51, 45.62, 46.0, 46.16, 46.33, 46.49, 47.19,
+            47.5, 48.67, 48.79, 49.02, 49.11, 49.21, 49.29, 49.55, 49.71, 49.94,
+            50.32, 50.5, 50.6, 50.7, 50.79, 51.16, 51.36, 52.01, 52.42, 52.98,
+            53.05, 53.19, 53.3, 53.54, 53.94, 54.0, 54.2, 54.33, 54.42, 54.59,
+            54.77, 55.74, 55.83, 56.0, 56.41, 56.86, 56.95, 57.52, 57.81, 58.14,
+            58.24, 58.57, 59.03, 59.13, 59.23, 59.33, 59.44, 61.15, 61.31,
+            61.71, 61.89, 62.04, 62.29, 62.65, 62.74, 62.85, 63.07, 63.25,
+            63.42, 63.48, 63.67, 63.92, 64.46, 64.9, 65.32, 65.44, 66.05
           ]
-        }
-      ]
-    },
-    {
-      "title": "movie:8469",
-      "clip": "desmadre-juan-amistad",
-      "startsAtSeconds": 2451,
-      "loudness": "8885989998799988878887997488788769888888888877235879959876765664",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "La amistad es inquebrantable desde el principio hasta el final y no se cuestiona en ningún momento. Es decir, nos tiramos por un puente.",
-          "starts": [
-            0.02, 0.12, 0.49, 0.59, 1.32, 1.51, 1.58, 1.93, 2.08, 2.15, 2.57,
-            2.69, 2.83, 2.97, 3.46, 3.55, 3.79, 4.21, 4.32, 4.85, 5.03, 5.34,
-            5.48, 5.6
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:8469",
-      "clip": "desmadre-arturo-aparcamiento",
-      "startsAtSeconds": 2527,
-      "loudness": "77867689825999986789998978588997865999788461001589787756698877678666966395951079988746748677888478878977779878889610078889887787868898888988877597788888898731100860",
-      "lines": [
+        },
         {
           "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "El coche se da una cantidad de golpes absolutamente absurda. Quiero decir, se ve claramente, no tienes que chocarte con tantos coches. Pero él se echa para atrás, para adelante, tira un coche ya. Que de verdad que le falta bajarse del coche y darle una patada, porque dices que este no me lo he dejado roto.",
+          "text": "Bueno, es que John Belushi se apuntaba a un bombardeo, quiero decir. A John Belushi le dirían: hay merienda, y ya está, ¿no?",
           "starts": [
-            0.02, 0.16, 0.48, 0.68, 1.07, 1.29, 1.91, 2.03, 2.49, 3.25, 3.86,
-            4.05, 4.65, 4.86, 4.98, 5.55, 5.84, 6.11, 6.21, 6.61, 6.81, 7.13,
-            7.87, 8.18, 8.44, 8.82, 9.08, 9.22, 9.63, 10.1, 10.46, 10.72, 10.82,
-            11.13, 11.71, 11.87, 11.97, 12.15, 12.21, 12.28, 12.51, 12.86,
-            12.95, 13.17, 13.23, 13.36, 13.5, 13.77, 14.0, 14.2, 14.29, 14.61,
-            14.77, 14.87, 14.93, 14.99, 15.28
+            66.55, 66.64, 66.74, 66.83, 66.99, 67.34, 67.41, 67.8, 67.86, 67.92,
+            68.44, 68.58, 68.95, 69.33, 69.6, 69.88, 70.19, 70.49, 70.56, 71.06,
+            71.18, 71.3, 71.54
           ]
         }
       ]
     },
     {
-      "title": "movie:8469",
-      "clip": "desmadre-arturo-exceso",
-      "startsAtSeconds": 2548,
-      "loudness": "78598787768968899857678981008799777884838887788768787787885898276587689887779310886588985875695688972005623",
+      "title": "movie:525",
+      "context": "La escena del coche de los nazis lanzado desde un helicóptero a 400 metros",
+      "clip": "the-blues-brothers-3323-3395",
+      "startsAtSeconds": 3323,
+      "loudness": "58699979888879573686888878296778877788510023777687938886877787589896465544477578776987689885977987375177266867877899887687777899799635586437863768887756512205422330266982028989986207878866667985546748777600031299998984555548678974868886100897758588885767688897878766687658798977997797789878778988788788878888999948851078579988997778766887767777663367788668866576778610178999962008873888947989789988988699987877766567721108785766436688997969869887878888556178677878688997825199889959798648858888783770049869898887689785338789888699888877865886858896228989886886899887644544166457542010897789777898768677788565787365578788288766364898455568898996676047544477775788836776577754762565875777666798777764764776777613669994671078850",
       "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Por ejemplo, no hacía ninguna falta en la escena de los nazis, no sé si la recordáis, cuando los nazis caen por un puente.",
+          "starts": [
+            0.02, 0.16, 0.5, 0.59, 0.83, 1.19, 1.75, 1.84, 1.91, 2.22, 2.28,
+            2.45, 2.87, 2.99, 3.08, 3.2, 3.34, 4.36, 4.63, 4.8, 5.16, 5.55,
+            5.75, 6.29
+          ]
+        },
+        {
+          "host": null,
+          "text": "Un puente, sí.",
+          "starts": [6.74, 6.82, 7.16]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Un puente es una escena que, por ejemplo, hemos visto después en Speed, ¿no? Y ahí es lo mismo: el autobús se cae por el puente y el puente, pues, está a cuánto de altura, nada, 20 metros, 30 metros, menos, lo que sea. Pero él lo lleva hasta el exceso tan exagerado que lo que hace es que caiga desde una altura satelital, absolutamente imposible. Entonces, literalmente coge el coche de los nazis, lo levanta con un helicóptero, se asegura muy bien con la Guardia Nacional, con el Ejército, porque estaba ebrio de poder, como decía antes Rodrigo, con todo el mundo que él dice: bueno, vamos a tirar el coche y no vamos a matar a nadie, os lo juro. Entonces, él levanta el coche y lo tira desde una altura de 400 metros desde un helicóptero. Y empieza a filmar esa caída del coche. Y esos 20 metros se convierten en 500. Ves la Torre Sears al fondo, ves cómo hacia abajo hay una caída... Bueno, es magia pura, ¿no?",
+          "starts": [
+            7.71, 7.78, 7.99, 8.09, 8.16, 8.44, 8.53, 8.63, 8.83, 9.03, 9.26,
+            9.65, 9.79, 10.19, 10.84, 10.95, 11.18, 11.26, 11.36, 11.74, 11.81,
+            12.18, 12.26, 12.47, 12.6, 12.67, 13.01, 13.1, 13.19, 13.59, 13.76,
+            14.09, 14.23, 14.88, 14.95, 16.63, 17.24, 17.53, 18.1, 18.45, 19.04,
+            19.92, 20.05, 20.15, 21.04, 21.21, 21.31, 21.42, 21.84, 22.07,
+            22.14, 22.56, 22.79, 23.93, 24.0, 24.09, 24.16, 24.27, 24.36, 24.51,
+            25.08, 25.44, 25.79, 26.12, 26.96, 27.54, 27.98, 28.2, 28.69, 28.93,
+            29.0, 29.29, 29.35, 29.48, 30.11, 30.25, 30.69, 30.82, 30.92, 31.77,
+            31.93, 32.44, 32.64, 32.84, 32.94, 33.03, 33.26, 33.7, 33.85, 33.92,
+            34.43, 34.69, 35.0, 35.28, 35.35, 35.71, 35.87, 36.03, 36.22, 36.92,
+            37.05, 37.13, 37.19, 38.3, 38.38, 38.63, 38.86, 39.05, 39.28, 39.35,
+            39.81, 39.95, 40.26, 40.34, 40.45, 40.64, 40.7, 40.93, 40.99, 41.28,
+            41.4, 41.48, 42.09, 42.25, 42.98, 43.39, 43.47, 43.88, 43.96, 44.09,
+            44.4, 44.58, 44.69, 45.06, 45.63, 46.25, 46.5, 46.69, 46.77, 47.42,
+            47.61, 47.95, 48.01, 48.68, 48.92, 49.3, 49.44, 50.19, 50.28, 50.48,
+            51.27, 51.94, 52.12, 52.61, 52.73, 53.3, 53.44, 53.55, 53.82, 54.18,
+            54.3, 55.07, 55.2, 55.5, 55.75, 56.18, 56.36, 56.6, 56.84, 57.05,
+            57.31, 57.68, 57.94
+          ]
+        },
         {
           "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "El exceso porque sí, no lo necesito. Podía contar esta escena mucho más rápido. El coche acelera, se van y ya está, y ya tiene gracia. Pero que se dé con quince coches a la vez...",
+          "text": "Sí, al final la película lo que acaba transmitiendo es eso, ¿no? La sensación del caos y, sin embargo, el orden aparente que hay de un tío que sabe dónde está poniendo la cámara, dónde está cortando.",
           "starts": [
-            0.02, 0.16, 0.53, 0.92, 1.32, 1.57, 1.69, 2.8, 3.33, 3.62, 3.85,
-            4.19, 4.47, 4.65, 5.1, 5.21, 5.44, 5.83, 6.01, 6.3, 6.4, 6.53, 6.83,
-            6.91, 7.07, 7.32, 8.01, 8.18, 8.28, 8.49, 8.57, 8.83, 9.24, 9.62,
-            9.68, 9.78
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:8469",
-      "clip": "desmadre-rodrigo-porque-si",
-      "startsAtSeconds": 2568,
-      "loudness": "7689888886795779997839878776797860110488986846776666987743",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Las cosas son así porque sí. Porque a él le gustan del mismo modo que a ti te disgustan.",
-          "starts": [
-            0.02, 0.18, 0.43, 0.53, 0.7, 1.0, 1.29, 1.49, 1.55, 1.73, 1.84, 2.4,
-            2.5, 2.74, 3.02, 3.79, 3.85, 3.97, 4.11
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:8469",
-      "clip": "desmadre-rodrigo-carcajadas",
-      "startsAtSeconds": 2626,
-      "loudness": "479969888888584110087988889887788677777776779968877307887777799688754",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Sigue siendo una buena película, aunque inicialmente cosechara 150 carcajadas y ahora te vayas de allí con dos.",
-          "starts": [
-            0.02, 0.38, 0.65, 0.82, 1.02, 1.88, 2.23, 2.85, 3.3, 4.0, 4.72,
-            4.78, 5.32, 5.4, 5.65, 5.71, 5.88, 6.09
+            58.37, 58.57, 58.65, 58.91, 59.05, 59.49, 59.59, 59.69, 59.92,
+            60.47, 60.61, 60.84, 60.97, 61.1, 62.71, 62.85, 63.36, 63.43, 63.6,
+            63.96, 64.12, 65.25, 65.82, 66.02, 67.76, 67.82, 67.94, 68.07,
+            68.15, 68.38, 68.56, 68.74, 69.08, 69.17, 69.5, 69.7, 69.87
           ]
         }
       ]
     },
     {
       "title": "movie:525",
-      "clip": "granujas-cansado-odio",
-      "startsAtSeconds": 2707,
-      "loudness": "589988859747878497756885227779789774663767447778886227888877988668987776888336987558985788998887677347789789898987777676543233789883336865498697753",
+      "context": "Lo que supuso la muerte de John Belushi en Estados Unidos",
+      "clip": "the-blues-brothers-3546-3625",
+      "startsAtSeconds": 3546,
+      "loudness": "6759878888786200000897787887599888779610078776677988776576634799626653887875575598876477898775178798867899868777697747877476679752100009988677889877687886888898610053984764965300000059839884799989935889898877888878736789777799788867887756796768860110895998899767888747888757753566697787966888598869976586666798888677778770111598888871065796887771467846566883688788850000478895883878478788986477777898476776467874278887656899899477775011106876386400076973787598666597646857776369997886766365667776557766565667766758687887787672122078867987698766887110188887677788776223677999987777437777567774887656666644788566677889487766852216888889947799578878988777687757676665417766556657647898489899999888985307888677797837777789998665458879528873978987998979999899858999799787899996879884899997978875667511",
       "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Nos cuesta calibrar lo que supuso la muerte de John Belushi en la América del momento. A nosotros nos resulta raro porque nos cae bien o nos cae mal, o nos gustan los Blues Brothers o Animal House, es un actor gracioso, pero se consideraba un talento portentoso, que en Saturday Night Live había dado algunos de los mejores momentos y que había apuntado parte de su talento en sus películas iniciales, pero que nunca tuvo la oportunidad de mostrar lo que sus allegados y un país entero consideraban que era capaz de hacer. La gente vibraba con Belushi de una forma absolutamente salvaje. Dejó noqueada a una generación con su muerte por sobredosis de heroína, como un talento descomunal malgastado. Nosotros repetimos estas cosas porque las hemos leído y sabemos que es así, pero desde luego no vivimos ese corte de cordón umbilical y ni siquiera más allá de que nos hiciera particular gracia como Bluto en Animal House o como Jake en los Blues Brothers...",
+          "starts": [
+            0.02, 0.24, 0.7, 1.9, 2.11, 2.23, 2.58, 2.68, 2.98, 3.05, 3.58,
+            4.11, 4.53, 4.59, 5.02, 5.41, 6.01, 6.07, 6.59, 6.8, 7.26, 7.5,
+            7.74, 7.9, 8.14, 8.29, 8.36, 8.53, 8.75, 9.53, 9.62, 9.77, 10.01,
+            10.18, 10.35, 10.77, 10.86, 11.18, 11.54, 11.69, 12.05, 12.34,
+            13.48, 13.74, 13.91, 15.12, 15.35, 16.6, 18.24, 18.6, 18.94, 19.34,
+            19.5, 19.79, 20.02, 20.18, 20.48, 20.54, 20.65, 20.98, 21.6, 21.68,
+            21.8, 22.0, 22.62, 22.92, 22.98, 23.15, 23.51, 23.57, 23.69, 24.09,
+            25.03, 25.22, 25.38, 25.63, 25.83, 25.92, 26.38, 26.47, 26.92,
+            27.05, 27.19, 27.74, 28.35, 28.48, 28.56, 28.77, 29.05, 29.64,
+            29.73, 29.95, 30.25, 30.31, 30.55, 30.65, 30.95, 31.32, 31.66,
+            32.63, 32.69, 32.86, 33.5, 34.56, 35.28, 35.85, 37.07, 37.16, 37.51,
+            37.98, 38.04, 38.35, 38.66, 39.06, 40.09, 40.16, 40.6, 41.46, 42.04,
+            42.58, 43.83, 44.92, 45.48, 46.07, 46.32, 46.69, 46.9, 47.1, 47.59,
+            47.95, 48.01, 48.4, 48.49, 48.61, 48.89, 49.09, 49.26, 49.44, 49.86,
+            50.48, 51.18, 51.55, 51.63, 51.95, 53.05, 53.14, 53.27, 53.65,
+            53.81, 54.02, 54.08, 54.17, 54.31, 55.06, 55.49, 55.76, 57.04,
+            58.67, 58.79, 59.11, 59.55, 59.62, 60.46, 60.59, 60.73, 60.86, 61.0
+          ]
+        },
+        {
+          "host": null,
+          "text": "Jake y Elwood, Jake era él, ¿no?",
+          "starts": [61.13, 61.3, 61.36, 61.73, 61.88, 62.04, 62.13]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "O Jake en los Blues Brothers, más allá de eso, nosotros no lo vivimos con esa sensación de pérdida.",
+          "starts": [
+            62.75, 62.87, 63.12, 63.23, 63.52, 63.81, 64.1, 64.45, 64.73, 64.87,
+            65.12, 65.64, 65.74, 65.88, 66.58, 66.72, 66.88, 67.31, 67.38
+          ]
+        },
         {
           "host": "javier-cansado",
-          "main": true,
-          "text": "Se reúnen las dos cosas que odio, que es hacer bromitas con los coches, que es algo que odio, me sienta fatal, me desestructura moralmente, me convierte en una ameba. Y luego la destrucción.",
+          "text": "Quizá un paralelismo en nuestro país fuera la muerte de Chanquete, o Fofó también.",
           "starts": [
-            0.02, 0.16, 1.15, 1.23, 1.32, 1.55, 1.66, 2.64, 2.74, 2.98, 3.04,
-            3.57, 3.7, 3.83, 4.28, 4.35, 4.42, 4.58, 4.73, 5.33, 5.97, 6.27,
-            7.77, 7.87, 8.68, 9.44, 10.11, 10.6, 10.67, 11.66, 12.65, 12.75,
-            13.41, 13.57
+            67.82, 68.05, 68.49, 68.79, 69.1, 69.3, 69.88, 70.08, 70.15, 70.4,
+            70.47, 72.59, 73.15, 73.7
           ]
-        }
-      ]
-    },
-    {
-      "title": "movie:525",
-      "clip": "granujas-cansado-patatas",
-      "startsAtSeconds": 2766,
-      "loudness": "99779899864667996688777655888866779458861057767871777777688986866720677740678687565678876410375861",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "Yo, que odio los chistes de coches, o sea, me caen mal las bromitas con los coches, me lo como. Esa escena me la como, me la como con patatas.",
-          "starts": [
-            0.02, 0.24, 1.23, 1.53, 1.67, 2.03, 2.11, 3.06, 3.12, 3.22, 3.45,
-            3.67, 5.71, 5.82, 6.15, 6.24, 6.34, 6.85, 6.93, 7.02, 7.36, 7.54,
-            7.71, 7.91, 8.0, 8.26, 8.32, 8.4, 8.56, 8.67
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:525",
-      "clip": "granujas-rodrigo-cartoon",
-      "startsAtSeconds": 2782,
-      "loudness": "99637676989968999786866751000008796976357769899998205856799878898998848879988866563111459966767988998667888877874528721003898867768986575877988895677565412120989441",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Es aplicar la lógica de los dibujos animados. Porque sus ceremonias destructivas no son nada realistas y tienen mucho que ver con el cartoon. Y si piensas en el espíritu anárquico y destructor de los Looney Tunes, por ejemplo, tiene mucho que ver con eso.",
-          "starts": [
-            0.02, 0.38, 0.95, 1.1, 1.51, 1.59, 1.77, 2.02, 3.1, 3.89, 4.24, 5.3,
-            5.93, 6.03, 6.22, 6.48, 6.89, 6.96, 7.18, 7.38, 7.48, 7.57, 7.72,
-            7.82, 9.14, 9.25, 9.46, 9.8, 9.93, 10.16, 10.6, 11.08, 11.14, 12.26,
-            12.39, 12.74, 12.97, 13.4, 13.57, 13.94, 14.24, 14.64, 14.78, 14.94,
-            15.14
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:525",
-      "clip": "granujas-rodrigo-televisor",
-      "startsAtSeconds": 2816,
-      "loudness": "78999888873776889987878986278578872885211108869799710399989827879974994656675410000079889730347997677887288698787565667754667677978971475899948776741587741",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Seguramente no sea la generación más madura de la historia de Hollywood. Es gente criada por un televisor, principalmente. Y eso da determinado poso o ausencia de él de forma inevitable.",
-          "starts": [
-            0.02, 0.56, 0.66, 0.83, 0.96, 1.61, 1.95, 2.73, 2.81, 2.88, 3.3,
-            3.38, 4.32, 4.53, 5.34, 6.12, 6.24, 6.37, 7.1, 8.4, 8.62, 9.4, 9.55,
-            10.87, 12.19, 12.45, 12.95, 13.1, 13.53, 13.6, 14.2
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:525",
-      "clip": "granujas-rodrigo-amor",
-      "startsAtSeconds": 2916,
-      "loudness": "678858689967867767778734739797897982065697767587500000899997887546400076982868979898776885100699869986776510005899877888987576642998768777998879879975877877758779578667476787775640000000898641",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Es una declaración de amor por la música y además supuso una ayuda objetivísima al mundo del blues y del soul, que estaba absolutamente de capa caída. No lo recordamos. No le importaba a nadie Aretha Franklin, no le importaba a nadie Otis Redding, no le importaba a nadie John Lee Hooker, nadie sabía quién cojones era John Lee Hooker.",
-          "starts": [
-            0.02, 0.14, 0.32, 0.83, 0.89, 1.05, 1.21, 1.34, 1.84, 1.91, 2.27,
-            2.99, 3.16, 3.72, 5.4, 5.53, 5.79, 5.92, 6.15, 6.22, 6.38, 7.01,
-            7.09, 7.48, 8.31, 8.38, 8.62, 9.32, 9.48, 10.04, 11.04, 11.33,
-            11.41, 11.79, 11.89, 12.07, 12.31, 12.88, 13.02, 13.09, 13.53,
-            13.59, 13.9, 14.21, 14.59, 14.68, 14.75, 15.06, 15.13, 15.4, 15.59,
-            15.68, 15.99, 16.2, 16.49, 16.68, 17.12, 17.28, 17.49, 17.57
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:525",
-      "clip": "granujas-rodrigo-estudio",
-      "startsAtSeconds": 2939,
-      "loudness": "88599988989769987888762001879999987888788789787998600007998878887788688847776688988778787563751210766530",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "El estudio encontraba que la película era demasiado negra. Que solamente le iba a interesar a los negros y ellos no querían a un montón de negros llenando los cines. Lo consideraban potencialmente conflictivo.",
-          "starts": [
-            0.02, 0.13, 0.53, 0.92, 1.0, 1.09, 1.34, 1.47, 1.88, 2.58, 2.72,
-            3.11, 3.18, 3.26, 3.32, 3.6, 3.66, 3.83, 4.2, 4.26, 4.46, 4.64,
-            5.51, 5.58, 5.71, 6.07, 6.16, 6.86, 7.1, 7.27, 7.53, 7.61, 8.14,
-            8.77
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:525",
-      "clip": "granujas-arturo-merienda",
-      "startsAtSeconds": 2982,
-      "loudness": "878887778987768642218898998888899887997688755210",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "Se apuntaba a un bombardeo, quiero decir. John Belushi le diría: \"¿Pero hay merienda?\", y ya está.",
-          "starts": [
-            0.02, 0.09, 0.48, 0.54, 0.6, 1.12, 1.26, 2.01, 2.29, 2.56, 2.72,
-            2.98, 3.17, 3.24, 3.74, 3.86, 3.98
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:525",
-      "clip": "granujas-rodrigo-gafas",
-      "startsAtSeconds": 3033,
-      "loudness": "9979798999587888887888877168999777778888878771998778768998211107998988768775310777588597988998998777899960",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Eran ligeramente distintas porque uno de ellos las llevaba negras y otro las llevaba marrones oscuras, aunque es indistinguible en la pantalla. Y se ha convertido, sin embargo, en un atuendo mítico.",
-          "starts": [
-            0.02, 0.15, 0.56, 1.04, 1.29, 1.49, 1.55, 1.71, 1.86, 2.61, 3.11,
-            3.17, 3.24, 3.4, 3.97, 4.4, 4.81, 4.96, 5.07, 6.35, 6.71, 7.14,
-            7.95, 8.02, 8.17, 8.23, 8.7, 8.82, 9.11, 9.19, 9.28, 9.63
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:525",
-      "clip": "granujas-cansado-menos",
-      "startsAtSeconds": 3071,
-      "loudness": "5778797876978787768898549999986734672257687998789844033663777531",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "Han hecho una labor de emergencia de la música, muy bien. Pero por favor, haber cantado un poco menos.",
-          "starts": [
-            0.02, 0.12, 0.29, 0.38, 0.66, 0.72, 1.21, 1.27, 1.37, 1.68, 1.93,
-            2.9, 3.0, 3.18, 3.79, 4.02, 4.41, 4.5, 4.72
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:525",
-      "clip": "granujas-cansado-cropper",
-      "startsAtSeconds": 3100,
-      "loudness": "989888998877777888798887765667689888688831106985889888788888755878898768588899789796588977217767779977688878786767858872588540",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "Descubrí que Steve Cropper, que era un guitarrista de referencia en Memphis, en Atlantic, era blanco. Yo pensaba que era negrito. Y resulta que sale la película de Steve Cropper y es blanco. Y me quedé flipado. Digo: \"¿Cómo puede un blanco tocar con ese feeling?\".",
-          "starts": [
-            0.02, 0.36, 0.42, 0.69, 0.96, 1.09, 1.16, 1.27, 1.7, 1.77, 3.06,
-            3.14, 3.49, 3.55, 4.85, 4.91, 5.26, 5.36, 5.56, 5.63, 5.75, 6.23,
-            6.39, 6.67, 7.2, 7.39, 7.48, 7.74, 7.8, 8.11, 8.41, 8.52, 8.63,
-            9.23, 9.32, 9.42, 9.61, 9.93, 10.06, 10.21, 10.46, 10.62, 10.94,
-            11.21, 11.33, 11.49
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:525",
-      "clip": "granujas-juan-carcel",
-      "startsAtSeconds": 3141,
-      "loudness": "9789983989888687789877672207488788777786871229988978899888589986116876377997879999676288989989885778887399857766738761108898778876756761009828998858867840047734",
-      "lines": [
+        },
         {
           "host": "juan-gomez-jurado",
           "main": true,
-          "text": "Los primeros cinco minutos, con esa salida de la cárcel que estabas tú comentando ahora, Javi, que vamos acompañando con esos planos que van viendo... tomando a John Belushi cuando le están sacando de la celda hasta que recoge sus cosas y finalmente le está esperando su hermano fuera. Es una obra maestra de cine.",
+          "text": "Pero eso era duelo nacional, la sensación de haber perdido a uno de los más grandes.",
           "starts": [
-            0.02, 0.19, 0.63, 0.95, 1.32, 1.44, 1.59, 1.9, 1.97, 2.03, 2.7,
-            2.77, 3.1, 3.22, 3.69, 3.88, 4.46, 4.56, 4.77, 5.48, 5.62, 5.86,
-            7.11, 7.24, 7.78, 8.59, 8.83, 8.9, 9.15, 9.4, 9.57, 9.63, 9.78,
-            10.12, 10.18, 10.29, 10.67, 10.85, 10.93, 11.19, 11.35, 11.94, 12.0,
-            12.29, 12.35, 12.47, 12.79, 12.9, 13.15, 13.83, 14.15, 14.29, 14.46,
-            14.88, 14.96
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:525",
-      "clip": "granujas-juan-lugar",
-      "startsAtSeconds": 3168,
-      "loudness": "988768788997774101765799879786883899887878679877776887878589621887889962088499888888400000189888951019999888761729998989675779958887566779788788757867777662110988453",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Te va a introducir en sus títulos de crédito iniciales al lugar donde la historia va a arrancar, donde va a transcurrir. Y nosotros vamos a ver esas calles de Chicago desde fuera, con una especie de humo postapocalíptico, que de repente estamos en «Blade Runner» casi prácticamente.",
-          "starts": [
-            0.02, 0.16, 0.25, 0.31, 1.8, 1.89, 2.08, 2.43, 2.5, 2.82, 3.33,
-            3.54, 3.91, 4.13, 4.19, 4.6, 4.72, 4.79, 5.25, 5.45, 5.51, 5.57,
-            6.32, 6.38, 6.64, 6.84, 6.9, 7.3, 7.54, 7.89, 7.96, 9.22, 9.45,
-            10.08, 10.22, 10.92, 11.46, 11.64, 12.02, 13.0, 13.27, 13.34, 13.61,
-            13.86, 13.98, 14.22, 14.52, 14.82
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:525",
-      "clip": "granujas-rodrigo-platano",
-      "startsAtSeconds": 3239,
-      "loudness": "4786889979888828877887787758577877755777667857978588878888888968888569861000879996748553100889998889786987888788884778877777877674641000645530",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Si ponemos un primer plano de alguien que pisa una cáscara de plátano y después un plano medio de cómo golpea el suelo, eso no es gracioso. Va a ser mucho más gracioso en un plano general en el que veas la causa y la consecuencia en el mismo plano.",
-          "starts": [
-            0.02, 0.33, 0.92, 1.07, 1.38, 1.85, 1.91, 2.13, 2.23, 2.47, 2.62,
-            3.24, 3.64, 4.22, 4.35, 4.75, 5.0, 5.32, 5.69, 5.78, 6.06, 6.58,
-            6.73, 7.62, 7.82, 8.02, 8.15, 9.09, 9.15, 9.21, 9.36, 9.67, 9.78,
-            10.07, 10.14, 10.24, 10.47, 10.81, 10.89, 10.97, 11.12, 11.48, 11.6,
-            11.83, 11.89, 11.95, 12.43, 12.49, 12.64, 12.9
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:525",
-      "clip": "granujas-juan-nazis",
-      "startsAtSeconds": 3366,
-      "loudness": "56789798889599888858897362495488787878979452898798887887486778888776740098789898875897872268889787899797787667868688983269599778775989887525433574557440000",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Levanta el coche. Y lo tira desde una altura de 400 metros. Desde un helicóptero. Y empieza a filmar esa caída del coche. Y esos 20 metros se convierten en 500. Ves la Torre Sears al fondo, ves cómo hacia abajo hay una... Bueno, es magia pura.",
-          "starts": [
-            0.02, 0.43, 0.51, 0.92, 1.0, 1.13, 1.44, 1.62, 1.73, 2.1, 2.67,
-            3.29, 3.54, 3.73, 3.81, 4.46, 4.65, 4.99, 5.05, 5.72, 5.96, 6.34,
-            6.48, 7.23, 7.32, 7.52, 8.31, 8.98, 9.16, 9.65, 9.77, 10.34, 10.48,
-            10.59, 10.86, 11.22, 11.34, 12.11, 12.24, 12.54, 12.79, 13.22, 13.4,
-            13.88, 14.09, 14.35, 14.72
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:525",
-      "clip": "granujas-rodrigo-ipanema",
-      "startsAtSeconds": 3405,
-      "loudness": "7988697969888867698768777661000399998899624775897785248689876476877677667889211008886769995887986778852569366376777465677750",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Contrastar constantemente este caos ingobernable con esos interiores silenciosos dentro del World Trade Center, con «La chica de Ipanema» sonando en el ascensor, esa música de ascensor.",
-          "starts": [
-            0.02, 0.65, 1.39, 1.63, 1.95, 3.15, 3.3, 3.53, 4.16, 6.22, 6.53,
-            6.77, 6.96, 7.18, 8.1, 8.3, 8.46, 8.9, 8.96, 9.56, 9.91, 9.97,
-            10.07, 10.71, 11.04, 11.39, 11.45
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:525",
-      "clip": "granujas-rodrigo-mudo",
-      "startsAtSeconds": 3449,
-      "loudness": "762989976127778987588773662750000779996776555756420",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "El espíritu del cine mudo y del slapstick vive en los ochenta.",
-          "starts": [
-            0.02, 0.1, 0.6, 0.89, 1.35, 1.85, 1.98, 2.73, 3.48, 3.9, 4.04, 4.19
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:525",
-      "clip": "granujas-juan-nevera",
-      "startsAtSeconds": 3523,
-      "loudness": "468798968638676887666889889878737898788667961005947999868978796998453022868589689888730596888777310049897986672885767755347664466534300",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "\"¿Está aquí John Belushi?\" Y dice: \"Sí, sí, ha venido antes, lo he encontrado en mi cocina\". John Belushi entraba en la casa de un señor, asaltaba la nevera, se ponía a comer, se metía en un sofá y a la gente le parecía normal.",
-          "starts": [
-            0.02, 0.22, 0.37, 1.1, 1.84, 1.9, 2.08, 2.24, 2.42, 2.5, 2.75, 3.21,
-            3.39, 3.49, 3.76, 3.85, 3.93, 4.44, 4.95, 5.46, 5.73, 5.79, 5.87,
-            6.09, 6.15, 6.21, 7.18, 7.94, 8.12, 8.71, 8.92, 9.22, 9.28, 9.96,
-            10.16, 10.55, 10.61, 10.68, 11.09, 11.17, 11.23, 11.33, 11.67,
-            11.77, 12.36
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:525",
-      "context": "Sobre John Belushi",
-      "clip": "granujas-juan-policia",
-      "startsAtSeconds": 3540,
-      "loudness": "9899998798788698668766746547636741000000",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Él paraba un coche de la policía y le decía: \"Llévanos a tal sitio\". Y lo hacían.",
-          "starts": [
-            0.02, 0.15, 0.47, 0.62, 0.85, 0.91, 1.04, 1.4, 1.46, 1.52, 1.75,
-            2.09, 2.16, 2.32, 2.7, 2.78, 2.88
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:525",
-      "clip": "granujas-rodrigo-pais",
-      "startsAtSeconds": 3571,
-      "loudness": "899999768997669797778651656898698878987888889866883777799788787887831103899699840666898895944779766627620",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Nunca tuvo la oportunidad de mostrar lo que sus allegados y un país entero consideraban que era capaz de hacer. La gente vibraba con Belushi de una forma absolutamente salvaje.",
-          "starts": [
-            0.02, 0.27, 0.47, 0.56, 1.02, 1.11, 1.56, 1.69, 1.83, 2.38, 2.99,
-            3.12, 3.2, 3.41, 3.69, 4.28, 4.37, 4.59, 4.89, 4.95, 5.19, 5.29,
-            5.59, 5.96, 6.3, 7.27, 7.33, 7.5, 8.14, 9.2
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:525",
-      "clip": "granujas-cansado-chanquete",
-      "startsAtSeconds": 3614,
-      "loudness": "779848989999988798530788867779783777778999866544987952876171",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "Quizá un paralelismo a nuestro país fuera la muerte de Chanquete, pero no es... O Fofó.",
-          "starts": [
-            0.02, 0.25, 0.69, 1.23, 1.3, 1.5, 2.08, 2.28, 2.35, 2.6, 2.67, 3.2,
-            3.77, 4.02, 4.79, 5.44
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:525",
-      "clip": "granujas-arturo-alegria",
-      "startsAtSeconds": 3648,
-      "loudness": "8788888867998772879883210059898988798769998786577542",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "La muerte de John Belushi como uno de esos puntos de... la alegría se nos ha ido de las manos.",
-          "starts": [
-            0.02, 0.11, 0.37, 0.44, 0.6, 0.89, 1.15, 1.3, 1.36, 1.54, 1.94,
-            3.09, 3.23, 3.66, 3.78, 3.92, 3.99, 4.13, 4.2, 4.32
+            74.19, 74.68, 74.9, 75.13, 75.4, 76.22, 76.3, 76.83, 76.89, 77.1,
+            77.77, 77.85, 78.12, 78.19, 78.37, 78.58
           ]
         }
       ]
     },
     {
       "title": "movie:814",
-      "clip": "lobo-juan-comedia",
-      "startsAtSeconds": 3686,
-      "loudness": "8989798877435677504759888997488988875787899487488544",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Quiero rebatir lo que has dicho. Para mí es una comedia. ¿Es una comedia? De todas, todas.",
-          "starts": [
-            0.02, 0.29, 0.55, 0.63, 0.69, 0.76, 1.23, 1.37, 1.87, 2.11, 2.26,
-            2.98, 3.13, 3.24, 3.99, 4.08, 4.34
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:814",
-      "clip": "lobo-rodrigo-paramos",
-      "startsAtSeconds": 3741,
-      "loudness": "8877764456689899877549978678877766665557779898867676369499765576688777845678577477768688787779997210298897655",
+      "context": "La frontera milimétrica entre el terror y la comedia en el prólogo",
+      "clip": "an-american-werewolf-in-london-3739-3793",
+      "startsAtSeconds": 3738,
+      "loudness": "8889989848897857799751110007977774457689999877519978778877766665557779998868676349299765577688768855578577477668689787678997310198897769977688999797772000878768767884210877988874677558897887787798857866565767774788887868888666877501100898987982103899899668989788988855000008699978888873786998969889898477877500895984300000989999988899787157878788886777511147989887677707666665648899899886877786777876768776777677620008867948884888873798998878878678858738866676211059889996768889878658757768696879999889997887766789899875100087388778661110498873",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Cuando están huyendo y hablan de los páramos, se oye un aullido, dicen: \"Será Heathcliff\". Hacen referencias de repente a «Cumbres borrascosas» que sabes que van a entender 15.",
+          "text": "A mí, por ejemplo, me divierte mucho el prólogo cuando están huyendo y hablan de los páramos. Se oye un aullido, dicen: será Heathcliff. Hacen referencias de repente a Cumbres Borrascosas que sabes que van a entender 15 y aún así lo hacen, pero con un tempo que te da exactamente igual cuando llegan a una posada y ven el pentagrama, la estrella de cinco puntas, y uno de ellos aventura: igual son de Texas. Y está lleno de todo esto. Y de hecho, lo que más me interesa es que la frontera entre el terror y la comedia a veces es de un milímetro sin solución de continuidad. En esta misma escena inicial, te estás muriendo de risa y de repente las cosas empiezan a congelarse en un segundo y se convierte en una escena verdaderamente terrorífica y no sabes cómo ha sucedido. Ni siquiera hay exactamente mezcla de género, sino que están cruzando el río Grande en una y otra orilla constantemente.",
           "starts": [
-            0.02, 0.71, 0.97, 1.46, 1.56, 1.76, 1.84, 2.0, 2.65, 2.85, 3.86,
-            4.02, 4.62, 4.9, 5.38, 6.04, 6.28, 6.69, 6.75, 7.18, 7.26, 7.65,
-            8.21, 8.31, 8.58, 8.9, 9.02, 9.08, 10.03
+            0.02, 0.08, 0.14, 0.23, 0.92, 1.0, 1.31, 1.53, 1.59, 2.73, 3.42,
+            3.68, 4.17, 4.27, 4.47, 4.55, 4.71, 5.36, 5.56, 6.57, 6.73, 7.33,
+            7.61, 8.09, 8.75, 8.99, 9.4, 9.46, 9.89, 9.97, 10.36, 10.92, 11.02,
+            11.29, 11.61, 11.73, 11.79, 12.74, 13.09, 13.17, 13.29, 13.56,
+            13.69, 13.97, 14.16, 14.34, 14.54, 15.42, 15.51, 15.64, 15.71,
+            16.23, 16.87, 17.33, 17.79, 17.89, 18.08, 18.51, 18.58, 18.72,
+            18.98, 19.58, 19.65, 19.98, 20.05, 20.37, 21.09, 21.18, 21.42,
+            21.48, 21.63, 22.08, 22.27, 22.49, 22.56, 23.52, 23.9, 24.67, 24.97,
+            25.04, 25.26, 25.45, 25.56, 25.62, 25.81, 25.91, 26.02, 26.2, 26.28,
+            27.3, 27.46, 27.93, 28.5, 29.03, 29.25, 29.34, 29.69, 29.84, 30.12,
+            30.99, 31.12, 32.2, 32.45, 32.56, 32.94, 33.82, 34.08, 34.6, 34.67,
+            35.67, 35.81, 36.04, 36.32, 36.89, 37.62, 37.69, 37.98, 38.39, 38.5,
+            38.81, 38.89, 38.96, 39.26, 39.38, 39.59, 39.89, 39.95, 40.63,
+            40.77, 40.87, 41.73, 41.79, 41.92, 42.34, 42.41, 42.56, 43.37,
+            44.17, 44.72, 44.78, 44.9, 45.22, 45.43, 45.49, 46.47, 46.57, 46.87,
+            47.02, 47.73, 48.09, 48.17, 48.53, 48.74, 48.81, 49.06, 49.71,
+            49.97, 50.29, 50.61, 51.0, 51.24, 51.31, 51.56, 52.42
           ]
         }
       ]
     },
     {
       "title": "movie:814",
-      "clip": "lobo-rodrigo-frontera",
-      "startsAtSeconds": 3766,
-      "loudness": "88888738879989598998982878775038949843000009799999888897871578787888857774011579898876776177566656489998999868777867878868687857776775200088679388868888738989987888787788687588767762110697774",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "La frontera entre el terror y la comedia a veces es de un milímetro, sin solución de continuidad. En esta misma escena inicial, te estás muriendo de risa y de repente las cosas empiezan a congelarse en un segundo y se convierte en una escena verdaderamente terrorífica y no sabes cómo ha sucedido.",
-          "starts": [
-            0.02, 0.59, 1.12, 1.34, 1.43, 1.78, 1.93, 2.21, 3.08, 3.21, 4.29,
-            4.54, 4.65, 5.03, 5.91, 6.17, 6.69, 6.76, 7.76, 7.9, 8.13, 8.41,
-            8.98, 9.71, 9.78, 10.07, 10.48, 10.59, 10.9, 10.98, 11.05, 11.35,
-            11.47, 11.68, 11.98, 12.04, 12.72, 12.86, 12.96, 13.82, 13.88,
-            14.01, 14.43, 14.5, 14.65, 15.46, 16.26, 16.81, 16.87, 16.99, 17.31,
-            17.52, 17.58
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:814",
-      "clip": "lobo-juan-spotify",
-      "startsAtSeconds": 3887,
-      "loudness": "979961288877617757788275676987871889877767777877696767867978879878789776887997889977550000000",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Hay un tío que en otro podcast que se llama «Aquí hay dragones» hace lo mismo que John Landis. Coge, se va al Spotify y dice: \"Esta canción tiene este título, lo meto\".",
-          "starts": [
-            0.02, 0.16, 0.25, 0.7, 1.66, 1.77, 1.96, 2.33, 2.42, 2.51, 2.62,
-            2.74, 2.8, 3.35, 3.49, 3.6, 4.0, 4.42, 4.59, 4.89, 5.53, 5.67, 5.74,
-            5.82, 6.25, 6.32, 7.06, 7.3, 7.59, 7.71, 7.88, 8.24, 8.32
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:814",
-      "clip": "lobo-cansado-semaforo",
-      "startsAtSeconds": 3919,
-      "loudness": "696999988510078898987875575879967779987867821098999678799977746888721112237699685",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "¿Sabéis que John Landis, por eso tiene ese tema con los automóviles, con los coches, no se ha parado jamás en un semáforo como peatón?",
-          "starts": [
-            0.02, 0.27, 0.39, 0.6, 1.31, 1.4, 1.57, 2.42, 2.62, 3.24, 3.3, 3.38,
-            3.81, 3.93, 4.04, 4.6, 4.75, 4.83, 4.89, 5.11, 5.51, 5.58, 5.66,
-            6.21, 6.38
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:814",
-      "context": "Sobre pasear con Cansado",
-      "clip": "lobo-arturo-ambar",
-      "startsAtSeconds": 3975,
-      "loudness": "656799888778788788866987487778896981575569998777867662879999899868830068686777799888940006888998333353567788689767538598399858778976988658877677765887898756353435489999489897537897877689979987544340",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "Vas a su lado y estás charlando y tal. Y tú notas a lo mejor que desacelera un poquito el paso, se ajusta un poquito. Tú dices: \"Tiene una edad\". Y no piensas en que tu reloj interno, a partir de ahora ya lo sabré, está diciendo: \"Para, para, para, Javi, para. Frena los caballos que nos vamos a comer un ámbar\".",
-          "starts": [
-            0.02, 0.19, 0.25, 0.39, 1.1, 1.16, 1.35, 1.76, 1.82, 1.98, 2.05,
-            2.51, 2.82, 2.88, 2.94, 3.18, 3.72, 4.42, 4.59, 4.85, 4.92, 5.35,
-            5.48, 5.7, 5.77, 7.06, 7.16, 7.97, 8.15, 8.3, 8.96, 9.16, 10.85,
-            11.58, 11.75, 12.49, 12.65, 12.96, 13.42, 13.48, 13.73, 13.8, 13.95,
-            14.07, 14.32, 14.56, 15.21, 15.44, 15.63, 15.82, 15.99, 16.21,
-            16.42, 16.68, 16.85, 17.67, 17.76, 17.95, 18.23, 18.31, 18.81, 18.95
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:814",
-      "clip": "lobo-juan-porno",
+      "context": "La escena del cine porno y el salto estético junto a Robert Paynter",
+      "clip": "an-american-werewolf-in-london-4019-4063",
       "startsAtSeconds": 4018,
-      "loudness": "56786868784650087796000997444689730256888997889989787988776330",
+      "loudness": "67886979895650098897100998455689730366899997899999798989788668941000489778976788977889774000003777776647777677653056758987777675888866577786636440576577879972777788466667766452110888799676589999976777687767677657666266277638888755686757778688874756788678875203667986767277767412221169999988887899985187789986988848788876859838872000037778888686748988776688765666779996677775656557776787797987577677798888775879721100868687998477645663110587662",
       "lines": [
         {
           "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Escena del cine porno es... comedia. Pura y dura. O sea, ahí no hay ni un milímetro.",
+          "text": "La escena del cine porno es comedia pura y dura. Ahí no hay ni un milímetro para el terror.",
           "starts": [
-            0.02, 0.35, 0.41, 0.64, 1.1, 1.49, 2.3, 2.88, 3.06, 3.53, 3.68,
-            3.75, 3.9, 4.2, 4.43, 4.69, 4.89
+            0.01, 0.02, 0.35, 0.41, 0.64, 1.1, 1.49, 2.3, 2.88, 3.06, 3.75, 3.9,
+            4.2, 4.43, 4.69, 4.89, 5.59, 5.77, 5.9
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Sea lo que sea, la película para mí es la gran obra maestra de John Landis. Me parece una película prácticamente perfecta y absolutamente admirable, aún en el día de hoy. Ahí conoce a su director de fotografía fetiche, Robert Paynter, con el que rueda las películas mejor fotografiadas de su carrera con una verdadera elegancia. Nuevamente, incluso cuando se adentra en los territorios de la comedia o los más divertidos, la película siempre es irreprochable estéticamente, va más allá de lo irreprochable, tiene verdadero pulso y tiene un sentido estético y plástico poderosísimo.",
+          "starts": [
+            6.8, 7.03, 7.12, 7.25, 7.64, 7.77, 8.08, 8.27, 8.4, 8.51, 9.49,
+            9.74, 9.94, 10.46, 10.8, 10.97, 11.41, 11.5, 12.1, 12.49, 13.32,
+            13.92, 14.67, 14.78, 15.78, 16.46, 16.69, 16.79, 16.92, 17.12,
+            17.22, 17.9, 18.0, 18.63, 18.74, 19.38, 19.69, 19.76, 20.26, 20.76,
+            21.16, 21.57, 21.72, 21.84, 22.27, 22.58, 22.89, 23.27, 23.57, 24.5,
+            24.57, 24.71, 25.14, 25.36, 26.05, 26.37, 28.26, 28.75, 29.06,
+            29.22, 29.36, 29.49, 29.63, 29.98, 30.81, 30.89, 31.3, 31.76, 31.83,
+            31.98, 32.18, 33.66, 33.82, 34.11, 34.43, 34.65, 35.8, 36.47, 36.56,
+            36.76, 36.99, 37.06, 37.14, 37.76, 38.1, 38.54, 39.12, 39.21, 39.5,
+            39.67, 40.38, 41.59, 41.68, 42.57
           ]
         }
       ]
     },
     {
       "title": "movie:814",
-      "clip": "lobo-rodrigo-obra",
-      "startsAtSeconds": 4026,
-      "loudness": "899998899987510000588887765877767765235773898788777499886748879575653367677888997688889847777887735221488836",
+      "context": "Por qué la transformación de Rick Baker sigue superando al CGI",
+      "clip": "an-american-werewolf-in-london-4137-4218",
+      "startsAtSeconds": 4136,
+      "loudness": "7697987278778598869378776366775000007679888786878887887443787765778776777767479764767510098514977978889958898888786501087875089998389999977688756647778999898766667688799769767689887889786988861100778999989988886100009969889778667989998320399683899838588952999737967759989686567200000345997775664123567565976200008979878678577997488576579877865676665408885889610077899300265878789898677798388567773000029996599889898767776888688877755997777600088867823000588637899987778874776862656210010056787898877776487775777666476640026776677776667775765011001688889886898999998887741000066888789898787676533678668578387405888777665333345555575298887766656676797899778777896766363666567677898645855458867867866130000006867963688776867869767788856778898778488773777537585765666643206576857777676875876658750068877677776676656656856760",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "La película para mí es la gran obra maestra de John Landis. Me parece una película prácticamente perfecta y absolutamente admirable, aún en el día de hoy.",
+          "text": "Es una escena cinematográficamente poderosísima, empezando por ese inserto de Mickey Mouse, nuevamente incongruente en una de las fases de la transformación, que es terrorífica, que es absolutamente dolorosa, que consiste en hidráulicos.",
           "starts": [
-            0.02, 0.15, 0.46, 0.65, 0.78, 0.89, 1.87, 2.12, 2.32, 2.84, 3.18,
-            3.35, 3.79, 3.88, 4.48, 4.87, 5.7, 6.3, 7.05, 7.16, 8.16, 8.84,
-            9.07, 9.17, 9.3, 9.5, 9.6
+            0.02, 0.17, 0.27, 0.71, 2.03, 3.6, 4.0, 4.12, 4.27, 4.72, 4.8, 5.11,
+            5.8, 6.28, 6.86, 6.95, 7.16, 7.47, 7.65, 7.81, 7.88, 7.94, 8.89,
+            8.99, 9.37, 10.13, 10.22, 10.31, 11.04, 11.92, 12.01, 12.51, 13.12
           ]
-        }
-      ]
-    },
-    {
-      "title": "movie:814",
-      "clip": "lobo-rodrigo-verdad",
-      "startsAtSeconds": 4160,
-      "loudness": "9977478884768886198974496773998977655730000004599787665520456756588540000798987876867599768867667897786567666541777430",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Impactando al espectador es que vea que eso que está viendo es de verdad. Efectivamente, son efectos especiales de maquillaje, pero es de verdad en el sentido de que todo está pasando delante de la cámara.",
-          "starts": [
-            0.02, 0.78, 0.86, 1.46, 1.62, 1.84, 2.25, 2.36, 2.57, 2.67, 2.91,
-            3.17, 3.33, 3.48, 4.5, 5.05, 5.2, 5.79, 6.28, 6.34, 7.3, 7.48, 7.61,
-            7.73, 8.13, 8.26, 8.34, 8.76, 8.83, 8.94, 9.21, 9.41, 9.83, 10.14,
-            10.21, 11.03
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:814",
-      "clip": "lobo-rodrigo-licantropo",
-      "startsAtSeconds": 4189,
-      "loudness": "7776667675746011100579889986799999998887752000056797789998787676541678748878688535889877765434345555576579888775666667498799868787898776464667548568766",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "No era licántropo. Sin embargo, todo lo que vemos está sucediendo delante de la lente. No hay trucos de edición ni hay trucos visuales a posteriori.",
-          "starts": [
-            0.02, 0.13, 0.54, 1.88, 2.2, 3.22, 3.5, 3.6, 3.77, 4.78, 5.05, 5.68,
-            6.02, 6.09, 6.2, 6.71, 7.16, 7.35, 8.21, 10.12, 10.75, 11.54, 11.78,
-            12.78, 13.34, 13.71
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:814",
-      "clip": "lobo-rodrigo-dolor",
-      "startsAtSeconds": 4208,
-      "loudness": "679887885969887899884778999879729777788747788784776774310788868788687987894848882109998788886778477757898896",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Sin ahorrarse el enorme dolor, la enorme angustia que supone esa transformación que te deja absolutamente conmovido. Es una escena para diseccionar y enseñar en las clases de cine.",
-          "starts": [
-            0.02, 0.36, 1.11, 1.28, 1.71, 2.1, 2.22, 2.67, 3.31, 3.42, 4.12,
-            4.47, 5.66, 5.75, 5.89, 6.07, 6.62, 7.12, 7.22, 7.5, 8.29, 8.5,
-            9.05, 9.14, 9.44, 9.52, 9.64, 9.95, 10.01
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:814",
-      "clip": "lobo-juan-mickey",
-      "startsAtSeconds": 4232,
-      "loudness": "799998786867778876688866588797626535665787410679887996474788897213765578678999878898676456777787577776888318798888889888887600059995685899710000989718784958799786896637235",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Primero le vemos en un póster cuando él está hablando con Jenny Agutter, cuando le lleva hacia el dormitorio. Después lo tiene su compañero muerto viviente, lo sostiene en la mano y le hace una broma con él. Y finalmente, cuando vemos a Mickey Mouse en la escena, entonces es el chiste, entonces es gracioso.",
-          "starts": [
-            0.02, 0.31, 0.4, 0.64, 0.73, 0.84, 1.16, 1.4, 1.7, 1.9, 2.17, 2.43,
-            2.98, 3.52, 3.73, 3.85, 4.52, 4.71, 4.81, 5.53, 5.9, 5.99, 6.87,
-            7.04, 7.66, 8.04, 8.53, 8.69, 9.08, 9.17, 9.26, 9.47, 9.53, 9.6,
-            9.75, 9.9, 10.16, 10.32, 10.72, 10.8, 11.28, 11.52, 11.76, 11.83,
-            12.08, 12.75, 13.25, 13.39, 14.41, 14.91, 15.09, 15.21, 15.57,
-            15.84, 15.97
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:814",
-      "clip": "lobo-cansado-curtis",
-      "startsAtSeconds": 4352,
-      "loudness": "78999797774676999737772625203537886666675258988797798883889878473898974888327999999776477776321058638363100374450",
-      "lines": [
+        },
         {
           "host": "javier-cansado",
+          "text": "La columna, cuando se estira la columna, es impresionante.",
+          "starts": [13.8, 13.89, 14.3, 14.5, 14.57, 14.8, 14.89, 15.34, 15.51]
+        },
+        {
+          "host": "rodrigo-cortes",
           "main": true,
-          "text": "Jamie Lee Curtis, o como decía ella, \"llámame Curtis\". Decía: \"Jamie Lee Curtis\", me decía ella: \"No, llámame Curtis\". Yo decía: \"Estoy saliendo con Jamie Lee Curtis\". Y me decía ella: \"Di Curtis\".",
+          "text": "O cómo se estiran sus manos hasta convertirse en garras, y que tiene que ver nuevamente con que lo que sigue impactando al espectador es que vea que eso que está viendo es de verdad. Efectivamente, son efectos especiales de maquillaje, pero es de verdad en el sentido de que todo está pasando delante de la cámara. Cuando la gente ve transformaciones mucho más espectaculares, pero digitales, no salva una determinada frontera que le dice en todo momento que eso no es cierto, que eso se está haciendo con determinadas técnicas complejas. Aunque esto también, evidentemente, requiere técnicas porque David Naughton no era licántropo. Sin embargo, todo lo que vemos está sucediendo delante de la lente. No hay trucos de edición ni hay trucos visuales a posteriori. Esa piel, por favor, es increíble cómo lo hace. Y además, sin ahorrarse el enorme dolor, la enorme angustia que supone esa transformación que te deja absolutamente conmovido. Es una escena para diseccionar y enseñar en las clases de cine.",
           "starts": [
-            0.02, 0.11, 0.39, 0.73, 1.11, 1.25, 1.51, 1.87, 2.16, 2.79, 3.09,
-            3.27, 3.36, 3.73, 3.8, 4.0, 5.1, 5.58, 5.94, 6.5, 6.6, 7.57, 7.67,
-            7.94, 8.05, 8.24, 8.32, 8.68, 8.74, 8.82, 9.05, 9.67, 9.95
+            16.38, 16.5, 16.62, 16.93, 17.24, 17.55, 18.01, 18.19, 18.73, 18.83,
+            19.65, 19.74, 19.86, 20.09, 20.21, 20.34, 21.59, 21.86, 22.0, 22.35,
+            22.57, 23.9, 24.66, 24.74, 25.34, 25.5, 25.72, 26.13, 26.24, 26.45,
+            26.55, 26.79, 27.05, 27.21, 27.36, 28.38, 28.93, 29.08, 29.67,
+            30.16, 30.22, 31.18, 31.36, 31.49, 31.61, 32.01, 32.14, 32.22,
+            32.64, 32.71, 32.82, 33.09, 33.29, 33.71, 34.02, 34.09, 34.59, 35.1,
+            35.32, 35.42, 36.26, 37.09, 37.72, 38.03, 38.2, 38.83, 39.06, 40.19,
+            40.49, 41.0, 41.19, 41.59, 42.07, 42.21, 42.69, 43.16, 43.29, 43.49,
+            44.29, 44.39, 44.51, 44.6, 44.71, 45.42, 45.51, 45.65, 45.75, 45.94,
+            46.25, 46.38, 47.18, 47.72, 48.83, 49.06, 49.22, 49.5, 50.14, 50.84,
+            51.28, 51.78, 52.29, 52.79, 52.9, 53.31, 54.65, 54.97, 55.99, 56.27,
+            56.37, 56.54, 57.55, 57.82, 58.45, 58.79, 58.86, 58.97, 59.48,
+            59.93, 60.12, 60.98, 62.89, 63.52, 64.31, 64.55, 65.55, 66.11,
+            66.48, 67.33, 67.54, 67.84, 67.98, 68.57, 68.74, 69.28, 69.49, 69.6,
+            70.56, 70.64, 71.17, 71.51, 72.26, 72.43, 72.86, 73.25, 73.37,
+            73.82, 74.46, 74.57, 75.27, 75.62, 76.81, 76.9, 77.04, 77.22, 77.77,
+            78.27, 78.37, 78.65, 79.44, 79.65, 80.2, 80.29, 80.59, 80.67, 80.79,
+            81.1, 81.16
           ]
         }
       ]
     },
     {
       "title": "movie:1621",
-      "clip": "pillos-arturo-genetica",
-      "startsAtSeconds": 4461,
-      "loudness": "5785749887972104869878788869988889999657879855988787867997831189799768486989886987766776898721488877778989885440",
+      "context": "Cómo John Landis rueda el lujo y la música de Mozart arreglada por Bernstein",
+      "clip": "trading-places-4750-4799",
+      "startsAtSeconds": 4750,
+      "loudness": "8977888889886116688885873778994998767796667667886878676637586120797978889830288886989984100088689630000068878797888999968877888789899657889877858867888548886878899894767777677968867478882177786997795317885287899788885757987767673578867457985888496688893207878882104878997999999869996587878878876538768845776889875888879989879978889999776788999497898887787454105888655766788995117392644656568788857658658645778847788687777677676540007877874764676507879877988737765430787755655745876777775401012000",
       "lines": [
         {
           "host": "arturo-gonzalez-campos",
           "main": true,
-          "text": "Esta discusión entre si somos lo que somos de una manera genética, es decir, por nacimiento, o somos en función del ambiente en el que nos hemos criado, somos de una manera o de otra.",
+          "text": "Otra de las cosas que se ve aquí, ahora me contaréis cómo se hace esto, es lo bien que rueda John Landis el dinero, lo bien que rueda el boato, la elegancia.",
           "starts": [
-            0.02, 0.24, 0.82, 1.47, 1.68, 2.08, 2.17, 2.27, 2.69, 2.85, 3.04,
-            3.76, 4.35, 4.48, 4.96, 5.18, 6.24, 6.36, 6.85, 7.01, 7.5, 7.73,
-            8.13, 8.21, 8.3, 8.37, 8.53, 8.72, 9.41, 9.66, 9.72, 9.85, 10.17,
-            10.24, 10.3
+            1.65, 1.9, 1.97, 2.12, 2.45, 2.56, 2.76, 2.93, 3.66, 4.07, 4.49,
+            5.26, 5.43, 5.56, 5.78, 5.98, 6.44, 6.65, 6.88, 7.01, 8.16, 8.36,
+            9.23, 9.45, 10.74, 10.98, 11.17, 11.34, 11.7, 11.95, 12.81, 12.97
           ]
-        }
-      ]
-    },
-    {
-      "title": "movie:1621",
-      "context": "Sobre Elmer Bernstein",
-      "clip": "pillos-rodrigo-bernstein",
-      "startsAtSeconds": 4554,
-      "loudness": "7699878777768751232176998788888887878876687798786111088477984898878879886787710788888868597798888530112079989989954989986777778899968899869898868994677887887778777667895777575576978788677776575777241003",
-      "lines": [
+        },
         {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "El tío de «Los siete magníficos», haciendo la comedia más loca del año. Pero efectivamente le puso a trabajar en serio y a darle a aquello pompa y nobleza. Lo cual en el fondo acabó siendo una maldición para Bernstein, porque se convirtió en el rey de la comedia durante por lo menos diez años. Es el músico de «Aterriza como puedas».",
-          "starts": [
-            0.02, 0.14, 0.34, 0.42, 0.56, 0.79, 2.02, 2.35, 2.53, 2.93, 3.36,
-            3.63, 3.74, 4.05, 4.14, 5.32, 5.49, 6.11, 6.56, 6.91, 7.24, 7.89,
-            7.99, 8.08, 8.2, 8.31, 8.59, 9.15, 9.37, 10.43, 10.69, 10.99, 11.11,
-            11.3, 12.37, 12.63, 12.79, 12.89, 13.3, 13.5, 13.95, 14.76, 14.89,
-            15.18, 15.25, 15.39, 15.5, 15.56, 15.66, 15.98, 16.31, 16.42, 16.49,
-            16.7, 16.92, 17.58, 17.78, 17.92, 18.34, 18.4, 19.02, 19.22
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:1621",
-      "clip": "pillos-rodrigo-capra",
-      "startsAtSeconds": 4582,
-      "loudness": "889999961478987778666666404899899997368967566757887764878755679875665555677875885767776423478620000000",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Es una película muy capriana en realidad. Tiene mucho que ver con el espíritu de Capra, tiene mucho que ver con ese espíritu del New Deal y con determinado cine de finales de los 40.",
-          "starts": [
-            0.02, 0.14, 0.27, 0.97, 1.37, 1.96, 2.06, 2.64, 2.84, 3.06, 3.18,
-            3.34, 3.45, 3.52, 3.94, 4.03, 4.35, 4.53, 4.76, 4.89, 5.02, 5.15,
-            5.27, 5.67, 5.85, 6.17, 6.42, 6.5, 7.1, 7.67, 7.94, 8.01, 8.34,
-            8.41, 9.03
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:1621",
-      "clip": "pillos-cansado-rodillas",
-      "startsAtSeconds": 4705,
-      "loudness": "76855799869788877778565888788778988660668988987778773046666576654528998997894896777999898987200677520",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "Pero entonces ya ha adoptado el papel del otro y está de rodillas, se empieza a mover de rodillas y le dice: \"Jamie Lee, ay, Jamie Lee\". Y le dice: \"No, no, ponte de pie\".",
-          "starts": [
-            0.02, 0.09, 0.51, 0.64, 0.74, 1.05, 1.12, 1.55, 1.68, 2.04, 2.12,
-            3.28, 3.36, 3.66, 3.79, 3.99, 4.07, 4.25, 4.33, 4.63, 4.7, 4.77,
-            4.86, 4.95, 5.93, 6.07, 6.13, 6.7, 6.77, 6.87, 8.19, 8.3, 8.41,
-            8.93, 9.0
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:1621",
-      "clip": "pillos-rodrigo-cartis",
-      "startsAtSeconds": 4735,
-      "loudness": "789988888899832546867988888888998887879887797730000331",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Tanta intimidad no tendrías si tú insistías en llamarla Jamie Lee y ella te decía: \"Llámame Cartis\".",
-          "starts": [
-            0.02, 0.3, 0.69, 0.8, 1.46, 1.74, 1.86, 2.28, 2.37, 2.7, 3.0, 3.24,
-            3.38, 3.5, 3.62, 3.88, 4.25
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:1621",
-      "clip": "pillos-arturo-pompa",
-      "startsAtSeconds": 4765,
-      "loudness": "886787799988775786776887877448793138883898788315785378798878886653888767775458686555895888689679697214888886202786898899999877996378778787887257768864677589876869888989888986977760",
-      "lines": [
+          "host": null,
+          "text": "La pompa.",
+          "starts": [14.16, 14.32]
+        },
         {
           "host": "arturo-gonzalez-campos",
           "main": true,
-          "text": "La música más conocida de esta película es «Pompa y circunstancia». Yo creo que es por algo, ¿no? Esas entradas de la cámara en grandes palacios o en salones suntuosos, en aquellos clubs de millonarios que están allí fumando en pipa y leyendo el periódico.",
+          "text": "Eso es, de hecho, la música más conocida de esta película es Pompa y Circunstancia. Yo creo que es por algo, ¿no? Esas entradas de la cámara en grandes palacios o en salones suntuosos, en aquellos clubs de millonarios que están allí fumando en pipa y leyendo el periódico. La película arranca con Mozart con un arreglo de Bernstein, o sea, que no puede ser más perfecto, es decir, con Las bodas de Fígaro.",
           "starts": [
-            0.02, 0.22, 0.99, 1.2, 1.65, 1.71, 1.86, 2.21, 2.3, 2.51, 2.57,
-            3.47, 3.58, 3.71, 3.77, 3.84, 4.01, 4.3, 4.76, 5.23, 5.83, 5.91,
-            6.52, 6.94, 7.09, 7.49, 8.04, 8.1, 8.17, 9.04, 10.17, 11.24, 12.53,
-            13.01, 13.38, 14.15, 14.23, 14.47, 15.29, 15.74, 15.86, 16.15,
-            16.25, 16.72, 16.87
+            14.76, 15.01, 15.12, 15.18, 15.38, 15.58, 16.35, 16.56, 17.01,
+            17.07, 17.22, 17.57, 17.66, 17.87, 17.93, 18.83, 18.94, 19.07,
+            19.13, 19.2, 19.37, 19.66, 20.12, 20.59, 21.19, 21.27, 21.88, 22.3,
+            22.45, 22.85, 23.4, 23.46, 23.53, 24.4, 25.53, 26.6, 27.89, 28.37,
+            28.74, 29.51, 29.59, 29.83, 30.65, 31.1, 31.22, 31.51, 31.61, 32.08,
+            32.23, 32.78, 32.87, 33.6, 33.94, 34.16, 34.51, 34.66, 34.76, 35.15,
+            35.24, 36.0, 36.19, 36.39, 36.67, 36.98, 37.16, 37.31, 37.78, 38.31,
+            38.41, 38.6, 38.75, 38.95, 39.25, 39.95
           ]
-        }
-      ]
-    },
-    {
-      "title": "movie:1621",
-      "clip": "pillos-arturo-ojos",
-      "startsAtSeconds": 4860,
-      "loudness": "89998997788898326765487767888778798988867488874476999899993207765778304467783101788877895738878897866886668688878875657778777756763566678787677776868898888541127602",
-      "lines": [
+        },
         {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "Los monos tienen una historia de amor. Por eso digo que es comedia esta. Esta historia es comedia, tiene una historia de amor preciosa. En la que, bueno, empieza regular, pero al final acaba, es verdad, con los ojos enamorados de uno de los monos. Pues sí, pues una película que acaba con ojos enamorados de monos.",
+          "host": "rodrigo-cortes",
+          "text": "De hecho, casi todo está basado en arreglos de Las bodas de Fígaro. Y creo que estuvo nominada al Oscar.",
           "starts": [
-            0.02, 0.22, 0.44, 0.59, 0.69, 1.03, 1.11, 1.63, 1.74, 2.1, 2.3,
-            2.39, 2.49, 4.02, 4.67, 4.86, 5.22, 5.33, 6.1, 6.21, 6.32, 6.56,
-            6.62, 7.05, 8.03, 8.23, 8.35, 8.57, 8.76, 9.38, 9.71, 9.88, 9.95,
-            10.68, 11.02, 11.12, 11.32, 11.44, 11.6, 11.82, 12.31, 12.38, 12.53,
-            12.59, 12.72, 13.04, 13.25, 13.41, 13.53, 13.64, 13.93, 14.0, 14.26,
-            14.42, 14.76, 15.17, 15.23
+            40.66, 40.73, 41.03, 41.3, 41.46, 41.66, 41.98, 42.08, 42.53, 43.35,
+            43.51, 43.75, 44.22, 44.69, 44.75, 44.88, 44.94, 45.13, 46.91, 48.69
           ]
         }
       ]
     },
     {
       "title": "movie:1621",
-      "clip": "pillos-rodrigo-alfombra",
-      "startsAtSeconds": 4892,
-      "loudness": "788778867789987777787676688988878987899875788778868678876777778788968878857778771222096889876999959982110068979998787988576754",
+      "context": "La contradicción de Hollywood entre atacar la codicia y premiar con dinero",
+      "clip": "trading-places-5016-5083",
+      "startsAtSeconds": 5016,
+      "loudness": "2678999683987856756860689988473588867577588876523888588598776888588878976896972000008887978774956548888761000047799958987869887126585898766675668753677764378877767776203646997750232004999976976887999478788668750006668667785557777675677778585720000039999618899587783877634897882878857776675574056665367275537778869784776778873100067878878861003777655477500016998740010698646778998797888879989858888798398899987978688889949310008998899999799789888778996777778867777655896877688788667865011086656757895968998768688887877857777577566786488997986855766666667776689988866899669887755578888977778688798895989775557566577776896483977687889774778886885667774414753776200100698550",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Invitando a gente de la más baja ralea, cuando él empieza a darse cuenta de que se convierte en un esnob y es como: \"Deja de pisarme esta alfombra, cuidado con lo que estás haciendo\". Y que son escenas en el fondo más cercanas a Blake Edwards.",
+          "text": "Sin embargo, hay algo que Hollywood no ha acabado de reconciliar nunca, y es una contradicción que no se ve prácticamente resuelta en ningún título, y es que efectivamente no tiene nunca reparos en atacar al pretendidamente codicioso. Y en esta película hay, de hecho, varias escenas que son casi pequeñas lecciones de economía didácticas, pero a la vez la felicidad siempre tiene que ver con el bienestar para Hollywood. Y al final, siempre el que lo hace bien acaba teniendo dinero. Simplemente puede que no seas el banquero, puede que no seas el corredor de apuestas malvado, pero nunca acaba con alguien que en su modestia, a pesar de todo, encuentra la felicidad, sino que encuentra su recompensa y por razones que son culturales y que están absolutamente arraigadas en su sociedad, eso siempre está asociado con el bienestar.",
           "starts": [
-            0.02, 0.57, 0.72, 1.14, 1.68, 1.83, 2.23, 2.49, 2.78, 2.97, 3.05,
-            3.34, 3.41, 3.62, 3.72, 3.82, 4.03, 4.15, 4.3, 4.46, 4.71, 4.97,
-            5.06, 5.18, 5.52, 5.73, 5.8, 6.12, 6.28, 6.71, 7.02, 7.15, 7.23,
-            7.3, 7.53, 8.52, 8.63, 8.76, 9.15, 9.55, 9.63, 9.72, 10.63, 10.97,
-            11.34, 11.47, 11.72
+            0.02, 0.18, 0.44, 0.54, 0.72, 0.89, 1.82, 1.96, 2.22, 2.56, 2.7,
+            3.52, 3.84, 3.94, 4.07, 4.84, 5.53, 5.86, 6.01, 6.16, 6.26, 7.15,
+            8.39, 8.47, 8.77, 9.12, 9.23, 9.35, 9.62, 11.07, 11.7, 11.97, 13.09,
+            13.85, 14.05, 14.75, 15.45, 16.84, 18.39, 19.07, 19.17, 19.36,
+            19.69, 20.05, 20.11, 20.32, 20.55, 21.3, 21.39, 21.58, 21.83, 22.27,
+            22.95, 23.08, 23.59, 24.87, 25.48, 25.58, 25.72, 26.0, 26.14, 26.93,
+            27.65, 27.85, 27.99, 28.12, 28.3, 28.62, 29.31, 30.09, 30.62, 30.69,
+            30.76, 31.05, 31.42, 31.51, 31.65, 31.78, 32.03, 32.9, 33.23, 34.97,
+            35.68, 37.53, 37.73, 37.82, 37.93, 38.22, 38.49, 38.95, 39.22,
+            39.34, 39.46, 39.81, 40.01, 40.76, 40.99, 41.41, 43.04, 43.22,
+            43.59, 43.9, 44.07, 44.4, 44.49, 44.56, 44.71, 45.1, 45.16, 45.46,
+            45.53, 45.78, 46.18, 46.27, 46.8, 47.04, 47.12, 47.52, 47.72, 48.81,
+            48.89, 49.03, 49.4, 49.47, 49.88, 50.45, 50.51, 50.59, 50.77, 51.26,
+            51.89, 52.59, 52.74, 53.44, 53.66, 54.01, 54.16, 55.16, 55.23, 55.3
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Ese mensaje capriano también, ¿no? O sea, Qué bello es vivir si acaba con el señor pobre y suicidado, pues entonces no se hubiera llamado así, a lo mejor.",
+          "starts": [
+            55.83, 55.91, 56.32, 56.83, 57.27, 57.43, 57.5, 57.74, 57.85, 58.04,
+            58.14, 58.39, 58.52, 58.75, 58.86, 58.92, 59.2, 59.48, 59.54, 60.13,
+            60.34, 60.77, 60.97, 61.1, 61.28, 61.52, 61.72, 61.78, 61.85
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Y de hecho empieza con el banquero bueno, que es lo que es George Bailey.",
+          "starts": [
+            62.19, 62.32, 62.38, 62.49, 62.81, 62.97, 63.14, 63.61, 63.94,
+            64.16, 64.35, 64.46, 64.59, 65.18, 65.46
           ]
         }
       ]
     },
     {
       "title": "movie:1621",
-      "clip": "pillos-cansado-pasta",
-      "startsAtSeconds": 4935,
-      "loudness": "46687889989998887797878994259997653121100007742",
+      "context": "La improvisación de Eddie Murphy y su mirada a cámara rompiendo la cuarta pared",
+      "clip": "trading-places-5635-5710",
+      "startsAtSeconds": 5634,
+      "loudness": "7888869899778778674888368766737876888787769930066988388978777775873355676676486784677831008798999968868888788586568786877698878498966887886788578286895998310789953878857898847778887751008748989969720088889686105997778898787797348898678748897979688769777479898777668868978996315849778776777787797787787557977877888620556639997898874567488777568788872877897221099979979579998782537888767678678951083888788878776789967874986489977777888779821007898999789977384972774468969997210098767777885767787987867788884645646766657657574464169837989867864699486374278458867768887899987986788775343667786767768875666776776978998779667788200027498878575358888899688888498978787887888848688873868777887788831307897795779788867777689776875398884569876888886896205777688882998853",
       "lines": [
         {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "Se convierte en un rico, entonces ya empieza a ver las cosas y dice: \"Cuidado, que ya tengo pasta\".",
+          "host": "arturo-gonzalez-campos",
+          "text": "Voy a poner un ejemplo en una de las escenas y fue una cosa que me marcó muchísimo. Y luego esto lo van a repetir, hablaremos en El Príncipe de Zamunda. Y es un momento en el que a Eddie Murphy le están explicando cómo funciona el mercado de los productos agrícolas y demás, estos dos señores millonarios que lo quieren convertir en un broker. Y él empieza como a improvisar sobre cuánto trigo se va a vender este año y demás, según lo que él intuye que la gente va a hacer en el mercado. Bueno, se tira un rollo tremendo y se descubre como un auténtico genio de las previsiones económicas. Y directamente Eddie Murphy, y estoy seguro de que eso no estaba preparado, echa una mirada a cámara cuando acaba ese speech. Echa una mirada a cámara que nadie explica que se corte ahí. Pero tienes a Eddie Murphy mirando a cámara como diciendo: «Me ha salido solo y no me...»",
           "starts": [
-            0.02, 0.16, 0.51, 0.58, 0.67, 0.85, 1.04, 1.11, 1.37, 1.43, 1.49,
-            1.63, 1.86, 2.02, 2.1, 2.74, 2.82, 2.93, 3.13
+            0.02, 0.09, 0.15, 0.38, 0.46, 0.93, 1.06, 1.35, 1.46, 1.74, 2.34,
+            2.91, 3.06, 3.19, 3.36, 3.44, 3.56, 3.83, 4.69, 4.79, 5.13, 5.7,
+            5.88, 6.02, 6.1, 6.88, 7.36, 7.48, 7.63, 8.05, 8.11, 9.0, 9.08,
+            9.19, 9.26, 9.85, 9.99, 10.12, 10.24, 10.33, 10.49, 10.79, 10.87,
+            11.1, 11.73, 11.96, 12.41, 12.51, 13.33, 13.48, 14.27, 14.76, 15.73,
+            15.84, 16.17, 16.52, 16.74, 17.56, 18.59, 18.68, 18.81, 19.13,
+            19.99, 20.14, 20.32, 21.06, 21.14, 21.22, 21.54, 21.83, 21.89,
+            22.68, 24.04, 24.28, 24.75, 24.87, 24.95, 25.02, 25.26, 25.53,
+            26.03, 26.3, 26.61, 26.88, 26.97, 27.16, 27.64, 28.15, 28.25, 28.34,
+            28.57, 28.63, 28.69, 28.82, 28.92, 29.04, 29.99, 30.13, 30.26,
+            30.46, 30.62, 30.86, 31.65, 31.72, 31.91, 32.38, 32.69, 32.9, 33.37,
+            33.84, 33.91, 34.08, 34.89, 35.9, 36.03, 36.85, 37.08, 37.58, 37.67,
+            37.86, 38.13, 38.19, 38.27, 38.42, 38.49, 38.79, 39.54, 39.77,
+            39.98, 40.36, 40.42, 40.73, 40.93, 41.29, 41.7, 42.43, 42.71, 42.89,
+            43.22, 43.28, 44.11, 44.21, 45.27, 45.97, 46.3, 46.61, 46.92, 47.61,
+            47.87, 48.25, 48.31, 48.46, 48.9, 49.34, 49.4, 49.69, 49.9, 50.48,
+            50.58, 50.64, 50.92, 51.2, 51.26, 51.59
+          ]
+        },
+        {
+          "host": null,
+          "text": "Y ha colado, ha colado.",
+          "starts": [52.76, 53.13, 53.34, 53.66, 53.75]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Claro, pero es prerrogativa de John Landis el decir: «Bueno, ha llegado un momento que ha mirado a cámara como diciendo: esto ha colado, lo corto y ya está». Y está en la película, y forma parte de repente de una comunicación con el espectador que está viendo esa peli que no te sé explicar, pero que a mí me hace como sentirme más cerca de ese tío, ¿no? Que me está mirando como diciendo: «Joder, la que acabo de liar».",
+          "starts": [
+            54.15, 54.48, 54.75, 56.03, 56.77, 56.86, 57.06, 57.38, 57.5, 57.76,
+            57.94, 58.27, 58.53, 58.6, 58.89, 58.97, 59.03, 59.3, 59.36, 59.69,
+            59.9, 60.44, 60.75, 60.82, 61.23, 61.37, 61.78, 61.84, 61.96, 62.69,
+            62.78, 63.01, 63.1, 63.18, 64.53, 64.59, 64.95, 65.69, 65.78, 66.16,
+            66.22, 66.35, 67.06, 67.24, 67.39, 68.01, 68.08, 68.24, 68.43,
+            68.59, 69.35, 69.44, 69.62, 69.73, 69.86, 70.33, 70.49, 70.69,
+            70.76, 70.88, 71.0, 71.24, 71.56, 71.98, 72.15, 72.48, 72.55, 72.75,
+            73.0, 73.09, 73.16, 73.24, 73.37, 73.68, 73.84, 74.45, 74.59, 74.68,
+            74.77, 75.05, 75.11
           ]
         }
       ]
     },
     {
-      "title": "movie:1621",
-      "clip": "pillos-juan-comunismo",
-      "startsAtSeconds": 4970,
-      "loudness": "3526648989826897668489835676987988410674666686888630004410",
+      "title": "movie:15301",
+      "context": "El prólogo de Dan Aykroyd y el episodio más flojo de la película",
+      "clip": "twilight-zone-the-movie-6024-6108",
+      "startsAtSeconds": 6023,
+      "loudness": "778898978999868767669989865096857985210000000069978779658888766200000005488888972047677899858875256577587965677457887665997878888787436675779775777667867777667765884122106647997566757765768868677778986188778887798957787776678977677778877586312212788999997210009969889993877979998889987778879988898767835777402048886899888798950887769898877779977787789866754065777499975111100877467404789988998578779786776677885287887699977767758865888898988876666538877665967867677672998322210688997788999878769687278756200004759788866567887699877787789989841477577885877676368999766577578787778409884888872769988777787788877730000775888675698778778883764999865776689898775122205999758988895000768888979788897219988897887888776777576642100498979888788714778798588787775776408877697877888987665568764687777886787376788738867888888887888730111107877986887776667768868633",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Posiblemente, ahora hablaremos de él, pero posiblemente de las cuatro historias la más floja sea la de Landis. Posiblemente la de Miller sea la más poderosa, ¿no? La de Pesadilla a 20.000 pies, la de Joe Dante es interesantísima, también muy cercana al cartoon por determinadas razones. La de Spielberg no forma parte de lo mejor de su filmografía y la de Landis, en fin, ahora hablaremos de ella, pero tal vez no sea la más inspirada. Sin embargo, a la vez, tiene un prólogo absolutamente maravilloso, que también es obra de Landis y está escrito por Landis, y que es tal vez el momento más impactante, más recordable, más memorable de la película. Empieza efectivamente con los primeros acordes, los primeros arpegios de The Midnight Special de la Creedence, mientras vemos los faros de un coche en una carretera nocturna, y todo está lleno de elementos propios de Landis. Empiezan escuchando a la Creedence y cantando en voz alta, se estropea la cinta que están escuchando y, para entretenerse, empiezan a cantar temas célebres de series de televisión tratando de adivinar cuáles son, Perry Mason o Hawái 5-0, algo que está muy en el ADN de John Landis, hasta que llegamos a ese final: «¿Quieres ver algo verdaderamente terrorífico?», que le dice Dan Aykroyd a Albert Brooks, que yo recuerdo que me puso los pelos de punta cuando era un niño. Yo asustaba a mis primos diciéndoles eso en el pasillo: «¿Quieres ver algo realmente terrorífico?», y me tapaba la cara y nadie soportaba aquello.",
+          "starts": [
+            0.02, 0.82, 0.93, 1.39, 1.46, 1.59, 1.77, 2.41, 2.47, 2.71, 3.05,
+            4.67, 4.96, 5.18, 5.51, 5.69, 5.81, 5.94, 7.1, 8.28, 8.48, 8.57,
+            9.11, 9.74, 9.95, 10.18, 10.79, 10.95, 11.04, 11.12, 11.34, 11.56,
+            11.94, 12.26, 12.36, 12.48, 12.69, 13.08, 13.36, 14.31, 14.56,
+            14.72, 15.05, 15.11, 15.45, 15.56, 16.06, 17.03, 17.13, 17.19,
+            17.59, 17.7, 17.96, 18.26, 18.33, 18.41, 18.8, 18.95, 19.24, 20.21,
+            20.3, 20.58, 20.99, 21.49, 21.56, 21.79, 21.86, 22.31, 22.39, 22.61,
+            22.8, 22.98, 23.08, 23.16, 23.3, 23.38, 23.57, 24.55, 24.78, 25.09,
+            25.15, 25.25, 25.99, 26.29, 26.47, 26.97, 27.79, 28.45, 28.56,
+            28.84, 28.99, 29.19, 29.26, 29.62, 29.68, 29.8, 30.11, 30.32, 31.08,
+            31.18, 31.3, 31.46, 31.7, 31.86, 31.93, 32.28, 32.72, 33.51, 33.75,
+            34.31, 34.56, 35.09, 35.16, 35.25, 35.87, 36.16, 37.47, 37.97,
+            38.34, 38.86, 39.21, 39.33, 39.65, 40.21, 40.44, 40.53, 41.09,
+            41.53, 41.59, 41.88, 42.17, 42.5, 43.66, 44.81, 45.22, 45.36, 45.52,
+            45.79, 45.85, 46.03, 46.53, 47.76, 47.85, 48.29, 48.48, 48.72,
+            48.78, 49.17, 49.56, 49.9, 50.98, 51.83, 52.36, 52.42, 52.69, 52.96,
+            53.02, 53.37, 53.47, 53.65, 54.32, 54.52, 55.01, 55.12, 55.43, 55.5,
+            55.73, 56.04, 56.35, 56.52, 57.12, 57.46, 57.53, 58.08, 58.46,
+            59.13, 59.21, 59.61, 59.69, 60.17, 60.51, 60.57, 61.47, 61.77,
+            62.16, 62.39, 62.86, 63.17, 63.48, 64.13, 64.3, 64.48, 64.66, 65.06,
+            65.14, 65.24, 66.34, 66.74, 67.06, 67.82, 68.06, 68.16, 68.58,
+            68.65, 68.85, 69.41, 69.84, 69.95, 70.29, 71.0, 72.34, 72.46, 72.6,
+            72.97, 73.35, 73.72, 73.86, 74.1, 74.43, 74.53, 74.67, 74.97, 75.07,
+            75.19, 75.5, 75.7, 76.1, 76.19, 76.59, 76.82, 76.92, 77.04, 77.53,
+            77.6, 78.01, 78.07, 78.25, 78.6, 79.06, 79.23, 79.3, 79.49, 80.26,
+            80.61, 80.72, 81.04, 81.5, 82.73, 82.8, 82.9, 83.24, 83.34, 83.56,
+            83.63, 83.87, 84.36
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:15301",
+      "context": "Cómo el accidente del helicóptero rompió la amistad con Spielberg y marcó a Landis",
+      "clip": "twilight-zone-the-movie-6762-6850",
+      "startsAtSeconds": 6761,
+      "loudness": "8998878987894977756788774861767766667675777636857677653777766788777767778687776421477749999988889988799789998999822108589797999985899999877644458999996986502778977787788887777786777788765898488755778976861010057536666677677779977864112048998778860000000799985888973788888530257795886677776677798593177997775677201068798698678600000999833545588878889888698988888619978787967777866677766678666775876778677665776750011377778987777788699887766677731354485754787866798666766377388873321588743999789997688883888848668872676537476567477777687738975778728768611110039599998977877500657877765666666777798865573875767666887678667640000887787986568826654641012110892866799997558699720088798766788747798867111058986998466750887777388744005748683777847756757877378777958767276526768799899578987777688501109899997887758576400057879899477788798684998667766488697988387988613378999687798787878886765899863",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "En lo personal, sí que es cierto que, por ejemplo, una amistad que tenía muy cercana con Spielberg se rompió porque Spielberg decidió no apoyarlo en el juicio, o al menos no dejarse ver con él, o al menos establecer tanta distancia como fuera posible con él para que no se tocara su inmaculada figura, lo que por otro lado tampoco puede juzgarse con demasiada alegría; es muy entendible desde muchos puntos de vista, también había muchísimo en juego. Y tal vez también sentía que se hicieron cosas allí que, responsabilidad última o no, él no habría hecho, que habría hecho de otra manera. Quizá él no estaba del todo contento con lo que allí sucedió, al margen de que nadie pudiera anticipar aquellos hechos tan desgraciados y tan luctuosos. Pero lo cierto es que Landis sí que tuvo que vivir con aquello el resto de su vida. Él dice ahora mismo que sigue pensando en ello cada día, que aquel helicóptero se estrelló unos metros delante de él en su set, que él es el último responsable de lo que allí sucede, y que tendrá que arrastrar eso siempre. Y también habla de cómo la gente, cuando sucede algo terrorífico, no puede aceptar que eso sea un accidente. La gente no estamos preparados para decidir que algo es un accidente, porque en cuanto vemos algo que consideramos inaceptable, lo primero que necesitamos es un culpable. Necesitamos algo que limpie o que recompense o que borre esa sensación insoportable que nos embarga.",
+          "starts": [
+            0.02, 0.22, 0.31, 0.86, 1.04, 1.14, 1.25, 1.58, 1.7, 1.83, 2.1,
+            2.22, 2.81, 2.91, 3.19, 3.34, 3.72, 3.88, 4.4, 4.76, 5.15, 5.39,
+            5.87, 6.49, 6.87, 8.28, 8.53, 8.64, 9.02, 9.16, 9.24, 9.53, 9.76,
+            10.2, 10.31, 10.49, 10.62, 10.76, 10.87, 11.72, 12.3, 12.74, 15.68,
+            15.87, 16.12, 16.5, 16.7, 16.86, 17.08, 17.21, 17.33, 17.44, 17.72,
+            17.86, 18.56, 19.11, 19.29, 19.43, 19.67, 19.82, 19.98, 20.94,
+            21.19, 21.72, 21.87, 22.29, 22.83, 23.68, 23.98, 25.39, 25.9, 26.49,
+            27.65, 27.77, 28.29, 28.53, 28.72, 29.13, 29.2, 29.94, 30.03, 30.24,
+            30.35, 30.59, 31.44, 31.53, 31.63, 31.95, 32.27, 33.08, 34.29,
+            35.26, 35.76, 35.88, 36.29, 36.47, 36.64, 36.97, 37.34, 37.42,
+            37.68, 38.01, 38.23, 38.49, 38.85, 39.12, 39.18, 39.27, 39.67,
+            39.78, 40.02, 40.52, 40.72, 40.81, 41.56, 41.8, 42.22, 42.31, 42.62,
+            42.68, 42.78, 43.0, 43.6, 44.63, 45.11, 45.37, 45.69, 46.38, 46.45,
+            47.0, 48.16, 48.3, 48.57, 48.98, 49.08, 49.3, 49.51, 49.66, 49.89,
+            50.2, 50.31, 50.62, 50.82, 51.41, 51.67, 51.96, 52.02, 52.17, 52.39,
+            52.53, 52.87, 53.11, 53.43, 53.65, 53.89, 54.23, 54.31, 54.51,
+            54.88, 55.76, 55.85, 56.15, 56.64, 57.43, 58.0, 58.31, 58.71, 59.17,
+            59.35, 59.53, 59.64, 59.79, 60.06, 60.13, 60.21, 60.34, 60.41,
+            60.71, 61.14, 61.21, 61.3, 61.39, 61.59, 62.53, 62.61, 62.72, 63.04,
+            63.18, 63.93, 64.15, 65.49, 65.59, 66.04, 66.64, 66.72, 67.42,
+            67.59, 67.91, 68.08, 68.41, 68.61, 69.88, 70.14, 70.54, 71.21, 71.3,
+            71.48, 71.62, 71.74, 72.7, 72.8, 73.3, 73.65, 74.09, 74.93, 75.17,
+            75.53, 75.63, 75.78, 75.86, 75.94, 76.47, 76.69, 76.75, 77.03,
+            77.28, 77.5, 77.63, 78.12, 79.19, 79.28, 79.56, 79.65, 80.09, 80.23,
+            80.34, 81.27, 81.79, 82.01, 82.22, 82.98, 83.11, 83.77, 84.53, 84.6,
+            85.22, 86.06, 86.5, 87.05, 87.77, 87.84, 88.4
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:15301",
+      "context": "La exigencia del público y la delgada línea entre el éxito y la tragedia",
+      "clip": "twilight-zone-the-movie-6854-6941",
+      "startsAtSeconds": 6854,
+      "loudness": "657679858799797673476869888878777656556775200799988978767987886688998988987876545787655546867356878888878878875666637687376850038987572100796889978788799987897787777229988887774545662577577877787688877577764557477858876667787210268687563898757587887899788983110087665877876453000657676779975688738776777774799877887877866587400007756578688776676479610003799989979999777746668869888788788998874665432221377858876545655356888589999888798678888899989998987778876878989599999856668989998998977679885979857878888899579887978499999976987888779798965787688989999997777788879998899844188788984987728789989978855777499988878874897996668888795678687886566662000278843788879887777766576757766767477978678657676786756798977764648888863653557654466425848766588876110088989838887887750010066555566763665667776556666665679887667666777655665755767889989997766277998988547988999762768731",
       "lines": [
         {
           "host": "juan-gomez-jurado",
           "main": true,
-          "text": "Al instante posterior a que tú tienes dinero, abandonas el comunismo.",
+          "text": "Es verdad que exigimos a los artistas, a los creadores: «Llévame más lejos, emociónname más, esto ya no me vale que lo hagas de esta forma, porque esto en los años 40 no hubiera pasado porque no hubieras bajado un helicóptero hasta ahí». ¿Por qué no? Porque no se hace así. Pero luego vamos exigiendo más y más y más.",
           "starts": [
-            0.02, 0.34, 1.78, 2.35, 2.44, 2.54, 2.72, 3.11, 4.0, 4.44, 4.51
+            0.74, 0.96, 1.22, 1.9, 2.55, 2.61, 2.74, 3.45, 3.55, 3.69, 4.49,
+            4.85, 5.05, 5.5, 5.96, 6.29, 6.52, 6.68, 6.92, 7.12, 7.37, 7.49,
+            7.61, 7.83, 7.89, 8.04, 8.39, 8.73, 9.09, 9.4, 9.59, 9.75, 10.04,
+            10.11, 10.27, 10.55, 10.65, 10.72, 10.99, 11.19, 11.27, 11.68,
+            11.83, 12.06, 12.18, 12.31, 12.74, 12.84, 12.95, 13.02, 13.16,
+            13.84, 14.31, 14.58, 14.82, 15.69, 15.94, 16.0, 16.22, 16.29
           ]
-        }
-      ]
-    },
-    {
-      "title": "movie:1621",
-      "clip": "pillos-rodrigo-felicidad",
-      "startsAtSeconds": 5059,
-      "loudness": "89997997898887789967777688777776558968777887886688660110755300",
-      "lines": [
+        },
         {
           "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Nunca acaba con alguien que en su modestia, a pesar de todo, encuentra la felicidad, sino que encuentra su recompensa.",
+          "text": "Y el helicóptero tampoco estaba tan bajo, ¿eh? El helicóptero no es que estuviera sobrevolando a los niños; el helicóptero estaba a 10 o 15 metros, solo que le alcanzó una explosión que golpeó el rotor y el piloto perdió el control. Y quien determina a qué distancia tiene que volar... quiero decir, el director puede decir «más bajo, más bajo», pero el especialista dice «más bajo tu padre».",
           "starts": [
-            0.02, 0.39, 0.7, 0.87, 1.2, 1.29, 1.36, 1.51, 1.9, 1.96, 2.26, 2.33,
-            2.58, 2.98, 3.07, 3.6, 3.84, 3.92, 4.32, 4.52
+            16.7, 16.77, 16.9, 17.28, 17.58, 17.82, 18.03, 18.34, 18.43, 18.52,
+            18.87, 18.96, 19.03, 19.1, 19.39, 19.67, 19.96, 20.13, 20.44, 20.65,
+            20.98, 21.22, 21.28, 21.57, 21.85, 22.12, 22.86, 23.1, 23.22, 23.31,
+            23.8, 23.99, 24.57, 24.7, 25.1, 25.27, 26.21, 26.29, 26.37, 26.78,
+            27.09, 27.16, 27.95, 28.04, 28.35, 29.05, 29.14, 29.37, 29.88,
+            30.09, 30.19, 30.59, 30.73, 30.88, 30.97, 31.21, 31.39, 31.5, 31.75,
+            32.0, 32.2, 32.94, 33.05, 33.12, 33.78, 33.99, 34.16, 34.38, 34.5
           ]
-        }
-      ]
-    },
-    {
-      "title": "movie:1621",
-      "clip": "pillos-juan-bello",
-      "startsAtSeconds": 5073,
-      "loudness": "67879997677878889879899976556766667776698638696544",
-      "lines": [
+        },
         {
           "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "«Qué bello es vivir», si acaba con el señor pobre y suicidado, pues entonces no se hubiera llamado así, a lo mejor.",
+          "text": "Pero ya no hablo ni siquiera de esto, es decir, estamos exigiendo constantemente a los cineastas, a los artistas en general.",
           "starts": [
-            0.02, 0.13, 0.32, 0.42, 0.67, 0.8, 1.03, 1.14, 1.2, 1.48, 1.76,
-            1.82, 2.41, 2.62, 3.05, 3.25, 3.38, 3.56, 3.8, 4.0, 4.06, 4.13
+            35.57, 35.69, 36.13, 36.25, 36.45, 36.58, 36.88, 36.94, 37.18,
+            37.28, 37.5, 37.9, 38.35, 39.03, 40.17, 40.26, 41.29, 41.43, 41.82,
+            42.24, 42.31
           ]
-        }
-      ]
-    },
-    {
-      "title": "movie:1621",
-      "context": "Sobre Eddie Murphy",
-      "clip": "pillos-rodrigo-mania",
-      "startsAtSeconds": 5101,
-      "loudness": "5689876799886787769988898777666767679876895873000078956558878979988877897968888987789977767767877775778788767876111000089660",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Me daba bastante rabia, le tenía bastante manía, no me hacía gracia. Tal vez en parte era esnobismo por mi parte, no lo pongo en duda, en parte también posiblemente que lo estaba viendo doblado.",
-          "starts": [
-            0.02, 0.18, 0.38, 0.8, 1.11, 1.21, 1.47, 2.05, 2.53, 3.34, 3.4,
-            3.99, 5.02, 5.18, 5.66, 5.78, 6.04, 6.48, 6.92, 7.06, 7.2, 7.74,
-            7.9, 8.01, 8.24, 8.35, 8.53, 8.61, 8.89, 9.16, 9.74, 9.84, 9.92,
-            10.21, 10.74
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:1621",
-      "context": "Sobre Eddie Murphy",
-      "clip": "pillos-arturo-acento",
-      "startsAtSeconds": 5127,
-      "loudness": "78799977798872217979998865787789879787689998888885677688778676968733678995888898878798787697876101647574889978778989983899864",
-      "lines": [
+        },
         {
           "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "Cómo cambia los acentos de cuando está en la calle a cuando ya se ha convertido en un rico pijo, y sin embargo, de vez en cuando se le escapa el acento del lumpen del que venía.",
+          "text": "Si quiero ir al cine, quiero ver cosas muy grandes.",
           "starts": [
-            0.02, 0.22, 0.56, 0.71, 2.59, 2.66, 2.92, 3.11, 3.2, 3.31, 3.73,
-            3.84, 4.75, 4.9, 5.0, 5.06, 5.43, 5.59, 5.83, 6.07, 6.78, 6.86,
-            6.97, 7.41, 7.5, 7.65, 7.74, 7.96, 8.06, 8.12, 8.48, 8.6, 10.43,
-            10.63, 11.04, 11.17, 11.32
+            42.58, 42.69, 42.78, 42.88, 42.98, 43.21, 43.41, 43.52, 43.74, 43.95
           ]
-        }
-      ]
-    },
-    {
-      "title": "movie:1621",
-      "clip": "pillos-rodrigo-emisora",
-      "startsAtSeconds": 5242,
-      "loudness": "88999898588866777377668858788489888877675887987777542000598789999977876628761006857674530025230",
-      "lines": [
+        },
         {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Tengan una vibración muy determinada, como si sintonizaran con una estación de radio muy determinada. Y consigue llevar a sus actores a esa emisora.",
-          "starts": [
-            0.02, 0.26, 0.51, 1.04, 1.15, 1.73, 2.05, 2.36, 3.22, 3.36, 3.74,
-            4.21, 4.33, 4.54, 4.69, 5.67, 5.77, 6.2, 6.48, 6.63, 7.07, 7.89,
-            8.02, 8.31
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:1621",
-      "clip": "pillos-cansado-dos-eddies",
-      "startsAtSeconds": 5396,
-      "loudness": "9879999837688766678899954678878759887377677566787660377775",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "Hay dos Eddie Murphys. Hay el que trabaja con Landis y luego cuando se vuelve loco.",
-          "starts": [
-            0.28, 0.37, 0.51, 0.66, 1.07, 1.25, 1.37, 1.48, 1.76, 1.91, 2.54,
-            2.63, 2.93, 4.54, 4.64, 4.83
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:1621",
-      "clip": "pillos-rodrigo-wilder",
-      "startsAtSeconds": 5490,
-      "loudness": "5776886888996897777899872100054889899985666887986414677488877889989747898877898699888889477877765868798789887748999977887788746677776466711110788777777676400110787650",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Cuando vemos, por ejemplo, el «Uno, dos, tres» de Billy Wilder, todo eso es cinturón de hierro. James Cagney tenía que hacer las líneas a una velocidad determinada sin saltarse una sola sílaba y acumulando todo en los 32 segundos exactos que Wilder le daba para decir eso.",
-          "starts": [
-            0.02, 0.41, 0.61, 0.71, 0.87, 1.04, 1.21, 1.38, 1.55, 1.81, 2.02,
-            3.09, 3.38, 3.63, 3.98, 4.46, 4.52, 5.29, 5.54, 5.79, 6.05, 6.15,
-            6.36, 6.9, 7.46, 7.52, 7.68, 8.12, 8.76, 9.58, 10.13, 10.34, 10.97,
-            11.48, 11.58, 12.14, 12.37, 12.43, 12.54, 12.89, 13.25, 14.2, 14.27,
-            14.58, 14.71, 14.87, 15.06, 15.32
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:1621",
-      "context": "Sobre Ryan Reynolds en «Deadpool»",
-      "clip": "pillos-juan-reynolds",
-      "startsAtSeconds": 5561,
-      "loudness": "778888478988787745999669566375776887775986567677876274567620041599678986999766563767100004987640566557931006968789998899599788777755677466878758887778687765655777777787640",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Y ahora estás tumbado en una camilla. Y él empieza a generar los insultos hacia el villano, los genera directamente él de su cabecita, en el set. Y está tirando uno y otro y otro y otro, y tú lo ves en el cómo se hizo, que a lo mejor hizo 50 y en el montaje acaban dos.",
-          "starts": [
-            0.02, 0.15, 0.33, 0.64, 0.97, 1.03, 1.18, 1.74, 1.93, 2.04, 2.77,
-            2.88, 3.42, 3.65, 4.3, 4.5, 4.61, 5.19, 5.37, 6.41, 7.34, 7.56,
-            7.64, 7.82, 9.63, 9.97, 10.07, 10.76, 10.87, 11.09, 11.51, 11.81,
-            11.93, 12.14, 12.26, 12.47, 12.57, 12.73, 12.79, 12.89, 13.19,
-            13.36, 13.44, 13.53, 13.75, 13.86, 14.04, 14.1, 14.16, 14.23, 14.41,
-            14.58, 15.19, 15.32, 15.42, 15.62, 15.95, 16.19
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:1621",
-      "clip": "pillos-rodrigo-castidad",
-      "startsAtSeconds": 5629,
-      "loudness": "67970998746768988872878968865986877667876654455500487653",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "No puede ser sujetado con un cinturón de castidad porque mataría la comedia.",
-          "starts": [
-            0.02, 0.32, 0.75, 0.89, 1.54, 1.7, 1.89, 2.49, 2.57, 3.13, 3.4, 3.9,
-            4.47
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:1621",
-      "clip": "pillos-arturo-camara",
-      "startsAtSeconds": 5682,
-      "loudness": "3886889758689898988886989866577578776876773847351995399997878639988837742855788686888979998898878797645367777767787788767677848688899976985774862000230",
-      "lines": [
+          "host": null,
+          "text": "Quiero más explosiones, mátame a más gente.",
+          "starts": [44.19, 44.45, 44.63, 45.32, 45.66, 46.32, 46.98]
+        },
         {
           "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "Tienes a Eddie Murphy mirando a cámara como diciendo: \"Me ha salido solo y ha colado, ha colado\". Claro, pero es prerrogativa de John Landis el decir: \"Bueno, ha llegado un momento que ha mirado a cámara como diciendo: esto ha colado, lo corto y ya está\".",
+          "text": "Fast & Furious mucho más fácil y todavía así puede ser un poquito más Fast & Furious.",
           "starts": [
-            0.02, 0.4, 0.46, 0.61, 1.05, 1.49, 1.55, 1.84, 2.05, 2.63, 2.73,
-            2.79, 3.07, 3.35, 5.28, 5.49, 5.81, 5.9, 6.3, 6.63, 6.9, 8.18, 8.92,
-            9.01, 9.21, 9.53, 9.65, 9.91, 10.09, 10.42, 10.68, 10.75, 11.04,
-            11.12, 11.18, 11.45, 11.51, 11.84, 12.05, 12.59, 12.9, 12.97, 13.38,
-            13.52, 13.93, 13.99, 14.11
+            47.64, 48.3, 48.96, 49.49, 49.77, 49.96, 50.3, 50.47, 50.99, 51.14,
+            51.31, 51.48, 51.57, 51.8, 51.85, 51.9, 51.95
           ]
-        }
-      ]
-    },
-    {
-      "title": "movie:1621",
-      "clip": "pillos-juan-palomitas",
-      "startsAtSeconds": 5725,
-      "loudness": "899698997203687797875777654310675467899599768877500089769999848988888888688876557666530000005878644788888679979896778998778889878758855644666656677755555664665554311987450",
-      "lines": [
+        },
         {
           "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Un presentador que se dirige a los espectadores del cine diciéndoles: \"Hola, bienvenidos, alguien se ha meado en las palomitas que se están comiendo\". Y eso no fue muy bien recibido en Estados Unidos, por lo que fuera. Porque se ponen muy tontos con el pis en las palomitas.",
+          "text": "A los ciclistas les exigimos que hagan 17 puertos de montaña y luego que no se droguen.",
           "starts": [
-            0.02, 0.37, 1.24, 1.33, 1.54, 2.99, 3.1, 3.25, 3.8, 3.91, 4.34,
-            5.21, 5.63, 6.21, 6.47, 6.59, 6.65, 6.95, 7.08, 7.22, 7.7, 7.81,
-            7.89, 8.13, 9.82, 10.07, 10.34, 10.52, 10.84, 11.16, 11.38, 11.87,
-            11.98, 12.33, 12.66, 12.81, 12.93, 13.04, 13.47, 13.63, 13.76,
-            14.45, 14.6, 14.99, 15.37, 15.5, 15.74, 15.8, 15.89
+            52.35, 52.41, 52.79, 53.2, 53.32, 53.78, 53.88, 54.35, 54.86, 55.14,
+            55.2, 55.5, 55.56, 55.7, 55.78, 55.86, 56.0
           ]
-        }
-      ]
-    },
-    {
-      "title": "movie:1621",
-      "clip": "pillos-arturo-blu",
-      "startsAtSeconds": 5919,
-      "loudness": "7599888628789848877589756996857898387889787777798787788888898879733358868871100000",
-      "lines": [
+        },
         {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "En «Halloween» se puede escuchar, si te pones a escuchar, que en realidad ella cuando está gritando porque viene Michael Myers lo que dice es: \"¡Javi Can!\".",
-          "starts": [
-            0.02, 0.14, 0.81, 1.03, 1.34, 1.74, 1.93, 2.43, 2.78, 2.86, 3.45,
-            3.54, 3.63, 4.09, 4.3, 4.54, 4.82, 5.17, 5.37, 5.58, 5.8, 6.01,
-            6.09, 6.19, 6.39, 6.77, 7.49
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:15301",
-      "clip": "limites-rodrigo-prologo",
-      "startsAtSeconds": 6049,
-      "loudness": "89888799947758899988879687778789888985758757865021085967999988979517958298988787689876887898767550455310",
-      "lines": [
+          "host": null,
+          "text": "Es así, somos inmaduros.",
+          "starts": [57.7, 57.84, 58.03, 59.25]
+        },
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Tiene un prólogo absolutamente maravilloso. Que también es obra de Landis y está escrito por Landis, y que es tal vez el momento más impactante, más recordable, más memorable de la película.",
+          "text": "Y además, la diferencia está simplemente en que salga bien o salga mal. Si alguien corre un riesgo innombrable y consigue que la cámara pase rozando el coche y que el coche derrape justo, pues todo el mundo flipando y diciendo «así tendríamos que hacer las películas y ahora, ahora, ya». Y en el mismo instante en que algo va mal, esa misma gente saca el dogal y empieza a exigir que cuelguen a la persona.",
           "starts": [
-            0.02, 0.32, 0.5, 1.0, 1.82, 2.48, 2.59, 2.87, 3.02, 3.22, 3.29,
-            3.65, 3.71, 3.83, 4.14, 4.35, 5.11, 5.21, 5.33, 5.49, 5.73, 5.89,
-            5.96, 6.31, 6.75, 7.54, 7.78, 8.34, 8.59, 9.12, 9.19, 9.28
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:15301",
-      "context": "Sobre Dan Aykroyd",
-      "clip": "limites-rodrigo-aykroyd",
-      "startsAtSeconds": 6165,
-      "loudness": "679987988987678776777475899775687777867888747897877848698851121088675667688777776586886987777868889876576430354479968752",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Me cae bien, no puedo explicarlo de otra manera, porque lo relaciono con un montón de experiencias gozosas, pero nunca diría que tiene el talento descomunal cómico de esos otros personajes.",
-          "starts": [
-            0.02, 0.11, 0.3, 0.52, 0.84, 0.99, 1.35, 1.45, 1.67, 2.22, 2.47,
-            2.78, 3.3, 3.53, 3.6, 3.94, 4.23, 5.3, 6.43, 6.82, 7.16, 7.53, 7.64,
-            8.21, 8.32, 8.86, 9.43, 9.87, 9.93, 10.15, 11.26
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:15301",
-      "context": "Sobre Dan Aykroyd",
-      "clip": "limites-arturo-papel",
-      "startsAtSeconds": 6182,
-      "loudness": "478898899988885367525788587587969889867487777448698876898599830188896775887647476876777666541",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "Suele hacer una cosa muy humilde, que es guardarse casi siempre el papel menos lucido, o sea, casi siempre el papel lucido se lo da al que le está acompañando.",
-          "starts": [
-            0.02, 0.23, 0.38, 0.55, 0.79, 1.0, 1.29, 1.38, 2.13, 2.53, 2.74,
-            2.99, 3.12, 3.47, 3.8, 4.21, 4.27, 4.41, 4.63, 4.99, 5.19, 5.62,
-            6.33, 6.5, 6.65, 6.93, 7.09, 7.94, 8.03, 8.21
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:15301",
-      "clip": "limites-cansado-pistola",
-      "startsAtSeconds": 6219,
-      "loudness": "89985886112457898777687766857645689689876653110569989883754668988543638977596687699788731",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "Tira la pistola. La tira desesperada al suelo y la pistola dispara en ese momento. La cara que pone es algo, es fantástica. Es magistral.",
-          "starts": [
-            0.02, 0.2, 0.29, 1.22, 1.38, 1.78, 2.48, 2.54, 2.79, 3.13, 3.21,
-            3.45, 3.76, 3.83, 3.97, 4.75, 4.85, 5.04, 5.14, 5.61, 6.08, 6.82,
-            6.95, 7.7, 7.82
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:15301",
-      "clip": "limites-cansado-bailar",
-      "startsAtSeconds": 6258,
-      "loudness": "6899999864366589665577776874566666552865",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "Me vio bailar a mí y dije: \"Ostras, ostras, ostras\".",
-          "starts": [0.02, 0.11, 0.22, 0.45, 0.52, 0.62, 0.68, 0.88, 1.75, 2.85]
-        }
-      ]
-    },
-    {
-      "title": "movie:15301",
-      "clip": "limites-juan-fantastico",
-      "startsAtSeconds": 6279,
-      "loudness": "89952776447788879596177788888986987665687889977877611186997767776877667775672002010078977889946584543000543",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Landis es, además de un director eminentemente cómico y de director de comedia, como a él le gusta definirse, a pesar de que mucha gente le haya encasillado en el terror, es un director sobre todo de fantástico.",
-          "starts": [
-            0.02, 0.51, 0.95, 1.34, 1.4, 1.58, 2.09, 2.77, 3.28, 3.39, 3.62,
-            3.96, 4.03, 4.49, 4.66, 4.72, 4.79, 4.85, 5.39, 5.89, 5.95, 6.14,
-            6.2, 6.26, 6.48, 6.66, 6.73, 6.79, 7.18, 7.24, 7.33, 8.45, 8.55,
-            8.65, 8.9, 9.05, 9.22, 9.28
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:15301",
-      "context": "Sobre «Granujas a todo ritmo»",
-      "clip": "limites-juan-monja",
-      "startsAtSeconds": 6293,
-      "loudness": "468895861068767999886887887268789988841296997698977899487998866588596798889998887875988865777764367857788767768788316847882067775797686758888753777776776853653596743",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Con esa monja que camina hacia atrás de manera imposible, con esa luz divina que ilumina en la escena de James Brown en la iglesia, con ese coche que salta hacia atrás simplemente porque estamos en una misión de Dios.",
-          "starts": [
-            0.02, 0.13, 0.27, 1.21, 1.32, 2.82, 3.01, 3.32, 3.38, 4.22, 4.89,
-            5.02, 5.19, 5.52, 6.45, 7.07, 8.0, 8.15, 8.23, 8.62, 9.82, 10.06,
-            10.61, 10.78, 10.86, 11.63, 11.84, 12.42, 12.75, 12.86, 13.2, 13.36,
-            13.65, 14.05, 14.25, 14.63, 14.7, 14.85, 15.19, 15.28
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:15301",
-      "clip": "limites-arturo-piel",
-      "startsAtSeconds": 6377,
-      "loudness": "7736659857777878997799977836767763688889878895997677779876776587896568971100768788788647324524239889888899997677976758873777788764769777220687730",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "En función de la época en la que cae, pues experimenta en su propia piel, nunca mejor dicho, un tipo de racismo, ¿no? Hasta el punto que hay un momento en el que todo el mundo le ve como un negro, sin embargo, él sigue siendo blanco.",
-          "starts": [
-            0.02, 0.22, 0.89, 1.2, 1.36, 1.63, 1.72, 1.81, 1.94, 2.43, 3.37,
-            3.97, 4.04, 4.15, 4.48, 4.81, 5.02, 5.26, 5.6, 5.69, 5.93, 6.05,
-            6.45, 6.57, 6.7, 6.76, 6.98, 7.59, 7.73, 7.87, 8.05, 8.11, 8.21,
-            9.61, 9.78, 9.85, 10.08, 10.19, 10.27, 10.45, 10.55, 10.81, 10.97,
-            11.26, 12.02, 12.26, 13.17
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:15301",
-      "context": "Sobre Vic Morrow",
-      "clip": "limites-rodrigo-morrow",
-      "startsAtSeconds": 6599,
-      "loudness": "389898879986678968988787877697877767577788765775786889677887677668625778898886999878887898777777887587741210798463",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Curiosamente consigue rescatar algo de dignidad interna en un personaje absolutamente racista. No lo convierte en una caricatura, sino en alguien producto de determinada época, a quien no se defiende en absoluto.",
-          "starts": [
-            0.02, 0.62, 1.02, 1.49, 1.79, 1.99, 2.53, 3.07, 3.18, 3.3, 3.71,
-            4.36, 4.83, 4.92, 5.03, 5.51, 5.58, 6.09, 6.77, 7.01, 7.12, 7.42,
-            7.89, 8.09, 8.55, 8.87, 8.93, 9.15, 9.25, 9.39, 9.72, 9.81
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:15301",
-      "context": "Sobre el accidente del rodaje",
-      "clip": "limites-rodrigo-variable",
-      "startsAtSeconds": 6664,
-      "loudness": "668778988463658878888877887686588525897778662000599653100056899999778532568999988787677877773476405527786774688665899987666777677866664354101110674640",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Si se hubieran hecho las cosas de otra manera, no habría pasado, claro, evidentemente. Obviamente. Si hubiera llevado muñecos en lugar de niños, claro, pues evidentemente todo lo que ha sucedido, basta con cambiar una variable y no habría sucedido.",
-          "starts": [
-            0.02, 0.28, 0.45, 0.82, 1.19, 1.35, 1.66, 1.72, 1.92, 2.26, 2.37,
-            2.57, 3.07, 3.57, 4.88, 7.2, 7.42, 7.68, 8.04, 8.48, 8.56, 8.82,
-            8.9, 9.35, 9.77, 10.09, 10.81, 11.03, 11.12, 11.18, 11.24, 11.76,
-            11.99, 12.12, 12.37, 12.56, 12.93, 13.0, 13.15, 13.39
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:15301",
-      "clip": "limites-rodrigo-penalti",
-      "startsAtSeconds": 6696,
-      "loudness": "79969988899996878775998888767876675602779958488765475777634885500000987442",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Sabía si era del Madrid o del Barça, y en virtud de eso veían o no veían penalti. Y así es como lo hacemos siempre.",
-          "starts": [
-            0.02, 0.31, 0.45, 0.55, 0.65, 1.01, 1.08, 1.14, 1.57, 1.68, 1.8,
-            2.11, 2.21, 2.42, 2.71, 2.77, 2.87, 3.14, 4.03, 4.13, 4.35, 4.46,
-            5.13, 5.2, 5.78
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:15301",
-      "clip": "limites-rodrigo-culpable",
-      "startsAtSeconds": 6834,
-      "loudness": "7697967868578758478886788869798684776377787998996689987874886111098999988887686775000287575",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "La gente, no estamos preparados para decidir que algo es un accidente, porque en cuanto vemos algo que consideramos inaceptable, lo primero que necesitamos es un culpable.",
-          "starts": [
-            0.02, 0.12, 0.62, 0.97, 1.41, 2.25, 2.49, 2.85, 2.95, 3.1, 3.18,
-            3.26, 3.79, 4.01, 4.07, 4.35, 4.6, 4.82, 4.95, 5.44, 6.51, 6.6,
-            6.88, 6.97, 7.41, 7.55, 7.66
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:15301",
-      "clip": "limites-juan-inmaduros",
-      "startsAtSeconds": 6856,
-      "loudness": "76869979778857656556675300599997978764987887678998888986876535787643100",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Exigimos a los artistas, a los creadores: \"Llévame más lejos, emocióname más, esto ya no me vale que lo hagas de esta forma\".",
-          "starts": [
-            0.02, 0.67, 0.73, 0.86, 1.57, 1.67, 1.81, 2.61, 2.97, 3.17, 3.62,
-            4.08, 4.41, 4.64, 4.8, 5.04, 5.24, 5.49, 5.61, 5.73, 5.95, 6.01,
-            6.16
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:15301",
-      "clip": "limites-rodrigo-riesgo",
-      "startsAtSeconds": 6919,
-      "loudness": "2889448999898987888666777677668784889795887786877868678999888557698889757636685555664379788776898862214989998398989987610210766656777635655442",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Si alguien corre un riesgo innombrable y consigue que la cámara pase rozando el coche y que el coche derrape justo, pues todo el mundo flipando y diciendo: \"Así tendríamos que hacer las películas y ahora, ahora, ya\". Y el mismo instante en que algo va mal, esa misma gente...",
-          "starts": [
-            0.02, 0.17, 0.69, 0.85, 0.99, 1.35, 1.86, 1.92, 2.3, 2.41, 2.51,
-            2.83, 3.08, 3.64, 3.73, 3.92, 4.04, 4.11, 4.17, 4.45, 4.83, 5.33,
-            5.55, 5.76, 5.82, 6.13, 6.9, 7.0, 7.34, 7.54, 8.0, 8.08, 8.28, 8.47,
-            9.15, 9.22, 9.42, 9.7, 10.28, 10.35, 10.45, 10.74, 11.23, 11.32,
-            11.4, 11.57, 11.69, 12.39, 12.6, 12.85
+            60.93, 61.04, 61.44, 61.6, 62.41, 62.64, 63.32, 63.48, 63.6, 63.96,
+            64.11, 64.17, 64.48, 65.13, 65.28, 65.8, 65.96, 66.1, 66.46, 66.97,
+            67.03, 67.41, 67.52, 67.62, 67.94, 68.19, 68.75, 68.84, 69.03,
+            69.15, 69.22, 69.28, 69.56, 69.94, 70.44, 70.66, 70.87, 70.93,
+            71.24, 72.01, 72.11, 72.45, 72.65, 73.11, 73.19, 73.39, 73.58,
+            74.26, 74.33, 74.53, 74.81, 75.39, 75.42, 75.46, 75.56, 75.85,
+            76.34, 76.43, 76.51, 76.68, 76.8, 77.5, 77.71, 77.96, 78.78, 79.77,
+            80.29, 80.8, 81.32, 82.11, 82.19, 82.6, 82.71, 83.75, 85.71, 85.78
           ]
         }
       ]
