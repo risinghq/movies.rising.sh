@@ -10,8 +10,8 @@ const KEEP_AN_HOUR = "max-age=3600, stale-while-revalidate=86400";
 const KEEP_NOTHING = "no-store";
 
 /** Pages that are the same for every guest. */
-const GUEST_PAGES = new Set(["/", "/about", "/explore", "/login"]);
-const GUEST_SECTIONS = ["/company/", "/media/", "/person/", "/voices/"];
+const GUEST_PAGES = new Set(["/", "/about", "/crafts", "/explore", "/login"]);
+const GUEST_SECTIONS = ["/company/", "/crafts/", "/media/", "/person/", "/voices/"];
 
 const isGuestPage = (path: string) =>
   GUEST_PAGES.has(path) || GUEST_SECTIONS.some((section) => path.startsWith(section));

@@ -491,6 +491,12 @@ Crons are `defineScheduled` modules under `crons/` with an exported `cron`
 expression. Local development does not auto-fire them. Trigger the scheduled
 endpoint with `POST /__void/scheduled` when testing a cron locally.
 
+The craft pages read the `craft_people` table, never the credits. The crafts are
+in `src/shared/crafts.ts`, each with its TMDB jobs and the film that stands for
+it. `crons/crafts.ts` asks every hour, and the ranking runs when a week has
+passed: it reads the credits of every film with 2,000 votes or more, which is
+too much work for a page request.
+
 The title page reads public episode data and per-user watch marks separately.
 The show view carries a per-season episode count, the episodes of the first
 season, and the watched keys. The page loads another season's episodes from

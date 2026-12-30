@@ -11,6 +11,7 @@ import ButtonLink from "@/components/ui/ButtonLink.vue";
 import ClippedText from "@/components/ui/ClippedText.vue";
 import EmptyState from "@/components/ui/EmptyState.vue";
 import PageTitle from "@/components/ui/PageTitle.vue";
+import { craftPath } from "@/shared/crafts";
 import { lifespanText } from "@/shared/lifespan";
 import { countText } from "@/shared/voices";
 
@@ -74,6 +75,9 @@ const filmographyWake = computed(() => {
           </p>
           <a v-if="voice" :href="`/voices/${voice.slug}`" class="accent-link self-start text-sm">
             {{ voiceText }}
+          </a>
+          <a v-if="craft" :href="craftPath(craft.slug)" class="accent-link self-start text-sm">
+            among the {{ craft.name }} to know
           </a>
         </div>
         <Island

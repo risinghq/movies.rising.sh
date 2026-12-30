@@ -118,6 +118,25 @@ export const crewCredits = sqliteTable(
   (t) => [index("idx_crew_media").on(t.mediaId), index("idx_crew_person").on(t.personId)],
 );
 
+// Who stands out in each craft. A weekly job writes it whole from the credits,
+// which are too many to rank while a page waits.
+export const craftPeople = sqliteTable(
+  "craft_people",
+  {
+    craft: text("craft").notNull(),
+    place: integer("place").notNull(),
+    personId: text("person_id")
+      .notNull()
+      .references(() => people.id, { onDelete: "cascade" }),
+    mediaIds: text("media_ids", { mode: "json" }).$type<string[]>().notNull(),
+    rankedAt: integer("ranked_at").notNull(),
+  },
+  (t) => [
+    primaryKey({ columns: [t.craft, t.place] }),
+    index("idx_craft_people_person").on(t.personId),
+  ],
+);
+
 export const episodes = sqliteTable(
   "episodes",
   {
