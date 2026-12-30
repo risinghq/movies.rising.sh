@@ -9,1515 +9,483 @@
   "quotes": [
     {
       "title": "movie:12582",
-      "clip": "clue-arturo-actor",
-      "startsAtSeconds": 3878,
-      "loudness": "69487977794885100888869967747759841057574487799975787675894877678937719737668859785870300568898988988857687879488787898798899999999988781252045312",
+      "context": "Watson contrata a un actor para hacerse pasar por Sherlock Holmes",
+      "clip": "without-a-clue-3870-3940",
+      "startsAtSeconds": 3870,
+      "loudness": "598855887677996689668899871235888677787989965988999998876676668886668955456788897957797769478611078886997674775985104766538769998578767579587766894771982756885878487130056789888788785768797948878789878889999999998868225205655988979897986850121002988868986998887988676776677767698999987110789778678688677778898869787677757778574301105766999995310455266557866657648778887656677557630103666899675229898799607877620787778984766789859887865666748788568767776637768754577866545789588998899857798745569875566587998993497788879987988686778576599826888869888676669888798876855689976487778848687756564867638587777657765668777767612207748887977232797988668777888776879875988999767401009999998877778788476674664",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Con la película esta, Sin pistas, ¿no? En la que Ben Kingsley es...",
+          "starts": [
+            0.02, 0.31, 0.41, 0.72, 0.95, 1.19, 1.61, 3.38, 3.46, 3.56, 3.66,
+            3.84, 4.45
+          ]
+        },
+        {
+          "host": null,
+          "text": "Es seguramente mi favorita.",
+          "starts": [4.79, 4.85, 5.42, 5.53]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Claro, es magnífica, es magnífica. Ben Kingsley es Watson y Michael Caine es Sherlock Holmes. Y lo que plantea es precisamente que Sherlock Holmes en realidad es un actor contratado por Watson, pues porque él no tiene carisma, pero en realidad es Watson el que resuelve todos los casos.",
+          "starts": [
+            6.18, 6.53, 6.65, 7.33, 7.44, 8.03, 8.23, 8.7, 8.85, 9.73, 9.83,
+            10.18, 10.53, 10.74, 11.02, 11.65, 11.73, 11.85, 12.17, 12.74,
+            12.92, 13.37, 13.52, 13.82, 14.12, 14.23, 14.56, 14.72, 14.82,
+            15.27, 15.82, 16.03, 16.95, 17.09, 17.3, 17.38, 17.48, 17.7, 18.23,
+            18.39, 18.48, 18.75, 18.83, 19.27, 19.37, 19.52, 19.94, 20.31, 21.39
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "No era tanto por falta de carisma como porque él, queriendo entrar en la Asociación de Cirujanos, sabe que se va a interpretar como una frivolidad absoluta dedicarse a escribir relatitos o, sobre todo, hacer investigaciones de temas secundarios. Así que él decide ser para la galería el autor de las obras, pero contrata a un actor de cuarta, borrachuzo y mujeriego.",
+          "starts": [
+            22.48, 22.57, 22.66, 22.84, 22.96, 23.23, 23.31, 24.57, 24.86,
+            25.29, 25.4, 25.9, 26.47, 26.68, 26.86, 27.28, 27.36, 28.79, 29.11,
+            29.21, 29.32, 29.38, 29.44, 30.02, 30.26, 30.44, 30.94, 31.39,
+            31.79, 31.85, 32.26, 34.9, 34.99, 35.19, 35.42, 35.64, 37.03, 37.11,
+            37.39, 38.38, 38.6, 38.81, 39.13, 39.8, 40.43, 41.09, 41.31, 41.99,
+            42.14, 42.48, 42.55, 42.79, 43.15, 43.32, 43.71, 43.77, 43.84, 44.2,
+            44.51, 45.11, 45.91, 46.02
+          ]
+        },
+        {
+          "host": null,
+          "text": "Rentuza.",
+          "starts": [47.07]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Michael Caine haciendo un papelón espectacular.",
+          "starts": [47.59, 47.98, 48.36, 48.75, 49.08, 49.72]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Pero la película es verdaderamente divertida, con interpretaciones maravillosas. Es inglesa de arriba abajo en todos los sentidos. A veces parece de los Monty Python, incluso llega a desarrollar ese tipo de humor con muchísima clase. No es una película maravillosamente realizada, está muy bien dirigida, pero no maravillosamente bien realizada.",
+          "starts": [
+            50.38, 50.53, 50.59, 50.84, 51.09, 51.87, 52.52, 52.85, 53.91,
+            55.02, 55.23, 55.71, 55.77, 56.06, 56.66, 56.81, 57.05, 57.18,
+            57.71, 57.8, 58.02, 58.33, 58.4, 58.69, 58.98, 59.41, 59.85, 60.18,
+            60.25, 60.68, 60.87, 61.23, 61.48, 62.32, 62.43, 62.9, 63.62, 63.73,
+            63.85, 63.95, 64.33, 65.56, 66.12, 66.3, 66.39, 66.53, 67.4, 67.65,
+            67.81, 68.6, 68.77
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:5185",
+      "context": "Billy Wilder quería una versión de cuatro horas de La vida privada de Sherlock Holmes",
+      "clip": "the-private-life-of-sherlock-holmes-4635-4701",
+      "startsAtSeconds": 4634,
+      "loudness": "888978769988986476776996766778787577777899797788847748887857847999988888867767438973658877888748731669798767887310689889943265898787765875767686799756554489886554665788796468888725276998775436465653799998898322233577899886535778876789599877657788599999753167867588889876617786899879942218988798868887989899878987206749984866786300587988786887107406864000067899998877777756555476305576898988726778787688400785888788669865652775899887894668976861120088878979798978778886763677777767885111387899997987776675777785666998788899789565620333089779899897877768745777787877878778865577767577777774778897698978972888878867888688875669866875884777889844977789988639640110000000",
       "lines": [
         {
           "host": "arturo-gonzalez-campos",
           "main": true,
-          "text": "Ben Kingsley es Watson y Michael Caine es Sherlock Holmes. Y lo que plantea es precisamente que Sherlock Holmes en realidad es un actor contratado por Watson. Pues porque él no tiene carisma, pero en realidad es Watson el que resuelve todos los casos.",
+          "text": "Bueno, digo que la película de Billy Wilder, que fue un fracaso, Billy Wilder ha dicho pestes sobre esta película. Él estaba descontento. Él quería una versión de cuatro horas. Ahora nos contaréis. Pero él tenía en la cabeza una película de cuatro horas, se la masacraron completamente, no le gustó nada. No le gustaba nada de esta peli.",
           "starts": [
-            0.02, 0.22, 0.69, 0.84, 1.72, 1.82, 2.17, 2.52, 2.73, 3.01, 3.64,
-            3.72, 3.84, 4.16, 4.73, 4.91, 5.36, 5.51, 5.81, 6.11, 6.22, 6.55,
-            6.71, 6.81, 7.26, 7.81, 8.02, 8.94, 9.08, 9.29, 9.37, 9.47, 9.69,
-            10.22, 10.38, 10.47, 10.74, 10.82, 11.26, 11.36, 11.51, 11.93, 12.3,
-            13.46
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:12582",
-      "clip": "clue-rodrigo-monty",
-      "startsAtSeconds": 3920,
-      "loudness": "637978888799789887767685767897268888697875766797887988678566899764877788777877565658676586877775577656787777675122076588889773318999895788769887788898779799996773110099976",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "text": "Es verdaderamente divertida, con interpretaciones maravillosas.",
-          "starts": [0.02, 0.27, 1.05, 1.7, 2.03, 3.09]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Es inglesa de arriba abajo en todos los sentidos. A veces parece de los Monty Python, incluso llega a desarrollar ese tipo de humor con muchísima clase.",
-          "starts": [
-            4.2, 4.41, 4.89, 4.95, 5.24, 5.84, 5.99, 6.23, 6.36, 6.89, 6.98,
-            7.2, 7.51, 7.58, 7.87, 8.16, 8.59, 9.03, 9.36, 9.43, 9.86, 10.05,
-            10.41, 10.66, 11.5, 11.61, 12.08
-          ]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "No es una película maravillosamente realizada, está muy bien dirigida.",
-          "starts": [
-            12.8, 12.91, 13.03, 13.13, 13.51, 14.74, 15.3, 15.48, 15.57, 15.71
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:12582",
-      "clip": "clue-rodrigo-idiota",
-      "startsAtSeconds": 3971,
-      "loudness": "566767777698887887776998999777838878974133218985789665889740048768987889587468978598689663987778878877779976112138899788798988897787666878987788878878678869899887866661747867887887767666588762",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "text": "Una verdad como un templo, que es que incluso cuando todo se desvela nadie quiere creerlo.",
-          "starts": [
-            0.02, 0.3, 0.64, 0.85, 0.99, 1.33, 1.39, 1.47, 1.55, 1.83, 2.05,
-            2.3, 2.41, 2.74, 3.09, 3.36
+            0.02, 0.18, 0.38, 0.48, 0.58, 0.92, 0.98, 1.15, 1.41, 1.53, 1.67,
+            1.74, 2.6, 2.76, 3.35, 3.96, 4.57, 5.18, 5.58, 5.82, 6.82, 7.86,
+            8.19, 8.9, 8.96, 9.19, 9.38, 9.96, 10.03, 10.28, 10.43, 10.55,
+            10.68, 11.46, 11.68, 12.53, 12.79, 12.87, 12.95, 13.7, 13.81, 14.08,
+            14.15, 14.51, 14.83, 14.91, 15.01, 16.2, 16.81, 16.92, 17.02, 17.38,
+            18.14, 18.44, 18.52, 18.81, 19.31, 19.37, 19.54
           ]
         },
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Ves a Watson haciendo deducciones complejas y nadie le presta la menor atención. Y en el mismo instante en que el idiota de Sherlock dice exactamente lo mismo, todo el mundo le reverencia y dice: «Impresionante, increíble».",
+          "text": "Es curioso porque Billy Wilder, un enorme pesimista, lleno de vitriolo, completamente cínico, descreyente de la humanidad, sin embargo, cualquier película que no le gustara al público era una película de la que él acababa abjurando. Consideraba que era el juez soberano definitivo y que si una película no funcionaba, era exclusivamente por su culpa. Aunque fueran maravillas como Uno, dos, tres, como Berlín Occidente, que no le interesaba nada, es una de mis películas favoritas de Wilder. Y otra de ellas es La vida privada de Sherlock Holmes. Me gusta muchísimo esta película que él detestaba. Y efectivamente quería hacer esta macroversión larguísima que nadie le quiso montar ni estrenar. Y aun así es una película en ese sentido muy hipertrofiada a pesar de todo, pero llena de verdadero romanticismo.",
           "starts": [
-            4.46, 4.76, 4.87, 5.29, 6.17, 6.82, 7.58, 7.65, 7.85, 7.94, 8.26,
-            8.36, 8.66, 9.2, 9.26, 9.32, 9.4, 9.62, 9.99, 10.08, 10.17, 10.28,
-            11.32, 11.53, 11.74, 11.89, 12.32, 12.4, 12.65, 12.8, 13.03, 13.11,
-            13.26, 13.84, 13.92, 14.11, 14.92
-          ]
-        },
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "Eso a mí me ha pasado.",
-          "starts": [15.46, 15.65, 15.71, 15.8, 15.89, 15.95]
-        }
-      ]
-    },
-    {
-      "title": "movie:12582",
-      "context": "Las veinticuatro adaptaciones de una misma novela",
-      "clip": "clue-rodrigo-baskerville",
-      "startsAtSeconds": 4339,
-      "loudness": "798867498889876799821006785647942100999999697776575756886668787678756478967777678887787667698679877656786765554697423999989998987646987740",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "Creo que hay veinticuatro adaptaciones. Que vete a saber.",
-          "starts": [0.02, 0.14, 0.22, 0.33, 1.21, 2.33, 2.49, 2.74, 2.8]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "Hay, para empezar, veinticuatro títulos, ¿no?",
-          "starts": [4.01, 4.07, 4.14, 4.5, 4.87, 5.34]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Porque se conoce de mil maneras: «El perro de los Baskerville», «El perro de Baskerville», «El sabueso de los Baskerville», «El sabueso de Baskerville».",
-          "starts": [
-            5.43, 5.54, 5.66, 5.99, 6.06, 6.24, 6.78, 6.89, 7.19, 7.26, 7.41,
-            7.77, 7.85, 8.1, 8.18, 8.62, 8.69, 9.16, 9.23, 9.4, 9.9, 9.99,
-            10.37, 10.46
-          ]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "text": "Claro. Tienen todos como un perro y Baskerville.",
-          "starts": [11.17, 11.66, 11.86, 12.09, 12.29, 12.37, 12.66, 12.89]
-        }
-      ]
-    },
-    {
-      "title": "movie:12582",
-      "context": "Peter Cushing",
-      "clip": "clue-rodrigo-cushing",
-      "startsAtSeconds": 4446,
-      "loudness": "8979888777514766766677878887998657666555576789799888978978888985886449799832207588798589987887666688887755678887778677778878742210579999750420666677566874420",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "text": "Pero Peter Cushing, aún más, precisamente por esa configuración, o sea, tan marcada,",
-          "starts": [
-            0.02, 0.23, 0.55, 1.17, 1.54, 1.86, 2.46, 4.1, 4.27, 4.93, 5.09,
-            5.34, 5.67
-          ]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "El rostro enjuto, perfectamente afilado, fino, esa mirada acerada e inteligente.",
-          "starts": [
-            6.13, 6.22, 6.59, 7.82, 8.42, 9.04, 9.43, 9.68, 10.55, 11.36, 11.42
-          ]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "Y esos modos también arrojados.",
-          "starts": [12.06, 12.14, 13.05, 14.44, 14.89]
-        }
-      ]
-    },
-    {
-      "title": "movie:12582",
-      "clip": "clue-juan-iconografia",
-      "startsAtSeconds": 4479,
-      "loudness": "88988788477898636288998766503676655466876897988887266774298666654472123155788998783868899884986766674788877982204115778698778766732478977997876567899997787665656557665366466633208865411210109999837889962988747986665687653",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Yo creo que cada persona accede a la iconografía holmesiana por un actor determinado. Probablemente los millennials y zetas que nos están escuchando ahora mismo, para ellos es Benedict Cumberbatch, indiscutiblemente, y está muy bien que así sea, porque además es una preciosa adaptación de la que luego hablaremos. Pero para mí es Peter Cushing.",
-          "starts": [
-            0.02, 0.12, 0.25, 0.62, 0.81, 1.57, 2.85, 2.99, 3.65, 4.28, 5.09,
-            5.26, 5.43, 5.94, 7.33, 7.85, 8.5, 9.06, 9.27, 9.48, 9.57, 9.72,
-            9.96, 10.39, 10.52, 11.46, 11.59, 11.83, 11.99, 12.57, 13.15, 14.28,
-            14.5, 14.72, 14.98, 15.1, 15.17, 15.33, 15.53, 15.66, 15.87, 15.99,
-            16.1, 16.49, 16.9, 16.96, 17.02, 17.15, 17.82, 19.02, 19.65, 19.84,
-            20.31, 20.89, 21.5
+            19.82, 19.91, 20.25, 21.44, 21.62, 22.4, 22.59, 22.91, 24.22, 24.42,
+            24.53, 25.55, 26.12, 26.94, 27.68, 27.74, 27.82, 28.86, 29.06,
+            29.55, 29.94, 30.26, 30.38, 30.49, 30.62, 31.43, 31.62, 32.31,
+            33.04, 33.21, 33.44, 33.51, 33.6, 33.7, 33.77, 34.42, 35.53, 36.06,
+            36.14, 36.21, 36.28, 36.46, 37.16, 38.03, 38.13, 38.25, 38.36,
+            38.53, 38.84, 39.05, 39.98, 40.54, 41.25, 41.38, 41.56, 42.3, 42.48,
+            42.97, 43.42, 43.76, 44.09, 44.43, 44.77, 44.98, 45.31, 45.74,
+            45.82, 45.89, 45.96, 46.49, 46.67, 46.77, 46.83, 46.89, 47.04,
+            47.39, 47.86, 47.93, 48.68, 48.79, 49.04, 49.11, 49.4, 49.49, 49.59,
+            49.79, 49.99, 50.05, 50.35, 50.6, 50.67, 50.99, 51.57, 51.76, 52.16,
+            52.3, 52.42, 53.51, 53.62, 54.13, 54.3, 54.46, 54.69, 55.89, 56.53,
+            56.68, 57.05, 57.16, 57.7, 58.22, 58.62, 59.11, 59.23, 59.35, 59.58,
+            59.68, 59.8, 60.29, 60.46, 60.6, 61.01, 61.65, 62.46, 62.52, 62.84,
+            62.91, 63.21, 63.44, 63.76, 64.36, 64.84
           ]
         }
       ]
     },
     {
       "title": "movie:5185",
-      "context": "Billy Wilder",
-      "clip": "privada-rodrigo-wilder",
-      "startsAtSeconds": 4657,
-      "loudness": "4678867779799876557788699999763166876688879876636787899779952214988888877887889889976997404768996866786400588998786897207616875000047899999787877765756577404576898998826768787678510683878798669956663774651",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Un enorme pesimista, lleno de vitriolo, completamente cínico, descreyente de la humanidad. Y sin embargo, cualquier película que no le gustara al público era una película de la que él acababa abjurando. Consideraba que era el juez soberano definitivo y que si una película no funcionaba, era exclusivamente por su culpa.",
-          "starts": [
-            0.02, 0.21, 0.53, 1.84, 2.04, 2.15, 3.17, 3.74, 4.56, 5.3, 5.36,
-            5.44, 6.39, 6.48, 6.68, 7.17, 7.56, 7.88, 8.0, 8.11, 8.24, 9.05,
-            9.24, 9.93, 10.66, 10.83, 11.06, 11.13, 11.22, 11.32, 11.39, 12.04,
-            13.15, 13.68, 13.76, 13.83, 13.9, 14.08, 14.78, 15.65, 15.75, 15.87,
-            15.98, 16.15, 16.46, 16.67, 17.6, 18.16, 18.87, 19.0, 19.18
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:5185",
-      "context": "Su frase favorita de Arthur Conan Doyle",
-      "clip": "privada-juan-millar",
-      "startsAtSeconds": 4756,
-      "loudness": "899798899988877467877510679877768864898500899578288997839879988865366300567689972875005987886779969695276664110123888998279889765767742066440000000",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "«La opinión de un millar de personas siempre ha de ser inferior al razonamiento de un solo hombre inteligente». Eso es lo que definiría un poco el canon holmesiano, y también Twitter hoy en día.",
-          "starts": [
-            0.02, 0.23, 0.9, 0.96, 1.11, 1.42, 1.51, 2.44, 2.95, 3.04, 3.11,
-            3.3, 4.22, 4.66, 5.62, 5.68, 5.77, 6.01, 6.29, 7.56, 8.66, 8.94,
-            9.05, 9.16, 9.63, 9.73, 11.27, 11.38, 12.08, 12.73, 12.8, 13.07,
-            13.61, 13.73, 13.87
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:5185",
-      "clip": "privada-rodrigo-romantico",
-      "startsAtSeconds": 4794,
-      "loudness": "7899888887698887778768887788647987887888867688767787778998625787656786777718767888877677866768768677677888988778233308999887300089869969997987988788986599778889888888389979978587766676666788766777589872122106878779889865610",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Muy romántica en el sentido real, no romántica como los cuadros a la salida de los mercados, sino ese verdadero romanticismo triste que lo va impregnando todo y que habla de una determinada época.",
-          "starts": [
-            0.02, 0.29, 0.72, 0.79, 0.86, 1.3, 1.59, 1.78, 2.46, 2.69, 2.93,
-            3.42, 3.48, 3.56, 3.91, 3.97, 4.17, 4.64, 4.84, 5.0, 6.08, 7.5,
-            7.96, 8.09, 8.22, 8.55, 9.23, 9.46, 9.52, 9.62, 9.68, 9.73, 9.86,
-            10.31
-          ]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "Y en la que él vuelca gran parte de sus obsesiones y de su mirada sobre el mundo, que siempre fue la de un romántico, en realidad, la de un romántico muy pesimista.",
-          "starts": [
-            10.62, 10.72, 10.84, 10.95, 11.75, 11.93, 12.84, 13.02, 13.3, 13.38,
-            13.88, 14.64, 14.74, 15.04, 15.51, 15.97, 16.22, 16.3, 16.68, 16.81,
-            17.45, 17.71, 17.85, 17.91, 18.07, 18.53, 18.6, 18.97, 19.11, 19.18,
-            19.35, 20.74, 20.95
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:5185",
-      "context": "Los rumores sobre dos hombres que viven juntos",
-      "clip": "privada-arturo-casandonos",
-      "startsAtSeconds": 4848,
-      "loudness": "88999889985825676857876778884122112289987888689588876969531676887746489975654156656566639988654799527989996958659775789888768445987541",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "Hay un momento en que Watson le dice: «¿Y si lo solucionamos casándonos?». Como diciendo: «Y así ya callamos bocas». Y Holmes le dice: «Pero si es que no somos homosexuales». Es una locura, es preciosa, es un diálogo maravilloso.",
-          "starts": [
-            0.02, 0.08, 0.14, 0.33, 0.39, 0.61, 0.83, 0.94, 1.34, 1.41, 1.54,
-            1.63, 2.23, 3.62, 3.9, 4.26, 4.36, 4.58, 4.73, 5.26, 5.91, 6.51,
-            7.11, 7.2, 7.38, 7.54, 7.69, 7.76, 7.89, 8.08, 8.57, 9.37, 10.28,
-            10.4, 10.7, 10.93, 11.46, 11.58, 11.72, 12.06
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:5185",
-      "clip": "privada-rodrigo-nessie",
-      "startsAtSeconds": 4868,
-      "loudness": "76588898999679889876665668897655795898331176354997756766767765776783141108788888777766766777879997788777776665676666668887665541",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "El monstruo del lago Ness, Nessie, que al final es una máquina, un artefacto que hacen flotar con un submarino, que nos hace pensar desde Miyazaki hasta «La liga de los caballeros».",
-          "starts": [
-            0.02, 0.09, 0.39, 0.65, 0.91, 1.17, 1.81, 1.89, 1.96, 2.2, 2.32,
-            2.45, 2.8, 2.94, 4.16, 4.25, 4.43, 4.92, 5.07, 5.45, 5.83, 5.92,
-            6.11, 6.27, 7.85, 8.84, 9.6, 10.13, 10.27, 10.54, 10.6, 11.71
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:5185",
-      "clip": "privada-cansado-infumable",
+      "context": "El humor y la homosexualidad en la primera parte de la película de Wilder",
+      "clip": "the-private-life-of-sherlock-holmes-4889-4946",
       "startsAtSeconds": 4888,
-      "loudness": "779899998998889875788858988869877898658656557898988988878688751787999987884887678982207898689998210640557798979875788877888698788799887999868996332688661",
+      "loudness": "6788898878877887647777489887687677886486455568878889788776887517878998877737776779711067886888871105404577889788647878667776986787887769898678863216887948789978758998788878998677777888986733555786877557889878778899631678886747578976888979798988972221069988998853256668779777887876688789766656788776643799785657666775776643889877889979778789898886398887878888669898869997684989962220889888997988987631109897897988767778776866021888488999956776648679887588987878878885998609878850110798666766789997899727787988689878886567457879889959588989887888512259789889989688777755656305976540",
       "lines": [
         {
           "host": "javier-cansado",
           "main": true,
-          "text": "Pero la primera parte de la película, la parte cómica, me parece infumable.",
+          "text": "La primera parte de la película, la parte cómica, me parece infumable. Está jugando todo el tiempo con que si los bailarines del ballet son... Yo no lo digo, marica, la palabra que dicen, que lo llegan a decir, en los años setenta, todo muy desagradable. Y de hecho, para deshacerse de un problema, le dice que son gays, bueno, no sé lo que le dice, pero vamos, que son gays Watson y él, y está jugando con eso de una manera muy, muy... Bueno, es en los años setenta, ¿de acuerdo? Pero muy atrevida en la época en realidad. Claro, pero exactamente, pero arriesgando mucho en el fondo, ¿no?",
           "starts": [
-            0.02, 0.1, 0.16, 0.33, 0.54, 0.6, 0.68, 1.64, 1.74, 1.98, 2.65,
-            2.74, 2.94
+            0.1, 0.16, 0.33, 0.54, 0.6, 0.68, 1.64, 1.74, 1.98, 2.65, 2.74,
+            2.94, 4.11, 4.33, 4.75, 4.91, 4.98, 5.35, 5.54, 5.66, 5.85, 6.33,
+            6.93, 7.99, 8.98, 10.44, 10.53, 10.63, 10.77, 10.91, 11.23, 11.32,
+            11.61, 11.74, 11.89, 12.02, 12.2, 12.26, 12.48, 12.65, 12.76, 12.82,
+            13.13, 13.44, 13.63, 13.79, 14.76, 14.87, 14.94, 15.81, 15.96,
+            16.66, 16.76, 16.99, 17.53, 17.68, 17.93, 18.03, 18.3, 18.66, 18.96,
+            19.09, 19.19, 19.26, 19.35, 19.42, 19.65, 19.79, 19.92, 20.02,
+            20.31, 20.81, 21.16, 21.28, 21.76, 22.57, 22.75, 23.63, 23.76, 23.9,
+            23.96, 24.02, 24.27, 25.11, 25.81, 25.97, 26.24, 26.59, 26.72,
+            26.97, 27.22, 27.28, 27.54, 28.04, 28.2, 28.63, 28.69, 28.8, 29.11,
+            29.18, 29.37, 29.58, 29.82, 30.38, 30.54, 31.09, 31.38, 31.46,
+            31.55, 31.91
           ]
         },
-        {
-          "host": "javier-cansado",
-          "text": "Que está jugando todo el tiempo con que si los bailarines del ballet son... Que lo llegan a decir, en los años setenta. O sea, todo muy desagradable.",
-          "starts": [
-            3.74, 4.11, 4.33, 4.75, 4.91, 4.98, 5.35, 5.54, 5.66, 5.85, 6.33,
-            6.93, 7.99, 8.57, 11.89, 12.02, 12.2, 12.26, 12.48, 12.65, 12.76,
-            12.82, 13.0, 13.19, 13.25, 13.44, 13.63, 13.79
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:5185",
-      "context": "Billy Wilder, ante la oferta de rehacer el montaje",
-      "clip": "privada-arturo-montaje",
-      "startsAtSeconds": 4952,
-      "loudness": "58479674875103889777978887759685896889822078899967788987567666899876687988979998898657982017668998575899759997310799798887567766696100585567999767887767588775866876466886677566667998871",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "«Venga, vuelve a montar otra vez la película como tú la querías». Y él se negó un poco como le pasó a Scorsese con «Gangs of New York». Se enfadó tantísimo que dijo: «No, no, no. Nunca habrá el montaje del director. Esto es lo que hay, y no veréis nunca la película como yo la tenía en la cabeza».",
-          "starts": [
-            0.02, 1.43, 1.64, 1.71, 2.1, 2.32, 2.43, 2.53, 2.91, 3.12, 3.28,
-            3.41, 4.2, 4.3, 4.38, 4.53, 4.77, 4.88, 5.1, 5.83, 5.92, 6.3, 7.09,
-            7.89, 8.11, 8.32, 8.43, 8.58, 9.05, 9.18, 9.58, 10.26, 10.38, 10.59,
-            10.71, 10.86, 11.34, 11.8, 12.03, 12.11, 12.49, 12.62, 13.48, 13.72,
-            13.8, 13.87, 14.04, 14.42, 14.52, 14.69, 15.05, 15.36, 15.47, 15.94,
-            16.64, 16.78, 16.88, 17.38, 17.51, 17.57
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:5185",
-      "clip": "privada-rodrigo-festival",
-      "startsAtSeconds": 4980,
-      "loudness": "9998897972556897766689986768899689689868776578857969887788899988775111178788889987684814206778999975577788888898877536778777765355888777650557779876798778986968899652231997540",
-      "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Se entrevista un director mediocre de cualquier festivalucho de cuarta y se queja de que él tenía una obra magna que nadie le dejó hacer, pues al fin y al cabo lo mejor es que no la haga nunca, porque nada la mancillará jamás, esa obra hipotética.",
+          "text": "Sí, sí, en realidad está yendo en esa dirección, como lo hace con ese cuerpo de bailarines, por ejemplo, y más bien se están metiendo en vericuetos en los que la industria no se mete. O sea, que no lo veas precisamente como algo contrario, sino más bien como un paso en un terreno que no se está hollando. No sé si de normalización, pero sí de tocar un tema tabú y atribuírselo de hecho a su gran personaje.",
           "starts": [
-            0.02, 0.1, 0.43, 0.5, 1.04, 1.75, 1.83, 2.47, 3.32, 3.43, 4.4, 4.49,
-            4.75, 5.22, 5.28, 5.37, 5.43, 5.66, 5.95, 7.09, 7.57, 7.69, 7.93,
-            8.07, 8.34, 9.03, 9.19, 9.25, 9.37, 9.43, 9.49, 9.72, 9.9, 10.19,
-            10.29, 10.41, 10.51, 10.62, 10.79, 11.14, 11.67, 12.98, 14.13,
-            14.63, 15.15, 15.38, 15.72
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:5185",
-      "context": "Si cambiaría algo de sus películas",
-      "clip": "privada-rodrigo-momento",
-      "startsAtSeconds": 5081,
-      "loudness": "7998987878851215889886645779798731221889888688789998877529998898998787667777989777878799764698798677569977765556588787612203888999987888767646777567857630",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Yo creo que una película refleja su momento, refleja una trayectoria, un estado, se nutre de lo que uno es en un momento dado, se nutre también de las carencias o de los errores o de los empecinamientos, y de alguna manera eso es lo que son.",
-          "starts": [
-            0.02, 0.16, 0.31, 0.4, 0.58, 1.54, 1.97, 2.08, 2.54, 3.73, 4.35,
-            5.08, 5.42, 5.97, 6.13, 6.51, 6.58, 6.69, 6.79, 6.99, 7.12, 7.18,
-            7.28, 7.61, 7.84, 8.02, 8.31, 8.6, 8.67, 9.03, 9.76, 9.86, 9.93,
-            10.1, 10.5, 10.58, 10.65, 10.81, 12.38, 12.45, 12.52, 12.82, 13.09,
-            13.38, 14.33, 14.46, 14.59
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:34374",
-      "context": "El violín de Sherlock Holmes, un Stradivarius",
-      "clip": "decreto-juan-violin",
-      "startsAtSeconds": 5252,
-      "loudness": "99998899988975889999888838878888899988868789985586898986798378889888889878988748877778898784999899788898895778964107957885877689987797757697310868898888889869986667952247654167787989758677211778521121399873",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "text": "Replicar el extrañísimo comportamiento sonoro de los violines de Stradivarius, y",
-          "starts": [
-            0.02, 1.04, 1.18, 2.47, 3.03, 3.62, 3.76, 3.99, 4.79, 4.86, 5.64
-          ]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Han determinado que la única característica que los hace únicos e irreplicables era esa receta secreta de barniz especial que Stradivarius se llevó con él a la tumba.",
-          "starts": [
-            6.01, 6.18, 6.67, 6.78, 6.95, 8.17, 8.8, 8.87, 9.04, 9.25, 9.47,
-            9.69, 10.43, 11.75, 12.0, 12.38, 12.82, 12.94, 13.44, 14.28, 14.36,
-            14.87, 15.0, 15.2, 15.35, 15.46, 15.52, 15.63
-          ]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "text": "Consiguiendo ganar mucho dinero después de muerto.",
-          "starts": [15.98, 17.41, 17.66, 17.92, 18.18, 18.54, 18.61]
-        }
-      ]
-    },
-    {
-      "title": "movie:34374",
-      "clip": "decreto-rodrigo-hielo",
-      "startsAtSeconds": 5276,
-      "loudness": "9988998988877568765576899888588897687987632759787788776776601116888898989989578999998888488987778987782666775768763777877787766487765776212211887688889887768787778729888787767674898777887698888885132699763",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Tiene mucho que ver, por lo visto, con la madera, y con que se hizo con árboles que crecieron en la Pequeña Edad de Hielo, que se llama. Y que tenía una consistencia muy especial, una dureza muy especial, y que no se puede elegir, porque es una generación de árboles de los que se hacen. Y aunque uses árboles de la misma especie tres años después, ya no se configuraron en esa Pequeña Edad de Hielo.",
-          "starts": [
-            0.02, 0.19, 0.44, 0.53, 0.6, 0.72, 0.79, 1.0, 1.2, 1.31, 1.95, 2.58,
-            2.69, 2.75, 2.86, 2.97, 3.1, 3.39, 3.47, 3.82, 3.92, 4.34, 4.63,
-            4.92, 4.98, 5.29, 5.38, 5.52, 6.37, 6.45, 6.56, 6.81, 6.93, 7.4,
-            7.54, 7.93, 8.14, 8.5, 8.71, 9.27, 9.34, 9.44, 9.54, 9.65, 9.84,
-            10.28, 10.78, 10.91, 11.02, 11.73, 11.99, 12.38, 12.45, 12.59,
-            12.69, 12.85, 13.12, 13.18, 14.53, 14.86, 15.14, 15.2, 15.27, 15.51,
-            15.85, 16.04, 16.3, 16.74, 16.86, 17.37, 17.53, 18.12, 18.23, 18.57,
-            19.02, 19.17, 19.24
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:34374",
-      "clip": "decreto-cansado-ballet",
-      "startsAtSeconds": 5370,
-      "loudness": "778998999888889997788888867878988889789754888969999899987888888798776677667888778777774100067678998861012665666676765445543352431000",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "text": "En la película esta le ofrecen, la película de...",
-          "starts": [0.01, 0.02, 0.11, 0.43, 0.59, 0.65, 0.99, 1.08, 1.46]
-        },
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "En «La vida privada de Sherlock Holmes» le ofrecen un Stradivarius a cambio de enrollarse con la primera bailarina del ballet.",
-          "starts": [
-            2.13, 2.81, 2.98, 3.15, 3.33, 3.39, 3.63, 4.16, 4.61, 4.97, 5.26,
-            5.55, 5.61, 5.82, 5.88, 6.32, 6.54, 7.34, 7.78, 8.21, 8.4
-          ]
-        },
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "Una señora que, por lo que sea, no le apetece a Sherlock Holmes, y ya está.",
-          "starts": [
-            9.13, 9.33, 9.78, 10.81, 10.89, 10.96, 11.05, 11.27, 11.42, 11.5,
-            11.92, 12.03, 12.28, 12.62, 13.09, 13.19
+            32.15, 32.31, 32.5, 32.59, 32.85, 33.01, 33.54, 33.86, 34.4, 34.85,
+            35.03, 35.09, 35.26, 35.41, 35.93, 36.22, 36.29, 36.99, 37.15,
+            37.62, 38.19, 38.35, 38.5, 38.61, 38.86, 39.45, 40.35, 41.06, 41.21,
+            41.34, 41.43, 41.49, 41.82, 41.92, 42.05, 42.72, 42.79, 42.96,
+            43.15, 43.31, 43.51, 43.72, 44.5, 44.76, 44.96, 45.59, 45.83, 46.02,
+            46.18, 46.6, 47.09, 48.14, 49.01, 49.14, 50.1, 50.19, 50.29, 50.36,
+            50.53, 51.21, 51.28, 51.4, 51.56, 51.63, 52.46, 52.65, 52.84, 53.21,
+            53.54, 53.7, 54.05, 54.87, 54.95, 55.63, 55.69, 55.85, 55.91, 56.31,
+            56.51
           ]
         }
       ]
     },
     {
       "title": "show:21296",
-      "context": "La merienda y los dibujos animados de su infancia",
-      "clip": "hound-arturo-colacao",
-      "startsAtSeconds": 5448,
-      "loudness": "678878897886777899898885566556667763256555457787637785578668887965438858898877777866768786627545638999959988998977879887787899688786887531",
+      "context": "La animación de Miyazaki, el steampunk y los Irregulares en Sherlock Hound",
+      "clip": "sherlock-hound-5500-5576",
+      "startsAtSeconds": 5499,
+      "loudness": "8998588878788776545778868998787647685672108899625888997983871077797898886888612108899987589877487899851100788534889999984998798777999898877777457874978798887397886688787871111009889877899878878877769971110499888787788986566887786777688677778777586540303988858875777667756656556577768878887668787776887566530005666564648988999998999789883996888878888979999847758767849875464776566766666874765867878977887455577657605646787667578588660055477778841111078599895767546776555565443768987873335366788598861888799967786899657887786878879983033104999988987978858799788978676588587789987787884888778566768766786877377975455677367648512221088877765638789874899877428875599989999989878989888877477655455444305988877756287732321039887789968688768777765314677577587642567865398998733",
       "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "text": "Es una música de nuestra infancia, lo vuelves a ver.",
-          "starts": [0.02, 0.14, 0.51, 0.97, 1.04, 1.23, 1.52, 1.6, 1.84, 1.97]
-        },
         {
           "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "Yo lo veía tomándome un Cola Cao. No te digo que si no, eso no lo tragas. O sea, si no tienes algo de líquido, eso no te lo aguantas.",
-          "starts": [
-            2.43, 2.56, 2.67, 3.71, 4.15, 4.37, 4.6, 4.82, 4.91, 5.08, 5.25,
-            5.42, 5.57, 5.67, 5.88, 6.02, 6.17, 6.65, 6.71, 6.98, 7.12, 7.25,
-            7.49, 7.74, 7.81, 8.19, 8.38, 8.48, 8.57, 8.64
-          ]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "text": "Pues yo, que todavía tenía muy frescas las collejas de Paco Gelmírez en la cabeza",
-          "starts": [
-            9.85, 10.0, 10.1, 10.29, 10.61, 10.8, 10.95, 11.39, 11.52, 11.96,
-            12.03, 12.25, 12.7, 12.8, 12.91
-          ]
-        }
-      ]
-    },
-    {
-      "title": "show:21296",
-      "clip": "hound-juan-miyazaki",
-      "startsAtSeconds": 5458,
-      "loudness": "99959988897868859887777889788786888776998777269886100467899887987889899897785787477687689888988889888776676787989648999431297747777655699977878488887365648776778887887221998886562789799988655896575340",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "text": "Yo, que todavía tenía muy frescas las collejas de Paco Gelmírez en la cabeza cuando me sentaba a ver esto, sí que te diré que",
-          "starts": [
-            0.02, 0.12, 0.31, 0.63, 0.82, 0.97, 1.41, 1.54, 1.98, 2.05, 2.27,
-            2.72, 2.82, 2.93, 3.26, 3.48, 3.58, 3.92, 3.99, 4.08, 5.33, 5.59,
-            5.7, 5.82, 5.99
-          ]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Volviéndolo a ver hoy en día es una maravilla, es una obra maestra, o sea, no te la acabas. Es increíble la finura que echó Miyazaki aquí en una obra de encargo, que era una obra menor, teóricamente.",
-          "starts": [
-            6.45, 6.79, 6.85, 6.94, 7.07, 7.19, 7.45, 7.71, 8.12, 8.6, 8.71,
-            8.83, 9.01, 9.36, 9.42, 9.55, 9.86, 9.97, 10.05, 10.63, 10.76,
-            11.23, 11.34, 12.26, 13.31, 13.55, 14.05, 14.37, 14.49, 14.63,
-            15.16, 15.23, 15.73, 15.8, 15.88, 16.01, 16.19, 16.99
-          ]
-        },
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "Era un encargo de los italianos, creo, ¿no?",
-          "starts": [17.9, 18.01, 18.12, 18.66, 18.74, 18.94, 19.43, 19.7]
-        }
-      ]
-    },
-    {
-      "title": "show:21296",
-      "clip": "hound-rodrigo-espasmos",
-      "startsAtSeconds": 5504,
-      "loudness": "797999897295066888788888688831200897998749977678699973110188713798989997999688885899989888777556787697969688588888769877885011105978968699987888978678985111089878978687896655452",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Me gustan mucho estas obras menores de Miyazaki, igual que la de Lupin, por ejemplo, que son francamente divertidas, que tienen un sentido de la animación casi por espasmos, que consiguen el humor con una gestualidad muy, muy particular. Tiene mucho que ver con los Blues Brothers.",
-          "starts": [
-            0.02, 0.13, 0.44, 1.52, 1.65, 1.84, 2.11, 2.17, 3.29, 3.54, 3.64,
-            3.77, 3.85, 4.39, 4.51, 5.77, 5.86, 6.22, 6.92, 7.54, 7.63, 7.81,
-            7.87, 8.56, 8.68, 9.53, 10.14, 10.52, 10.71, 11.28, 11.38, 11.78,
-            11.87, 12.84, 13.03, 13.31, 13.97, 14.25, 14.53, 15.71, 15.91,
-            16.15, 16.23, 16.31, 16.42, 16.58, 16.78
-          ]
-        }
-      ]
-    },
-    {
-      "title": "show:21296",
-      "clip": "hound-rodrigo-barco",
-      "startsAtSeconds": 5532,
-      "loudness": "89989997888739968788788889799998478588678598764648865677777778858668778789879985566787587057577887786886996600654777798522111785999967786468865656664537676",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "text": "Esto sí que es una glorificación absoluta del steampunk, ¿no? Hay un momento en que directamente",
-          "starts": [
-            2.13, 2.32, 2.5, 2.63, 2.7, 2.82, 3.75, 4.3, 4.45, 5.22, 5.41, 5.57,
-            5.63, 5.99, 6.06, 6.15
-          ]
+          "text": "Bueno, a ti te gusta también mucho, ¿no? Creo, Rodrigo.",
+          "starts": [0.8, 0.93, 0.99, 1.1, 1.18, 1.39, 1.64, 1.87, 2.02, 2.21]
         },
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Un barco de palas consigue saltar porque sí, porque deciden todos empujar hacia arriba un poquito.",
+          "text": "Me gusta muchísimo, me gusta. Pero es que además me gustan mucho estas obras menores de Miyazaki, igual que la de Lupin, por ejemplo, que son francamente divertidas, que tienen un sentido de la animación casi por espasmos, que consiguen el humor con una gestualidad muy, muy particular. Tiene mucho que ver con los Blues Brothers a su manera, ver estos millones y millones de policías de Scotland Yard haciendo el ar, ar, ar, ar, que tiene mucho que ver con los millones de policías de los Blues Brothers.",
           "starts": [
-            6.75, 7.01, 7.36, 7.46, 7.95, 8.38, 9.02, 9.41, 9.69, 9.96, 10.35,
-            11.03, 11.4, 11.6, 12.53, 12.73
+            2.48, 2.56, 2.7, 3.29, 3.35, 4.24, 4.32, 4.4, 4.47, 4.86, 4.97,
+            5.28, 6.36, 6.49, 6.68, 6.95, 7.01, 8.13, 8.38, 8.48, 8.61, 8.69,
+            9.23, 9.35, 10.61, 10.7, 11.06, 11.76, 12.38, 12.47, 12.65, 12.71,
+            13.4, 13.52, 14.37, 14.98, 15.36, 15.55, 16.12, 16.22, 16.62, 16.71,
+            17.68, 17.87, 18.15, 18.81, 19.09, 19.37, 20.55, 20.75, 20.99,
+            21.07, 21.15, 21.26, 21.42, 21.62, 21.93, 21.99, 22.13, 22.65,
+            22.76, 23.03, 23.59, 23.65, 23.97, 24.16, 25.29, 25.61, 26.23,
+            26.59, 26.87, 26.98, 27.15, 27.45, 27.63, 27.75, 27.87, 28.05,
+            28.29, 28.37, 28.47, 28.71, 28.88, 29.4, 29.48, 30.17, 31.38, 31.55,
+            31.79
           ]
         },
         {
-          "host": "arturo-gonzalez-campos",
+          "host": "juan-gomez-jurado",
+          "text": "Y con Monty Python entrando dieciocho romanos.",
+          "starts": [32.18, 32.25, 32.42, 32.67, 33.03, 33.42, 34.07]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Esto sí que es una glorificación absoluta del steampunk, ¿no? Hay un momento en que directamente un barco de palas consigue saltar porque sí, porque deciden todos empujar hacia arriba un poquito.",
+          "starts": [
+            34.53, 34.72, 34.9, 35.03, 35.1, 35.22, 36.15, 36.7, 36.85, 37.62,
+            37.81, 37.97, 38.03, 38.39, 38.46, 38.55, 39.15, 39.41, 39.76,
+            39.86, 40.35, 40.78, 41.42, 41.81, 42.09, 42.36, 42.75, 43.43, 43.8,
+            44.0, 44.93, 45.13
+          ]
+        },
+        {
+          "host": null,
           "text": "Porque eran italianos y lo hacen todos juntos, claro.",
           "starts": [
-            13.28, 13.49, 13.68, 14.23, 14.29, 14.36, 14.46, 14.66, 14.99
-          ]
-        }
-      ]
-    },
-    {
-      "title": "show:21296",
-      "clip": "hound-rodrigo-moriarty",
-      "startsAtSeconds": 5543,
-      "loudness": "65377779842111188598995777646886565666443778888973445467798598941898799967887999667987897889889982033106999988987978848899889978676698688798987787875887768467768766786877478975455687455400",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "Porque eran italianos y lo hacen todos juntos, claro.",
-          "starts": [2.27, 2.48, 2.67, 3.22, 3.28, 3.35, 3.45, 3.65, 3.98]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Aquí tienen el Moriarty repasando todas las vocales posibles cada vez que se reía.",
-          "starts": [
-            4.17, 4.35, 4.64, 5.39, 6.2, 6.83, 7.09, 7.45, 8.08, 8.58, 8.73,
-            8.81, 8.93, 9.34
+            45.68, 45.89, 46.08, 46.63, 46.69, 46.76, 46.86, 47.06, 47.39
           ]
         },
         {
           "host": "rodrigo-cortes",
-          "text": "Y una participación muy especial y muy cariñosa de un grupo que no hemos mencionado, que es fundamental en la obra de Sherlock Holmes, que es el de los irregulares.",
+          "text": "Aquí tienen a Moriarty repasando todas las vocales posibles cada vez que se reía. Y una participación muy especial y muy cariñosa de un grupo que no hemos mencionado, que es fundamental en la obra de Sherlock Holmes, que es el de los Irregulares, que son estos mocosos, estos jovenzuelos de la calle, pobres de los bajos fondos, que en el caso de esta serie tienen una participación muy especial.",
           "starts": [
-            10.36, 10.54, 10.77, 11.46, 11.64, 12.12, 12.18, 12.37, 13.47,
-            13.68, 13.79, 14.08, 14.2, 14.29, 14.53, 15.34, 15.44, 15.56, 16.09,
-            16.19, 16.31, 16.52, 16.58, 16.78, 17.03, 17.12, 17.21, 17.28,
-            17.34, 17.54
-          ]
-        }
-      ]
-    },
-    {
-      "title": "show:21296",
-      "clip": "hound-juan-chelin",
-      "startsAtSeconds": 5582,
-      "loudness": "6772577999578888898467787987777257898856678887776777649821000678756687968776778788766646666888988897996421768988998877974100055",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Se describe perfectamente cómo Sherlock Holmes tenía a sueldo a estos irregulares de Baker Street, que eran unos pequeños huérfanos que vivían en la calle, y el hijo de la gran puta les daba un chelín al día.",
-          "starts": [
-            0.02, 0.5, 0.88, 1.56, 2.09, 2.38, 2.71, 3.17, 3.28, 3.89, 3.95,
-            4.27, 4.88, 4.95, 5.22, 6.05, 6.15, 6.33, 6.54, 6.93, 7.37, 7.48,
-            7.78, 7.87, 7.96, 8.31, 8.43, 8.52, 8.84, 8.9, 9.02, 9.28, 9.59,
-            9.76, 10.97, 11.13, 11.5, 11.73
-          ]
-        }
-      ]
-    },
-    {
-      "title": "show:21296",
-      "context": "Lo que se podía hacer con un chelín",
-      "clip": "hound-juan-carta",
-      "startsAtSeconds": 5609,
-      "loudness": "747746686667767839989997667535666767856999997588877886837515998888856437898878751885175875331134548332201000230",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "Dos collejas más que te hubieran dado. Con un chelín.",
-          "starts": [0.02, 0.17, 0.61, 0.89, 1.01, 1.1, 1.42, 1.7, 1.82, 1.91]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Con un chelín mandabas una carta en el correo de la tarde. En el de la mañana no, porque era más caro.",
-          "starts": [
-            3.96, 4.06, 4.12, 4.57, 5.13, 5.31, 5.97, 6.09, 6.2, 6.56, 6.62,
-            6.72, 7.11, 7.22, 7.35, 7.42, 7.52, 8.11, 8.51, 8.73, 8.82, 8.99
-          ]
-        },
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "Esa gente no mandaba carta.",
-          "starts": [9.34, 9.5, 9.76, 9.84, 10.17]
-        }
-      ]
-    },
-    {
-      "title": "movie:11904",
-      "clip": "joven-arturo-musica",
-      "startsAtSeconds": 5709,
-      "loudness": "88999977688987548786778767466677667897763896585996766778862789999899852288277599998998766578876667797869997866879887879874112105998999875465576577897478678788677788958721218878688767628838887788888887765420",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "Porque lo tengo que decir:",
-          "starts": [0.02, 0.21, 0.31, 0.5, 0.59]
-        },
-        {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "Tiene una de las bandas sonoras más impresionantes que se han escrito jamás para el cine.",
-          "starts": [
-            0.85, 1.02, 1.2, 1.26, 1.59, 1.93, 2.39, 2.71, 4.12, 4.6, 4.77,
-            4.87, 5.18, 5.48, 5.68, 5.8
-          ]
-        },
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "De Bruce Broughton.",
-          "starts": [6.1, 6.46, 6.83]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "Que parecía que iba a ser un gran músico, una especie de heredero de Williams, lo que finalmente serían Horner y Silvestri, pero por lo visto tenía un carácter de mil demonios.",
-          "starts": [
-            7.19, 7.49, 7.91, 8.01, 8.12, 8.18, 8.48, 9.02, 9.85, 10.8, 10.92,
-            11.31, 11.39, 12.79, 13.07, 13.74, 13.84, 13.93, 14.46, 14.92, 15.4,
-            16.03, 17.23, 17.36, 17.47, 17.54, 17.78, 17.99, 18.37, 18.9, 19.04,
-            19.36
+            47.58, 47.76, 48.28, 48.8, 49.61, 50.24, 50.5, 50.86, 51.49, 51.99,
+            52.14, 52.22, 52.34, 52.75, 53.77, 53.95, 54.18, 54.87, 55.05,
+            55.53, 55.59, 55.78, 56.88, 57.09, 57.2, 57.49, 57.61, 57.7, 57.94,
+            58.75, 58.85, 58.97, 59.5, 59.6, 59.72, 59.93, 59.99, 60.19, 60.44,
+            60.53, 60.62, 60.69, 60.75, 60.95, 61.63, 61.73, 61.94, 63.68,
+            64.38, 65.38, 66.32, 66.87, 67.09, 69.67, 70.15, 70.22, 70.35,
+            70.63, 71.64, 71.82, 71.94, 72.09, 72.38, 72.44, 72.68, 73.44,
+            74.19, 74.36, 75.41, 75.75
           ]
         }
       ]
     },
     {
       "title": "movie:11904",
-      "context": "Bruce Broughton, el compositor",
-      "clip": "joven-rodrigo-caracter",
-      "startsAtSeconds": 5716,
-      "loudness": "79567689998997866578877667788788998777779887879986112104998999886466576577897568777888777788967841217868779767738877988798878888777777577786288778888677777666655766769866486659877332567540",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Que parecía que iba a ser un gran músico, iba a ser una especie de heredero de Williams, lo que finalmente serían Horner y Silvestri, pero por lo visto tenía un carácter de mil demonios, era la persona menos colaboradora del mundo y su carrera se truncó muy pronto.",
-          "starts": [
-            0.02, 0.32, 0.74, 0.84, 0.95, 1.01, 1.31, 1.85, 2.68, 3.25, 3.4,
-            3.46, 3.63, 3.75, 4.14, 4.22, 5.62, 5.9, 6.57, 6.67, 6.76, 7.29,
-            7.75, 8.23, 8.86, 10.06, 10.19, 10.3, 10.37, 10.61, 10.82, 11.2,
-            11.73, 11.87, 12.19, 12.84, 13.17, 13.29, 13.59, 14.01, 14.79,
-            14.93, 15.42, 15.9, 16.17, 16.52, 16.75, 17.18, 17.4
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:11904",
-      "context": "Cómo trabaja un director con su músico",
-      "clip": "joven-rodrigo-latas",
-      "startsAtSeconds": 5796,
-      "loudness": "8989962777677798756689888588872111076988888887886798787999886567559877978868868877686777886887776788721111079888978775675766676699996988998887889988788877768888869869998322088698979788888887667759877506968757665876662621589754",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Hay directores que ni se pasan por sala, que es como: entregan las latas al músico goteando, y «ponle música, y tú decidirás si cuando sale la furgoneta o cuando llega». Los hay que tienen una participación mucho más cercana, los hay que se les echa de la sala y se encarga la productora. Los hay que se sientan al lado y tienen una colaboración compás por compás.",
-          "starts": [
-            0.02, 0.1, 0.54, 0.78, 1.03, 1.27, 1.73, 1.88, 2.25, 2.39, 2.53,
-            3.67, 4.07, 4.24, 4.56, 4.68, 5.08, 5.65, 6.56, 6.81, 7.32, 7.4,
-            7.57, 8.16, 8.22, 8.73, 8.94, 9.03, 9.48, 9.54, 9.78, 10.73, 10.95,
-            11.05, 11.14, 11.31, 11.58, 12.25, 12.5, 12.64, 13.07, 13.29, 13.45,
-            13.86, 14.03, 14.25, 14.54, 14.63, 14.81, 15.27, 15.38, 15.49, 15.8,
-            16.12, 17.31, 17.47, 17.54, 17.67, 17.8, 18.31, 18.42, 18.62, 18.68,
-            19.1, 19.43, 20.14, 20.59, 20.79
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:11904",
-      "clip": "joven-arturo-souffle",
-      "startsAtSeconds": 5851,
-      "loudness": "7987318784999585886788788562577966765466677788876188848757887877768877874885122679898887799899866867799778778655789784211376646779767774578746777989989989979999776467551",
+      "context": "La puesta al día de Sherlock Holmes para jóvenes y la dirección de Barry Levinson",
+      "clip": "young-sherlock-holmes-5849-5925",
+      "startsAtSeconds": 5849,
+      "loudness": "7988766654567587759978873887308765788757687478678464366875756356567778786387867765785875767775775787321468899598788888966767799868847754579886211067644768866767548656667898898979799998867557787989851369889799875989987767775687766798675568488877751220068997698456454654364466667769322104666666459798876767666756888877878898541007869646657776467668973111058765545566546767575878877666648989952210005364798888987899887435767788899989988888778875331278798878998898645676657669888876538887898867676676776577812139698866898878778798765568588840010045277587898799698896999889888889766786588884876899987667874886688776677889998677666589888768687868987757662686788888832330077999951110877994869798999999777878968999968868887696979968887878986689893876887678766687766552888650",
       "lines": [
         {
           "host": "arturo-gonzalez-campos",
-          "text": "¿Qué os parece esta adaptación? A mí, por ejemplo, lo voy a decir:",
-          "starts": [
-            0.02, 0.23, 0.58, 0.86, 1.1, 1.88, 1.95, 2.04, 2.16, 2.81, 3.05,
-            3.14, 3.38
-          ]
-        },
-        {
-          "host": "arturo-gonzalez-campos",
           "main": true,
-          "text": "No me gusta mucho el chaval que eligen como Sherlock Holmes y creo que eso me despega un poco de la película. La película está muy bien, es muy divertida, es entretenida, pero a mí se me ha bajado un poquito el suflé con esta peli.",
+          "text": "En cuanto a la película, ¿qué os parece esta adaptación? A mí, por ejemplo, lo voy a decir, no me gusta mucho el chaval que eligen como Sherlock Holmes y creo que eso me despega un poco de la película. La película está muy bien, es muy divertida, es entretenida, pero a mí se me ha bajado un poquito el soufflé con esta peli.",
           "starts": [
-            4.1, 4.54, 4.73, 5.09, 5.49, 5.64, 5.98, 6.1, 6.53, 6.87, 7.3, 7.92,
-            8.0, 8.14, 8.21, 8.31, 8.38, 8.69, 8.77, 8.96, 9.03, 9.11, 9.45,
-            9.53, 9.8, 9.93, 10.07, 10.29, 10.39, 10.56, 10.91, 11.02, 11.58,
-            12.6, 12.66, 12.75, 12.88, 12.96, 13.03, 13.19, 13.25, 13.48, 13.67,
-            13.86, 13.98, 14.15
+            1.04, 1.18, 1.41, 1.47, 1.55, 2.46, 2.67, 3.02, 3.3, 3.54, 4.32,
+            4.39, 4.48, 4.6, 5.25, 5.49, 5.58, 5.82, 6.54, 6.98, 7.17, 7.53,
+            7.93, 8.08, 8.42, 8.54, 8.97, 9.31, 9.74, 10.36, 10.44, 10.58,
+            10.65, 10.75, 10.82, 11.13, 11.21, 11.4, 11.47, 11.55, 11.89, 11.97,
+            12.24, 12.37, 12.51, 12.73, 12.83, 13.0, 13.35, 13.46, 14.02, 15.04,
+            15.1, 15.19, 15.32, 15.4, 15.47, 15.63, 15.69, 15.92, 15.98, 16.3,
+            16.42, 16.59
           ]
         },
         {
           "host": "rodrigo-cortes",
-          "text": "Lo que sí es una puesta al día muy clara.",
-          "starts": [
-            14.54, 14.64, 14.75, 14.9, 15.0, 15.34, 15.64, 15.76, 15.89, 16.05
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:11904",
-      "context": "El joven actor protagonista",
-      "clip": "joven-cansado-contraplano",
-      "startsAtSeconds": 5998,
-      "loudness": "79998898877888878777677868610038889568778999966647777998997975885678799999830686879877776587576548645898889999877688678797832077888789866887656675755200",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "text": "Estoy de acuerdo con Arturo en cuanto al muchacho, al que hace de Sherlock Holmes.",
-          "starts": [
-            0.02, 0.16, 0.28, 0.35, 0.43, 0.8, 0.92, 1.16, 1.28, 1.77, 1.9,
-            1.96, 2.13, 2.46, 2.79
-          ]
-        },
-        {
-          "host": "javier-cansado",
           "main": true,
-          "text": "De hecho, recuerdo que hay montones de escenas que está hablando él y sacan el contraplano siempre. Empieza a hablar el muchacho y se quedan contraplanos porque no aguanta.",
+          "text": "Lo que sí es una puesta al día muy clara, porque si piensas que el año anterior se estaba haciendo Las máscaras de la muerte, la de Roy Ward Baker, Sherlock Holmes y las máscaras de la muerte, quiero decir, la dirige Roy Ward Baker, de La última noche del Titanic, eso sí que tiene que ver mucho con esta filosofía de la Hammer, de este estudio inglés.",
           "starts": [
-            3.12, 3.2, 5.15, 5.49, 5.59, 5.69, 6.04, 6.1, 6.44, 6.53, 6.83,
-            7.26, 7.75, 7.87, 8.44, 8.57, 9.2, 10.33, 10.6, 10.66, 10.82, 11.84,
-            12.61, 12.68, 12.81, 12.95, 13.46, 13.74, 13.82
+            16.98, 17.08, 17.19, 17.34, 17.44, 17.78, 18.08, 18.2, 18.33, 18.49,
+            18.78, 19.03, 19.19, 20.03, 20.14, 20.24, 20.43, 20.86, 20.97,
+            21.21, 21.52, 21.7, 22.13, 22.2, 22.31, 22.73, 22.9, 23.28, 23.9,
+            24.53, 25.15, 25.78, 26.4, 26.52, 26.7, 27.03, 27.09, 27.19, 27.46,
+            27.69, 28.54, 28.72, 29.01, 29.26, 29.52, 29.77, 30.01, 30.13,
+            30.46, 30.71, 30.83, 31.36, 31.51, 31.63, 31.71, 31.9, 32.03, 32.69,
+            33.3, 33.47, 34.06, 35.38, 37.14, 37.22, 38.03, 38.1, 38.25, 38.58
           ]
         },
         {
-          "host": "javier-cansado",
-          "text": "No aguanta, no aguanta.",
-          "starts": [14.18, 14.27, 14.59, 14.66]
-        }
-      ]
-    },
-    {
-      "title": "movie:11904",
-      "clip": "joven-rodrigo-lasseter",
-      "startsAtSeconds": 5974,
-      "loudness": "5555677698878777665676787698859979686876776877764445646165668866764877666778766756767664673666787166798777877878898887679986111089899999898779978762",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "Su poquito hasta de «Gremlins», ¿no? Con la invasión de los bollos.",
+          "host": null,
+          "text": "Da la impresión de que la separan diez años, sin embargo, siendo una película del año siguiente.",
           "starts": [
-            0.02, 0.13, 0.41, 0.63, 0.9, 1.16, 1.3, 1.43, 1.6, 2.0, 2.06, 2.21
+            40.06, 40.14, 40.21, 40.52, 40.58, 40.66, 40.85, 41.04, 41.28,
+            41.69, 41.85, 42.28, 42.54, 42.67, 43.19, 43.31, 43.54
           ]
         },
         {
           "host": "rodrigo-cortes",
-          "text": "Es incluso",
-          "starts": [2.58, 2.78]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Pionera en el uso de los efectos 3D. Aquella escena, John Lasseter, de hecho, tuvo una participación fundamental en la animación de ese caballero en las vidrieras.",
+          "text": "Es una película de Barry Levinson, mucho más conocido por Rain Man. Creo que ganó el Oscar directamente con Rain Man Levinson, ¿no? Pero, en fin, había hecho Diner, por ejemplo. Era un director que todavía no estaba reputado. Aún se vendía esta película como presentada por Steven Spielberg. El nombre de Spielberg pesaba más que el de Barry Levinson, pero hablamos de Barry Levinson, es un señor director, alguien que después desarrollaría una obra muy sólida y que es una puesta al día, un aggiornamiento muy interesante para adolescentes y para niños, para los que esta película fue fundamental en su momento.",
           "starts": [
-            3.46, 3.91, 3.99, 4.11, 4.34, 4.41, 5.33, 5.71, 6.27, 6.83, 7.26,
-            7.47, 7.92, 7.98, 8.16, 8.36, 8.47, 9.03, 10.06, 10.18, 10.27,
-            10.77, 10.83, 11.0, 11.5, 11.58, 11.84
-          ]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "Y creo que es una película de aventuras ejemplar.",
-          "starts": [12.8, 12.86, 12.96, 13.02, 13.1, 13.2, 13.47, 13.53, 13.9]
-        }
-      ]
-    },
-    {
-      "title": "movie:11904",
-      "clip": "joven-juan-jarron",
-      "startsAtSeconds": 6063,
-      "loudness": "98999986352678608998788838687661289889799544652988899999889987888785989987687779896777779978786977867578987887988865769887229888897877899787888767786247888988899610698746788864765868789622199899988293866676786867788683497651",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "text": "Tiene una escena de montaje.",
-          "starts": [1.62, 1.79, 1.92, 2.2, 2.67]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Tiene un montaje maravilloso que es el momento del descubrimiento de ese trofeo que está encerrado dentro de un jarrón. Y está rodado con una finura, con un cariño.",
-          "starts": [
-            3.33, 3.44, 4.87, 5.21, 5.68, 5.74, 5.81, 5.88, 6.41, 6.57, 7.98,
-            9.05, 9.23, 9.62, 9.69, 10.0, 10.51, 11.14, 11.21, 11.5, 12.43,
-            12.5, 12.72, 13.01, 13.14, 13.23, 13.69, 13.82, 13.93
-          ]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "text": "Y que además va a ser muy anticipativo de lo que va a venir después para el personaje, ¿no? Para el tratamiento visual.",
-          "starts": [
-            15.06, 15.14, 15.25, 15.5, 15.57, 15.7, 15.77, 17.85, 18.95, 19.02,
-            19.11, 19.22, 19.3, 19.36, 19.59, 19.93, 20.06, 20.12, 20.63, 20.83,
-            20.96, 21.05, 21.42
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:9994",
-      "clip": "raton-rodrigo-sotano",
-      "startsAtSeconds": 6137,
-      "loudness": "758776686657988888898788561224998877786767887798367877167887867789788388779767877578877888887656659998874889999875300000007898777666788765698685678978877668766688978799887567876669576885869888898778787984210666541",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "El Sherlock Holmes canónico.",
-          "starts": [0.02, 0.16, 0.56, 1.07]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "Claro, porque",
-          "starts": [2.97, 3.14]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Lo interesante es que no es que sea Sherlock hecho rata, sino que es la rata que vive debajo, en el sótano de Sherlock Holmes.",
-          "starts": [
-            3.3, 3.37, 3.76, 3.85, 3.99, 4.29, 4.4, 4.51, 4.92, 5.49, 5.74,
-            6.07, 6.32, 6.4, 6.5, 6.66, 6.91, 7.19, 7.9, 8.37, 8.45, 8.57, 9.1,
-            9.29, 9.76
-          ]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "Nuestro Basil sería el sosias de Sherlock, pero es que Sherlock Holmes existe. Sherlock Holmes y Watson viven en el piso de arriba.",
-          "starts": [
-            14.56, 15.01, 15.32, 15.8, 16.11, 16.42, 16.5, 16.94, 17.02, 17.1,
-            17.2, 17.46, 17.73, 18.2, 18.52, 18.81, 18.89, 19.25, 19.46, 19.55,
-            19.65, 19.93, 19.99
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:9994",
-      "clip": "raton-cansado-puente",
-      "startsAtSeconds": 6208,
-      "loudness": "8888888868899748788974107729984006895988753341120677510000669878899998788858888814779797686788888737765778698898756767896222668799958788978667875554796888862199989899897776797550",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "text": "Me ha pasado algo extraordinario, extraordinario. Pero algo impresionante. Fijaos, sabéis que yo",
-          "starts": [
-            0.02, 0.08, 0.14, 0.32, 0.74, 1.49, 2.41, 2.7, 3.46, 4.88, 6.16,
-            6.4, 6.5
-          ]
-        },
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "Tengo una disputa con un puente, el puente de San Pablo, en Cuenca, que es: yo tengo mucho vértigo, entonces quiero pasarlo, necesito pasarlo, pero tengo vértigo, con lo cual son dos cosas.",
-          "starts": [
-            6.58, 6.77, 7.33, 7.71, 8.18, 8.3, 8.73, 8.85, 8.96, 9.08, 9.21,
-            9.41, 9.51, 9.82, 9.98, 10.27, 10.38, 10.51, 10.76, 11.11, 11.39,
-            11.58, 12.4, 12.67, 13.11, 13.36, 13.6, 13.93, 14.03, 14.1, 14.75,
-            15.22, 15.29
-          ]
-        },
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "Pero te estás peleando con un puente, ¿no?",
-          "starts": [15.81, 16.03, 16.1, 16.32, 16.65, 16.75, 16.87, 17.21]
-        }
-      ]
-    },
-    {
-      "title": "movie:9994",
-      "clip": "raton-cansado-ojos",
-      "startsAtSeconds": 6251,
-      "loudness": "748998798778789887965575134786555555568978979672957978877786238925401689888789588867551231788836144045867400005688993762000000",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "text": "Te hace un perrete. O sea,",
-          "starts": [4.99, 5.05, 5.15, 5.27, 5.68, 5.74]
-        },
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "Si cierras los ojos, aparece un perrete en tu cuerpo.",
-          "starts": [6.85, 6.98, 7.17, 7.29, 7.48, 7.74, 7.84, 8.16, 8.22, 8.31]
-        },
-        {
-          "host": "javier-cansado",
-          "text": "Y entonces escucho: «¡No sea loca!».",
-          "starts": [9.01, 9.07, 10.07, 11.04, 11.14, 11.35]
-        }
-      ]
-    },
-    {
-      "title": "movie:9994",
-      "context": "Una señora en el puente de Cuenca",
-      "clip": "raton-cansado-nieta",
-      "startsAtSeconds": 6305,
-      "loudness": "889899985007776544878984137558967987777577987797854887878211027282883377537457686575665669885985799689454433233079899786867896722536875586852066888868763588888654885885400000028765567896645668626674888985100008888850000031",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "La señora se vuelve y me dice: «Cansadito». Qué cariño. «Cansadito», dice, «tú trabajas», bueno, trabajar es un eufemismo, «tú sales en Todopoderosos». Digo: «Sí, sí». Dice: «¿Vais a hablar de Sherlock Holmes?». Digo: «Sí». Dice: «Pues es que Arthur Conan Doyle es mi abuelo».",
-          "starts": [
-            0.02, 0.08, 0.33, 0.49, 1.1, 1.17, 1.31, 1.76, 3.88, 3.98, 5.27,
-            6.21, 6.51, 7.22, 7.93, 8.65, 8.96, 9.06, 9.13, 11.26, 11.36, 11.78,
-            11.92, 13.2, 13.52, 13.71, 14.19, 14.36, 14.54, 14.6, 15.41, 15.94,
-            16.42, 17.81, 18.05, 18.53, 18.71, 18.9, 19.01, 19.43, 19.94, 20.44,
-            20.95, 21.07, 21.17
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:9994",
-      "context": "Los manuscritos que la señora guarda en Cuenca",
-      "clip": "raton-cansado-marzo",
-      "startsAtSeconds": 6429,
-      "loudness": "6673611676999986666555798331345466545567888777759748887777547778772857676652158665755982964845568977769876878888888887766665556564555454569977998999998989879888897978999979877988889975642",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "«Estos escritos tienen un valor enorme». Dice: «No, es que, como ya te he dicho antes, nos reunimos y lo leemos el trece de marzo». Y digo yo: «¿Pero por qué?». Dice: «No lo sé».",
-          "starts": [
-            0.02, 0.35, 0.67, 0.78, 0.86, 1.06, 2.87, 3.0, 3.06, 3.17, 3.73,
-            3.95, 4.07, 4.18, 4.25, 4.55, 5.09, 5.33, 5.97, 6.03, 6.16, 6.5,
-            6.74, 6.98, 7.07, 7.77, 7.85, 8.03, 8.12, 8.3, 8.47, 8.81, 9.56,
-            9.7, 9.83
-          ]
-        },
-        {
-          "host": "javier-cansado",
-          "text": "Claro, porque son costumbres y al final no se sabe ni de dónde viene.",
-          "starts": [
-            15.75, 15.84, 15.94, 16.1, 16.68, 16.92, 17.02, 17.22, 17.33, 17.44,
-            17.64, 17.76, 17.84, 18.06
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:9994",
-      "clip": "raton-arturo-selfie",
-      "startsAtSeconds": 6468,
-      "loudness": "774348999989879795778777998777778988875798888999988778837269987877676887667577587867686797741000897789756877987777766875476665788778846673110",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "Los policianos están como locos.",
-          "starts": [0.02, 0.66, 1.41, 1.75, 1.95]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "En lo que tú cuentas se percibe la loma de la verdad.",
-          "starts": [
-            2.93, 2.99, 3.06, 3.14, 3.26, 3.57, 3.64, 4.49, 4.65, 4.91, 5.01,
-            5.13
-          ]
-        },
-        {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "Es tan verdad que por eso te pido el selfie, no por otra cosa.",
-          "starts": [
-            5.85, 5.99, 6.26, 6.55, 6.65, 6.77, 6.98, 7.13, 7.45, 7.55, 8.22,
-            8.4, 8.55, 8.74
-          ]
-        },
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "Oye, 2011, vamos a ir dándole un poco de vidilla a esto.",
-          "starts": [
-            9.62, 9.83, 10.51, 10.77, 11.82, 12.05, 12.47, 12.54, 12.75, 12.96,
-            13.18, 13.25
+            44.59, 44.72, 44.79, 45.03, 45.09, 45.35, 46.14, 46.39, 46.53,
+            46.88, 47.25, 47.61, 47.98, 48.13, 48.23, 48.4, 48.49, 48.74, 49.16,
+            49.33, 49.51, 49.68, 50.15, 50.66, 50.74, 50.8, 50.97, 51.16, 51.4,
+            51.84, 51.99, 52.55, 52.72, 53.06, 54.8, 54.89, 55.25, 55.51, 55.86,
+            56.41, 56.57, 56.72, 56.92, 57.09, 57.43, 57.65, 58.26, 58.4, 58.81,
+            59.58, 59.69, 59.92, 59.98, 60.46, 60.88, 61.09, 61.17, 61.27,
+            61.34, 61.55, 61.95, 62.06, 62.37, 62.44, 62.62, 63.05, 63.17,
+            63.25, 63.67, 64.15, 64.44, 64.73, 65.01, 65.55, 65.67, 66.49,
+            66.65, 67.65, 67.74, 68.2, 68.36, 68.51, 68.72, 68.94, 69.05, 69.62,
+            70.19, 70.42, 71.01, 71.18, 71.98, 72.18, 72.47, 72.88, 73.07,
+            73.23, 73.3, 73.47, 73.79, 74.04, 74.77, 74.87, 75.03
           ]
         }
       ]
     },
     {
       "title": "movie:10528",
-      "clip": "ritchie-rodrigo-macarra",
-      "startsAtSeconds": 6559,
-      "loudness": "987698988867779979887778758689978788868889754175648898997799869687889976675216888886563877756757867777586576542098667999888899988898898888876567676868868797868975562557887573333332996653",
+      "context": "El estilo de Guy Ritchie y la pelea de boxeo en Sherlock Holmes",
+      "clip": "sherlock-holmes-6523-6578",
+      "startsAtSeconds": 6523,
+      "loudness": "989769957486687778887987898758568767577686326857545300789979879788887776469889886650110499787787898420068758899898958879889876868876354678799889875778778897567755562434424454988889998766476558631047889999868788895577788899898678878697777765554444303668887765777777699898884988786774659988876789797611110687555446775877776667679776678758877765777666677767771220697899998689797887778996987778875859997868887888965407564889899679987978788997577421779987656487775674776777758556654109866799988789998889888887886556766584785879776886455254788667333332399665",
       "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "¿Qué os parece esta versión? ¿Qué os parece Robert Downey? Bueno, ¿qué os parecen estas dos películas?",
+          "starts": [
+            0.02, 0.1, 0.16, 0.81, 1.08, 1.38, 1.45, 1.52, 1.82, 2.08, 3.17,
+            3.34, 3.41, 3.48, 3.82, 4.48, 4.66
+          ]
+        },
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Cuando explica todo su razonamiento deductivo con ese montaje hiperrápido, que anticipa dónde va a recibir los golpes en la pelea de boxeo, la parte más macarra, la más puramente Ritchie, es maravillosa, porque además es un macarra con una enorme clase y destila cine por los cuatro costados.",
+          "text": "A mí me gustan mucho las pelis de Guy Ritchie. De hecho, creo que lo que menos me gusta es lo que tiene que ver con Joel Silver en el fondo, esa obsesión de acabar la película en la cima de algún sitio. Que es como acabarla como Transformers. O esa pelea que tiene en un momento dado en unas atarazanas o algo parecido, con un barco en construcción, y que se convierte en una máquina de cine gigante con peleas máximas. Pero precisamente cuando explica todo su razonamiento deductivo con ese montaje hiperrápido, que anticipa dónde va a recibir los golpes en la pelea de boxeo, la parte más macarra, la más puramente Ritchie, es maravillosa porque además es un macarra con una enorme clase y destila cine por los cuatro costados.",
           "starts": [
-            0.02, 0.2, 0.53, 0.72, 0.89, 1.44, 1.97, 2.11, 2.35, 3.15, 3.94,
-            4.61, 5.26, 5.46, 5.52, 5.58, 5.88, 6.13, 6.5, 6.56, 6.64, 6.93,
-            6.99, 7.76, 7.86, 8.01, 8.5, 8.84, 9.19, 9.45, 10.33, 11.21, 11.41,
-            11.99, 12.19, 12.43, 12.55, 12.65, 13.09, 13.2, 13.34, 13.65, 14.25,
-            14.68, 15.12, 16.27, 16.52, 16.68, 16.98
+            5.43, 5.51, 5.62, 5.75, 6.04, 6.25, 6.39, 7.37, 7.63, 7.89, 8.77,
+            8.84, 9.02, 9.24, 9.44, 10.7, 10.84, 11.16, 11.32, 11.77, 11.89,
+            11.96, 12.05, 12.16, 12.23, 12.37, 12.55, 12.71, 13.02, 13.11,
+            13.22, 13.56, 14.0, 14.46, 14.52, 14.91, 15.01, 15.47, 15.56, 15.63,
+            15.89, 15.95, 16.18, 17.43, 17.5, 17.59, 17.76, 18.12, 18.4, 20.58,
+            21.69, 21.85, 22.6, 22.69, 22.85, 22.94, 23.0, 23.28, 25.71, 25.78,
+            26.03, 26.8, 26.86, 27.0, 27.47, 27.6, 27.7, 27.93, 27.99, 28.7,
+            28.78, 28.88, 29.03, 30.36, 30.98, 31.21, 32.34, 32.43, 32.96,
+            33.74, 34.16, 34.83, 36.06, 36.22, 36.71, 36.89, 37.22, 37.41,
+            37.58, 38.13, 38.66, 38.8, 39.04, 39.84, 40.63, 41.3, 41.95, 42.15,
+            42.21, 42.27, 42.57, 42.82, 43.19, 43.25, 43.33, 43.62, 43.68,
+            44.45, 44.55, 44.7, 45.19, 45.53, 45.88, 46.14, 47.02, 47.9, 48.1,
+            48.68, 48.88, 49.12, 49.24, 49.34, 49.78, 49.89, 50.03, 50.34,
+            50.94, 51.38, 51.81, 52.96, 53.21, 53.37, 53.67
           ]
         }
       ]
     },
     {
-      "title": "movie:10528",
-      "context": "El Holmes de los relatos",
-      "clip": "ritchie-rodrigo-bufanda",
-      "startsAtSeconds": 6604,
-      "loudness": "77667988987766547889989789765678887799897888567889994978888467574777866766789871220098997665566877687788879888788987882221498463",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Boxeador, practicante de baritsu, maestro de esgrima, creo recordar, hacía perrerías con su bufanda usándola como arma. Todo eso es descrito así, y también se le describe en la película como un maestro del disfraz.",
-          "starts": [
-            0.02, 1.58, 2.04, 2.11, 2.71, 3.05, 3.31, 3.99, 4.46, 5.1, 5.43,
-            5.94, 6.05, 6.3, 6.8, 7.24, 7.56, 8.38, 8.67, 8.85, 8.94, 9.34,
-            9.62, 9.69, 9.94, 10.06, 10.17, 10.4, 10.47, 10.54, 10.76, 10.94,
-            11.0, 11.33, 11.44
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:10528",
-      "clip": "ritchie-arturo-novelas",
+      "title": "movie:58574",
+      "context": "El Sherlock de Guy Ritchie y los conocimientos del detective en los relatos",
+      "clip": "sherlock-holmes-a-game-of-shadows-6628-6705",
       "startsAtSeconds": 6627,
-      "loudness": "7888778986657887971158885698998977761006978989888476888696887577887973448727796684897899323777779988889875765669777897210859976674985667766478767921008743",
+      "loudness": "788867888665787787115888569898897666100596898987847677869677646788796244762779568488679921267777888888987576566977789611085887657398566666647766792100897887798858677757768977878789988899688979767668885977759877777699877766764399997789789767787997611178999886777300366988752098986578748538859889797664406486779958882011088889898788298668868888977776899887589689777766556789897884988566566667566656479598765989996656654999898867498853287888977797788667777787887594998740100587787888500498579857878468889573666667762011066659955775898787757756777566567655656576698885775877887687876666757667566576677666876677654322087758878738878777536699761110000899777998799877976799898877558798577898510058689888877688999999988887278749887899972654285546766889978788899867777753543578998977520",
       "lines": [
         {
           "host": "arturo-gonzalez-campos",
           "main": true,
-          "text": "Es verdad que estas películas se criticaron mucho. Fíjate, es darle la vuelta, ¿no? Por no parecerse a Sherlock Holmes, cuando es seguramente de las que más se parece a las novelas. Incluso en detalles, como que la habitación de Sherlock es un auténtico caos, es un desastre.",
+          "text": "Es verdad que estas películas se criticaron mucho, fíjate, es darle la vuelta, ¿no?, por no parecerse a Sherlock Holmes, cuando es seguramente de las que más se parece a las novelas. Incluso en detalles, como que la habitación de Sherlock es un auténtico caos, es un desastre, que es algo que sí refleja la novela, ¿no?",
           "starts": [
             0.02, 0.14, 0.33, 0.4, 0.58, 0.88, 0.96, 1.44, 1.97, 2.45, 2.6,
             2.88, 3.03, 3.41, 3.95, 4.13, 4.36, 5.08, 5.15, 5.51, 5.82, 6.06,
             6.22, 7.18, 7.27, 7.44, 7.56, 7.84, 7.95, 8.23, 8.29, 8.47, 9.09,
             9.41, 9.49, 9.86, 10.08, 10.22, 10.55, 11.29, 11.38, 12.1, 12.31,
-            12.39, 12.9, 13.29, 13.44, 14.1
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:10528",
-      "context": "Un diálogo de la primera novela",
-      "clip": "ritchie-juan-tierra",
-      "startsAtSeconds": 6728,
-      "loudness": "898687787899865686874477633777776007772676889859886898820177667677458679996768787798315200987656668776888876786798799841587888886668978887760000010",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "text": "Hay una escena en esa novela en la que dice:",
-          "starts": [0.02, 0.15, 0.26, 0.63, 0.74, 0.94, 1.56, 1.65, 1.74, 1.91]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "«¿Que me dice usted que la Tierra es redonda, gira alrededor del sol?». Y dice Watson: «Sí, claro, lo sabe todo el mundo». Dice: «Bueno, pues yo no lo sabía, y probablemente mañana lo habré olvidado».",
-          "starts": [
-            4.09, 4.18, 4.3, 4.49, 4.77, 4.9, 5.04, 6.2, 6.33, 6.93, 7.3, 7.89,
-            8.03, 9.0, 9.09, 9.27, 9.54, 9.66, 9.87, 9.96, 10.12, 10.24, 10.3,
-            10.58, 10.8, 10.95, 11.08, 11.15, 11.26, 11.34, 12.13, 12.2, 12.71,
-            13.17, 13.27, 13.5
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:10528",
-      "context": "Por qué Holmes no quiere saber de todo",
-      "clip": "ritchie-arturo-cerebro",
-      "startsAtSeconds": 6745,
-      "loudness": "28886998478867765364687867698857577838777788983007688677887983941006879478773667675856555989766789866699856675898428899989978877888898977787768987998877726798878740",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "Su argumento es:",
-          "starts": [0.02, 0.15, 0.61]
-        },
-        {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "El cerebro es limitado y tengo que elegir muy bien qué cosas le meto a la cabeza. Y en este caso, a mí lo que me interesa es la calle, es el día a día, son los crímenes, son las personas.",
-          "starts": [
-            1.76, 1.96, 2.36, 2.46, 3.1, 3.25, 3.6, 3.81, 4.14, 4.36, 4.89,
-            4.99, 5.37, 5.45, 5.7, 5.76, 5.86, 6.72, 6.89, 7.0, 7.27, 7.65,
-            7.71, 7.8, 7.88, 7.95, 8.02, 8.36, 8.76, 8.86, 9.19, 9.32, 9.43,
-            9.54, 9.61, 9.85, 9.98, 10.1, 10.55, 10.68, 10.8
+            12.39, 12.9, 13.29, 13.44, 14.1, 14.96, 15.18, 15.33, 15.53, 15.63,
+            15.92, 16.7, 16.91, 17.31
           ]
         },
         {
           "host": "rodrigo-cortes",
-          "text": "Puede saber todo sobre la higiene, sobre elaboraciones de tabaco, sobre pisadas.",
+          "main": true,
+          "text": "De hecho, muchas veces hablamos de Sherlock como un ser omnisciente que tiene toda la cultura posible del mundo almacenada en su cabeza y Sherlock no es descrito así.",
           "starts": [
-            11.47, 11.66, 12.04, 12.29, 12.47, 12.67, 12.76, 13.5, 14.03, 14.1,
-            14.82, 15.37
+            17.45, 17.51, 17.67, 17.9, 18.11, 18.42, 18.8, 19.18, 19.46, 19.67,
+            20.07, 20.95, 21.06, 21.31, 21.59, 22.54, 23.02, 23.35, 23.43,
+            23.64, 24.03, 24.09, 24.22, 25.04, 25.2, 25.36, 25.49, 25.57, 25.9
           ]
-        }
-      ]
-    },
-    {
-      "title": "movie:58574",
-      "clip": "sombras-rodrigo-omnisciente",
-      "startsAtSeconds": 6645,
-      "loudness": "77897888986886877666779587676787874778887776666529969976987887776899571110889798667660014689776308989752786875388997999776540464631",
-      "lines": [
+        },
+        {
+          "host": null,
+          "text": "Jamás.",
+          "starts": [26.52]
+        },
         {
           "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Muchas veces hablamos de Sherlock como un ser omnisciente que tiene toda la cultura posible del mundo almacenada en su cabeza, y Sherlock no es descrito así jamás. Tiene conocimientos que le pueden ser útiles.",
+          "text": "Tiene conocimientos que le pueden ser útiles en criminalística, muchas veces no demasiado sistematizados, más bien caóticos, sobre anatomía, sobre medicina, absolutamente nada sobre política o muy poco, sobre filosofía o muy poco. Hay cosas elementales que cualquier persona con un mínimo de cultura general conocería que Sherlock no conoce, porque todos los conocimientos que a él le interesan están enfocados a la resolución de crímenes. Por lo tanto, él sabrá exactamente lo que pasó en 1785 con un asesinato determinado y con qué detalles fue resuelto. Pero por eso digo que no me parece que ni siquiera sea una puesta al día enormemente revolucionaria.",
           "starts": [
-            0.02, 0.25, 0.46, 0.77, 1.15, 1.53, 1.81, 2.02, 2.42, 3.3, 3.41,
-            3.66, 3.94, 4.89, 5.37, 5.7, 5.78, 5.99, 6.38, 6.44, 6.57, 7.39,
-            7.55, 7.71, 7.84, 7.92, 8.25, 8.87, 9.74, 9.94, 11.06, 11.15, 11.27,
-            11.55, 11.71
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:58574",
-      "clip": "sombras-juan-polvo",
-      "startsAtSeconds": 6788,
-      "loudness": "78678888888511004766898178899974288987985988599497885215989837975998867758988599868858898766888888989958777788477778877787777678731996567776557544431",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "A la señora Hudson le prohíbe que limpie el polvo en su despacho, porque en función de la cantidad de polvo que haya acumulada delante de un determinado documento, sabe, conoce la antigüedad de ese caso y de las notas sobre ese caso.",
-          "starts": [
-            0.02, 0.12, 0.21, 0.55, 1.94, 2.43, 3.26, 3.37, 3.89, 4.03, 4.35,
-            4.42, 4.59, 5.56, 5.85, 6.0, 6.75, 6.84, 6.96, 7.55, 7.67, 8.14,
-            8.25, 8.37, 9.03, 9.38, 9.44, 9.55, 10.13, 10.64, 11.02, 11.52,
-            11.62, 12.26, 12.32, 12.5, 13.13, 13.24, 13.3, 13.47, 13.73, 13.91,
-            14.09
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:58574",
-      "context": "El cuarto de Sherlock",
-      "clip": "sombras-arturo-cochiquera",
-      "startsAtSeconds": 6804,
-      "loudness": "6798989699685977877889976999767798888898768799994276658987660677798787767898987542",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "El cuarto de Sherlock.",
-          "starts": [0.02, 0.1, 0.4, 0.97]
-        },
-        {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "En las novelas es una cochiquera lo que tiene ese hombre ahí, y sin embargo lo tenemos como el inglés atildado.",
-          "starts": [
-            1.55, 1.7, 1.87, 2.35, 2.53, 2.78, 3.39, 3.49, 3.59, 4.03, 4.22,
-            4.51, 5.01, 5.08, 5.19, 5.79, 6.09, 6.4, 6.58, 6.66, 7.09
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:58574",
-      "context": "Moriarty, que apenas sale en los relatos",
-      "clip": "sombras-arturo-nemesis",
-      "startsAtSeconds": 6852,
-      "loudness": "767989998766747878995638979887753666899668616674688887886888789975688858757766448764697764257665885667971300099976676699877876564766766658778476410689988687769887600453521",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "text": "Ha sido el cine el que ha convertido a Moriarty, y ahora la televisión, ¿no? Tres veces aparece Moriarty.",
-          "starts": [
-            0.02, 0.1, 0.34, 0.43, 0.68, 0.9, 0.98, 1.04, 1.53, 1.59, 2.26,
-            2.63, 2.87, 2.95, 3.57, 3.67, 3.81, 4.41, 4.69
+            27.39, 27.59, 28.71, 28.8, 28.92, 29.2, 29.36, 30.2, 30.34, 32.06,
+            32.47, 33.41, 33.88, 34.32, 35.13, 35.32, 35.45, 36.06, 36.39, 37.2,
+            37.44, 38.47, 39.2, 39.39, 39.63, 40.18, 40.25, 40.42, 41.02, 41.26,
+            42.07, 42.4, 42.62, 43.33, 43.43, 43.76, 44.35, 44.44, 44.71, 45.1,
+            45.25, 45.37, 45.73, 45.87, 47.31, 48.35, 49.0, 49.13, 49.57, 49.77,
+            51.73, 51.96, 52.22, 52.31, 52.73, 52.84, 52.9, 52.96, 53.02, 53.48,
+            53.7, 54.36, 54.8, 54.96, 55.59, 55.78, 56.33, 56.43, 56.5, 56.73,
+            56.8, 57.08, 57.62, 57.69, 57.79, 58.09, 58.21, 59.39, 59.46, 59.54,
+            60.08, 61.33, 61.44, 61.64, 61.79, 62.23, 63.18, 64.52, 64.85,
+            64.98, 65.14, 65.32, 65.42, 65.55, 65.63, 65.88, 66.04, 66.18, 66.6,
+            66.74, 67.35, 67.97, 68.14, 69.1, 69.59
           ]
         },
         {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "El que lo ha convertido en la némesis ha sido el cine, ¿no? Porque el cine a lo mejor sí necesita un nombre para un villano, ¿no? E incluso un rostro.",
-          "starts": [
-            5.54, 5.61, 5.65, 5.69, 5.75, 6.3, 6.44, 6.56, 7.71, 7.82, 8.22,
-            8.35, 8.67, 8.78, 8.96, 9.03, 9.23, 9.32, 9.4, 9.53, 9.7, 10.9,
-            11.08, 11.39, 11.56, 11.69, 12.16, 12.75, 13.34, 13.73, 13.96
-          ]
+          "host": null,
+          "text": "Un aggiornamiento, diría.",
+          "starts": [70.26, 70.63, 71.0]
         },
         {
-          "host": "arturo-gonzalez-campos",
-          "text": "¿No? Que es algo que también se ha potenciado mucho.",
+          "host": "rodrigo-cortes",
+          "text": "Lo que es, es una película estupenda, con verdadero pulso, muy vibrante y con mucha clase.",
           "starts": [
-            14.31, 14.72, 14.79, 14.88, 15.03, 15.12, 15.33, 15.42, 15.48, 15.97
+            71.25, 71.44, 71.88, 72.11, 72.22, 72.37, 72.94, 73.6, 73.85, 74.26,
+            74.68, 75.07, 75.74, 76.13, 76.53, 76.73
           ]
         }
       ]
     },
     {
       "title": "show:19885",
-      "context": "La banda sonora",
-      "clip": "sherlock-juan-buzuki",
-      "startsAtSeconds": 6918,
-      "loudness": "8889989987221187898889898888678876788479958999999953799897898989887669989996889777874959686877737987876887666778310588787747778558987988876761000",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "text": "«The Game Is On», que es el segundo tema de este disco, es impresionante.",
-          "starts": [
-            0.02, 0.12, 0.21, 0.5, 1.39, 1.48, 1.62, 1.83, 2.25, 2.56, 2.79,
-            3.02, 3.47, 3.93
-          ]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Con ese carillón que resuena una y otra vez, ese buzuki, que es esa especie de guitarra griega que está sonando ahí por debajo, está llena de colores, muy bonita.",
-          "starts": [
-            5.31, 5.45, 5.96, 6.49, 6.63, 7.15, 7.37, 7.46, 7.71, 8.04, 8.45,
-            8.86, 8.97, 9.11, 9.45, 9.75, 9.81, 10.22, 10.59, 10.66, 10.8,
-            11.53, 11.75, 12.41, 12.71, 12.94, 13.1, 13.18, 13.53, 13.65
-          ]
-        }
-      ]
-    },
-    {
-      "title": "show:19885",
-      "clip": "sherlock-rodrigo-watson",
+      "context": "Martin Freeman como Watson y el duelo por Sherlock",
+      "clip": "sherlock-7001-7064",
       "startsAtSeconds": 7000,
-      "loudness": "899787867397866589886587686688875567766887863010006998756577998864557688877887877897787576599897878899876689688997586868888678873777877698982111048999775378766655666655",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "text": "Y Watson, Martin Freeman,",
-          "starts": [0.02, 0.13, 0.56, 0.91]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Es uno de los Watsons más maravillosos de todas las adaptaciones. Martin Freeman, dotándolo de una humanidad muy particular, también inteligencia, también una enorme paciencia.",
-          "starts": [
-            1.44, 1.6, 1.76, 1.83, 2.18, 2.73, 3.37, 5.6, 5.73, 6.04, 6.37,
-            7.13, 7.47, 7.79, 8.32, 8.38, 9.13, 9.94, 10.15, 10.86, 11.09,
-            11.81, 12.03, 12.25, 12.64
-          ]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "En ese sentido tiene mucho que ver con House, a su manera.",
-          "starts": [
-            13.21, 13.28, 13.42, 13.74, 14.56, 14.78, 14.86, 14.98, 15.29,
-            15.65, 15.71, 15.85
-          ]
-        }
-      ]
-    },
-    {
-      "title": "show:19885",
-      "context": "Encariñarse con el protagonista",
-      "clip": "sherlock-cansado-capitulos",
-      "startsAtSeconds": 7069,
-      "loudness": "65765666689687988877889985676789689889877996766867885796857677567776100058867787888986345779776773047765558998578988788987713443333100678786788999987879888969688398859978196797697622",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "A un Sherlock muy robot, ¿no? Muy, muy, muy.",
-          "starts": [0.02, 0.08, 0.14, 0.5, 0.79, 1.13, 1.31, 1.51, 1.75]
-        },
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "Tres capítulos en decir: «Vale, vale, o sea, qué bien lo hace, qué magnífico». Pero hasta que no pasan tres capítulos dices: «A ver si lo cambian».",
-          "starts": [
-            3.49, 5.23, 5.81, 5.9, 6.37, 7.32, 7.51, 7.57, 7.72, 8.2, 8.43,
-            8.53, 8.77, 8.95, 9.47, 11.03, 11.09, 11.16, 11.25, 11.46, 11.58,
-            12.03, 13.41, 13.47, 13.53, 13.65, 13.72
-          ]
-        },
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "Pero es como Rodrigo, ¿no? Lo decía, que está muy cerca del doctor House, ¿no? En ese sentido.",
-          "starts": [
-            14.07, 14.13, 14.2, 14.43, 14.8, 15.08, 15.26, 15.61, 16.06, 16.25,
-            16.38, 16.7, 16.91, 17.24, 17.67, 17.82, 17.91, 18.08
-          ]
-        }
-      ]
-    },
-    {
-      "title": "show:19885",
-      "context": "Un Sherlock Holmes que no se llama Sherlock Holmes",
-      "clip": "sherlock-juan-rosa",
-      "startsAtSeconds": 7113,
-      "loudness": "97876259995089887764008999888658897820289888778644530046300079820189758888779999873788588888676848766654410078567898754600001289897899998778986146616509698767585010678778998879697788878763000",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "text": "Voy a citar mi Sherlock Holmes favorito, que no se llama Sherlock Holmes, ¿vale?",
-          "starts": [
-            0.02, 0.08, 0.14, 2.23, 2.36, 2.67, 3.05, 3.88, 3.98, 4.15, 4.29,
-            4.5, 4.75, 5.61
-          ]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Y una de mis adaptaciones favoritas del personaje a la gran pantalla, que es «El nombre de la rosa». Con ese Guillermo de Baskerville, que es un obvio homenaje desde la novela de Umberto Eco.",
-          "starts": [
-            6.59, 7.55, 7.75, 7.82, 8.03, 8.63, 9.14, 9.23, 9.79, 9.9, 10.01,
-            10.18, 10.79, 10.91, 11.11, 11.28, 11.52, 11.62, 11.76, 12.62,
-            12.77, 12.97, 13.55, 13.61, 14.41, 14.52, 14.79, 15.1, 15.45, 16.46,
-            16.68, 16.83, 17.12, 17.34, 17.55
-          ]
-        },
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "La película es de Annaud, ¿no?",
-          "starts": [17.77, 17.86, 18.11, 18.2, 18.38, 18.55]
-        }
-      ]
-    },
-    {
-      "title": "show:19885",
-      "context": "«Sin pistas», su versión favorita",
-      "clip": "sherlock-rodrigo-deliciosa",
-      "startsAtSeconds": 7199,
-      "loudness": "88899667664279998766675411069699877876487757788777841686575688867887789954111100556467869898958899938786846447686888774998699988787788689888764437878888656574368999985988887530",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "Me lo he ganado solito. Solito me lo he ganado.",
-          "starts": [0.02, 0.1, 0.19, 0.26, 0.55, 1.24, 1.83, 1.93, 2.0, 2.07]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "Ya que he mencionado «Sin pistas»,",
-          "starts": [2.8, 2.92, 3.2, 3.26, 3.63, 3.86]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Es una película a la que tengo particular cariño, pero es una de esas películas a las que no les cabe otro adjetivo, tan cursi, que «deliciosa». Pero es deliciosa, es una delicia.",
-          "starts": [
-            4.18, 4.28, 4.37, 4.62, 4.68, 4.75, 4.87, 5.33, 5.86, 6.25, 6.33,
-            6.42, 6.56, 6.62, 6.77, 8.44, 8.53, 8.67, 8.77, 8.86, 8.98, 9.15,
-            9.28, 10.0, 10.16, 10.87, 11.51, 12.12, 12.21, 12.69, 13.4, 13.52,
-            13.81
-          ]
-        },
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "Es un descubrimiento cuando la ves.",
-          "starts": [14.35, 14.51, 14.93, 15.36, 15.59, 15.72]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "Pero me gusta muchísimo.",
-          "starts": [16.09, 16.36, 16.48, 16.6]
-        }
-      ]
-    },
-    {
-      "title": "movie:280996",
-      "clip": "holmes-rodrigo-abejas",
-      "startsAtSeconds": 7219,
-      "loudness": "57779986777699999988488776777775774221000789999997664778899876324678877789686875377868477765866543775868867778788799988979788886898988762",
+      "loudness": "899887867397866589886587686688875567766887863010006998756577998864557688877887877897787576599897878899876689688997586868888678873777877698982111048999775378766655667888982000464898657665435576663866766547798777788876677589776312100999789587878999777788788678887730469987997896789886468878789511008686597997948987768779687710210078777766674789788888837574949997666487778777755988867766676651111088887978788678867788687998611100000688768877757848774887677648678889767775666775001100000978678646678988698988798995987866888887789889877775658777566686667532218799877978898999876577500005578888878788776447666899879977576676987666786776899785972389564",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Una película bastante reciente que habla de Holmes en su senectud y entregado a las abejas, que por otro lado es una afición que cultivaba también en los relatos. Sí, era apicultor también en las novelas.",
+          "text": "Watson, Martin Freeman, es uno de los Watson más maravillosos de todas las adaptaciones. Martin Freeman dotándolo de una humanidad muy particular, también inteligencia, también una enorme paciencia. En ese sentido tiene mucho que ver con House a su manera. Del mismo modo que House tiene que ver con Holmes casi en lo fonético, del mismo modo que Watson es Wilson, ese personaje de Wilson y el Watson de la serie tienen algo que ver, como ese que tiene que constantemente perdonar cosas a su compañero, a ese compañero poco empático, que en un momento dado se lo va a quitar de encima, que no va a darse cuenta de cuál es el sufrimiento posible ante, por ejemplo, la desaparición programada de Holmes. Hay un momento, de hecho, maravilloso en la serie en el que Martin Freeman se rompe de una forma muy pequeña, pero muy verdadera, en un sillón, recordando a Sherlock, cuando cree que ha muerto. No sé si lo recordáis. Y es uno de esos momentos de pureza y de verdad actoral, en que alguien está contemplando la pantalla y se puede romper por dentro al darse cuenta de que ha visto un momento de verdad pura.",
           "starts": [
-            0.02, 0.19, 0.59, 1.06, 1.53, 1.61, 1.84, 1.99, 2.41, 2.5, 3.33,
-            4.16, 5.32, 6.88, 6.94, 7.13, 7.65, 8.1, 8.16, 8.3, 8.48, 8.55,
-            8.61, 9.8, 10.02, 10.54, 10.81, 10.91, 11.08, 11.45, 11.57, 11.69,
-            12.21, 12.51, 12.6, 12.73
+            0.13, 0.56, 0.91, 1.44, 1.6, 1.76, 1.83, 2.28, 2.73, 3.37, 5.6,
+            5.73, 6.04, 6.37, 7.13, 7.47, 7.79, 8.32, 8.38, 9.13, 9.94, 10.15,
+            10.86, 11.09, 11.81, 12.03, 12.25, 12.64, 13.21, 13.28, 13.42,
+            13.74, 14.56, 14.78, 14.86, 14.98, 15.29, 15.65, 15.71, 15.85,
+            16.28, 16.38, 16.63, 17.42, 17.56, 18.91, 19.02, 19.11, 19.28,
+            19.42, 19.71, 19.96, 20.04, 20.14, 20.7, 20.78, 21.02, 21.2, 21.31,
+            21.68, 22.03, 23.1, 23.71, 24.25, 24.35, 24.85, 24.91, 25.3, 26.6,
+            26.76, 26.91, 27.22, 27.61, 27.87, 28.04, 28.23, 28.47, 28.66,
+            28.78, 29.61, 29.72, 30.85, 31.55, 32.82, 33.47, 33.67, 34.26,
+            34.32, 34.45, 34.9, 35.23, 35.87, 35.95, 36.03, 36.09, 36.46, 36.64,
+            36.75, 36.83, 36.89, 36.95, 37.26, 37.33, 37.79, 37.91, 38.46,
+            39.39, 39.51, 39.8, 40.18, 40.25, 40.47, 40.59, 40.72, 41.41, 42.95,
+            43.22, 43.32, 43.56, 43.68, 44.69, 45.29, 45.37, 45.72, 45.81,
+            45.87, 46.14, 46.2, 46.33, 46.82, 46.89, 46.97, 48.3, 48.5, 48.65,
+            49.13, 49.37, 49.61, 49.91, 50.2, 50.26, 50.35, 50.58, 50.77, 51.23,
+            51.42, 51.69, 52.04, 52.13, 52.24, 52.57, 52.91, 53.11, 53.31,
+            53.53, 53.69, 53.78, 53.84, 54.15, 54.22, 54.3, 54.43, 54.59, 55.37,
+            55.46, 55.57, 55.69, 55.75, 55.92, 56.27, 56.35, 56.74, 56.82,
+            56.95, 57.21, 58.14, 58.23, 58.33, 58.54, 58.72, 59.23, 60.07,
+            60.52, 60.58, 60.7, 61.07, 61.38, 61.57, 61.99, 62.11, 62.33, 62.42,
+            62.51, 62.59, 62.77, 62.84, 62.9, 63.13, 63.25, 63.51
           ]
         }
       ]
     },
     {
       "title": "movie:280996",
-      "clip": "holmes-rodrigo-madre",
-      "startsAtSeconds": 7259,
-      "loudness": "599888986777889888999979977877788988858887466788874266466656466776567766777766689488877876899777775765736686101110589877568887764758678997877642000000",
+      "context": "Un Sherlock Holmes anciano y apicultor en la película de Bill Condon",
+      "clip": "mr-holmes-7217-7274",
+      "startsAtSeconds": 7217,
+      "loudness": "788988637877798998758856654677798867776998899884887767777657742210007889999976547788998763246788777896768743778684776657664437758687667776887898789797877768878899999898998996278889786771567688889866797722898899899988674534553317887999951186988667866665544267684875669887414217888877666566477776877787888612977641102788997775899989998576778687768876655456787678989855543799898899999989984300109979699677854539887961111267598889997888889898999989888887888999858887566788875266556646456675567656676666689488876876899766675664746376100100188876548876663758567887876632000000",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Llega también a momentos muy pequeñitos, muy delicados y muy emocionantes con esa relación de la madre y el hijo, a la que él ayuda tratando de también desfacer un entuerto. Es una película muy, muy bonita.",
+          "text": "Por ejemplo, Mr. Holmes de Bill Condon, una película bastante reciente que habla de Holmes en su senectud y entregado a las abejas, que por otro lado es una afición que cultivaba también en los relatos. Sí, era apicultor también en las novelas. Y que cultivaba Conan Doyle también, y sobre todo conforme pasó el tiempo.",
           "starts": [
-            0.02, 0.29, 0.87, 1.24, 1.75, 2.29, 2.92, 3.45, 4.32, 4.41, 5.19,
-            6.04, 6.18, 6.38, 6.81, 6.9, 7.16, 7.66, 7.84, 7.96, 8.37, 8.44,
-            8.57, 8.79, 8.86, 9.32, 9.74, 9.82, 10.17, 11.48, 12.89, 13.36,
-            13.44, 13.5, 13.72, 13.92, 14.07
+            0.02, 0.17, 0.81, 1.17, 2.0, 2.09, 2.24, 2.72, 2.89, 3.29, 3.76,
+            4.23, 4.31, 4.54, 4.69, 5.11, 5.2, 6.03, 6.86, 8.02, 9.58, 9.64,
+            9.83, 10.35, 10.8, 10.86, 11.0, 11.18, 11.25, 11.31, 12.5, 12.72,
+            13.24, 13.51, 13.61, 13.78, 14.15, 14.27, 14.39, 14.91, 15.21, 15.3,
+            15.43, 15.83, 15.9, 16.0, 16.33, 16.65, 16.98, 17.55, 17.62, 17.78,
+            18.04, 18.63, 18.85, 18.93
           ]
-        }
-      ]
-    },
-    {
-      "title": "movie:280996",
-      "clip": "holmes-rodrigo-madeja",
-      "startsAtSeconds": 7369,
-      "loudness": "67859984153556688756787899775456300110065677788861000357387899488878878997658768988759989886476888866485987899678798898878768987666742786650",
-      "lines": [
+        },
+        {
+          "host": null,
+          "text": "Y Sherlock. Conan Doyle.",
+          "starts": [19.6, 20.29, 20.97, 21.66]
+        },
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Que se escriben como tienen que escribirse los relatos de misterio, de derecha a izquierda. En lugar de tratar de crear una madeja enorme e ir desenredándola, de lo que parten es de la conclusión, y escriben hacia atrás enredando la madeja.",
+          "text": "¡Ah! Conan Doyle hizo evolucionar a su personaje, lo hizo envejecer, no tanto como en esta película maravillosa de Bill Condon, que ha hecho películas como Candyman 2 o películas como Dioses y monstruos, ¿no?",
           "starts": [
-            0.02, 0.11, 0.19, 0.85, 1.05, 1.25, 1.31, 1.74, 1.89, 2.08, 2.14,
-            2.51, 2.61, 2.88, 2.94, 3.92, 4.08, 4.42, 5.68, 6.03, 6.21, 6.43,
-            6.6, 7.02, 7.56, 7.88, 8.04, 8.51, 8.98, 9.09, 9.2, 9.62, 9.75,
-            9.82, 9.94, 10.82, 11.22, 11.48, 11.6, 11.87, 12.54, 12.82
+            22.34, 22.82, 23.31, 23.79, 24.05, 24.63, 24.69, 24.83, 25.64,
+            25.92, 26.14, 27.53, 27.74, 28.52, 28.68, 28.76, 28.98, 29.27,
+            29.84, 29.92, 30.56, 31.46, 31.53, 31.59, 31.73, 32.05, 32.3, 32.93,
+            33.36, 33.58, 33.96, 34.39, 34.81, 34.87, 35.31
           ]
-        }
-      ]
-    },
-    {
-      "title": "movie:280996",
-      "context": "Arthur Conan Doyle",
-      "clip": "holmes-rodrigo-inmortal",
-      "startsAtSeconds": 7397,
-      "loudness": "9887887967999898758878788888474898767875988888501006789769956735566467789788898889899768865555778778866777787766765761210878898796858788897310789988696467346533",
-      "lines": [
+        },
+        {
+          "host": null,
+          "text": "¿Cómo se llamaba? También con Ian McKellen.",
+          "starts": [35.5, 35.68, 35.81, 36.95, 37.8, 37.94, 38.12]
+        },
         {
           "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Humaniza y dota de mucha más textura y mucho más sentido del detalle a todos estos razonamientos, de una manera que va más allá del puro ingenio. Hay verdadera inteligencia en esa composición, y ha conseguido que su corpus de novelas sea verdaderamente inmortal.",
+          "text": "Y Mr. Holmes con Ian, efectivamente, llega también a momentos muy pequeñitos, muy delicados y muy emocionantes con esa relación de la madre y el hijo, a la que él ayuda tratando de también desfacer un entuerto. Es una película muy bonita.",
           "starts": [
-            0.02, 0.92, 1.22, 2.14, 2.21, 2.53, 2.87, 3.31, 3.37, 3.64, 3.8,
-            4.09, 4.19, 5.15, 5.25, 5.55, 6.09, 6.89, 6.95, 7.05, 7.32, 7.47,
-            7.59, 7.88, 8.28, 8.56, 8.83, 9.36, 9.51, 10.24, 10.78, 10.85,
-            11.01, 12.11, 12.17, 12.23, 12.73, 12.86, 13.12, 13.48, 13.54,
-            14.18, 14.41, 14.92
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:280996",
-      "clip": "holmes-arturo-confesion",
-      "startsAtSeconds": 7418,
-      "loudness": "5799898898788777777889568676649933456667687476547201564320089998427999868766654435958999786999975767788788888886787899988888889998999887767720357899200000103446637667677982738467886765300078317988776728878775558887789766652",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "No había leído ni una sola novela de Sherlock Holmes hasta que dijisteis: «Vamos a hacer Sherlock Holmes». Ni una. Postureo total, diciendo en redes: «Qué ganas de hablar de eso». No me había leído ni una novela. Me las he leído para hacer el programa y certifico lo que dices. Son novelas que te puedes leer y disfrutar ahora mismo.",
-          "starts": [
-            0.02, 0.35, 0.58, 0.91, 1.12, 1.33, 1.67, 2.36, 2.54, 2.93, 3.31,
-            3.53, 3.69, 4.43, 4.66, 4.72, 5.09, 5.53, 6.62, 6.86, 8.17, 8.84,
-            9.52, 9.91, 10.02, 10.37, 10.53, 10.85, 10.92, 11.16, 11.24, 11.51,
-            11.77, 11.95, 12.24, 12.78, 13.12, 13.49, 14.25, 14.31, 14.44, 14.5,
-            16.19, 16.34, 16.54, 16.65, 17.22, 17.3, 17.9, 18.01, 18.15, 18.76,
-            19.22, 19.71, 19.83, 19.98, 20.37, 20.56, 20.64, 21.13, 21.41
+            39.21, 39.3, 39.65, 39.96, 40.2, 40.44, 42.03, 42.3, 42.88, 43.25,
+            43.76, 44.3, 44.93, 45.46, 46.33, 46.42, 47.2, 48.05, 48.19, 48.39,
+            48.82, 48.91, 49.17, 49.67, 49.85, 49.97, 50.38, 50.45, 50.58, 50.8,
+            50.87, 51.33, 51.75, 51.83, 52.18, 53.49, 54.9, 55.37, 55.45, 55.51,
+            55.73, 56.08
           ]
         }
       ]

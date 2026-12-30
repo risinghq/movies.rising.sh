@@ -1,283 +1,252 @@
 {
   "durationSeconds": 7576,
-  "hosts": ["rodrigo-cortes", "juan-gomez-jurado", "javier-cansado"],
+  "hosts": ["arturo-gonzalez-campos", "rodrigo-cortes", "juan-gomez-jurado"],
   "quotes": [
     {
       "title": "movie:609",
-      "clip": "poltergeist-rodrigo-persona",
-      "startsAtSeconds": 2003,
-      "loudness": "5397988999699475478877677878972000178885656663300138981000069869987998640888878778787877866886201646776666777674100",
+      "context": "Por qué en Poltergeist no hay fantasmas sino energía psíquica de Carol Ann",
+      "clip": "poltergeist-1985-2044",
+      "startsAtSeconds": 1985,
+      "loudness": "8989859777877898886749875565547987308978899983010078789978764776389876875100678988887886776530997788887777756898339899888886857847665553354344379877777765566735887776886676599958751212204488988899889665477866566768984000077876655665300132892000038878996888650888878767787776875786400545776656787776332221009998578876585997766789775665556664440000365786656576777651108887598775887788888998898889865587676540589887998876987663379887577877776777667753445785566443486899889998796104888998999858598577778786888686667776898989898897978877884557899978766655533776307637777887875886467746565778886763",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "El poltergeist en realidad está asociado, como decíamos el otro día, a una persona, no a un lugar. Entonces, teóricamente, algo que no sucede en la película, es esto asociado a una niña. En la película sería Carol Anne.",
+          "text": "Hay una escena en la que podríamos decir que puede haber fantasmas, que son esos puntos de luz que atraviesan la sala.",
           "starts": [
-            0.02, 0.21, 0.61, 0.72, 0.98, 1.41, 1.96, 2.16, 2.46, 2.52, 2.78,
-            3.48, 3.57, 3.77, 4.18, 4.26, 4.32, 4.4, 5.15, 6.22, 7.28, 7.45,
-            7.53, 7.61, 7.86, 7.93, 8.04, 8.37, 8.48, 8.57, 8.93, 9.0, 9.06,
-            9.67, 9.73, 9.83, 10.12, 10.38, 10.97
+            0.02, 0.19, 0.39, 0.91, 1.01, 1.08, 1.18, 1.6, 1.86, 1.98, 2.22,
+            2.36, 2.95, 3.03, 3.2, 3.58, 4.06, 4.16, 5.01, 5.11, 6.79, 6.91
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Que salen como de la tele, ¿no?",
+          "starts": [7.58, 7.77, 7.96, 8.21, 8.28, 8.41, 8.7]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Claro. Tengamos en cuenta que desde ese punto de vista teóricamente ortodoxo de la fenomenología, el poltergeist en realidad está asociado a una persona, no a un lugar. Entonces, en la película estaría asociado a una niña, que sería Carol Ann, ¿no?, y fuera expresión de sus psicorragias, de su energía psíquica en un momento muy convulso, muy estresado.",
+          "starts": [
+            9.37, 9.75, 10.02, 10.1, 10.34, 10.45, 10.86, 11.36, 11.66, 11.75,
+            11.97, 12.43, 12.96, 13.04, 13.53, 18.65, 18.84, 19.24, 19.35,
+            19.61, 20.04, 22.11, 22.2, 22.4, 22.81, 22.89, 22.95, 23.03, 23.78,
+            26.49, 26.56, 26.67, 26.94, 27.2, 27.56, 27.63, 27.69, 28.22, 28.75,
+            29.01, 29.23, 29.58, 31.67, 31.76, 32.21, 32.9, 32.97, 34.64, 36.59,
+            36.65, 36.84, 37.58, 38.03, 38.13, 38.46, 38.81, 39.06, 39.69, 39.91
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "¿Psicorragia es energía psíquica?",
+          "starts": [40.58, 41.34, 41.55, 42.16]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Bueno, es como una hemorragia de energía psíquica, ¿no?",
+          "starts": [
+            42.59, 42.94, 43.05, 43.23, 43.39, 44.12, 44.18, 44.58, 45.12
+          ]
+        },
+        {
+          "host": null,
+          "text": "Psicorragia, bien.",
+          "starts": [45.34, 45.94]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Tenemos que acostumbrarnos a estas terminologías pseudocientíficas que, como ectoplasma, por ejemplo, tratan de sonar ciertamente científicas y que fundamentalmente significan lo que tú quieras que signifiquen.",
+          "starts": [
+            46.31, 46.51, 46.58, 47.14, 49.41, 49.62, 50.15, 51.32, 51.39,
+            51.59, 52.22, 52.33, 53.82, 54.12, 54.2, 54.41, 54.6, 55.8, 55.88,
+            56.0, 56.85, 57.26, 57.33, 57.42, 57.56, 57.85, 57.95
           ]
         }
       ]
     },
     {
       "title": "movie:609",
-      "clip": "poltergeist-rodrigo-cocina",
-      "startsAtSeconds": 2204,
-      "loudness": "655676897776569997652099978879876778898574899888888877778767677755666555899997887688862210787750",
+      "context": "De los fenómenos de manual en la cocina al festival hollywoodiense de la película",
+      "clip": "poltergeist-2199-2288",
+      "startsAtSeconds": 2198,
+      "loudness": "689985777787888510000068999777477787862478742798762435761555566488766546898654109887787884677788737589887878875777865767765466553699998787649684210088998899987666430000598787988796898710000000078949788988898799867758897651476778888877873000000498787588757867876661000000877875668887554366668841049867887777876111066788677777776666840007775977887557767877777877888887476899897996889989897553239989699789889976000578899989997756818987275565879987604745441120100899988847037546698787624687640000000497999896505875589865697966510065554423001049887776887764894120777699941577756579887734886210066787778655596676577766777887777556988611000899998500000323987777720889777769677667876787666988987788993000888397887776616539888565444540387666655555656466665686598746699782322109987678877789887875677756686799997332988887878788547879999999987898888455995599899899898786837868889776876776899999866897754",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "La parte divertida, por otro lado, de la película. Cuando de repente se van de la cocina y nada más volver la cámara, de repente, forma de una pirámide, se mueve la taza.",
+          "text": "Se habla de fenómeno poltergeist. Lo es inicialmente muy exagerado, que es la parte divertida por otro lado de la película, cuando de repente se van de la cocina y nada más volver la cámara han formado una pirámide, se mueve la taza, o cuando los investigadores están presumiendo de que en una ocasión lograron con stop motion, con filmación fotograma a fotograma, ver cómo un objeto se movía a lo largo de cuatro o seis horas 20 centímetros en una mesa, el padre se queda mirando, abre la puerta y de repente...",
           "starts": [
-            0.02, 0.1, 0.37, 0.79, 0.89, 1.04, 1.11, 1.17, 1.27, 2.2, 2.43, 2.5,
-            2.78, 3.45, 3.66, 3.74, 3.92, 4.41, 4.48, 4.72, 4.89, 5.15, 5.28,
-            5.69, 5.81, 6.55, 6.83, 6.9, 7.05, 7.61, 7.76, 8.03, 8.15
+            0.02, 0.21, 0.43, 0.5, 0.95, 2.25, 2.52, 2.83, 3.96, 4.19, 5.66,
+            5.73, 5.79, 5.87, 6.14, 6.56, 6.66, 6.81, 6.88, 6.94, 7.04, 7.97,
+            8.2, 8.27, 8.55, 9.22, 9.43, 9.51, 9.69, 10.18, 10.25, 10.49, 10.66,
+            10.92, 11.05, 11.59, 12.13, 12.67, 12.82, 13.38, 13.53, 13.8, 13.92,
+            14.79, 15.76, 16.03, 16.85, 17.56, 17.76, 19.49, 19.6, 19.9, 20.03,
+            20.19, 20.66, 21.15, 21.33, 21.64, 22.28, 22.43, 22.82, 22.98,
+            23.15, 24.48, 24.6, 24.77, 24.88, 25.15, 25.28, 25.6, 25.67, 25.77,
+            26.03, 26.97, 27.6, 27.76, 28.01, 29.58, 29.82, 30.36, 30.42, 30.55,
+            31.33, 31.44, 31.76, 31.89, 32.2, 33.52, 33.73, 33.84, 34.3, 34.39,
+            34.46
           ]
-        }
-      ]
-    },
-    {
-      "title": "movie:609",
-      "clip": "poltergeist-rodrigo-chalet",
-      "startsAtSeconds": 2288,
-      "loudness": "6999989786789740008978777555403110097979879898624884578898995885987778777654766786756566787775000006998689997987764656760000000979987776518865543467200686676798877777788677577852768987645977740",
-      "lines": [
+        },
+        {
+          "host": null,
+          "text": "Hay un jaleo en la cocina de juguetes volando.",
+          "starts": [
+            35.65, 35.78, 35.89, 36.33, 36.41, 36.51, 37.52, 37.7, 38.25
+          ]
+        },
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Es una modernización de la casa encantada. Aunque la casa encantada, como decíamos el otro día, está asociada a un lugar y no a una persona, y el poltergeist a una persona y no a un lugar, pero en un sentido cinematográfico es una modernización de la casa encantada. Y en ese caso es un chalet encantado en el que hay fenómenos maravillosos.",
+          "text": "Esa parte inicial sí que sería más propia de la fenomenología teórica del poltergeist. Hay un momento en el que podríamos hablar de fantasmas, que es cuando vemos esos seres que cruzan la sala de estar. Y luego llega un momento en que eso es un sin Dios, muy divertido, muy hollywoodiense, es una película estupenda, pero claro, ya es otra fenomenología: ese armario, cuando abren la puerta y hay una garganta, la pelota que atraviesa, es una fiesta. Eso sería más parecido a lo que se llama en metapsíquica el aporte, que son teóricamente objetos que se materializan de la nada, piedras, por ejemplo, y luego ya mezclan que si los cadáveres en la piscina, o en la segunda parte que si el cementerio indio.",
           "starts": [
-            0.02, 0.16, 0.26, 1.86, 1.94, 2.05, 2.29, 3.49, 3.76, 3.88, 4.09,
-            4.85, 5.24, 5.3, 5.63, 5.85, 5.96, 6.12, 6.56, 6.62, 6.71, 6.98,
-            7.06, 7.17, 7.26, 7.39, 7.72, 7.82, 7.89, 8.36, 8.42, 8.55, 8.82,
-            8.88, 8.95, 9.06, 9.12, 9.96, 10.37, 10.48, 10.59, 11.06, 12.71,
-            12.88, 13.05, 13.94, 14.0, 14.11, 14.36, 15.17, 15.25, 15.32, 15.49,
-            15.72, 15.82, 15.95, 16.4, 17.0, 17.14, 17.24, 17.37, 17.71, 18.25
+            39.67, 39.9, 40.18, 41.16, 41.78, 41.89, 42.2, 42.48, 43.02, 43.09,
+            43.2, 43.97, 44.67, 44.84, 45.9, 46.06, 46.13, 46.98, 47.07, 47.18,
+            47.29, 47.8, 48.03, 48.1, 49.53, 49.66, 49.76, 50.03, 50.68, 51.02,
+            51.72, 51.82, 52.63, 52.76, 53.06, 53.12, 53.87, 53.97, 54.14,
+            54.31, 54.37, 54.63, 54.69, 54.76, 54.84, 54.94, 55.03, 55.25,
+            55.78, 55.96, 57.0, 57.27, 57.53, 57.64, 57.73, 57.99, 58.91, 59.04,
+            59.23, 59.31, 59.39, 59.54, 60.3, 60.51, 60.99, 61.18, 61.37, 61.46,
+            61.78, 61.86, 61.97, 62.14, 65.2, 65.72, 66.13, 66.22, 66.99, 67.09,
+            67.19, 68.14, 68.27, 68.51, 68.68, 69.63, 69.76, 69.91, 70.09,
+            70.28, 70.4, 70.52, 70.85, 71.18, 71.79, 71.98, 72.67, 73.23, 73.6,
+            73.7, 73.89, 74.57, 74.63, 74.74, 75.0, 75.46, 75.61, 77.18, 77.26,
+            77.44, 77.59, 78.08, 78.18, 78.33, 78.49, 79.08, 79.16, 79.25,
+            79.84, 80.42, 80.49, 80.58, 80.95, 81.22, 81.31, 81.47, 81.67, 82.32
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "No, aquello es un all inclusive: un señor que se empieza a arrancar la cara.",
+          "starts": [
+            82.92, 83.04, 83.27, 83.36, 83.5, 83.65, 84.41, 86.26, 86.69, 86.77,
+            86.85, 87.07, 87.16, 87.44, 87.56
           ]
         }
       ]
     },
     {
       "title": "movie:16372",
-      "context": "Sobre Otra vuelta de tuerca, la novela de Henry James.",
-      "clip": "inocentes-juan-cubos",
-      "startsAtSeconds": 5096,
-      "loudness": "99999497997888676555400007858888987896098954089888889738740121259971000209969977888968740088784867986767610000000",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Ahora con esto lo vamos a llevar hacia la maldad, y le empieza a arrojar cubos y cubos de maldad encima, pero lo brillante de esa historia es su increíble sutileza.",
-          "starts": [
-            0.02, 0.19, 0.37, 0.81, 0.92, 1.15, 1.21, 1.38, 1.6, 1.72, 2.49,
-            2.76, 2.9, 3.24, 3.3, 3.89, 4.49, 4.57, 4.92, 4.98, 5.3, 6.42, 7.34,
-            7.78, 8.21, 8.27, 8.34, 9.05, 9.21, 9.48, 10.03
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:16372",
-      "context": "Sobre el fantasma de Peter Quint.",
-      "clip": "inocentes-rodrigo-bidon",
-      "startsAtSeconds": 5150,
-      "loudness": "9989684976984878656526787476589999711110498587999797898886100887997778840007787888786873765657763036555333120010000",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Ese otro Quint que uno tiene que inventarse. A eso me refiero. Del mismo modo que el tiburón mejor hecho del mundo no puede competir contra el bidón amarillo que de repente emerge en la superficie.",
-          "starts": [
-            0.02, 0.3, 0.61, 0.93, 1.04, 1.22, 1.43, 1.55, 2.13, 2.21, 2.33,
-            2.44, 2.84, 2.93, 3.18, 4.06, 4.17, 4.33, 4.81, 5.07, 5.3, 5.42,
-            6.11, 6.26, 6.58, 7.51, 7.74, 7.87, 8.1, 8.77, 8.87, 8.99, 9.88,
-            10.18, 10.24, 10.33
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:16372",
-      "context": "Sobre lo que un libro deja a la imaginación.",
-      "clip": "inocentes-juan-mitad",
+      "context": "Por qué Suspense de Jack Clayton supera a otras adaptaciones por la vía de la evocación",
+      "clip": "the-innocents-5213-5296",
       "startsAtSeconds": 5213,
-      "loudness": "596997899969988797878978610667988988976674103864987865788988610377768957577886667977689986774128777789731314251468888377766898737632886998779711087999899998888879996873127574776699756110857620",
+      "loudness": "48698689996897879787897860066787888887667410386498786578898861037776895756788666787768997567402877777863131425146788837776689873763288699777871108799889999888887899687212757477669964601085997888977889888934006565563678888658884875867545777777000018727868896767604889877867667642100000009979699821006667788971795868578887788778776877887875420077768600008996787736777656455585100988885799850000099988849986887899987957777776478674657775454100008898998777554871321098777879979897400000578987553555789989987787777976878868876688868466888979974067776799998477787998789687887789998876442000010544555306685320121306899987236989997300000003779895678765545665412565566774776655483254511298877768876575876610005899719999888766676771676555756697877300007897698755759977676515899875679862110586599889997959767799821678765086542874121887534",
       "lines": [
         {
           "host": "juan-gomez-jurado",
           "main": true,
-          "text": "Solo escribo la mitad del libro y la otra mitad está ocurriendo dentro de tu cabeza. Lo que tú aportas a ese libro, tus experiencias, tus vivencias, lo que eres capaz de imaginar sobre Peter Quint, que yo soy capaz de imaginar muchas cosas sobre ese señor, siempre va a ganar, evidentemente, a cualquier imagen que nos pueda mostrar.",
+          "text": "Solo escribo la mitad del libro y la otra mitad está ocurriendo dentro de tu cabeza. Lo que tú aportas a ese libro, tus experiencias, tus vivencias, lo que eres capaz de imaginar sobre Peter Quint, que yo soy capaz de imaginar muchas cosas sobre ese señor, siempre va a ganar, evidentemente, a cualquier imagen que nos pueda mostrar. Y esa es la gran dificultad, la gran penalización del cine a veces en las historias de terror, porque algo tienes que enseñar, antes o después tienes que enseñar algo, ¿no?",
           "starts": [
             0.02, 0.2, 0.42, 0.49, 0.71, 0.78, 1.04, 1.78, 1.9, 2.1, 2.76, 3.02,
             3.5, 3.68, 3.74, 3.83, 4.48, 4.6, 4.72, 4.9, 5.4, 5.46, 5.61, 6.36,
             6.56, 7.27, 7.45, 8.03, 8.2, 8.28, 8.46, 8.71, 8.77, 9.46, 9.71,
             9.99, 10.84, 11.11, 11.22, 11.35, 11.62, 11.84, 12.27, 12.71, 13.42,
             13.67, 13.84, 14.64, 14.9, 14.96, 15.02, 15.26, 15.82, 15.88, 16.23,
-            17.42, 17.53, 17.7, 17.95
+            17.42, 17.53, 17.7, 17.95, 18.61, 18.92, 19.05, 19.14, 19.23, 19.43,
+            21.47, 21.63, 21.82, 22.45, 22.57, 22.89, 23.0, 23.32, 23.39, 23.5,
+            23.81, 23.91, 24.66, 25.24, 25.45, 25.66, 25.74, 26.31, 26.54,
+            26.61, 26.87, 27.05, 27.12, 27.37, 27.6
           ]
-        }
-      ]
-    },
-    {
-      "title": "movie:16372",
-      "clip": "inocentes-rodrigo-evocacion",
-      "startsAtSeconds": 5278,
-      "loudness": "677277876686665295265521199987778988687896841106999939999888777777781687666667598868400007798798865768977776635699976669972210085689889998948757799942678765086642875122797605",
-      "lines": [
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Es cuando fracasa muchas veces el cine, cuando confunde la muestra física de las cosas con su resonancia. Lo hace a menudo y en otras ocasiones no. En el remake de The Haunting se produce esa confusión.",
+          "starts": [
+            28.62, 35.28, 35.5, 36.43, 36.71, 36.99, 37.1, 37.7, 37.97, 40.46,
+            40.64, 41.41, 41.96, 42.06, 42.28, 42.75, 42.92, 43.22, 44.19,
+            44.26, 44.38, 44.44, 44.73, 44.79, 44.87, 45.08, 45.51, 46.21,
+            46.34, 46.49, 46.87, 46.97, 47.08, 48.22, 48.43, 48.71, 48.85
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "No hay un puto fantasma en toda la historia.",
+          "starts": [
+            49.45, 49.61, 49.7, 49.83, 50.17, 50.72, 50.82, 50.98, 51.04
+          ]
+        },
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Una vuelta de tuerca, posiblemente la mejor que se ha rodado, la de Jack Clayton. Sin embargo, todas esas resonancias psicológicas se mantienen absolutamente inaccesibles e intocadas, porque juega precisamente por la vía de la evocación.",
+          "text": "Y si aparece una escalera con unos bajorrelieves, pues en un momento dado una de las estatuas del bajorrelieve va a mover la cabeza. Pues muy bien, aplausos. Sin embargo, si pensamos en Suspense, la versión de Otra vuelta de tuerca posiblemente mejor que se ha rodado, la de Jack Clayton, todas esas resonancias psicológicas se mantienen absolutamente inmarcesibles e intocadas porque juega precisamente por la vía de la evocación.",
           "starts": [
-            0.02, 0.14, 0.48, 0.65, 0.82, 1.3, 1.4, 2.48, 2.58, 2.7, 3.0, 3.3,
-            3.46, 3.66, 4.18, 4.69, 4.85, 5.33, 5.64, 6.94, 7.69, 8.91, 9.16,
-            9.93, 10.72, 11.52, 11.58, 12.66, 12.93, 13.26, 13.91, 14.27, 14.45,
-            15.17, 15.28, 15.73
+            51.68, 51.79, 51.96, 52.93, 53.28, 54.0, 54.09, 54.27, 55.19, 55.31,
+            55.39, 55.45, 55.78, 55.97, 56.13, 56.19, 56.29, 56.72, 56.81,
+            57.02, 57.31, 57.42, 57.69, 57.79, 58.81, 58.96, 59.17, 59.5, 60.71,
+            60.91, 61.74, 63.23, 63.6, 63.68, 64.42, 64.54, 64.83, 65.12, 65.42,
+            65.76, 65.93, 66.1, 66.68, 67.76, 67.86, 67.98, 68.28, 68.58, 68.74,
+            68.94, 69.78, 70.61, 70.92, 72.22, 72.97, 74.19, 74.44, 75.21, 76.0,
+            76.8, 76.86, 77.94, 78.21, 78.54, 79.19, 79.55, 79.73, 80.45, 80.56,
+            81.01
           ]
         }
       ]
     },
     {
       "title": "movie:1933",
-      "clip": "otros-rodrigo-elegante",
-      "startsAtSeconds": 6677,
-      "loudness": "7787887876699961010004999888788610888556787653276677677777775767664000788766448989852100578999751005667788746784635665667878430",
+      "context": "La coincidencia con El sexto sentido y el espíritu gótico de Los otros",
+      "clip": "the-others-6660-6741",
+      "startsAtSeconds": 6660,
+      "loudness": "7888763344215757589999977898985000008888879977389486377888878886777879866567566554000000776797650106998778887766757866665544665567576764466475200776677867777687643011078879888667998510100069998886875108785467776414766776777776747676630007877563389797421006689987400056677776367745166655768895887876666867556656565556555687888888988878677625656689899999777879950028589753000000787987668998988999999878666250000079999999997975544000678776639988553446765200555665445558689986656657677657776776667975789887766122169898888988617662578755687667576737673789987988877522225209887878897798397398997756566500585567834468510035047467655655301220698887777657978830003888778652000078596998968688873898510007678776769986773475566554455543006837688986599765888688989989898578977668788986879887897568768777977877588685778889703",
       "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "En el tiempo coincidió con El sexto sentido, y en cierto sentido le pudo perjudicar desde una percepción teórica de originalidad con la sorpresa final. En un sentido muy teórico, porque la película fue una bomba en la taquilla de todo el mundo, o sea que en la práctica, desde luego, no le afectó. Es una aventura elegantísima, muy bien hecha y en la que funciona maravillosamente bien también la creación de suspense, y también es, en mi opinión, muy bonita. Hay gente que no la habrá visto y por lo tanto no quiero meterme en muchos jardines.",
+          "starts": [
+            1.46, 1.59, 1.65, 1.89, 2.13, 2.23, 2.29, 2.51, 3.61, 3.7, 3.78,
+            4.01, 4.33, 4.62, 5.01, 5.86, 6.0, 6.17, 6.67, 6.99, 7.05, 8.81,
+            8.9, 8.97, 9.34, 9.96, 10.04, 10.1, 10.37, 10.5, 10.98, 11.25,
+            11.35, 11.63, 11.76, 11.89, 12.43, 12.53, 12.61, 12.96, 13.03, 13.2,
+            13.26, 13.68, 13.75, 13.93, 14.51, 14.59, 14.67, 15.12, 15.32,
+            15.76, 16.07, 16.39, 16.7, 16.76, 16.95, 17.32, 18.86, 19.26, 19.43,
+            20.11, 20.15, 20.2, 20.24, 20.37, 21.36, 22.06, 22.22, 22.44, 22.53,
+            22.97, 24.26, 25.56, 25.62, 25.89, 26.27, 26.64, 26.75, 27.06,
+            27.52, 29.2, 29.38, 29.63, 29.72, 29.81, 29.88, 30.1, 30.34, 30.4,
+            30.5, 30.57, 30.77, 30.86, 31.01, 31.39, 31.51, 31.76
+          ]
+        },
+        {
+          "host": null,
+          "text": "No, no, conviene verla con más virginidad.",
+          "starts": [32.17, 32.38, 32.49, 32.8, 33.01, 33.16, 33.32]
+        },
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Es una aventura elegantísima, muy muy bien hecha y que funciona maravillosamente bien también la creación de suspense. Y también es, en mi opinión, muy bonita.",
+          "text": "Pero desde luego ese espíritu victoriano y gótico, pero elegante, muy británico, no solo de Otra vuelta de tuerca, sino de Suspense de Jack Clayton, es decir, de The Innocents, que es como se llama curiosamente, Los inocentes, qué título más bonito para hablar precisamente de la corrupción de la inocencia.",
           "starts": [
-            0.02, 0.08, 0.27, 0.64, 2.18, 2.42, 2.58, 2.75, 3.43, 3.56, 3.69,
-            4.68, 5.38, 5.54, 5.76, 5.85, 6.29, 7.58, 8.88, 8.94, 9.21, 9.59,
-            9.96, 10.07, 10.38, 10.84
+            34.44, 34.59, 34.75, 34.93, 35.27, 36.35, 37.64, 37.88, 38.44,
+            38.56, 39.03, 39.84, 41.27, 41.43, 41.68, 41.79, 41.9, 42.18, 42.25,
+            43.01, 43.36, 43.46, 44.1, 44.2, 44.82, 45.44, 45.57, 45.79, 46.35,
+            46.91, 47.47, 47.56, 47.62, 47.79, 47.94, 48.26, 48.77, 49.02,
+            49.54, 49.64, 49.92, 50.1, 50.95, 51.07, 51.28, 51.87, 51.94, 52.1,
+            52.78, 52.85, 52.93
           ]
-        }
-      ]
-    },
-    {
-      "title": "movie:1933",
-      "clip": "otros-juan-peliculon",
-      "startsAtSeconds": 6729,
-      "loudness": "879988688999788167567766556665200784879798679976589668899998979847987666868988698987789757877877896787748867577888862",
-      "lines": [
+        },
+        {
+          "host": null,
+          "text": "Qué perturbador. Claro, es muy perturbador.",
+          "starts": [53.36, 53.47, 55.13, 55.28, 55.35, 55.46]
+        },
         {
           "host": "rodrigo-cortes",
-          "text": "Está en Los otros y además, en mi opinión, de la mejor manera.",
+          "text": "Pero todo ese espíritu, no solamente la parte de imaginería, que también, la escalera y el vestíbulo, sino todo ese espíritu profundo está en Los otros y además, en mi opinión, de la mejor manera.",
           "starts": [
-            0.02, 0.35, 0.51, 0.71, 1.08, 1.15, 1.65, 1.71, 1.78, 2.11, 2.18,
-            2.4, 2.71
+            56.7, 57.01, 57.32, 57.55, 58.39, 58.51, 58.94, 59.04, 59.87, 59.95,
+            60.53, 60.64, 61.73, 61.81, 62.41, 62.6, 64.33, 65.8, 67.26, 67.46,
+            67.75, 68.24, 69.34, 69.67, 69.83, 70.03, 70.4, 70.47, 70.97, 71.03,
+            71.1, 71.43, 71.5, 71.72, 72.03
           ]
         },
         {
           "host": "juan-gomez-jurado",
           "main": true,
-          "text": "Es un peliculón, Los otros, ¿eh? Si alguien no lo ha visto, por favor, corred a poneros Los otros de Amenábar, que es una de las pelis más elegantes de la historia del cine español.",
+          "text": "Es un peliculón, Los otros, ¿eh? Si alguien no la ha visto, por favor, corred a poneros Los otros de Amenábar, que es una de las pelis más elegantes de la historia del cine español.",
           "starts": [
-            3.32, 3.79, 3.93, 4.71, 4.9, 5.27, 5.38, 5.53, 5.78, 5.87, 5.93,
-            5.99, 6.26, 6.39, 6.82, 7.25, 7.31, 7.71, 7.91, 8.22, 8.28, 8.74,
-            8.85, 8.95, 9.05, 9.11, 9.18, 9.44, 9.66, 10.13, 10.19, 10.25,
-            10.53, 10.6, 10.73
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:1933",
-      "clip": "otros-rodrigo-hermano",
-      "startsAtSeconds": 6762,
-      "loudness": "67889766789989888688547887897822099889897988842217889976892877993678889889985100898879876668786777786987587667675655308667531011053",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Muchas veces el fantasma de algo es eso, es esa resonancia o esa presencia inquietante. Alguien puede, por ejemplo, perder a un hermano y ese fantasma, aunque no se te aparezca por las noches, se mantiene. La familia por siempre.",
-          "starts": [
-            0.02, 0.29, 0.48, 0.56, 1.16, 1.27, 1.64, 1.84, 2.14, 2.24, 2.47,
-            3.3, 3.39, 3.55, 3.93, 4.9, 5.16, 5.38, 5.51, 5.93, 6.52, 6.63,
-            6.96, 8.02, 8.1, 8.24, 8.91, 9.12, 9.19, 9.29, 9.37, 9.69, 9.79,
-            9.9, 10.17, 10.26, 10.64, 10.77, 11.78, 11.97
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:694",
-      "context": "Sobre Un saco de huesos, de Stephen King.",
-      "clip": "resplandor-juan-hacha",
-      "startsAtSeconds": 5491,
-      "loudness": "98399899998677676545420001130008999600000008847557998897589987657779898758657765404336787778655235533884560540420",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Es mejor novela de fantasmas que El resplandor. Es porque El resplandor es una novela sobre una psicosis y un tío que acaba encerrado con un hacha en un hotel.",
-          "starts": [
-            0.02, 0.3, 0.7, 1.03, 1.1, 1.61, 1.7, 1.78, 4.31, 4.5, 4.62, 4.75,
-            5.65, 5.76, 5.85, 6.06, 6.4, 6.54, 7.11, 7.17, 7.26, 7.42, 7.51,
-            7.92, 8.33, 8.74, 8.9, 9.21, 9.27, 10.26
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:694",
-      "context": "Sobre las teorías en torno a la película.",
-      "clip": "resplandor-juan-teoria",
-      "startsAtSeconds": 6817,
-      "loudness": "998987677995777797556577675777777998999898888666779986887754200000075799967586778886307888888688887776433120897999888856773502348976785878858317797998878487620645427565443764530",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "text": "Hay dos documentales. Uno es el 237, o sea, la habitación, y otro que es el…",
-          "starts": [
-            0.02, 0.13, 0.29, 0.75, 0.85, 0.98, 1.41, 1.83, 1.89, 1.95, 2.03,
-            2.48, 2.56, 2.77, 2.87, 2.98
-          ]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Hay una teoría loquísima que dice que si tú lees Reina roja, solo las páginas impares, ahí te encuentras los capítulos que quedan de Dragones.",
-          "starts": [
-            3.25, 3.43, 3.55, 3.84, 4.32, 4.44, 4.69, 4.77, 4.91, 5.08, 5.37,
-            5.7, 6.91, 7.21, 7.37, 7.84, 8.6, 8.75, 8.84, 9.22, 9.36, 9.57,
-            9.77, 9.98, 10.04
-          ]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "text": "A lo que yo iba, por fin, era a que me gustaría…",
-          "starts": [
-            10.79, 10.92, 11.03, 11.17, 11.35, 11.66, 11.82, 12.81, 13.15,
-            13.26, 13.7, 13.81
-          ]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "¿Has vuelto a oír risas en tu mente?",
-          "starts": [14.34, 14.49, 14.72, 14.88, 14.94, 15.2, 15.31, 15.38]
-        }
-      ]
-    },
-    {
-      "title": "movie:6537",
-      "clip": "orfanato-juan-huerfanos",
-      "startsAtSeconds": 7009,
-      "loudness": "8997878848877676765766567721079978889886697887677764431220010688987456430688865443101851076089997857638964000",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Rodrigo se ha quejado de las películas de fantasmas en las que no salen fantasmas. En El orfanato de Bayona salen fantasmas, pero no salen orfanatos. Lo siento muchísimo. O sea, ahí no hay huérfanos. Y hablo desde la experiencia.",
-          "starts": [
-            0.02, 0.31, 0.4, 0.46, 0.68, 0.74, 0.85, 1.22, 1.3, 1.67, 1.74,
-            1.83, 1.91, 2.0, 2.24, 2.93, 3.05, 3.16, 3.58, 3.65, 4.01, 4.25,
-            4.65, 4.8, 4.88, 5.08, 6.25, 6.33, 6.63, 7.33, 7.39, 7.5, 7.59,
-            7.67, 7.76, 9.2, 9.31, 9.54, 9.74, 9.81
+            72.64, 73.11, 73.25, 74.03, 74.22, 74.59, 74.7, 74.85, 75.1, 75.17,
+            75.25, 75.31, 75.58, 75.71, 76.14, 76.57, 76.63, 77.03, 77.23,
+            77.54, 77.6, 78.06, 78.17, 78.27, 78.37, 78.43, 78.5, 78.76, 78.98,
+            79.45, 79.51, 79.57, 79.85, 79.92, 80.05
           ]
         }
       ]

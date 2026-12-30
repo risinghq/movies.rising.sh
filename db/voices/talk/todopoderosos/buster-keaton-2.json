@@ -9,902 +9,1033 @@
   "quotes": [
     {
       "title": "movie:32628",
-      "context": "Sobre la parodia de Intolerancia, de Griffith.",
-      "clip": "edades-rodrigo-admira",
-      "startsAtSeconds": 1143,
-      "loudness": "85998997899889697666868899611120989968777898898785689620003986676647899897757679788930003767788798779457776788761577557567683117788877552079789767674566768874677654466531000000",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Es en realidad una muestra de admiración. Él considera que solo aquello que se admira, aquello que tiene sentido, puede ser parodiado, merece la pena ser parodiado.",
-          "starts": [
-            0.02, 0.21, 0.31, 0.79, 1.19, 1.53, 1.6, 2.12, 2.22, 3.19, 3.3,
-            3.57, 3.85, 3.95, 4.05, 4.32, 4.62, 4.71, 4.91, 5.86, 6.06, 6.22,
-            6.81, 7.05, 7.15, 7.37, 7.54
-          ]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "text": "Que tiene que ser un éxito. Solo se puede parodiar un éxito, no puedes parodiar jamás un fracaso.",
-          "starts": [
-            12.71, 12.81, 12.99, 13.05, 13.17, 13.29, 13.8, 14.02, 14.14, 14.29,
-            14.65, 14.74, 15.05, 15.16, 15.34, 15.68, 16.08, 16.16
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:32628",
-      "clip": "edades-juan-exito",
-      "startsAtSeconds": 1152,
-      "loudness": "7748887998598178768598721775666676861117888775521598798777665667688846777455666421010007899999988978668972567876636540176475689875663112210788762",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Cómo condiciona esto, perdón que te puntualice. Que tiene que ser un éxito. Solo se puede parodiar un éxito, no puedes parodiar jamás un fracaso.",
-          "starts": [
-            0.21, 0.42, 0.91, 1.4, 2.46, 2.79, 2.88, 3.85, 3.95, 4.13, 4.19,
-            4.31, 4.43, 4.94, 5.16, 5.28, 5.43, 5.79, 5.88, 6.19, 6.3, 6.48,
-            6.82, 7.22, 7.3
-          ]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "Al menos, desde luego, solo tiene sentido parodiar un éxito. Porque necesitas el referente.",
-          "starts": [
-            8.72, 8.84, 9.14, 9.32, 9.54, 9.81, 10.01, 10.58, 11.15, 11.26,
-            12.04, 12.22, 12.64, 12.79
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:32628",
-      "context": "Sobre la Edad de Piedra.",
-      "clip": "edades-arturo-ascensor",
-      "startsAtSeconds": 1218,
-      "loudness": "55769476387998398786679778736576788896210066876889756777757866579968646787787777687877599621688988776798767588788776787576967636677421599889989879666898651",
+      "context": "Cómo surgió de un accidente la caída por los toldos",
+      "clip": "three-ages-1564-1640",
+      "startsAtSeconds": 1563,
+      "loudness": "78788879699987777637777856575878987777688598766669888487982100497878498549887674999889778767878888841000478997366735547778786887778769998987869585784000578888797997524487876738786886775587587777883111787666793758898998999979897368757687978787884287899648858878787879988778678788965778977777698782764778888767778888967686676678898767899976556000888799988999987989999878778788779866665989889999998423654233545102208898889878847766777646666889844337455446654446588989932210766656465547688574779740678877223226657898656787998846668866867786889787898422100985989610008567887820564667776886998778888999977776877787765678887999983122477877877987876664995110799787674774315689998775877789875766788876751121004788859831010996974874399868977884296456498993977788888977887886242",
       "lines": [
         {
           "host": "arturo-gonzalez-campos",
           "main": true,
-          "text": "Hay unos efectos especiales que había que hacer, ¿no? De stop motion, de un dinosaurio, y él se sube encima de la cabeza para poder ver mejor, y luego el dinosaurio le baja la cabeza como si fuera un ascensor.",
+          "text": "En esta misma película hay un caso que lo cuenta él en la biografía, en el Slapstick, que es cuando tiene que saltar de un edificio a otro en una escena determinada. Se cae y afortunadamente no se mata porque hay un toldo que le protege, y entonces inventa esa escena que cualquiera que haya visto las películas de Buster Keaton lo recordará, en la que Buster Keaton va cayendo de toldo en toldo, bajando, y la inventa ahí.",
           "starts": [
-            0.02, 0.14, 0.32, 0.63, 1.42, 1.65, 1.9, 2.02, 2.35, 2.59, 2.68,
-            2.96, 3.53, 4.2, 4.4, 5.78, 5.92, 6.06, 6.2, 6.7, 7.19, 7.27, 7.37,
-            7.77, 7.98, 8.31, 8.47, 9.23, 9.31, 9.53, 9.83, 10.28, 10.37, 10.77,
-            11.04, 11.35, 11.49, 11.58, 11.75, 11.84
+            0.02, 0.11, 0.34, 0.64, 1.12, 1.26, 1.93, 2.26, 2.66, 2.81, 3.18,
+            3.36, 3.52, 3.89, 4.32, 4.41, 4.57, 5.16, 5.26, 5.4, 6.25, 6.45,
+            6.56, 7.28, 7.37, 7.58, 8.12, 8.22, 8.55, 8.66, 9.01, 9.31, 10.41,
+            10.55, 11.09, 11.49, 12.21, 12.38, 12.57, 12.84, 13.04, 13.16,
+            13.29, 13.58, 13.68, 13.79, 14.37, 14.45, 15.26, 15.72, 15.97,
+            16.34, 16.47, 16.91, 16.99, 17.11, 17.3, 17.44, 17.91, 18.11, 18.43,
+            18.85, 19.09, 19.98, 20.09, 20.18, 20.27, 20.52, 20.92, 21.12,
+            21.64, 21.73, 22.12, 22.25, 23.24, 23.7, 23.77, 23.85, 24.25
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "De todas maneras, no es que no se mate porque hay un toldo que le protege, no se mata porque no hay mucha altura.",
+          "starts": [
+            24.64, 24.71, 24.88, 25.28, 25.42, 25.52, 25.64, 25.75, 25.91,
+            26.15, 26.31, 26.37, 26.47, 26.67, 27.35, 27.49, 27.94, 28.02,
+            28.14, 28.37, 28.6, 28.68, 28.74, 28.98
+          ]
+        },
+        {
+          "host": null,
+          "text": "En el plano parece que hay mucha altura.",
+          "starts": [29.3, 29.41, 29.8, 30.09, 30.42, 30.49, 30.55, 30.79]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Estaba a tres metros de alto. Yo me mato.",
+          "starts": [
+            31.0, 31.08, 31.32, 31.57, 31.91, 31.97, 33.51, 33.65, 33.77
           ]
         },
         {
           "host": "juan-gomez-jurado",
-          "text": "Sí, no eran Parque Jurásico.",
-          "starts": [13.39, 13.83, 13.99, 14.16, 14.39]
-        }
-      ]
-    },
-    {
-      "title": "movie:32628",
-      "clip": "edades-arturo-toldo",
-      "startsAtSeconds": 1569,
-      "loudness": "868831000988784995498877738999797787767788888610003789984567555367768868888787699989788595857851003788896888986242888758477878967756875887778851107877657957678998898989798984587667779787878952878773",
-      "lines": [
+          "text": "¿Te puedes matar a tres metros de altura?",
+          "starts": [36.33, 36.39, 36.51, 36.77, 36.9, 37.02, 37.23, 37.32]
+        },
         {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "Cuando tiene que saltar de un edificio a otro en una escena determinada, se cae y afortunadamente no se mata porque hay un toldo que le protege. Y entonces inventa esa escena que cualquiera que haya visto las películas de Buster Keaton lo recordará, en la que Buster Keaton va cayendo de toldo en toldo, bajando, y la inventa ahí.",
-          "starts": [
-            0.02, 0.87, 1.07, 1.18, 1.9, 1.99, 2.2, 2.74, 2.84, 3.17, 3.28,
-            3.63, 3.93, 5.03, 5.17, 5.71, 6.11, 6.83, 7.0, 7.19, 7.46, 7.66,
-            7.78, 7.91, 8.2, 8.3, 8.41, 8.99, 9.07, 9.88, 10.34, 10.59, 10.96,
-            11.09, 11.53, 11.61, 11.73, 11.92, 12.06, 12.53, 12.73, 13.05,
-            13.47, 13.71, 14.6, 14.71, 14.8, 14.89, 15.14, 15.54, 15.74, 16.26,
-            16.35, 16.74, 16.87, 17.86, 18.32, 18.39, 18.47, 18.87
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:32628",
-      "context": "Sobre lo que Keaton decía de Larry Semon.",
-      "clip": "edades-juan-gags",
-      "startsAtSeconds": 2004,
-      "loudness": "859889887787553588588610028776877761078666677667373565988873000007866462058946169989889996165302000687666569950000076589997887879999665300000000798786977498865200000000005898639998879999988763",
-      "lines": [
+          "host": null,
+          "text": "Yo soy muy mayor.",
+          "starts": [37.55, 37.64, 37.79, 37.97]
+        },
         {
-          "host": "juan-gomez-jurado",
+          "host": "rodrigo-cortes",
           "main": true,
-          "text": "El público de Larry Semon abandonaba el cine. A los cinco minutos no recordaban de qué se habían reído. Mientras que hoy, él lo dice de sí mismo, pero… evidentemente es verdad. Todos recordamos los gags de Buster Keaton cien años después.",
+          "text": "A lo mejor te sangra la nariz. Soy súper mayor. Cuando vemos El hombre mosca, que es como se llama en España, de Harold Lloyd, la famosa escena del reloj, en realidad no están a mucha altura. Es un efecto óptico. Lo que sí sucede es que falla el salto, no se afianza en la cornisa, cae y decide explotar ese gag y después hacer una serie de caídas de toldo en toldo, cómo entra en un parque de bomberos, se desliza por el suelo y cae también en el tubo, y todo eso surge de un accidente. Están abiertos a que pueda suceder eso y desarrollan lo demás a toda velocidad. Y de hecho es su manera, es su esquema, es cómo aprende a hacer las cosas.",
           "starts": [
-            0.02, 0.14, 0.57, 0.64, 0.93, 1.21, 1.69, 1.77, 2.59, 2.66, 2.81,
-            3.04, 3.71, 3.96, 4.71, 4.82, 5.0, 5.16, 5.45, 6.51, 6.93, 7.33,
-            7.93, 8.06, 8.16, 8.39, 8.45, 8.6, 9.11, 9.95, 10.48, 10.58, 11.86,
-            12.33, 14.47, 14.74, 14.98, 15.06, 15.34, 17.6, 17.74, 17.98
+            38.27, 38.34, 38.4, 38.63, 38.74, 39.08, 39.2, 39.72, 39.9, 40.25,
+            41.19, 41.42, 41.64, 41.71, 42.04, 42.5, 42.56, 42.64, 42.78, 42.9,
+            43.08, 43.15, 43.52, 43.58, 43.89, 44.51, 44.63, 45.77, 46.07,
+            46.25, 47.02, 47.12, 47.46, 47.59, 47.84, 47.9, 48.18, 48.51, 48.61,
+            48.67, 49.91, 50.55, 50.66, 50.74, 50.86, 51.12, 51.23, 51.33,
+            51.66, 51.74, 52.3, 52.47, 52.82, 53.3, 53.38, 53.54, 54.06, 55.1,
+            55.21, 56.19, 56.6, 56.79, 57.22, 57.33, 57.63, 57.84, 57.99, 58.23,
+            58.31, 58.71, 58.78, 59.09, 59.22, 59.62, 60.03, 60.43, 60.58,
+            61.14, 61.4, 61.5, 62.62, 62.79, 63.14, 63.26, 63.35, 63.65, 63.71,
+            63.87, 64.11, 64.23, 64.33, 64.99, 65.06, 65.21, 65.33, 65.61,
+            65.69, 65.76, 66.47, 66.7, 67.16, 67.22, 67.31, 67.56, 67.94, 68.28,
+            68.39, 68.88, 68.96, 70.07, 70.16, 70.38, 71.32, 71.41, 71.47,
+            71.64, 72.18, 72.62, 73.0, 73.06, 73.2, 74.59, 74.76, 75.01, 75.32,
+            75.38, 75.5, 75.7
           ]
         }
       ]
     },
     {
       "title": "movie:701",
-      "clip": "hospitalidad-rodrigo-ley",
-      "startsAtSeconds": 2156,
-      "loudness": "999999995998732995400000004788898656778779997466777667688987879673368878876689997677776869750007777667788763116786769776878776988776333432879763",
+      "context": "El conflicto familiar y la ley de la hospitalidad hasta el clímax de la cascada",
+      "clip": "our-hospitality-2110-2200",
+      "startsAtSeconds": 2109,
+      "loudness": "67984888999888888567796304666764266876757787000008869756300001988788887777384766744677767626667767777777622667776644466567567787645543997563226556657267658658788762110888876399730005776778759986588767861120888899987743220899999978896678988847877567443666653100387876775645679889977988888887775759887642226778722554666665785368776644574456413210498641105969987667887899997767778677488999855546388666636656758876678977767777983988887898967655666857555467279999322110019999200099999898699973599640000000589999866678887999746677766768898788977246877887668998757777686974000776665777776210677665876577776688776633232187988778967789884988897977888998872578985778986878767788876889979411075878579971115857767887687846789963147776669888577639977688720103899797877646568875000006656644777766698988866479989998751015889886788869789899674656798999787677878886898878988879897568847630111088658887896877984187877651011487865",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Lo único que le salva es su sentido de la hospitalidad, la ley de la hospitalidad: mientras esté en nuestra casa, no podemos matarlo; en cuanto ponga un pie fuera, podremos matarlo… No sé si impunemente, pero al menos alegremente.",
+          "text": "La ley de la hospitalidad es más madura y es más cerrada sobre sí misma narrativamente. Todo parte de un conflicto muy conocido, que es el de los Hatfield y McCoy, que aquí les llaman Canfield y McKay. No se desvía demasiado sobre esa rivalidad, esa rivalidad que es legendaria en la historia de Estados Unidos. A nosotros no nos suena demasiado, pero para ellos es tan importante como los Montesco y los Capuleto. Ha habido series sobre ese tema; bueno, es parte de su historia, sí, eso es. Y aquí muestra esa rivalidad entre dos familias y, en fin, como en la historia de Romeo y Julieta, el hijo de una de ellas se enamora de la hija de la otra familia. Lo único que le salva es su sentido de la hospitalidad, la ley de la hospitalidad: mientras esté en nuestra casa, no podemos matarlo; en cuanto ponga un pie fuera, podremos matarlo, no sé si impunemente, pero al menos alegremente. Y todo se desarrolla en torno a eso, pero para eso hay que desarrollarlo en su aspecto dramático, introduciendo con mucha paciencia algún gag suave hasta llegar a un tercer acto final muy poderoso en los últimos quince o veinte minutos, que además es cuando se crea esa escena del río, la de la cascada, el personaje colgando, en fin, todas esas virguerías acrobáticas imposibles en nadie en la historia del cine, con la excepción del propio Buster Keaton.",
           "starts": [
-            0.02, 0.19, 0.48, 0.62, 0.79, 1.49, 2.68, 2.86, 3.19, 3.25, 3.31,
-            3.92, 4.08, 4.32, 4.41, 4.48, 5.11, 5.42, 5.6, 5.75, 6.1, 6.69,
-            6.95, 7.44, 7.93, 8.02, 8.26, 8.51, 8.65, 8.8, 9.53, 9.94, 11.04,
-            11.19, 11.29, 11.41, 12.1, 12.24, 12.31, 12.58
+            0.02, 0.13, 0.26, 0.32, 0.39, 1.02, 1.22, 1.78, 2.51, 2.69, 2.81,
+            3.2, 3.66, 3.86, 4.0, 4.9, 6.16, 6.35, 6.68, 6.75, 7.44, 8.26, 9.04,
+            9.58, 9.65, 10.71, 10.89, 10.99, 14.71, 15.1, 15.3, 15.51, 15.57,
+            15.74, 15.92, 16.5, 17.07, 17.62, 18.17, 18.63, 18.79, 19.21, 19.79,
+            20.62, 20.91, 22.11, 22.3, 22.81, 22.91, 23.06, 23.74, 23.84, 23.93,
+            24.21, 24.27, 24.53, 24.73, 24.92, 25.23, 25.36, 26.0, 26.34, 27.36,
+            27.52, 27.72, 27.94, 28.0, 28.14, 28.55, 28.75, 29.03, 29.53, 29.59,
+            30.42, 31.05, 31.14, 31.31, 31.91, 32.14, 32.32, 32.85, 33.0, 33.06,
+            33.32, 33.38, 33.51, 33.88, 34.47, 34.73, 35.27, 35.37, 35.55,
+            36.02, 36.43, 37.15, 37.84, 38.06, 38.79, 39.17, 39.24, 39.5, 39.7,
+            40.43, 40.7, 40.77, 40.89, 41.01, 41.07, 41.91, 42.23, 42.63, 42.72,
+            43.1, 43.16, 43.52, 43.63, 44.11, 44.19, 44.28, 44.56, 44.64, 44.79,
+            45.19, 47.41, 47.58, 47.87, 48.01, 48.18, 48.88, 50.07, 50.25,
+            50.58, 50.64, 50.7, 51.31, 51.47, 51.71, 51.8, 51.87, 52.5, 52.81,
+            52.99, 53.14, 53.49, 54.08, 54.34, 54.83, 55.32, 55.41, 55.65, 55.9,
+            56.04, 56.19, 56.92, 57.33, 58.43, 58.58, 58.68, 58.8, 59.49, 59.63,
+            59.7, 59.97, 61.24, 61.31, 61.52, 61.65, 62.12, 62.22, 62.5, 62.57,
+            62.91, 63.07, 63.32, 63.64, 63.74, 63.88, 64.77, 64.86, 65.15,
+            65.68, 66.3, 66.78, 66.93, 67.16, 68.09, 68.47, 68.69, 69.47, 69.75,
+            70.16, 70.31, 70.46, 70.75, 70.97, 71.77, 72.15, 72.68, 72.75, 72.9,
+            73.23, 73.43, 73.62, 74.58, 75.17, 75.25, 75.52, 75.62, 75.82,
+            75.95, 77.6, 77.77, 78.03, 78.29, 78.62, 78.73, 78.81, 78.92, 79.74,
+            80.66, 81.09, 81.55, 81.62, 81.89, 82.15, 83.07, 83.88, 84.84,
+            85.73, 85.87, 86.14, 86.2, 86.27, 86.61, 86.73, 87.57, 87.68, 87.75,
+            88.69, 88.79, 89.56, 89.86
           ]
         }
       ]
     },
     {
       "title": "movie:701",
-      "clip": "hospitalidad-rodrigo-generaciones",
-      "startsAtSeconds": 2491,
-      "loudness": "6989719999798783962457688787977997787764888888775699877688887777777877784121098998988487775347568997121277589620667799887766576477665411244568789977977239999997888777857688643488667877787688753777541110699776653297886784767453",
+      "context": "Tres generaciones de Keaton y los gags del tren ligero",
+      "clip": "our-hospitality-2491-2575",
+      "startsAtSeconds": 2490,
+      "loudness": "8888885888986676850877867767285135658767786788668665478877777458877657777767667777767401108889888747766523656789611117657961056678888775556636666531114455777897787722889899777866775757763237765787767668775377743100059966654328777677366867767663666653568777756699711110887876878788775685624454277212037874752627323454667887356765884566677698778476510558587763111211089973798899879888930578755787516589884110088999799898998887688887622785546887875666786666676756771215777877997887879788747998878896689488899699986677578867761777876467786846456626485104977972089779511774894997785898411100699788787588265678887287887888675466534879988697997999999997756665697778688497745688888999849876247898688888799779897762675857744018797100887999998886968968998999499999988999989999797999976526679864997987898588375857487253346279949971106778779798785453124311158763",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Aparecen tres generaciones de Keaton. Está su hijo haciendo de bebé al inicio, él mismo, evidentemente, y su padre, al que le da trabajo ocasionalmente y que tiene un papel también en esta película. Está su mujer en ese momento, con la que las cosas salieron muy regular. Habla de ella, de Natalie Talmadge, que es la hermana de una de las grandes estrellas del cine cómico.",
+          "text": "En La ley de la hospitalidad aparecen tres generaciones de Keaton. Está su hijo haciendo de bebé al inicio, él mismo, evidentemente, y su padre, al que le da trabajo ocasionalmente y que tiene un papel también en esta película. Está su mujer en ese momento, con la que las cosas salieron...",
           "starts": [
-            0.02, 0.6, 0.78, 1.27, 1.35, 1.93, 2.15, 2.34, 2.56, 2.83, 2.92,
-            3.23, 3.36, 3.81, 3.97, 4.26, 4.76, 4.82, 4.95, 5.38, 5.49, 5.62,
-            5.68, 5.78, 6.21, 6.94, 7.0, 7.7, 7.81, 7.88, 8.12, 8.32, 8.45,
-            9.58, 10.31, 10.45, 10.55, 11.22, 11.31, 11.47, 12.04, 12.3, 12.43,
-            12.59, 12.75, 12.99, 14.05, 14.66, 15.26, 15.54, 15.61, 15.76,
-            15.92, 16.36, 16.8, 16.89, 17.01, 17.73, 18.31, 18.38, 18.52, 18.58,
-            18.74, 19.15, 20.31, 21.03, 21.39
+            0.02, 0.16, 0.26, 0.41, 0.48, 0.56, 1.32, 1.9, 2.08, 2.57, 2.65,
+            3.23, 3.45, 3.64, 3.86, 4.13, 4.22, 4.53, 4.66, 5.11, 5.27, 5.56,
+            6.06, 6.12, 6.25, 6.68, 6.79, 6.92, 6.98, 7.08, 7.51, 8.24, 8.3,
+            9.0, 9.11, 9.18, 9.42, 9.62, 9.75, 10.88, 11.61, 11.75, 11.85,
+            12.52, 12.61, 12.77, 13.34, 13.6, 13.73, 13.89, 14.05, 14.29
           ]
-        }
-      ]
-    },
-    {
-      "title": "movie:701",
-      "context": "Sobre el tren.",
-      "clip": "hospitalidad-arturo-tunel",
-      "startsAtSeconds": 2537,
-      "loudness": "67877897787848978864899887798479768888979996657757874775777777646787685716665668210895996249887932083788797788789720200589887897778765577879568798888876456510",
-      "lines": [
+        },
+        {
+          "host": null,
+          "text": "Muy mal.",
+          "starts": [15.35, 15.92]
+        },
         {
           "host": "rodrigo-cortes",
-          "text": "Aquí es una especie de tren pequeño, ligero, con una vía estrecha, con una vía maravillosa que pasa…",
+          "text": "Hablo de Natalie Talmadge, que es la hermana de una de las grandes estrellas del cine de la época, del cine mudo, que además estaba casada con Joe Schenck, el productor inicial de toda esta etapa de Buster Keaton. Y efectivamente vemos gags en trenes, de forma muy distinta por otro lado a lo que veremos después desarrollarse en El maquinista de la General, porque aquí es una especie de tren pequeño, ligero, con una vía estrecha...",
           "starts": [
-            0.02, 0.15, 0.24, 0.32, 0.64, 0.74, 1.07, 1.69, 2.32, 2.46, 2.67,
-            2.84, 3.38, 3.46, 3.59, 3.69, 4.19, 4.29
+            16.49, 17.06, 17.22, 17.66, 18.1, 18.19, 18.31, 19.03, 19.61, 19.68,
+            19.82, 19.88, 20.04, 20.45, 24.21, 24.31, 25.02, 25.1, 25.25, 25.6,
+            25.68, 25.92, 26.79, 26.88, 27.23, 27.54, 28.0, 28.33, 28.5, 28.84,
+            28.9, 33.56, 34.01, 34.08, 34.28, 34.94, 35.42, 35.97, 36.51, 37.05,
+            37.6, 38.6, 39.13, 39.61, 39.79, 40.72, 40.79, 41.0, 41.15, 41.51,
+            41.62, 41.76, 43.63, 43.91, 44.0, 44.11, 44.39, 44.65, 45.15, 45.23,
+            45.47, 45.7, 45.76, 45.82, 46.54, 46.66, 46.79, 46.88, 46.96, 47.28,
+            47.38, 47.71, 48.33, 48.96, 49.1, 49.31, 49.48
           ]
         },
         {
           "host": "arturo-gonzalez-campos",
           "main": true,
-          "text": "Por un túnel, y tiene la forma de la chimenea hecha para que pase el tren. Y de repente le ves que entra en el túnel y que de repente retrocede porque está viniendo un rebaño de vacas.",
+          "text": "Con una vía maravillosa que pasa por un túnel y tiene la forma de la chimenea hecha para que pase el tren, y de repente le ves que entra en el túnel y que de repente retrocede porque está viniendo un rebaño de vacas.",
           "starts": [
-            4.55, 4.68, 4.83, 5.15, 5.22, 5.45, 5.55, 5.94, 6.04, 6.27, 6.83,
-            7.3, 7.45, 7.55, 8.35, 8.53, 9.07, 9.15, 9.22, 10.17, 10.27, 10.41,
-            10.56, 10.79, 10.89, 11.01, 11.95, 12.02, 12.15, 12.23, 12.63,
-            13.14, 13.43, 13.6, 14.14, 14.31, 14.72, 14.81
+            50.02, 50.1, 50.23, 50.33, 50.83, 50.93, 51.19, 51.32, 51.47, 51.79,
+            51.86, 52.09, 52.19, 52.58, 52.68, 52.91, 53.47, 53.94, 54.09,
+            54.19, 54.99, 55.17, 55.71, 55.79, 55.86, 56.81, 56.91, 57.05, 57.2,
+            57.43, 57.53, 57.65, 58.59, 58.66, 58.79, 58.87, 59.27, 59.78,
+            60.07, 60.24, 60.78, 60.95, 61.36, 61.45
+          ]
+        },
+        {
+          "host": null,
+          "text": "Si hay un obstáculo, incluida una vaca, actualmente es una locura.",
+          "starts": [
+            62.68, 62.74, 62.86, 62.96, 63.56, 63.9, 64.12, 64.28, 64.63, 64.78,
+            64.94
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Directamente se bajan y tiran de los raíles para poder hacer la curva.",
+          "starts": [
+            65.28, 65.77, 65.94, 66.41, 66.62, 66.94, 67.01, 67.2, 67.73, 68.52,
+            68.75, 69.15, 69.55
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Y esa parte me vuelve loco.",
+          "starts": [69.95, 70.2, 70.3, 70.63, 70.82, 71.18]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "En fin, hacen todo esto y aun así centrándose en el fondo en algo muy realista en su entorno. Eso resulta verosímil en cierto aspecto, o sea, tú te crees que ese tren ligero puede hacer esas cosas.",
+          "starts": [
+            71.74, 71.84, 72.4, 72.65, 72.9, 73.17, 73.3, 73.42, 73.73, 74.55,
+            74.66, 74.77, 75.06, 75.15, 75.53, 76.23, 76.73, 76.84, 77.74,
+            78.52, 78.83, 79.13, 79.69, 79.86, 80.18, 80.67, 80.74, 80.84,
+            80.98, 81.13, 81.57, 82.23, 82.4, 82.58, 82.94, 83.13, 83.31, 83.59
           ]
         }
       ]
     },
     {
       "title": "movie:992",
-      "context": "Sobre lo que se rompe en la película.",
-      "clip": "sherlockjr-rodrigo-rosa",
-      "startsAtSeconds": 2624,
-      "loudness": "7788698779978888657998887750101397898862100987877758577973987999877886668677678735887578887667666564667998688866577512216998788758878998756687300587758967688665577777777788998850111079868698998898789849988565785889897476771898888989464",
+      "context": "Cómo rompe las leyes de la física entrando en la pantalla y cambiando de escenario",
+      "clip": "sherlock-jr-2616-2696",
+      "startsAtSeconds": 2615,
+      "loudness": "79997864679898995100008898675566635200000788899755536636530007899988945779869730005879788868988888667889797760100299696973100897888767778794897899888786667767668860788477887666666556366899678875667611110898777868877999756588500087758886679765627766777778998871011048867888998999779969998665686889898477481789499889788873996988767798828887667899888111189879967758689899875897985765777743658965786599984012259878989998600005659742000799988967747988886648844110077879989621000799877584867644420057887764663898866652998631100000015887899999798959988979788899978888664888887988857108987887461666539864310759889667726477849999575357885036555668881008776775011110487765466887877577798640066678478786768875313778996899876766673884210499588666769300079859889960978997134899764898988865687888878886599977987885346688861",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "No solo la cuarta pared, sino las leyes de la física. Vemos a personajes entrando en una pantalla cinematográfica, como haría después Woody Allen en La rosa púrpura del Cairo, y saliendo de la pantalla. O un personaje que está en medio de la pantalla mientras cambia su entorno, está en la nieve y se queda al borde de un risco braceando y cae finalmente.",
+          "text": "El moderno Sherlock Holmes es una película que solo puede suceder en cine, nada más que en cine. Es una película que rompe no solo la cuarta pared, sino las leyes de la física: vemos a personajes entrando en una pantalla cinematográfica, como haría después Woody Allen en La rosa púrpura de El Cairo, y saliendo de la pantalla, o un personaje que está en medio de la pantalla mientras cambia su entorno; está en la nieve y se queda al borde de un risco braceando y cae finalmente; que está en el desierto y echa a correr y está en una calle, y todo sucede sin cortar el plano visualmente, es decir, para el espectador todo sucede sin aparente montaje. Y son trucos, además, absolutamente perfectos, porque muchas veces hay trucos imperfectos en la edad inicial del cine en que uno tiene que tener cierta manga ancha para darse cuenta de cómo veía el espectador las cosas y cómo podía sentirse fascinado por algo que un espectador más sofisticado ya no acepta tan bien, porque tiene el ojo mucho más educado. Sin embargo, en el caso de El moderno Sherlock Holmes, sigue siendo fascinante hoy en día.",
           "starts": [
-            0.02, 0.13, 0.33, 0.44, 0.75, 1.12, 1.48, 1.78, 2.23, 2.33, 3.05,
-            4.31, 4.6, 5.12, 5.78, 6.23, 6.32, 6.51, 6.86, 7.56, 7.74, 7.94,
-            8.39, 8.84, 9.16, 9.44, 9.6, 9.81, 10.12, 10.18, 10.5, 10.56, 10.93,
-            10.99, 11.06, 12.06, 12.12, 12.29, 12.72, 12.8, 12.99, 13.23, 13.53,
-            13.59, 13.69, 14.56, 14.91, 15.23, 15.38, 15.96, 16.56, 16.73,
-            16.93, 18.24, 18.44, 18.73, 18.98, 19.08, 19.38, 19.45, 19.77,
-            20.87, 22.05, 22.3, 22.53
+            0.01, 0.01, 0.02, 0.36, 0.86, 0.99, 1.13, 1.72, 2.32, 2.63, 2.85,
+            3.2, 3.33, 4.14, 4.8, 5.14, 5.3, 5.42, 6.12, 6.25, 6.46, 6.66, 7.14,
+            8.26, 8.37, 8.57, 8.68, 8.99, 9.36, 9.72, 10.02, 10.47, 10.57,
+            11.29, 12.55, 12.84, 13.36, 14.02, 14.47, 14.56, 14.75, 15.1, 15.8,
+            15.98, 16.18, 16.63, 17.08, 17.4, 17.68, 17.84, 18.05, 18.17, 18.3,
+            18.42, 18.74, 18.8, 19.17, 19.23, 19.3, 20.3, 20.36, 20.53, 20.96,
+            21.04, 21.23, 21.47, 21.77, 21.83, 21.93, 22.8, 23.15, 23.47, 23.62,
+            24.2, 24.8, 24.97, 25.17, 26.48, 26.68, 26.97, 27.22, 27.32, 27.62,
+            27.69, 28.01, 29.11, 30.29, 30.54, 30.77, 31.22, 31.44, 31.59,
+            31.69, 31.8, 32.39, 32.5, 32.68, 32.74, 33.16, 33.25, 33.64, 33.82,
+            34.01, 35.1, 35.17, 35.36, 35.69, 36.04, 36.44, 36.55, 36.87, 37.77,
+            37.86, 38.06, 38.25, 38.36, 39.15, 39.39, 40.45, 40.74, 42.15,
+            43.11, 43.17, 43.32, 43.58, 43.94, 44.83, 45.89, 46.09, 46.42,
+            47.33, 47.46, 47.75, 48.32, 48.42, 49.26, 50.02, 50.62, 51.05,
+            52.67, 52.97, 53.17, 53.58, 54.01, 54.35, 54.62, 55.01, 55.34,
+            56.34, 56.56, 56.83, 57.39, 57.73, 58.06, 58.28, 58.36, 58.93,
+            59.15, 59.95, 60.02, 60.25, 60.51, 60.9, 61.49, 61.69, 62.02, 62.13,
+            62.2, 63.05, 63.26, 64.31, 64.52, 66.72, 67.23, 67.46, 68.12, 68.31,
+            68.47, 68.56, 68.74, 69.0, 69.19, 70.01, 70.19, 70.47, 70.54, 70.62,
+            70.82, 71.02, 71.22, 71.55, 71.88, 72.48, 72.78, 73.1, 74.15, 74.36,
+            74.53
           ]
         }
       ]
     },
     {
       "title": "movie:992",
-      "clip": "sherlockjr-rodrigo-teatro",
-      "startsAtSeconds": 2727,
-      "loudness": "888888899986968679866776988754388889968587978786866577987686657301059409972278530378977331210888988959977896696725897859897988786889885867640",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Nada de lo que sucede en El moderno Sherlock Holmes se puede hacer en un teatro. Nada se puede hacer si no es con una cámara, si no es montando, si es puro cine de arriba abajo. Pero además es una celebración absoluta. O sea, es de tal perfección, de tal magia.",
-          "starts": [
-            0.02, 0.25, 0.31, 0.39, 0.48, 0.71, 0.77, 0.83, 1.05, 1.27, 1.49,
-            1.64, 1.91, 2.12, 2.21, 2.34, 3.07, 3.35, 3.48, 3.66, 3.85, 4.1,
-            4.26, 4.36, 4.54, 4.74, 5.15, 5.3, 5.45, 5.54, 6.13, 6.78, 7.11,
-            7.53, 8.18, 8.24, 8.54, 9.32, 9.44, 9.74, 9.85, 9.98, 10.67, 11.28,
-            11.34, 11.44, 11.55, 12.18, 12.47, 12.98, 13.05, 13.24
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:992",
-      "clip": "sherlockjr-juan-primero",
-      "startsAtSeconds": 2967,
-      "loudness": "888887898688665850008977776677651007976687778888888657856977787756767962007975685998457488779872002872887500096086888889956777301187737940000397996412000000898998886775798889586762048300",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Todo lo que él quería contar, era el primero en hacerlo. Y el primero en desarrollar la técnica para hacerlo, y el primero en mostrar la expresión experiencial que termina llegando al espectador. Eso es, no solo de una modernidad, sino de una inteligencia…",
-          "starts": [
-            0.02, 0.36, 0.55, 0.78, 0.91, 1.22, 2.02, 2.18, 2.24, 2.62, 2.7,
-            3.53, 3.66, 3.76, 4.07, 4.18, 4.56, 4.67, 5.03, 5.13, 5.65, 5.77,
-            5.86, 6.21, 6.55, 7.46, 7.62, 8.57, 10.88, 11.22, 11.6, 12.99, 13.1,
-            14.19, 14.5, 15.63, 15.79, 16.01, 16.08, 16.18, 16.7, 16.94, 17.0,
-            17.08
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:32318",
-      "clip": "navegante-juan-ricos",
-      "startsAtSeconds": 3212,
-      "loudness": "79884978897688998778558736898989988898777585664444558798762555466776787975754665798876873545647886575666588997997864",
+      "context": "La película dentro del sueño y cómo calculaban cada plano sin monitores",
+      "clip": "sherlock-jr-2696-2789",
+      "startsAtSeconds": 2696,
+      "loudness": "5999799878685768896887277778886987487998767566875597667779978868777999789888788877969888588768776899777666778878768987878886506777888996314888864479769995168699998987889899898987887787779988988888975106841989876487885788867794861010001887277868978853778587868978898678798983976688876744498897988988997689879999989899889899879878498477789886536997898866889597877664789867756470000871099412875207798754111009899898889758847865468987989889795888798767787588888889868878888810007799887742108898568889851000888789698788889888587887537995321103797655588779978897887887897869595576889887888564862110799887895667995997997168889975748695781872000885199971169689883898777377878877467676677445878877766887688865777761110788878461679876856297860111000041898879897767776378866998774777887787627671111088988988787667467555994757778767876676755414776454676454298999998968269777666566588199386675765873011087768986377611000666778566544455557665887642",
       "lines": [
         {
           "host": "javier-cansado",
-          "text": "Son torpísimos, es un camino de perfección.",
-          "starts": [0.02, 0.22, 1.03, 1.17, 1.25, 1.54, 1.6]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Dos ricos que llegan a un barco, están encerrados en un barco y no saben qué hacer con sus vidas.",
+          "text": "Son como dos películas, ¿no? En la película son dos, ¿no? Es una película y otra dentro de la película, ¿no?",
           "starts": [
-            2.92, 3.07, 3.39, 4.85, 5.04, 5.1, 5.18, 6.29, 6.4, 6.75, 6.81, 6.9,
-            7.13, 7.19, 7.31, 7.52, 7.59, 7.75, 7.86, 8.06
+            0.02, 0.19, 0.37, 0.48, 0.91, 1.29, 1.35, 1.44, 1.81, 2.05, 2.35,
+            2.52, 2.65, 2.78, 3.23, 3.57, 3.77, 3.97, 4.03, 4.13, 4.42
           ]
         },
         {
-          "host": "arturo-gonzalez-campos",
-          "text": "Un barco gigante, vamos a contarles. Un transatlántico gigante.",
-          "starts": [8.25, 8.32, 8.49, 8.95, 9.15, 9.21, 9.74, 9.89, 10.57]
+          "host": null,
+          "text": "Que es el sueño, ¿no? Que es esta parte del sueño de la que estamos hablando.",
+          "starts": [
+            4.53, 4.66, 4.77, 4.9, 5.31, 5.48, 5.72, 5.84, 6.06, 6.34, 6.48,
+            6.76, 6.82, 6.91, 6.98, 7.25
+          ]
+        },
+        {
+          "host": "javier-cansado",
+          "text": "Sí, sí, la primera parte cuando le pasa a él que le acusan de ladrón y tal, y luego cuando él se queda dormido, se desdobla y entra en la película. Cambian todos los personajes: los personajes que estaban en la primera parte de la película pasan a ser la película que están viendo los espectadores en el cine.",
+          "starts": [
+            7.71, 7.77, 7.9, 7.99, 8.14, 9.19, 9.4, 9.48, 9.74, 9.81, 10.0,
+            10.12, 10.74, 11.16, 11.23, 11.64, 11.72, 11.94, 12.01, 12.62,
+            12.79, 12.86, 12.97, 13.14, 15.48, 15.64, 16.03, 16.12, 16.61,
+            16.83, 16.92, 17.19, 17.47, 17.6, 17.67, 18.08, 18.14, 18.47, 18.56,
+            18.75, 18.84, 18.95, 19.12, 19.41, 19.5, 19.59, 25.3, 25.66, 25.72,
+            25.89, 26.04, 26.46, 26.54, 26.87, 27.39, 27.59, 28.02, 28.12, 28.18
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "¿Y eso es el antivodevil?",
+          "starts": [28.68, 28.81, 28.89, 28.98, 29.3]
+        },
+        {
+          "host": null,
+          "text": "Es algo bárbaro. Es una idea...",
+          "starts": [29.61, 29.72, 30.23, 30.56, 30.63, 30.77]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Nada de lo que sucede en El moderno Sherlock Holmes se puede hacer en un teatro. Nada se puede hacer si no es con una cámara, si no es montando; es puro cine de arriba abajo. Pero además es una celebración absoluta, o sea, es de tal perfección, de tal magia. Es una de esas cosas que solo se pueden hacer en un momento de estado de gracia y además con un operador que tiene que estar calculando absolutamente todo, como se hace ahora, pero ahora hay otras herramientas: ahora hay mezcladores que te permiten ver lo que has hecho, lo que estás haciendo ahora, asegurar la posición. Ahí tienen que calcular altura, tipo de ángulo, distancia exacta, postura, sin poder recurrir a una imagen grabada para asegurarse de cuál será la posición. Él tiene que recordar exactamente en qué posición ha quedado y eso tiene que ser exacto. El principio en el que se fundamentan muchos de esos trucos es el que ya animaba muchas de las películas de Méliès, por ejemplo, o de Segundo de Chomón en España. Pero hablamos de una perfección que va mucho más allá: es un acto de prestidigitación que trasciende la escena y que llega a la pantalla tensada.",
+          "starts": [
+            31.18, 31.41, 31.47, 31.55, 31.64, 31.87, 31.93, 31.99, 32.21,
+            32.43, 32.65, 32.8, 33.07, 33.28, 33.37, 33.5, 34.23, 34.51, 34.64,
+            34.82, 35.01, 35.26, 35.42, 35.52, 35.7, 35.9, 36.31, 36.46, 36.61,
+            36.7, 37.94, 38.27, 38.69, 39.34, 39.4, 39.7, 40.48, 40.6, 40.9,
+            41.01, 41.14, 41.83, 42.44, 42.5, 43.04, 43.23, 43.34, 43.63, 44.14,
+            44.21, 44.4, 44.72, 44.81, 44.95, 45.01, 45.18, 45.4, 45.48, 45.66,
+            45.8, 46.06, 46.29, 46.41, 46.51, 46.85, 47.4, 47.74, 47.83, 48.6,
+            48.66, 48.98, 49.18, 49.29, 50.16, 50.25, 50.44, 50.51, 50.67,
+            51.09, 51.54, 51.75, 52.0, 52.17, 52.39, 52.77, 52.94, 53.76, 53.94,
+            54.22, 54.84, 54.93, 55.0, 55.59, 55.68, 55.78, 56.19, 56.32, 56.44,
+            56.54, 56.7, 56.93, 57.01, 57.1, 57.28, 57.59, 57.8, 58.18, 58.3,
+            59.23, 59.32, 59.53, 59.62, 60.11, 60.62, 61.09, 61.45, 62.18,
+            62.66, 63.73, 64.66, 64.9, 65.22, 65.76, 65.82, 65.92, 66.4, 66.83,
+            66.97, 67.45, 67.53, 67.61, 67.8, 67.89, 68.33, 68.4, 68.59, 68.81,
+            69.2, 69.65, 69.72, 69.81, 70.12, 70.18, 70.92, 70.99, 71.08, 71.25,
+            71.32, 71.46, 76.05, 76.11, 76.39, 76.5, 76.61, 76.7, 76.81, 77.45,
+            77.7, 77.76, 77.94, 78.86, 79.02, 79.11, 79.22, 79.39, 79.85, 80.11,
+            80.17, 80.27, 80.56, 80.63, 81.05, 81.2, 81.59, 81.7, 81.76, 82.08,
+            82.14, 83.18, 83.63, 84.49, 84.6, 84.95, 85.01, 85.15, 85.92, 86.02,
+            86.11, 86.38, 86.57, 86.79, 86.91, 86.99, 87.32, 87.4, 89.0, 89.1,
+            89.56, 89.7, 90.7, 90.79, 90.91, 91.93, 92.02, 92.12, 92.53
+          ]
         }
       ]
     },
     {
       "title": "movie:32318",
-      "clip": "navegante-arturo-escafandra",
-      "startsAtSeconds": 3431,
-      "loudness": "9988999898765778966887889766647776998647843898986999978999888887889899978498858768677898321188898677885466759986566578887642157978998786797897897665520",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "Los momentos en los que él confiesa que estuvo a punto de morir, en la escena en la que él está fumando un cigarro y le ponen la escafandra y le cierran, y él sigue fumando. Dentro de la escafandra estaba pactado como que le dejaran un huequillo, y ese huequillo no se lo dejaron.",
-          "starts": [
-            0.02, 0.16, 0.51, 0.59, 0.7, 0.88, 1.0, 1.39, 1.45, 1.65, 1.71, 2.0,
-            2.07, 2.39, 2.57, 2.86, 3.17, 3.25, 3.33, 3.55, 3.76, 4.19, 4.64,
-            4.81, 5.17, 5.24, 5.33, 5.79, 6.18, 7.06, 7.17, 7.3, 7.81, 7.89,
-            7.96, 8.19, 9.26, 9.55, 9.8, 10.05, 10.3, 10.59, 10.96, 11.14,
-            11.27, 11.41, 12.58, 12.68, 13.12, 13.22, 13.39, 13.75, 13.84,
-            13.95, 14.06
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:32318",
-      "context": "Una escena que Keaton quitó de la película.",
-      "clip": "navegante-rodrigo-peces",
-      "startsAtSeconds": 3494,
-      "loudness": "996409888789879877787777887887768612000009977756898876757666677777698999857865697898878688877755679796998211077679699986100566420",
+      "context": "La escena submarina con escafandra en la que Keaton casi muere",
+      "clip": "the-navigator-3357-3449",
+      "startsAtSeconds": 3356,
+      "loudness": "8634599997788878877507898867657752000774675686687477766675677578888877678878998511110008878999899520058988978788877655696864000014699777787544652004387788776502155897054669664120006867895850000698998777998875759976476488875985760876364000489857777986300056687974000000587776985687765102786586667798877575587568654666597521210678688768989987434769966654679365100000078887886558828677666653153898767767766578777677786101106862658987775767887578766558879876887768974121126988877488643126436688646766887764775665466556488898774123774125552210375431009999979998776768888613578876887628788899710110007998899399878867857897899978976766652107999887498689887888887751455379776589699599997978877777999998887778888899569867787510699889999777758999997397889999776897886744668755767788655536665887517626787866878848888787777688888867587738568576887210087787666772355639874555678776531057876997775785885785656556588516455897655336797763",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Él tiene que empezar a dirigir el tráfico con bancos de peces diferentes. Y él coge una estrella de mar, se la pone como si fuera una autoridad y empieza a dar el paso a un banco de peces, y los otros esperan.",
+          "text": "Uno de los ejemplos más famosos, más legendarios, de la conexión entre historia y gag, y cómo se puede sacrificar algo magnífico, sucede precisamente en El navegante. Keaton habló muchas veces, con gran frecuencia, de cómo la que para él era una de las mejores escenas, más divertidas, más cómicas de su carrera, salió de la película en la sala de montaje, precisamente por lo que comentábamos antes. Hay una escena en la que hay una serie de indígenas salvajes que raptan a la chica, y él se supone que tiene que hacer algo para poder reaccionar, mientras además se puede liar una muy grande arriba. Y lo recuerdo muy de memoria, tal vez esté fallando en algunos detalles.",
           "starts": [
-            0.02, 0.49, 0.74, 0.82, 1.07, 1.13, 1.46, 1.58, 2.04, 2.25, 2.57,
-            2.65, 2.97, 4.11, 4.17, 4.31, 4.53, 4.6, 4.95, 5.03, 5.28, 5.4,
-            5.52, 5.75, 5.92, 6.05, 6.26, 6.67, 7.91, 7.99, 8.25, 8.31, 8.43,
-            8.54, 8.94, 9.44, 9.56, 9.83, 9.92, 10.92, 10.98, 11.12, 11.34
+            4.64, 4.74, 4.8, 4.92, 5.24, 5.4, 5.88, 6.06, 6.63, 6.71, 6.8, 7.33,
+            8.73, 9.41, 9.79, 10.17, 10.26, 10.45, 10.56, 10.72, 11.22, 11.63,
+            12.89, 13.29, 13.76, 13.82, 13.94, 15.05, 16.16, 16.72, 17.06,
+            17.54, 18.01, 18.23, 19.41, 19.5, 19.65, 19.8, 19.93, 20.22, 20.31,
+            20.43, 20.55, 20.61, 20.78, 21.29, 21.78, 21.96, 22.59, 22.81,
+            23.96, 24.18, 24.45, 25.45, 26.92, 27.0, 27.14, 27.48, 27.55, 27.63,
+            28.7, 28.79, 29.3, 29.82, 29.92, 30.04, 30.14, 30.88, 31.27, 31.38,
+            31.54, 32.56, 32.7, 32.81, 32.93, 33.04, 33.21, 33.52, 34.27, 35.12,
+            36.5, 37.5, 37.98, 38.06, 39.08, 39.23, 39.38, 39.46, 39.55, 39.9,
+            39.98, 40.2, 40.27, 40.46, 40.77, 40.96, 42.02, 42.88, 43.27, 44.49,
+            44.65, 44.89, 45.14, 45.33, 45.55, 45.8, 46.84, 48.27, 48.45, 49.23,
+            49.33, 49.4, 49.76, 49.91, 50.02, 50.16, 50.6, 51.02, 51.34
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Está perfecto.",
+          "starts": [52.46, 52.66]
+        },
+        {
+          "host": null,
+          "text": "Gracias.",
+          "starts": [53.13]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Y en un momento dado, él con una escafandra se va al fondo del mar y desarrolla toda una serie de gags, algunos muy divertidos, maravillosos, de cómo arregla algo como si fuera un coche.",
+          "starts": [
+            54.63, 54.74, 54.84, 54.91, 55.28, 55.49, 55.57, 55.73, 55.8, 56.72,
+            57.01, 57.34, 57.75, 58.26, 58.41, 59.45, 59.59, 60.2, 60.35, 60.51,
+            60.74, 60.83, 61.22, 61.56, 61.8, 63.03, 64.27, 64.34, 64.59, 66.2,
+            66.47, 66.63, 66.73, 66.91, 67.04
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Se lava las manos en un balde de agua, debajo del agua.",
+          "starts": [
+            68.99, 69.06, 69.26, 69.43, 69.72, 69.78, 69.89, 70.16, 70.27,
+            70.79, 71.12, 71.25
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Hay un duelo de peces espada.",
+          "starts": [71.87, 72.06, 72.24, 72.62, 72.7, 73.02]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Fue uno de los momentos en los que él confiesa que estuvo a punto de morir, en la escena en la que está fumando un cigarro y le ponen la escafandra y le cierran, y él sigue fumando dentro de la escafandra. Estaba pactado que le dejaran un huequillo, y ese huequillo no se lo dejaron.",
+          "starts": [
+            74.42, 74.52, 74.62, 74.7, 74.84, 75.19, 75.27, 75.38, 75.56, 75.68,
+            76.07, 76.13, 76.33, 76.39, 76.68, 76.75, 77.07, 77.25, 77.54,
+            77.85, 77.93, 78.01, 78.44, 78.87, 79.32, 79.49, 79.85, 79.92,
+            80.01, 80.47, 80.86, 81.74, 81.85, 81.98, 82.49, 82.57, 82.64,
+            82.87, 83.94, 84.23, 84.48, 84.73, 84.98, 85.27, 85.82, 85.95,
+            86.09, 87.26, 87.36, 87.8, 87.9, 88.07, 88.43, 88.52, 88.63, 88.74
           ]
         }
       ]
     },
     {
       "title": "movie:32318",
-      "clip": "navegante-cansado-risa",
-      "startsAtSeconds": 3525,
-      "loudness": "8899885577659889648767898464778998841888969766779688768889997411068798888476659887778899958678795788987497888652189997987855696662",
+      "context": "Por qué el gag de los peces funcionaba en el tráiler pero no en la película",
+      "clip": "the-navigator-3514-3597",
+      "startsAtSeconds": 3513,
+      "loudness": "7787768768888877897896763557536765547877776265466778734656566746775666577468566976456566877766310116688977877996998788897855666288886477577884636788978418889787667687876688799974110587987785766498877788998687787867889883978886521899969868554958978878879985100077888875776525155510010000895054966737766674115577999897777697667686556765200000788771178789861047878616576753657798410000475768798310007766767940006675876777656543000006996053699752130037987776787874657887797764763202000699610000058857799787888750000088788977300685888856879777874858788862788782988666599876657756668862467659797103868898878775768585777645699510399878989997948898799688889947977998886786109974866562200100797999985799876987766566578999888986110058998988599968687876488989574889742288989989773009696899899898640007788899988888848631320098458868886610037765385885452",
       "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Para referentes modernos, si os acordáis del principio de Buscando a Nemo, hay un homenaje clarísimo a ese momento, cuando aparece un guarda que va dirigiendo los bancos de peces.",
+          "starts": [
+            0.02, 0.4, 1.49, 2.36, 2.74, 2.9, 3.25, 3.35, 3.78, 4.56, 4.88, 5.2,
+            5.52, 5.68, 5.89, 6.34, 7.41, 7.54, 7.77, 8.13, 8.29, 8.59, 8.75,
+            9.1, 9.24, 9.91, 10.34, 10.48, 10.74, 10.96
+          ]
+        },
+        {
+          "host": "javier-cansado",
+          "text": "Veis lo que yo decía antes, que se demora, que es maravilloso, cinco minutos lo que tarda en hacer varios gags que no son necesarios para la narración, que de pronto dice que hay que explotarlo porque hace risa.",
+          "starts": [
+            11.17, 11.63, 11.74, 11.82, 11.93, 12.13, 12.74, 13.62, 13.77,
+            14.11, 14.23, 14.39, 15.22, 15.53, 15.94, 16.04, 16.16, 16.43,
+            16.49, 17.25, 17.49, 18.15, 18.24, 18.34, 18.49, 18.93, 19.06,
+            19.13, 19.69, 19.87, 19.95, 20.3, 20.64, 20.99, 21.05, 21.17, 21.99,
+            22.22, 22.44
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Es divertidísimo. Él se plantea en un momento dado precisamente eso que acabas de decir. Cuenta Rodrigo que el gag se cayó, nosotros no lo hemos visto nunca. Pero eso pasa porque lo prueban en un pase de prueba y la gente no se ríe; de hecho, se siente incómoda en ese momento. Hubo toda clase de explicaciones, dice, pero yo con la que me quedo es con la siguiente: con que, por muy gracioso que fuese, en ese momento la gente lo único que estaba dispuesta a apoyar era que yo hiciera lo necesario para salvar a la chica y poner el barco otra vez en marcha, que era imprescindible.",
+          "starts": [
+            22.94, 23.36, 24.07, 24.2, 24.35, 24.71, 24.79, 24.9, 25.26, 26.03,
+            26.47, 26.62, 26.69, 27.05, 27.14, 30.85, 31.06, 31.35, 31.45,
+            31.58, 31.71, 31.84, 32.12, 32.53, 32.63, 32.69, 32.88, 33.11,
+            34.01, 34.18, 35.61, 35.82, 36.09, 36.34, 36.6, 38.41, 38.51, 38.76,
+            38.83, 39.66, 39.73, 39.8, 39.98, 40.07, 40.25, 40.84, 40.9, 41.04,
+            41.12, 41.38, 41.78, 41.86, 42.01, 44.67, 44.89, 45.06, 45.27,
+            45.34, 45.81, 45.96, 46.14, 46.29, 46.41, 46.49, 46.57, 46.69,
+            46.84, 46.9, 47.02, 47.1, 49.16, 49.32, 49.42, 49.61, 49.8, 50.15,
+            50.25, 51.23, 51.37, 51.55, 52.36, 52.51, 53.15, 53.26, 53.54,
+            53.63, 53.91, 54.35, 54.42, 55.04, 55.19, 55.3, 55.41, 55.76, 55.94,
+            56.56, 57.35, 58.04, 58.18, 58.36, 59.17, 59.28, 59.63, 59.8, 60.09,
+            60.29, 60.41, 60.56, 60.88, 60.98, 61.09
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Claro, porque más allá de lo subjetivo de que a él le entusiasmaba, iba más allá de un gag, era una escena completa. Más allá del hecho de que a él le pareciera de las mejores escenas de su carrera, sucede que en el tráiler, por ejemplo, donde sí que se vio el gag, funcionaba maravillosamente y se reía todo el mundo. Funcionaba muy bien, era una gran escena; es en la película cuando no funciona.",
+          "starts": [
+            62.25, 62.48, 62.74, 62.96, 63.15, 63.22, 63.33, 63.93, 64.0, 64.1,
+            64.16, 64.22, 64.28, 65.44, 65.65, 65.82, 65.99, 66.05, 66.15,
+            66.59, 66.71, 66.83, 67.17, 68.21, 68.49, 68.73, 68.87, 69.07,
+            69.13, 69.22, 69.3, 69.39, 69.51, 70.42, 70.51, 70.63, 70.83, 71.16,
+            71.22, 71.34, 72.18, 72.64, 72.77, 72.85, 73.03, 73.44, 73.58,
+            73.99, 74.19, 74.32, 74.4, 74.49, 74.61, 74.68, 74.88, 75.78, 77.13,
+            77.22, 77.48, 77.78, 78.04, 78.14, 78.88, 79.32, 79.56, 79.79,
+            79.91, 80.07, 80.24, 81.23, 81.58, 81.75, 81.87, 82.75, 82.97, 83.04
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:32600",
+      "context": "La premisa contrarreloj de la herencia en Las siete ocasiones",
+      "clip": "seven-chances-4335-4415",
+      "startsAtSeconds": 4335,
+      "loudness": "8985879968698835885745772024666663796886778888767766675536478879838568778868988457765686677657664521218888510119999687777578486889410089999987778898787788784657998879867757889989899675879896998838871678851000459978889985894051044599979885379599647596779997787768898888997832877889879888998898899897899898788879987899998999878878789878668867698999989798988998977998888997878489978798789778757887478898887768888765788564768998744777677665566998797998867787786499787776657886888877777888676557872000767785860110007998417178988679877868788785538889998878878874210079876789969898886652008786888885769778889732287675996244559886688889779211007887986488878620002886769956177679982698885400000646898978875555748887798850000679971677898559754888798385284677889988698777668988749431110015898875883000000987640",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Las siete ocasiones empieza así. Es un tío que de repente va a heredar una locura de siete millones de dólares, que claro, el déficit se nota, pero tiene que estar casado en una hora determinada, el día de su cumpleaños, creo, antes de las siete de la tarde.",
+          "starts": [
+            0.02, 0.29, 0.73, 1.73, 2.17, 2.61, 2.77, 3.37, 3.59, 3.81, 3.9,
+            4.29, 4.35, 4.42, 4.76, 6.07, 6.61, 6.85, 7.08, 7.48, 7.59, 7.92,
+            8.04, 8.82, 8.96, 10.16, 10.31, 11.59, 11.74, 11.98, 12.1, 12.41,
+            13.94, 14.05, 14.48, 14.77, 15.32, 15.44, 15.53, 15.59, 15.69, 16.4,
+            16.67, 16.88, 16.94, 17.03, 17.26, 17.34, 17.48
+          ]
+        },
         {
           "host": "javier-cansado",
           "main": true,
-          "text": "Lo que yo decía antes, que se demora, que es maravilloso, cinco minutos, lo que tarda en hacer varios gags que no son necesarios para la narración, que de pronto se dice: «Esto, esto hay que explotarlo». Porque hace risa.",
+          "text": "Esa es la parte que dices: pero ¿por qué? Porque es inmediato, ¿sabes? Dame una semana, ¿sabes qué? Es que es a esa hora, dice: anda, pues si es dentro de un rato.",
           "starts": [
-            0.02, 0.13, 0.21, 0.32, 0.52, 1.13, 2.01, 2.16, 2.5, 2.62, 2.78,
-            3.61, 3.92, 4.33, 4.43, 4.55, 4.82, 4.88, 5.64, 5.88, 6.54, 6.63,
-            6.73, 6.88, 7.32, 7.45, 7.52, 8.08, 8.26, 8.34, 8.63, 8.69, 8.88,
-            9.19, 9.38, 9.44, 9.56, 10.38, 10.61, 10.83
+            18.57, 18.63, 18.71, 18.77, 19.06, 19.19, 19.44, 20.87, 20.96,
+            21.27, 21.39, 21.5, 21.95, 22.99, 23.17, 23.31, 23.84, 24.17, 24.61,
+            24.72, 24.85, 24.97, 25.09, 25.24, 25.46, 25.67, 25.89, 26.1, 26.32,
+            26.53, 26.75, 26.81, 26.91
           ]
         },
         {
-          "host": "juan-gomez-jurado",
-          "text": "Es divertidísimo.",
-          "starts": [11.33, 11.75]
-        }
-      ]
-    },
-    {
-      "title": "movie:32318",
-      "context": "Por qué el gag de los peces no funcionó.",
-      "clip": "navegante-juan-chica",
-      "startsAtSeconds": 3563,
-      "loudness": "3879988889975100008989898830069598885698977787486889996279878399876669987766785666896246765979710397899987987587858578764669962028730",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Por muy gracioso que fuese, en ese momento la gente lo único que estaba dispuesta a apoyar era que yo hiciera lo necesario para salvar a la chica y poner el barco otra vez en marcha, que era imprescindible.",
+          "host": null,
+          "text": "Ya, pero para las personas ansiosas como yo, lo paso muy mal.",
           "starts": [
-            0.02, 0.21, 0.4, 0.75, 0.85, 1.83, 1.97, 2.15, 2.96, 3.11, 3.75,
-            3.86, 4.14, 4.23, 4.51, 4.95, 5.02, 5.64, 5.79, 5.9, 6.01, 6.36,
-            6.54, 7.16, 7.46, 8.64, 8.78, 8.96, 9.77, 9.88, 10.23, 10.4, 10.69,
-            10.89, 11.01, 11.16, 11.48, 11.58, 11.69
+            29.83, 29.97, 30.14, 30.27, 30.38, 30.73, 31.2, 31.4, 31.75, 32.11,
+            32.46, 32.6
           ]
-        }
-      ]
-    },
-    {
-      "title": "movie:33015",
-      "clip": "oeste-arturo-vaca",
-      "startsAtSeconds": 3863,
-      "loudness": "6867869996978786986241887867699889857877799654441411655695100778687962866576766667878799969976888755758789877466769998989878778774988631",
-      "lines": [
+        },
         {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "Este tío está haciendo dos películas al año y casi todas son maravillosas. O sea que de repente la de la vaca, pues le puedes perdonar, porque aún así tiene un montón de momentos. La llamaba así la película: la de la vaca.",
+          "host": "javier-cansado",
+          "text": "Claro, yo lo paso muy mal. Y sobre todo porque lo que está en juego no era la vida, era el dinero. Claro, siete millones; digo, dale al muchacho dos días por lo menos.",
           "starts": [
-            0.02, 0.22, 0.39, 0.48, 0.97, 1.11, 1.57, 1.65, 2.35, 2.43, 2.84,
-            3.19, 3.61, 4.5, 4.56, 4.66, 5.21, 5.3, 6.09, 6.26, 6.33, 6.47,
-            6.97, 7.2, 7.31, 7.58, 8.54, 8.79, 9.04, 9.35, 9.73, 9.96, 10.43,
-            10.96, 11.38, 11.47, 11.7, 11.86, 11.94, 12.26, 12.6, 12.7, 12.79
+            32.81, 32.96, 33.06, 33.12, 33.27, 33.43, 33.58, 34.08, 34.27,
+            34.41, 34.6, 34.66, 34.73, 34.84, 34.92, 35.09, 35.2, 35.26, 35.37,
+            35.56, 35.64, 35.78, 36.01, 36.27, 36.52, 36.95, 37.41, 37.57,
+            37.64, 38.06, 38.27, 38.61, 38.76, 38.89
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Es una cosa en el fondo muy Verne, efectivamente, como La vuelta al mundo en ochenta días, solamente en un día, pero eso de que el reloj suena y algo ha sucedido o no ha sucedido también tiene mucho que ver con Phileas Fogg. Pero es una celebración de la libertad absoluta creativa, de la libertad visual, y es una oda al surrealismo en su aspecto de imaginación. Es decir, ver a un tío huyendo perseguido por tres mil novias ataviadas con su traje de novia es una imagen imposible, es una imagen perfecta, es una especie de pesadilla perfecta, muy divertida.",
+          "starts": [
+            39.62, 39.72, 39.87, 40.05, 40.12, 40.18, 40.42, 40.65, 41.01, 41.1,
+            41.19, 41.28, 41.37, 41.46, 41.55, 41.64, 42.09, 42.62, 43.11,
+            43.21, 43.91, 44.16, 44.35, 45.05, 45.14, 45.22, 45.37, 45.71,
+            46.33, 46.79, 47.05, 47.11, 47.58, 47.64, 47.74, 47.8, 48.28, 48.5,
+            48.66, 48.91, 49.05, 49.61, 49.89, 50.17, 51.05, 51.8, 51.94, 52.07,
+            52.57, 52.63, 52.72, 53.16, 54.02, 54.45, 54.52, 54.62, 55.04,
+            56.46, 56.52, 56.62, 56.97, 59.14, 59.27, 60.51, 60.58, 60.68,
+            61.79, 61.85, 62.46, 62.87, 63.63, 63.73, 63.79, 63.97, 64.38,
+            65.79, 66.2, 66.49, 66.8, 67.28, 68.52, 69.66, 69.78, 69.93, 70.28,
+            70.57, 71.5, 71.62, 72.16, 72.53, 73.17, 73.31, 73.4, 74.01, 74.54,
+            74.63, 74.73, 75.09, 75.86, 76.57, 77.76, 78.07
           ]
         }
       ]
     },
     {
       "title": "movie:32600",
-      "clip": "ocasiones-rodrigo-pesadilla",
-      "startsAtSeconds": 4401,
-      "loudness": "768977377779995699987420000656888888876526768888688961000679972078899558865798499576485668789898788718678988758731010002899876884000010898752",
+      "context": "Cómo surgió la escena de las piedras rodantes y las novias en Las siete ocasiones",
+      "clip": "seven-chances-4422-4478",
+      "startsAtSeconds": 4422,
+      "loudness": "778988984776698776478506998676774110077998888719748687678879768998797898898888879668878989889886776775188887875998788889886687878788886661000078969975478974087567999963789897739988626698987678799868888899878645698889948511077777788887673009987888841898885699878898777557859848678658877387558758876579788874952738898788885675458453988763853688877858686688887868831078778578884772651455556555436377778766553657789599888566789764741145444105567527488638967438677310476555545489610045407778879888688512365555676476215999999899789887797998897888898878747776754002034",
       "lines": [
         {
           "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Perseguido por tres mil novias ataviadas con su traje de novia, es una imagen imposible, es una imagen perfecta, es una especie de pesadilla perfecta, muy divertida.",
+          "text": "La propia escena en la que empieza a esquivar piedras que caen comienza con unas piedrecitas rodantes que empiezan a ganar tamaño.",
           "starts": [
-            0.02, 0.43, 0.72, 1.03, 1.51, 2.75, 3.89, 4.01, 4.16, 4.51, 4.8,
-            5.73, 5.85, 6.39, 6.76, 7.4, 7.54, 7.63, 8.24, 8.77, 8.86, 8.96,
-            9.32, 10.09, 10.8, 11.99, 12.3
+            0.02, 0.13, 0.44, 0.88, 0.97, 1.06, 1.12, 1.6, 1.69, 2.36, 2.78,
+            2.91, 3.72, 4.24, 4.38, 4.61, 5.46, 6.13, 6.22, 6.49, 6.59, 6.83
           ]
-        }
-      ]
-    },
-    {
-      "title": "movie:32600",
-      "clip": "ocasiones-rodrigo-piedras",
-      "startsAtSeconds": 4432,
-      "loudness": "858459975886998764886878888756500000888888553788720864789998518798967699885267888765888987778879988775357978888774100878578888776620399877887219978838987888967865677697676773778765865785488756887888677200",
-      "lines": [
+        },
         {
-          "host": "juan-gomez-jurado",
-          "text": "Ve que ruedan un par de piedras y dice: «Oye, ¿y si hacemos rodar más?».",
+          "host": null,
+          "text": "Y porque él se tropieza, ¿eh?, que no estaba ni en su cabeza. Claro, ve que ruedan un par de piedras y dice: oye, ¿y si hacemos rodar más?",
           "starts": [
-            0.02, 0.11, 0.31, 0.76, 0.86, 1.05, 1.13, 1.64, 1.7, 1.84, 1.97,
-            2.03, 2.2, 2.55, 2.82
+            7.31, 7.38, 7.59, 7.65, 7.78, 8.3, 8.43, 8.86, 8.97, 9.18, 9.29,
+            9.7, 9.84, 10.32, 10.65, 10.74, 10.94, 11.39, 11.49, 11.68, 11.76,
+            12.27, 12.33, 12.47, 12.6, 12.66, 12.83, 13.18, 13.45
           ]
         },
         {
           "host": "rodrigo-cortes",
-          "text": "Y esa escena acaba con…",
-          "starts": [3.6, 3.68, 3.82, 4.31, 5.1]
-        },
-        {
-          "host": "rodrigo-cortes",
           "main": true,
-          "text": "Miles y miles de piedras enormes de cartón piedra cayendo hacia él mientras va ladera abajo, aterrizando con el pie, con la espalda, con la vista.",
+          "text": "Y esa escena acaba con miles y miles de piedras enormes de cartón piedra cayendo hacia él mientras va ladera abajo aterrizando con el pie, con la espalda, con la vista.",
           "starts": [
-            5.42, 6.2, 6.31, 6.8, 6.88, 7.57, 8.13, 8.2, 8.58, 9.0, 9.39, 9.64,
-            9.77, 10.39, 10.58, 10.81, 11.68, 13.61, 13.9, 14.31, 14.55, 14.68,
-            14.76, 15.25, 15.37, 15.52
+            14.23, 14.31, 14.45, 14.94, 15.73, 16.05, 16.83, 16.94, 17.43,
+            17.51, 18.2, 18.76, 18.83, 19.21, 19.63, 20.02, 20.27, 20.4, 21.02,
+            21.21, 21.44, 22.31, 24.24, 24.53, 24.94, 25.18, 25.31, 25.39,
+            25.88, 26.0, 26.15
           ]
         },
         {
           "host": "arturo-gonzalez-campos",
-          "text": "Y mientras, abajo le espera un ejército de mujeres vestidas de novia.",
+          "text": "Y mientras abajo le espera un ejército de mujeres vestidas de novia. Es un momento tan mágico del cine, de ese surrealismo, que no me extraña que los surrealistas adoraran a Keaton.",
           "starts": [
-            15.81, 15.91, 16.24, 16.85, 17.26, 17.61, 17.8, 18.43, 18.5, 18.91,
-            19.44, 19.51
+            26.44, 26.54, 26.87, 27.48, 27.89, 28.24, 28.43, 29.06, 29.13,
+            29.54, 30.07, 30.14, 30.44, 31.09, 31.23, 32.14, 32.58, 33.6, 33.73,
+            34.88, 34.94, 35.12, 36.41, 36.54, 36.78, 36.87, 37.27, 38.56,
+            38.71, 39.4, 40.02, 40.43
           ]
-        }
-      ]
-    },
-    {
-      "title": "movie:32600",
-      "clip": "ocasiones-juan-arca",
-      "startsAtSeconds": 4463,
-      "loudness": "88985677898757512455452055676274786279664377773104765655454797100455178879899887986233665657874763238999998997898876879986978888988587467767550000",
-      "lines": [
+        },
         {
           "host": "juan-gomez-jurado",
           "main": true,
-          "text": "Esa escena es obviamente la gran inspiración del principio de En busca del arca perdida, la versión cutre de La momia.",
+          "text": "¿Sabéis que esa escena es obviamente la gran inspiración del principio de En busca del arca perdida? La versión cutre de la momia.",
           "starts": [
-            0.45, 0.61, 0.97, 1.14, 2.41, 2.58, 2.79, 3.67, 3.85, 5.01, 5.17,
-            5.28, 5.51, 5.61, 5.79, 6.93, 7.08, 7.51, 7.81, 7.87, 7.96
+            40.84, 41.15, 41.74, 41.9, 42.26, 42.43, 43.7, 43.87, 44.08, 44.96,
+            45.14, 46.3, 46.46, 46.57, 46.8, 46.9, 47.08, 48.22, 48.37, 48.8,
+            49.1, 49.16, 49.25
           ]
         },
         {
           "host": "arturo-gonzalez-campos",
           "text": "La piedra rodando, claro.",
-          "starts": [8.45, 8.54, 8.97, 9.41]
+          "starts": [49.74, 49.83, 50.27, 50.7]
         },
         {
           "host": "juan-gomez-jurado",
-          "text": "Y los hovitos esperando abajo, en medio, con arcos.",
+          "text": "Y los Hovitos esperando abajo en medio con ramos, con arcos, ¿no?",
           "starts": [
-            10.68, 10.77, 11.09, 11.41, 11.87, 12.3, 12.41, 12.5, 13.63
+            51.97, 52.06, 52.38, 52.7, 53.16, 53.59, 53.7, 53.79, 54.06, 54.42,
+            54.92, 55.35
           ]
         }
       ]
     },
     {
-      "title": "movie:32600",
-      "context": "La nota en la que pide matrimonio.",
-      "clip": "ocasiones-arturo-sobre",
-      "startsAtSeconds": 4739,
-      "loudness": "26787588758788410111157877997841007875738886317777779879567768787769778778951111985111178889857874858884777679976221111110007899999878699998798299759997400499972668886887886487656447535666755364664455445300",
+      "title": "movie:961",
+      "context": "Por qué El maquinista de la General es una película estructuralmente perfecta",
+      "clip": "the-general-5221-5273",
+      "startsAtSeconds": 5220,
+      "loudness": "76783000297858899845896987798883748350373758877768777857487896783620006888898388996887877648888740748979676776898876657799989948788787777541113888985679867657311000007758678877749888887324665887778677658777776888886878878777689989889979759864888799989989874999587540098977848996698875787877687958768889862179987675756179989899979886985868867877788899720879787996998628987857984587999764776365547777655546376101225589988787387999999999899978864355585789763958667687784667535777898899888776548831110578788878678986889971000012",
       "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "La película es divertidísima, pero además es perfecta. Es perfecta estructuralmente, es perfecta de rodar. Está como en el cenit de su carrera también como actor y todo funciona a las mil maravillas. Estamos hablando de una verdadera catedral cinematográfica y una de esas películas inmortales.",
+          "starts": [
+            1.32, 1.43, 1.7, 2.0, 2.65, 2.77, 2.97, 3.21, 3.87, 4.02, 4.62,
+            5.35, 5.43, 6.03, 6.11, 7.0, 7.22, 7.4, 7.49, 7.82, 8.14, 8.21,
+            8.38, 8.71, 9.03, 9.82, 10.17, 10.23, 10.43, 10.62, 10.81, 10.94,
+            11.18, 11.72, 11.98, 12.18, 12.24, 12.35, 12.61, 13.13, 14.28,
+            14.34, 14.47, 14.53, 14.82, 15.37
+          ]
+        },
         {
           "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "Tira el sobre hacia arriba. Y se queda esperando abajo, no vemos la reacción de la mujer, se queda esperando abajo y de repente lo que cae es una lluvia de papelitos sobre su cabeza. Que ya es brillante per se, pero la reacción de él, que simplemente lo único que hace es colocarse la chaqueta y decir: «Vale, esto no ha pasado».",
+          "text": "No hay película, yo creo que es lo que tú decías, ¿no?, que tenga una escena de tren que no haya hecho una referencia a eso.",
           "starts": [
-            0.02, 0.38, 0.5, 0.85, 1.09, 2.13, 2.19, 2.28, 2.44, 3.44, 3.99,
-            4.15, 4.61, 4.8, 5.2, 5.26, 5.34, 5.66, 5.8, 5.94, 6.31, 6.68, 6.76,
-            6.82, 7.06, 7.14, 7.26, 8.01, 8.72, 8.89, 9.24, 9.31, 9.88, 10.64,
-            10.8, 12.4, 12.56, 12.77, 12.89, 13.27, 13.41, 13.59, 13.82, 14.11,
-            14.83, 14.98, 16.09, 16.18, 16.74, 16.82, 17.06, 17.13, 17.27,
-            17.36, 17.8, 17.9, 18.42, 18.82, 19.14, 19.28, 19.45, 19.51, 19.57
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:961",
-      "clip": "general-rodrigo-locomotora",
-      "startsAtSeconds": 4990,
-      "loudness": "6788887889876888778665787888879988874667574878837987860122105876437888588885777877888676798877777788877646689767688776679861187889988879574164897635445559750177666578860477667688999898996999999969799997540",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Pasan barbaridades que no deberían pasar, con ejércitos enteros y con la destrucción de un puente que hace caer una verdadera locomotora, y además no como la de La ley de la hospitalidad, una gran locomotora. Le prendieron fuego a un bosque por accidente, pero se lo prendieron. Luego hubo que pagarlo, y ahí estaban. Y quedaban los del pueblo para ver el incendio.",
-          "starts": [
-            0.02, 0.37, 1.21, 1.3, 1.4, 1.64, 1.89, 2.09, 2.78, 3.32, 3.39,
-            3.72, 3.94, 4.47, 4.53, 4.8, 6.61, 6.91, 7.18, 7.55, 7.86, 8.41,
-            9.08, 9.18, 9.49, 9.63, 9.83, 9.95, 10.03, 10.13, 10.24, 10.3,
-            10.37, 10.97, 11.25, 11.56, 12.49, 12.65, 13.2, 13.4, 13.46, 13.52,
-            13.97, 14.08, 14.71, 14.89, 15.0, 15.07, 15.81, 15.98, 16.23, 16.32,
-            16.95, 17.06, 17.21, 17.6, 17.71, 18.07, 18.21, 18.35, 18.8, 19.07,
-            19.18, 19.3
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:961",
-      "context": "El rodaje de la caída del tren.",
-      "clip": "general-juan-ninos",
-      "startsAtSeconds": 5071,
-      "loudness": "7987999996878778767766843286735489946767404884881777789997176878777776377889823760097788736777300078888688754666738999686447427989773889687578399987886872376981054420",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Todo el pueblo iba a ver cómo tiraban esa locomotora abajo porque les parecía divertidísimo. Y los niños estaban merendando al lado de toneladas de explosivos.",
-          "starts": [
-            0.02, 0.19, 0.28, 0.59, 0.76, 0.82, 0.94, 1.12, 1.4, 1.48, 1.93,
-            2.59, 2.81, 2.97, 3.33, 4.27, 5.1, 5.3, 5.91, 6.29, 7.07, 7.24, 7.5,
-            8.3, 8.79, 8.85
+            16.62, 16.69, 16.78, 17.32, 17.43, 17.57, 17.68, 18.74, 18.8, 18.88,
+            19.0, 19.31, 20.21, 20.34, 20.63, 20.75, 21.09, 21.16, 21.46, 21.59,
+            21.87, 22.81, 23.04, 23.31, 24.14, 24.27
           ]
         },
-        {
-          "host": "rodrigo-cortes",
-          "text": "Eso nos cuesta darnos cuenta de a qué cimas de libertad llegó.",
-          "starts": [
-            11.47, 12.23, 12.64, 12.94, 13.26, 13.93, 14.0, 14.06, 14.19, 14.64,
-            14.71, 15.5
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:961",
-      "clip": "general-rodrigo-catedral",
-      "startsAtSeconds": 5222,
-      "loudness": "8899856996987899883748351373868977768777857588897784731107889998388996887877758888750749979676786898876657799999958789887787541113998985679867657421000000",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "La película es divertidísima, pero además es perfecta. Es perfecta estructuralmente, es perfecta de rodar. Está como en el cénit de su carrera también como actor y todo funciona a las mil maravillas. Estamos hablando de una verdadera catedral cinematográfica y una de esas películas inmortales.",
-          "starts": [
-            0.02, 0.13, 0.4, 0.7, 1.35, 1.47, 1.67, 1.91, 2.57, 2.72, 3.32,
-            4.05, 4.13, 4.73, 4.81, 5.7, 5.92, 6.1, 6.19, 6.52, 6.84, 6.91,
-            7.08, 7.41, 7.73, 8.52, 8.87, 8.93, 9.13, 9.32, 9.51, 9.64, 9.88,
-            10.42, 10.68, 10.88, 10.94, 11.05, 11.31, 11.83, 12.98, 13.04,
-            13.17, 13.23, 13.52, 14.07
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:961",
-      "clip": "general-cansado-amor",
-      "startsAtSeconds": 5152,
-      "loudness": "688798879999727868788978888778989899987869887899987989889975788678878773788211138768858789898887798787598777320",
-      "lines": [
         {
           "host": "javier-cansado",
           "main": true,
-          "text": "Todas sus películas son historias de amor, pero no hay sentimentalidad en nada, no hay sentimentalismo en nada. Esta película menos que nada. O sea, nada, dices: ¿cómo? Y bueno, y en esta peli lo pagó caro, ¿no? Fue donde se rompió el cuello.",
+          "text": "Yo creo que en esta película, además, todos los gags, todo lo que pasa, todos los sketches, las historias cómicas, están insertas en la película. Él no se va, como igual que en otras muchas, se va del guión. En esta está todo en pro de la narración de la película, de la historia.",
           "starts": [
-            0.02, 0.21, 0.31, 0.69, 0.92, 1.02, 1.1, 1.43, 1.61, 1.75, 1.83,
-            2.49, 2.55, 2.8, 2.9, 2.96, 3.63, 3.69, 4.32, 4.43, 4.84, 5.06,
-            5.41, 6.3, 6.36, 6.55, 6.85, 7.14, 7.98, 8.3, 8.4, 8.58, 8.65, 8.81,
-            8.97, 9.05, 9.26, 9.49, 9.58, 9.73, 9.87, 9.97, 10.18, 10.24
+            24.53, 24.76, 24.87, 24.93, 24.99, 25.1, 25.39, 25.67, 25.88, 26.11,
+            26.7, 26.93, 27.02, 27.13, 27.41, 27.59, 28.24, 29.57, 29.7, 30.03,
+            30.59, 30.79, 31.19, 31.26, 31.34, 31.82, 31.97, 32.29, 32.44,
+            33.14, 33.43, 33.63, 33.72, 33.85, 34.13, 34.4, 34.49, 34.59, 34.73,
+            35.3, 35.38, 35.62, 35.83, 37.74, 37.89, 38.97, 39.04, 39.15, 39.51,
+            39.57, 39.64, 40.01, 40.07, 40.39
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Claro, tiene una trama que le ayuda, que es: tengo que hacer este viaje. Y eso le ayuda a reconducir.",
+          "starts": [
+            41.6, 42.25, 42.4, 42.56, 42.94, 43.08, 43.21, 43.82, 44.04, 44.36,
+            44.58, 45.29, 45.72, 46.06, 47.15, 47.4, 47.61, 47.76, 48.31, 48.61
           ]
         }
       ]
     },
     {
       "title": "movie:961",
-      "clip": "general-juan-formato",
-      "startsAtSeconds": 5292,
-      "loudness": "66789788678769998756521108889865446886444187886899789976799759598888995244106998763767666400546275677768988414867776865564675681788871110770430",
+      "context": "La fórmula narrativa lineal de Buster Keaton frente a Irving Thalberg",
+      "clip": "the-general-5274-5348",
+      "startsAtSeconds": 5273,
+      "loudness": "8889978878778767951875100000000055579988785310000001797627646577888847798989987579998798400000077627589887288999979996200000067760008778867587777799775589840000020565447997897778667686648640756787767775789787565210067888753237763432777767897889772997778888789962141009987646657665103564664767679795047658768725655662826787820106756787989999740008996628886100000000000000168999888796430000007299989888996878879878687741988677764654000000079879779994489987868676588768851077767899987888999987209996899979999589997899598978878999878898766765377532157688864665407885867742756876577208676578510000000077588987997667977787877751571678611786686999966988998756425727888667479888878726766788877877688798841026697788851657999777564688548678665698978875",
       "lines": [
         {
           "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "El formato Buster Keaton consistía básicamente en: tengo un protagonista, tengo una chica, tengo un señor malo, malvado, musculoso y/o millonario que se me opone. Y entre el amor y yo se opone una serie de obstáculos y ya está, y no había más.",
+          "text": "Con eso de la trama sí que te puedo ayudar yo.",
           "starts": [
-            0.02, 0.08, 0.44, 0.7, 0.99, 1.44, 1.96, 2.52, 2.7, 2.79, 3.43,
-            3.62, 3.76, 4.18, 4.31, 4.37, 4.66, 5.0, 5.41, 6.3, 6.46, 8.29,
-            8.46, 8.61, 8.71, 9.57, 9.69, 9.97, 10.18, 10.43, 10.51, 10.87,
-            11.1, 11.39, 11.51, 11.68, 11.74, 12.19, 12.26, 12.43, 12.79, 12.86,
-            12.96, 13.13
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:34847",
-      "clip": "colegial-arturo-goofy",
-      "startsAtSeconds": 5568,
-      "loudness": "754758788721008988878785699887787588988530000792986868788998871178579778988340000799988877323867888698889984365377787488789688767577277651010036728672069998776575785587868526679873320888752",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "Que es este colegial, que lo mismo, también es un poco una acumulación de gags. Es como si estás viendo los cortos de Goofy. Goofy juega al golf, Goofy hace regatas.",
-          "starts": [
-            0.02, 0.09, 0.19, 0.4, 1.4, 1.48, 1.57, 1.83, 2.08, 2.21, 2.35,
-            2.67, 2.9, 3.55, 3.66, 4.55, 4.73, 5.02, 5.16, 5.45, 6.4, 6.79,
-            7.24, 7.34, 9.29, 9.93, 10.21, 10.31, 10.9, 11.59, 12.09
+            0.02, 0.16, 0.34, 0.4, 0.52, 0.79, 0.93, 1.0, 1.1, 1.25, 1.5
           ]
         },
         {
-          "host": "rodrigo-cortes",
-          "text": "A mí me gusta mucho El colegial.",
-          "starts": [15.12, 15.25, 15.36, 15.47, 15.71, 15.93, 15.99]
+          "host": null,
+          "text": "Ah, vale.",
+          "starts": [1.9, 2.0]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "La trama la ha tenido siempre. Porque el formato, eso es algo que luego cuando se vaya a la Metro y se junte con Irving Thalberg chocarán precisamente porque Thalberg, que era un genio, no era capaz de entender el formato Buster Keaton. Y el formato Buster Keaton consistía básicamente en: tengo un protagonista, tengo una chica, tengo un señor malo, malvado, musculoso y/o millonario que se me opone, y entre el amor y yo se opone una serie de obstáculos y ya está, y no había más. Todos los demás gags y todos los demás hilos argumentales de la trama tenían que sumarse a eso. Es decir, no voy a intentar sorprender, esto no es Perdidos, no voy a intentar sorprender a alguien con un giro a mitad de la historia en la que voy a descubrir que está sucediendo otra cosa. No, en absoluto, la trama estaba construida de una forma hiperlineal y simplemente lo que sucedía es que tenía que llenar de cine.",
+          "starts": [
+            3.26, 3.4, 3.66, 3.72, 3.78, 4.03, 5.19, 6.03, 6.15, 6.87, 7.04,
+            7.15, 7.41, 7.52, 7.71, 7.94, 8.07, 8.25, 8.31, 8.41, 9.88, 9.97,
+            10.61, 10.92, 11.07, 12.12, 13.17, 13.77, 14.23, 14.55, 14.87,
+            14.98, 15.08, 15.15, 16.76, 16.98, 17.13, 17.36, 17.42, 17.77,
+            17.83, 18.26, 18.54, 18.99, 19.05, 19.11, 19.47, 19.73, 20.02,
+            20.47, 20.99, 21.55, 21.73, 21.82, 22.46, 22.65, 22.79, 23.21,
+            23.34, 23.4, 23.69, 24.03, 24.44, 25.33, 25.49, 27.32, 27.49, 27.64,
+            27.74, 28.6, 28.72, 29.0, 29.21, 29.46, 29.54, 29.9, 30.13, 30.42,
+            30.54, 30.71, 30.77, 31.22, 31.29, 31.46, 31.82, 31.89, 31.99,
+            32.16, 37.26, 37.54, 37.67, 37.96, 39.0, 39.18, 39.46, 39.62, 39.95,
+            40.31, 41.05, 41.12, 41.24, 41.78, 42.17, 42.27, 42.73, 42.81,
+            43.73, 43.83, 44.06, 45.09, 45.15, 45.22, 45.54, 45.99, 46.16,
+            46.25, 46.83, 47.41, 47.55, 47.62, 47.68, 47.99, 48.52, 48.58,
+            49.21, 49.36, 49.48, 49.83, 49.89, 50.24, 50.31, 50.42, 50.89,
+            50.98, 51.07, 51.17, 51.27, 51.34, 51.8, 51.92, 52.13, 52.52, 52.7,
+            53.91, 54.54, 54.63, 55.1, 55.84, 56.08, 56.8, 57.23, 57.3, 57.39,
+            57.9, 59.64, 59.74, 60.49, 60.6, 60.7, 61.1, 61.19, 61.3, 61.58,
+            61.69, 62.31, 62.39
+          ]
         },
         {
           "host": "arturo-gonzalez-campos",
-          "text": "Y a mí también. O sea, es muy divertida.",
+          "text": "Y el reto era efectivamente ese: entre medias ir sorprendiendo, pero no tanto con la trama, sino con lo visual o con los gags que se le iban ocurriendo.",
           "starts": [
-            16.52, 16.65, 16.72, 16.79, 17.21, 17.27, 17.37, 17.43, 17.71
+            63.08, 63.21, 63.46, 63.79, 64.03, 65.14, 66.25, 66.68, 67.16,
+            67.45, 68.09, 68.3, 68.58, 68.9, 69.03, 69.13, 69.85, 70.04, 70.36,
+            70.89, 71.54, 71.64, 71.87, 72.15, 72.51, 72.67, 72.83, 72.93, 73.19
           ]
         }
       ]
     },
     {
       "title": "movie:34847",
-      "context": "Cómo termina la película.",
-      "clip": "colegial-rodrigo-exhibicion",
-      "startsAtSeconds": 5638,
-      "loudness": "7789977987599762005887689740687708879888620000077997798787888768998989696888876888788785758787889711108777897798985897878873239730157878487979799854669786853107889998820889999999877985887887787779882988786875888610376899878870000886400",
+      "context": "El final atlético de El colegial con quince deportes y salto con pértiga",
+      "clip": "college-5586-5676",
+      "startsAtSeconds": 5586,
+      "loudness": "7989896885889876888784779872000002039888888727288788766795873876665000003655777788779999988898766746898789974146887888767564564977765258798897698867651189878499996410007689966889968899974658778987765102236746886678601100688817778777988386789858878888888888876778988748876877688986688765773675574000048877387776767676659878447666667787788765767787678777776400008989848872010499888887649687536577767667868977200007883868898995108985688878474796787988887587740237766366877676652365615176698885478859788399422221107887989599997987799867984888740006957498600878488699887500000578977998887988689999999888888688888886887479868698221087868986998968887897852178311467877788897999745689688542078899999617989999998879948938878857889869798888777978210777998878830116998688959886787888698998998888758979999879978689859997888757876668999979786978755687796888688678998888754767723006687765578868695678765644531130174530",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "En una exhibición deportiva, cuando, huyendo, acaba corriendo más rápido que nadie, saltando más alto que nadie, haciendo ejercicios de pértiga, que para empezar demostraban que era un auténtico atleta, era un superdotado físico. Y cuando vemos esa enorme huida, esa gran exhibición en la que se combinan 15 deportes diferentes a toda velocidad…",
+          "text": "Me divierte mucho El colegial. Claro, no está en esa perfección que flanquea esta película con La General por un lado, y con El héroe del río, Steamboat Bill Jr., que nos aguarda al otro lado de la esquina. Pero El colegial es estupenda y sobre todo tiene un final absolutamente imperecedero también, cuando este personaje, que no está muy dotado para el deporte en teoría, y esa es una de las razones por las que no destaca frente a los grandes deportistas, que es lo que ha nutrido gran parte de las comedias de universidad a lo largo de las décadas y que de una forma distinta repite aquello que vemos constantemente en sus luchas y rivalidades por el amor femenino con congéneres más dotados que él, deviene finalmente en una exhibición deportiva cuando, huyendo, acaba corriendo más rápido que nadie, saltando más alto que nadie, haciendo ejercicios de pértiga, que para empezar demostraban que era un auténtico atleta, era un superdotado físico. Y cuando vemos esa enorme huida, esa gran exhibición en la que se combinan quince deportes diferentes a toda velocidad, adelantando a todos, eso es uno de los grandes hitos de su carrera.",
           "starts": [
-            0.02, 0.17, 0.48, 1.96, 2.84, 3.3, 4.74, 5.09, 5.55, 6.26, 6.55,
-            6.65, 7.01, 7.54, 7.73, 7.97, 8.07, 8.42, 8.7, 9.19, 9.29, 10.18,
-            10.28, 10.4, 10.67, 11.17, 11.25, 11.47, 11.63, 12.4, 13.1, 13.36,
-            13.61, 14.9, 15.93, 16.0, 16.23, 16.46, 16.9, 17.48, 17.88, 18.05,
-            18.22, 18.81, 18.93, 19.05, 19.16, 19.31, 19.8, 20.16, 20.63, 21.46,
-            21.63, 21.96
+            0.02, 0.17, 0.51, 0.71, 0.77, 1.17, 1.38, 1.5, 1.65, 1.71, 1.88,
+            4.48, 4.6, 5.23, 5.44, 6.02, 7.63, 7.76, 8.16, 8.31, 8.46, 8.96,
+            9.07, 9.91, 10.03, 10.25, 10.47, 10.84, 11.22, 11.59, 11.99, 12.12,
+            12.42, 13.43, 13.56, 13.69, 13.92, 13.99, 14.07, 15.25, 15.42, 15.5,
+            15.98, 16.81, 17.31, 17.37, 17.53, 17.65, 17.83, 17.93, 18.48,
+            19.76, 21.03, 22.47, 22.71, 22.94, 23.51, 23.73, 24.13, 24.47,
+            25.93, 26.67, 26.84, 26.97, 27.34, 27.43, 27.81, 27.88, 27.98,
+            28.07, 28.19, 28.25, 28.41, 28.87, 29.01, 29.21, 29.97, 30.29,
+            30.75, 31.02, 31.08, 31.22, 31.49, 32.27, 32.85, 33.04, 33.15,
+            33.22, 33.28, 33.97, 34.16, 34.41, 34.47, 34.61, 35.17, 36.04,
+            37.37, 37.48, 37.56, 37.86, 37.93, 38.41, 38.99, 39.16, 39.57,
+            39.63, 39.75, 40.03, 41.17, 41.74, 42.04, 42.69, 42.92, 43.54,
+            43.61, 43.92, 44.36, 44.47, 45.11, 45.92, 46.05, 46.31, 46.93, 48.0,
+            49.08, 49.5, 49.94, 50.09, 51.17, 51.68, 52.46, 52.61, 52.92, 54.4,
+            55.28, 55.74, 57.18, 57.53, 57.99, 58.7, 58.99, 59.09, 59.45, 59.98,
+            60.17, 60.41, 60.51, 60.86, 61.14, 61.63, 61.73, 62.62, 62.72,
+            62.84, 63.11, 63.61, 63.69, 63.91, 64.07, 64.84, 65.54, 65.8, 66.05,
+            67.34, 68.37, 68.44, 68.67, 68.9, 69.34, 69.92, 70.32, 70.49, 70.66,
+            71.25, 71.37, 71.49, 71.6, 71.75, 72.17, 72.6, 73.07, 73.9, 74.07,
+            74.4, 75.35, 76.04, 76.12, 76.57, 76.79, 76.9, 77.04, 77.1, 77.28,
+            77.59, 78.0, 78.06, 78.18
           ]
-        }
-      ]
-    },
-    {
-      "title": "movie:34847",
-      "clip": "colegial-cansado-pertiga",
-      "startsAtSeconds": 5664,
-      "loudness": "7889999849887779878997888756876656998988787968765677598888778758998887764667733005588766278877797477865644210",
-      "lines": [
+        },
         {
           "host": "javier-cansado",
-          "main": true,
-          "text": "La pértiga es uno de los tres deportes más difíciles. La técnica de la pértiga, con el tenis y el golf, son las cosas más difíciles de aprender. La técnica, y él lo hace fantástico.",
+          "text": "La pértiga es uno de los tres deportes más difíciles. La técnica de la pértiga, con el tenis y el golf, son las cosas más difíciles de aprender. La técnica, y él lo hace fantástico, lo hace sí.",
           "starts": [
-            0.02, 0.12, 0.48, 0.56, 0.65, 0.72, 0.84, 1.51, 1.91, 2.05, 3.26,
-            3.35, 4.1, 4.17, 4.26, 5.01, 5.14, 5.23, 5.52, 5.58, 5.64, 5.86,
-            6.02, 6.21, 6.42, 6.58, 6.92, 7.4, 8.17, 8.25, 8.88, 9.0, 9.13,
-            9.42, 9.64
+            78.59, 78.69, 79.05, 79.13, 79.22, 79.29, 79.41, 80.08, 80.48,
+            80.62, 81.83, 81.92, 82.67, 82.74, 82.83, 83.58, 83.71, 83.8, 84.09,
+            84.15, 84.21, 84.43, 84.59, 84.78, 84.99, 85.15, 85.49, 85.97,
+            86.74, 86.82, 87.45, 87.57, 87.7, 87.99, 88.21, 88.9, 88.97, 89.12
           ]
         }
       ]
     },
     {
       "title": "movie:25768",
-      "context": "Por qué la inundación acabó en huracán.",
-      "clip": "rio-juan-huracan",
-      "startsAtSeconds": 5507,
-      "loudness": "889878679986773778599416652728458978879662117776899977889798789777789977772651878888885885105778650077688666665740001389877999899788968989998998697522132005611",
+      "context": "Por qué cambiaron la inundación de El héroe del río por un huracán",
+      "clip": "steamboat-bill-jr-5471-5519",
+      "startsAtSeconds": 5471,
+      "loudness": "5899999999854465467665564345666103000000025668949766545989963000054548877688677777874799984656748455557777870986787879979996898698720587661000000010000699998871767387457899862000000799399898778566576664565465753776665678564166557653887455677668998898999998877789987998897876769947856884886379899989873071488779898998885888888766019998871888888757778897999889578888885899658656868980566256875698788886210577679998878888987887587898867546138888888788721448585105766875666565200106540",
       "lines": [
         {
           "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "«No, lo cambiamos por un huracán». Y entonces, claro, el Buster hace la comparación y dice: mil muertos al año por huracanes en Estados Unidos contra cuarenta en inundaciones. «Este es tonto». Pero aún así lo cambiaron al huracán.",
+          "text": "Llega un iluminado que le dice: \"Oye, Schenk, no hagas nuevas películas de inundaciones, porque hay mucha gente que muere en inundaciones y entonces se te van a echar encima los ofendiditos de 1927\". Ojo, ¿eh? Y entonces se rinden.",
           "starts": [
-            0.02, 0.22, 0.33, 0.67, 0.8, 0.98, 1.51, 1.57, 1.81, 2.28, 2.68,
-            3.08, 3.29, 3.44, 3.88, 3.99, 4.78, 4.98, 5.41, 5.5, 5.72, 5.85,
-            6.37, 6.44, 6.73, 7.02, 7.62, 8.21, 8.28, 9.2, 9.4, 9.47, 9.99,
-            10.08, 10.2, 10.38, 10.47, 10.79, 10.9
+            0.02, 0.26, 0.34, 0.83, 0.92, 1.04, 1.36, 2.14, 2.55, 2.67, 4.2,
+            4.46, 5.02, 5.08, 6.54, 6.94, 7.0, 7.28, 7.58, 7.68, 7.99, 8.07,
+            9.09, 9.15, 9.71, 9.88, 9.98, 10.09, 10.15, 10.37, 10.91, 11.2,
+            11.82, 11.91, 13.37, 13.69, 16.02, 16.1, 16.73, 16.9
           ]
         },
         {
+          "host": null,
+          "text": "Y deciden que lo van a hacer.",
+          "starts": [18.13, 18.31, 18.72, 18.89, 18.97, 19.04, 19.11]
+        },
+        {
           "host": "arturo-gonzalez-campos",
-          "text": "Llegaremos a El héroe del río, si te parece, cuando lleguemos, Juan.",
+          "text": "Los ofendiditos de 1927 te llevaban a la horca. Quiero decir que no te ponían un clip, ¿vale?",
           "starts": [
-            11.78, 11.96, 12.15, 12.33, 12.57, 12.76, 12.93, 13.05, 13.14,
-            13.45, 13.99, 14.44
+            19.18, 19.26, 19.75, 19.82, 21.06, 21.16, 21.61, 21.7, 21.83, 22.33,
+            22.52, 22.74, 22.88, 23.17, 23.84, 24.13, 24.27, 24.57
+          ]
+        },
+        {
+          "host": null,
+          "text": "Si te digo una cosa.",
+          "starts": [25.75, 25.97, 26.16, 26.34, 26.45]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Que no te ponían un dislike en YouTube, ¿eh?",
+          "starts": [
+            26.57, 26.65, 26.75, 26.88, 27.23, 27.39, 27.96, 28.14, 28.61
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Por el camino que vamos.",
+          "starts": [29.05, 29.15, 29.22, 29.49, 29.58]
+        },
+        {
+          "host": null,
+          "text": "Vamos al mismo sitio.",
+          "starts": [30.49, 30.87, 31.26, 31.48]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Te linchaban de verdad, eh.",
+          "starts": [31.59, 31.7, 32.13, 32.2, 32.56]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Pero la risa pega cuando dicen: \"No, lo cambiamos por un huracán\". Y entonces, claro, Buster hace la comparación y dice: mil muertos al año por huracanes en Estados Unidos contra 40 en inundaciones. Este es tonto, pero aun así lo cambiaron al huracán.",
+          "starts": [
+            33.03, 34.5, 34.72, 35.1, 35.49, 35.73, 35.97, 36.17, 36.28, 36.62,
+            36.75, 36.93, 37.46, 37.52, 37.76, 38.39, 39.03, 39.24, 39.39,
+            39.83, 39.94, 40.73, 40.93, 41.36, 41.45, 41.67, 41.8, 42.32, 42.39,
+            42.68, 42.97, 43.75, 44.16, 44.23, 45.15, 45.35, 45.42, 45.94,
+            46.05, 46.15, 46.33, 46.42, 46.74, 46.85
           ]
         }
       ]
     },
     {
       "title": "movie:25768",
-      "clip": "rio-rodrigo-casa",
+      "context": "La coreografía sin cortes de las casas que se derrumban en El héroe del río",
+      "clip": "steamboat-bill-jr-6016-6072",
       "startsAtSeconds": 6016,
-      "loudness": "78888765989888987210059898799898874875693002334869889988587679889986898889699688693978878897977857887988401037598311487999688899798997740007799988888727477279899866688878868988866526589576112076775",
+      "loudness": "7888876598988899721005989879989887487669400233486988998858767988998689988969968869397887889797885788798840104759831148799968889979999774000779998888872757737989986668887886899886652658957611207689978797888889999578788778887887887788832104788867788688612000899638989873000398767789988667618878896699889967877798677999888686879787886788867778886787877388788889548889839874111106999788897778799988777766998657677466778868999611100488896899999710544789998588779954477505577798999978878999985898889998989787988777887987577660111102778767799367877778788664638875862488865",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Ver una casa completamente entera y ver cómo cierra la puerta y se deshace como fosfatina en tablas delante de tus ojos, sin haber cortado el plano y con el actor delante de ti. O cómo una casa puede salir volando. O puede aterrizar a los pies de Buster Keaton, una vez más, sin cortar el plano.",
+          "text": "Ver una casa completamente entera y ver cómo cierra la puerta y se deshace como fosfatina en tablas delante de tus ojos sin haber cortado el plano y con el actor delante de ti. O cómo una casa puede salir volando, o puede aterrizar a los pies de Buster Keaton una vez más sin cortar el plano. Constantemente estás visualizando una enorme grúa fuera de cuadro, porque a veces en grandes planos generales ves a Buster Keaton volar. Él contaba (claro, no sé qué grado de verosimilitud tiene esto, si él lo vivió así o sucedió de verdad; en fin, son estas cosas que pasaban en los años 20 y que por alguna razón ya no pasan después, y uno no sabe si es que las leyes del clima o de la física han cambiado y antes las cosas eran posibles o es que antes se exageraba más), pero él habla de que en un momento de su vida, una de las experiencias que tuvo es que un tornado lo arrebató del suelo y lo devolvió sano y salvo a una milla de distancia. Suena al Mago de Oz, no da la impresión de que tal cosa sea posible.",
           "starts": [
             0.02, 0.11, 0.29, 0.56, 1.27, 2.18, 2.25, 2.37, 2.56, 2.82, 2.94,
             3.55, 3.63, 4.71, 5.13, 5.62, 6.42, 6.82, 7.25, 7.59, 7.72, 8.09,
             8.43, 8.6, 8.76, 9.06, 9.13, 9.38, 9.49, 9.56, 9.86, 9.92, 10.93,
             11.04, 11.67, 11.83, 11.99, 12.23, 12.57, 12.78, 13.08, 13.97,
             14.05, 14.34, 15.31, 15.4, 15.57, 15.85, 16.55, 16.82, 17.19, 17.38,
-            17.51, 17.71, 18.12, 18.4, 18.51
+            17.51, 17.71, 18.12, 18.4, 18.51, 19.19, 19.68, 19.86, 20.33, 20.45,
+            20.8, 21.12, 21.39, 21.47, 21.79, 21.95, 22.01, 22.2, 22.34, 22.58,
+            22.88, 23.78, 23.95, 24.14, 24.38, 24.8, 25.61, 26.21, 27.15, 27.33,
+            27.64, 27.76, 27.89, 28.07, 28.15, 28.77, 28.98, 29.46, 29.62,
+            29.68, 29.82, 30.14, 30.53, 31.02, 31.47, 31.57, 31.85, 31.94,
+            32.09, 32.21, 32.38, 32.55, 32.64, 32.92, 32.98, 33.09, 33.35,
+            33.63, 33.73, 33.8, 33.89, 34.12, 34.36, 34.45, 34.54, 34.83, 35.21,
+            35.3, 35.43, 35.55, 35.79, 35.89, 35.96, 36.06, 36.22, 36.41, 36.52,
+            37.55, 37.82, 37.88, 37.97, 38.52, 38.69, 39.14, 39.22, 39.39,
+            39.49, 39.66, 39.82, 40.32, 40.39, 40.48, 40.57, 40.74, 40.84, 41.4,
+            41.6, 41.81, 41.91, 42.86, 42.94, 43.24, 43.38, 43.49, 44.48, 44.54,
+            44.75, 44.81, 44.92, 44.99, 45.11, 45.44, 45.53, 45.63, 46.1, 46.19,
+            46.73, 47.24, 47.53, 48.19, 48.6, 49.14, 49.21, 49.4, 49.87, 50.08,
+            50.14, 50.62, 50.7, 50.9, 51.22, 51.34, 52.52, 52.9, 53.01, 53.28,
+            53.36, 53.59, 53.73, 53.82, 53.89, 54.26, 54.32, 54.42, 54.59,
+            55.16, 55.36
           ]
         }
       ]
     },
     {
       "title": "movie:25768",
-      "context": "El hijo busca a su padre en el puerto.",
-      "clip": "rio-cansado-padre",
-      "startsAtSeconds": 6166,
-      "loudness": "568898788978758410055689988898767877689972776877677737473778588877778769999896987995988789883256666777765467455655031089869997999969788898888899820787642",
+      "context": "El gag de la sombrerería y el clásico sombrero de Buster Keaton en El héroe del río",
+      "clip": "steamboat-bill-jr-6188-6235",
+      "startsAtSeconds": 6188,
+      "loudness": "79783989899977868698266777749557568878778888698842106888967287488878953116588798989948874589957474789888898889978888875789888677898692998889788654348989986851000657788799998785869889852588877587898968799963187878987572778688420112397989799999889970677879997458899995547988786979578758997845879972863000897658586889738783857796366767587893177488885858820077777941000037899958758855889936688468896873979675466789989988389989987788898799677567131678868751897789868768875486667440",
       "lines": [
         {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "Ahí está su padre, pero no sabe cuál es su padre. Entonces se acerca al otro, al amigo, y le dice: «Padre». Y dice: «No, no, no, no, es este, no me joda a mí». Me parece tan fascinante. Dice: «No, no, quita, quita, es su padre».",
+          "host": "arturo-gonzalez-campos",
+          "text": "Mira, muy cerca de eso está también uno de mis gags favoritos, por lo menos de esta peli, que es cuando él aparece justo cuando le ve el padre y le ve las pintas, ¿no?",
           "starts": [
-            0.02, 0.08, 0.24, 0.35, 0.59, 0.65, 0.72, 0.84, 0.93, 1.0, 1.09,
-            1.31, 1.86, 1.98, 2.28, 2.38, 2.62, 2.72, 3.14, 3.45, 3.52, 3.68,
-            4.23, 4.37, 4.58, 4.72, 4.85, 4.99, 5.27, 5.49, 5.82, 5.91, 6.02,
-            6.24, 6.31, 7.18, 7.28, 7.51, 7.73, 9.75, 9.96, 10.11, 10.26, 10.5,
-            10.73, 10.79, 10.97
+            0.02, 0.21, 0.39, 1.34, 1.47, 1.64, 2.06, 2.3, 2.49, 2.56, 2.76,
+            3.3, 3.76, 3.9, 3.97, 4.19, 4.25, 4.43, 5.23, 5.31, 5.38, 6.27, 6.4,
+            7.33, 7.59, 7.93, 8.18, 8.3, 8.43, 8.9, 8.98, 9.08, 9.15, 9.35, 9.79
           ]
         },
         {
-          "host": "juan-gomez-jurado",
-          "text": "Ahora nos parece gracioso, gente buscando a su padre.",
-          "starts": [
-            12.19, 12.43, 12.57, 12.85, 13.37, 13.67, 13.98, 14.04, 14.13
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:25768",
-      "clip": "rio-arturo-sombrero",
-      "startsAtSeconds": 6218,
-      "loudness": "798568587899847894967597466777486995168589884867821058767951000026899978768875889946688567897874989676356788989988559989986788898698777667331588978751898789858866975487647450",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "Clásico sombrero de Buster Keaton, el que llevamos viéndole en todas las películas, y Buster Keaton se mira al espejo con ese sombrero y se lo quita él y lo esconde, como diciendo: «No se te ocurra ponerme este», que es el que llevaba en todas las películas. O sea que hay un poco incluso de metacine.",
-          "starts": [
-            0.02, 0.61, 1.45, 1.55, 1.96, 2.35, 2.47, 2.61, 3.08, 3.78, 4.03,
-            4.3, 4.45, 5.21, 5.28, 5.54, 6.45, 6.67, 6.9, 6.98, 7.33, 7.56,
-            7.76, 8.34, 8.43, 8.61, 8.72, 9.07, 9.24, 9.31, 9.41, 9.91, 10.13,
-            10.45, 10.55, 10.71, 10.84, 11.55, 12.0, 12.22, 12.31, 12.4, 12.49,
-            12.59, 12.83, 12.94, 13.15, 13.29, 14.05, 14.16, 14.27, 14.39,
-            14.63, 15.0, 15.19, 15.53, 16.26
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:25768",
-      "clip": "rio-arturo-catastrofe",
-      "startsAtSeconds": 5892,
-      "loudness": "7878848798777797784849484888898388646996200007874774757897783673883987776878877778949675111323469799998898677989997999998899899899887588888833999785887677859872111103",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "No sé qué pensaréis, pero yo en una película de catástrofes, puesto a hacerla, elegiría la catástrofe que más víctimas tenga, porque son menos ofensivas.",
-          "starts": [
-            0.02, 0.15, 0.27, 0.36, 0.74, 0.85, 0.97, 1.03, 1.17, 1.47, 1.54,
-            2.24, 2.58, 2.64, 3.21, 4.91, 5.05, 5.58, 5.73, 6.16, 6.66, 6.95,
-            7.19, 7.46, 7.71
-          ]
+          "host": null,
+          "text": "Sí, sí, sí. Un sombrero de copa.",
+          "starts": [9.94, 10.02, 10.49, 10.57, 10.65, 11.05, 11.13]
         },
         {
           "host": "javier-cansado",
-          "text": "Mira, esto es psicología inversa, muy bueno, muy bueno.",
+          "text": "Raro. Sin sombrero de copa, sino como muy histrónico.",
           "starts": [
-            9.89, 10.2, 10.45, 10.71, 11.19, 11.57, 11.73, 11.99, 12.16
+            11.47, 11.7, 11.93, 12.16, 12.23, 12.49, 12.68, 12.9, 13.16
+          ]
+        },
+        {
+          "host": null,
+          "text": "Sombrero muy loco y tal.",
+          "starts": [13.71, 14.63, 14.83, 15.34, 15.44]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "El padre se lo lleva a una sombrerería a ponerle un sombrero que le haga hombre.",
+          "starts": [
+            16.13, 16.22, 16.46, 16.62, 16.75, 17.15, 17.21, 17.51, 18.54,
+            19.33, 19.76, 19.86, 21.8, 21.9, 22.03, 22.22
+          ]
+        },
+        {
+          "host": null,
+          "text": "Y le va probando. Es divertidísimo. Le pone veinte.",
+          "starts": [
+            23.07, 23.23, 23.47, 23.58, 24.35, 24.49, 25.17, 26.01, 26.25
           ]
         },
         {
           "host": "arturo-gonzalez-campos",
-          "text": "Espero que no haya gente viva que haya sobrevivido a aquello.",
+          "main": true,
+          "text": "Le va poniendo veinte. Entre ellos le pone el clásico sombrero de Buster Keaton, el que llevamos viéndole en todas las películas, y Buster Keaton se mira al espejo con ese sombrero, se lo quita él y lo esconde, como diciendo: \"No se te ocurra ponerme este, que es el que llevaba en todas las películas\". O sea que hay un poco incluso de metacine.",
           "starts": [
-            12.4, 12.65, 12.76, 12.86, 13.11, 13.57, 14.15, 14.38, 14.71, 15.41,
-            15.47
+            26.84, 26.9, 27.0, 27.47, 27.93, 28.41, 28.96, 29.09, 29.58, 30.2,
+            30.79, 31.63, 31.73, 32.14, 32.53, 32.65, 32.79, 33.26, 33.96,
+            34.21, 34.48, 34.63, 35.39, 35.46, 35.72, 36.63, 36.85, 37.08,
+            37.16, 37.51, 37.74, 37.94, 38.61, 38.79, 38.9, 39.25, 39.42, 39.49,
+            39.59, 40.09, 40.31, 40.63, 40.73, 40.89, 41.02, 41.73, 42.18, 42.4,
+            42.49, 42.58, 42.67, 42.77, 43.01, 43.12, 43.33, 43.47, 44.23,
+            44.34, 44.45, 44.57, 44.81, 45.18, 45.37, 45.71, 46.44
           ]
         }
       ]
     },
     {
       "title": "movie:31411",
-      "context": "La llegada a la Metro.",
-      "clip": "cameraman-juan-mejor",
-      "startsAtSeconds": 6656,
-      "loudness": "799768831475466797885100569986876596788788998688778851137689999999766688876483211110005589899983677768782666778874787544346665677887775454568674110000066688773665774761014220",
+      "context": "Los 22 guionistas de la Metro y la improvisación en El cameraman",
+      "clip": "the-cameraman-6646-6697",
+      "startsAtSeconds": 6645,
+      "loudness": "9787788753100006987857898779963100059875799888677776656986998310789886635535769989985845678788853675658741127897678412652665977850004698867756966786888986888788510276899999997666888764842111100055897999855777687835666778757875353466655778877755555685741110000666888846658858721265767746100420998897777796652000588989999999998999868898889889978999988976599756769889897889798877997877799987684766557877873222178988997678696558864888677776668888755100579867988576665558874067778767998777774000110688888289889777531017763",
       "lines": [
         {
           "host": "juan-gomez-jurado",
           "main": true,
-          "text": "Eran los mejores. La Metro le puso un montón de gente a decir: «Toma, vas a ser el número uno, vas a ser el mejor». La película salió muy bien económicamente, pero el guión que habían escrito, que finalmente se acabó no rodando por circunstancias, no era bueno y a él no le gustaba.",
+          "text": "En El cameraman estuvieron trabajando 22 guionistas, 22, y no de primera división: era gente que cobraba barbaridades, eran los mejores. La Metro le puso un montón de gente para decirle: \"Toma, vas a ser el número uno, vas a ser el mejor\". La película salió muy bien económicamente, pero el guion que habían escrito, que finalmente no se acabó rodando por circunstancias, no era bueno y a él no le gustaba.",
           "starts": [
-            0.02, 0.19, 0.35, 0.97, 1.4, 3.07, 3.18, 3.64, 3.98, 4.42, 4.49,
-            4.73, 4.79, 5.03, 5.59, 5.73, 5.79, 5.96, 6.13, 6.48, 6.76, 6.92,
-            6.98, 7.14, 7.4, 8.63, 8.71, 8.98, 9.17, 9.32, 9.66, 10.54, 10.65,
-            10.78, 11.01, 11.09, 11.28, 11.76, 11.97, 12.44, 12.54, 12.81,
-            12.99, 13.41, 13.55, 15.13, 15.36, 15.52, 15.91, 15.99, 16.05,
-            16.14, 16.22, 16.31
+            0.1, 0.21, 0.29, 1.51, 1.82, 2.32, 4.26, 5.5, 6.4, 7.53, 7.91, 7.97,
+            8.28, 8.74, 8.84, 9.08, 9.14, 9.75, 10.83, 11.0, 11.16, 11.78,
+            12.21, 13.88, 13.99, 14.45, 14.79, 15.23, 15.3, 15.48, 15.66, 15.84,
+            16.4, 16.54, 16.6, 16.77, 16.94, 17.29, 17.57, 17.73, 17.79, 17.95,
+            18.21, 19.44, 19.52, 19.79, 19.98, 20.13, 20.47, 21.35, 21.46,
+            21.64, 21.82, 21.9, 22.09, 22.57, 22.78, 23.02, 23.25, 23.35, 23.8,
+            24.22, 24.36, 25.94, 26.17, 26.33, 26.72, 26.8, 26.86, 26.95, 27.03,
+            27.12
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Y volvieron a improvisar cosas. Se ponían a rodar en Nueva York, pero en Nueva York se congregaban multitudes y decían: \"No, vamos a hacerlo como siempre, nos vamos a Los Ángeles, hacemos el planito aquí, ya se nos ocurrirá algo\". Y así es como sucedió, claro. En esa película en que se medio escaparon, a Javi le gusta mucho El cameraman; a mí me gusta menos, la veo como más adocenada, más cuadrada.",
+          "starts": [
+            29.19, 29.29, 29.62, 29.68, 30.13, 31.0, 31.08, 31.38, 31.49, 31.65,
+            31.74, 31.97, 32.24, 32.36, 32.46, 32.68, 32.88, 33.04, 33.56,
+            34.04, 34.13, 34.4, 34.49, 34.7, 34.76, 35.01, 35.21, 35.59, 35.75,
+            35.98, 36.04, 36.24, 36.64, 36.93, 37.02, 37.39, 37.69, 37.82,
+            37.94, 38.1, 38.51, 38.83, 38.93, 39.13, 39.2, 39.4, 39.89, 40.72,
+            40.88, 41.09, 41.25, 41.4, 41.48, 41.63, 41.96, 42.54, 42.6, 42.84,
+            42.93, 43.19, 43.61, 44.23, 44.86, 44.94, 45.01, 45.09, 45.33,
+            46.33, 46.47, 46.97, 47.17, 47.37, 48.17, 50.01
           ]
         }
       ]
     },
     {
       "title": "movie:31411",
-      "clip": "cameraman-cansado-mono",
-      "startsAtSeconds": 6709,
-      "loudness": "7888988778889766887987868787776974277876877879998468787747744358879987858999798998978688588745457766567786787777987307754678988982548987489986665897745",
+      "context": "La pérdida de control creativo de Buster Keaton y la prohibición de sus acrobacias en la Metro",
+      "clip": "the-cameraman-6730-6803",
+      "startsAtSeconds": 6729,
+      "loudness": "598889888865987777898688869840000088279986406298434299868387977786778873644543433218988777889896878697868876868867476211379885564401046888899889996858677886098888856777767888487630000000776999888857586877778699976877865636655026531878747985775541265478652002467887788858864577859844316658688467575778998465634486878572667746999788995100087788997678877977876766654776667477898378858793112343787478979998897638989788499988998999969989998999686889999999996951215968888878888872064678678854368877898877000086888999958889997998888984872007899977883878656757698888898997999968999898998999999989899989899897887786866878897678988887889798878887977987787587898887668874889677668778837788776555868557788888788477887887897100466987778486579898978430",
       "lines": [
         {
-          "host": "javier-cansado",
-          "text": "No que haya mono, sino que al final es el cine, es la película a quien le salva.",
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "El verdadero problema es que de repente está rodeado de 40 tíos que quieren decirle cómo se hace una película de Buster Keaton. Ese es el tema. 40 personas convencidas de que saben hacer una película de Buster Keaton mejor que Buster Keaton, y de que lo único que le faltaba a Buster Keaton a lo largo de su carrera eran ellos, y por fin han llegado para completar el puzle y llegar a la perfección total. Pero en fin, fue el descenso inevitable.",
           "starts": [
-            0.02, 0.08, 0.17, 0.31, 0.54, 0.73, 0.8, 0.86, 1.55, 1.67, 1.76,
-            2.11, 2.21, 2.33, 2.69, 2.76, 2.92, 2.99
+            0.16, 0.25, 0.58, 1.04, 1.15, 1.22, 1.29, 1.54, 1.71, 2.05, 2.12,
+            2.52, 3.37, 5.15, 5.62, 6.1, 6.29, 6.4, 6.54, 6.69, 7.02, 7.17,
+            7.32, 8.29, 8.47, 8.58, 8.72, 8.98, 9.27, 9.55, 10.17, 10.23, 10.32,
+            10.59, 10.73, 10.86, 11.14, 11.28, 11.42, 12.08, 12.31, 12.49,
+            12.67, 13.29, 14.02, 14.09, 14.23, 14.36, 14.82, 15.77, 15.86,
+            16.19, 16.34, 16.5, 16.71, 16.77, 16.89, 17.0, 17.1, 17.29, 17.42,
+            17.55, 18.64, 18.71, 18.81, 18.99, 19.11, 19.45, 19.62, 20.58,
+            20.91, 21.25, 21.32, 21.55, 21.62, 21.69, 22.22, 23.1, 23.21, 23.27,
+            23.51, 24.7, 24.82, 26.04
           ]
         },
         {
           "host": "arturo-gonzalez-campos",
-          "text": "Le podremos poner los peros que queramos, pero había un mono.",
+          "text": "Ojo, un descenso, como decía Javi, un descenso de oro, porque El cameraman hace mucho dinero. Pobre Tenorio, que es la que hace inmediatamente después, también hace mucho dinero, pero él cada vez está menos...",
           "starts": [
-            3.47, 3.58, 3.96, 4.21, 4.46, 4.71, 5.12, 5.61, 6.18, 6.43, 6.54
+            26.89, 27.25, 27.39, 28.37, 28.59, 28.83, 29.39, 29.56, 29.97,
+            30.06, 30.32, 30.84, 31.23, 31.62, 31.9, 32.8, 33.69, 33.94, 34.39,
+            34.48, 34.55, 34.66, 34.88, 35.13, 35.78, 36.08, 36.49, 36.68,
+            37.09, 37.62, 37.81, 38.96, 39.15, 39.26, 39.48
+          ]
+        },
+        {
+          "host": null,
+          "text": "Pierde el control.",
+          "starts": [39.84, 40.08, 40.15]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Ya no son sus estudios, él ya no es el volante principal y único, y siente que creativamente las cosas se le escapan, rodeado de gente que le está diciendo lo feliz que tiene que ser y lo equivocado que está.",
+          "starts": [
+            40.7, 40.83, 40.93, 41.09, 41.28, 41.94, 42.08, 42.21, 42.43, 42.81,
+            43.13, 43.86, 44.53, 44.88, 45.86, 46.02, 46.32, 46.45, 47.48,
+            47.63, 47.83, 47.97, 48.11, 48.77, 49.3, 49.37, 50.18, 50.26, 50.38,
+            50.51, 50.83, 51.08, 51.39, 51.48, 51.69, 51.78, 51.98, 52.04,
+            52.12, 52.61, 52.69
           ]
         },
         {
           "host": "javier-cansado",
-          "main": true,
-          "text": "Y el plano que le salva la vida, que le salva la relación con la chica, es un plano que ha rodado un mono. Esto también es maravilloso.",
-          "starts": [
-            6.92, 7.01, 7.08, 7.4, 7.49, 7.59, 7.92, 8.03, 8.31, 8.41, 8.49,
-            9.93, 10.09, 10.38, 10.45, 10.54, 10.83, 10.96, 11.09, 12.01, 12.11,
-            12.18, 12.47, 12.63, 13.55, 13.72, 13.89, 13.99
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:31411",
-      "clip": "cameraman-rodrigo-cuarenta",
-      "startsAtSeconds": 6731,
-      "loudness": "488999798869830000298389986326296424499868398887887889875554544433128988876999896988798778877779857666011579886565311267898899889986868586975197888856878767998187530000000",
-      "lines": [
+          "text": "¿Le prohíben las acrobacias? Creo recordar, ¿no?",
+          "starts": [53.35, 53.44, 53.8, 53.94, 55.23, 55.37, 55.71]
+        },
         {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Está rodeado de cuarenta tíos que quieren decirle cómo se hace una película de Buster Keaton. Ese es el tema. Cuarenta personas convencidas de que saben hacer una película de Buster Keaton mejor que Buster Keaton. Y que están convencidos de que lo único que le faltaba a Buster Keaton a lo largo de su carrera era ellos.",
+          "host": null,
+          "text": "Que le prohíben que haga esos alardes que hacía hasta ahora. ¿Está seguro? Ya no está seguro. Le prohíben que haga.",
           "starts": [
-            0.02, 0.19, 0.53, 0.77, 1.0, 1.85, 3.63, 4.1, 4.58, 4.77, 4.88,
-            5.02, 5.17, 5.5, 5.65, 5.8, 6.77, 6.95, 7.06, 7.2, 7.47, 7.75, 8.03,
-            8.65, 8.71, 8.8, 9.07, 9.21, 9.34, 9.62, 9.76, 9.9, 10.56, 10.79,
-            10.97, 11.15, 11.77, 11.83, 11.91, 12.08, 12.5, 12.57, 12.71, 12.84,
-            13.3, 14.25, 14.34, 14.67, 14.82, 14.98, 15.19, 15.25, 15.37, 15.48,
-            15.58, 15.77, 15.83, 16.03
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:31411",
-      "clip": "cameraman-rodrigo-cuadrada",
-      "startsAtSeconds": 6688,
-      "loudness": "66998578786678898765200689878998577665669974277889778998788874011110798888099789877521049998656898589987788998888886687778899899988776766888988687768884887899978756778888767676477875321",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "A Javi le gusta mucho, El cameraman. A mí me gusta menos, la veo como más adocenada, más cuadrada. Menos fluida, con grandes momentos.",
-          "starts": [
-            0.02, 0.08, 0.32, 0.41, 0.67, 1.09, 1.71, 2.34, 2.42, 2.49, 2.57,
-            2.81, 3.81, 3.95, 4.45, 4.65, 4.85, 5.65, 7.49, 9.58, 9.86, 11.08,
-            11.29, 11.54
+            55.85, 55.92, 56.0, 56.35, 56.45, 56.87, 57.05, 57.5, 57.61, 57.83,
+            57.95, 58.17, 58.25, 58.67, 58.8, 58.9, 58.96, 59.31, 59.4, 59.93,
+            60.03
           ]
         },
         {
           "host": "javier-cansado",
-          "text": "Pero, por favor, el final que tiene es el mejor final de toda la filmografía.",
+          "text": "O sea, hace cosas, lógicamente, pero ya no hace barbaridades.",
           "starts": [
-            14.4, 14.56, 14.7, 15.02, 15.09, 15.43, 15.55, 15.86, 15.98, 16.08,
-            16.34, 16.61, 16.68, 16.83, 17.28
+            60.25, 60.31, 60.54, 61.18, 61.45, 61.93, 62.41, 62.53, 62.66, 62.95
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Es que si antes se rompía el cuello, era un problema suyo, pero ahora es un problema del estudio. El estudio tiene que cubrir aquello, con lo cual déjate de acrobacias, y lo que puedas te lo hace un doble.",
+          "starts": [
+            63.55, 63.63, 63.72, 63.98, 64.23, 64.38, 64.7, 64.79, 65.22, 65.39,
+            65.53, 65.91, 66.29, 66.48, 66.61, 66.71, 66.77, 67.14, 67.25,
+            67.94, 68.08, 68.5, 68.72, 68.82, 69.11, 69.46, 69.56, 69.65, 69.84,
+            70.23, 70.33, 71.43, 71.49, 71.57, 71.67, 72.01, 72.11, 72.25,
+            72.49, 72.76
           ]
         }
       ]
