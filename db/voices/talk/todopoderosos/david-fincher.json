@@ -9,1089 +9,557 @@
   "quotes": [
     {
       "title": "movie:8077",
-      "context": "Sobre los ejecutivos que cambian un guion.",
-      "clip": "alien3-rodrigo-taza",
-      "startsAtSeconds": 2010,
-      "loudness": "65997798398623668689886188699887599879731119973787789886282857758864111898678887997988889888887777756786311079799872787889888777985759321576530",
+      "context": "Cómo Fox contrató a David Fincher para Alien 3 y luego rechazó su idea por miedo de los productores",
+      "clip": "alien-1923-1998",
+      "startsAtSeconds": 1923,
+      "loudness": "988988789788866888488768876936999974886668776100285997258968788675768886777675889877777857786776698686767759858877489777686632221187978889799777867588777526577757896778747688788998778974748989788673222218878988888797886549620879899755555878739621111057848867629888777673958884887310699898877879996788498689574018988799987994757796768731054200697999979997759473887855689957898887867989868498889888967979878887888878688788877788676886221087798898711088999867765100899878569988988776997789778998889968877599622100008789589778798614961068887985877777879787600006686998777898861088899765775747972057763011008898985534889889876595876888788563308799988977788967878876312179888988888857898977878488888888876764212221488987998855988636379697588885747593311321898633",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Aquí nos sentamos todos hace un año y decidimos que íbamos a hacer una maravillosa taza de porcelana. Todos estuvimos de acuerdo en que íbamos a hacer una maravillosa taza de porcelana. No podemos convertirlo ahora en una jarra de cerveza.",
+          "text": "El modo en que llegó también es extraño, o que él lo eligiera es extraño, porque él siempre quería hacerse cargo de forma absolutamente personal de cualquier cosa que hiciera, incluso la publicidad. Él reescribía muchas veces los trabajos de publicidad o los reconceptualizaba, hasta conseguir, no diré que expresarse a través de ellos, pero hacerlos absolutamente propios. Y en el caso de esta película iba a ser imposible, y todo el mundo le desaconsejaba que lo hiciera, porque es un elefante enorme con ocho productores, con un montón de gente con miedo de perder su trabajo y en el que solo valen las ideas que acepten los ocho. Y si una idea la aceptan ocho ejecutivos, evidentemente es la idea más conservadora, la idea que ya se ha visto antes o la idea que parece dar garantías de que eso ya ha funcionado. De ninguna manera, un camino distinto. Y todo resulta especialmente ridículo, como suele suceder por otro lado en el mundo de los grandes estudios, porque le contrataron por la idea que él tenía para la película, diciéndole como premisa que no iban a poder hacer esa idea. Es decir: «La idea es esa, perfecto, eres un genio, eres el mejor. Lo primero, olvidémonos de la idea y sigamos adelante. Ahora vas a hacer lo que te digamos, que es lo que le diríamos a cualquier comedor de maíz de Arkansas». Así que esto fue una guerra absoluta desde el principio.",
           "starts": [
-            0.02, 0.26, 0.37, 0.84, 1.38, 1.75, 1.9, 2.44, 2.54, 3.22, 3.32,
-            3.56, 3.62, 4.31, 4.7, 5.68, 6.11, 6.18, 7.16, 7.41, 7.87, 7.93,
-            8.2, 8.26, 8.36, 8.57, 8.65, 8.72, 8.89, 9.35, 9.8, 9.87, 10.84,
-            10.98, 11.63, 12.17, 12.31, 12.4, 12.55, 12.92, 13.02
+            0.02, 0.23, 0.55, 0.7, 0.82, 1.26, 1.59, 1.73, 2.66, 2.92, 3.05,
+            3.19, 3.3, 3.73, 3.88, 4.86, 5.16, 5.45, 6.0, 6.27, 6.68, 7.17,
+            7.24, 7.61, 8.23, 8.74, 8.82, 9.26, 9.5, 9.59, 9.86, 10.21, 10.33,
+            11.0, 11.18, 11.73, 12.08, 12.98, 13.12, 13.47, 13.54, 13.95, 14.01,
+            14.25, 15.51, 15.75, 16.44, 16.61, 16.77, 16.85, 17.34, 17.4, 17.7,
+            17.78, 18.0, 18.13, 18.55, 19.34, 20.26, 20.37, 20.46, 20.57, 20.74,
+            20.8, 20.98, 21.36, 21.49, 21.55, 21.7, 22.54, 22.61, 22.78, 22.84,
+            23.02, 23.14, 23.82, 23.94, 24.04, 25.03, 25.21, 25.41, 25.66,
+            26.27, 26.69, 27.01, 27.26, 28.24, 28.37, 28.43, 28.7, 28.77, 29.04,
+            29.27, 29.54, 29.6, 29.97, 30.3, 31.11, 31.2, 31.28, 31.38, 31.48,
+            31.74, 31.94, 32.1, 32.35, 32.49, 33.07, 33.27, 34.26, 34.36, 34.59,
+            34.95, 35.37, 35.48, 36.0, 36.33, 37.13, 37.94, 38.09, 38.18, 38.5,
+            38.75, 39.44, 39.53, 39.72, 39.86, 40.02, 40.12, 40.18, 40.45,
+            40.79, 40.86, 40.93, 41.16, 41.27, 41.57, 41.71, 42.13, 42.2, 42.28,
+            42.43, 42.52, 42.58, 43.61, 43.69, 44.06, 44.84, 44.95, 45.3, 46.23,
+            46.29, 46.5, 46.77, 47.36, 47.75, 47.94, 48.22, 48.66, 48.8, 48.93,
+            49.13, 49.21, 49.29, 49.48, 49.55, 49.7, 49.99, 51.21, 51.69, 51.88,
+            52.76, 53.27, 53.49, 53.92, 54.03, 54.1, 54.4, 54.58, 54.7, 55.88,
+            56.35, 56.57, 57.35, 57.53, 57.82, 58.07, 58.13, 58.36, 58.54,
+            58.74, 59.37, 60.23, 60.52, 60.62, 61.51, 61.67, 61.97, 62.42,
+            62.58, 62.66, 62.97, 63.1, 63.2, 63.83, 63.92, 64.23, 64.81, 64.88,
+            64.95, 65.12, 65.18, 65.61, 66.43, 66.57, 66.71, 66.77, 66.92,
+            67.05, 67.15, 67.28, 67.6, 67.66, 67.72, 67.79, 67.86, 67.94, 68.32,
+            68.39, 68.72, 69.09, 69.16, 69.45, 69.71, 70.87, 71.09, 71.17,
+            71.33, 71.55, 72.01, 72.48, 73.35, 73.78, 73.91
           ]
         }
       ]
     },
     {
       "title": "movie:8077",
-      "clip": "alien3-rodrigo-idea",
-      "startsAtSeconds": 1954,
-      "loudness": "799988897671869774942045200097798969997768864694856549874789877867899868787888888886888848878788977778686967788575796221088789888831119988972866100589733",
+      "context": "Los primeros destellos del estilo visual de Fincher en Alien 3, entre planos bajos y oscuridad",
+      "clip": "alien-2249-2316",
+      "startsAtSeconds": 2248,
+      "loudness": "6999999887648888677888715647669989987288554320787798753464777985987505728886576747754667866577555766647435555554445598658996318889886898887289999985178888750151566998888887787779698777947889788756788888621779887788888828768631563988896431889978638888988767766788889587858788987899788747710588598786987510009989887767886466379972167887488744887100027568977167089866678777677761000078751877899599823504688896868684425867889698767768688788897565888679887768888776877985100089969876544422145667788878857779969886776987684585676985100676788875878676535567374778758677658720056477765312266345646999988447768834368646676783266785894576556883338886547778998888997859953322777699797655",
       "lines": [
         {
-          "host": "rodrigo-cortes",
-          "text": "Solo valen las ideas que acepten los ocho.",
-          "starts": [0.02, 0.28, 0.48, 0.64, 0.89, 1.03, 1.61, 1.81]
-        },
-        {
-          "host": "rodrigo-cortes",
+          "host": "juan-gomez-jurado",
           "main": true,
-          "text": "Y si una idea la aceptan ocho ejecutivos, evidentemente es la idea más conservadora, la idea que ya se ha visto antes o la idea que parece dar garantías de que eso ya ha funcionado.",
+          "text": "Hay algo muy bonito en esta historia, y es que es verdad que los ejecutivos de cine, como decía antes, en la escala moral están dos peldaños por debajo de las cucarachas francesas. Y entonces tú tienes ahí la anécdota tan moralizante y tan hermosa de que ellos quisieran un joven al que pudieran controlar y que lo que obtuvieran fuera David Fincher. Claro, entonces eso siempre es bonito y es interesante, pero es verdad que de esa pelea no salió nada más que destellos de genio que nos iban a anticipar dos cosas. Primero, algunas de las claves de su cine, por ejemplo, esos planos que están tomados desde abajo, que nos dejan muy claro: en esa película significa que el peligro puede venir desde el techo en cualquier momento, porque es por donde se mueve el alien, pero él ahí entendió que el techo estaba cayendo sobre los protagonistas.",
           "starts": [
-            2.8, 2.9, 3.13, 3.49, 3.91, 4.02, 4.54, 4.87, 5.67, 6.48, 6.63,
-            6.72, 7.04, 7.29, 7.98, 8.07, 8.26, 8.4, 8.56, 8.66, 8.72, 8.99,
-            9.33, 9.4, 9.47, 9.7, 9.81, 10.11, 10.25, 10.67, 10.74, 10.82,
-            10.97, 11.06, 11.12
-          ]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "De ninguna manera un camino distinto.",
-          "starts": [12.15, 12.23, 12.6, 13.38, 13.49, 13.84]
-        }
-      ]
-    },
-    {
-      "title": "movie:8077",
-      "context": "Sobre el nombre de Sigourney.",
-      "clip": "alien3-cansado-chipiona",
-      "startsAtSeconds": 2451,
-      "loudness": "8668985898887698766616499785333432623588869999557562137689963566757797348778986568875557988730597788996666556664856789879768788799985465888837585477878878974477978577667889888887858775798576421",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "He escuchado en la playa de Chipiona, esto es cierto, a una señora que está: «Sigourney…». O sea, esto lo he escuchado yo. «Sigourney… Sigourney…». Hasta el coño, nada más.",
-          "starts": [
-            0.02, 0.08, 0.46, 0.54, 0.63, 0.95, 1.16, 2.09, 2.17, 2.29, 3.74,
-            3.82, 4.08, 4.74, 4.83, 5.27, 5.95, 6.05, 6.19, 6.25, 6.4, 6.46,
-            6.75, 7.03, 7.82, 8.36, 8.59, 8.66, 8.98, 9.07
-          ]
-        },
-        {
-          "host": "javier-cansado",
-          "text": "O sea, estaba en el agua y se iba metiendo, te lo juro, y entonces la llamaba. ¿Sabéis? La época en que se oyó «Sigourney».",
-          "starts": [
-            9.47, 9.54, 11.33, 11.58, 11.66, 11.76, 12.25, 12.31, 12.4, 12.56,
-            13.39, 13.46, 13.54, 14.14, 14.23, 14.46, 14.7, 15.67, 15.96, 16.04,
-            16.16, 16.29, 16.38, 16.61, 16.84
+            0.02, 0.23, 0.41, 0.56, 0.85, 0.92, 1.08, 1.46, 1.6, 1.69, 1.78,
+            1.87, 2.07, 2.42, 2.64, 3.26, 3.67, 4.59, 4.82, 5.04, 5.55, 5.62,
+            5.68, 5.96, 6.23, 6.98, 7.13, 7.57, 7.82, 8.19, 8.28, 8.37, 10.2,
+            12.03, 12.15, 12.83, 12.94, 13.32, 15.99, 16.18, 16.65, 16.81,
+            17.32, 17.38, 17.53, 18.04, 18.15, 18.28, 18.55, 18.93, 19.03,
+            19.34, 19.43, 19.54, 19.84, 20.55, 20.62, 20.73, 20.81, 20.9, 21.3,
+            21.53, 21.82, 22.17, 23.15, 23.79, 23.96, 24.6, 24.74, 25.05, 25.12,
+            25.22, 25.77, 25.92, 26.03, 26.26, 27.04, 27.11, 27.27, 27.54,
+            27.65, 27.97, 28.27, 28.48, 29.05, 29.6, 29.67, 30.59, 30.74, 30.95,
+            31.11, 31.17, 31.74, 31.9, 32.22, 32.89, 33.22, 33.28, 33.43, 33.74,
+            33.84, 33.94, 34.94, 35.03, 35.6, 35.81, 36.21, 36.28, 36.46, 36.82,
+            37.01, 38.47, 38.57, 38.73, 38.98, 39.12, 39.92, 40.03, 40.2, 40.49,
+            41.43, 41.53, 41.64, 42.11, 42.33, 42.59, 42.74, 42.86, 43.13, 43.2,
+            43.53, 43.93, 44.04, 44.21, 44.35, 44.5, 44.63, 44.86, 44.95, 45.24,
+            45.42, 45.56, 45.82, 47.01, 48.38, 48.49, 48.7, 48.95, 49.41, 49.64,
+            49.73
           ]
         },
         {
           "host": "arturo-gonzalez-campos",
-          "text": "Claro, porque lo habrá españolizado.",
-          "starts": [17.32, 17.42, 17.48, 17.64, 17.86]
-        }
-      ]
-    },
-    {
-      "title": "movie:8077",
-      "clip": "alien3-juan-techo",
-      "startsAtSeconds": 2284,
-      "loudness": "683999668898887787821000798619787998999225246888979787964258777897998787686878888987766996799978788887768779961000799598876544322556676888688477799697874859976865875878962006766888768886765346675747788787777588200453330",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "text": "Esos planos que están tomados desde abajo, que nos dejan muy claro, en esa película significa...",
+          "text": "Esa falta de espacios, esa oscuridad que hay en toda la película, y sin embargo estás percibiendo lo que tienes que percibir. Si la gente viera ahora esta película, estarían poniendo en Twitter: «Es que está muy oscuro, no se ve nada». Pero a lo mejor es lo que quería el director.",
           "starts": [
-            0.02, 0.23, 0.63, 0.7, 0.88, 1.24, 1.43, 2.89, 2.99, 3.15, 3.4,
-            3.54, 4.34, 4.45, 4.62, 4.91
-          ]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Que el peligro puede venir desde el techo en cualquier momento, porque es por donde se mueve el alien, pero él ahí entendió que el techo estaba cayendo sobre los protagonistas.",
-          "starts": [
-            5.85, 5.95, 6.06, 6.53, 6.75, 7.01, 7.16, 7.28, 7.55, 7.62, 7.95,
-            8.35, 8.46, 8.63, 8.77, 8.92, 9.05, 9.28, 9.37, 9.66, 9.84, 9.98,
-            10.24, 11.43, 12.8, 12.91, 13.12, 13.37, 13.83, 14.06, 14.15
-          ]
-        },
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "Esa falta de espacios, esa oscuridad que hay en toda la película y, sin embargo, estás percibiendo lo que tienes que percibir.",
-          "starts": [
-            14.65, 14.73, 15.08, 15.15, 15.77, 16.28, 17.62, 17.73, 17.93,
-            18.19, 18.4, 18.51, 18.81, 18.87, 19.01, 19.26, 19.48, 19.96, 20.05,
-            20.15, 20.42, 20.53
+            50.23, 50.31, 50.66, 50.73, 51.35, 51.86, 53.2, 53.31, 53.51, 53.77,
+            53.98, 54.09, 54.39, 54.45, 54.59, 54.84, 55.06, 55.54, 55.63,
+            55.73, 56.0, 56.11, 58.34, 58.59, 58.71, 58.97, 59.18, 59.56, 59.77,
+            60.35, 60.83, 61.17, 61.27, 61.69, 61.77, 61.87, 62.07, 62.29, 62.7,
+            62.82, 62.95, 63.06, 63.63, 64.24, 64.3, 64.36, 64.63, 64.73, 64.83,
+            64.95, 65.33, 65.46
           ]
         }
       ]
     },
     {
       "title": "movie:8077",
-      "context": "Sobre lo que se repite en el cine de Fincher.",
-      "clip": "alien3-juan-opuestos",
-      "startsAtSeconds": 2516,
-      "loudness": "776759949998797887210068767889888977878868841008818768669887499883878787388858488871003688774899788899885875426762387666798500001007982978888788889985998841889889978867886887777765555575545456578861322796299932699997988988889898987463",
+      "context": "El germen filosófico de Fincher en Alien 3 y la frase de Ripley que anticipa Seven",
+      "clip": "alien-2509-2596",
+      "startsAtSeconds": 2509,
+      "loudness": "99498688577868777687486677878738474658766444432357865658884996646557888898500676673885888778678610006856688877787577774873000771875756878738878487877757774847886000467876389968788887687542666138766678840000100797295888878887887589874188978896876788578777776555557554535547885222279549993279989787787878888888758877599963108878987222787488887866774777548668837864000899375975675310007995664875665665778486100007993158999876957896888526674899557617759887500088185889867655565886996788788773875100077695851047648969887878871767664330300665147737888878889988866465541052556676445576468998997786756614788996879999987878888778797998865849788658899678877567763269999978987777776987984612899999872699987388999987100007888763897788888745888587886788788798752008575656655414679969564777997329868777433999998777878899734998719998588778875773087777647867483837795772458758751005734",
       "lines": [
         {
           "host": "juan-gomez-jurado",
-          "text": "Las historias que él quiere contar, y ocurrirá en casi toda su filmografía, consisten en",
-          "starts": [
-            0.02, 0.24, 0.73, 0.84, 1.2, 1.41, 2.21, 2.53, 2.95, 3.03, 3.27,
-            3.41, 3.53, 4.58, 5.63
-          ]
-        },
-        {
-          "host": "juan-gomez-jurado",
           "main": true,
-          "text": "Mostrar a dos personajes de extremos opuestos de la escala, a veces moral, a veces de la personalidad, y ponerles frente a un mal inexorable.",
+          "text": "El primer germen del corpus filosófico de David Fincher se encuentra ya en esta película. Él tiene muy claro que su visión de la vida o las historias que él quiere contar, y ocurrirá en casi toda su filmografía, consiste en mostrar a dos personajes de extremos opuestos de la escala, a veces moral, a veces de la personalidad, y ponerles frente a un mal inexorable, un mal del que no se puede escapar en ningún caso, que por otro lado es lo que significa inexorable, y obligarles a encontrarse en el medio para poder resolver el problema o, como mínimo, para encontrar la mejor solución posible. Y de hecho, hay una frase en esta película que ya va a enunciar todo lo que va a construir a partir de ahora, que es cuando el personaje de Charles S. Dutton le dice a Ripley: «I'm not going to get my ass on the line for you», «no me voy a poner el culo en la línea por ti».",
           "starts": [
-            5.8, 6.27, 6.38, 6.53, 7.09, 7.15, 7.55, 8.84, 9.02, 9.14, 9.5,
-            9.56, 9.82, 10.19, 10.31, 11.5, 11.64, 11.76, 13.13, 13.7, 14.12,
-            14.37, 14.43, 14.56, 14.71
+            0.56, 0.82, 1.19, 1.61, 1.71, 2.06, 2.66, 2.78, 3.0, 3.39, 3.56,
+            3.98, 4.14, 4.22, 4.41, 4.85, 5.43, 5.64, 5.8, 6.12, 6.26, 6.52,
+            6.95, 7.02, 7.15, 7.71, 7.81, 8.03, 8.52, 8.63, 8.99, 9.2, 10.0,
+            10.32, 10.74, 10.82, 11.06, 11.2, 11.32, 12.77, 13.42, 13.59, 14.06,
+            14.17, 14.32, 14.88, 14.94, 15.34, 15.82, 16.81, 16.93, 17.29,
+            17.35, 17.61, 17.98, 18.1, 19.29, 19.43, 19.55, 20.92, 21.49, 21.91,
+            22.16, 22.22, 22.35, 22.5, 23.56, 23.77, 24.02, 24.14, 24.27, 24.43,
+            24.56, 24.76, 25.13, 25.22, 25.48, 25.71, 25.85, 26.01, 26.17,
+            26.29, 26.39, 26.46, 26.53, 26.91, 27.95, 28.84, 29.55, 29.61,
+            30.15, 30.22, 30.35, 30.65, 30.91, 31.35, 32.22, 32.36, 33.26,
+            33.55, 33.76, 34.04, 34.17, 34.47, 34.87, 35.34, 36.88, 38.25,
+            38.37, 38.49, 38.86, 38.99, 39.15, 39.61, 39.7, 39.91, 40.91, 41.44,
+            41.69, 41.77, 41.85, 42.33, 42.64, 42.72, 42.86, 43.33, 43.43,
+            44.49, 44.58, 44.93, 45.01, 45.9, 45.98, 46.07, 46.91, 47.07, 47.29,
+            47.51, 47.92, 48.19, 48.45, 48.54, 48.87, 49.73, 50.74, 50.86,
+            51.06, 51.39, 51.51, 51.7, 52.09, 52.33, 52.42, 52.49, 52.66, 52.78,
+            54.1, 54.3, 54.44, 54.51, 54.57, 54.77, 54.89, 55.11, 55.18, 55.27,
+            55.57, 55.69
           ]
         },
         {
-          "host": "juan-gomez-jurado",
-          "text": "Mal del que no se puede escapar en ningún caso, que por otro lado es lo que significa inexorable, y obligarles a encontrarse en el medio.",
-          "starts": [
-            15.98, 16.23, 16.35, 16.48, 16.64, 16.77, 16.97, 17.34, 17.43,
-            17.69, 17.92, 18.06, 18.22, 18.38, 18.5, 18.6, 18.67, 18.74, 19.12,
-            20.16, 21.05, 21.76, 21.82, 22.36, 22.43, 22.56
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:807",
-      "clip": "seven-juan-enfrentarse",
-      "startsAtSeconds": 2744,
-      "loudness": "68589886888766527798999874763898422758756686888887833689998778688314988768874876636685998942057788898787878862107989888769521199477898888799766658876656889989899888899852043530",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "text": "Cuando tú tienes enfrente la vaciedad moral y la corrupción de la que está impregnado el mundo, solo hay una solución.",
-          "starts": [
-            0.02, 0.21, 0.36, 0.61, 1.1, 1.35, 1.88, 2.25, 2.32, 2.54, 3.7,
-            3.77, 3.93, 4.04, 4.22, 4.71, 4.78, 5.3, 5.68, 5.82, 5.99
-          ]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Lo único que puedes hacer es enfrentarte a ello, y sabiendo que tienes muchas o todas las de perder. Pero por lo menos te habrás quedado tranquilo, ¿no? Dormirás tranquilo.",
-          "starts": [
-            6.77, 6.85, 7.1, 7.22, 7.54, 7.78, 7.94, 8.64, 8.74, 9.37, 9.5,
-            10.06, 10.16, 10.41, 11.21, 11.39, 11.67, 11.83, 11.9, 12.58, 12.9,
-            13.02, 13.14, 13.4, 13.48, 13.71, 13.98, 14.44, 14.6, 14.91
-          ]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "Pero fíjate, entonces una interpretación...",
-          "starts": [15.23, 15.34, 15.64, 15.92, 16.0]
-        }
-      ]
-    },
-    {
-      "title": "movie:807",
-      "clip": "seven-juan-reloj",
-      "startsAtSeconds": 3040,
-      "loudness": "7788687778756988899988789957679677868999979899884878987789889525789688643105988894869988898867877774886899721498878685684466499888863107735973879998586897756456776777885677688789778982217777668868799884000000",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "text": "Es uno de los grandes de los setenta, precisamente, el cine político. Y sin embargo,",
-          "starts": [
-            0.02, 0.13, 0.25, 0.31, 0.45, 1.36, 1.43, 1.51, 2.01, 2.56, 2.64,
-            2.85, 3.48, 3.59, 3.76
-          ]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Fincher lo que hace es pegarle una patada al reloj de veinte años. De repente es que solo se puede hacer cine como lo hace él.",
-          "starts": [
-            4.09, 4.45, 4.56, 4.64, 4.76, 4.85, 5.27, 5.44, 5.77, 5.9, 6.42,
-            6.52, 6.84, 7.62, 7.72, 8.04, 8.13, 8.27, 8.62, 8.74, 9.0, 9.24,
-            9.6, 10.01, 10.17, 10.39
-          ]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "text": "Y ahora mismo el estilo Fincher es menos sorprendente, por lo menos en esta película. De hecho, él mismo lo ha ido depurando para parecerse más a él mismo.",
-          "starts": [
-            10.97, 11.08, 11.24, 12.15, 12.32, 12.68, 14.19, 14.39, 14.83,
-            15.77, 15.86, 15.93, 16.11, 16.18, 16.38, 16.78, 16.84, 17.0, 17.1,
-            17.43, 17.52, 17.58, 17.77, 18.65, 18.81, 19.27, 19.51, 19.61, 19.72
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:807",
-      "context": "Sobre los títulos de crédito.",
-      "clip": "seven-arturo-creditos",
-      "startsAtSeconds": 3073,
-      "loudness": "76529758875798687999687983644678994334344456766777688786862119898958988889989677225598758779887777899327789875838759979877888879848984367567773579999878899798888485568887466888876377498888888788678899988889898698222215678889998887430",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "Esa estética de los títulos de crédito de Seven se ha copiado hasta que ahora mismo me imagino que",
-          "starts": [
-            0.02, 0.2, 0.77, 0.86, 0.99, 1.32, 1.41, 2.12, 2.19, 2.7, 2.79,
-            2.88, 3.48, 4.24, 4.34, 4.54, 4.8, 4.9, 5.24
-          ]
-        },
-        {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "Gente que vaya a ver Seven por primera vez pensará: «Esto ya está muy visto», pero en aquel momento yo recuerdo el impacto visual.",
-          "starts": [
-            5.33, 5.58, 6.13, 6.39, 6.47, 6.61, 6.92, 7.04, 7.42, 7.56, 8.27,
-            8.51, 8.67, 8.89, 9.08, 9.33, 9.45, 9.52, 9.71, 10.31, 10.42, 10.77,
-            10.84, 11.32
-          ]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "Además, aquello convirtió en estrella en su mundo, en su división, evidentemente, a Kyle Cooper, que era el responsable de los créditos. Y ahora mismo, para el mundo de los diseñadores de títulos, es una leyenda.",
-          "starts": [
-            11.83, 12.11, 12.36, 12.76, 12.85, 13.55, 13.72, 14.36, 14.78,
-            14.89, 15.04, 15.33, 15.8, 15.86, 16.11, 16.49, 16.58, 16.76, 16.96,
-            17.51, 17.6, 18.24, 18.68, 18.74, 18.87, 19.12, 19.35, 19.46, 19.93,
-            20.0, 20.18, 20.71, 20.79, 21.78, 21.92, 22.17
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:807",
-      "context": "Sobre lo que avisan los títulos de crédito.",
-      "clip": "seven-rodrigo-leyendas",
-      "startsAtSeconds": 3269,
-      "loudness": "896898887778698750006499987887978775963846897687978674767621114889899869728898784538998865698586877578988877787889778796577778775455343113343357999788776631",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "text": "Esos créditos le permitían a Fincher decir a todo el mundo:",
-          "starts": [
-            0.02, 0.27, 0.73, 0.85, 2.03, 2.12, 2.56, 2.81, 2.88, 3.06, 3.13
-          ]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Esto no es Leyendas de pasión. Si habéis venido aquí para ver a Brad Pitt, está muy bien, os va a gustar, pero si esperáis Leyendas de pasión, salid de la sala ya, porque no es lo que va a suceder.",
-          "starts": [
-            3.57, 4.11, 4.34, 4.57, 5.24, 5.32, 6.25, 6.4, 6.63, 6.93, 7.38,
-            7.55, 7.63, 7.75, 7.93, 8.14, 8.39, 8.56, 8.96, 9.09, 9.15, 9.21,
-            9.55, 9.73, 9.84, 10.23, 10.58, 10.65, 10.97, 11.29, 11.36, 11.44,
-            11.73, 11.98, 12.19, 12.31, 12.41, 12.52, 12.61, 12.71, 12.8
-          ]
+          "host": null,
+          "text": "El culo en juego.",
+          "starts": [57.43, 58.07, 58.25, 58.35]
         },
         {
           "host": "javier-cansado",
-          "text": "Lo hicieron los becarios.",
-          "starts": [14.27, 14.33, 14.53, 14.67]
-        }
-      ]
-    },
-    {
-      "title": "movie:807",
-      "clip": "seven-rodrigo-lluvia",
-      "startsAtSeconds": 3215,
-      "loudness": "9769764768987879485878898889987379887788899310586794878888778988579988778879788878977488977878768869747887886326209978987899968898678967799879899983986973210089868697632675640",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "text": "Esas noches constantes, insisto, que le permitían por otro lado, dado que empezaron a rodar con no tanto dinero,",
+          "text": "¿Se dice así en español? Te lo digo muchas veces: «No voy a poner el culo en la línea por ti».",
           "starts": [
-            0.02, 0.3, 0.66, 1.3, 1.82, 1.95, 2.04, 2.49, 2.6, 2.79, 3.27, 3.47,
-            3.56, 3.97, 4.09, 4.64, 4.93, 5.08, 5.54
-          ]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "En un momento en que estaba lloviendo en California, la única forma de empastarlo es hacer que siempre siguiera lloviendo.",
-          "starts": [
-            5.87, 5.97, 6.06, 6.3, 6.36, 6.44, 6.68, 7.09, 7.2, 7.8, 7.86, 8.03,
-            8.25, 8.31, 8.88, 8.98, 9.26, 9.43, 10.08, 10.46
-          ]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "Pero eso solamente es una solución posible si cabe en tu mundo estético y filosófico.",
-          "starts": [
-            11.41, 11.54, 11.69, 11.99, 12.05, 12.15, 12.54, 12.93, 13.09, 13.5,
-            13.66, 13.97, 14.6, 15.84, 16.06
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:807",
-      "context": "Sobre lo que dice el médico ante una de las víctimas.",
-      "clip": "seven-rodrigo-excepciones",
-      "startsAtSeconds": 3540,
-      "loudness": "95128877867787857888989858437788420899875788477300888888876774102110698888868899768398731200077997798199667667724321000099989979875798788858878877858788840000000",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "text": "Es impresionante una frase en la que el médico dice:",
-          "starts": [0.02, 0.42, 1.02, 1.16, 1.58, 1.67, 1.77, 1.87, 1.93, 2.31]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "«Jamás había visto nada así. Con una o dos excepciones». Y de repente ese «con una o dos excepciones» hace que tu cuerpo empiece a volar.",
-          "starts": [
-            2.68, 3.51, 3.83, 4.15, 4.36, 5.0, 5.16, 5.38, 5.46, 5.61, 6.88,
-            6.97, 7.06, 7.37, 7.52, 7.69, 7.86, 7.93, 8.08, 9.36, 9.58, 9.75,
-            10.22, 10.54, 10.8, 10.86
-          ]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "Y dice en un momento dado: «Si le enfocáramos con una linterna en los ojos, moriría».",
-          "starts": [
-            12.02, 12.21, 12.34, 12.41, 12.47, 12.76, 12.95, 13.26, 13.37,
-            13.86, 13.92, 14.03, 14.41, 14.48, 14.64, 14.9
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:807",
-      "clip": "seven-arturo-ducha",
-      "startsAtSeconds": 3685,
-      "loudness": "25587887857877698698964126879967796475966967727872887862407875984287868689988973221221777988976889897478678847678979978798433223229995998632878879834778674047767789862000000",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "Se le pueden hacer muchas divisiones, pero",
-          "starts": [0.02, 0.14, 0.22, 0.4, 0.58, 1.3, 1.72]
-        },
-        {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "Yo divido las películas de Fincher entre películas en las que sale gente que se ducha todos los días y películas de gente de duchita semanal.",
-          "starts": [
-            1.91, 2.56, 2.89, 3.04, 3.44, 3.51, 4.07, 5.01, 5.8, 5.9, 6.02,
-            6.12, 6.57, 6.83, 6.91, 7.05, 7.28, 7.47, 7.63, 8.64, 8.8, 9.34,
-            9.4, 9.86, 10.01, 10.42
+            58.64, 58.73, 58.86, 58.98, 59.05, 61.04, 61.11, 61.17, 61.31,
+            61.49, 61.82, 61.91, 61.97, 62.03, 62.17, 62.24, 62.4, 62.46, 62.53,
+            62.73, 62.85
           ]
         },
         {
           "host": "arturo-gonzalez-campos",
-          "text": "Sí, que es duchofobia, ¿no? Seven es película de gente de ducha semanal.",
+          "text": "«No voy a poner el culo en la línea por ti, Sigourney».",
           "starts": [
-            10.86, 11.02, 11.12, 11.23, 11.76, 13.3, 14.03, 14.16, 14.88, 14.96,
-            15.68, 15.79, 16.04
+            65.47, 65.55, 65.62, 65.68, 65.9, 66.06, 66.26, 66.32, 66.45, 66.66,
+            66.81, 67.88
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Y ella le responde: «Your ass is on the line, and the question is, what are you gonna do about it?». «Tu culo ya está en la línea, la auténtica cuestión es qué es lo que vas a hacer al respecto».",
+          "starts": [
+            68.96, 69.08, 69.27, 69.38, 71.56, 71.73, 71.9, 72.02, 72.13, 72.21,
+            72.74, 72.92, 73.12, 73.49, 73.73, 73.9, 74.04, 74.13, 74.32, 74.5,
+            74.79, 79.11, 79.27, 79.58, 79.71, 79.9, 80.0, 80.16, 81.86, 82.01,
+            82.49, 82.82, 82.98, 83.18, 83.29, 83.37, 83.48, 83.65, 83.71, 83.9,
+            84.09
           ]
         }
       ]
     },
     {
       "title": "movie:807",
-      "clip": "seven-cansado-becarios",
-      "startsAtSeconds": 3278,
-      "loudness": "5897787876688988877878998587886758878875555442123524477998799777766667869999899868884787877663303779659989976876632340",
+      "context": "Cómo Seven reinventó el lenguaje del thriller y convirtió a Kyle Cooper en leyenda",
+      "clip": "se7en-3045-3109",
+      "startsAtSeconds": 3044,
+      "loudness": "597998867889888898897346796896530108878958699887997748767857877897210988877862853665998858741057619828689986857887556567677677865767788798689842138675778677897861010005997219777109989996796889831887887999979784671087799898985318679983999831575899898862898999667767798878788599862077688995638978774687778889867897454568896313333436666677678677683104978877878688997867511569867778787766769535769886682867987887797888877987317656775468989788798988968786637787655788877348579798887878777889888788988789522210668888898888875879784888730510688866555785587788688887787667887878678798878985788688888322087867787686687689899697798984888876887887423786740",
       "lines": [
         {
-          "host": "rodrigo-cortes",
-          "text": "Os va a gustar, pero si esperáis Leyendas de pasión, salid de la sala ya, porque no es lo que va a suceder.",
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Fincher lo que hace es pegarle una patada al reloj de veinte años. De repente es que solo se puede hacer cine como lo hace él. Y ahora mismo el estilo Fincher es menos sorprendente, por lo menos en esta película. De hecho, él mismo lo ha ido depurando para parecerse más a él mismo, porque todo el mundo empezó a copiar la manera en la que él colocaba la cámara, planteaba la historia, rompía las reglas.",
           "starts": [
-            0.02, 0.15, 0.21, 0.27, 0.61, 0.79, 0.9, 1.29, 1.64, 1.71, 2.03,
-            2.35, 2.42, 2.5, 2.79, 3.04, 3.25, 3.37, 3.47, 3.58, 3.67, 3.77,
-            3.86
+            0.02, 0.38, 0.49, 0.57, 0.69, 0.78, 1.2, 1.37, 1.7, 1.83, 2.35,
+            2.45, 2.77, 3.55, 3.65, 3.97, 4.06, 4.2, 4.55, 4.67, 4.93, 5.17,
+            5.53, 5.94, 6.1, 6.32, 6.9, 7.01, 7.17, 8.08, 8.25, 8.61, 10.12,
+            10.32, 10.76, 11.7, 11.79, 11.86, 12.04, 12.11, 12.31, 12.71, 12.77,
+            12.93, 13.03, 13.36, 13.45, 13.51, 13.7, 14.58, 14.74, 15.2, 15.44,
+            15.54, 15.65, 17.27, 17.9, 18.08, 18.15, 18.46, 18.76, 18.82, 19.75,
+            19.94, 20.3, 20.38, 20.49, 20.61, 21.37, 21.84, 21.94, 22.71, 23.12,
+            23.2, 24.03, 24.48, 24.68
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Pero no solo eso, esa estética de los títulos de crédito de Seven se ha copiado hasta que ahora mismo me imagino que gente que vaya a ver Seven por primera vez pensará: «Esto ya está muy visto», pero en aquel momento yo recuerdo el impacto visual.",
+          "starts": [
+            25.21, 25.39, 25.48, 25.73, 28.67, 28.85, 29.42, 29.51, 29.64,
+            29.97, 30.06, 30.77, 30.84, 31.35, 31.44, 31.53, 32.13, 32.89,
+            32.99, 33.19, 33.45, 33.55, 33.89, 33.98, 34.23, 34.78, 35.04,
+            35.12, 35.26, 35.57, 35.69, 36.07, 36.21, 36.92, 37.16, 37.32,
+            37.54, 37.73, 37.98, 38.1, 38.17, 38.36, 38.96, 39.07, 39.42, 39.49,
+            39.97
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Además, aquello convirtió en estrella en su mundo, en su división, evidentemente, a Kyle Cooper, que era el responsable de los créditos. Y ahora mismo, para el mundo de los diseñadores de títulos, es una leyenda al nivel que Saul Bass lo fue décadas antes. Y efectivamente, fueron absolutamente rompedores. Es decir, el más bacala del mundo reaccionaba, sin embargo, ante los créditos de Seven. Era imposible no darse cuenta de que estaba viendo algo absolutamente único.",
+          "starts": [
+            40.48, 40.76, 41.01, 41.41, 41.5, 42.2, 42.37, 43.01, 43.43, 43.54,
+            43.69, 43.98, 44.45, 44.51, 44.76, 45.14, 45.23, 45.41, 45.61,
+            46.16, 46.25, 46.89, 47.33, 47.39, 47.52, 47.77, 48.0, 48.11, 48.58,
+            48.65, 48.83, 49.36, 49.44, 50.43, 50.57, 50.82, 51.36, 51.45,
+            51.69, 51.9, 52.1, 52.31, 52.41, 53.49, 53.89, 54.24, 54.47, 54.91,
+            55.12, 55.66, 56.21, 56.31, 56.55, 56.84, 57.17, 57.58, 57.69,
+            58.02, 58.5, 58.67, 59.52, 59.74, 59.88, 60.23, 60.31, 60.62, 60.73,
+            61.23, 61.57, 61.85, 62.16, 62.22, 62.29, 62.55, 62.72, 62.85, 63.35
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:807",
+      "context": "El lío entre actores y personajes al hablar de Seven y qué significa John Doe",
+      "clip": "se7en-3636-3678",
+      "startsAtSeconds": 3636,
+      "loudness": "4699689998787886357766577796788888858767873100769999988754101068899996277774678787764884577563786976798768831110799949987416588851178688888966778621001789867978994289788887347589746776867576221138763889889895797310378744543684798688897443255368489997464884358999989897888989968888875775764596754211278998899433657889898855887773799897888986888887888947777626585888994879851777875677899899899886568885533775788888588685649833",
+      "lines": [
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Yo no soy especialmente riguroso, ya lo sabéis, pero estamos navegando.",
+          "starts": [
+            2.24, 2.35, 2.45, 2.67, 3.21, 3.67, 3.78, 3.84, 4.61, 4.67, 4.97
           ]
         },
         {
           "host": "javier-cansado",
           "main": true,
-          "text": "Lo hicieron los becarios, yo creo. Los títulos de crédito de Seven lo hicieron los becarios.",
+          "text": "Estamos navegando entre los personajes y los actores. Entonces, a veces es un poco lío, porque es Morgan Freeman con John Doe. No son cantidades homogéneas. Si hablas de Brad Pitt, no es John Doe, será Kevin Spacey. Si quieres, decimos Mills y Somerset y la gente luego que busque quién es cada uno.",
           "starts": [
-            5.33, 5.39, 5.59, 5.73, 6.12, 6.23, 7.02, 7.15, 7.4, 7.46, 7.82,
-            8.41, 8.61, 8.67, 8.97, 9.07
-          ]
-        },
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "Era cosa de los becarios.",
-          "starts": [10.17, 10.34, 10.56, 10.62, 10.76]
-        }
-      ]
-    },
-    {
-      "title": "movie:807",
-      "clip": "seven-cansado-homogeneas",
-      "startsAtSeconds": 3642,
-      "loudness": "079999994686876578878761873777755887876897768721104899869887336688840578588879957778521005789858959993289888885357388637877877575221138653899698985894310578744533784897788896352454377399996464964278999989798878889877888874774763685510",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "Estamos navegando entre los personajes y los actores. Entonces, a veces es un poco lío, porque es Morgan Freeman con John Doe. ¿Sabes lo que te digo? O sea, no son cantidades homogéneas. ¿Sabes lo que te quiero decir? O sea, si hablas de Brad Pitt, luego, ¿sabes?, no es John Doe, será Kevin Spacey. Si quieres, decimos Mills y Somerset, y la gente luego que busque quién es cada uno.",
-          "starts": [
-            0.02, 0.3, 0.95, 1.25, 1.37, 2.02, 2.08, 2.24, 2.69, 3.23, 3.32,
-            3.57, 3.63, 3.71, 3.9, 4.15, 4.48, 5.06, 5.47, 6.92, 7.24, 7.65,
-            7.95, 8.1, 8.19, 8.26, 8.32, 8.87, 8.93, 9.49, 9.69, 10.27, 11.16,
-            11.83, 12.0, 12.06, 12.14, 12.22, 12.38, 12.54, 12.6, 13.28, 13.86,
-            14.2, 14.34, 14.71, 15.35, 16.11, 16.51, 16.68, 16.78, 17.1, 18.02,
-            18.28, 19.19, 19.58, 19.74, 19.94, 20.23, 20.51, 20.57, 21.19,
-            21.27, 21.37, 21.67, 21.87, 21.97, 22.25, 22.39, 22.47, 22.6
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:2649",
-      "context": "Sobre la época en que descubrió a Fincher.",
-      "clip": "game-juan-senores",
-      "startsAtSeconds": 3770,
-      "loudness": "8788887588787531145447998889976873222356876887987765331249898899789997647889588788388887388749968688876778778488988762576877867787557651412025118999999857797687838646613554433433",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "text": "Dieciséis años cuando vi Seven. Es la época... Es increíble.",
-          "starts": [0.02, 0.43, 0.74, 0.97, 1.04, 1.94, 2.17, 2.35, 2.74, 2.8]
-        },
-        {
-          "host": "javier-cansado",
-          "text": "Dieciséis años.",
-          "starts": [3.97, 4.55]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "text": "Es la época",
-          "starts": [5.68, 5.86, 5.99]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "En la que leo a Pérez-Reverte y veo a Fincher, y de repente mi cabeza explota y digo: «Yo quiero ser como estos señores de aquí».",
-          "starts": [
-            6.26, 6.33, 6.43, 6.56, 7.54, 8.23, 8.92, 9.3, 9.46, 9.52, 9.96,
-            10.06, 10.15, 10.46, 10.59, 10.86, 11.26, 11.36, 11.52, 11.98,
-            12.19, 12.35, 12.49, 12.69, 13.08, 13.14
-          ]
-        },
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "Y el... No explota, pero dio de sí.",
-          "starts": [14.42, 14.67, 15.25, 15.33, 15.71, 16.18, 16.35, 16.42]
-        }
-      ]
-    },
-    {
-      "title": "movie:2649",
-      "context": "Sobre las muchas tomas que pide Fincher.",
-      "clip": "game-rodrigo-chuleria",
-      "startsAtSeconds": 4115,
-      "loudness": "878798298841969487868872338878619968988889616430011106896989677688859877520100899858499625898887348898686977620000789939898887641001000",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Grandes actores tienen cierta tendencia a mostrarse listos, a hacer cosas que les hacen quedar bien. Y dice que a partir de la toma 17 esa chulería se va borrando.",
-          "starts": [
-            0.02, 0.22, 0.64, 1.1, 1.51, 2.6, 2.8, 4.05, 5.34, 5.42, 5.64, 6.09,
-            6.2, 6.39, 6.73, 7.1, 7.79, 7.89, 8.07, 8.17, 8.23, 9.06, 9.77,
-            9.88, 10.14, 11.48, 11.78, 12.18, 12.29, 12.41
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:2649",
-      "clip": "game-juan-dialogo",
-      "startsAtSeconds": 4416,
-      "loudness": "778787988765768655677886988646763106899998684655886768795759666635430200289887987778997767594847677877533785197877868861388984898887848768677883100874989779887787865677861067687524753002136777857755976695998985787766764230",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "text": "Mucha gente no comprende, a veces incluso desde la escritura, que",
-          "starts": [
-            0.02, 0.33, 0.73, 1.14, 1.71, 1.83, 2.13, 2.48, 2.66, 2.74, 3.53
-          ]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "El diálogo no es una exposición de información, sino conflicto entre dos personajes. Solo cuando tú entiendes el diálogo como un conflicto, y Fincher lo entiende a la perfección, una guerra, una pelea, en la cual solo uno de los dos puede salir con vida.",
-          "starts": [
-            3.61, 3.71, 4.06, 4.16, 4.28, 4.36, 4.89, 4.95, 5.43, 5.64, 6.11,
-            6.31, 6.43, 7.24, 7.48, 7.72, 7.83, 8.19, 8.31, 8.6, 8.79, 8.87,
-            9.34, 9.4, 9.74, 9.81, 10.12, 10.22, 10.32, 10.89, 11.06, 11.33,
-            11.51, 12.08, 12.14, 12.2, 12.52, 12.76, 12.98, 13.04, 13.22, 13.35,
-            13.57, 13.85, 14.07
-          ]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "text": "Es cuando tú eres capaz de generar esas escenas de las que tú no puedes quitar la vista.",
-          "starts": [
-            14.71, 14.89, 15.33, 15.6, 15.81, 16.19, 16.41, 17.33, 18.78, 19.14,
-            19.21, 20.2, 20.3, 20.51, 20.65, 20.93, 21.18, 21.35
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:2649",
-      "clip": "game-juan-extra",
-      "startsAtSeconds": 4553,
-      "loudness": "49887766588322258998997789778888888988774761064988799776857878787858876697778671010025979868488897875100000448789865576988899999777636457376618898998655542466410",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "text": "Siempre es su manera de trabajar. Es que",
-          "starts": [0.02, 0.27, 0.36, 0.45, 0.64, 0.71, 1.48, 1.59]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Él puede haber conseguido la toma perfecta. Todo el mundo dice: «Esto es absolutamente imprescindible, maravilloso», y de repente dice: «Es que ese extra está mirando la cámara». Es como: «Todos a posición otra vez».",
-          "starts": [
-            1.72, 1.86, 2.09, 2.25, 2.57, 2.69, 2.96, 3.45, 3.58, 3.64, 3.81,
-            3.98, 4.18, 4.53, 5.43, 6.17, 7.15, 7.33, 7.4, 7.67, 8.45, 8.55,
-            8.67, 8.84, 9.16, 9.36, 9.65, 9.74, 10.75, 10.85, 11.06, 11.44,
-            11.51, 12.18, 12.48
-          ]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "text": "Y todo el mundo le odia.",
-          "starts": [13.31, 14.09, 14.16, 14.28, 14.52, 14.63]
-        }
-      ]
-    },
-    {
-      "title": "movie:2649",
-      "clip": "game-cansado-rodaje",
-      "startsAtSeconds": 4601,
-      "loudness": "56669976679987667998876778769689797877687857884205747689888776887865857897756311277778778376658788468999867884677310088768977897787868841697623489730",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "Muchas horas de esperar, de repetir, ¿no? Y no hablo de las inclemencias de un rodaje que puede surgir, de las tensiones, del mal rollo, sino del propio rodaje. O sea, es algo inhóspito, es que es muy difícil que la gente sea feliz en un rodaje.",
-          "starts": [
-            0.02, 0.34, 0.61, 0.67, 1.25, 1.35, 1.93, 2.22, 2.29, 2.38, 2.53,
-            2.59, 2.78, 3.48, 3.54, 3.64, 3.95, 4.03, 4.21, 4.95, 5.01, 5.15,
-            5.84, 5.95, 6.16, 6.42, 6.77, 6.94, 7.32, 8.05, 8.11, 8.2, 8.33,
-            9.57, 10.8, 10.97, 11.94, 12.07, 12.26, 12.55, 12.63, 12.71, 12.96,
-            13.17, 13.7, 13.81, 13.9
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:2649",
-      "context": "Sobre la obsesión de Fincher por el detalle.",
-      "clip": "game-rodrigo-malas",
-      "startsAtSeconds": 4526,
-      "loudness": "8788977866887788978399889856653797655320389787987989988789587886212100986998993962688848864168897875973008886799889863789778687777778678898898968666831898750",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "text": "El manejo de la atención del espectador llevado al extremo.",
-          "starts": [0.02, 0.2, 1.0, 1.1, 1.18, 1.59, 1.68, 2.19, 2.73, 2.9]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Esto sería una pesadez si sus películas fueran malas. Cada cosa que él hace parecen enfermas vistas desde fuera. Pero el resultado son obras maestras incuestionables.",
-          "starts": [
-            4.14, 4.45, 4.68, 4.86, 5.3, 5.4, 5.51, 5.85, 6.14, 6.99, 7.22,
-            7.49, 7.61, 7.7, 8.24, 8.54, 9.28, 9.68, 9.92, 10.53, 10.65, 10.74,
-            11.23, 11.81, 12.19, 12.69
+            6.15, 6.43, 7.08, 7.38, 7.5, 8.15, 8.21, 8.37, 8.82, 9.36, 9.45,
+            9.7, 9.76, 9.84, 10.03, 10.28, 10.61, 11.19, 11.6, 13.05, 13.37,
+            13.78, 15.62, 15.82, 16.4, 17.29, 19.79, 19.99, 20.33, 20.47, 20.84,
+            22.64, 22.81, 22.91, 23.23, 24.15, 24.41, 25.32, 25.71, 25.87,
+            26.07, 26.36, 26.64, 26.7, 27.32, 27.4, 27.5, 27.8, 28.0, 28.1,
+            28.38, 28.52, 28.6, 28.73
           ]
         },
         {
           "host": "rodrigo-cortes",
-          "text": "Por lo tanto, hay muy poco que decir al respecto.",
+          "text": "Eso es. Aparte, John Doe es un nombre, es Juan Nadie, como de la película de Capra. John Doe es Juan Nadie, que es una forma de decir precisamente eso, como si dijéramos aquí Fulanito de tal.",
           "starts": [
-            13.38, 13.48, 13.55, 13.74, 13.8, 13.94, 14.15, 14.24, 14.44, 14.6
+            28.97, 29.24, 29.96, 30.19, 30.43, 30.63, 31.27, 31.51, 31.92,
+            32.14, 32.41, 32.75, 33.09, 33.22, 33.28, 33.99, 34.08, 34.56,
+            34.82, 34.98, 35.07, 35.33, 35.66, 35.74, 35.88, 36.0, 36.35, 36.71,
+            37.29, 37.77, 37.9, 40.52, 40.67, 41.05, 41.21, 41.64, 41.72
           ]
         }
       ]
     },
     {
       "title": "movie:2649",
-      "clip": "game-arturo-salirme",
-      "startsAtSeconds": 4343,
-      "loudness": "79985687768886667877888685777887895842499899897899888857899732758777998776775556694109767754778587777765998942495884765768597778587963119658539777877988686868977865768568998755",
+      "context": "Por qué David Fincher repite hasta setenta tomas para agotar a sus actores y sincronizar la cámara",
+      "clip": "the-game-4112-4181",
+      "startsAtSeconds": 4112,
+      "loudness": "888998400015996430066899637598877797198731959587868871318878609968888888516320011006885979577678849877510003888848399526898876358898575967610000889849888887630002111111999978998753597888488987797775025868976337379898857972750584888688698876877677878876767541321088896488999998785207978888883985838889978868876641010998698688689785100599897988947677777575269789614799788968589993987898778786888666012159888988898995878788878988888878783983010078995736828888993988978788479788888778848647958732579886888568987774986887877868222489887889787768898955496500006499867564797600567874888887766655366888784769684698844755259878798988878676786510898998988776778875589888688888877211109879884878596675210369653",
       "lines": [
         {
-          "host": "arturo-gonzalez-campos",
+          "host": "rodrigo-cortes",
           "main": true,
-          "text": "No puedo salirme de la peli. O sea, no es una peli de la que yo pueda decir: «Bueno, luego vuelvo». No, no, no, no, sigo ahí. Aunque en realidad lo que está pasando, a lo mejor esa conversación no me está interesando, aunque pienso que esta secuencia podría sobrar, yo quiero seguir viviendo allí, quiero seguir ahí dentro.",
+          "text": "Él considera que los actores, y sobre todo los grandes actores, tienen cierta tendencia a mostrarse listos, a hacer cosas que les hacen quedar bien. Y dice que a partir de la toma 17 esa chulería se va borrando.",
           "starts": [
-            0.02, 0.17, 0.4, 0.89, 0.96, 1.07, 1.42, 1.48, 1.69, 1.83, 1.95,
-            2.08, 2.59, 2.71, 2.87, 2.99, 3.1, 3.34, 3.87, 4.15, 4.43, 4.79,
-            4.98, 5.12, 5.25, 5.42, 5.73, 6.17, 6.43, 6.53, 6.94, 7.01, 7.08,
-            7.23, 7.82, 7.89, 7.95, 8.5, 8.73, 9.32, 9.39, 9.49, 9.66, 10.14,
-            10.33, 11.05, 11.16, 11.84, 12.41, 12.82, 13.85, 14.15, 14.37,
-            14.76, 15.18, 15.4, 15.6, 16.36, 16.56
+            0.02, 0.11, 1.15, 1.24, 1.94, 2.48, 2.57, 2.75, 2.89, 3.01, 3.21,
+            3.63, 4.09, 4.5, 5.59, 5.79, 7.04, 8.33, 8.41, 8.63, 9.08, 9.19,
+            9.38, 9.72, 10.09, 10.78, 10.88, 11.06, 11.16, 11.22, 12.05, 12.76,
+            12.87, 13.13, 14.47, 14.77, 15.17, 15.28, 15.4
+          ]
+        },
+        {
+          "host": null,
+          "text": "Sí.",
+          "starts": [16.31]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Y cuando llegan a setenta ya están absolutamente exhaustos, y es cuando empieza a conseguir cosas que el actor ni siquiera sabe que está haciendo. Pero además, llegado ese momento, el cámara sabe exactamente qué va a pasar en todo momento. Y ya no solamente se anticipa, sino que lo hace a la vez, de forma sincronizada. Si el actor se mueve hacia la derecha y deja ir a la izquierda, justo en ese momento se mueve la cámara. Y si analizáis el cine de Fincher, cada uno de esos movimientos de cámara de pan, de tilt, suceden exactamente a la vez que lo demanda el plano y que lo demanda el actor. Algo que es ridículo, que solamente es posible en la animación si alguien está tan loco como para tratar de evitarlo. En ese sentido, Scorsese o Spielberg o incluso Kubrick, que tenía fama de absolutamente puntilloso y exigente, son muchísimo menos perfeccionistas, abrazan muchísimo más el error. Y Fincher es absolutamente incapaz.",
+          "starts": [
+            16.85, 18.05, 18.52, 19.0, 19.09, 20.09, 20.2, 20.87, 21.67, 22.55,
+            22.65, 22.74, 22.93, 23.2, 23.26, 23.68, 23.97, 24.06, 24.12, 24.35,
+            24.45, 24.76, 24.93, 25.09, 25.26, 26.2, 26.36, 26.77, 27.15, 27.32,
+            28.16, 28.35, 28.74, 29.13, 29.91, 29.99, 30.05, 30.11, 30.37,
+            30.51, 30.7, 31.53, 31.59, 31.72, 31.81, 32.24, 32.36, 33.31, 33.6,
+            33.7, 33.76, 33.95, 34.02, 34.16, 34.43, 34.5, 34.76, 35.46, 35.62,
+            35.7, 36.18, 36.33, 36.55, 36.72, 36.83, 37.1, 37.16, 37.39, 37.52,
+            37.59, 37.66, 38.04, 38.38, 38.45, 38.6, 38.85, 38.96, 39.18, 39.29,
+            40.09, 40.16, 40.26, 40.68, 40.77, 41.06, 41.32, 41.7, 41.94, 42.01,
+            42.07, 42.2, 42.58, 42.65, 42.97, 43.14, 43.31, 43.4, 44.16, 44.75,
+            45.49, 45.55, 45.67, 45.83, 45.98, 46.2, 46.96, 47.14, 47.42, 47.48,
+            47.6, 47.71, 47.99, 48.07, 48.47, 48.72, 48.87, 49.2, 49.71, 49.78,
+            50.07, 50.13, 50.44, 50.53, 50.62, 51.2, 51.34, 51.53, 51.7, 51.91,
+            52.63, 52.83, 52.99, 53.28, 53.34, 53.84, 53.95, 54.08, 54.41,
+            55.42, 55.52, 55.96, 56.03, 56.4, 57.03, 57.12, 57.48, 57.93, 58.94,
+            59.44, 59.94, 60.15, 61.3, 63.62, 64.31, 64.58, 65.47, 65.94, 66.38,
+            66.54, 66.66, 67.42, 67.49, 67.77, 67.91, 68.54
           ]
         }
       ]
     },
     {
       "title": "movie:550",
-      "clip": "club-rodrigo-nadie",
-      "startsAtSeconds": 4884,
-      "loudness": "3988576987688776889888958877222288788795158987978577877886868763318899967799887777878994877788689868788968938887867597996768368888672210052",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "text": "Fue rescatada en el mercado del VHS y se convirtió muy rápidamente, sin embargo, en película de culto.",
-          "starts": [
-            0.02, 0.31, 1.04, 1.19, 1.35, 1.84, 2.07, 3.2, 3.27, 3.39, 4.15,
-            4.42, 4.87, 4.99, 5.21, 5.29, 5.65, 5.72
-          ]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "El club de la lucha no interesó a nadie, no gustó a nadie, no la fue a ver nadie, nadie sabía cómo venderla.",
-          "starts": [
-            6.61, 6.69, 6.86, 6.93, 7.03, 7.27, 7.54, 7.95, 8.01, 8.34, 8.57,
-            8.87, 8.93, 9.21, 9.31, 9.42, 9.63, 9.7, 9.85, 10.16, 10.4, 10.71,
-            11.0
-          ]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "Es una película que Fox no quería hacer.",
-          "starts": [11.45, 11.6, 11.69, 12.01, 12.16, 12.52, 12.69, 12.95]
-        }
-      ]
-    },
-    {
-      "title": "movie:550",
-      "clip": "club-arturo-cunado",
-      "startsAtSeconds": 5088,
-      "loudness": "5789968999997895867785742106685233687899698688888889966479886796899888848889687887972200489877998998736877667666456654976878650",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "Esto de quedar a pegarse es muy un poquito cuñado, ¿no? También hay una facción cuñada que adora El club de la lucha.",
-          "starts": [
-            0.02, 0.27, 0.52, 0.83, 1.21, 2.73, 2.85, 3.24, 3.36, 3.62, 4.04,
-            4.23, 5.64, 5.75, 5.87, 6.34, 6.86, 7.29, 7.56, 7.64, 7.86, 7.92,
-            8.03
-          ]
-        },
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "Sin entender nada de lo que en realidad está criticando.",
-          "starts": [
-            8.79, 9.06, 9.65, 10.33, 10.45, 10.65, 10.85, 10.97, 11.32, 11.51
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:550",
-      "clip": "club-juan-sarcasmo",
+      "context": "Cómo El Club de la Lucha anticipa las redes sociales desde el sarcasmo",
+      "clip": "fight-club-5197-5280",
       "startsAtSeconds": 5197,
-      "loudness": "199888977666888310698868886178877387619984120099888878766779657968588677988821197999988587678788777687310884057557976469887886778576647531198987887764742786500",
+      "loudness": "19988897766688831069886888616887738760998412009988887876667965796858867788782109789998858667878877768731088405755797546988788676857664753119888788776474279773253698433289499889998519998798379982000009889998877698576878766777788885300785775868899488898877726863101409999986988985798777789858975999988839878878997888778898685984876495773429899999986887486678898388873588697787587876303111001788299927951996156078948896877877675038598789558665520789878775332558865858654778777562783837668674276653520128689884987866543288887858210887677688888777579722279588898888868998888778599622998888688877748777877886787857858766323983332964839837998899987878488883859857798899739849888210498207899667888759874577686612778885898788767777898867765678888775677765565666786597676751058898899558766888698831776899598778966768878888577888868787944987450",
       "lines": [
         {
           "host": "juan-gomez-jurado",
           "main": true,
-          "text": "Toda la película es el fracaso de una panda de inadaptados que no son capaces de procesar su relación frente al mundo y que lo único que hacen, como no son capaces de crear, es destruir, destruir lo que otros han hecho antes que ellos. Casi como si fueran tuiteros.",
+          "text": "Toda la película es el fracaso de una panda de inadaptados que no son capaces de producir su relación frente al mundo y que lo único que hacen, como no son capaces de crear, es destruir lo que otros han hecho antes que ellos. Casi como si fueran tuiteros.",
           "starts": [
             0.02, 0.25, 0.34, 0.67, 0.77, 0.87, 1.92, 2.0, 2.21, 2.91, 3.37,
-            4.58, 4.7, 4.83, 4.97, 5.36, 5.71, 6.05, 6.44, 6.9, 7.18, 7.25,
+            4.58, 4.7, 4.83, 4.97, 5.36, 5.48, 6.05, 6.44, 6.9, 7.18, 7.25,
             7.94, 8.03, 8.16, 8.24, 8.54, 8.64, 8.97, 9.22, 9.34, 9.49, 9.83,
-            9.9, 10.53, 11.01, 11.62, 12.04, 12.18, 12.34, 12.75, 12.85, 13.08,
-            13.32, 13.45, 13.9, 14.12, 14.3, 14.39, 14.63
+            9.9, 10.53, 11.01, 12.04, 12.18, 12.34, 12.75, 12.85, 13.08, 13.32,
+            13.45, 13.9, 14.12, 14.3, 14.39, 14.63
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "¿Estás diciendo que un tuitero se inventa a una persona que no es y que se cree que es para interaccionar?",
+          "starts": [
+            19.93, 20.3, 20.61, 20.69, 20.79, 21.18, 21.33, 21.7, 21.76, 21.85,
+            22.25, 22.42, 22.68, 23.33, 23.51, 23.65, 23.81, 24.03, 24.37,
+            24.58, 25.19
+          ]
+        },
+        {
+          "host": null,
+          "text": "Y hacer como que se pelea con la gente.",
+          "starts": [
+            26.52, 27.84, 28.11, 28.29, 28.37, 28.49, 28.85, 28.99, 29.07
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Y como para destruir gente. Pues mira, fue una película que anticipa la realidad de las redes sociales, fíjate qué avanzado a su tiempo estaba Palahniuk. Lo que él deja muy claro en todo momento es que es una película sarcástica, que todo es un artificio del que se está riendo, que quieres que el espectador se ría con él. Porque de hecho el narrador rompe la cuarta pared, de repente todo se convierte en un enorme anuncio de Ikea, hay un vaso de Starbucks en cada escena, casi como si fuera uno de los capítulos de Juego de Tronos. Hay un montón de cosas en las que te está dejando muy claro que lo que está pasando aquí es un chiste, ¿no? No te lo tomes demasiado en serio.",
+          "starts": [
+            29.35, 29.46, 29.7, 29.9, 30.27, 30.61, 30.79, 31.04, 31.55, 31.65,
+            32.24, 32.56, 33.69, 33.84, 34.21, 34.47, 34.67, 34.9, 35.32, 35.92,
+            36.53, 36.78, 37.03, 37.16, 37.4, 38.66, 39.92, 40.07, 40.81, 41.21,
+            41.4, 41.53, 41.74, 41.81, 41.97, 42.72, 42.83, 42.93, 43.02, 43.11,
+            43.38, 44.33, 44.44, 44.65, 44.75, 45.79, 46.11, 46.43, 46.53,
+            46.63, 46.89, 49.35, 49.86, 50.09, 50.21, 50.3, 50.72, 50.87, 51.02,
+            51.18, 51.59, 52.05, 52.13, 52.71, 53.12, 53.55, 53.79, 53.9, 54.21,
+            55.22, 55.29, 55.58, 55.76, 55.87, 56.21, 56.28, 56.46, 56.77,
+            57.13, 57.19, 57.78, 57.97, 58.15, 58.37, 58.43, 58.84, 58.92,
+            59.07, 59.38, 59.57, 59.71, 59.79, 59.93, 60.02, 60.08, 60.19,
+            60.59, 60.65, 60.86, 60.92, 62.81, 63.13, 63.3, 63.77, 63.86, 64.24,
+            64.32, 64.45, 64.98, 65.04, 65.51, 65.82, 65.95, 67.92, 68.1, 68.32,
+            68.41, 68.6, 68.93, 69.62, 69.72, 69.81, 70.38, 70.6, 70.79, 70.91,
+            71.03, 71.53, 71.86, 71.93
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Claro, pero eso es lo sorprendente, ¿no? La cantidad de gente que sí que se lo tomó en serio y que ve una épica que es justo lo contrario a lo que quieren contar tanto Palahniuk como Fincher, ¿no?",
+          "starts": [
+            72.26, 72.47, 72.6, 72.72, 72.8, 72.89, 73.5, 73.62, 73.71, 74.08,
+            74.14, 74.37, 74.48, 74.66, 74.79, 74.96, 75.09, 75.36, 75.49,
+            76.52, 76.59, 76.77, 76.9, 77.2, 77.59, 77.69, 77.78, 78.01, 78.09,
+            78.8, 78.88, 78.95, 79.34, 79.72, 80.12, 80.69, 81.26, 81.95, 82.35
           ]
         }
       ]
     },
     {
       "title": "movie:550",
-      "clip": "club-rodrigo-mentira",
-      "startsAtSeconds": 5292,
-      "loudness": "88788887999999967614878788678750110059648169895584098878975000777869966688878899568877777888477887985788887787412110499779886886678983679898836686576988888668997786777676976453220",
+      "context": "La escena del cajero amenazado con una pistola y el mensaje de Fincher",
+      "clip": "fight-club-6042-6122",
+      "startsAtSeconds": 6042,
+      "loudness": "799867856499988888767154100198400688977899983798610058979399310036788697323788420887759888767776668888898777667868978849897321589785899743887738863000100188687689844326887751049627775564897348872641898665487999786798738988731410889876498698710000099788699957544869766887666557789867767972874888779621208986988786588768988977689988778888968711088899997789777875887667888989983332797887866874400878966997769889884888768868876764532108879887898478885677997666631118988986699976678988888889775510289999987899864787987897697644122086657998787775689868657889877879998888968898499789687779758986996987212685216578876676878999676843288848858887857869654667669987768725866887786857747877688996557786952747847675954138887567789789755788999588875887788699862086877778854788320188899947784289784996769779747410599750",
       "lines": [
         {
           "host": "rodrigo-cortes",
-          "text": "Con lenguajes muy diversos, dicen algo muy similar: que todo esto es mentira.",
+          "text": "Hay una escena absolutamente maravillosa, que nuevamente fue muy discutida, en que Brad Pitt amenaza a un pobre cajero o encargado de un badulaque nocturno con una pistola en la frente. ¿No sé si lo recordáis? Y le dice: \"¿Qué querías ser? ¿Querías ser esto?\". \"No, no\". Y cuando le dice el otro que querría haber estudiado es: \"Mañana quiero que te matricules y si no, te mataré\".",
           "starts": [
-            0.02, 0.26, 0.75, 1.25, 2.0, 2.24, 2.47, 2.63, 3.92, 4.25, 4.56,
-            5.13, 5.28
+            0.02, 0.18, 0.41, 0.78, 1.48, 2.76, 3.31, 3.78, 4.15, 4.31, 5.28,
+            5.39, 5.52, 5.79, 6.46, 7.49, 7.61, 8.11, 8.36, 8.81, 9.45, 10.21,
+            10.4, 11.09, 11.65, 12.65, 12.77, 12.93, 13.79, 14.07, 14.23, 15.4,
+            15.5, 15.57, 15.7, 15.86, 16.74, 16.83, 16.95, 17.54, 17.88, 18.25,
+            18.55, 19.0, 19.22, 19.81, 19.98, 20.21, 20.46, 20.69, 20.79, 20.92,
+            20.98, 21.14, 21.23, 21.52, 21.65, 22.18, 22.79, 23.42, 23.7, 24.7,
+            24.9, 25.7, 25.97, 26.1, 26.22, 26.36
           ]
+        },
+        {
+          "host": null,
+          "text": "Volveré y te mataré.",
+          "starts": [26.85, 27.16, 27.26, 27.69]
         },
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Que lo que tú estás viviendo, lo que tú crees que vives, lo que tú consideras que es el mundo real, es una enorme mentira.",
+          "text": "\"Volveré y te mataré. Te dispararé en el cerebro\". Y eso es muy interesante. Claro, cualquiera desde una visión distante, buenista, dirá: no, no es la manera de conseguir las cosas, hay que hablar, el diálogo. No te habla de eso Fincher. Además, te está sacudiendo de los hombros y te está diciendo otra cosa: si tú no haces algo, no hay manera de que hagas algo que no quieras hacer, y no hay manera en el mundo de que no hagas algo que quieres hacer. Así que si quieres hacer eso, asume las responsabilidades de hacerlo.",
           "starts": [
-            6.19, 6.37, 6.48, 6.62, 6.83, 7.12, 7.46, 7.56, 7.67, 7.84, 8.08,
-            8.24, 8.51, 8.59, 8.69, 8.83, 9.26, 9.32, 9.41, 9.48, 9.78, 9.94,
-            10.11, 10.25, 10.59
+            27.9, 27.96, 28.05, 28.15, 28.79, 28.89, 29.27, 29.37, 29.46, 30.23,
+            30.31, 30.43, 30.54, 30.69, 31.28, 31.5, 31.9, 32.02, 32.34, 32.96,
+            33.42, 34.33, 34.49, 34.75, 34.83, 34.91, 34.99, 35.38, 35.45,
+            35.79, 35.97, 36.37, 36.44, 36.56, 36.9, 37.05, 37.82, 38.0, 38.14,
+            38.41, 38.47, 38.65, 39.4, 39.72, 39.86, 39.99, 40.73, 40.81, 41.1,
+            41.37, 41.43, 41.51, 41.68, 42.07, 42.3, 44.76, 44.89, 45.05, 45.16,
+            45.39, 46.85, 46.99, 47.05, 47.55, 47.61, 47.72, 47.95, 48.18, 48.3,
+            48.43, 48.71, 49.31, 49.4, 49.54, 49.61, 49.96, 50.05, 50.16, 50.7,
+            50.77, 50.9, 51.05, 51.28, 51.51, 51.64, 51.95, 52.6, 52.86, 52.95,
+            53.07, 53.31, 53.54, 53.96, 54.48, 54.66, 55.37, 55.43
           ]
         },
         {
-          "host": "rodrigo-cortes",
-          "text": "Y solo hay una forma que, por otro lado, es traumática y que exige una gran violencia, una violencia interna.",
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Claro, pero no solo conduce, pégate, sino incluso llora. Esa sociedad que nos pinta es una sociedad en la que las personas tienen que buscarse una excusa para poder llorar, que es lo que hacen estos dos personajes que se encuentran yendo a las reuniones de enfermos terminales. Es permítete incluso llorar, ¿no?",
           "starts": [
-            11.67, 11.94, 12.16, 12.26, 12.4, 12.7, 12.82, 12.91, 13.06, 13.23,
-            13.34, 14.25, 14.36, 14.49, 15.0, 15.23, 15.66, 16.36, 16.54, 16.9
+            55.69, 55.87, 56.06, 56.24, 56.53, 57.4, 58.27, 58.61, 59.11, 62.71,
+            62.96, 63.46, 63.58, 63.78, 64.53, 64.67, 64.78, 65.31, 65.44,
+            65.53, 65.99, 66.13, 66.49, 66.66, 66.75, 67.13, 67.21, 67.58,
+            67.76, 68.01, 68.36, 68.47, 68.54, 68.65, 68.8, 69.33, 69.63, 69.74,
+            71.13, 71.23, 71.36, 72.37, 72.77, 73.55, 73.72, 74.18, 74.85,
+            75.22, 76.08, 77.79, 78.43, 78.89, 79.38
           ]
         }
       ]
     },
     {
       "title": "movie:550",
-      "clip": "club-cansado-asidero",
-      "startsAtSeconds": 5765,
-      "loudness": "6766767797863210873897789679856578899885886688788743368787589987877667576887677676212888998777988856677777766888421889987310664678887568686788767788886789874878731314566678998898998887778877876779878667788847879979986899866389989876666654332",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "text": "La he visto un par de veces y estás muy intranquilo. O sea,",
-          "starts": [
-            0.27, 0.37, 0.43, 0.59, 0.65, 0.77, 0.86, 1.59, 3.13, 3.43, 3.58,
-            5.22, 5.32
-          ]
-        },
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "No puedes asumir nada de lo que pasa, ningún personaje, nada, no te identificas con nada, ni las situaciones. O sea, es algo que dices: «Joder, dame, Fincher, dame… Déjame agarrarme a algún sitio».",
-          "starts": [
-            5.43, 5.55, 5.75, 6.18, 6.53, 6.59, 6.69, 6.81, 7.13, 7.47, 8.48,
-            9.19, 9.28, 9.41, 9.85, 10.04, 10.33, 10.51, 10.64, 11.37, 11.49,
-            11.55, 11.66, 11.89, 12.41, 12.64, 12.85, 13.35, 13.86, 14.4, 14.88,
-            15.41, 15.47, 15.61
-          ]
-        },
-        {
-          "host": "javier-cansado",
-          "text": "Y eso que empieza de una manera un poco...",
-          "starts": [
-            16.66, 16.97, 17.08, 17.14, 17.36, 17.42, 17.48, 17.62, 17.69
-          ]
-        },
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "Y ya es un personaje, el de ella, ¿no? Que es la única que por lo menos tiene...",
-          "starts": [
-            17.79, 17.89, 17.97, 18.06, 18.15, 18.35, 18.55, 18.62, 18.96,
-            19.11, 19.18, 19.26, 19.34, 19.6, 20.15, 20.31, 20.42, 20.68
-          ]
-        },
-        {
-          "host": "javier-cansado",
-          "text": "Sí, pero fuma mucho.",
-          "starts": [20.94, 21.07, 21.2, 21.92]
-        }
-      ]
-    },
-    {
-      "title": "movie:550",
-      "clip": "club-arturo-llorar",
-      "startsAtSeconds": 6099,
-      "loudness": "877797589869969973126852266788766768789996768433888488588988578696546676699878687358678887868577478777889965578879637478486859541388875677897897557889995888758877887998620869777788547884301999999477853898849977697897473001",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "Pega, sino incluso llora. O sea, ha llegado a...",
-          "starts": [0.02, 0.57, 0.91, 1.41, 1.96, 2.02, 3.61, 3.98, 4.82]
-        },
-        {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "Esa sociedad que nos pinta es una sociedad en la que las personas tienen que buscarse una excusa para poder llorar.",
-          "starts": [
-            5.01, 5.26, 5.76, 5.88, 6.08, 6.83, 6.97, 7.08, 7.61, 7.74, 7.83,
-            8.29, 8.43, 8.79, 8.96, 9.05, 9.43, 9.51, 9.88, 10.06, 10.31
-          ]
-        },
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "Que es lo que hacen estos dos personajes que se encuentran yendo a las reuniones de enfermos terminales. O sea, es «permíteme, permítete incluso llorar».",
-          "starts": [
-            10.66, 10.77, 10.84, 10.95, 11.1, 11.63, 11.93, 12.04, 13.43, 13.53,
-            13.66, 14.67, 15.07, 15.85, 16.02, 17.09, 17.15, 17.52, 18.1, 18.16,
-            18.38, 18.87, 20.09, 20.73, 21.19
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:550",
-      "clip": "club-rodrigo-programa",
-      "startsAtSeconds": 5973,
-      "loudness": "7766898737667889967977777786995520000079688699745868765026797577676511100999878798676666987788777767739768757957894176786998687775898418996300075852",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Bombardea los edificios de la realidad falsa. Derriba el programa, acaba con el programa. ¿Cuándo comprende todo? Cuando se mata, de alguna manera, o cuando se dispara. Es «mátate», es decir, «acaba con quien crees que eres».",
-          "starts": [
-            0.02, 0.9, 1.12, 1.87, 2.01, 2.31, 2.71, 4.16, 4.86, 4.98, 5.66,
-            6.13, 6.29, 6.38, 7.27, 7.59, 7.95, 8.19, 8.54, 8.74, 9.09, 9.16,
-            9.39, 9.54, 9.6, 9.84, 9.96, 10.51, 10.77, 11.59, 11.76, 11.94,
-            12.42, 12.68, 12.95, 13.49, 13.68
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:550",
-      "clip": "club-arturo-giro",
-      "startsAtSeconds": 6462,
-      "loudness": "585672156885986998779877620078996877898488777778874398488998747699998797943078879688688698858697787986758863196877269952106999888765776463646787978768686788798799873",
+      "context": "La violencia en El Club de la Lucha como búsqueda de entendimiento y no apología",
+      "clip": "fight-club-6461-6534",
+      "startsAtSeconds": 6460,
+      "loudness": "5878998886888898755641457758767984699767200578976777994777777678743875798987676999888879731788497887887968787887888877588731878774699721028998887737773656557789877777766887886999999699988688957888897875189988788356689878667487777104998687386786188788898657977765434310000005789868961006789898896536745587787541477986956679825664089999778652889888511109889898975789677857777688748854528986876767677751057497305777889698888757888887610677888995778776983877663746210005999978988854766782775275664788667667567761236878756830833876568758984686868975106999898898876764983100687779798603877597399843588776664012977776877983877898720057568776645787200008689986866778967878971676542004422488849876677897885787852168888885998887687879998676443000",
       "lines": [
         {
           "host": "arturo-gonzalez-campos",
           "main": true,
-          "text": "Cuando ya te sabes el giro final y demás, la película se destapa y está llena de momentos en los que el propio Fincher te ha estado contando la peli, te ha estado contando el final. Y, sin embargo, la película sigue siendo igual de válida.",
+          "text": "La película, cuando la vuelves a ver, cuando ya te sabes el giro final y demás, se destapa y está llena de momentos en los que el propio Fincher te ha estado contando la peli, te ha estado contando el final. Y sin embargo, la película sigue siendo igual de válida.",
           "starts": [
-            0.02, 0.3, 0.69, 0.77, 1.2, 1.4, 1.76, 2.22, 2.94, 3.32, 3.41, 5.02,
-            5.3, 5.95, 6.07, 6.29, 6.69, 6.79, 7.61, 7.74, 7.88, 8.04, 8.13,
-            8.4, 8.7, 8.81, 8.87, 9.11, 9.7, 9.82, 10.16, 10.24, 10.3, 10.88,
-            11.32, 11.41, 12.26, 13.93, 14.13, 14.58, 14.71, 15.01, 15.19,
-            15.42, 15.62, 15.69
+            0.09, 0.2, 0.56, 0.8, 0.93, 1.33, 1.42, 1.55, 1.83, 2.22, 2.3, 2.73,
+            2.93, 3.29, 3.75, 4.47, 6.55, 6.83, 7.48, 7.6, 7.82, 8.22, 8.32,
+            9.14, 9.27, 9.41, 9.57, 9.66, 9.93, 10.23, 10.34, 10.4, 10.64,
+            11.23, 11.35, 11.69, 11.77, 11.83, 12.41, 12.85, 12.94, 15.31,
+            15.46, 15.66, 16.11, 16.24, 16.54, 16.72, 16.95, 17.15, 17.22
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Hay un momento mágico que es el momento en el que Tyler Durden rompe la cuarta pared, se dirige al espectador y en ese momento el negativo comienza a agitarse. Entonces es como: ten muy claro que esto es una peli, él te lo subraya hasta lo más grande, y sin embargo, la gente no comprendía qué era lo que él estaba intentando decir. El hecho de que una manifestación artística, como es el caso de prácticamente todo el cine de Fincher, lleve implícita la violencia, la vejación contra otros personajes, sean mujeres o no, la tortura, el asesinato, no es en ningún caso una apología, sino más bien la búsqueda de entendimiento. Encontrar la luz o un camino a través de esa vejación, a través de ese asesinato, a través de esa humillación que están sufriendo los personajes y salir del otro lado con la mayor cantidad de dignidad.",
+          "starts": [
+            17.49, 17.7, 17.83, 18.52, 19.15, 19.22, 19.34, 19.43, 19.71, 19.77,
+            19.83, 20.28, 20.62, 21.54, 22.17, 22.31, 22.63, 23.1, 23.32, 23.63,
+            23.73, 24.5, 24.6, 24.69, 24.84, 25.17, 25.29, 25.73, 26.08, 26.14,
+            27.37, 27.74, 27.87, 28.55, 28.78, 28.95, 29.43, 29.57, 29.82,
+            29.98, 30.35, 31.13, 31.26, 31.34, 31.47, 32.41, 33.05, 33.51,
+            34.03, 35.12, 35.22, 35.42, 35.85, 35.95, 36.45, 36.83, 38.35,
+            38.46, 38.63, 38.73, 38.84, 38.93, 39.21, 40.25, 40.85, 41.2, 41.45,
+            41.52, 41.64, 41.84, 42.51, 43.3, 43.51, 43.61, 43.7, 44.01, 44.09,
+            44.71, 44.93, 45.0, 45.34, 45.59, 46.59, 46.92, 47.76, 47.94, 48.75,
+            48.98, 49.58, 49.85, 50.07, 50.98, 51.19, 51.57, 51.63, 52.75,
+            52.89, 53.54, 53.67, 54.65, 54.89, 55.04, 55.12, 55.38, 55.65,
+            55.82, 56.8, 57.17, 57.46, 57.97, 58.38, 59.34, 59.55, 60.53, 61.13,
+            61.28, 61.59, 61.68, 61.83, 62.66, 62.76, 63.2, 63.26, 63.38, 64.5,
+            64.58, 64.92, 65.06, 65.22, 65.83, 65.89, 66.16, 66.22, 67.97,
+            68.89, 68.97, 69.15, 69.54, 69.64, 70.46, 70.54, 70.85, 71.02,
+            71.26, 71.48, 71.67, 71.77, 72.05, 72.49, 72.61
           ]
         }
       ]
     },
     {
-      "title": "movie:550",
-      "clip": "club-rodrigo-gongora",
-      "startsAtSeconds": 6175,
-      "loudness": "8988888879796488788788875530788887489764666563467678698866557589987588587988877888987756488777888859878687887544444447989976432204328989585875767738799985231578998988786632697998988798898897879997986999887887767498530",
+      "title": "movie:4547",
+      "context": "Por qué La habitación del pánico recuerda a Hitchcock pese a sus movimientos de cámara",
+      "clip": "panic-room-6831-6891",
+      "startsAtSeconds": 6830,
+      "loudness": "9946517869889898584787548969998578886672177998268886400066848677588888789985106989799998766779898879988898778897877889989778477758996230998898759988888968798786888888675559875787204456889972289968667510887878756658774615455655898958179879987474526898798997788588988958898798989587848368645599498410068788759967676555321108688983588899998878677888885837478778888310455787764466656797435210307877897899988787687889554178877868643001749967588886878787988878468888557967629584788774875857936673136679897845301220888768978587887178973858287774097998738748867774887678877678562028742875976777468667987222200387733",
       "lines": [
         {
           "host": "juan-gomez-jurado",
-          "text": "E intenta llegar a los mismos lugares. No es todo.",
-          "starts": [0.02, 0.09, 0.4, 0.62, 0.69, 0.86, 2.01, 2.81, 3.33, 3.49]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "Se parecen, pero",
-          "starts": [4.7, 4.9, 5.43]
-        },
-        {
-          "host": "rodrigo-cortes",
           "main": true,
-          "text": "Como se parece la lista de la compra a un poema de Góngora. Es decir, todos son frases cortas y van en columna.",
+          "text": "No se me ocurre nada más lejano del cine de Hitchcock que hacer un traveling en el interior de una papelera para ver los contenidos de esa papelera o viajar el paneo por toda la casa, incluso a través de sitios donde se supone que hay cosas en medio y no deberías poder pasar. Y sin embargo, estás pensando en Hitchcock constantemente.",
           "starts": [
-            5.61, 5.82, 5.94, 6.41, 6.56, 6.84, 6.9, 7.02, 7.21, 7.41, 7.82,
-            8.0, 8.18, 8.56, 8.67, 8.87, 9.15, 9.37, 9.81, 10.36, 10.44, 10.62,
-            11.9
+            0.86, 1.0, 1.09, 1.15, 1.32, 2.03, 2.41, 2.9, 3.14, 3.4, 3.46, 4.07,
+            4.14, 6.48, 7.12, 7.85, 8.01, 8.07, 9.55, 9.65, 9.72, 10.15, 10.36,
+            10.44, 10.59, 11.17, 11.25, 11.45, 11.94, 12.71, 13.6, 13.76, 14.15,
+            14.3, 15.04, 15.23, 15.52, 15.84, 15.9, 16.18, 16.25, 16.62, 16.8,
+            16.92, 17.28, 17.37, 18.16, 18.5, 18.59, 18.86, 19.12, 19.21, 19.47,
+            19.67, 20.25, 20.33, 20.57, 20.9, 21.1, 21.42, 21.48, 21.89
           ]
         },
         {
           "host": "rodrigo-cortes",
-          "text": "Es decir, la profundidad...",
-          "starts": [13.24, 13.37, 14.15, 14.35]
+          "main": true,
+          "text": "Porque es lo que probablemente habría hecho Hitchcock. Es decir, no es lo que hace Hitchcock, pero es el equivalente a lo que habría hecho Hitchcock hoy o lo que hacía 30 años antes. Porque además, del mismo modo que cuando la gente se pone a copiar a Hitchcock, lo que hace es meter la cámara en la chimenea.",
+          "starts": [
+            22.58, 22.8, 22.91, 23.02, 23.33, 23.74, 23.91, 24.12, 24.66, 24.79,
+            25.05, 25.17, 25.26, 25.37, 25.45, 25.58, 26.14, 26.27, 26.38, 26.5,
+            27.19, 27.25, 27.34, 27.44, 27.67, 27.88, 29.28, 29.97, 30.25,
+            30.38, 30.47, 30.79, 31.17, 31.46, 32.12, 32.33, 32.87, 33.0, 33.28,
+            33.5, 33.57, 33.78, 33.86, 34.14, 34.27, 34.43, 34.5, 34.75, 34.82,
+            35.31, 35.4, 35.48, 35.6, 35.7, 35.96, 36.75, 37.42, 37.55, 37.66
+          ]
         },
         {
+          "host": null,
+          "text": "O debajo de una mesa de cristal. En la ducha.",
+          "starts": [
+            39.01, 39.63, 39.94, 40.01, 40.15, 40.43, 40.5, 40.91, 40.98, 41.33
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Y es que Hitchcock no hace eso. Hitchcock, de hecho, lo que hace y lo que más puedes aprender de él es su respeto reverencial, casi ético, al punto de vista. Lo que te enseña a hacer Hitchcock es situarte exactamente en el punto de vista que decide como director y que conviene al relato, que tiene todo menos de arbitrario.",
+          "starts": [
+            41.67, 41.74, 41.83, 41.95, 42.08, 42.15, 42.38, 43.02, 43.33,
+            43.39, 43.7, 43.86, 43.99, 44.25, 44.34, 44.45, 44.55, 44.71, 44.92,
+            45.27, 45.58, 45.89, 46.12, 46.53, 47.27, 48.04, 48.43, 49.2, 49.45,
+            49.78, 49.88, 50.93, 51.03, 51.12, 51.2, 51.46, 51.52, 51.73, 52.11,
+            52.38, 52.9, 53.57, 53.64, 53.89, 54.18, 54.28, 54.51, 54.74, 55.11,
+            55.35, 55.72, 55.78, 55.88, 56.42, 56.61, 57.25, 57.69, 57.9, 58.19,
+            58.76, 58.85
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:4547",
+      "context": "Cómo habrían mostrado Spielberg o Wes Anderson la casa de La habitación del pánico",
+      "clip": "panic-room-6961-7017",
+      "startsAtSeconds": 6961,
+      "loudness": "8597378978878412154240649896877630788888887798589874355437488998667589721447884888636799868888987878646777876558768687710047777666877777857657263637168200056788875737622345567666555785565969846868864546755433997999987997799576998787689564787989888899858786876839888878888567687869768876876778412259889868585106876869994888776510058858777677564466666665476886677669889889999666788896987983078888999747768698888878998995977899979879882109987878989585778772115987967761037775766610778798988888876878797720478898867778769987769766486787731788897856766766665355532089561",
+      "lines": [
+        {
           "host": "juan-gomez-jurado",
-          "text": "No, evidentemente.",
-          "starts": [15.75, 16.2]
+          "text": "Es curioso porque Spielberg, para una geografía distinta, hubiera utilizado grandes planos...",
+          "starts": [
+            0.49, 0.59, 0.97, 2.21, 2.82, 3.42, 4.25, 5.73, 6.12, 6.48, 7.46,
+            7.84
+          ]
         },
         {
           "host": "arturo-gonzalez-campos",
-          "text": "Se parece como se parece una noche conmigo a un polvo como el monte Rushmore.",
+          "text": "Perdón un momento, Juan. Te voy a pedir, Rodrigo, para la gente que visualizamos, que no vuelvas a incluir en la misma frase Alfred Hitchcock y \"sacada de chorra\". Te lo pido como favor personal, perdona.",
           "starts": [
-            17.49, 17.59, 17.85, 18.03, 18.13, 18.55, 18.76, 19.0, 19.55, 19.67,
-            19.85, 20.2, 20.37, 20.43, 21.09
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:4547",
-      "context": "Sobre Fincher, agotado después de El club de la lucha.",
-      "clip": "panic-juan-cortita",
-      "startsAtSeconds": 6751,
-      "loudness": "698888776758873002988978987886488832199898887598616788963868773997210888669887668776896768675479889799755989878787598898861208688789988877886888997867677998587546576563666655566467667517976210688762",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "«Voy a hacer una cosa cortita que recuerde un poco a La ventana indiscreta, que recuerde un poco a La soga, que sea fácil de hacer, que sea una única localización, divertida, que no me complique demasiado la vida». Y, por supuesto, David Fincher se acaba enfrentando él mismo a lo fincheriano y lo que hace es un rodaje que es un auténtico infierno.",
-          "starts": [
-            0.02, 0.2, 0.26, 0.4, 0.57, 0.82, 1.76, 1.88, 2.17, 2.25, 2.35,
-            2.46, 2.54, 2.82, 3.69, 3.79, 4.1, 4.29, 4.38, 4.45, 4.52, 5.13,
-            5.24, 5.53, 6.09, 6.15, 6.9, 7.32, 7.95, 8.42, 8.9, 9.77, 10.45,
-            10.58, 10.69, 10.8, 11.22, 11.65, 11.78, 12.49, 12.62, 12.76, 13.09,
-            13.28, 13.63, 13.74, 13.95, 14.46, 14.6, 14.91, 14.98, 15.06, 15.69,
-            15.76, 15.87, 15.97, 16.14, 16.83, 16.98, 17.34, 17.42, 17.54,
-            17.62, 18.22
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:4547",
-      "context": "Sobre los movimientos de cámara.",
-      "clip": "panic-juan-papelera",
-      "startsAtSeconds": 6840,
-      "loudness": "899887997889777888877778998978857776898623398889777998888886888868798789776565986678720436788996229995857731086788876666867361555675789671",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Dentro de una papelera para ver los contenidos de esa papelera, o viajar el paneo por toda la casa, incluso a través de sitios donde se supone que hay cosas en medio, no deberías poder pasar. Y, sin embargo, estás pensando en Hitchcock constantemente.",
-          "starts": [
-            0.02, 0.23, 0.33, 0.4, 0.83, 1.04, 1.12, 1.27, 1.85, 1.93, 2.13,
-            2.62, 3.39, 4.28, 4.44, 4.83, 4.98, 5.72, 5.91, 6.2, 6.52, 6.58,
-            6.86, 6.93, 7.3, 7.48, 7.6, 7.96, 8.05, 8.84, 9.18, 9.27, 9.8, 9.89,
-            10.15, 10.35, 10.93, 11.01, 11.25, 11.58, 11.78, 12.1, 12.16, 12.57
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:4547",
-      "clip": "panic-rodrigo-hitchcock",
-      "startsAtSeconds": 6864,
-      "loudness": "7997888798898868678897899820366388876567767889734521246888899899999787839899965308878877855100578896879798878787988889639499745987758896688886787786987486234719898883611221098753",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Cuando la gente se pone a copiar a Hitchcock, lo que hace es meter la cámara en la chimenea o debajo de una mesa de cristal. Y Hitchcock no hace eso. Hitchcock, de hecho, lo que hace, y lo que más puedes aprender de Hitchcock, es su respeto reverencial, casi ético, al punto de vista.",
-          "starts": [
-            0.02, 0.23, 0.31, 0.59, 0.72, 0.88, 0.95, 1.2, 1.27, 1.76, 1.85,
-            1.93, 2.05, 2.15, 2.41, 3.2, 3.87, 4.0, 4.11, 5.46, 6.08, 6.39,
-            6.46, 6.6, 6.88, 6.95, 8.12, 8.32, 8.53, 8.6, 8.83, 9.47, 9.78,
-            9.84, 10.15, 10.31, 10.44, 10.7, 10.79, 10.9, 11.0, 11.16, 11.37,
-            11.72, 12.02, 12.34, 12.57, 12.98, 13.72, 14.49, 14.88, 15.65, 15.9,
-            16.23, 16.33
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:4547",
-      "clip": "panic-rodrigo-geografia",
-      "startsAtSeconds": 6939,
-      "loudness": "6998688778879877699785975869798787787988738736998779887746679888848998778585989888876210887888899968988768788757876655122098788889747877889873387876872330877648988767677888896210988898777787230",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Sabemos que esa cocina tiene una entrada trasera que se opone a la otra entrada, que accede a un rellano, que da a una escalera que dista tantos metros de la habitación de arriba en la que se oculta la habitación del pánico. Y esa geografía es absolutamente fundamental para el disfrute o para la tensión narrativa del resto de la película.",
-          "starts": [
-            0.02, 0.49, 0.57, 0.72, 1.14, 1.38, 1.53, 1.9, 2.43, 2.59, 2.77,
-            3.13, 3.19, 3.31, 3.52, 4.14, 4.29, 4.87, 4.93, 5.11, 5.62, 5.93,
-            6.21, 6.28, 6.46, 7.03, 7.39, 7.7, 8.1, 8.8, 8.9, 8.96, 9.36, 9.42,
-            9.85, 10.03, 10.15, 10.25, 10.38, 10.73, 10.8, 11.23, 11.35, 12.2,
-            12.27, 12.44, 12.92, 13.03, 14.12, 15.42, 15.57, 15.73, 16.28,
-            16.37, 16.51, 16.64, 16.94, 17.83, 17.97, 18.21, 18.27, 18.37
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:4547",
-      "clip": "panic-cansado-coherente",
-      "startsAtSeconds": 7111,
-      "loudness": "77859996986876669975567647648868378875637867874767667883001005786999846676897679998987758687898878489889888888884698979987776756375368598789586212487765399996998888888799787759758757898989864577765",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "text": "Escenas que me gustan mucho, eso es, y escenas que me gustan poco.",
-          "starts": [
-            0.01, 0.02, 0.08, 0.17, 0.57, 1.39, 1.68, 3.76, 3.87, 4.29, 4.41,
-            4.53, 4.83
-          ]
-        },
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "Hay algún plano que me gusta mucho. Y hay un plano, sin embargo, hay un plano que me gusta poco. Digamos que soy coherente.",
-          "starts": [
-            5.16, 6.24, 6.44, 6.92, 7.06, 7.19, 7.49, 9.87, 9.99, 10.18, 10.27,
-            10.56, 10.71, 11.33, 11.53, 11.72, 12.16, 12.29, 12.44, 12.8, 13.7,
-            14.03, 14.58, 14.78
-          ]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "Tengo que preguntar una cosa, Javi, es muy importante. ¿La has visto?",
-          "starts": [
-            15.33, 15.93, 15.99, 16.32, 16.47, 16.69, 16.95, 17.05, 17.17,
-            17.62, 18.07, 18.19
-          ]
-        },
-        {
-          "host": "javier-cansado",
-          "text": "No la he visto.",
-          "starts": [18.55, 18.68, 18.77, 18.86]
-        }
-      ]
-    },
-    {
-      "title": "movie:4547",
-      "context": "Sobre la fobia que dice compartir con Fincher.",
-      "clip": "panic-cansado-jamon",
-      "startsAtSeconds": 7207,
-      "loudness": "668999987679868886885212245666676666665555445644489748489999467389844352699999988750257464768899987978520038975677485778588677778775626788536789764256575767855698889796888874889778796556553",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "text": "Es tener miedo a atragantarte comiendo jamón. Es serio.",
-          "starts": [0.02, 0.13, 0.33, 0.73, 0.83, 1.44, 1.72, 6.22, 6.34]
-        },
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "Él, digamos que él lo tiene mejor, porque él tiene fobia con jamón de York, que atragantarse con jamón de York hay que ser idiota.",
-          "starts": [
-            10.68, 11.12, 11.45, 11.54, 11.67, 11.78, 11.93, 12.19, 12.41,
-            12.47, 12.67, 12.97, 13.29, 14.16, 14.22, 15.97, 16.04, 16.61,
-            16.72, 17.4, 17.47, 17.64, 17.7, 17.78, 17.93
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:4547",
-      "context": "Sobre cómo la habría rodado Wes Anderson.",
-      "clip": "panic-juan-anderson",
-      "startsAtSeconds": 6992,
-      "loudness": "9799986988776410078878777777562666666765678886584788898869998666887987978962178878999348768797868868898887877899888839861168887878888576768761109888866740066865756400769698978888777878697610768995876877759887669766777587620776540",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "text": "Un creador como... ¿Cómo se llama este, el de El gran hotel Budapest? Que ahora no me viene. Wes Anderson, ¿qué hubiera hecho?",
-          "starts": [
-            0.02, 0.16, 0.57, 1.69, 1.8, 1.86, 1.94, 2.05, 2.16, 2.2, 2.23,
-            2.41, 2.63, 3.1, 3.17, 3.29, 3.39, 3.54, 5.04, 5.22, 5.64, 5.74,
-            5.98
+            8.46, 8.76, 8.82, 9.35, 9.59, 9.65, 9.72, 9.78, 10.22, 10.54, 10.71,
+            10.8, 11.02, 11.19, 12.26, 12.35, 12.52, 12.79, 12.85, 13.14, 13.26,
+            13.37, 13.69, 14.09, 14.52, 14.95, 15.43, 16.32, 16.39, 18.66,
+            18.73, 18.82, 19.12, 19.43, 19.67, 20.07
           ]
         },
         {
           "host": "juan-gomez-jurado",
           "main": true,
-          "text": "Hubiera hecho un corte lateral de la casa y nos hubiera enseñado dónde está cada una de las habitaciones y cómo se van moviendo los personajes.",
+          "text": "Lo que hubiera hecho Spielberg hubiera sido probablemente un gran plano muy clasicista, más cercano a Kurosawa, a lo mejor para enseñarnos toda la casa. Un creador como Wes Anderson, ¿qué hubiera hecho? Hubiera hecho un corte lateral de la casa y nos hubiera enseñado dónde está cada una de las habitaciones y cómo se van moviendo los personajes. Eso es lo autoral, al fin y al cabo, ¿no? El ser capaz de tomar una decisión concreta y que esa decisión concreta sea la mejor decisión posible en el momento en el que se está tomando.",
           "starts": [
-            6.31, 6.58, 6.78, 6.91, 7.9, 8.69, 8.76, 8.9, 9.29, 9.41, 9.59,
-            9.75, 10.23, 10.43, 10.65, 10.86, 11.07, 11.14, 11.32, 12.25, 12.35,
-            12.57, 12.69, 12.83, 13.2, 13.32
-          ]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "text": "Eso es lo autoral, al fin y al cabo, ¿no? El ser capaz de tomar una decisión concreta y que esa decisión concreta sea la mejor decisión posible.",
-          "starts": [
-            14.43, 14.64, 14.72, 14.8, 15.55, 15.64, 15.79, 15.85, 15.93, 16.21,
-            16.6, 16.71, 16.93, 17.25, 17.32, 17.59, 17.8, 18.24, 19.04, 19.12,
-            19.23, 19.44, 19.87, 20.29, 20.52, 20.71, 21.17, 21.57
+            20.81, 21.03, 21.17, 21.5, 22.46, 22.93, 23.18, 23.78, 24.13, 24.3,
+            24.5, 25.31, 25.53, 27.31, 27.5, 27.79, 28.06, 28.33, 28.39, 28.47,
+            28.72, 28.81, 29.92, 30.11, 30.23, 31.26, 31.4, 31.81, 36.28, 36.46,
+            36.88, 36.98, 37.22, 37.55, 37.82, 38.02, 38.15, 39.14, 39.93, 40.0,
+            40.14, 40.53, 40.65, 40.83, 40.99, 41.47, 41.67, 41.89, 42.1, 42.31,
+            42.38, 42.56, 43.49, 43.59, 43.81, 43.93, 44.07, 44.44, 44.56,
+            45.67, 45.88, 45.96, 46.04, 46.79, 46.88, 47.03, 47.09, 47.17,
+            47.45, 47.84, 47.95, 48.17, 48.49, 48.56, 48.83, 49.04, 49.48,
+            50.28, 50.36, 50.47, 50.68, 51.11, 51.53, 51.76, 51.95, 52.41,
+            52.81, 53.55, 53.65, 53.76, 54.12, 54.19, 54.26, 55.23, 55.3, 55.47
           ]
         }
       ]

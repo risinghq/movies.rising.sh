@@ -2,7 +2,7 @@ import { beforeEach, describe, expect, it } from "vite-plus/test";
 import { findCraftOfPerson, listCraftPeople } from "@/domain/catalog/crafts";
 import { toPersonId } from "@/domain/catalog/people";
 import { resetDb } from "@/test/d1";
-import { addDetails, addMedia } from "@/test/fixtures";
+import { addDetails, addManyMedia, addMedia } from "@/test/fixtures";
 import { refreshCrafts } from "./crafts";
 
 const DAY_MS = 24 * 60 * 60 * 1000;
@@ -14,6 +14,10 @@ async function addFilms(count: number, voteCount: number, crew: Record<string, s
     const mediaId = await addMedia({ tmdbId: nextFilm++, voteCount });
     await addDetails({ mediaId, crew });
   }
+}
+
+async function addFilmsWithoutCrew(count: number, voteCount: number) {
+  await addManyMedia(Array.from({ length: count }, () => ({ tmdbId: nextFilm++, voteCount })));
 }
 
 const namesOf = async (craft: string) => (await listCraftPeople(craft)).map(({ name }) => name);
@@ -59,7 +63,7 @@ describe("refreshing the crafts", () => {
 
   it("adds up a career across more films than one statement can ask for", async () => {
     await addFilms(2, 30_000, { "Stunt Coordinator": "Both Ends" });
-    await addFilms(100, 9_000, {});
+    await addFilmsWithoutCrew(100, 9_000);
     await addFilms(1, 3_000, { "Stunt Coordinator": "Both Ends" });
 
     await refreshCrafts(0);
