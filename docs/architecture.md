@@ -495,7 +495,8 @@ The craft pages read the `craft_people` table, never the credits. The crafts are
 in `src/shared/crafts.ts`, each with its TMDB jobs and the film that stands for
 it. `crons/crafts.ts` asks every hour, and the ranking runs when a week has
 passed: it reads the credits of every film with 2,000 votes or more, which is
-too much work for a page request.
+too much work for a page request. It reads them a few films at a time and ranks
+in the Worker, because one statement over all of them overloads D1.
 
 The title page reads public episode data and per-user watch marks separately.
 The show view carries a per-season episode count, the episodes of the first

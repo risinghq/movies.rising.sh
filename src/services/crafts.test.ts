@@ -57,6 +57,16 @@ describe("refreshing the crafts", () => {
     expect(person.films).toHaveLength(4);
   });
 
+  it("adds up a career across more films than one statement can ask for", async () => {
+    await addFilms(2, 30_000, { "Stunt Coordinator": "Both Ends" });
+    await addFilms(100, 9_000, {});
+    await addFilms(1, 3_000, { "Stunt Coordinator": "Both Ends" });
+
+    await refreshCrafts(0);
+
+    expect(await namesOf("stunt-coordinators")).toEqual(["Both Ends"]);
+  });
+
   it("waits a week before it ranks again", async () => {
     await addFilms(3, 9_000, { Director: "First" });
     expect(await refreshCrafts(1)).toBe(1);
