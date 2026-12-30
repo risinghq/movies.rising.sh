@@ -4,6 +4,7 @@ import TitlePage from "@/components/media/TitlePage.vue";
 import PersonChip from "@/components/PersonChip.vue";
 import EmptyState from "@/components/ui/EmptyState.vue";
 import SectionTitle from "@/components/ui/SectionTitle.vue";
+import { craftPath } from "@/shared/crafts";
 import { mediaPagePath } from "@/shared/media-page";
 
 const props = defineProps<Props>();
@@ -25,7 +26,20 @@ function departmentHref(department: string) {
 
     <div v-else class="container flex flex-col gap-10 pt-6 sm:pt-8">
       <section v-for="group in crewGroups" :key="group.department" class="flex flex-col gap-4">
-        <SectionTitle>{{ group.department.toLowerCase() }} · {{ group.total }}</SectionTitle>
+        <div class="flex flex-wrap items-baseline justify-between gap-x-6">
+          <SectionTitle>{{ group.department.toLowerCase() }} · {{ group.total }}</SectionTitle>
+          <div v-if="group.crafts.length" class="flex flex-wrap gap-x-4 font-mono text-xs">
+            <span class="py-2 text-fg-subtle">names to know:</span>
+            <a
+              v-for="craft in group.crafts"
+              :key="craft.slug"
+              :href="craftPath(craft.slug)"
+              class="quiet-link py-2"
+            >
+              {{ craft.name }}
+            </a>
+          </div>
+        </div>
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2">
           <PersonChip
             v-for="member in group.members"

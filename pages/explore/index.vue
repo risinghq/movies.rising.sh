@@ -1,12 +1,14 @@
 <script setup lang="ts">
 import { computed } from "vue";
 import type { Props } from "./index.server";
+import CraftTiles from "@/components/crafts/CraftTiles.vue";
 import PageSection from "@/components/ui/PageSection.vue";
 import GuestFaces from "@/components/voices/GuestFaces.vue";
 import SharedFilms from "@/components/voices/SharedFilms.vue";
 import VoiceTiles from "@/components/voices/VoiceTiles.vue";
 import OpinionReel from "@/islands/OpinionReel.vue";
 import { Island } from "@/pages-runtime/Island";
+import { CRAFTS_PATH } from "@/shared/crafts";
 
 const props = defineProps<Props>();
 
@@ -30,6 +32,12 @@ const people = computed(() => props.voices.filter((voice) => voice.kind === "per
       </PageSection>
       <PageSection v-if="guests.length" class="later faces" title="film-makers who came as guests">
         <GuestFaces :guests="guests" />
+      </PageSection>
+      <PageSection class="later" title="the people behind the picture">
+        <template #aside>
+          <a :href="CRAFTS_PATH" class="accent-link">all crafts</a>
+        </template>
+        <CraftTiles :crafts="crafts" />
       </PageSection>
       <PageSection v-if="people.length" class="later" title="lists by one person">
         <VoiceTiles :voices="people" />

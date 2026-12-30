@@ -1,5 +1,7 @@
 import { defineHandler, defineHead } from "void";
 import type { InferProps } from "void";
+import { findCraftOfPerson } from "@/domain/catalog/crafts";
+import { findCraft } from "@/shared/crafts";
 import { pageHead } from "@/shared/head";
 import { slugify } from "@/shared/slug";
 import { tmdbImage } from "@/shared/tmdb-image";
@@ -47,11 +49,13 @@ export const loader = defineHandler(async (c) => {
   const existing = await loadPerson(slug);
   if (!existing) return c.notFound();
 
-  const [{ person, acting, crew }, isFavorited, voice] = await Promise.all([
+  const [{ person, acting, crew }, isFavorited, voice, craftSlug] = await Promise.all([
     ensurePersonDetails(existing),
     user ? isPersonFavorited(user.id, existing.id) : false,
     loadPersonVoice(existing.tmdbId, user?.id ?? null),
+    findCraftOfPerson(existing.id),
   ]);
+  const craft = craftSlug ? findCraft(craftSlug) : undefined;
 
   const entries = [...acting, ...crew];
   const catalogRows =
@@ -107,6 +111,7 @@ export const loader = defineHandler(async (c) => {
       biography: person.biography,
     },
     voice,
+    craft: craft ? { slug: craft.slug, name: craft.name } : null,
     sections,
     filter: parseFilmographyFilter(c.req.query()),
     isFavorited,
