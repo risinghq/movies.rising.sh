@@ -64,7 +64,7 @@ const query = router.path === "/search" ? (router.query.get("q") ?? "") : "";
   padding: 4px 6px;
   border-radius: 4px;
   border: 1px solid color-mix(in oklch, var(--fg) 10%, transparent);
-  font-size: 11px;
+  font-size: 0.75rem;
   line-height: 1;
   color: var(--fg-subtle);
 }

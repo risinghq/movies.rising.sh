@@ -66,13 +66,13 @@ const filmographyWake = computed(() => {
       <div class="flex items-start justify-between gap-3 min-w-0">
         <div class="flex flex-col gap-1.5 sm:gap-2 min-w-0">
           <PageTitle>{{ person.name }}</PageTitle>
-          <p v-if="meta" class="font-mono text-xs sm:text-[0.8125rem] text-fg-muted">
+          <p v-if="meta" class="font-mono text-sm text-fg-muted">
             {{ meta }}
           </p>
-          <p v-if="knownFor" class="font-mono text-xs sm:text-[0.8125rem] text-fg-subtle">
+          <p v-if="knownFor" class="font-mono text-sm text-fg-subtle">
             {{ knownFor }}
           </p>
-          <a v-if="voice" :href="`/voices/${voice.slug}`" class="accent-link self-start">
+          <a v-if="voice" :href="`/voices/${voice.slug}`" class="accent-link self-start text-sm">
             {{ voiceText }}
           </a>
         </div>

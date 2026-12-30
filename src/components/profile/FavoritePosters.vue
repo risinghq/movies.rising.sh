@@ -58,7 +58,7 @@ const missing = computed(() => (props.owner ? PLACES - props.titles.length : 0))
 .hint {
   margin-block-start: 0.75rem;
   color: var(--fg-muted);
-  font-size: 0.8125rem;
+  font-size: 0.875rem;
 }
 
 @media (width >= 40rem) {

@@ -21,7 +21,7 @@ const recent = computed(() =>
     <h3 class="text-xs text-fg-subtle">by day</h3>
     <ul
       v-if="recent.length"
-      class="overflow-hidden rounded-lg border border-border bg-bg-subtle text-[0.8125rem]"
+      class="overflow-hidden rounded-lg border border-border bg-bg-subtle text-sm"
     >
       <li
         v-for="day in recent"
@@ -32,8 +32,6 @@ const recent = computed(() =>
         <span class="text-fg-muted">{{ watchesText(day.watches) }}</span>
       </li>
     </ul>
-    <p v-else class="text-[0.8125rem] text-fg-subtle">
-      no watches in the last {{ TIMELINE_DAYS }} days
-    </p>
+    <p v-else class="text-sm text-fg-subtle">no watches in the last {{ TIMELINE_DAYS }} days</p>
   </section>
 </template>

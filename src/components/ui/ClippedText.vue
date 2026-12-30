@@ -24,7 +24,7 @@ defineProps<{ text: string }>();
   min-width: 0;
   max-width: 68ch;
   font-family: var(--font-sans, sans-serif);
-  font-size: 0.9375rem;
+  font-size: 0.875rem;
   line-height: 1.6;
 }
 

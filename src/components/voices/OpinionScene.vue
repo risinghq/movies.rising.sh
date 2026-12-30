@@ -90,7 +90,7 @@ defineExpose({ play: () => stage.value?.play() });
   align-items: center;
   min-block-size: 2.75rem;
   border-radius: 0.25rem;
-  font-size: 0.8125rem;
+  font-size: 0.875rem;
 }
 
 .written {

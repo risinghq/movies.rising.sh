@@ -8,9 +8,9 @@ defineProps<{ speaker: Speaker | null }>();
   <a
     v-if="speaker"
     :href="speaker.href"
-    class="rounded text-[0.8125rem] text-fg-muted transition-colors hover:text-accent focus-ring"
+    class="rounded text-sm text-fg-muted transition-colors hover:text-accent focus-ring"
   >
     {{ speaker.name }}
   </a>
-  <span v-else class="text-[0.8125rem] text-fg-muted">someone else</span>
+  <span v-else class="text-sm text-fg-muted">someone else</span>
 </template>

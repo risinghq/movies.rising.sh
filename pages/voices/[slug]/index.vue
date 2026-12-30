@@ -74,7 +74,6 @@ const filters = computed(() => {
 <template>
   <main class="page-shell font-mono">
     <header class="flex flex-col gap-1.5 sm:gap-2">
-      <a href="/explore" class="self-start text-xs quiet-link rounded">explore</a>
       <PageTitle>{{ voice.name }}</PageTitle>
       <p class="max-w-prose font-sans text-sm leading-relaxed text-fg-muted text-pretty">
         {{ voice.about }}

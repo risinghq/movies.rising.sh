@@ -46,7 +46,7 @@ const meta = computed(() =>
         <span class="sm:group-hover:hidden">watched</span>
         <span class="hidden sm:group-hover:inline">un-watch</span>
       </Button>
-      <span v-else-if="watched" class="px-3.5 text-[0.8125rem] text-status-completed">watched</span>
+      <span v-else-if="watched" class="px-3.5 text-sm text-status-completed">watched</span>
       <Button
         v-else-if="canLog"
         focusable-when-disabled

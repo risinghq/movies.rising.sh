@@ -35,7 +35,7 @@ defineProps<{
         {{ name }}
       </span>
       <span v-if="subtitle" class="text-xs font-mono text-fg-muted truncate">{{ subtitle }}</span>
-      <span v-if="caption" class="text-[0.7rem] font-mono text-fg-subtle truncate">
+      <span v-if="caption" class="text-xs font-mono text-fg-subtle truncate">
         {{ caption }}
       </span>
     </div>

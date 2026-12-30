@@ -70,7 +70,7 @@ defineProps<{ bars: readonly RankedBar[] }>();
 
 .value {
   color: var(--fg-muted);
-  font-size: 0.8125rem;
+  font-size: 0.875rem;
   font-variant-numeric: tabular-nums;
 }
 

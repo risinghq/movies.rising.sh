@@ -67,7 +67,7 @@ function countOf({ episodeCount, voices }: SharedTitle, isFirst: boolean) {
 
 .name {
   margin-block-start: 0.5rem;
-  font-size: 0.8125rem;
+  font-size: 0.875rem;
   transition: color 150ms ease-out;
 }
 
