@@ -1,35 +1,38 @@
-import { and, asc, count, desc, eq, gte, inArray, min, sql } from "drizzle-orm";
+import { and, asc, count, desc, eq, inArray, min, sql } from "drizzle-orm";
 import { db } from "void/db";
-import { craftPeople, crewCredits, media, people } from "@schema";
+import { craftPeople, crewCredits, media, people, wellKnown } from "@schema";
 import { insertChunks, PARAM_CAP, runBatch, selectByIds } from "@/db/kernel";
 import { chunk } from "@/shared/chunk";
 import { CRAFTS, type Craft } from "@/shared/crafts";
 import { listTitles } from "./media";
 
-// Films that many people have rated. Below this the order follows how complete
-// TMDB's credits are, not the work.
-const MIN_VOTES = 2000;
 const MIN_FILMS = 3;
 const PEOPLE_PER_CRAFT = 24;
 const FILMS_PER_PERSON = 4;
+const REST_MS = 200;
 
 type Film = { id: string; votes: number };
 type Credit = { mediaId: string; personId: string; job: string };
 
-/** Films that many people have rated, the most rated first. It scans every title. */
+/**
+ * Films that many people have rated, the most rated first. With fewer votes the
+ * order would follow how complete the credits of TMDB are, not the work.
+ */
 async function listWellKnownFilms(): Promise<Film[]> {
   const rows = await db
     .select({ id: media.id, votes: media.voteCount })
     .from(media)
-    .where(and(eq(media.mediaType, "movie"), gte(media.voteCount, MIN_VOTES)))
+    .where(and(eq(media.mediaType, "movie"), wellKnown))
     .orderBy(desc(media.voteCount), asc(media.id));
   return rows.map(({ id, votes }) => ({ id, votes: votes ?? 0 }));
 }
 
+const rest = () => new Promise((resolve) => setTimeout(resolve, REST_MS));
+
 /**
  * The credits that belong to a craft. These films have about half a million
  * credits: read in one statement or all at once, they overload D1, which then
- * fails the visitors too. So the batches are small and wait for each other.
+ * fails the visitors too. So the batches are small, with a rest after each.
  */
 async function listCraftCredits(films: Film[]): Promise<Credit[]> {
   const jobs = CRAFTS.flatMap((craft: Craft) => [...craft.jobs]);
@@ -46,6 +49,7 @@ async function listCraftCredits(films: Film[]): Promise<Credit[]> {
       .from(crewCredits)
       .where(and(inArray(crewCredits.mediaId, batch), inArray(crewCredits.job, jobs)));
     credits.push(...rows);
+    await rest();
   }
   return credits;
 }

@@ -1,0 +1,1 @@
+CREATE INDEX `idx_media_well_known` ON `media` (`media_type`,`vote_count`,`id`) WHERE vote_count >= 2000;

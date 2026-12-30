@@ -1,3 +1,4 @@
+import { sql } from "drizzle-orm";
 import { index, integer, primaryKey, real, sqliteTable, text, uniqueIndex } from "void/schema-d1";
 import type { MediaTier, MediaType } from "@/domain/catalog/media";
 import type { IngestRunKind } from "@/domain/catalog/ingest-runs";
@@ -7,6 +8,10 @@ import type { ImportSource, ImportState } from "@/shared/import";
 import type { UsageEvent, UsagePlace } from "@/shared/usage";
 import type { FilmSeriesFilm } from "@/shared/types/metadata";
 import type { QuotedPerson, QuoteLine, TextPart, VoiceKind, VoicePerson } from "@/shared/voices";
+
+// SQLite takes a partial index only for a query that repeats its condition word
+// for word, without bound values. So the index and the query share this one.
+export const wellKnown = sql`vote_count >= 2000`;
 
 export const media = sqliteTable(
   "media",
@@ -50,6 +55,7 @@ export const media = sqliteTable(
     index("idx_media_type_popularity").on(t.mediaType, t.popularity),
     index("idx_media_tier_popularity").on(t.tier, t.popularity),
     index("idx_media_title").on(t.title),
+    index("idx_media_well_known").on(t.mediaType, t.voteCount, t.id).where(wellKnown),
   ],
 );
 
