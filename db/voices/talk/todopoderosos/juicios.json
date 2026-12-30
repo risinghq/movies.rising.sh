@@ -9,630 +9,790 @@
   "quotes": [
     {
       "title": "movie:881",
-      "clip": "hombres-rodrigo-musica",
-      "startsAtSeconds": 2293,
-      "loudness": "84898988993888748797278787687677665300000000",
+      "context": "Cómo Aaron Sorkin defiende con inteligencia el punto de vista contrario",
+      "clip": "a-few-good-men-2411-2497",
+      "startsAtSeconds": 2411,
+      "loudness": "898889770111000088898389886776577655165377677666566678661100000068599488589899888610000556679882867457666577767757516867752000798998798887789978688886766677546664000007887640000089899996300006476776635598722888997775788787378878988856878877761069867862998831108699958979407777878766446544025432787665658978311000005898988878888967776898687889760000084868767669667305788677763000068767797589887566510024665566579887956677721100678999776773000388885632000000089899589688888876299868889998899967887889868777740106595897886400000599851169899879956777278877984778799884729898968688856766464530011009988877776666455585211455289987654875484630007873057638976406879775566786687638975001000000499778874896643006763998988768899888760987677477778799988886968579899976500100053666876977997788999877787677775668875100000778899871788899988799977979998977799879698776998998988788754",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "La justicia militar es a la justicia lo que la música militar es a la música.",
+          "text": "Hay una cosa que hace de forma muy inteligente Aaron Sorkin, que destaca precisamente por su inteligencia, y es que en esa dialéctica socrática que siempre plantea en sus películas, él, por mucho que adopte un punto de vista, siempre muestra con enorme deportividad el otro y te obliga a cuestionarte muchas cosas. ¿Simpatizas un poco? Eso sucede siempre. Él, por ejemplo, es un liberal clásico de izquierdas, me refiero en sentido anglosajón, en sentido estadounidense, y cuando decide hacer The Newsroom, la primera decisión que toma es que su protagonista va a ser republicano. Ahí le resultaría más cómodo hacer que su protagonista fuera demócrata y generar un juego maniqueo. Jamás hace eso. Y si te pone al empresario a quien le dan teóricamente igual las noticias y lo que quiere es ganar dinero, el jefe de la cadena, siempre le dedica un espacio en el que ves un punto de vista que no te es hurtado y que defiende con inteligencia. Y eso es lo que hace precisamente en Algunos hombres buenos, hasta el punto de que cuando por fin hace su gran discurso Jack Nicholson, cuando ha sido llevado al extremo, todos escuchamos cosas en contra de las que teóricamente estamos, con nuestra mente bienpensante y que se siente cómoda consigo misma porque no tiene por qué tomar decisiones.",
           "starts": [
-            0.02, 0.09, 0.53, 1.15, 1.26, 1.32, 1.38, 2.15, 2.33, 2.42, 2.54,
-            2.86, 3.14, 3.26, 3.32, 3.39
+            0.02, 0.1, 0.26, 0.45, 0.54, 1.67, 1.75, 2.2, 2.38, 2.83, 3.29,
+            3.74, 3.84, 4.19, 4.65, 4.81, 4.91, 5.69, 6.47, 6.66, 7.31, 7.44,
+            9.16, 9.9, 10.43, 10.51, 10.75, 11.1, 11.19, 11.54, 12.66, 12.77,
+            12.93, 13.2, 13.33, 13.68, 13.76, 14.04, 14.14, 14.39, 14.7, 15.07,
+            15.2, 15.5, 16.71, 16.84, 17.85, 17.96, 18.15, 19.13, 19.21, 19.79,
+            20.14, 20.63, 21.12, 21.19, 21.66, 21.83, 22.18, 22.45, 22.73,
+            22.85, 23.25, 23.38, 23.55, 24.45, 25.01, 25.07, 27.88, 27.95,
+            28.15, 28.21, 28.98, 29.59, 29.65, 29.91, 31.48, 31.56, 31.82,
+            32.01, 32.49, 32.56, 33.11, 33.2, 33.5, 33.86, 33.98, 34.89, 35.04,
+            35.16, 35.42, 36.58, 36.65, 36.76, 36.82, 37.93, 38.04, 38.18, 38.6,
+            38.79, 39.21, 39.38, 39.72, 40.06, 40.46, 40.87, 41.44, 41.5, 42.65,
+            42.76, 43.18, 44.14, 44.54, 44.76, 45.68, 45.74, 45.86, 45.95,
+            46.26, 46.64, 47.74, 47.83, 48.04, 48.15, 48.26, 48.76, 48.95,
+            49.07, 49.27, 49.47, 49.55, 49.65, 49.82, 49.92, 50.2, 50.93, 51.02,
+            51.36, 51.43, 51.53, 53.16, 53.51, 53.61, 53.91, 54.04, 54.73,
+            54.87, 54.99, 55.21, 55.53, 55.67, 56.0, 56.13, 56.56, 56.68, 56.87,
+            57.04, 57.18, 57.5, 57.56, 57.68, 58.01, 58.15, 59.3, 59.36, 59.44,
+            59.52, 59.61, 59.69, 59.8, 60.28, 60.34, 60.66, 60.93, 61.55, 61.74,
+            61.81, 62.1, 62.16, 62.25, 62.48, 62.63, 62.94, 63.16, 63.78, 64.44,
+            65.36, 65.52, 66.03, 66.18, 66.24, 66.48, 66.83, 66.91, 68.5, 68.74,
+            69.25, 70.14, 70.39, 70.94, 71.02, 71.22, 71.35, 72.09, 72.69,
+            72.83, 73.28, 74.95, 76.63, 76.7, 76.83, 76.97, 77.27, 77.63, 78.01,
+            78.35, 78.56, 78.66, 78.85, 78.97, 79.06, 79.36
+          ]
+        },
+        {
+          "host": null,
+          "text": "Y sin embargo, nos resulta inevitable escuchar con mucha atención lo que está diciendo Jack.",
+          "starts": [
+            80.7, 80.77, 80.96, 81.62, 81.78, 82.09, 82.88, 83.25, 83.41, 84.39,
+            84.9, 85.04, 85.11, 85.28, 85.59
           ]
         }
       ]
     },
     {
       "title": "movie:881",
-      "clip": "hombres-juan-monstruos",
+      "context": "Por qué la sociedad crea monstruos y por qué el discurso de Jessep funciona",
+      "clip": "a-few-good-men-2615-2678",
       "startsAtSeconds": 2615,
-      "loudness": "88888877688986100687878788767586666776500100377388659996003748974485077799886888749999656501556665999589853279775789873016877927788787768888687546887534000000055667545777797886688988886899971006993887988974799998750597864443544",
+      "loudness": "8888887768899610068787878877768666687650010037738865999610374897448507779988788874999976650155666599958985338987578987311688892778988876888868755688763400000005576754578779798769898889799997100699398798897479999875069786455477820000776777568846776761156871058698885667797785988488987677788710087687787657789820048739889988896894886798878899858857686000655678810089889996864200000598758897867586697676554655877983875788757768786678875689610077857776766589872107757796985779696888788878387389867579987737333100078799987986688410009778488997968898886778767886483676786127453757776776778557777731068899755898867998747778787887856778662",
       "lines": [
         {
           "host": "juan-gomez-jurado",
           "main": true,
-          "text": "La realidad es que como sociedad necesitamos monstruos, eso es así. Lo que es la misma esencia del Estado, desde que se conciben las polis griegas hasta hoy, consiste básicamente en el control de la violencia, en ejercer la violencia. Porque la violencia es el punto en el que tú pones una valla. Y este trozo es mío y el otro no. Eso ya es violencia.",
+          "text": "La realidad es que como sociedad necesitamos monstruos, eso es así. La misma esencia del Estado, desde que se conciben las polis griegas hasta hoy, consiste básicamente en el control de la violencia, en ejercer la violencia. Porque la violencia es el punto en el que tú pones una valla y dices «este trozo del sembrado es mío y el otro no»; eso ya es violencia. A partir de ahí, las cosas funcionan así. Entonces, efectivamente, nosotros creamos monstruos a los que luego, en muchas ocasiones, tenemos que poner, como en esta película, enfrente de la realidad. Pero, tal y como dice Rodrigo, Sorkin no es tonto y dice: «Sí, sí, pero aquí un poquito vas con él».",
           "starts": [
             0.02, 0.92, 1.7, 1.81, 1.92, 2.15, 2.49, 2.98, 3.42, 3.59, 3.68,
-            5.89, 6.02, 6.27, 6.91, 7.09, 7.57, 7.94, 8.05, 8.5, 8.73, 9.32,
-            9.51, 10.02, 10.16, 10.8, 11.19, 11.41, 12.16, 12.75, 13.23, 13.3,
-            13.38, 13.67, 13.74, 13.83, 14.19, 14.27, 14.66, 14.78, 15.94,
-            16.16, 16.85, 17.17, 17.55, 17.65, 17.93, 18.0, 18.07, 18.14, 18.25,
-            18.47, 18.63, 19.36, 19.53, 19.77, 20.48, 20.61, 20.86, 20.93,
-            21.01, 21.22, 21.53, 21.62, 21.69, 21.79
+            6.91, 7.09, 7.57, 7.94, 8.05, 8.5, 8.73, 9.32, 9.51, 10.02, 10.16,
+            10.8, 11.19, 11.41, 12.16, 12.75, 13.23, 13.3, 13.38, 13.67, 13.74,
+            13.83, 14.19, 14.27, 14.66, 14.78, 15.94, 16.16, 16.85, 17.17,
+            17.55, 17.65, 17.93, 18.0, 18.07, 18.14, 18.25, 18.47, 18.63, 19.36,
+            19.45, 19.53, 19.77, 20.03, 20.26, 20.48, 20.61, 20.86, 20.93,
+            21.01, 21.22, 21.53, 21.62, 21.69, 21.79, 22.16, 22.22, 22.47,
+            22.54, 23.34, 23.48, 24.22, 24.64, 25.15, 25.73, 26.45, 26.82,
+            27.17, 27.56, 27.63, 27.75, 27.87, 28.07, 28.26, 28.54, 29.29,
+            29.56, 29.68, 29.98, 30.14, 30.21, 30.39, 31.18, 31.81, 31.88,
+            32.09, 32.42, 33.15, 33.3, 33.37, 33.45, 33.63, 33.97, 34.31, 34.39,
+            34.47, 35.2, 35.3, 35.5, 35.65, 36.22, 36.3, 36.37, 36.53, 36.84,
+            36.96, 37.16
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Claro, eso lo hace incluso en su otra película de juicios, que además ya la dirige él, que es El juicio de los siete de Chicago, ¿no? Aparentemente también parte de una postura muy clara de estos chavales acusados injustamente por generar una serie de protestas, y te va mareando durante todo el rato tu postura, ¿no? Te va tocando de un lado a otro.",
+          "starts": [
+            37.94, 38.26, 38.48, 38.67, 39.23, 39.57, 40.46, 40.68, 41.21,
+            41.81, 41.9, 42.41, 42.5, 42.75, 42.97, 43.1, 43.41, 43.98, 44.06,
+            44.23, 44.33, 44.59, 44.66, 44.78, 45.02, 45.09, 45.5, 45.94, 46.93,
+            47.26, 47.64, 47.74, 48.52, 49.06, 49.34, 49.86, 49.92, 50.88,
+            51.83, 52.8, 53.92, 54.59, 55.02, 55.18, 55.41, 55.49, 56.94, 57.02,
+            57.24, 57.4, 58.14, 58.44, 58.62, 58.75, 59.85, 59.92, 60.39, 61.18,
+            61.26, 61.35, 61.82, 61.89, 61.97, 62.16, 62.22
           ]
         }
       ]
     },
     {
       "title": "movie:881",
-      "clip": "hombres-arturo-moore",
-      "startsAtSeconds": 2232,
-      "loudness": "8778888758889967577988798978948776575888689878962003795799699887775898968787787858877578768899977752",
+      "context": "La escena interminable bajo la lluvia artificial y el truco del neopreno",
+      "clip": "a-few-good-men-2799-2852",
+      "startsAtSeconds": 2798,
+      "loudness": "77688788888888888858889768876467788666767886587766676666428673583963000000799874289966574334323837741334788858999989988877788876788766766677675556168776840566887750076998776888775887766777668877568775786786677535667849965445566775462628989688894779953669895897479989857688874877657464489899879899884998999998873444448964544635679644769794699777888978799999789986646886659988987489720858779878899999858977742997959878898786877777887787886868855677878998998499988947788878710009850000000029858787768245674650487644420067565656656553540",
+      "lines": [
+        {
+          "host": "javier-cansado",
+          "main": true,
+          "text": "En Algunos hombres buenos hay una escena, cuando la catarsis de Tom Cruise, que se ha ido Demi Moore y han roto peras y se va y tal, y se ha enfadado y está lloviendo. Y llueve y llueve y llueve y llueve. Entonces digo: «Por favor, corta la escena ya, caray, tío, deja a los actores dictadores».",
+          "starts": [
+            0.56, 0.78, 1.18, 1.39, 1.61, 1.74, 1.8, 2.37, 3.58, 3.67, 4.1,
+            6.21, 8.33, 10.44, 10.84, 10.99, 11.06, 11.28, 11.5, 11.72, 12.08,
+            12.32, 12.68, 13.27, 13.65, 13.79, 13.99, 14.05, 14.76, 14.84,
+            14.95, 15.01, 15.55, 15.63, 15.82, 16.53, 16.62, 17.08, 17.22, 17.3,
+            17.7, 17.76, 17.82, 20.33, 20.76, 20.9, 21.01, 21.27, 21.51, 21.58,
+            21.88, 22.1, 22.45, 23.97, 24.67, 25.37, 25.51, 25.94
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Es mejor que te sienta mal el clima en las películas, Javier.",
+          "starts": [
+            26.26, 26.32, 26.48, 26.59, 26.72, 27.07, 27.25, 27.39, 27.73,
+            27.81, 27.92, 28.35
+          ]
+        },
+        {
+          "host": "javier-cansado",
+          "text": "Pero breve, la lluvia, unos actores bajo la lluvia. Además, entiendes que si estás rodando y te llueve, pues lo aceptas. Pero es lluvia artificial.",
+          "starts": [
+            28.54, 28.77, 28.99, 29.11, 29.5, 29.73, 30.06, 30.28, 30.39, 31.57,
+            33.17, 33.74, 34.86, 35.02, 35.17, 35.51, 35.59, 35.74, 36.05,
+            36.38, 36.46, 37.11, 37.22, 37.79, 38.3
+          ]
+        },
+        {
+          "host": null,
+          "text": "No se hace eso porque sí, ¿no?",
+          "starts": [39.01, 39.08, 39.17, 39.34, 39.61, 39.92, 40.27]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "No se hace eso. ¿Quién podría mentirte y decirte no? Pero es algo...",
+          "starts": [
+            40.68, 40.93, 41.03, 41.24, 41.47, 41.61, 41.84, 42.24, 42.3, 42.58,
+            42.75, 42.92, 43.04
+          ]
+        },
+        {
+          "host": null,
+          "text": "Agua calentita y no es agua fría, ¿estás?",
+          "starts": [43.11, 43.39, 43.98, 44.25, 44.8, 44.91, 45.15, 45.47]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Porque eso es complicado y caro. Pero casi siempre los actores, o siempre, llevan neopreno. Llevan neopreno debajo.",
+          "starts": [
+            45.8, 45.99, 46.13, 46.28, 46.72, 46.79, 47.47, 48.69, 48.91, 49.26,
+            49.41, 49.84, 49.9, 50.64, 50.92, 51.62, 51.85, 52.58
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:780",
+      "context": "Cómo Dreyer convirtió un juicio en una obra maestra del cine mudo",
+      "clip": "the-passion-of-joan-of-arc-2898-2985",
+      "startsAtSeconds": 2898,
+      "loudness": "366787567868588778778788867768882000087756457962045555646666576877426367365597768795837678528657777761005677746677647565628898786654568501107889855688997689983646663668760000000099989747999886799776971001476797730000000087636883578616397752332200779661076889787887867666788757277778862012100898963100005786785756687774189999856766546895857764557978873565575888777720005988899988987389787787677878798776640002982112006689988472688988272456676887510893520038874056450777500000026888765488757676765667756268710000857985775300000065412699897200003589654557895444544255544568787767637534597822210699483699758668720111108986998899758788788969866575342212100799998979857697576554100279999999988666695868799867886485978487747588676642537647797752757637677754576545641111105577567887889837666565788857789989978896668988486897968896768840169988487776767789997899878898889997856777699866",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Sin embargo, la primera película grande de juicios es una película muda, que es La pasión de Juana de Arco de Dreyer, y es una película de juicios con todas las cosas que tiene que tener una peli de juicios.",
+          "starts": [
+            0.02, 0.17, 0.48, 0.54, 0.99, 1.49, 2.64, 2.74, 3.73, 3.9, 4.04,
+            4.41, 4.85, 4.94, 5.04, 5.14, 5.46, 5.52, 5.81, 5.88, 6.14, 6.27,
+            6.76, 6.87, 7.03, 7.32, 7.77, 7.85, 8.23, 8.61, 8.9, 9.11, 9.47,
+            9.58, 9.75, 10.36, 10.97, 11.15, 11.41, 11.47
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Es sorprendente en ese sentido, porque es una película que no debería funcionar en el cine mudo, porque además el 90% de la película sucede en una sala de juicios. Es gente argumentando y contraargumentando, y Juana en medio. Otros han hecho las batallas previas, los ingleses contra los franceses, la tocada por el dedo divino que tal vez esté loca, hasta que finalmente llega ese juicio, de lo único que tenemos testimonio directo, cuyas transcripciones se conservan y que son las que nos permiten reconstruir la historia de Juana de Arco. Pero Dreyer decide que va a hacer una película, como se hacen las películas en ese momento, no es que sea una decisión consciente de «esta la voy a hacer sin sonido», pero sí decide: «Voy a hacer una película de juicios». Y no hay tanto intertítulo. En el fondo son expresiones, contraexpresiones, contraexpresiones. No es una película corta en absoluto; no sé cuánto dura ahora mismo La pasión de Juana de Arco, pero es una película cercana a las dos horas o de más de hora y media.",
+          "starts": [
+            12.25, 12.32, 12.89, 12.97, 13.14, 14.02, 14.63, 14.75, 14.88,
+            15.16, 15.31, 15.51, 15.81, 16.24, 16.34, 16.43, 16.67, 17.78,
+            17.98, 18.56, 18.72, 19.38, 19.44, 19.54, 20.35, 22.01, 22.42,
+            22.76, 23.33, 23.39, 24.65, 25.5, 25.73, 26.28, 26.34, 27.48, 27.6,
+            27.92, 28.07, 29.12, 30.26, 30.41, 30.9, 31.1, 31.92, 32.82, 33.18,
+            33.72, 33.98, 34.17, 35.15, 35.53, 35.96, 36.14, 36.86, 37.19, 37.6,
+            37.7, 37.9, 38.05, 38.28, 38.65, 38.89, 39.02, 39.75, 40.02, 40.76,
+            41.65, 41.72, 41.79, 42.0, 42.08, 42.35, 43.0, 45.43, 46.03, 47.51,
+            48.19, 48.77, 48.83, 48.91, 49.05, 49.2, 49.29, 49.42, 49.87, 51.01,
+            51.08, 51.41, 51.48, 51.81, 51.89, 52.6, 53.15, 54.26, 54.61, 54.69,
+            54.75, 54.81, 54.89, 55.06, 55.47, 55.73, 55.84, 56.01, 56.13,
+            56.56, 56.64, 56.79, 57.17, 57.23, 57.29, 57.36, 57.46, 57.62,
+            57.94, 59.08, 59.66, 59.83, 59.89, 59.97, 60.03, 60.12, 60.3, 61.44,
+            61.7, 61.96, 62.81, 62.91, 62.99, 63.12, 63.19, 63.37, 63.44, 65.16,
+            65.27, 65.47, 65.57, 65.97, 67.95, 68.03, 68.11, 69.1, 69.3, 71.14,
+            72.23, 73.12, 73.19, 73.28, 73.41, 73.71, 74.03, 74.1, 74.53, 74.64,
+            74.77, 75.09, 75.28, 75.41, 75.86, 76.3, 76.75, 76.81, 77.02, 77.09,
+            77.25, 77.35, 77.43, 77.51, 77.81, 78.17, 78.23, 78.41, 78.58,
+            79.24, 79.34, 79.43, 79.65, 79.73, 79.87, 79.98
+          ]
+        },
+        {
+          "host": "javier-cansado",
+          "text": "Y perdona, hasta que sale el primer intertítulo pasa un buen tiempo, ¿eh? Pasa un buen rato en que solo hay imagen. No hay ningún texto, nada.",
+          "starts": [
+            80.45, 80.54, 80.95, 81.15, 81.21, 81.41, 81.73, 82.0, 82.87, 83.07,
+            83.2, 83.41, 83.74, 84.23, 84.41, 84.49, 84.61, 84.7, 84.79, 84.85,
+            85.03, 85.13, 85.49, 85.59, 86.12, 86.36, 86.67
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:780",
+      "context": "La interpretación de Maria Falconetti y la censura hasta 1981",
+      "clip": "the-passion-of-joan-of-arc-3278-3344",
+      "startsAtSeconds": 3278,
+      "loudness": "97988987750664683765000000699898877106849485787205854676778730005645897741000388899936999998877510006879999987798969585668887998778661862011000098999757958997405998827777377100000897420059998846761006998675000089698752078999987658664000000007985776998873100007886867576678973231888779878388751279799589798513365544699897988988979998898998887788877767799587876887710023699999964168778778842485877788576763008889898699867859788778899898988776788876546771556636767777657776656544337656455566847758776768567386775666769772211286377765765848755565877614665555899776546768755775886104667747664767778764577867454771001767886344675656444479887745548746557886889979877465230",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Tenemos además a la propia Juana, Maria Falconetti, que a pesar de sus apellidos era francesa, y que es un paisaje en sí misma, es un recital constante el grado de expresividad que logra esa mujer para manifestar emociones muy matizadas y cambiantes, incluso hasta el momento en que se arrepiente, Javi, lo que pasa es que no sigas, no le des al play...",
+          "starts": [
+            0.12, 0.51, 1.11, 1.2, 1.31, 1.6, 2.25, 2.89, 4.94, 5.26, 5.33,
+            5.47, 5.53, 5.65, 6.45, 6.6, 10.8, 10.95, 11.07, 11.15, 11.24, 11.9,
+            11.99, 12.13, 12.4, 12.5, 12.69, 13.12, 14.4, 14.55, 14.83, 14.91,
+            16.03, 16.15, 16.65, 16.89, 17.94, 18.7, 21.04, 21.92, 22.37, 24.15,
+            24.44, 25.91, 26.55, 26.73, 26.79, 27.8, 27.89, 27.97, 28.06, 28.7,
+            29.43, 29.55, 29.64, 29.86, 29.94, 30.04, 30.18, 31.46, 31.6, 31.68,
+            31.8, 31.9
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "No contamos nada, pero cuando se pone y sopla la cerilla...",
+          "starts": [
+            33.6, 33.74, 34.22, 34.48, 34.64, 34.86, 34.99, 35.22, 35.31, 35.66,
+            35.77
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Es una de las interpretaciones más deslumbrantes del cine mudo.",
+          "starts": [
+            36.94, 37.07, 37.24, 37.32, 37.85, 38.45, 38.97, 39.71, 39.81, 40.03
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Es una pena que los Oscar se empezaran a dar al año siguiente, porque se hubiera llevado un quintal esta película.",
+          "starts": [
+            40.66, 40.85, 41.01, 41.34, 41.5, 41.88, 42.25, 42.46, 42.86, 42.92,
+            43.01, 43.12, 43.3, 43.74, 43.96, 44.06, 44.24, 44.47, 44.57, 45.19,
+            45.71
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Bueno, está considerado uno de los grandes hitos de la historia del cine, con Oscar o sin Oscar, ¿no? Aparte, es una película que estuvo desaparecida muchísimo tiempo o mutilada durante mucho tiempo, y afortunadamente hasta 1981 no se pudo ver la película como es, porque fue muy censurada por la Iglesia en aquel momento.",
+          "starts": [
+            46.11, 46.21, 46.31, 46.97, 47.34, 47.41, 47.79, 48.15, 48.44,
+            48.72, 48.87, 49.17, 49.25, 49.59, 49.81, 50.04, 50.14, 50.24,
+            50.51, 50.64, 50.92, 51.04, 51.17, 52.17, 52.79, 53.08, 53.63,
+            54.13, 54.73, 54.97, 55.7, 56.01, 56.27, 56.54, 56.6, 57.72, 58.57,
+            59.26, 59.37, 59.52, 59.88, 60.03, 60.19, 61.1, 61.41, 61.59, 61.85,
+            62.41, 62.64, 63.36, 63.8, 63.88, 64.32, 64.4, 64.56
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:821",
+      "context": "El plano secuencia inicial que explica el cambio de idiomas en el juicio",
+      "clip": "judgment-at-nuremberg-4466-4523",
+      "startsAtSeconds": 4466,
+      "loudness": "77786799988747578888688777756677967775758879721077651575576899676777876641000011564687783006776766797865750007788788784976568687986354478555998653355578988677777897567766598322206777787288888867677787877889399410048886107779977857987887765430367777566643677677998676877999988873898998989586874752278777887658886867899988897898887789786665755677877679899999876897999996699988589997386784857772048688965865883876099768638687687200074899999798988789867776511248668988878876587767647786888995828984000644696878867687766358820088888989999897658879787499988788749878859854576887652",
       "lines": [
         {
           "host": "arturo-gonzalez-campos",
           "main": true,
-          "text": "Demi Moore estaba pensado, en principio, para un hombre, y luego decidieron incluir a Demi Moore. Y decidieron incluir una historia de amor que vieron que no pegaba absolutamente nada.",
+          "text": "Hay un principio muy impactante de la película, por lo menos a mí me impactó mucho en su momento, en el que la cámara hace precisamente un viaje que además es sonoro, ¿no? Porque evidentemente en ese juicio se está hablando en diferentes idiomas: hay gente que habla en alemán, hay gente que habla en polaco, hay gente que habla en inglés. Y lo que acaba haciendo Kramer es que parte de un primer plano de uno de los personajes que está hablando en alemán.",
           "starts": [
-            0.02, 0.24, 0.43, 0.67, 1.47, 1.65, 2.02, 2.18, 2.3, 2.56, 2.63,
-            3.51, 3.93, 4.23, 4.34, 4.53, 5.17, 5.3, 5.75, 6.04, 6.54, 6.87,
-            6.93, 7.15, 7.35, 7.66, 7.8, 8.02, 8.43, 9.07
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:881",
-      "context": "Sobre Aaron Sorkin y los personajes que no piensan como él.",
-      "clip": "hombres-rodrigo-sorkin",
-      "startsAtSeconds": 2425,
-      "loudness": "69899687778856677600100789775000005949999740000567477565539873177764",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Siempre muestra con enorme deportividad al otro, y te obliga a cuestionarte muchas cosas.",
-          "starts": [
-            0.02, 0.33, 0.7, 0.83, 1.13, 1.8, 2.47, 3.48, 3.59, 3.78, 4.76,
-            4.84, 5.42, 5.77
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:881",
-      "clip": "hombres-cansado-lluvia",
-      "startsAtSeconds": 2814,
-      "loudness": "58998751087999887999885898877887779877579876887797787636678949976545430",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "Está lloviendo. Y llueve y llueve y llueve y llueve y llueve y llueve y llueve. Está lloviendo. Entonces digo: «Por favor, corta la escena ya,",
-          "starts": [
-            0.02, 0.21, 0.92, 1.01, 1.47, 1.61, 1.69, 2.09, 2.15, 2.21, 2.67,
-            2.75, 3.2, 3.32, 3.72, 3.84, 4.21, 4.41, 4.72, 5.15, 5.29, 5.4,
-            5.66, 5.9, 5.97, 6.27
-          ]
-        },
-        {
-          "host": "javier-cansado",
-          "text": "caray, tío».",
-          "starts": [6.49, 6.84]
-        }
-      ]
-    },
-    {
-      "title": "movie:780",
-      "clip": "juana-rodrigo-mudo",
-      "startsAtSeconds": 2913,
-      "loudness": "6789987799983656762668750000000199989748899886798776961001475897720000000087627883678626697743332200889660076988887986967666788757277879862012100996620",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Es una película que no debería funcionar en el cine mudo. Porque además el 90% de la película sucede en una sala de juicios.",
-          "starts": [
-            0.02, 0.14, 0.27, 0.55, 0.7, 0.9, 1.2, 1.63, 1.73, 1.82, 2.06, 3.17,
-            3.37, 3.95, 4.11, 4.77, 4.83, 4.93, 5.74, 7.4, 7.81, 8.15, 8.72,
-            8.78
+            0.02, 0.15, 0.25, 0.92, 1.01, 2.07, 2.15, 2.29, 2.67, 2.77, 2.86,
+            2.98, 3.04, 3.15, 3.25, 3.59, 3.82, 3.88, 4.02, 4.8, 4.88, 4.98,
+            5.64, 5.8, 6.17, 6.36, 8.07, 8.29, 9.13, 9.23, 9.56, 9.67, 10.11,
+            10.22, 10.94, 11.49, 11.58, 11.8, 12.13, 12.25, 12.48, 12.88, 13.37,
+            13.93, 14.41, 14.5, 14.68, 14.76, 14.9, 14.99, 15.47, 15.53, 15.71,
+            15.79, 15.93, 16.02, 16.38, 16.44, 16.62, 16.71, 16.88, 16.97,
+            17.84, 18.33, 18.46, 19.62, 19.86, 20.15, 20.5, 20.66, 22.04, 22.36,
+            22.43, 22.56, 22.86, 24.41, 24.48, 24.67, 24.74, 24.86, 25.3, 25.38,
+            25.5, 25.76, 25.84
           ]
         },
         {
           "host": "rodrigo-cortes",
-          "text": "Es gente argumentando y contraargumentando, y Juana en medio.",
+          "text": "¿Cómo se llama? Ganó el Oscar, de hecho, el austriaco, el de Topkapi.",
           "starts": [
-            10.04, 10.89, 11.12, 11.67, 11.73, 12.87, 12.99, 13.31, 13.46
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:780",
-      "clip": "juana-cansado-queman",
-      "startsAtSeconds": 3010,
-      "loudness": "999988988666889579777898679759972127998889977961108879998995978876878987845657700005767730146230",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "text": "No quiero destripar, que me gusta más destripar que spoiler. No quiero destripar, pero tú",
-          "starts": [
-            0.02, 0.56, 1.3, 1.85, 1.94, 2.0, 2.19, 2.32, 2.72, 2.81, 3.95,
-            4.05, 4.21, 5.01, 5.17
+            26.43, 26.51, 26.64, 26.77, 26.91, 27.04, 27.36, 27.42, 27.57,
+            27.63, 28.12, 28.5, 28.9
           ]
         },
         {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "cuando ves «La pasión de Juana de Arco» dices: «Anda, si no la queman».",
+          "host": null,
+          "text": "Sí, no me acuerdo. Alguien lo podrá recordar. Si lo habéis dicho, pero muchísimo pelo, no me acuerdo ahora mismo cómo se llama. Muchísimo pelo le llaman en el juicio de Núremberg.",
           "starts": [
-            5.28, 5.49, 6.17, 6.4, 6.65, 6.72, 6.91, 6.99, 7.45, 7.62, 8.23,
-            8.37, 8.45, 8.55
+            29.3, 30.25, 30.31, 30.39, 30.69, 30.93, 31.01, 31.2, 31.39, 31.5,
+            31.57, 31.72, 31.92, 32.22, 32.59, 32.89, 32.98, 33.05, 33.3, 33.41,
+            33.61, 33.72, 33.84, 34.05, 34.49, 34.64, 34.75, 34.85, 34.95,
+            35.05, 35.35, 35.72
           ]
-        }
-      ]
-    },
-    {
-      "title": "movie:780",
-      "clip": "juana-rodrigo-reales",
-      "startsAtSeconds": 3454,
-      "loudness": "7978958978877667650679679797308779888640000898988877887878889872877988778798997988756542198887788957258747640",
-      "lines": [
+        },
         {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "No existen las películas basadas en hechos reales. Existen las películas, que no dicen estar basadas en hechos reales, y las que dicen estar basadas en hechos reales. Esas son las tres categorías que existen.",
+          "host": "arturo-gonzalez-campos",
+          "text": "Parte de ahí, la cámara va hacia atrás, va a la cabina donde están los traductores traduciendo al inglés, acaba en la boca de uno de los intérpretes y a partir de ese momento te explica que la película la vas a escuchar toda en inglés, aunque estén hablando en alemán, aún más sencilla. Y juega con las luces también.",
           "starts": [
-            0.02, 0.12, 0.45, 0.55, 0.86, 1.17, 1.24, 1.48, 2.15, 3.01, 3.2,
-            4.29, 4.46, 4.75, 5.04, 5.28, 5.68, 5.81, 5.94, 6.38, 6.45, 6.6,
-            6.75, 7.01, 7.24, 7.51, 7.7, 7.89, 8.9, 9.08, 9.18, 9.29, 9.38,
-            9.87, 9.96
+            36.08, 36.34, 36.4, 37.23, 37.42, 37.74, 37.89, 38.19, 38.59, 38.81,
+            38.92, 39.34, 40.07, 40.27, 40.5, 40.64, 41.4, 42.04, 42.14, 45.83,
+            46.1, 46.18, 46.27, 46.51, 46.57, 46.74, 46.8, 46.97, 47.49, 47.55,
+            47.61, 47.99, 48.07, 48.31, 49.01, 49.7, 50.38, 50.58, 50.67, 51.15,
+            51.27, 51.44, 51.5, 52.23, 52.53, 52.66, 53.14, 53.61, 53.9, 54.36,
+            54.48, 54.6, 54.79, 54.88, 55.41, 55.51, 55.81, 56.0, 56.2, 56.57
           ]
         }
       ]
     },
     {
-      "title": "movie:780",
-      "clip": "juana-cansado-siento",
-      "startsAtSeconds": 3550,
-      "loudness": "889858867899977969864985996751677761",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "No es que lo piense, es que lo siento. Siento que fue verdad.",
-          "starts": [
-            0.02, 0.83, 0.9, 1.0, 1.07, 1.42, 1.48, 1.56, 1.63, 2.02, 2.29,
-            2.37, 2.53
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:780",
-      "clip": "juana-juan-oscars",
-      "startsAtSeconds": 3319,
-      "loudness": "9977969789778899998998887788886555872647656858776400",
+      "title": "movie:821",
+      "context": "El discurso del acusado sobre la complicidad de rusos y estadounidenses",
+      "clip": "judgment-at-nuremberg-4684-4753",
+      "startsAtSeconds": 4684,
+      "loudness": "59868886857888774687977888830107889857877650056756769798310000000008777867588767789788786765575566758788857992100068776540000478689820778899788887667898878376754010387675540000000001111179899899997258869899899987778688674987100008799999676786542000044025987775859483857887400008875984772058777500078577687788776184757655342545478786741109847865226657666778821069789974310101000000009959884610689898988616878185000007787899789784986301879897798975400000008578898775415767887830007868876787998887878767587777776677564666668711089989978989888218899887988899611185969887998698788855868887894149988508977768610998879877389889959971000773978876065442002365759898746656888888876478578565467778998754",
       "lines": [
         {
           "host": "juan-gomez-jurado",
           "main": true,
-          "text": "Los Oscars se empezaran a dar al año siguiente, porque se hubiera llevado un quintal esta película.",
+          "text": "A mí me gustaría fijarme en una frase de esa película que te transforma en el momento en el que la estás escuchando, porque al final estas películas también van de entender la posición del otro, como decía antes Rodrigo. Y es el instante en el que uno de los acusados se enfada porque han hablado del carácter alemán, del defecto fatal que ha supuesto para el carácter alemán hacer caso a Hitler, como agachar la cabeza y decir «venga, vamos a seguir adelante». Y él dice: «¿Habláis de ese defecto? ¿Y no habláis del defecto fatal de los rusos, que estuvieron pactando con él durante muchos años y diciendo yo me reparto Europa así, hasta que las tornas se cambiaron, o de los estadounidenses que estuvieron comerciando con él hasta que de repente decidieron que este señor es malo y le vamos a atacar?». Y de repente te da una lección de historia preciosa en 25 o 30 palabras sobre cómo al final el mundo es complejo.",
           "starts": [
-            0.02, 0.37, 0.77, 0.98, 1.38, 1.44, 1.53, 1.64, 1.82, 2.26, 2.48,
-            2.58, 2.76, 2.99, 3.09, 3.71, 4.23
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:780",
-      "clip": "juana-arturo-mutilada",
-      "startsAtSeconds": 3331,
-      "loudness": "648878799766778878347757478999877678899658878982156789787578889898575799784637830000",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "Estuvo desaparecida muchísimo tiempo, o mutilada durante mucho tiempo, y afortunadamente hasta 1981 no se pudo ver la película.",
-          "starts": [
-            0.02, 0.31, 0.86, 1.36, 1.96, 2.2, 2.93, 3.24, 3.5, 3.77, 3.83,
-            4.95, 5.8, 6.49, 6.6, 6.75, 7.11, 7.26, 7.42
+            0.32, 0.44, 0.56, 0.63, 0.9, 1.32, 1.39, 1.66, 2.02, 2.08, 2.24,
+            3.11, 7.04, 7.2, 7.84, 7.91, 8.0, 8.25, 8.31, 8.37, 8.71, 8.79,
+            9.01, 9.55, 10.4, 10.49, 12.58, 12.82, 13.43, 13.76, 13.87, 13.97,
+            14.35, 14.48, 14.89, 15.0, 15.25, 15.45, 15.68, 16.81, 18.67, 18.77,
+            18.89, 19.05, 19.87, 20.02, 20.14, 20.26, 20.69, 20.79, 21.28,
+            21.59, 21.9, 22.91, 23.13, 23.2, 23.53, 23.64, 24.05, 25.98, 26.19,
+            26.67, 27.7, 27.8, 27.86, 29.71, 30.1, 30.26, 30.64, 31.29, 31.52,
+            31.75, 31.81, 32.25, 32.46, 32.79, 32.9, 33.7, 33.82, 34.89, 35.11,
+            35.34, 35.4, 36.51, 38.47, 38.57, 38.7, 39.23, 39.62, 39.68, 40.38,
+            41.85, 41.92, 42.02, 42.27, 42.42, 43.31, 43.76, 43.83, 44.05,
+            45.36, 45.49, 46.66, 47.09, 47.23, 47.84, 48.38, 48.74, 49.04,
+            49.17, 49.59, 49.7, 49.79, 50.11, 50.35, 50.73, 50.91, 51.35, 51.49,
+            51.73, 51.79, 52.53, 52.89, 52.97, 53.13, 54.09, 54.17, 54.48,
+            55.05, 55.21, 55.78, 56.13, 56.36, 56.45, 56.82, 57.74, 57.82,
+            57.98, 58.24, 58.35, 58.87, 59.5, 59.65, 59.84, 59.9, 60.54, 60.63,
+            60.71, 61.05, 61.14, 61.5, 61.68, 62.0, 62.06, 62.97, 63.53, 64.99,
+            65.54, 66.1, 66.41, 66.87, 67.13, 67.33, 67.39, 67.82, 68.14, 68.3,
+            68.37
           ]
         }
       ]
     },
     {
       "title": "movie:821",
-      "context": "Sobre los trucos de Stanley Kramer.",
-      "clip": "nuremberg-rodrigo-kramer",
-      "startsAtSeconds": 4450,
-      "loudness": "7999998887378898977876000000778947737788978741000099778888788647878877866750000089979978887750000069982000678587988866552649755637775878750678761388748777537620087663",
+      "context": "Por qué elige un juicio secundario y el choque entre derecho positivo y natural",
+      "clip": "judgment-at-nuremberg-4825-4896",
+      "startsAtSeconds": 4824,
+      "loudness": "78898527787887788897676876000101098771009668841000173766323569853000001088999987652000023333326786755669976400438868878964000489947745888999798876520302898499866888758765578757756689789616617887777554212107968979798999843200198799964447567786552000089617860000038955343000000000088975649798500037776666678999855239879831000007776566400000037786736677689987300006667799877777671838787788757653872005655883860001343233556873100121100899820003688987667873877753006799876789966778698796536998887889999999989886998999848996799999788789898788789988586787788899877778787788887774788978656785867797956738998687646778833776998899876687979998878899896777875778764563554877897877877674787688877666777877666851036898989878678675640",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Puñado de trucos que tiene el baúl Kramer, lo gasta en el minuto veintidós. Y lo repite una y otra vez, y no sé si lo recordáis, una y otra vez, y una y otra vez. Y resulta aburrido en ese sentido. Es como: «Ya no sabemos qué más hacer, Stanley».",
+          "text": "Además, es interesante lo que sucede en la película porque no toma el juicio principal de los juicios de Núremberg, que era el de Göring, por ejemplo; incluso Albert Speer estaba en ese juicio principal como figura secundaria. En este caso está usando uno de los juicios secundarios, que es a jueces, que claro, resulta más fronterizo en términos morales. Porque los que no se suicidaron y sobrevivieron, pero eran grandes popes del nazismo, pues estaba más claro: tú has hecho esto, pues para adelante. Pero aquí estamos hablando de funcionarios, teóricamente: ¿sabían, no sabían, hasta qué punto cumplían órdenes o estaban obedeciendo a las leyes?",
           "starts": [
-            0.02, 0.56, 0.64, 1.05, 1.15, 1.4, 1.53, 1.78, 2.8, 3.0, 3.58, 3.67,
-            3.75, 4.01, 5.05, 5.12, 5.26, 5.6, 5.73, 5.8, 6.02, 6.27, 6.65,
-            6.79, 6.88, 6.97, 7.07, 8.01, 8.18, 8.26, 8.48, 8.65, 8.71, 8.84,
-            8.92, 9.22, 9.87, 10.65, 11.23, 11.69, 11.8, 12.0, 12.67, 12.85,
-            13.31, 13.91, 14.48, 14.95, 15.05, 15.19, 15.42
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:821",
-      "clip": "nuremberg-arturo-interprete",
-      "startsAtSeconds": 4503,
-      "loudness": "786999964867858487710586889568768838760996686486876972000768999998989887898687774102687699888788765877676477958989968289830006437978888676877663587200888989899997730",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "La cámara va hacia atrás, va a la cabina donde están los traductores traduciendo al inglés, acaba en la boca de uno de los intérpretes, y a partir de ese momento te explica que la película la vas a escuchar toda en inglés.",
-          "starts": [
-            0.02, 0.21, 0.53, 0.68, 0.98, 1.38, 1.6, 1.71, 2.13, 2.86, 3.06,
-            3.29, 3.43, 4.19, 4.83, 4.93, 8.62, 8.89, 8.97, 9.06, 9.3, 9.36,
-            9.53, 9.59, 9.76, 10.28, 10.34, 10.4, 10.78, 10.86, 11.1, 11.8,
-            12.49, 13.17, 13.37, 13.46, 13.94, 14.06, 14.23, 14.29, 15.02,
-            15.32, 15.45
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:821",
-      "clip": "nuremberg-cansado-derecho",
-      "startsAtSeconds": 4879,
-      "loudness": "777989995877787878888777577889785658878768998276789887975678787237789989997757888899988889999877678567786546545568769888687866768868798765577778866587200667731",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "El derecho positivo, si tienes unas leyes en ese momento, se supone que esas leyes te eximen de cualquier culpabilidad, te obligan a cumplirlas. El derecho natural es que no puede matar a los judíos.",
-          "starts": [
-            0.02, 0.1, 0.26, 0.82, 1.04, 1.49, 1.73, 2.59, 2.71, 2.82, 3.22,
-            3.33, 3.68, 3.83, 4.09, 4.61, 4.68, 5.1, 5.17, 5.71, 6.49, 6.58,
-            7.33, 7.44, 8.36, 8.57, 8.79, 14.23, 14.31, 14.37, 14.48, 14.56,
-            14.68, 14.74, 14.84
+            0.02, 0.72, 0.85, 1.21, 1.27, 1.33, 1.58, 1.66, 1.73, 2.04, 2.14,
+            2.24, 2.47, 3.3, 4.01, 5.09, 5.15, 5.25, 5.94, 6.57, 7.19, 7.29,
+            7.45, 7.59, 9.29, 10.98, 11.09, 13.65, 15.2, 15.52, 15.92, 16.22,
+            16.32, 16.53, 16.85, 17.27, 17.44, 17.72, 20.56, 20.66, 20.85,
+            21.04, 21.19, 21.47, 21.7, 21.77, 22.52, 23.49, 24.89, 25.05, 25.33,
+            26.09, 27.87, 27.98, 28.36, 30.46, 31.17, 32.5, 32.62, 32.98, 33.99,
+            34.36, 34.53, 34.65, 34.76, 34.87, 36.08, 36.14, 37.03, 37.14,
+            37.34, 37.61, 38.06, 38.19, 38.57, 38.72, 38.95, 39.14, 39.74,
+            39.84, 39.94, 40.21, 41.06, 41.85, 41.97, 43.14, 43.56, 43.98,
+            44.26, 44.39, 44.45, 45.15, 45.97, 46.55, 46.63, 47.19, 47.41,
+            47.55, 48.2, 48.8, 50.58, 50.73, 51.07, 51.57, 51.63, 51.87
           ]
         },
         {
           "host": "javier-cansado",
-          "text": "Ese es el planteamiento.",
-          "starts": [15.33, 15.5, 15.6, 15.7]
-        }
-      ]
-    },
-    {
-      "title": "movie:821",
-      "clip": "nuremberg-juan-defecto",
-      "startsAtSeconds": 4726,
-      "loudness": "79978978497630187989779797530000000857788876541576788783000786887678799888788876758777777667756466666871209998997898998821889998798889961018596988799869878885585888789414997850897766761099887987738888895987100066050",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "¿No habláis del defecto fatal de los rusos? Que estuvieron pactando con él durante muchos años y diciendo «yo me reparto Europa así, así», hasta que las tornas se cambiaron. O de los estadounidenses, que estuvieron comerciando con él hasta que de repente decidieron: «Ah, no, que es que este señor es malo y le vamos a atacar». Y de repente te da una lección de historia.",
+          "text": "Es el tema del derecho positivo o el derecho natural. El derecho positivo, si tienes unas leyes en ese momento, se supone que esas leyes te eximen de cualquier culpabilidad, te obligan a cumplirlas. El derecho natural dice: «Oiga, usted puede decir que las leyes permiten tal, pero el derecho natural es que no puede matar a los judíos».",
           "starts": [
-            0.02, 0.12, 0.37, 0.52, 1.41, 1.86, 1.93, 2.15, 3.46, 3.59, 4.76,
-            5.19, 5.33, 5.94, 6.48, 6.84, 7.14, 7.27, 7.69, 7.8, 7.89, 8.21,
-            8.45, 8.64, 8.83, 9.01, 9.45, 9.59, 9.83, 9.89, 10.63, 10.99, 11.07,
-            11.23, 12.19, 12.27, 12.58, 13.15, 13.31, 13.88, 14.23, 14.46,
-            14.55, 14.92, 15.38, 15.48, 15.61, 15.67, 15.84, 15.92, 16.08,
-            16.34, 16.45, 16.97, 17.03, 17.15, 17.94, 18.0, 18.64, 18.73, 18.81,
-            19.15, 19.24, 19.6, 19.78, 20.1, 20.16
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:821",
-      "clip": "nuremberg-rodrigo-dentro",
-      "startsAtSeconds": 4931,
-      "loudness": "8986788867989987877761000000775058752766736110321008788989876978769997310000047748984734889999998877898889877778787777576776400000679997986685384665883760686778851000057999740886998773006679876156467664400",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Todo esto está muy bien, es defendible de mil maneras. Pero sé lo que estaba haciendo.",
-          "starts": [
-            0.02, 0.23, 0.37, 0.52, 0.66, 0.91, 1.01, 1.45, 1.52, 1.66, 2.81,
-            3.2, 3.69, 3.79, 3.85, 4.07
-          ]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "Y que tiene que ver con algo que se hizo en un momento dado, que no tiene nada que ver con cumplir las leyes imperantes en un momento, sean justas o no, sino con prevaricar, es decir, con condenar a un inocente a sabiendas de que es inocente.",
-          "starts": [
-            5.09, 5.16, 5.25, 5.45, 5.56, 5.66, 5.77, 5.92, 6.01, 6.12, 6.31,
-            6.38, 6.44, 6.73, 8.79, 8.87, 8.96, 9.14, 9.32, 9.46, 9.6, 9.8,
-            10.23, 10.46, 10.78, 11.22, 11.29, 11.37, 11.66, 11.83, 12.18,
-            12.26, 12.99, 13.52, 13.94, 14.54, 14.67, 15.08, 15.45, 16.15,
-            16.84, 17.54, 18.62, 18.69, 19.38, 19.45, 19.57, 19.7
+            52.34, 53.18, 53.21, 53.23, 53.26, 53.48, 53.9, 53.99, 54.09, 54.33,
+            54.66, 54.74, 54.9, 55.46, 55.68, 56.13, 56.37, 57.23, 57.35, 57.46,
+            57.86, 57.97, 58.32, 58.47, 58.73, 59.25, 59.32, 59.74, 59.81,
+            60.35, 61.13, 61.22, 61.97, 62.08, 63.0, 63.21, 63.43, 64.04, 64.66,
+            65.27, 65.88, 66.0, 66.19, 66.57, 66.95, 67.33, 67.71, 67.89, 68.13,
+            68.37, 68.61, 68.87, 68.95, 69.01, 69.12, 69.2, 69.32, 69.38, 69.48
           ]
         }
       ]
     },
     {
       "title": "movie:11329",
-      "clip": "jurado-rodrigo-grisham",
-      "startsAtSeconds": 5116,
-      "loudness": "58989898878778876657756768799677766788889961001005889998873098316889986458999841000067679978878998869688849877776752002320",
+      "context": "Cuánta realidad hay en El jurado y en qué se aparta de la novela de John Grisham",
+      "clip": "runaway-jury-5114-5157",
+      "startsAtSeconds": 5113,
+      "loudness": "87999998586767998720000006678878988777678762667466687896777667788799720010027889978750895068789874569999520000276779968789999687888688867777630024541788599984898879896677899856679989999989999779979987998899869788989998579885699857977987542388666558788985889998898849999965789799989888987313431386888899748887776565878766777776644456553546866757667877454666761001672778888976887878850005677778957777544545776665515258646656566367779977540",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "No refleja ningún tipo de realidad, porque es como John Grisham dándole duro. Sin embargo, va como un tiro",
+          "text": "Runaway Jury, por ejemplo, que es una película que no refleja ningún tipo de realidad, porque es como John Grisham dándole duro. Sin embargo, va como un tiro en términos hollywoodienses, en términos de lo que es contar una historia, no contar la realidad. Perdona, Javier.",
           "starts": [
-            0.02, 0.24, 0.62, 0.87, 1.07, 1.15, 1.74, 1.95, 2.11, 2.4, 2.69,
-            3.46, 3.96, 4.92, 5.1, 5.38, 5.48, 5.67, 6.01
+            0.02, 0.34, 0.65, 0.77, 1.19, 1.27, 1.35, 1.46, 2.52, 2.66, 2.88,
+            3.26, 3.51, 3.71, 3.79, 4.38, 4.59, 4.75, 5.04, 5.33, 6.1, 6.6,
+            7.56, 7.74, 8.02, 8.12, 8.31, 8.65, 9.03, 9.14, 9.48, 9.82, 9.96,
+            11.14, 12.31, 12.38, 12.46, 12.56, 12.94, 13.07, 13.41, 13.51,
+            13.77, 13.93, 14.89, 15.14
           ]
         },
         {
-          "host": "rodrigo-cortes",
-          "text": "en términos hollywoodienses, en términos de lo que es contar una historia, no contar la realidad.",
+          "host": "arturo-gonzalez-campos",
+          "text": "No está inspirada en nada real y sin embargo...",
           "starts": [
-            6.39, 6.5, 6.84, 7.18, 7.32, 8.5, 9.67, 9.74, 9.82, 9.92, 10.3,
-            10.43, 10.77, 10.87, 11.13, 11.29
+            15.37, 15.44, 15.6, 16.1, 16.31, 16.98, 17.45, 17.53, 17.67
+          ]
+        },
+        {
+          "host": null,
+          "text": "Pero contar una historia.",
+          "starts": [17.94, 18.02, 18.42, 18.5]
+        },
+        {
+          "host": "javier-cansado",
+          "text": "Si sale un periódico de que han matado a unas personas en el... Sale un periódico.",
+          "starts": [
+            19.13, 19.25, 19.44, 19.54, 20.11, 20.18, 21.08, 21.24, 21.59,
+            21.65, 21.82, 22.16, 22.42, 22.84, 23.07, 23.18
+          ]
+        },
+        {
+          "host": null,
+          "text": "Ah, entonces sí está inspirada. El periódico da vueltas. De hecho, no, no. Si el periódico da vueltas, no es de verdad. Vale.",
+          "starts": [
+            23.91, 24.31, 24.52, 24.74, 24.93, 25.39, 25.5, 25.81, 25.91, 26.27,
+            26.35, 26.77, 27.34, 27.4, 27.5, 27.56, 27.89, 27.98, 28.28, 28.36,
+            28.44, 28.5, 28.88
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "De hecho, la novela no trataba el tema de las armas, ¿no? El tráfico de armas, que es por lo que se desata el juicio en la película, sino que en la novela es por una cuestión del tabaco, es una demanda.",
+          "starts": [
+            29.42, 29.48, 29.69, 29.8, 31.15, 31.32, 31.72, 31.8, 33.52, 33.6,
+            33.76, 34.06, 34.16, 34.25, 34.62, 34.73, 35.07, 35.15, 35.21,
+            35.37, 35.49, 36.1, 36.49, 36.92, 37.02, 37.45, 37.55, 37.64, 38.46,
+            38.68, 38.75, 38.84, 38.93, 39.27, 39.92, 40.01, 40.16, 41.2, 41.33,
+            41.7, 41.84, 41.99
           ]
         }
       ]
     },
     {
       "title": "movie:8835",
-      "clip": "rubia-juan-placer",
-      "startsAtSeconds": 5231,
-      "loudness": "78884989798973586085758788787667788115789978778100000035566665878889899899999877687998652",
+      "context": "Repaso por tipos a las películas de juicios: el turno de las comedias, como Una rubia muy legal",
+      "clip": "legally-blonde-5197-5240",
+      "startsAtSeconds": 5196,
+      "loudness": "7995287979767875898875867787888777786877887400010698873878884875534704010010004997888966976676878778777566776877710896667688789971000079839979857645300088789958839974000009788899457320008998878789986886468898788730000029689998987886787776416898688877647766765111189966995788888988788768976758998998898875648899889999989989787984389998877502888873797178776887787950573074637587675657686106789977686000000234555666777779699698998865576998520",
       "lines": [
         {
           "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Una de mis películas favoritas, mi placer culpable por excelencia, «Una rubia muy legal». Magnífica. O sea, me parece un peliculón magnífico.",
+          "text": "Tipo seis, que es por donde antes Rodrigo se ha escapado con un tecnicismo, son las comedias judiciales. Estas películas pueden seguir más o menos el esquema clásico, pero se convierten en parodia.",
           "starts": [
-            0.02, 0.21, 0.28, 0.44, 0.82, 1.44, 1.8, 2.15, 2.93, 3.03, 3.76,
-            4.0, 4.23, 4.37, 5.64, 6.37, 6.53, 6.71, 6.87, 7.1, 7.19, 7.72
+            0.49, 0.77, 1.21, 1.4, 2.15, 2.26, 2.49, 2.74, 3.05, 3.13, 3.19,
+            3.46, 3.59, 3.67, 4.91, 5.22, 5.42, 6.04, 8.06, 8.29, 8.68, 9.27,
+            9.58, 9.78, 9.84, 10.14, 10.3, 10.8, 11.54, 11.88, 11.96, 12.34,
+            12.44
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Bueno, no hay tantas parodias. Lo que sí que hay es películas agridulces, que tienen momentos muy divertidos o muy enloquecidos, que generalmente también desemboquen en zonas amargas que congelan la sonrisa. Comedias puras tipo Mi primo Vinny, cosas así, no hay tantas.",
+          "starts": [
+            13.42, 13.79, 13.92, 13.99, 14.35, 15.2, 15.34, 15.43, 15.59, 15.67,
+            15.77, 15.86, 17.25, 18.59, 18.67, 18.88, 19.33, 19.6, 20.27, 20.34,
+            20.57, 21.85, 21.96, 22.7, 23.04, 23.51, 23.94, 24.47, 24.91, 25.0,
+            25.31, 25.41, 26.28, 26.65, 27.04, 27.25, 27.37, 27.71, 28.06,
+            28.36, 28.58, 28.67, 28.75
+          ]
+        },
+        {
+          "host": null,
+          "text": "No hay muchas, pero hay unas cuantas.",
+          "starts": [29.16, 29.29, 29.39, 29.78, 29.91, 29.98, 31.12]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Liar, Liar, por ejemplo. Y una de mis películas favoritas, mi placer culpable por excelencia, Una rubia muy legal. Magnífica. O sea, me parece un peliculón magnífico.",
+          "starts": [
+            31.44, 31.69, 32.05, 32.19, 34.64, 34.99, 35.18, 35.25, 35.41,
+            35.79, 36.41, 36.77, 37.12, 37.9, 38.0, 38.73, 38.97, 39.2, 39.34,
+            40.61, 41.34, 41.5, 41.68, 41.84, 42.07, 42.16, 42.69
           ]
         }
       ]
     },
     {
       "title": "movie:17443",
-      "clip": "justicia-rodrigo-barra",
-      "startsAtSeconds": 5253,
-      "loudness": "8872778985889748978766486997756588668787888999863530300887740",
+      "context": "El título irónico de Justicia para todos y su discurso final",
+      "clip": "and-justice-for-all-5241-5285",
+      "startsAtSeconds": 5241,
+      "loudness": "69898998887887986687620000049568876653456654866239899696186962002488888888847620887285775787878763877567947568760011107871677985879657878765272987755478567777788989762530200888872849887776746888767985899684788888756576667774766678574001000008599998687888776000000268986986687987200078789888630000999988866787787888877678848879899836507197765877788898858961222158999989877963208788599889878988877774978969687750000004388888678787887859978758887863",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Como título resulta extrañamente irónico. «Justicia para todos». Da la impresión de que es como barra libre.",
+          "text": "¿Sabes cuál es maravillosa que bordea la comedia? Justicia para todos, precisamente. Incluso este extracto de ese juramento inicial, ...And Justice for All, como título resulta extrañamente irónico. Justicia para todos. Da la impresión de que es como barra libre, con un Pacino estupendo. Esa la coescribió Barry Levinson, curiosamente, la dirigió Norman Jewison, y tiene momentos magníficos. Sin embargo, es curioso porque tiene un discurso final que debería ser legendario y que mucha gente recuerda como legendario, y que creo que no es especialmente poderoso y que la película merecía otro tipo de discurso, sí, porque se resuelve de repente como en cuatro golpecitos, con alguien que está cometiendo perjurio en un momento dado.",
           "starts": [
-            0.02, 0.43, 0.83, 1.35, 1.81, 2.19, 2.71, 2.9, 3.2, 3.27, 3.33,
-            3.74, 3.81, 3.89, 3.97, 4.17, 4.42
+            0.02, 0.3, 0.44, 0.52, 1.01, 1.15, 1.5, 1.62, 2.91, 3.27, 3.46,
+            3.78, 4.92, 5.69, 7.6, 8.62, 8.68, 8.81, 9.48, 9.91, 10.34, 10.77,
+            10.99, 11.83, 12.24, 12.64, 13.16, 13.62, 14.0, 14.52, 14.71, 15.01,
+            15.08, 15.14, 15.55, 15.62, 15.7, 15.78, 15.98, 16.23, 17.31, 17.47,
+            18.16, 18.84, 19.52, 20.21, 20.32, 20.79, 21.03, 21.53, 22.09,
+            22.18, 22.48, 22.79, 24.11, 24.2, 24.84, 25.19, 26.36, 26.52, 26.76,
+            26.86, 27.24, 27.43, 27.6, 28.28, 28.69, 29.57, 29.71, 30.03, 30.2,
+            30.72, 30.78, 30.87, 31.07, 31.24, 31.49, 31.65, 32.19, 32.27, 32.4,
+            32.58, 32.73, 32.9, 33.13, 34.02, 34.44, 34.5, 34.58, 34.67, 34.9,
+            36.07, 36.27, 36.49, 36.56, 36.97, 37.58, 37.76, 37.93, 38.28,
+            38.35, 38.69, 39.02, 39.77, 40.09, 41.68, 41.83, 42.07, 42.15,
+            42.34, 43.1, 43.47, 43.55, 43.61, 43.94
           ]
         }
       ]
     },
     {
       "title": "movie:93",
-      "clip": "anatomia-cansado-bragas",
-      "startsAtSeconds": 5600,
-      "loudness": "8899989874788988897876764000525350477657877268899879847877787986666456778875106777457745642667788858687753688777656872586666067742206794287979889777899986966854767976530676878778987874999885677777788878993275038674788999788776652",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "Otto Preminger tuvo un problema con una película anterior, se la censuraron. Creo que fue una película, se habló de memoria, memoria flaca como tengo. Y entonces hizo una película que todo el leitmotiv era las bragas, las bragas, el semen, el semen. O sea, se vengó de esa.",
-          "starts": [
-            4.4, 4.57, 4.96, 5.16, 5.32, 5.55, 5.67, 5.75, 5.96, 6.34, 6.81,
-            6.93, 9.84, 9.99, 10.06, 10.14, 10.22, 10.51, 10.65, 10.79, 10.85,
-            11.33, 11.81, 12.47, 12.64, 13.24, 13.3, 13.71, 13.91, 14.03, 14.53,
-            14.74, 15.0, 15.08, 15.64, 15.96, 16.23, 16.89, 17.12, 17.76, 18.26,
-            19.73, 20.03, 20.59, 20.65, 20.85, 21.46, 21.86, 21.98
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:93",
-      "clip": "anatomia-rodrigo-moderna",
-      "startsAtSeconds": 5655,
-      "loudness": "999820688999970689977540188888677764896777987656999988678888986777677666776775799613210676552",
+      "context": "Los matices de cada personaje y el disfrute del juicio cinematográfico",
+      "clip": "anatomy-of-a-murder-5985-6062",
+      "startsAtSeconds": 5984,
+      "loudness": "9986678778777999864006796525796768886877410000000676698865665774772200004454662425899975310988993000078999856756689989850000998876885888865876878740067988872100639879888877487799427776457773667688600073999887776400048778300000078855878758655588565654499861100785888849599875164685005441879798300489879476767786636828660276678666407666347796976969977489988885678997671768886897671088656777636888788886479787777678778855536987959982066476543023658688798872749997658668797276565589988777778797982210766499833555568837766765566566879986310078777988756686676556100757999977774789977779677678513999899977665544001100006996645998877878776891531000568878764658755462010089899898958888798688588775786965000066986788877887886300006789889873008577986184797988887777556510056459977855787898752",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Es una película muy moderna que aborda la violencia sexual con un punto de vista muy moderno y con un lenguaje que en ese momento efectivamente se consideraba muy crudo.",
+          "text": "Todos los personajes están llenos de matices, por ejemplo, el personaje de Lee Remick. Nos despierta muchas cosas muy diferentes. Nos despierta compasión, pero a la vez no vemos que sea trigo limpio. Obviamente, estar a su lado va a generar problemas. Está usando armas que a su vez le van a perjudicar sin ninguna duda. Y todo es verdad a la vez. Lo mismo sucede de otra manera con el personaje de Ben Gazzara, el acusado, que resulta muy poco agradable, muy poco amigable, y a la vez queremos que lo suelten simplemente porque nuestro punto de vista es el de James Stewart, que es quien le tiene que defender.",
           "starts": [
-            0.02, 0.09, 0.15, 0.64, 1.54, 2.45, 2.55, 2.89, 3.02, 3.39, 3.81,
-            3.94, 4.02, 4.25, 4.31, 4.65, 4.95, 5.44, 5.5, 5.63, 5.74, 6.09,
-            6.15, 6.22, 6.34, 6.54, 6.87, 6.97, 7.37, 7.83
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:93",
-      "clip": "anatomia-arturo-epitome",
-      "startsAtSeconds": 5863,
-      "loudness": "658675205556401129987989848599588777379877797887877868311676485886996997897200899978988789887452",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "Sí que es el epítome de las películas de juicios, de las películas de juicio realmente bien hechas, en la que prácticamente cada diálogo tiene una lógica, un sentido.",
-          "starts": [
-            0.02, 0.14, 0.23, 0.36, 0.78, 1.7, 1.82, 2.02, 2.43, 2.5, 3.42,
-            3.49, 3.65, 4.0, 4.06, 4.43, 4.89, 5.09, 5.68, 5.76, 5.85, 5.99,
-            6.53, 6.81, 7.16, 7.81, 8.02, 8.43, 8.54
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:93",
-      "clip": "anatomia-juan-obsceno",
-      "startsAtSeconds": 5796,
-      "loudness": "88776898777678878679861000000000798798876533575777766558688898895942089878797683796878426743865666762000000089789999999897787583778688885656787100007759976899870787887640765877777997778886365658956665313554345544535216656600",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "El momento que me resulta más obsceno, desde el contraste entre lo que dice y su personaje, es el momento en el que Ben Gazzara le pregunta: «Oiga, ¿yo puedo alegar que estaba justificado que matara a este señor porque estaba haciendo el amor con mi",
-          "starts": [
-            0.02, 0.15, 0.57, 0.71, 1.09, 1.41, 1.61, 4.46, 5.4, 5.48, 5.88,
-            6.04, 6.11, 6.22, 6.89, 6.95, 7.08, 11.05, 11.21, 11.34, 11.69,
-            11.77, 11.89, 12.48, 13.06, 13.65, 13.76, 15.06, 15.38, 15.55,
-            16.12, 17.14, 17.2, 17.38, 18.12, 18.25, 18.85, 18.92, 19.12, 19.51,
-            20.16, 20.62, 20.91, 20.97, 21.65, 21.78
+            0.02, 0.21, 0.31, 0.7, 0.9, 1.26, 2.13, 2.66, 2.77, 2.94, 3.0, 3.38,
+            3.45, 3.68, 4.95, 5.11, 5.49, 5.8, 6.08, 6.3, 7.26, 7.4, 7.8, 9.08,
+            9.19, 9.25, 9.38, 10.13, 10.51, 10.75, 10.83, 11.0, 11.32, 12.4,
+            12.9, 13.11, 13.18, 13.36, 13.85, 13.92, 14.02, 14.88, 16.01, 16.28,
+            16.8, 17.28, 17.37, 17.43, 17.62, 17.99, 18.1, 18.22, 18.29, 18.85,
+            19.01, 19.37, 20.03, 20.22, 20.48, 20.63, 21.57, 21.67, 21.84,
+            22.72, 22.79, 23.0, 23.89, 23.95, 24.11, 24.38, 24.51, 24.56, 24.61,
+            25.57, 26.53, 27.49, 27.56, 28.57, 28.67, 29.59, 29.79, 30.22,
+            31.18, 31.4, 31.97, 33.55, 33.64, 33.71, 33.81, 33.94, 34.22, 34.33,
+            34.42, 34.93, 35.43, 35.62, 35.85, 36.13, 36.22, 36.73, 36.87,
+            36.97, 37.03, 37.3, 37.64, 37.71, 37.96, 38.35, 38.46, 38.69, 38.81
           ]
         },
         {
-          "host": "juan-gomez-jurado",
-          "text": "mujer?».",
-          "starts": [21.88]
-        }
-      ]
-    },
-    {
-      "title": "movie:93",
-      "clip": "anatomia-rodrigo-invitado",
-      "startsAtSeconds": 6051,
-      "loudness": "998979794888878848838776668696400007898578877788787520001679979986201866997567489897878677753640004200",
-      "lines": [
+          "host": "arturo-gonzalez-campos",
+          "text": "Para que gane James Stewart, pero no porque te caiga bien el acusado.",
+          "starts": [
+            39.23, 39.39, 39.52, 39.75, 39.99, 40.37, 40.54, 40.63, 40.86,
+            40.98, 41.37, 41.64, 41.84
+          ]
+        },
+        {
+          "host": null,
+          "text": "George C. Scott.",
+          "starts": [42.03, 42.26, 42.49]
+        },
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Es de esas veces que estás invitado a un juicio cinematográfico y estás disfrutando como un niño, porque solo quieres que patee el siguiente el balón, a ver qué es lo que sucede.",
+          "text": "Que es el fichajazo de la fiscalía, pues otro personaje extraordinario, con una gran inteligencia, y James Stewart, pues el Messi también de la contraargumentación, que consigue llevar las cosas a determinados sitios. Y está tan bien escrita... Esa novela es de Robert Traver, creo. El libro es estupendo también. Y aún es más complejo en ese sentido por razones de pura extensión. Pero es de esas veces que estás invitado a un juicio cinematográfico y estás disfrutando como un niño, porque solo quieres que patee el siguiente el balón a ver qué es lo que sucede.",
           "starts": [
-            0.02, 0.14, 0.2, 0.49, 0.83, 0.92, 1.14, 1.47, 1.53, 1.61, 1.89,
-            3.52, 3.58, 3.81, 4.36, 4.6, 4.89, 5.67, 5.86, 6.13, 6.85, 6.97,
-            7.66, 7.77, 8.19, 8.31, 8.59, 8.67, 8.77, 8.86, 8.92, 8.99, 9.07
+            43.15, 43.23, 43.39, 44.17, 44.98, 45.06, 45.29, 45.97, 46.12,
+            46.29, 47.04, 47.96, 48.1, 48.24, 48.41, 49.6, 49.74, 49.88, 50.44,
+            50.65, 50.87, 51.36, 51.71, 51.78, 51.9, 53.72, 53.83, 54.17, 54.43,
+            54.57, 54.81, 54.87, 55.33, 55.93, 55.99, 56.16, 56.42, 56.57,
+            57.06, 57.21, 57.64, 57.73, 57.8, 58.06, 58.39, 59.3, 59.38, 59.53,
+            59.61, 60.08, 61.28, 61.82, 62.04, 62.15, 62.3, 62.69, 62.76, 62.91,
+            63.45, 64.0, 64.95, 65.02, 65.21, 66.22, 66.35, 66.47, 66.53, 66.82,
+            67.16, 67.25, 67.47, 67.8, 67.86, 67.94, 68.22, 69.85, 69.91, 70.14,
+            70.69, 70.93, 71.22, 72.0, 72.19, 72.46, 73.18, 73.3, 73.99, 74.1,
+            74.52, 74.64, 74.92, 75.0, 75.1, 75.19, 75.25, 75.32, 75.4
           ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Es magistral.",
+          "starts": [76.16, 76.77]
         }
       ]
     },
     {
       "title": "movie:24226",
-      "clip": "veredicto-rodrigo-derrotado",
-      "startsAtSeconds": 5930,
-      "loudness": "89975126899789956466263410356798987668998986766666677756577433999687385665665556997995155897788766676554789772110087922543439689878888888887477668874545367277530088888777784777764",
+      "context": "Veredicto final como estudio de personaje en el cine de Sidney Lumet",
+      "clip": "the-verdict-5901-5962",
+      "startsAtSeconds": 5901,
+      "loudness": "6887689875667740000079788979787769988876734006787966545876257686652567667765568971120200059889999877889786875057189476500059698888897657410357768888766767778787399898789986762449989787614777788995589596758959725084973057887687778898878765405988870210009987987985175874898740000004488828876243275788641155987788554551533102567989876789989857656666777565774338996873866656655559979962558978887676765547897831100889225435297898788987988874787688745454572775300788887777857788987656671788667876664663011007877758877401006878768888867767652036698971100897758875766520501787668676577766776356666799856665999989736650008866",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Un estudio sobre un personaje, sobre alguien derrotado que trata de encontrar dentro de sí esa chispa que perdió en su momento, redimirse ante sí mismo,",
+          "text": "Una grandísima película, es probablemente el papel del que más orgulloso se sintió Paul Newman a lo largo de su carrera. Pero de alguna manera, aun siendo una película de juicios, es sobre todo una película de personaje.",
           "starts": [
-            0.02, 0.68, 1.12, 1.34, 1.6, 2.63, 2.96, 3.41, 4.3, 4.43, 4.76,
-            4.82, 5.26, 5.67, 5.89, 6.44, 6.77, 7.2, 7.32, 7.57, 7.76, 7.82,
-            8.91, 9.57, 9.73, 9.9
+            0.02, 0.18, 0.9, 2.03, 2.34, 2.94, 3.07, 3.47, 3.58, 3.67, 4.55,
+            5.12, 5.27, 5.95, 6.12, 6.72, 6.8, 6.87, 7.16, 7.47, 7.63, 8.98,
+            9.15, 9.21, 9.47, 9.82, 9.95, 10.22, 10.35, 11.08, 11.17, 12.28,
+            12.43, 12.66, 12.77, 12.95, 13.15, 13.22
           ]
         },
         {
-          "host": "rodrigo-cortes",
-          "text": "ante algo, y con el tratamiento habitual de Lumet con sus personajes: hondo, poderoso, ambivalente.",
-          "starts": [
-            10.22, 10.48, 11.43, 12.58, 12.74, 12.87, 13.28, 14.07, 14.42,
-            14.83, 14.94, 15.09, 16.21, 16.82, 17.38
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:595",
-      "clip": "ruisenor-cansado-titulo",
-      "startsAtSeconds": 6126,
-      "loudness": "89995898895667985888799268888863796889875631698861",
-      "lines": [
+          "host": "arturo-gonzalez-campos",
+          "text": "Es una película del personaje de Paul Newman.",
+          "starts": [13.9, 14.06, 14.2, 14.61, 15.01, 15.45, 15.55, 15.76]
+        },
         {
-          "host": "javier-cansado",
+          "host": "rodrigo-cortes",
           "main": true,
-          "text": "Yo veo una película a ver cómo matan a un ruiseñor y ni aparece un ruiseñor.",
+          "text": "Por encima de todo, es una película de personaje. Es una película de juicios, sin ninguna duda, y de hecho el juicio ocupa un porcentaje muy grande de la trama, pero sobre todo es un estudio sobre un carácter, un estudio sobre un personaje, sobre alguien derrotado que trata de encontrar dentro de sí esa chispa que perdió en su momento, redimirse ante sí mismo, ante algo, con el tratamiento habitual de Lumet con sus personajes: hondo, poderoso, ambivalente, contradictorio, trayendo grandísimas interpretaciones de cada uno de ellos. Es una auténtica maravilla, y en cualquier momento haremos un Todopoderoso dedicado a Sidney Lumet sin ninguna duda.",
           "starts": [
-            0.02, 0.15, 0.51, 0.7, 1.12, 1.26, 1.36, 1.53, 1.76, 1.82, 1.91,
-            2.41, 3.18, 3.37, 3.75, 3.84
+            16.1, 16.2, 16.48, 16.54, 16.7, 16.77, 16.85, 17.05, 17.14, 17.67,
+            17.75, 17.84, 18.09, 18.16, 18.6, 18.88, 19.31, 19.67, 19.8, 19.86,
+            20.21, 20.33, 21.03, 21.86, 22.37, 22.89, 23.14, 23.49, 23.56,
+            24.04, 25.22, 25.44, 25.83, 26.34, 26.5, 26.6, 27.9, 28.49, 28.7,
+            29.53, 30.19, 30.63, 30.85, 31.11, 32.14, 32.47, 32.92, 33.81,
+            33.94, 34.27, 34.33, 34.77, 35.18, 35.4, 35.95, 36.28, 36.71, 36.83,
+            37.08, 37.27, 37.33, 38.42, 39.08, 39.24, 39.41, 39.73, 39.99,
+            42.09, 42.25, 42.38, 42.79, 43.58, 43.93, 44.34, 44.45, 44.6, 45.72,
+            46.33, 46.89, 47.69, 48.49, 48.94, 50.15, 51.75, 51.82, 52.01,
+            52.19, 52.26, 52.48, 52.58, 52.69, 53.68, 54.74, 54.83, 54.94,
+            55.27, 56.52, 56.83, 56.91, 57.46, 57.73, 57.88, 58.03, 58.35,
+            58.59, 58.96
           ]
         }
       ]
     },
     {
       "title": "movie:595",
-      "context": "Sobre Atticus Finch en el libro y en la película.",
-      "clip": "ruisenor-juan-peck",
-      "startsAtSeconds": 6223,
-      "loudness": "8499878716555520566540769767555969412988975878646554344986899999836689989411066997787998983379867886897208898977667589320375566678887324655567678888766765589865",
+      "context": "Atticus Finch como abogado racista en la novela frente a Gregory Peck",
+      "clip": "to-kill-a-mockingbird-6194-6239",
+      "startsAtSeconds": 6194,
+      "loudness": "8887989929867788776000100079769767685407667788888400087459887156789855735265499895000776657750478358655087382643312864000005674789774589874530857784998569879699565978699610758757899788875788501777569398699995104643389460779998600568988863565498865788866500000000069878798998720000000000285998577255445203564405788666549586018868756686455441318937798889455789794110367976778998923688677867981078989876566685103665556678874146554676778887667654788760",
       "lines": [
         {
           "host": "juan-gomez-jurado",
           "main": true,
-          "text": "Decide que va a defender a un hombre. ¿Por qué? Porque la justicia está por encima de sus preferencias personales. Eso, obviamente, pues Gregory Peck cogió un jarro de agua, se lo echó por encima a todo eso y lo convirtió en un hombre intachable, bueno, perfecto.",
+          "text": "Sobre todo, hay una cosa muy bonita, y es que Atticus Finch es esencialmente... y esto lo digo, fijaos lo que voy a decir, ¿eh?, es precioso que Atticus Finch sea un racista convencido.",
           "starts": [
-            0.02, 0.47, 0.62, 0.9, 1.0, 1.6, 1.67, 1.8, 2.22, 2.36, 2.53, 2.78,
-            2.86, 3.62, 3.77, 3.83, 4.06, 4.12, 4.26, 4.76, 5.45, 5.76, 6.59,
-            6.77, 7.1, 7.73, 8.02, 8.16, 8.61, 8.69, 9.19, 9.4, 9.48, 9.69,
-            9.82, 10.48, 10.58, 10.8, 11.08, 11.15, 11.26, 12.22, 12.4, 12.54,
-            13.93, 14.65, 14.95
+            0.3, 0.51, 0.88, 1.0, 1.14, 1.3, 1.48, 2.62, 2.8, 2.92, 3.06, 3.42,
+            3.89, 4.08, 5.3, 5.55, 5.74, 5.83, 6.19, 6.5, 6.56, 6.65, 6.77,
+            6.83, 7.0, 7.22, 7.43, 8.5, 8.61, 9.0, 9.39, 9.86, 10.19, 10.81
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Eso es importante, ahora hablamos de eso.",
+          "starts": [12.74, 12.88, 12.96, 13.42, 13.5, 13.89, 13.97]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "main": true,
+          "text": "Atticus Finch, el Atticus Finch de Harper Lee, está absolutamente convencido de que los negros son una raza inferior propensa a la violación, al asesinato y al robo. Y a pesar de eso, decide que va a defender a un hombre. ¿Por qué? Porque la justicia está por encima de sus preferencias personales. Eso, obviamente, Gregory Peck cogió un jarro de agua, se lo echó por encima a todo eso y lo convirtió en un hombre intachable, bueno, perfecto.",
+          "starts": [
+            14.21, 14.74, 15.25, 15.38, 15.77, 16.11, 16.19, 16.65, 17.2, 17.54,
+            18.35, 19.32, 19.4, 20.0, 20.29, 21.01, 21.25, 21.52, 22.03, 22.94,
+            23.75, 23.84, 23.95, 24.4, 24.51, 24.97, 25.03, 25.12, 26.36, 26.49,
+            26.63, 27.06, 27.21, 28.74, 29.19, 29.34, 29.62, 29.72, 30.32,
+            30.39, 30.52, 30.94, 31.08, 31.25, 31.5, 31.58, 32.34, 32.49, 32.55,
+            32.78, 32.84, 32.98, 33.48, 34.17, 34.48, 35.49, 35.82, 36.45,
+            36.74, 36.88, 37.33, 37.41, 37.91, 38.12, 38.2, 38.41, 38.54, 39.2,
+            39.3, 39.52, 39.8, 39.87, 39.98, 40.94, 41.12, 41.26, 42.65, 43.37,
+            43.67
           ]
         }
       ]
     },
     {
       "title": "movie:595",
-      "clip": "ruisenor-rodrigo-honesta",
-      "startsAtSeconds": 6314,
-      "loudness": "888999799998352010788888785056998277697545388254016575586664982678877669878899999888788778787867745778988788688788777720000167947311089887463665577855510000366774",
+      "context": "El dilema moral que hace honesta una película de juicios",
+      "clip": "to-kill-a-mockingbird-6271-6345",
+      "startsAtSeconds": 6270,
+      "loudness": "8978887986000000569894769898479836400001868878887895651000000898598759888467765005687374898761000000088759975894867998776737476300006677765300098988774105755556889699533220668756766651320688998776875400000458856999886984015487823798959994998761777765566668888869999999599778976975110003488655543530068984277885410000098889408877433746646268899989677288767667757765267989887978989761006898999848889867774122218898798989977878987776455510000000879899898997450105689787874067997467887155197252126472675666944678876788879899999897688687678866637588968687687787777600001369937011096887364663687755400000565999886678786947777885998877888877877577995599408974788977100475788757976111100498799776677599676778877873168875775005687977546778626476759650000030",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Resulta mucho más honesta hacer la película de un abogado racista. Porque vive en el sur, y es lo que constituye su naturaleza, su formación y su educación, y sin embargo, tener que defender aquello que cree que es justo por encima de sus prejuicios. Eso es lo honesto.",
+          "text": "Creo que fue Mankiewicz quien dijo: «Una película honesta contra la pena de muerte tiene que elegir a un acusado que sea culpable, y aun así demostrar que en todo caso es ilegítima la pena». Eso es lo honesto.",
           "starts": [
-            0.02, 0.47, 0.74, 0.92, 1.81, 2.02, 2.16, 2.98, 3.07, 3.39, 4.03,
-            5.01, 5.49, 5.68, 5.79, 5.9, 6.28, 6.44, 6.55, 6.65, 6.76, 7.29,
-            7.47, 8.06, 8.2, 8.7, 8.76, 8.91, 9.87, 9.94, 10.09, 10.34, 10.58,
-            10.7, 11.05, 11.39, 11.49, 11.66, 11.75, 12.56, 13.34, 13.41, 13.64,
-            13.7, 13.86, 14.46, 14.62, 14.7, 14.87
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:37257",
-      "clip": "testigo-cansado-carrera",
-      "startsAtSeconds": 7228,
-      "loudness": "5698899888878835756557778997778767895799766798998688888883379969998696147996979998998368969887578877767589897110779970748684798888989965887886687986788788888838875175169898687489978998788989979678533789888879999788789668885515287898778887777653110",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "text": "«Testigo de cargo» es británica, claro, el perfil del sistema de juicios es británico, y me gusta mucho porque sale Charles Laughton de abogado. Y vi esa y luego a continuación vi la de que hace de juez, la de «El proceso Paradine».",
-          "starts": [
-            0.02, 0.29, 0.37, 1.74, 2.36, 2.86, 3.08, 3.29, 3.77, 4.13, 4.6,
-            4.89, 5.28, 5.35, 5.95, 6.03, 6.13, 6.35, 6.59, 7.17, 7.74, 8.64,
-            9.55, 10.43, 11.2, 11.34, 11.99, 12.38, 12.46, 12.58, 12.64, 13.18,
-            13.57, 13.89, 14.09, 14.15, 14.38, 14.45, 14.73, 14.88, 15.43,
-            15.63, 16.46
+            0.02, 0.14, 0.22, 0.8, 1.39, 1.97, 2.34, 2.5, 2.87, 3.99, 4.34,
+            4.47, 4.76, 4.84, 6.14, 6.4, 6.59, 7.03, 7.09, 7.23, 8.14, 8.23,
+            8.46, 10.1, 10.2, 10.36, 10.61, 11.12, 11.27, 11.41, 11.69, 11.92,
+            12.03, 13.21, 13.31, 14.35, 14.54, 14.64, 14.79
           ]
         },
         {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "Me fascinaba haberla visto. Además la vi el mismo día, seguidas. Una la vi de abogado y otra de juez. Digo: «Mira, qué carrera ha hecho».",
+          "host": null,
+          "text": "Como Tim Robbins.",
+          "starts": [15.21, 15.63, 15.69]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Efectivamente, con Pena de muerte. Porque si no, estás haciendo una película sobre alguien inocente a quien van a condenar a muerte.",
           "starts": [
-            17.28, 17.37, 17.99, 18.21, 18.38, 18.58, 18.7, 18.83, 18.89, 19.14,
-            19.33, 19.91, 20.09, 20.23, 20.4, 20.56, 20.86, 20.92, 21.08, 21.15,
-            21.36, 21.52, 21.75, 21.86, 22.15, 22.21
+            15.76, 15.82, 15.88, 15.94, 16.01, 16.07, 16.29, 16.44, 20.58,
+            20.93, 21.27, 21.42, 22.17, 22.95, 23.4, 24.37, 24.46, 24.7, 24.81,
+            24.88, 25.2, 25.29
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "La vida de David Gale, con Kevin Spacey. O Furia, ¿no?, de Fritz Lang.",
+          "starts": [
+            26.11, 26.25, 26.46, 26.55, 26.88, 27.12, 27.29, 27.53, 28.09,
+            28.64, 29.05, 29.41, 29.77, 30.13
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Efectivamente. Quizás fue Fritz Lang, fíjate, y por eso hizo Furia, no fue Mankiewicz. Puede ser, porque de repente me acabas de llevar a la Filmoteca de Salamanca. Pero en fin, da igual, porque lo que importa no es quién lo dijo, sino el concepto. Resulta mucho más honesto hacer la película de un abogado racista, porque vive en el sur y es lo que constituye su naturaleza, su formación y su educación, y sin embargo tener que defender aquello que cree que es justo por encima de sus prejuicios. Eso es lo honesto, porque todo lo demás es simplemente confortabilidad y ahí ya no se produce el dilema moral. Y si tiene un fuerte, precisamente, el género de los juicios, es que puede establecer, en un terreno de juego casi deportivo, dilemas morales complejos en pugna.",
+          "starts": [
+            30.49, 32.42, 32.64, 32.85, 33.05, 33.26, 34.37, 34.45, 34.57,
+            34.71, 34.87, 35.21, 35.55, 35.97, 36.4, 36.6, 36.77, 36.84, 36.9,
+            37.09, 37.18, 37.47, 37.54, 37.87, 38.46, 39.2, 39.71, 39.77, 40.83,
+            40.93, 40.99, 41.33, 41.4, 41.61, 41.79, 41.85, 41.91, 42.15, 42.22,
+            42.3, 42.44, 42.55, 42.72, 42.96, 43.02, 44.19, 44.64, 44.91, 45.44,
+            45.98, 46.19, 46.33, 47.15, 47.24, 47.56, 48.2, 49.18, 49.66, 49.85,
+            49.96, 50.07, 50.45, 50.61, 50.72, 50.82, 50.93, 51.46, 51.64,
+            52.23, 52.37, 52.87, 52.93, 53.08, 54.04, 54.11, 54.26, 54.51,
+            54.75, 54.87, 55.22, 55.56, 55.66, 55.83, 55.92, 56.73, 57.51,
+            57.58, 57.81, 57.87, 58.03, 58.63, 58.79, 58.87, 59.04, 59.83,
+            60.03, 60.22, 60.34, 60.7, 60.76, 61.18, 62.19, 62.31, 62.41, 62.54,
+            62.63, 62.75, 62.98, 63.05, 63.31, 63.63, 63.7, 63.9, 64.08, 64.21,
+            65.12, 66.17, 66.33, 66.7, 66.76, 66.89, 67.98, 68.11, 68.22, 68.65,
+            69.43, 69.55, 69.67, 70.07, 70.16, 70.65, 70.88, 71.89, 72.57,
+            73.13, 73.63, 73.76
           ]
         }
       ]
     },
     {
       "title": "movie:1592",
-      "context": "Sobre la jueza.",
-      "clip": "primal-rodrigo-jueza",
-      "startsAtSeconds": 7362,
-      "loudness": "5879998950796979868774787587678877874788958988757878779997200004899879989724878898320110698969989699886277778874000302",
+      "context": "La jueza de Primal Fear y su autoridad sin ego",
+      "clip": "primal-fear-7305-7377",
+      "startsAtSeconds": 7304,
+      "loudness": "88899530483068877420000597789988717884989620000000098860000089687688886730779988684898857478664320008999987798976840000000798779688789877665100000079887888578879697677668875777778767635554000000789977997888876798720000079100088987430078755876777400076898757678778887677678600000056877653000000042988888668889576782356589767756578787788665664111100089699397971000699779667654100000779997998888985000099388899987778766866868998500000799984688999996378877775677664466500000058979799878998878668976677860088416998799598875600057630177655510012643307997840000088799878642016985689787776889788108787795775667771846786777637878588876677883898850000059888889884077689953001009897998979998836757897600043687544768740259776677665300877320",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Consigue mantener un control absoluto sobre lo que escucha, sobre lo que no, sobre lo que es tolerable, sobre lo que no es tolerable, sin levantar la voz jamás y a la vez con un sentido de la autoridad",
+          "text": "Ese personaje es maravilloso, porque consigue mantener la autoridad con cuatro elementos y con una ausencia de ego absoluta. Y eso es muy bonito, porque eso es una cosa que no sería posible seguramente en un hombre. Luego, cada hombre y cada mujer son de su padre y de su madre, y no hay visiones comunes. Pero digamos que poniendo la cámara arriba, hay pecados que son principalmente masculinos y pecados que son principalmente femeninos, y esa actuación que está teniendo esa mujer, es un personaje, pero representa cosas que todos reconocemos, en ese juicio sería casi imposible en un hombre. Porque un hombre siempre impondría una parte de vanidad, ya no diré ni siquiera de egocentrismo necesariamente, pero una parte de control y de imponer su propia personalidad.",
           "starts": [
-            0.02, 0.44, 1.04, 1.22, 1.6, 2.11, 2.33, 2.41, 2.49, 2.88, 3.08,
-            3.19, 3.31, 3.65, 3.87, 3.97, 4.06, 4.15, 4.71, 4.92, 5.03, 5.13,
-            5.21, 5.28, 6.31, 6.6, 7.03, 7.19, 7.83, 8.84, 8.91, 8.97, 9.09,
-            9.22, 9.39, 9.48, 9.98, 10.06, 10.39
+            0.02, 0.18, 0.88, 1.25, 2.37, 2.53, 2.88, 3.45, 3.58, 5.08, 6.05,
+            6.57, 7.45, 7.53, 7.68, 7.91, 8.4, 8.49, 8.76, 9.99, 10.06, 10.15,
+            10.22, 10.35, 10.67, 10.84, 10.95, 11.04, 11.12, 12.25, 12.36,
+            12.54, 12.79, 13.1, 13.57, 13.64, 13.78, 14.75, 14.95, 15.23, 15.58,
+            15.64, 15.79, 16.08, 16.26, 16.32, 16.43, 16.62, 16.7, 16.77, 16.89,
+            17.28, 17.45, 17.76, 17.98, 18.31, 19.42, 19.59, 19.84, 19.93,
+            20.16, 20.26, 20.84, 21.7, 22.56, 23.36, 23.44, 23.6, 24.91, 25.6,
+            25.67, 26.09, 26.19, 26.41, 27.98, 29.58, 29.68, 29.81, 30.25,
+            30.32, 30.46, 30.77, 30.94, 31.47, 31.57, 31.65, 32.15, 32.45,
+            32.94, 33.17, 33.26, 33.52, 34.8, 34.94, 35.3, 36.16, 36.5, 36.74,
+            37.04, 37.14, 37.25, 38.04, 38.24, 38.31, 38.48, 38.8, 39.91, 40.1,
+            40.53, 40.9, 43.16, 43.25, 43.36, 43.53, 43.61, 44.04, 44.7, 45.34,
+            47.17, 47.37, 47.44, 47.78, 47.86, 48.36, 48.44, 48.51, 48.82,
+            48.95, 49.22
           ]
         },
         {
+          "host": "juan-gomez-jurado",
+          "text": "¿Una parte de qué has dicho?",
+          "starts": [50.15, 50.79, 51.11, 51.21, 51.49, 51.64]
+        },
+        {
           "host": "rodrigo-cortes",
-          "text": "absoluto.",
-          "starts": [11.12]
+          "main": true,
+          "text": "Y ella consigue mantener, igual es en la película, pero consigue mantener un control absoluto sobre lo que escucha, sobre lo que no, sobre lo que es tolerable, sobre lo que no es tolerable, sin levantar la voz jamás y a la vez con un sentido de la autoridad absoluto, y me gusta mucho cada vez que lo veo.",
+          "starts": [
+            54.45, 54.63, 55.51, 55.97, 56.78, 57.05, 57.15, 57.21, 57.3, 57.72,
+            57.87, 58.29, 58.89, 59.07, 59.45, 59.96, 60.18, 60.26, 60.34,
+            60.73, 60.93, 61.04, 61.16, 61.5, 61.72, 61.82, 61.91, 62.0, 62.56,
+            62.77, 62.88, 62.98, 63.06, 63.13, 64.16, 64.45, 64.88, 65.04,
+            65.68, 66.69, 66.76, 66.82, 66.94, 67.07, 67.24, 67.33, 67.83,
+            67.91, 68.24, 69.15, 70.06, 70.17, 70.92, 71.18, 71.41, 71.49,
+            71.58, 71.67, 71.82
+          ]
         }
       ]
     }

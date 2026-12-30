@@ -4,1629 +4,739 @@
   "quotes": [
     {
       "title": "movie:62",
-      "clip": "odisea-juan-siete",
-      "startsAtSeconds": 649,
-      "loudness": "999888996874868888698276888777885688898887897178378877758944997889887794699867889987797500099999987651016541",
+      "context": "Por qué Kubrick dejó abierta la interpretación de 2001 y qué es el monolito",
+      "clip": "2001-a-space-odyssey-720-798",
+      "startsAtSeconds": 720,
+      "loudness": "8852678664778888887787887788799788978987888778970073899977872000378887655558999988868986258878774133200797879988798797778644488888998558973100108899988988776799848488687768972056200049778598988579988775767973112210099799767799687982000049887778889888675889769887777567898623000069678787888988599888688877777676567989997887972002100997599860756897878983777756799888785775738888598430664778788799897751210699887888787789884058688775435645658999887777767689488511232068778788997788888787777648998856998601211006899998886888799777514764851100899825698988478968868777798986678958677698888777779873121099687896887888698751006888888886888768867888888720011079999979776438776887778770110589983986178658897787178967768898501008984888878868688877788766886982000098867898878888759631002100",
       "lines": [
         {
-          "host": "juan-gomez-jurado",
+          "host": "rodrigo-cortes",
           "main": true,
-          "text": "Hoy vamos a hablar de el simio gigante, el simio inteligente, el mono compañero, la estrella chimpancé, el mono diabólico, el mono de dibujitos y el gran simio noble.",
+          "text": "Bueno, no nos vamos a poner a hablar ahora de la simbología de 2001, entre otras razones porque Kubrick no la impone. Podríamos dedicar un programa entero a 2001. Pero tendemos a pensar que no nos estamos enterando de lo que sucede y que alguien nos debería dar un libro de instrucciones, que es la novela. Lo cierto es que la novela no es previa, sino que es posterior, y es una decisión de Kubrick que la comunicación de la película con el espectador sea sensorial. Y efectivamente tiene un alcance filosófico, pero plenamente interpretable y abierto. Y aunque acudimos a la novela que posteriormente hizo Arthur C. Clarke para poner negro sobre blanco toda esa cosmogonía creada, y solemos recurrir a ella para llamar Moonwatcher a este primer mono inteligente asesino, en realidad la interpretación, insisto, es la de cada cual. Pero sí, digamos que este monolito es una especie de baliza que no solamente va certificando los sucesivos pasos evolutivos del ser humano y lanzando una señal al cosmos conforme se van alcanzando, sino que sentimos que es responsable de una forma de inteligencia que permite dar un salto evolutivo a una especie.",
           "starts": [
-            0.02, 0.2, 0.46, 0.53, 0.91, 1.17, 1.29, 1.55, 2.19, 2.29, 2.53,
-            3.34, 3.51, 3.85, 4.61, 4.75, 5.19, 5.97, 6.21, 6.54, 7.25, 7.58,
-            8.05, 8.13, 9.11, 9.21, 9.33, 9.5, 9.79
+            0.02, 0.38, 0.52, 0.69, 0.86, 0.92, 1.12, 1.18, 1.38, 2.25, 2.32,
+            2.44, 2.97, 3.04, 3.46, 3.6, 3.85, 4.29, 4.87, 5.44, 5.53, 5.6,
+            7.46, 7.78, 7.97, 8.05, 8.29, 8.96, 9.09, 10.37, 10.53, 11.08,
+            11.15, 11.76, 11.89, 11.99, 12.33, 12.72, 13.06, 13.12, 13.22,
+            13.31, 14.47, 14.55, 14.66, 14.85, 14.99, 15.26, 15.36, 15.76,
+            16.01, 16.07, 16.6, 16.74, 16.87, 16.98, 18.35, 18.46, 18.68, 18.74,
+            18.82, 18.89, 19.15, 19.25, 19.36, 19.74, 19.98, 20.06, 20.12,
+            21.51, 21.66, 21.79, 21.96, 22.41, 22.62, 23.6, 23.75, 23.85, 24.38,
+            24.45, 24.52, 24.78, 24.9, 24.97, 25.66, 26.35, 27.87, 27.97, 28.32,
+            28.67, 28.88, 29.55, 30.19, 30.37, 30.85, 31.67, 31.79, 33.12,
+            33.22, 33.99, 34.57, 34.63, 34.73, 35.22, 35.34, 36.49, 36.78,
+            37.12, 37.68, 38.23, 38.4, 38.77, 39.14, 39.45, 40.35, 40.56, 40.8,
+            41.47, 42.28, 42.38, 43.2, 43.7, 43.83, 44.24, 44.43, 44.91, 46.46,
+            46.58, 46.88, 47.49, 48.06, 48.64, 50.77, 50.86, 51.13, 51.19,
+            51.81, 52.12, 52.18, 52.34, 52.87, 53.15, 53.84, 54.31, 54.71,
+            55.04, 55.13, 55.38, 55.82, 55.93, 56.05, 56.46, 56.93, 57.42,
+            57.55, 57.66, 58.18, 58.27, 59.6, 59.84, 60.38, 60.71, 62.01, 62.67,
+            62.86, 63.31, 63.39, 63.91, 64.71, 65.51, 65.61, 66.25, 66.61,
+            66.73, 66.83, 67.94, 68.38, 68.88, 69.7, 69.82, 70.14, 71.7, 71.8,
+            71.98, 72.41, 72.48, 73.24, 73.35, 73.76, 73.89, 74.07, 75.21,
+            75.97, 76.06, 76.63
           ]
         }
       ]
     },
     {
       "title": "movie:62",
-      "clip": "odisea-juan-monolito",
-      "startsAtSeconds": 699,
-      "loudness": "558999788647967778567899406888988899988788952000000",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "En pro de los que nos escucháis, que sabéis muchísimo inglés: monolito en inglés es «monkey lito».",
-          "starts": [
-            0.02, 0.15, 0.39, 0.48, 0.67, 0.79, 0.94, 1.35, 1.45, 1.69, 2.09,
-            2.7, 3.18, 3.26, 3.61, 3.72, 4.04
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:62",
-      "clip": "odisea-rodrigo-instrucciones",
-      "startsAtSeconds": 735,
-      "loudness": "899889877748987587858776699510651000895788989872899786774789621222103998995687984979610001888777788898883768897888877575678982220000761",
+      "context": "La mirada pesimista de Kubrick sobre el primer mono que usa un hueso como arma",
+      "clip": "2001-a-space-odyssey-800-869",
+      "startsAtSeconds": 799,
+      "loudness": "787588872087699987688879798781757688886887789785001224249976789957398858877658661098820001209999675478667565458976877122109778968874008867769886211108877998589987200028759896424389888757874589887797981000000089998778888788810888777765467898885307788669987442789888888998857666276354003110999998750088888879877886400001000687989888788898787857881625878760666777887577849793966157658778886852208767698777774006887998879777887788877739413158637689730699889796563000028976779967889828688754005989982177683888587756777689982399768411006377748998869786083887788767888768982004676988798788788878788777888766799865749751000024377779973278676778888768789777688888786877997655555678854677540107788887899874223000",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Alguien nos debería dar un libro de instrucciones, que es la novela. Lo cierto es que la novela no es previa, sino que es posterior, y es una decisión de Kubrick que la comunicación de la película con el espectador sea sensorial.",
+          "text": "Alguien toca este monolito, un mono, vamos a decirlo así, toca el monolito y se le confiere una forma de inteligencia. ¿Y para qué la usa? Pues para lo que se usa la inteligencia, que es para sacar ventaja, para sacar provecho. Alguien decide que este hueso, que en principio sirve para el cocido como mucho, podría golpear el cráneo de los monos de enfrente, del otro lado del lago, y convertirse en un arma. Lo cual también define una mirada más bien pesimista sobre el género humano por parte de Kubrick, que es: cuando tienes inteligencia, te conviertes en un asesino y puedes encontrar maneras de someter a tus competidores. Pero se avanza. Claro, a partir de ahí acaba el mono y empieza el hombre.",
           "starts": [
-            0.02, 0.21, 0.35, 0.62, 0.72, 1.12, 1.37, 1.43, 1.96, 2.1, 2.23,
-            2.34, 3.71, 3.82, 4.04, 4.1, 4.18, 4.25, 4.51, 4.61, 4.72, 5.1,
-            5.34, 5.42, 5.48, 6.87, 7.02, 7.15, 7.32, 7.77, 7.98, 8.96, 9.11,
-            9.21, 9.74, 9.81, 9.88, 10.14, 10.26, 10.33, 11.02, 11.71
+            0.02, 0.43, 1.04, 1.83, 2.46, 2.6, 2.98, 3.18, 3.24, 3.53, 3.8,
+            4.09, 4.16, 5.58, 5.9, 6.22, 6.41, 6.86, 7.01, 7.28, 7.34, 8.18,
+            8.26, 9.17, 9.3, 9.42, 9.78, 9.95, 10.16, 10.25, 10.35, 10.46,
+            10.64, 10.71, 11.36, 11.49, 12.17, 12.32, 12.59, 13.49, 13.64,
+            13.94, 14.91, 15.17, 15.49, 15.58, 15.81, 16.64, 16.75, 16.85,
+            17.75, 18.06, 18.55, 18.86, 19.3, 19.54, 21.46, 21.77, 22.11, 22.5,
+            22.99, 23.06, 23.55, 24.68, 24.87, 25.92, 26.04, 26.27, 26.59,
+            26.75, 29.84, 29.97, 30.51, 30.59, 30.86, 32.37, 32.52, 32.69,
+            32.93, 33.16, 33.28, 33.55, 33.72, 33.87, 34.72, 35.43, 35.56,
+            35.83, 36.18, 36.32, 36.63, 36.71, 37.1, 37.24, 37.62, 37.91, 38.2,
+            39.21, 39.28, 39.87, 39.98, 40.76, 41.41, 41.49, 41.78, 42.16,
+            42.63, 42.7, 43.67, 43.76, 43.94, 44.76, 44.99, 45.11, 46.39, 46.55,
+            46.63, 46.96, 47.03, 47.17, 47.43, 47.5, 47.91, 47.97, 48.21, 48.28
           ]
-        }
-      ]
-    },
-    {
-      "title": "movie:62",
-      "clip": "odisea-juan-gentuza",
-      "startsAtSeconds": 854,
-      "loudness": "88788599778889878995100785998798889788888878887798776399974759681000000",
-      "lines": [
+        },
         {
           "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "¿Qué clase de categoría moral, qué fibra moral tenían los monos del otro lado del lago? Porque a lo mejor eran gentuza.",
+          "text": "Claro, no nos podemos fijar solo en lo malo. ¿Sabemos acaso qué clase de categoría moral, qué fibra moral tenían los monos del otro lado del lago? Porque a lo mejor eran gentuza.",
           "starts": [
-            0.02, 0.15, 0.71, 0.82, 1.4, 2.38, 2.51, 2.85, 3.15, 3.44, 3.6,
-            4.04, 4.14, 4.32, 4.52, 4.65, 4.9, 5.09, 5.15, 5.21, 5.51, 5.81
+            48.9, 50.17, 50.29, 50.45, 50.71, 50.95, 51.23, 51.31, 51.4, 53.51,
+            54.05, 54.68, 54.81, 55.37, 55.48, 56.06, 57.04, 57.17, 57.51,
+            57.81, 58.1, 58.26, 58.7, 58.8, 58.98, 59.18, 59.31, 59.56, 59.75,
+            59.81, 59.87, 60.17, 60.47
           ]
-        }
-      ]
-    },
-    {
-      "title": "movie:62",
-      "clip": "odisea-juan-nutria",
-      "startsAtSeconds": 890,
-      "loudness": "89996987588878700666876776998464788885788350067530899857978858878899878668769766766722187457799998278896777866889321886678767788994120987799710087789937760777829985997678577668988988787530002330",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Una nutria ya abre conchas con una piedra encima de su panza. Las águilas cogen una tortuga y la tiran contra una roca. Quiero decir que las herramientas no nos las inventamos nosotros. Lo que hemos hecho nosotros, y muy bien, es usarlas para evitar todo tipo de competencia. Por ejemplo, los monos de enfrente.",
-          "starts": [
-            0.02, 0.24, 0.92, 1.15, 1.92, 2.26, 2.4, 2.52, 2.98, 3.48, 3.69,
-            3.86, 4.53, 5.01, 5.47, 6.12, 6.35, 6.73, 6.79, 6.91, 7.16, 7.38,
-            7.54, 7.88, 8.04, 8.26, 8.71, 9.0, 9.9, 10.06, 10.22, 10.4, 10.88,
-            11.61, 11.77, 11.94, 12.27, 12.5, 13.39, 13.52, 13.8, 14.39, 14.54,
-            15.13, 15.52, 15.99, 16.2, 16.49, 16.57, 17.21, 17.33, 17.64, 17.82,
-            18.15, 18.21
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:62",
-      "clip": "odisea-rodrigo-formas",
-      "startsAtSeconds": 948,
-      "loudness": "899868876679877889886178789742201089889767898579899978850899416767889988888767775785988823331007863",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Hay muchas formas de hacer que un mono cobre vida. La más simple y directa es pidiéndole a un mono que se ponga delante de cámara.",
-          "starts": [
-            0.02, 0.13, 0.48, 0.85, 0.91, 1.07, 1.21, 1.63, 2.24, 2.55, 3.45,
-            4.03, 4.58, 4.97, 5.03, 5.7, 6.5, 6.92, 6.98, 7.13, 7.39, 7.49, 7.6,
-            7.86, 8.18, 8.33
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:62",
-      "clip": "odisea-juan-gemora",
-      "startsAtSeconds": 1120,
-      "loudness": "8978888879769835988876077776788898687757689998210776778889868787367887478777738798777848896521079699877892013510876440",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Él se presenta en el set de rodaje con el traje de mono y dicen: esto no sabemos si le va a caber al actor que teníamos pensado. Y Charles Gemora dice: pues ya me lo pongo yo.",
-          "starts": [
-            0.02, 0.22, 0.44, 2.3, 2.5, 2.77, 3.03, 3.12, 3.59, 3.76, 3.87,
-            4.18, 4.25, 4.9, 4.97, 5.25, 5.51, 5.6, 5.91, 6.07, 6.16, 6.46,
-            6.56, 6.84, 6.96, 7.28, 7.39, 7.75, 8.29, 8.36, 8.63, 8.97, 9.54,
-            9.8, 9.91, 10.0, 10.09, 10.36
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:62",
-      "context": "Sobre Charles Gemora",
-      "clip": "odisea-juan-record",
-      "startsAtSeconds": 1176,
-      "loudness": "886998995986897698997986740099878989941056999878779977696989887888868788887899699686678887788886888878678988499512376776",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "No tiene ningún Óscar, pero lo que tiene es el récord. O sea, no solo es la persona que más trajes de mono ha creado en la historia, sino que también es la persona que más trajes de mono se ha enfundado en la historia.",
-          "starts": [
-            0.02, 0.23, 0.46, 0.81, 1.17, 1.32, 1.43, 1.54, 1.9, 2.81, 3.19,
-            5.33, 5.4, 5.66, 5.79, 5.96, 6.05, 6.16, 6.45, 6.54, 6.78, 7.07,
-            7.14, 7.38, 7.45, 7.66, 7.72, 7.78, 8.1, 8.32, 8.41, 8.65, 8.73,
-            8.84, 9.19, 9.3, 9.51, 9.79, 9.86, 10.07, 10.25, 10.44, 10.62,
-            10.69, 10.76
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:10730",
-      "context": "Sobre Merian C. Cooper",
-      "clip": "kong-rodrigo-cooper",
-      "startsAtSeconds": 1401,
-      "loudness": "68967717888408788785887128759978587886166679989883217624557898776869888499698750222108999868679887698676677578751108988987871011079986778978648765995420578564",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Él quería capturar esa fascinación aventurera que él conocía también, la de ir a lugares ignotos, a islas más o menos vírgenes, por lo menos para el hombre blanco. Y reflejarlo en una película de aventuras.",
-          "starts": [
-            0.02, 0.09, 0.33, 1.33, 1.55, 2.47, 3.04, 3.16, 3.23, 3.92, 4.39,
-            4.53, 4.6, 4.73, 6.01, 6.34, 6.89, 7.23, 9.34, 9.56, 9.62, 9.9,
-            10.39, 10.5, 10.56, 10.77, 11.51, 11.64, 11.89, 12.97, 13.23, 13.76,
-            13.83, 14.01, 14.32, 14.38
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:10730",
-      "context": "Sobre Merian C. Cooper",
-      "clip": "kong-rodrigo-aviones",
-      "startsAtSeconds": 1418,
-      "loudness": "77679779888998750000067669978857765998998497973000008789867619975668767888874569988600778872898687878872004321179995756556999762231269946886977897998774677678877687896775646678997768877986797577664",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Al escuchar el sonido de un avión, mira hacia arriba y él dice que, por alguna razón, imaginó un gran simio en la cima combatiendo aviones. Bien, sea así o no, tuviera esa epifanía o no, lo cierto es que la idea se le tiene que ocurrir a alguien, y se le ocurrió a él.",
-          "starts": [
-            0.02, 0.1, 0.45, 0.53, 0.82, 0.88, 0.98, 2.12, 2.26, 2.41, 3.83,
-            3.89, 4.0, 4.28, 5.18, 5.29, 5.59, 6.11, 7.01, 7.21, 7.7, 8.61,
-            8.86, 9.08, 9.51, 12.22, 13.33, 13.59, 13.84, 14.11, 14.2, 14.52,
-            14.85, 15.18, 15.5, 15.58, 15.75, 15.85, 16.11, 16.17, 16.28, 16.35,
-            16.67, 16.81, 16.89, 17.09, 17.15, 17.42, 17.54, 17.95, 18.01,
-            18.13, 18.22, 18.79, 18.9
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:10730",
-      "clip": "kong-rodrigo-victima",
-      "startsAtSeconds": 1702,
-      "loudness": "78999986788684767977658997689896100056789977496878787775889788889848977876669889821008879929875679788699776788879786936688788867898610868798387986894878859987678778887878899875767652540",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Hay un monstruo malvado, horrible, terrible, que quieres que maten y que alejen de ti, que de repente se convierte en la víctima, se convierte en el bueno, y lo que piensas es: por favor, salvad a King Kong, dejad a King Kong en paz, King Kong es bueno, no le deis vuestros aviones.",
-          "starts": [
-            0.02, 0.23, 0.82, 1.37, 2.03, 2.54, 4.27, 4.52, 4.68, 4.79, 5.37,
-            5.5, 5.73, 6.17, 6.25, 6.68, 6.84, 6.93, 7.27, 7.39, 8.49, 8.65,
-            8.8, 9.41, 9.53, 9.91, 9.98, 10.17, 10.73, 10.87, 10.98, 11.09,
-            11.59, 11.74, 11.86, 12.17, 12.5, 12.56, 12.79, 13.44, 13.95, 14.04,
-            14.21, 14.4, 14.55, 14.86, 15.05, 15.23, 15.39, 15.85, 16.32, 16.52,
-            16.67, 16.99
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:10730",
-      "clip": "kong-arturo-icono",
-      "startsAtSeconds": 1745,
-      "loudness": "5689898888767996553666675999533288986555668987778878749832169786988768887358879999687769982116778863665675987888889955688688897287721298888887787868966642763",
-      "lines": [
+        },
         {
           "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "Ha creado un icono visual, el de King Kong encima del Empire State luchando contra los biplanos, que ya es imagen del cine. Probablemente pueda resumir el cine de una manera única.",
+          "text": "Bueno, eran monos, ellos no habían tocado el monolito, con lo cual no eran ni buenos ni malos. Eran animales, no sé si tienen categoría moral, ¿no?",
           "starts": [
-            0.02, 0.09, 0.48, 0.61, 1.0, 3.2, 3.41, 4.0, 4.18, 4.46, 4.82, 4.92,
-            5.25, 6.12, 6.67, 7.0, 8.18, 9.35, 9.46, 9.75, 10.01, 10.4, 10.51,
-            10.76, 11.27, 11.89, 12.49, 12.66, 13.39, 13.46, 13.63, 14.71
+            61.88, 62.09, 62.32, 63.32, 63.62, 63.72, 63.94, 64.15, 64.22,
+            64.67, 64.78, 64.87, 65.06, 65.18, 65.44, 65.63, 65.92, 66.01,
+            66.24, 66.74, 67.17, 67.26, 67.41, 67.58, 68.34, 68.91, 69.34
           ]
         }
       ]
     },
     {
       "title": "movie:10730",
-      "clip": "kong-juan-tactil",
-      "startsAtSeconds": 1841,
-      "loudness": "89698879998875688998700098875212988648999520368554999887498798878536988788893217588689998976896445400",
+      "context": "Cómo se le ocurrió a Merian C. Cooper la idea de King Kong",
+      "clip": "king-kong-1363-1438",
+      "startsAtSeconds": 1362,
+      "loudness": "888788979620686777311007999887884727777766866887776873988858648987676898676658778868798861121120999478869988887758768962000007779977968786451887998877788897877718667988885885122027869877659999773777766515198858989788888597875886888748798668864000312423399987356758786546887102988979888877869620000006487889999888888877767665679668788887768484106867788775401949676679523544420899968998987983825888615888686788407768987777386136678988885127633556899866788988779798863122207999977769887789577577668763017988898584011009988758987757866797521078789987766789961121085689689889998630000466689988768567988988878861000068798677559865778758888762689987504778862988776868861034221099985656448998652311579756976968888987774677678577687887766536679995778678886885766650",
       "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "text": "Cooper es el que idea esta historia. No diré que de una forma autobiográfica, porque obviamente él no refiere los días en que conoció a un gorila gigante, pero sí fue un gran aventurero que viajó por todo el mundo a bordo de barcos conradianos y se metió en selvas y filmó...",
+          "starts": [
+            0.02, 0.29, 0.43, 0.5, 0.6, 1.2, 1.38, 2.32, 2.49, 2.66, 2.76, 2.82,
+            2.94, 3.28, 4.31, 4.56, 5.38, 5.56, 5.95, 6.66, 6.92, 7.24, 7.32,
+            7.42, 7.78, 7.84, 7.91, 8.25, 9.59, 9.99, 10.26, 10.44, 10.59,
+            11.25, 12.72, 13.21, 13.52, 14.11, 14.29, 14.36, 14.89, 15.0, 15.38,
+            15.53, 16.02, 17.09, 17.86, 18.02, 18.38, 18.64, 19.33, 19.4
+          ]
+        },
         {
           "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "El hecho de mover a un monete con unos hilos y unas tuercas y unos engranajes, y que lo sientas como real.",
+          "text": "A fieras y... ¡Ah, conradianos de Conrad! Estaba pensando yo, ¿quiénes son los radianos?",
           "starts": [
-            0.02, 0.13, 0.39, 0.46, 0.81, 0.91, 1.66, 2.37, 4.45, 4.96, 5.32,
-            5.38, 5.6, 6.76, 6.82, 6.99, 7.93, 8.03, 8.16, 8.32, 8.8, 9.07
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:10730",
-      "clip": "kong-rodrigo-cartel",
-      "startsAtSeconds": 1874,
-      "loudness": "69899495879683987798869888867884889975678500210089999998877467763302200976640",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Sentir una fascinación profunda por un cartel que había en la entrada del cine, que era de «King Kong», y quedarme mirando ese monstruo.",
-          "starts": [
-            0.02, 0.36, 0.47, 1.13, 1.69, 1.84, 1.97, 2.36, 2.45, 2.56, 2.63,
-            2.69, 3.0, 3.13, 3.36, 3.44, 3.55, 3.63, 3.92, 4.79, 4.87, 5.22,
-            5.61, 6.2
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:10730",
-      "clip": "kong-juan-estuche",
-      "startsAtSeconds": 1976,
-      "loudness": "7879885598898899688854886089981106988878279888964998735677698998587676553320",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Viendo no «King Kong», sino «Tiburón», me tocó un estuche Pelikan amarillo. Y esto es lo que os quería contar.",
-          "starts": [
-            0.79, 1.27, 1.61, 1.67, 2.13, 2.58, 3.35, 3.55, 3.76, 3.89, 4.38,
-            4.87, 5.87, 5.98, 6.14, 6.2, 6.28, 6.35, 6.43, 6.66
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:10730",
-      "clip": "kong-rodrigo-finales",
-      "startsAtSeconds": 2068,
-      "loudness": "7498986868987657773311110088789865555400048889888711057997877758867778685677321896432012205867899579983100487563887332498444",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "La fuerza de la tragedia de King Kong es impagable. Eso demuestra que no es verdad que reaccionemos solamente a los finales felices. Reaccionamos a los finales satisfactorios.",
-          "starts": [
-            0.02, 0.13, 0.46, 0.53, 0.63, 1.2, 1.87, 2.55, 3.22, 3.35, 4.17,
-            4.38, 4.76, 5.36, 5.66, 5.8, 6.28, 6.37, 6.81, 7.13, 7.19, 7.29,
-            7.85, 9.08, 9.6, 9.66, 9.77, 10.59
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:10730",
-      "clip": "kong-rodrigo-planta",
-      "startsAtSeconds": 2430,
-      "loudness": "599888888998687763088967532165200997998893558200000006999817299647599499518788748656887678710275106788888789866942762103650",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Estaban pensando en hacer una nueva versión de «La tienda de los horrores». Y recuerdo que le pregunté por qué. Dice: no, es que ahora se puede hacer la planta mejor, porque se puede hacer digital.",
-          "starts": [
-            0.02, 0.26, 0.49, 0.57, 0.71, 0.82, 1.09, 1.45, 1.53, 1.91, 2.08,
-            2.14, 2.3, 3.34, 3.48, 3.75, 3.83, 3.91, 4.21, 4.32, 5.38, 5.59,
-            5.89, 6.01, 6.15, 6.41, 6.62, 6.86, 7.41, 7.51, 7.81, 8.11, 8.23,
-            8.34, 8.44, 8.66
+            20.31, 20.41, 20.81, 20.91, 21.13, 21.81, 21.9, 22.36, 22.58, 22.92,
+            23.07, 23.46, 23.61, 23.74
           ]
         },
         {
           "host": "rodrigo-cortes",
-          "text": "Es como: no, no se puede hacer mejor.",
-          "starts": [9.88, 9.98, 10.22, 10.41, 10.53, 10.65, 10.77, 10.92]
-        }
-      ]
-    },
-    {
-      "title": "movie:10730",
-      "clip": "kong-juan-papa",
-      "startsAtSeconds": 2307,
-      "loudness": "89989887885488768769889940532210000085899988748689867886008879877981000389888778987687530785898548750000098999388850001986867532677754",
-      "lines": [
+          "text": "De Conrad, de Conrad.",
+          "starts": [25.34, 25.48, 25.98, 26.05]
+        },
         {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Me imagino esas conversaciones de: papá, papá, este gorila que hemos conocido en la selva, ¿qué te parecería si nos lo trajéramos a la civilización? Y el padre diciendo: claro que sí, cariño.",
+          "host": null,
+          "text": "¿Conradescos no te parece mejor? A falta de bocina, podemos decir conradescos.",
           "starts": [
-            0.02, 0.12, 0.5, 0.71, 1.59, 1.67, 2.01, 3.65, 3.89, 4.25, 4.34,
-            4.54, 4.99, 5.08, 5.17, 5.82, 5.93, 6.04, 7.13, 7.33, 7.54, 7.69,
-            8.39, 9.02, 9.15, 10.51, 10.59, 10.66, 10.99, 11.86, 12.08, 12.18,
-            12.3
+            27.16, 28.28, 28.39, 28.5, 28.82, 29.94, 30.02, 30.45, 31.04, 31.45,
+            31.77, 32.43
           ]
-        }
-      ]
-    },
-    {
-      "title": "movie:10730",
-      "clip": "kong-arturo-efectos",
-      "startsAtSeconds": 2407,
-      "loudness": "78986898888999986276898588883585899776688779994210889748876999677989778488831129996699776777887620",
-      "lines": [
+        },
         {
           "host": "arturo-gonzalez-campos",
+          "text": "Conradeños, bueno, sí. Pero es de Conrad.",
+          "starts": [33.1, 33.76, 33.9, 34.4, 34.95, 35.08, 35.15]
+        },
+        {
+          "host": null,
+          "text": "Es de Conrad, sí.",
+          "starts": [35.69, 35.88, 35.97, 36.38]
+        },
+        {
+          "host": "rodrigo-cortes",
           "main": true,
-          "text": "A ir haciendo versiones de King Kong a medida que consideraban que los efectos especiales habían progresado lo suficiente como para decir: bueno, podemos hacer una cosa nueva.",
+          "text": "Y de alguna manera él quería capturar esa fascinación aventurera que él conocía tan bien, la de ir a lugares ignotos, a islas más o menos vírgenes, por lo menos para el hombre blanco, y reflejarlo en una película de aventuras. Y un día, además, en Nueva York, al escuchar el sonido de un avión, mira hacia arriba y él dice que por alguna razón imaginó un gran simio en la cima combatiendo aviones. Bien, sea así o no, tuviera esa epifanía o no, lo cierto es que la idea se le tiene que ocurrir a alguien y se le ocurrió a él.",
           "starts": [
-            0.02, 0.16, 0.32, 0.68, 1.8, 1.88, 2.08, 2.33, 2.4, 2.62, 2.95,
-            3.51, 3.59, 3.74, 4.09, 5.0, 5.49, 6.12, 6.22, 6.74, 6.9, 7.04,
-            7.31, 7.87, 8.28, 8.47, 8.64, 8.88
+            37.54, 38.06, 38.12, 38.34, 38.56, 38.63, 38.87, 39.87, 40.09,
+            41.01, 41.58, 41.7, 41.77, 42.16, 42.54, 42.93, 43.07, 43.14, 43.27,
+            44.55, 44.88, 45.43, 45.77, 47.88, 48.1, 48.16, 48.44, 48.93, 49.04,
+            49.1, 49.31, 50.05, 50.18, 50.43, 51.51, 51.77, 52.3, 52.37, 52.55,
+            52.86, 52.92, 53.79, 53.94, 54.14, 54.38, 54.77, 54.87, 55.09,
+            55.88, 55.96, 56.31, 56.39, 56.68, 56.74, 56.84, 57.98, 58.12,
+            58.27, 59.69, 59.75, 59.86, 60.14, 61.04, 61.15, 61.45, 61.97,
+            62.87, 63.07, 63.56, 64.47, 64.72, 64.94, 65.37, 68.08, 69.19,
+            69.45, 69.7, 69.97, 70.06, 70.39, 70.71, 71.03, 71.36, 71.44, 71.61,
+            71.71, 71.97, 72.03, 72.14, 72.21, 72.53, 72.67, 72.75, 72.95,
+            73.01, 73.28, 73.4, 73.81, 73.87, 73.99, 74.08, 74.65, 74.76
           ]
         }
       ]
     },
     {
       "title": "movie:10730",
-      "clip": "kong-arturo-jessica",
-      "startsAtSeconds": 2495,
-      "loudness": "58568868889778384999621656665877578888887629995211066676679998346446888611049999988758744554546758949876776887697877100",
+      "context": "La historia de amor imposible de King Kong y su icono en el Empire State",
+      "clip": "king-kong-1699-1762",
+      "startsAtSeconds": 1698,
+      "loudness": "799859986886886897888898368658988611068999987688582767888668998679997110046789987788778487775888877879858987876569979841008878938975679788699777688859887956588688847698710888798386987797777868987678877888868889884767661897620879889498869888898877668888898689698788689486998511109948749366789779899997211008999772987620787989788776988785565898788777777777689878989998777868311109788969963399897778798879887328758775989788788223107787799655578888877577856757998786213578888888875799555466667599943328898655566898677877875982217978697776887735887999878677897210667885366567798788888984568768889728772049888887678775895563499987675650006740",
       "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Hay una historia de amor, además imposible. Hay un monstruo malvado, horrible, terrible, que quieres que maten y que alejen de ti, que de repente se convierte en la víctima, se convierte en el bueno, y lo que piensas es: por favor, salvad a King Kong, dejad a King Kong en paz, King Kong es bueno, no le deis vuestros aviones.",
+          "starts": [
+            1.14, 1.27, 1.38, 1.64, 1.71, 1.94, 2.57, 3.74, 3.95, 4.54, 5.09,
+            5.75, 6.26, 7.99, 8.24, 8.4, 8.51, 9.09, 9.22, 9.45, 9.89, 9.97,
+            10.4, 10.56, 10.65, 10.99, 11.11, 12.21, 12.37, 12.52, 13.13, 13.25,
+            13.63, 13.7, 13.89, 14.45, 14.59, 14.7, 14.81, 15.31, 15.46, 15.58,
+            15.89, 16.22, 16.28, 16.51, 17.16, 17.67, 17.76, 17.93, 18.12,
+            18.27, 18.58, 18.77, 18.95, 19.11, 19.57, 20.04, 20.24, 20.39, 20.71
+          ]
+        },
         {
           "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "La primera vez que yo me encuentro con esta historia es con Jessica Lange en la cascada. Yo tenía catorce años, tenéis que entenderme. Y bueno, establecí unos vínculos con esa película.",
-          "starts": [
-            0.02, 0.17, 0.55, 0.66, 0.76, 0.85, 0.93, 1.22, 1.35, 1.54, 2.35,
-            2.46, 2.63, 2.96, 3.28, 3.43, 4.1, 5.15, 5.24, 5.46, 5.84, 6.32,
-            6.52, 6.6, 7.58, 8.48, 9.32, 9.79, 10.0, 10.38, 10.55, 10.98
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:10730",
-      "clip": "kong-rodrigo-aliento",
-      "startsAtSeconds": 2540,
-      "loudness": "55799639999488788688733333337998759997421220784728877796889778677855368744320",
-      "lines": [
+          "text": "La quiere.",
+          "starts": [21.63, 21.78]
+        },
         {
           "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Eso tiene que oler francamente mal. O sea, me imaginé aquí lanzando su aliento.",
+          "text": "Llevan a este monstruo a Nueva York, lo sacan fuera del agua y lo colocan en el Empire State Building. Es perfecta, es una película que no pretende en ningún momento ser un clásico de ninguna clase, solamente ofrecer una gran aventura al público del momento, y que se ha convertido en fuente de fascinación e influencia para generaciones de cineastas.",
           "starts": [
-            0.02, 0.19, 0.63, 0.81, 1.1, 1.87, 2.78, 2.84, 2.97, 3.09, 4.45,
-            5.04, 5.46, 5.65
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:10730",
-      "clip": "kong-juan-secador",
-      "startsAtSeconds": 2574,
-      "loudness": "8789586889889878875799878868778798787158986989979888879996169484999668287778789756785677551",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "La toalla la uso lo mínimo imprescindible y yo me seco con secador. Pero no me seco con secador el pelo, que por supuesto también.",
-          "starts": [
-            0.02, 0.48, 0.95, 1.03, 1.27, 1.36, 1.63, 2.17, 2.23, 2.71, 2.85,
-            3.14, 3.3, 4.27, 4.46, 4.6, 4.72, 5.01, 5.19, 6.17, 6.31, 6.84,
-            6.99, 7.17, 7.56
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:10730",
-      "clip": "kong-rodrigo-listerine",
-      "startsAtSeconds": 2632,
-      "loudness": "89978977872589984177998857969888985928876996134444475756999987996546989888982877977889879768741878979897501351998989996897878858789877888888878783563677752",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Un inserto de King Kong enjuagándose con Listerine. Entonces, después, me habría parecido convenientemente sensual el siguiente plano. Pero yo no dejaba de pensar que se acababa de comer a un pterodáctilo.",
-          "starts": [
-            0.02, 0.12, 1.3, 1.78, 1.96, 2.53, 3.68, 3.84, 5.6, 5.99, 6.75,
-            6.85, 7.09, 7.69, 8.86, 9.5, 9.64, 10.08, 11.0, 11.21, 11.43, 11.7,
-            12.09, 12.15, 12.49, 12.59, 12.73, 13.13, 13.2, 13.47, 13.54, 14.22
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:10730",
-      "clip": "kong-juan-tacazo",
-      "startsAtSeconds": 2667,
-      "loudness": "8889606778888899611069999558587788877769471110899969887789306784739821079699999987998850656687840778793057757899379936847776465894379995245120397752",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Dejarnos no sé cuántos millones de dólares en hacer un mono gigantesco, y es el hecho de que la película no funcione. El «King Kong» de Guillermin se pegó un tortazo descomunal. Fue un flop enorme.",
-          "starts": [
-            0.02, 0.64, 0.79, 0.88, 1.2, 2.1, 2.21, 2.66, 2.78, 3.13, 3.34,
-            3.57, 4.64, 4.74, 4.84, 4.95, 5.13, 5.2, 5.3, 5.4, 6.0, 6.31, 6.71,
-            7.11, 7.32, 7.71, 8.13, 8.79, 8.99, 9.25, 9.94, 10.63, 11.91, 12.5,
-            12.66, 13.12
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:10730",
-      "context": "Sobre la versión de Peter Jackson",
-      "clip": "kong-rodrigo-carta",
-      "startsAtSeconds": 2810,
-      "loudness": "97788899878999788410188774756486887899846999998687313531110763",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Es ante todo una carta de amor a una película. Es una película reverencial.",
-          "starts": [
-            0.02, 0.26, 0.45, 0.63, 0.88, 1.27, 1.36, 2.08, 2.15, 2.32, 3.02,
-            3.21, 3.33, 4.12
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:10730",
-      "clip": "kong-rodrigo-doce",
-      "startsAtSeconds": 2835,
-      "loudness": "7777882686877787977859787877766655688959975786789986553422149887998879779687400",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Como no tengo doce años, digo: ¿qué les costaría llamar a un guionista?",
-          "starts": [
-            0.02, 0.24, 0.35, 0.83, 1.11, 3.6, 3.8, 3.98, 4.28, 6.2, 6.46, 6.52,
-            6.63
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:10730",
-      "clip": "kong-juan-helicoptero",
-      "startsAtSeconds": 2848,
-      "loudness": "898879888875510978858696962579888861177897987414868989894876000087888998988297100598617699988885100588606998766656818587879878898983410495299387784887698665553",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Tú estás muerto por dentro. Quiero decir, que si tú estás poniendo a King Kong cogiendo un helicóptero y pegándole a otro helicóptero con el primer helicóptero, es que tú puedes tener 12 años. O 53.",
-          "starts": [
-            0.02, 0.15, 0.4, 0.77, 0.95, 1.51, 1.59, 1.77, 1.91, 2.09, 2.26,
-            2.85, 3.73, 3.84, 4.14, 4.76, 5.18, 5.31, 6.4, 6.57, 7.05, 7.11,
-            7.26, 8.17, 8.6, 8.74, 8.96, 11.59, 11.75, 11.88, 12.0, 12.18,
-            12.47, 12.73, 13.91, 14.59
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:10730",
-      "clip": "kong-rodrigo-idiota",
-      "startsAtSeconds": 2866,
-      "loudness": "777889787799988877878764868756997569856787854878968999688967667588879763565798754348889989367994176987821786750",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Mi problema es la hora y media antes de lo del helicóptero.",
-          "starts": [
-            0.02, 0.13, 0.75, 0.99, 1.1, 1.24, 1.3, 1.6, 1.91, 1.97, 2.08, 2.19
+            22.52, 22.96, 23.02, 23.26, 23.64, 23.7, 23.98, 24.22, 24.35, 24.66,
+            24.97, 25.09, 25.37, 25.43, 25.53, 26.09, 26.22, 26.33, 26.64, 27.0,
+            27.84, 28.18, 28.8, 28.96, 29.44, 30.53, 30.65, 30.87, 31.82, 31.91,
+            32.15, 32.57, 32.82, 32.96, 33.45, 33.52, 33.87, 34.22, 34.6, 34.91,
+            35.14, 35.28, 35.76, 35.85, 36.29, 36.58, 37.71, 37.78, 37.88,
+            37.97, 38.03, 38.44, 38.55, 39.15, 39.23, 39.77, 39.9, 40.67, 40.84,
+            41.79, 41.86
           ]
         },
         {
           "host": "arturo-gonzalez-campos",
           "main": true,
-          "text": "Ah, bueno, no, yo ahí me duermo.",
-          "starts": [2.72, 2.97, 3.46, 3.79, 3.89, 4.12, 4.26]
+          "text": "Y que ha hecho algo que yo creo que muy pocas películas han conseguido, ¿no? Que ha creado un icono visual, que es este que tú comentabas, el de King Kong encima del Empire State luchando contra los...",
+          "starts": [
+            42.79, 42.88, 43.03, 43.1, 43.72, 43.98, 44.09, 44.2, 44.34, 44.4,
+            44.53, 44.78, 45.18, 45.29, 45.82, 45.94, 46.51, 46.58, 46.97, 47.1,
+            47.49, 48.0, 48.1, 48.22, 48.44, 48.54, 48.66, 49.69, 49.9, 50.49,
+            50.67, 50.95, 51.31, 51.41, 51.74, 52.61, 53.16, 53.49
+          ]
+        },
+        {
+          "host": null,
+          "text": "Viplanos.",
+          "starts": [54.14]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Contra los biplanos. Que ya es imagen del cine, probablemente pueda resumir el cine de una manera única, ¿no?",
+          "starts": [
+            54.71, 54.85, 55.34, 55.84, 55.95, 56.24, 56.5, 56.89, 57.0, 57.25,
+            57.76, 58.38, 58.98, 59.15, 59.88, 59.95, 60.12, 61.2, 61.58
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Qué bonita es esta peli.",
+          "starts": [61.86, 61.98, 62.31, 62.42, 62.62]
+        }
+      ]
+    },
+    {
+      "title": "movie:10730",
+      "context": "El recuerdo del King Kong de 1976 con Jessica Lange bajo la cascada",
+      "clip": "king-kong-2495-2558",
+      "startsAtSeconds": 2494,
+      "loudness": "67998457867888868687899832266466777577888888557998321007677648999535546888711008899988777762555451766968977477688588879422018789985986448846574555577411259988886541577899848888788636867675558886610068887774677767748997667684667656679899898587787689867773867777877888788667675789776778997769997113205998999677687877879720000087899789883586799898888764004898887652567799777876308869982665519858778999710009778961002299974268869988789768725634529999888998440055998189896687888788534233379998689996312210847569858978898787878864188655563789879888886868898888665784234349995977945437768887758786222789846777787968785389866776598436556651",
+      "lines": [
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "A mí, la primera vez que me encuentro con esta historia es con Jessica Lange en la cascada. Yo tenía catorce años, tenéis que entenderme, y bueno, establecí unos vínculos con esa película. Me acompañó. Entonces a mí me gusta mucho, pero no tengo la objetividad necesaria para ver si esta película está bien o mal.",
+          "starts": [
+            0.02, 0.12, 0.36, 0.51, 0.89, 1.0, 1.19, 1.27, 1.56, 1.69, 1.88,
+            2.69, 2.8, 2.97, 3.29, 3.62, 3.77, 4.44, 5.49, 5.58, 5.8, 6.18,
+            6.66, 6.86, 6.94, 7.92, 8.82, 9.66, 10.13, 10.34, 10.72, 10.89,
+            11.32, 14.25, 14.48, 16.41, 16.65, 16.72, 16.85, 16.98, 17.28,
+            17.59, 18.1, 18.33, 18.59, 18.68, 20.37, 21.01, 21.42, 21.53, 21.72,
+            21.89, 22.29, 22.52, 22.76, 22.82
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "Juegan más a la parte picarona, aunque está perfectamente definida también en la original con Fay Wray de muchas maneras, sugerida. Yo la debí de ver antes que tú porque recuerdo que salía ella del lago, obviamente empapada, y se acercaba King Kong y le echaba su aliento para secarla.",
+          "starts": [
+            23.22, 23.52, 23.7, 23.76, 24.13, 24.41, 24.96, 25.15, 25.31, 26.07,
+            26.47, 26.73, 26.79, 26.85, 27.23, 27.44, 27.66, 27.87, 27.93, 28.2,
+            28.66, 29.83, 29.98, 30.18, 30.37, 30.45, 30.63, 30.72, 30.83, 31.0,
+            31.29, 32.43, 33.83, 33.99, 34.15, 34.47, 36.57, 37.59, 38.81,
+            39.03, 39.18, 40.44, 40.63, 41.4, 41.56, 41.97, 42.26, 42.39, 42.68,
+            43.16
+          ]
+        },
+        {
+          "host": null,
+          "text": "Y la secaba.",
+          "starts": [43.63, 43.7, 43.8]
         },
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Es como que todo el mundo es idiota en esta película. Empezando por mí, que sigo aquí.",
+          "text": "Y lo único que pensé es: eso tiene que oler francamente mal. O sea, me imaginé a King Kong lanzando su aliento y no me parecía una...",
           "starts": [
-            4.58, 4.68, 4.95, 5.05, 5.16, 5.22, 5.39, 5.5, 6.11, 6.23, 6.48,
-            8.31, 8.8, 9.27, 9.7, 9.79, 10.03
+            44.18, 44.28, 44.35, 44.61, 44.7, 45.09, 45.57, 45.74, 46.18, 46.36,
+            46.65, 47.42, 48.33, 48.39, 48.52, 48.64, 49.13, 49.62, 50.1, 50.59,
+            51.01, 51.2, 51.81, 51.89, 52.01, 52.14, 52.7
           ]
-        }
-      ]
-    },
-    {
-      "title": "movie:10730",
-      "context": "Sobre Godzilla",
-      "clip": "kong-rodrigo-canica",
-      "startsAtSeconds": 2947,
-      "loudness": "8645887899888710108679983988778898998777557677689978988876677766579998988689877868788789842222100998888887689998629778828676788777878877887788876889898111421198655",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Es hija del pánico nuclear y de la paranoia y miedo que atenaza una sociedad, y crea una especie de metáfora que es este saurio gigantesco con el cerebro del tamaño de una canica.",
-          "starts": [
-            0.02, 0.37, 1.82, 2.04, 2.83, 3.39, 3.49, 3.57, 4.42, 4.93, 4.99,
-            5.38, 5.46, 5.85, 6.26, 6.8, 6.88, 7.14, 7.28, 7.6, 7.66, 8.25,
-            8.34, 8.45, 10.56, 11.35, 12.09, 12.24, 12.34, 12.67, 12.79, 13.29,
-            14.01, 14.5
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:10730",
-      "clip": "kong-rodrigo-titere",
-      "startsAtSeconds": 3000,
-      "loudness": "7889986989467897679887878857687698657266599889898310889898768869832304897266798687787858999877687778678859988988875330",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Una cabeza como la del King Kong de las películas de Ishiro Honda es como: pero dadle por favor media vuelta. Es decir, si haces un títere con papel maché, vale, pues esto es una representación de un saurio, y dices: niños, ¿habéis visto al mono?",
-          "starts": [
-            0.02, 0.2, 0.58, 0.76, 0.87, 0.99, 1.21, 1.4, 1.46, 1.59, 1.99,
-            2.14, 2.29, 2.54, 2.65, 2.84, 3.07, 3.34, 3.48, 3.81, 4.06, 4.34,
-            4.42, 4.57, 4.7, 5.23, 5.37, 5.7, 5.83, 6.42, 7.01, 7.37, 7.49,
-            7.61, 7.68, 7.85, 8.44, 8.5, 8.61, 9.08, 9.17, 9.45, 10.12, 10.33,
-            10.64, 10.77
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:10730",
-      "clip": "kong-arturo-taburete",
-      "startsAtSeconds": 3014,
-      "loudness": "799896896102464877667797758499833300057889889884104876995897885878768568675766997767878688876887977321685698677888627456788777787489998850",
-      "lines": [
+        },
         {
           "host": "arturo-gonzalez-campos",
           "main": true,
-          "text": "Tienen un monstruo aparentemente aterrador como es Godzilla, y alguien aprueba que el ruido suyo sea un taburete que está rayado, un taburete que no tiene debajo tope. Y que no le pega nada a ese ruido.",
+          "text": "No te parecía buena idea. A mí me parecía una idea brillante, fíjate. Ahí yo decía: si me dejaran a mí hacer eso, digo yo, más despacio, pero yo podía secar a una persona.",
           "starts": [
-            0.02, 0.26, 0.38, 1.27, 1.78, 2.31, 2.46, 2.54, 3.75, 3.9, 4.2,
-            5.06, 5.16, 5.35, 5.61, 5.94, 6.12, 6.26, 6.7, 7.39, 7.67, 8.05,
-            8.26, 8.58, 8.65, 8.75, 8.98, 9.55, 10.25, 11.87, 12.02, 12.17,
-            12.28, 12.56, 12.8, 12.86, 13.06
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:10730",
-      "clip": "kong-juan-pekin",
-      "startsAtSeconds": 3074,
-      "loudness": "8638998715888798688788677787779887115698596987277987996178768788987796108669977287898789872211000",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Hicieron su propia versión en 1977 de King Kong, al que llamaron «El grandioso hombre de Pekín», la película más taquillera de su año.",
-          "starts": [
-            0.02, 0.94, 1.14, 1.51, 1.89, 2.46, 3.78, 4.04, 4.23, 4.73, 4.86,
-            4.97, 5.66, 5.78, 6.22, 6.49, 6.56, 7.19, 7.32, 7.68, 7.95, 8.39,
-            8.45, 8.7
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:10730",
-      "clip": "kong-rodrigo-maquetas",
-      "startsAtSeconds": 3115,
-      "loudness": "889999977788878888886100098778888888878886766657948869998510198987787782988789798889681898797988478768997565300",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Cuando uno ve las maquetas de un helicóptero o de lo que sea, pues es corcho, y en el plano cercano es un actor y en el plano lejano es un muñeco, claramente, que ni siquiera se mueve.",
-          "starts": [
-            0.02, 0.28, 0.5, 0.62, 0.81, 1.42, 1.5, 2.94, 3.47, 3.64, 3.72,
-            3.79, 3.87, 4.07, 4.24, 4.73, 5.98, 6.09, 6.18, 6.27, 6.49, 6.83,
-            6.94, 7.02, 7.35, 7.41, 7.47, 7.54, 7.75, 8.02, 8.11, 8.2, 8.73,
-            9.41, 9.52, 9.6, 9.94, 10.07
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:10730",
-      "clip": "kong-arturo-superman",
-      "startsAtSeconds": 3142,
-      "loudness": "878797564993204888988867886887998886789755984679625889627798899871075888788889877689988885962305789953456882667559977530",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "De repente existía «Superman contra King Kong», que era solo aquí, que luego no salía Superman. Tú ibas a verla a un colegio y veías a Superman, que no era Superman.",
-          "starts": [
-            0.02, 0.1, 0.55, 1.4, 1.91, 2.19, 2.4, 2.64, 2.72, 2.87, 3.23, 3.45,
-            3.59, 3.88, 3.99, 4.36, 5.75, 5.86, 6.07, 7.42, 8.24, 8.56, 8.69,
-            9.56, 9.66, 10.14, 10.2, 10.79, 10.89, 10.99, 11.13
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:10730",
-      "clip": "kong-arturo-canonico",
-      "startsAtSeconds": 3182,
-      "loudness": "887675899897857867728999983218888878986878886788889632225998876799389932147998775889977756887678856676797776996650",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "No me parece canónico que en el TP Monos hablemos de señores disfrazados de monos. A mí me parece que, si queréis, podemos hacer un TP Señores disfrazados de monos, pero no sería el de hoy.",
-          "starts": [
-            0.02, 0.1, 0.21, 0.49, 1.07, 1.42, 1.77, 1.91, 2.2, 2.9, 3.29, 3.36,
-            3.76, 4.18, 4.24, 4.49, 4.56, 4.67, 4.77, 4.95, 5.42, 5.57, 5.9,
-            6.2, 6.44, 6.61, 7.31, 7.79, 8.23, 8.29, 8.58, 8.84, 9.24, 10.41,
-            10.51, 10.58
+            53.37, 53.45, 53.55, 53.9, 54.07, 54.19, 54.28, 54.38, 54.45, 54.69,
+            54.8, 55.03, 55.54, 56.46, 56.89, 57.0, 57.55, 57.75, 57.88, 58.21,
+            58.31, 58.44, 58.64, 59.32, 59.46, 59.78, 60.09, 60.57, 60.78, 61.2,
+            61.46, 61.61, 61.75, 61.93
           ]
         }
       ]
     },
     {
       "title": "movie:871",
-      "clip": "simios-juan-victor",
-      "startsAtSeconds": 3278,
-      "loudness": "8896995333216997888586758987303888976688446777107899970000008985779603788897885767553210",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Pero, Víctor, eso habrá días que lo puedas hacer y habrá días que te venga peor. Y luego ves lo que ha hecho.",
-          "starts": [
-            0.02, 0.23, 1.2, 1.47, 1.71, 1.93, 2.02, 2.1, 2.31, 3.07, 3.14,
-            3.36, 3.6, 3.74, 4.26, 4.81, 6.03, 6.4, 7.05, 7.22, 7.33, 7.41, 7.48
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:871",
-      "clip": "simios-rodrigo-espejo",
-      "startsAtSeconds": 3356,
-      "loudness": "588521122046988987688875729889851478470777677699766179687899399956786340110986989520067999499730667858999467677198611100994888598986110018899888687887676858885787644076786787777785875799976469498777879712111100540",
+      "context": "Cómo Rod Serling adaptó la novela satírica de Pierre Boulle",
+      "clip": "planet-of-the-apes-3328-3409",
+      "startsAtSeconds": 3328,
+      "loudness": "9788997898876436968777766799967461999421002110536999999999776401000220899731110008885998259968888888677988750067878887767899987586668768931478777427879885788873678768778737777767787999982122220094998687889974000008798873004143898998247598465669898885476987688788864988776798856678852111204698898768887572988985147847077767768976617968789939985678634011098698952006799949973066786899946767719861110099498859999621101889988868788767685888578764407778678777778587579998646949877787971212110079998887578754328688738579587787289898478877878747326454566768899776898766883558758743005777899888722105689889889866646661888887677777778668699941069889547747878978762676210355530097989989889899884777878998758866747888798688786876799942768775789798788678876688978798887871375188897886878588777388899738658898766515836699642",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Es una sátira del sistema, de estructuración política y social, del hombre con todas sus contradicciones, y decide mostrarlo a través de una sociedad compuesta por simios, para que la podamos sentir como una especie de espejo deformante.",
+          "text": "El planeta de los simios está basado en una novela de Boulle, el autor francés.",
           "starts": [
-            0.02, 0.14, 1.04, 1.95, 2.28, 5.3, 5.37, 6.02, 7.54, 7.6, 8.69,
-            9.08, 9.58, 9.73, 10.02, 10.64, 12.02, 12.13, 12.48, 13.69, 13.78,
-            14.12, 14.18, 14.41, 15.09, 15.58, 15.81, 16.61, 16.76, 17.12,
-            17.29, 17.66, 17.96, 18.11, 18.19, 18.56, 18.82, 19.45
+            0.02, 0.15, 0.49, 0.55, 0.77, 1.47, 1.66, 1.86, 1.92, 2.06, 2.45,
+            2.61, 2.77, 2.86, 3.1
           ]
-        }
-      ]
-    },
-    {
-      "title": "movie:871",
-      "clip": "simios-arturo-saga",
-      "startsAtSeconds": 3516,
-      "loudness": "9888898799986788555675777799866657776798521278888898898310788689942568787876678768889989446403",
-      "lines": [
+        },
         {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "La primera vez que yo vi que había una saga, que además era una saga coherente, o sea, que se continuaba. Esto que ahora con Marvel lo tenemos superasumido, y que una película te hacía referencia a otra.",
-          "starts": [
-            0.02, 0.1, 0.32, 0.39, 0.51, 0.65, 0.74, 0.85, 1.05, 1.25, 1.58,
-            1.68, 1.93, 2.01, 2.12, 2.37, 2.86, 2.92, 3.04, 3.16, 3.38, 4.31,
-            4.47, 4.55, 4.67, 4.83, 5.11, 5.19, 5.96, 6.74, 6.8, 6.92, 7.06,
-            7.45, 7.59, 7.93, 8.42, 8.48
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:871",
-      "context": "Sobre la música de Jerry Goldsmith",
-      "clip": "simios-rodrigo-goldsmith",
-      "startsAtSeconds": 3589,
-      "loudness": "48997989577778767778776887988898588888877776322098878589889996887887878683788886762210878630",
-      "lines": [
+          "host": null,
+          "text": "¿Qué?",
+          "starts": [7.05]
+        },
         {
           "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Estás viendo un paisaje que en realidad es el de Arizona, en el que no tienes que anticipar un final, y para eso tienes que sentir todo el rato que estás efectivamente en un planeta alienígena.",
+          "text": "Adapta inicialmente Rod Serling, que es el creador de Twilight Zone, lo que nosotros conocemos como En los límites de la realidad, que toma esa novela que tiene un fondo satírico. Con satírico no nos referimos necesariamente a divertido o a comedia, sino que es una sátira del sistema de estructuración política y social del hombre con todas sus contradicciones, y decide mostrarlo a través de una sociedad compuesta por simios, para que la podamos sentir como una especie de espejo deformante de la nuestra.",
           "starts": [
-            0.02, 0.2, 0.36, 0.45, 0.95, 1.04, 1.11, 1.74, 1.87, 1.97, 2.03,
-            2.56, 2.68, 2.78, 2.89, 2.99, 3.29, 3.4, 3.86, 3.96, 4.82, 4.92,
-            5.08, 5.18, 5.36, 5.45, 5.64, 5.8, 5.88, 6.1, 6.17, 6.35, 6.77,
-            6.84, 6.92, 7.42
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:871",
-      "clip": "simios-juan-paellera",
-      "startsAtSeconds": 3638,
-      "loudness": "78978889787868779877986188887077787788778978993966867992225983219874055169888876977886888737879872997997888875006878988798764",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Una de las cosas más bonitas que hizo Howard Shore en la banda sonora de «El Señor de los Anillos», recordáis, es golpear unas cadenas contra una paellera, y ese era el sonido de Isengard.",
-          "starts": [
-            0.02, 0.17, 0.23, 0.36, 0.62, 0.86, 1.22, 1.31, 1.46, 1.86, 2.4,
-            3.15, 3.26, 3.46, 3.6, 3.73, 3.87, 4.1, 4.16, 4.31, 4.86, 5.87, 7.3,
-            7.96, 8.2, 8.56, 8.82, 9.12, 9.78, 9.95, 10.11, 10.25, 10.33, 10.78,
-            11.68
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:871",
-      "context": "Sobre «Huida del planeta de los simios»",
-      "clip": "simios-arturo-nave",
-      "startsAtSeconds": 3722,
-      "loudness": "75899886898788764668478888996788888877651156687894668744679875889794207799784779988721007679978677389898999986411",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "Son dos simios los que se meten en una nave y llegan al mundo actual de los 70. Y de nuevo son los monos el pez fuera del agua.",
-          "starts": [
-            0.02, 0.08, 0.14, 0.61, 0.79, 1.65, 1.82, 2.21, 2.34, 2.54, 2.89,
-            2.99, 3.31, 5.09, 5.57, 5.91, 5.98, 6.12, 7.51, 7.74, 7.82, 8.09,
-            8.82, 8.99, 9.35, 9.64, 9.83, 10.1, 10.21
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:871",
-      "clip": "simios-juan-reeves",
-      "startsAtSeconds": 3758,
-      "loudness": "8778787988597897628789988788767979104788899788977897376545798608878998977776787898648751",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "La que más me gusta de todas, para mí, es la de 2017, «La guerra del planeta de los simios», que me parece un peliculón como la copa de un pino.",
-          "starts": [
-            0.02, 0.18, 0.36, 0.71, 0.85, 1.19, 1.25, 1.78, 1.95, 2.13, 2.21,
-            2.31, 2.93, 3.66, 3.88, 4.19, 4.31, 4.61, 4.67, 4.81, 5.26, 5.37,
-            5.49, 5.96, 6.32, 7.13, 7.35, 7.48, 7.72, 7.78, 7.89
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:871",
-      "clip": "simios-juan-pingpong",
-      "startsAtSeconds": 3791,
-      "loudness": "6999888842888887798887949838875877867879957688699696213889995988988888778975998877777898799558799999983330892852",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Son los trajes de pelotitas de ping-pong que habéis visto en muchas ocasiones, con Andy Serkis de nuevo inmenso, como por otro lado siempre que se pone un traje de pelotas de ping-pong.",
-          "starts": [
-            0.02, 0.26, 0.4, 0.71, 0.97, 1.42, 1.49, 1.87, 1.95, 2.19, 3.07,
-            3.37, 3.7, 4.16, 4.36, 4.61, 5.53, 5.61, 6.1, 6.74, 6.97, 7.11,
-            7.27, 7.5, 8.01, 8.4, 8.49, 8.64, 8.71, 9.01, 9.44, 9.75, 9.82
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:871",
-      "context": "Sobre «El origen del planeta de los simios»",
-      "clip": "simios-rodrigo-wyatt",
-      "startsAtSeconds": 3829,
-      "loudness": "8987998698818979878797887557763006888888488982989988877668496988222100098988989899888758677876886678689897778747678466887788686888889877888677687757683700888889596972332000799997997877789987787788766656799998898643",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Una muy buena película contra todo pronóstico. De gran éxito de público y además de gran éxito crítico, cuando en realidad nadie sabía muy bien qué estaba haciendo durante el rodaje. Había desacuerdos creativos constantes con un director que no volvió a repetir a pesar del éxito. La gente de producción consideraba que no tenía ni idea de lo que tenía entre manos.",
-          "starts": [
-            0.02, 0.34, 0.81, 1.19, 1.6, 1.9, 2.15, 3.43, 3.54, 3.84, 4.34,
-            4.46, 4.87, 4.97, 5.23, 5.32, 5.46, 5.82, 7.07, 7.34, 7.44, 7.74,
-            7.95, 8.19, 8.37, 8.51, 8.59, 8.81, 9.15, 9.5, 9.69, 10.28, 10.55,
-            11.05, 11.52, 11.86, 12.19, 12.29, 12.65, 12.79, 12.98, 13.28,
-            13.38, 14.56, 15.09, 15.72, 15.87, 17.67, 17.75, 17.96, 18.02,
-            18.33, 18.77, 18.9, 19.02, 19.24, 19.3, 19.5, 19.56, 19.64, 19.73,
-            19.99, 20.21
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:871",
-      "context": "Sobre las películas de Matt Reeves",
-      "clip": "simios-rodrigo-western",
-      "startsAtSeconds": 3912,
-      "loudness": "49988897896388789975544547877799689861000007998988666558788697798789885766756899988666764887776667998776558988878785567877888412210688999988787848985667766769984787878888987886987312159598788898997779888506888889831100000",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Tiene un carácter mucho más primitivo, cercano al western. El regreso a lo primitivo, a lo físico, a lo tocable. Una de las películas es muda en gran medida, renuncia al diálogo, y le da un carácter novedoso que no solamente retoma la génesis original, sino que se la lleva a un terreno nuevo.",
-          "starts": [
-            0.02, 0.19, 0.28, 0.6, 0.82, 1.23, 2.47, 2.93, 3.03, 5.49, 5.68,
-            6.0, 6.06, 6.14, 6.87, 6.93, 7.01, 7.4, 7.46, 7.54, 8.03, 8.2, 8.26,
-            8.38, 9.34, 9.46, 10.14, 10.26, 10.48, 11.01, 13.14, 13.35, 13.83,
-            13.89, 14.02, 14.09, 14.21, 15.19, 16.34, 16.45, 16.54, 17.32,
-            18.37, 18.48, 18.92, 19.33, 19.56, 19.63, 19.76, 19.86, 20.52,
-            20.59, 20.71, 21.04
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:871",
-      "clip": "simios-juan-mirada",
-      "startsAtSeconds": 3961,
-      "loudness": "68777997576568888898982756797823888982108994899889887868858676688973177887899866767789859531562630",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Si a Rodrigo le das una Super 8, pues hará algo con eso, indiscutiblemente, porque lo que importa, como siempre, es la mirada y el talento que hay detrás.",
-          "starts": [
-            0.02, 0.17, 0.29, 0.86, 1.03, 1.27, 1.57, 1.86, 2.25, 2.45, 2.7,
-            3.2, 3.39, 4.02, 4.94, 5.17, 5.25, 5.34, 6.0, 6.18, 6.91, 7.04,
-            7.16, 7.6, 7.71, 8.11, 8.45, 8.54, 8.63
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:10130",
-      "clip": "gorilas-rodrigo-malvados",
-      "startsAtSeconds": 5627,
-      "loudness": "8756677998555757553778988778888878988818888877512111464379999874557958698997756399579967550",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "No son malvados. Es una película con una aproximación naturalística a la narración, y etológica y ecologista.",
-          "starts": [
-            0.02, 0.16, 0.53, 1.34, 1.51, 1.95, 2.27, 2.34, 2.43, 3.09, 4.11,
-            4.17, 5.28, 6.05, 6.69, 7.33, 7.64
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:10130",
-      "clip": "gorilas-rodrigo-bicho",
-      "startsAtSeconds": 5639,
-      "loudness": "8999999897189889877788786765767899999776764531006741",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Un bicho grande y que da miedo, ¿pues para qué sirve? Para destrozar cosas y para dar miedo.",
-          "starts": [
-            0.02, 0.17, 0.49, 1.12, 1.19, 1.3, 1.39, 1.73, 1.88, 2.07, 2.19,
-            2.44, 2.59, 3.06, 3.38, 3.45, 3.61, 3.74
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:10130",
-      "clip": "gorilas-rodrigo-orangutanes",
-      "startsAtSeconds": 5656,
-      "loudness": "978718969998888773547988488987998987147878888889678998778663",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Los orangutanes los sentimos como más cansados, como más de vuelta. Nos parecen como más resabiados.",
-          "starts": [
-            0.02, 0.52, 0.98, 1.09, 1.39, 1.56, 1.72, 2.43, 2.63, 2.84, 2.93,
-            3.9, 4.07, 4.32, 4.48, 4.72
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:10130",
-      "clip": "gorilas-rodrigo-mandriles",
-      "startsAtSeconds": 5692,
-      "loudness": "7878765858827987627788636899998774679722208977767765699999642103865158997664417997987766538899976769455488676998886877798432058878568587798445748499788788852675999748871221098588597778988877688679883879887774778857667788868678999951221777453",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Cuando se insinúa procacidad sexual o agresividad, muchas veces son mandriles, supongo que por el culo rojo, el culo al aire. Probablemente los chimpancés sean más procaces sexualmente, de una forma más visible y más clara. Pero en fin, los mandriles dan esta imagen de colmillos, de agresividad, son muy territoriales.",
-          "starts": [
-            0.02, 0.55, 0.72, 1.26, 2.18, 2.95, 3.08, 4.22, 4.54, 4.76, 4.97,
-            6.8, 7.12, 7.19, 7.31, 7.78, 8.2, 8.76, 8.93, 9.15, 9.24, 10.87,
-            11.28, 11.39, 12.5, 12.89, 13.15, 14.28, 14.93, 15.0, 15.09, 15.35,
-            15.82, 16.19, 16.25, 16.45, 17.31, 17.46, 17.56, 17.87, 18.11,
-            18.65, 18.94, 19.12, 19.48, 19.86, 20.46, 20.52, 21.21, 21.53, 22.02
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:10130",
-      "clip": "gorilas-rodrigo-perrerias",
-      "startsAtSeconds": 5855,
-      "loudness": "86998878888777614898788774686640036458998589888988232487875543788668888754153212125599877781779986677877676647533322398899889977667667775677774100863",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Las pelis de monos que más me gustan son las de monos malos. Monos haciendo perrerías, no monadas. Con la excepción de King Kong, que por otro lado también destroza sus cosas. Pero los monos malos son los que más miedo dan.",
-          "starts": [
-            0.02, 0.13, 0.35, 0.41, 0.65, 0.76, 0.92, 1.01, 1.62, 1.81, 1.97,
-            2.66, 2.86, 4.18, 4.42, 5.36, 6.19, 6.79, 8.41, 8.55, 8.61, 9.0,
-            9.09, 9.34, 9.62, 9.72, 9.86, 9.94, 10.05, 10.27, 10.66, 10.87,
-            11.68, 11.81, 11.99, 12.27, 12.69, 12.75, 12.9, 13.17, 13.72, 14.36
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:10130",
-      "context": "Sobre un concurso de televisión",
-      "clip": "gorilas-arturo-tijera",
-      "startsAtSeconds": 5976,
-      "loudness": "89988378997267899946488894988669944999833333333322210008957787899989988475788888885857688888888888886838399620598895521000127878698966868952100565876878969974323333787768898874785887630",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "El humano y el mono echaban un piedra, papel o tijera. Y si ganaba el mono, el dinero del concurso se donaba a una asociación animalista. Para tapar que se había estado tratando mal a un mono durante todo el programa.",
-          "starts": [
-            0.02, 0.61, 1.2, 1.32, 1.43, 1.91, 2.36, 2.53, 2.88, 3.24, 3.3,
-            5.57, 5.68, 5.99, 6.45, 6.64, 7.18, 7.42, 7.84, 7.98, 8.63, 8.87,
-            9.44, 9.54, 10.0, 11.07, 12.42, 12.65, 13.05, 13.18, 13.32, 13.52,
-            14.36, 14.83, 15.12, 15.2, 15.41, 16.53, 16.83, 17.23, 17.56
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:10130",
-      "context": "Sobre un concurso de televisión",
-      "clip": "gorilas-arturo-miami",
-      "startsAtSeconds": 6035,
-      "loudness": "66767889888999965786677896887799698778976788775528867789982107877988788896787899754766688841079989899998887665630",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "La protección al mono llegaba a que no lo podíamos traer a España, porque costaba mucho dinero. Y entonces había que llevar al famoso a Miami. Creo que a la casa del mono.",
-          "starts": [
-            0.02, 0.14, 0.71, 0.85, 1.1, 1.64, 1.98, 2.18, 2.4, 2.51, 2.9, 3.15,
-            3.22, 3.54, 4.71, 5.07, 5.36, 6.12, 6.18, 6.44, 6.67, 6.84, 7.18,
-            7.33, 7.9, 8.57, 9.36, 9.62, 9.68, 9.75, 9.87, 10.17, 10.35
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:26845",
-      "clip": "tarzan-juan-heroe",
-      "startsAtSeconds": 4118,
-      "loudness": "7894187779688818982996776699941114866648675899888998789887789722279995898599987764324445889753779886122279987775766786877788799999978889899888886785730",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Es un personaje que es un protosuperhéroe, lo más cercano a los superhéroes que tenemos antes de que llegue Superman.",
-          "starts": [
-            0.02, 0.16, 0.49, 1.0, 1.14, 1.26, 2.42, 3.57, 3.85, 4.05, 4.52,
-            4.59, 4.72, 5.19, 5.29, 5.65, 5.88, 5.97, 13.74, 13.9
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:26845",
-      "context": "Sobre Edgar Rice Burroughs",
-      "clip": "tarzan-arturo-bond",
-      "startsAtSeconds": 4285,
-      "loudness": "75279978878887969954356565567777799888721886993215884789772999888765665555897789899776284828767398898798973106898659556988766664110556565638877897317887873698837899962104878967876973768977654465466897877621",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "Lo que quería era tener una especie de James Bond, porque él admiraba mucho ese pulp. Entonces todo lo que cuenta en la novela primera es la formación de un héroe que luego va a ser llevado a la civilización con esos superpoderes, y que los va a utilizar para sus investigaciones.",
-          "starts": [
-            0.02, 0.1, 0.21, 0.5, 0.63, 0.81, 0.92, 1.22, 1.28, 1.58, 1.94,
-            2.71, 2.94, 3.5, 4.1, 4.32, 4.94, 5.28, 5.53, 5.63, 5.77, 6.42,
-            6.87, 7.13, 7.57, 8.69, 8.89, 9.0, 9.85, 9.95, 10.18, 10.88, 11.0,
-            11.26, 11.32, 11.38, 11.62, 12.18, 12.3, 13.82, 14.84, 15.05, 15.49,
-            16.99, 17.08, 17.26, 17.54, 17.84, 17.98, 18.81, 18.99, 19.22
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:26845",
-      "clip": "tarzan-juan-taparrabos",
-      "startsAtSeconds": 4401,
-      "loudness": "8878788089899889998650000005999788789986710089775698979312200008688687629587877789968399887799677798997166465668899999255867776998210885440",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "En cuanto hay algo que arreglar en un entorno selvático, él se quita el traje, se despoja de todos sus atavíos, se pone un taparrabos que tiene guardado en su casita del árbol, coge su cuchillo.",
-          "starts": [
-            0.02, 0.2, 0.8, 0.95, 1.17, 1.25, 2.77, 2.88, 3.01, 3.45, 4.43,
-            4.64, 4.83, 5.06, 5.14, 6.73, 6.94, 7.46, 7.53, 7.71, 7.87, 8.34,
-            8.51, 8.78, 8.89, 9.47, 9.58, 9.77, 10.39, 10.83, 10.97, 11.36,
-            11.45, 12.07, 12.34, 12.47
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:26845",
-      "context": "Sobre el Tarzán de Burne Hogarth",
-      "clip": "tarzan-juan-pavazos",
-      "startsAtSeconds": 4483,
-      "loudness": "38696978899998608865775679989988897588899888899688987877988978654222286989998977687788364430",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Comprarte esta maravilla que Rodrigo le regaló a Arturo, y yo le regalé una a Rodrigo, y a mí me costó 70 pavazos. Así que no os recomendamos que la compréis.",
-          "starts": [
-            0.02, 0.58, 0.82, 1.58, 2.35, 2.63, 2.73, 2.96, 3.08, 3.49, 3.56,
-            3.69, 3.79, 4.11, 4.28, 4.34, 4.8, 4.88, 4.94, 5.05, 5.13, 5.39,
-            6.0, 6.88, 7.2, 7.36, 7.51, 7.57, 8.07, 8.14, 8.22
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:26845",
-      "clip": "tarzan-arturo-regalos",
-      "startsAtSeconds": 4504,
-      "loudness": "888889897948688885864689898967888888879959998323387959967844786655432985713",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "Todos nos regalamos cosas unos a otros. Yo nunca os he regalado nada a vosotros, pero queda implícito también.",
-          "starts": [
-            0.02, 0.32, 0.51, 1.04, 1.47, 1.82, 1.88, 2.26, 2.38, 2.72, 2.88,
-            2.97, 3.29, 3.55, 3.62, 4.05, 5.25, 5.46, 6.09
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:26845",
-      "context": "Sobre el grito de Tarzán",
-      "clip": "tarzan-juan-cuerda",
-      "startsAtSeconds": 4551,
-      "loudness": "888878499678888787888788786959993987797487198747787576999872798889988775789997787998898614000063",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Había competiciones para ver quién lo hacía mejor, y era un desafío, ¿eh? Porque te dejabas media cuerda vocal ahí.",
-          "starts": [
-            1.84, 2.11, 2.66, 2.74, 2.83, 3.06, 3.16, 3.44, 4.0, 6.0, 6.09,
-            6.21, 6.69, 6.82, 7.0, 7.09, 7.39, 8.05, 8.3, 8.58
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:26845",
-      "context": "Rodrigo va a hacer el grito de Tarzán",
-      "clip": "tarzan-arturo-carrera",
-      "startsAtSeconds": 4603,
-      "loudness": "88998885769764588586288974789577745979958888967984100079998587688721868878887776773698998994128589873983756888957976699743247973100010",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "Tienes una carrera impecable, eres respetado como escritor, como director, como parte integrante de Todopoderosos. Déjale, déjale. Te puedes ir a la mierda por intentar esto.",
-          "starts": [
-            0.02, 0.2, 0.31, 0.64, 1.46, 1.82, 2.64, 2.86, 3.45, 4.36, 5.43,
-            6.79, 7.08, 7.58, 7.66, 8.4, 8.74, 9.44, 9.52, 10.11, 10.39, 10.5,
-            10.64, 11.23, 11.39, 11.84
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:26845",
-      "context": "Rodrigo ha hecho el grito de Tarzán",
-      "clip": "tarzan-arturo-bluf",
-      "startsAtSeconds": 4688,
-      "loudness": "7887887848887684895888889489788888787874887218988759976897321695997994107598314789998836686540",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "Años llevamos esperando que tropiece de una vez para ponernos nosotros diciendo: ¿veis lo que decíamos de él? ¿Veis que era un bluf? Pues no, o sea, no va a pasar.",
-          "starts": [
-            0.02, 0.34, 0.75, 1.21, 1.32, 2.03, 2.1, 2.32, 2.55, 2.84, 3.36,
-            3.86, 4.55, 4.75, 4.85, 4.97, 5.48, 5.63, 6.16, 6.34, 6.46, 6.54,
-            6.69, 7.21, 7.37, 7.79, 7.86, 8.06, 8.29, 8.43, 8.69
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:26845",
-      "context": "Por qué Chita es mona en España",
-      "clip": "tarzan-rodrigo-concepcion",
-      "startsAtSeconds": 4787,
-      "loudness": "88888998867600006799987878798887888928677188602223389888999663698899854479574110876858774798897969875766889987752347989798788756778567887789869789987985873566778968788888887878888866640",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "El traductor probablemente pensó: seguramente el nombre de la mona sea Concepción, y su nombre natural...",
-          "starts": [
-            0.02, 0.12, 0.43, 0.74, 1.65, 2.34, 2.48, 2.96, 3.02, 3.11, 3.37,
-            3.7, 5.15, 5.26, 5.43, 6.28
+            8.1, 9.53, 10.0, 10.19, 11.13, 11.21, 11.37, 13.14, 14.71, 14.85,
+            15.37, 16.04, 16.17, 16.28, 16.6, 17.05, 17.29, 17.35, 17.52, 17.89,
+            17.95, 18.08, 19.38, 19.51, 20.04, 20.25, 21.33, 21.43, 21.66,
+            22.52, 23.32, 23.97, 24.11, 24.54, 24.68, 25.09, 25.51, 26.05,
+            26.13, 26.82, 26.92, 26.98, 27.5, 27.73, 27.82, 27.94, 28.84, 29.75,
+            30.08, 33.1, 33.17, 33.82, 35.34, 35.4, 36.49, 36.88, 37.38, 37.53,
+            37.82, 38.44, 39.82, 39.93, 40.28, 41.49, 41.58, 41.92, 41.98,
+            42.21, 42.89, 43.38, 43.61, 44.41, 44.56, 44.92, 45.09, 45.46,
+            45.76, 45.91, 45.99, 46.36, 46.62, 47.25, 48.89, 49.09, 49.7
           ]
         },
         {
           "host": "arturo-gonzalez-campos",
-          "text": "Conchita, ¿no?",
-          "starts": [7.46, 8.64]
+          "text": "Sería un poco como acaba realmente el homenaje a la novela, como acaba la de Tim Burton, ¿no? Sería, digamos, un mundo más real, solo que los seres humanos son monos, son simios.",
+          "starts": [
+            50.39, 50.74, 50.93, 51.41, 51.9, 53.16, 54.37, 54.52, 54.87, 54.93,
+            55.03, 55.31, 55.49, 55.76, 55.88, 55.95, 56.2, 56.7, 56.82, 57.66,
+            57.92, 58.1, 58.36, 59.15, 59.53, 59.85, 64.17, 64.46, 64.76, 65.45,
+            65.65, 66.11, 66.31
+          ]
         },
         {
           "host": "rodrigo-cortes",
-          "text": "Y sería eso.",
-          "starts": [10.39, 10.48, 10.83]
-        },
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "Te lo he matado, Rodrigo, perdóname. Te lo he robado de mala manera.",
+          "main": true,
+          "text": "De hecho, el guion original de Serling era una sociedad muy avanzada tecnológicamente y por razones presupuestarias dijeron: ¿y si no la hacemos tan avanzada tecnológicamente y la podemos abordar presupuestariamente?",
           "starts": [
-            11.5, 11.59, 11.69, 11.75, 12.23, 12.67, 16.37, 16.49, 16.58, 16.68,
-            17.15, 17.24, 17.48
+            66.83, 66.91, 67.05, 67.14, 67.31, 67.65, 67.91, 68.17, 68.49,
+            68.64, 68.87, 69.29, 69.77, 70.97, 71.05, 71.16, 71.42, 72.45,
+            72.81, 72.88, 73.05, 73.22, 73.28, 73.62, 73.77, 76.53, 77.34,
+            77.44, 77.57, 78.22, 78.89
           ]
         }
       ]
     },
     {
-      "title": "movie:26845",
-      "context": "Sobre «Greystoke»",
-      "clip": "tarzan-juan-liana",
-      "startsAtSeconds": 4952,
-      "loudness": "47689989987886898995568936665668987998798977666759998777111876379777677645774799572",
+      "title": "movie:871",
+      "context": "Los trajes de captura de movimiento de Matt Reeves y Andy Serkis",
+      "clip": "planet-of-the-apes-3754-3813",
+      "startsAtSeconds": 3754,
+      "loudness": "763788888799789886795606885895971088985878798848889854778998868867687940268889978798589827654578860888899898777678779965888696898688866772224889898852209987888698989973200888455599965110899969889868499721158557688999972226987538788886333221116862179998974776768978885876577589898856786778621158998889845221179979998777676643968988499888998652888988778776576775577886576597438995988728988878798889788558757777778789867788897883127899977989968786878846987777677888897378888898963327978976868975788968988878971655789889886577889867766898862216889869998879676898677865555566799698987630789662",
       "lines": [
         {
           "host": "juan-gomez-jurado",
           "main": true,
-          "text": "Se toma muy en serio a sí misma y, claro, el material no se lo permite, porque es la historia de un señor saltando de liana en liana.",
+          "text": "La de 2014 de Matt Reeves me flipó. Pero la que más me gusta de todas, para mí, es la de 2017, La Guerra del Planeta de los Simios, que me parece un peliculón como la copa de un pino. Es que Matt Reeves sabe lo que hace. Es un señor que además fíjate que estaba contando con actores con bolitas encima. No sé cómo se llaman estos trajes de...",
           "starts": [
-            0.02, 0.23, 0.58, 0.88, 0.99, 1.25, 1.31, 1.45, 2.0, 2.08, 2.48,
-            2.67, 3.29, 3.44, 3.57, 3.66, 4.14, 4.54, 4.7, 4.76, 5.07, 5.13,
-            5.23, 6.23, 6.77, 6.83, 7.11, 7.18
+            0.31, 0.53, 0.65, 1.44, 1.53, 1.77, 2.34, 2.62, 3.45, 3.64, 3.8,
+            3.98, 4.33, 4.47, 4.81, 4.87, 5.4, 5.57, 5.75, 5.83, 5.93, 6.55,
+            7.28, 7.5, 7.81, 7.93, 8.23, 8.29, 8.43, 8.88, 8.99, 9.11, 9.58,
+            9.94, 10.75, 10.97, 11.1, 11.34, 11.4, 11.51, 11.88, 11.99, 12.09,
+            12.36, 12.54, 12.8, 12.9, 13.06, 13.37, 13.52, 14.05, 14.43, 14.52,
+            15.46, 15.82, 15.9, 16.15, 17.11, 17.55, 19.07, 19.26, 19.7, 27.42,
+            27.59, 27.68, 27.82, 27.99, 28.05, 28.21, 29.34
           ]
-        }
-      ]
-    },
-    {
-      "title": "movie:26845",
-      "context": "Sobre los censores y Chita",
-      "clip": "tarzan-arturo-chita",
-      "startsAtSeconds": 4877,
-      "loudness": "7878677976965566197999972167888786878986587788872116962006767999988720028677758777899869876575972108787635888984798563",
-      "lines": [
+        },
+        {
+          "host": null,
+          "text": "Bolitas.",
+          "starts": [29.88]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Bolitas.",
+          "starts": [30.78]
+        },
+        {
+          "host": null,
+          "text": "El nombre técnico es Bolitas.",
+          "starts": [31.31, 31.38, 31.58, 31.94, 32.0]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Los trackers que llevan en los trajes.",
+          "starts": [32.39, 32.59, 33.04, 33.15, 33.43, 33.57, 33.89]
+        },
         {
           "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "Empieza a maquillarse y se pone la ropa de Jane, etcétera. Entonces, para no liarla, lo que dijeron fue: bueno, es mona, que quede claro.",
+          "text": "Trackers le llaman algunos, los pijos. La mayoría de la gente dice, bueno.",
           "starts": [
-            0.02, 0.25, 0.31, 1.2, 2.6, 2.73, 3.01, 3.14, 3.49, 3.58, 3.94,
-            5.08, 5.77, 5.99, 6.17, 7.36, 7.49, 7.65, 8.52, 9.38, 9.91, 10.05,
-            10.4, 10.55, 10.76
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:26845",
-      "clip": "tarzan-rodrigo-productor",
-      "startsAtSeconds": 5052,
-      "loudness": "5766887789877678777766499899888863221009987971088888711239847979898886629987768677773998847778683798998612006753",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Aquí siempre creemos que el productor es un señor con un puro grande y con tirantes, y en realidad es el que le lleva el proyecto al estudio, o que trabaja en el estudio, y les convence de que es buena idea.",
-          "starts": [
-            0.02, 0.19, 0.45, 0.71, 0.77, 0.83, 1.12, 1.23, 1.33, 1.67, 1.88,
-            2.25, 2.58, 2.88, 2.96, 3.86, 4.71, 4.8, 4.87, 5.68, 6.05, 6.2,
-            6.33, 6.4, 6.6, 6.66, 6.98, 7.04, 7.51, 7.58, 7.67, 7.89, 8.11,
-            8.33, 8.74, 8.8, 8.94, 9.36, 9.43, 9.53, 9.74, 9.99
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:26845",
-      "context": "Sobre «Reina Roja»",
-      "clip": "tarzan-juan-reina",
-      "startsAtSeconds": 5285,
-      "loudness": "788799988878989899862124435453234433221100000089988889999752787778968689669138685998768773383599389787457878898760688788887486688877996798787300797888999977868897768962000220",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Había una señora que tenía monos en la cabeza. Y los monos aparecían. Y podéis estar preguntándoos: ¿y por qué monos en vez de pájaros, Juan? Porque los monos se cagan encima.",
-          "starts": [
-            0.02, 0.2, 0.33, 0.61, 0.69, 0.98, 1.36, 1.43, 1.52, 4.67, 4.81,
-            5.0, 6.6, 7.35, 7.98, 8.8, 9.63, 12.42, 12.49, 12.63, 12.77, 13.11,
-            13.22, 13.31, 13.38, 13.8, 14.46, 14.81, 15.0, 15.54, 15.74, 16.09
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:26845",
-      "clip": "tarzan-rodrigo-secreto",
-      "startsAtSeconds": 5374,
-      "loudness": "769989858866650678979608789888587889875689889777778788518899898989984756746333243232243334308999999511008987876999679846788876888689830004998898786877758777788877868776987798488999588266566756655544889969848986888876879578888859887978986133110",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "¿En qué sentido no es fiable el mono? O sea, ¿tú no puedes confiar en el mono? ¿Tú le confías un secreto a un mono...?",
-          "starts": [
-            0.02, 0.14, 0.27, 0.59, 0.67, 0.83, 1.0, 1.1, 1.53, 1.59, 1.69,
-            1.81, 1.94, 2.3, 2.76, 3.3, 3.39, 3.96, 4.1, 4.2, 4.59, 4.68, 5.0,
-            5.06, 5.17
-          ]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "¿Y va largándolo por ahí?",
-          "starts": [5.63, 5.75, 5.88, 6.44, 6.54]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "text": "No, pero tampoco le dejarías a tu hijo recién nacido.",
-          "starts": [
-            9.25, 10.44, 10.71, 11.26, 11.36, 11.95, 12.05, 12.18, 12.45, 12.83
-          ]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "Si le dejas a tu hijo recién nacido, el que no eres confiable eres tú.",
-          "starts": [
-            15.62, 15.69, 15.85, 16.12, 16.19, 16.27, 16.43, 16.64, 16.91,
-            16.97, 17.1, 17.26, 17.4, 17.91, 18.06
+            34.2, 34.49, 34.6, 34.84, 35.29, 35.39, 35.75, 36.02, 36.41, 36.48,
+            36.54, 36.75, 36.9
           ]
         },
         {
           "host": "juan-gomez-jurado",
-          "text": "No le puedes poner a un mono, por ejemplo, a llevar las arras en tu boda.",
+          "main": true,
+          "text": "Son los trajes de pelotitas de ping-pong que habéis visto en muchas ocasiones, con Andy Serkis de nuevo inmenso, como por otro lado siempre que se pone un traje de pelotas de ping-pong. Y en esta peli llega a sitios muy increíbles.",
           "starts": [
-            19.8, 20.09, 20.2, 20.51, 20.77, 20.84, 21.01, 21.28, 21.43, 22.0,
-            22.13, 22.43, 22.71, 23.07, 23.23, 23.36
+            37.36, 37.6, 37.74, 38.05, 38.31, 38.76, 38.83, 39.21, 39.29, 39.53,
+            40.08, 40.71, 41.04, 41.5, 41.7, 41.95, 42.87, 42.95, 43.44, 44.08,
+            44.31, 44.45, 44.61, 44.84, 45.35, 45.74, 45.83, 45.98, 46.05,
+            46.35, 46.78, 47.09, 47.16, 48.21, 48.34, 48.46, 48.72, 49.15,
+            49.55, 49.61, 50.01, 51.23
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "La batalla de los simios, la batalla final, es una locura, os la recomiendo mucho.",
+          "starts": [
+            52.77, 52.87, 53.98, 54.26, 54.44, 54.9, 54.97, 55.23, 55.63, 55.83,
+            56.86, 57.25, 57.42, 57.52, 57.82
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:871",
+      "context": "El improbable éxito de Rupert Wyatt y el regreso de la saga",
+      "clip": "planet-of-the-apes-3814-3884",
+      "startsAtSeconds": 3814,
+      "loudness": "588888789774299888777887755788778898975767888998221010099997756986867588875899857511589997776677726776777888677579886679998777689973233221121298888889689984985688898788959763666510278788976799768899778774676978872221006988898887988887685788768866783997988787382776577867882858889897568877677877757746029878886889423320008999968977777898877777876565557989968987775678876777789864773766778857899958999897100100006999998599861000000000069799972679886755789774878676688567889971211068777877789978878674777773011007899778688877857789988820013998859888500777776576678888988496878587878886252779723320766887789961331678989899788677774646547677897299510437997106879978875756556989969598942666857662221278654",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Tim Burton, todos sabemos, y ya hablamos en su programa, que hizo un remake del Planeta de los Simios. Pero luego esto se recuperó, este universo. No era exactamente un reboot, porque era un planteamiento completamente distinto en la película de Rupert Wyatt, que resultó en una muy buena película contra todo pronóstico, de gran éxito de público y además de gran éxito crítico, cuando en realidad nadie sabía muy bien qué estaba haciendo durante el rodaje, había desacuerdos creativos constantes entre un director que no volvió a repetir en las siguientes sagas a pesar del éxito. La gente de producción consideraba que no tenía ni idea de lo que tenía entre manos. Él no se sabe hasta qué punto sabía lo que estaba haciendo o no, pero de forma improbable devino una película estupenda por muchas razones, que funciona muy bien y en la que Andy Serkis, parece que estamos cruzando universos con El Señor de los Anillos constantemente, interpreta al simio principal, a César, recuperan el nombre, por la técnica del motion capture, lo interpreta todo él y digitalmente se recrean todos sus movimientos, su voz, etcétera.",
+          "starts": [
+            0.16, 0.32, 0.48, 0.65, 1.3, 1.43, 1.53, 1.92, 1.98, 2.11, 2.49,
+            2.61, 2.79, 3.09, 3.62, 3.84, 4.21, 4.27, 4.47, 5.52, 5.68, 5.91,
+            6.09, 6.6, 7.33, 7.53, 8.46, 8.78, 8.87, 9.26, 9.36, 9.77, 9.95,
+            10.08, 10.2, 10.64, 11.09, 11.48, 11.54, 11.62, 12.03, 12.34, 12.64,
+            14.16, 14.33, 14.71, 14.79, 15.11, 15.58, 15.96, 16.37, 16.67,
+            16.92, 18.2, 18.31, 18.61, 19.11, 19.23, 19.64, 19.74, 20.0, 20.09,
+            20.23, 20.59, 21.84, 22.11, 22.21, 22.51, 22.72, 22.96, 23.14,
+            23.28, 23.36, 23.58, 23.92, 24.27, 24.46, 25.05, 25.32, 25.82,
+            26.29, 26.8, 26.96, 27.06, 27.42, 27.56, 27.75, 28.05, 28.15, 28.48,
+            28.55, 28.68, 29.01, 29.33, 29.86, 30.49, 30.64, 32.44, 32.52,
+            32.73, 32.79, 33.1, 33.54, 33.67, 33.79, 34.01, 34.07, 34.27, 34.33,
+            34.41, 34.5, 34.76, 34.98, 35.63, 35.93, 36.18, 36.33, 36.61, 36.82,
+            36.94, 37.25, 37.51, 37.59, 37.68, 37.96, 38.32, 38.38, 38.54,
+            38.75, 38.82, 39.2, 40.49, 41.78, 43.58, 43.91, 44.63, 44.81, 45.43,
+            45.97, 46.07, 46.63, 46.97, 47.84, 47.94, 48.06, 48.18, 48.41,
+            48.65, 49.04, 49.31, 49.47, 49.75, 50.96, 51.48, 51.57, 51.64,
+            51.84, 51.9, 52.05, 52.36, 53.69, 54.71, 55.73, 56.79, 57.62, 58.45,
+            59.42, 59.96, 60.1, 61.08, 61.19, 61.31, 61.72, 61.85, 62.44, 62.89,
+            62.97, 63.47, 64.01, 64.77, 65.45, 65.95, 66.13, 66.47, 66.71,
+            66.85, 67.54, 67.72, 68.09
           ]
         }
       ]
     },
     {
       "title": "movie:26845",
-      "clip": "tarzan-rodrigo-arras",
-      "startsAtSeconds": 5410,
-      "loudness": "79968878988399877476889678995757578979985369899829688887997982799867836557866746999779899998710189789899897259798678888389877468787988747988877676849978853444856",
+      "context": "Tarzán como proto-superhéroe pulp antes de Superman y su retrato en las novelas",
+      "clip": "tarzan-the-ape-man-4105-4185",
+      "startsAtSeconds": 4104,
+      "loudness": "9983068787210788754543783899785981084728889789970028586778778883107638888848589898425775887776666577678888811088777587778717476998768995307883086768777808882986675689820115766547574888878997788887779622178984887488987654324444879652679785022179876675665775876777788998868778898787876686957811388999420765747976787664775464789797887887787478961067489997765876678884258768887799885857875785656879984243689876887228996877987688822097889888787887878677878848878877571158879778888889889821010098996125442036785676798359787899982108888177969958767878899521049897778898576540376597828999578777776536985158799779986100010056989788995887787785687997710000427996998256167798869998876000000889997517786787755884888877566567799699787101077789778659887766458999973220078854135796877887889998798978668885577773767878554",
       "lines": [
         {
-          "host": "rodrigo-cortes",
+          "host": "juan-gomez-jurado",
           "main": true,
-          "text": "Solo podemos considerar que un mono a quien le cedes las arras no es confiable si el mono te promete que lo va a hacer muy bien.",
+          "text": "Tarzán encaja perfectamente en la línea de personajes como El Zorro, Doc Savage, aunque fuera un poco posterior, o La Sombra. Es un personaje que es un proto superhéroe, lo más cercano a los superhéroes que tenemos antes de que llegue Superman.",
           "starts": [
-            0.02, 0.31, 0.63, 1.12, 1.24, 1.4, 1.82, 1.92, 2.13, 2.34, 2.69,
-            2.88, 3.29, 3.42, 3.49, 4.13, 4.33, 4.43, 4.87, 4.98, 5.53, 5.64,
-            5.73, 5.79, 5.85, 6.19, 6.51
-          ]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "Pero si es un mono y tú le das las arras...",
-          "starts": [
-            8.04, 8.31, 9.64, 9.96, 10.24, 10.87, 10.99, 11.16, 11.44, 11.64,
-            12.12
+            2.24, 2.68, 3.48, 4.18, 4.24, 4.35, 5.12, 5.21, 5.88, 6.63, 6.78,
+            8.26, 9.74, 11.22, 11.48, 11.69, 11.78, 12.27, 12.61, 12.94, 13.09,
+            13.81, 13.95, 14.28, 14.79, 14.93, 15.05, 15.7, 16.05, 17.36, 17.64,
+            17.84, 18.31, 18.38, 18.51, 18.98, 19.08, 19.44, 19.67, 19.76,
+            21.61, 23.47
           ]
         },
         {
           "host": "arturo-gonzalez-campos",
-          "text": "Si el mono te dice: mírame a los ojos, confía en mí.",
+          "text": "¿Hablas de Tarzán de los monos, no?",
+          "starts": [25.32, 25.59, 25.7, 26.04, 26.1, 26.23, 26.46]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Antes de que llegue Superman. Digo que las proezas que Tarzán es capaz de hacer, de vencer a un león con sus propias manos, derrotar a un gorila, por supuesto lo de las lianas, todas esas cosas eran imposibles, pero estaban perfectamente justificadas a través de su origen mitológico, que era el hecho de que le habían abandonado en la selva.",
           "starts": [
-            12.6, 12.73, 12.83, 13.05, 13.18, 13.58, 13.99, 14.05, 14.22, 14.55,
-            14.98, 15.13
+            26.63, 27.4, 27.46, 27.53, 27.69, 28.29, 28.51, 31.97, 32.14, 32.78,
+            32.91, 33.23, 33.32, 33.62, 33.69, 34.43, 34.51, 34.79, 34.85,
+            34.95, 35.19, 35.32, 35.47, 35.84, 36.64, 36.98, 37.04, 37.15,
+            39.89, 39.96, 40.21, 40.32, 40.39, 40.56, 41.13, 41.29, 41.45,
+            41.78, 41.94, 42.78, 42.91, 43.16, 43.67, 44.41, 44.5, 44.8, 44.87,
+            45.05, 45.46, 46.44, 46.5, 46.56, 46.64, 46.83, 46.89, 46.99, 47.07,
+            47.28, 47.74, 47.81, 47.88
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Le habían criado los monos.",
+          "starts": [50.14, 50.2, 50.42, 50.68, 50.84]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Le crían los monos. Y entonces, por el hecho de estar criado por monos, lo que tiene es unos poderes prácticamente sobrehumanos. Pero tú que has leído las novelas.",
+          "starts": [
+            51.27, 51.4, 51.69, 51.82, 52.53, 52.62, 52.89, 53.1, 53.22, 53.51,
+            53.57, 53.85, 54.23, 54.41, 55.41, 55.53, 55.66, 56.1, 57.32, 57.53,
+            58.02, 58.48, 59.19, 59.65, 59.74, 59.8, 59.9, 60.05, 60.21
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Sabes que allí era un Tarzán muy culto, que conocía varios idiomas y que, bueno, de hecho, era Lord Greystoke.",
+          "starts": [
+            61.45, 61.99, 62.11, 62.53, 62.84, 63.14, 63.43, 63.65, 65.2, 66.03,
+            66.31, 66.6, 67.96, 68.05, 68.7, 68.96, 69.02, 69.16, 69.27, 70.91
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "En alguna de las novelas vuelve a la civilización, etcétera. Y se enseña a leer a sí mismo, que esta es una cosa preciosísima.",
+          "starts": [
+            72.56, 72.7, 72.94, 73.01, 73.13, 73.42, 73.49, 73.77, 73.86, 75.52,
+            76.57, 77.11, 77.22, 77.49, 77.55, 77.72, 77.79, 77.96, 78.46,
+            78.54, 78.67, 78.75, 79.05, 79.26
           ]
         }
       ]
     },
     {
       "title": "movie:26845",
-      "clip": "tarzan-arturo-lobo",
-      "startsAtSeconds": 5523,
-      "loudness": "88977885876779888421199867885676785899888788667874447973434389838998589988667776585789697977886232107530",
+      "context": "El plan original de Edgar Rice Burroughs de hacer de Tarzán un agente secreto",
+      "clip": "tarzan-the-ape-man-4270-4331",
+      "startsAtSeconds": 4269,
+      "loudness": "76887887889975677567788678777768888536657757889721028988720000688739396987667789736677531288863889877788878888758765528869766586544888788720777888767767499722165478987887785978973446565547876889886831778893213687198973899788775666554894889899776477857867588798799984205698648746888866664110466565558777698311878883698856899972100829975885884766977373464556398859857889972105544889787876507995747568486776578786766999877889972200001695839997777787784589586598720089987577689984775878888775978425778778889846677589620786877378989897788745877120257377888788886899388476446789885869958875110554456665448898866677538743398865",
       "lines": [
         {
           "host": "arturo-gonzalez-campos",
           "main": true,
-          "text": "Un mono se parece demasiado a algo de lo que podías encariñarte. A un lobo le das tus arras y no lo hace bien, y dices: normal. Pues normal, porque eres un lobo.",
+          "text": "Tarzán, la primera novela, tal y como la tenía él en la cabeza, o eso él ha contado, era una especie de Tarzán Begins. Es decir, él lo que quería era luego tener a un agente secreto, que de hecho en la segunda novela por eso vuelve a la civilización, y lo que quería era tener una especie de James Bond, porque él admiraba mucho ese pulp. Entonces todo lo que cuenta en la novela primera es la formación de un héroe que luego va a ser llevado a la civilización con esos superpoderes y que los va a utilizar para sus investigaciones. De hecho, en la segunda novela investiga contra unos espías, creo que rusos o malayos, no lo sé.",
           "starts": [
-            0.02, 0.13, 0.31, 0.44, 0.85, 1.33, 1.39, 2.1, 2.17, 2.27, 2.38,
-            2.88, 3.5, 3.64, 3.76, 4.13, 4.25, 4.39, 4.58, 6.02, 6.53, 6.68,
-            6.76, 6.97, 7.25, 7.32, 7.55, 8.09, 8.25, 8.64, 8.91, 9.08, 9.22
+            0.17, 0.35, 0.43, 0.77, 1.83, 1.94, 2.0, 2.19, 2.28, 2.64, 2.76,
+            2.89, 2.99, 3.42, 3.57, 3.96, 4.16, 4.22, 5.18, 6.26, 6.54, 7.08,
+            7.34, 7.77, 8.2, 8.32, 8.99, 9.17, 9.26, 9.41, 10.05, 10.24, 10.49,
+            10.76, 10.86, 11.04, 11.51, 12.23, 12.4, 12.47, 12.67, 12.78, 12.86,
+            13.37, 13.99, 14.11, 14.3, 14.61, 14.67, 14.76, 15.88, 15.95, 16.03,
+            16.14, 16.43, 16.56, 16.74, 16.85, 17.15, 17.21, 17.51, 17.87,
+            18.28, 18.87, 19.43, 20.03, 20.25, 20.87, 21.21, 21.46, 21.56, 21.7,
+            22.35, 22.8, 23.06, 23.5, 24.62, 24.82, 24.93, 25.78, 25.88, 26.11,
+            26.81, 26.93, 27.19, 27.25, 27.31, 27.55, 28.11, 28.23, 29.75,
+            30.77, 30.98, 31.42, 32.92, 33.01, 33.19, 33.47, 33.77, 33.91,
+            34.74, 34.92, 35.15, 35.92, 35.98, 36.14, 36.21, 36.28, 36.59,
+            37.35, 38.03, 38.34, 38.58, 39.16, 39.3, 39.62, 40.13, 40.27, 40.93,
+            41.0, 41.1
           ]
+        },
+        {
+          "host": null,
+          "text": "No, son rusos, son rusos.",
+          "starts": [41.2, 41.41, 41.63, 41.91, 42.04]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Y lo que ocurre es que precisamente el éxito de Tarzán en el cine le hace volver a la selva y le hace dejarlo ahí y le hace romper los planes que él tenía, que era de un héroe pulp venido a nuestros días y ejercitando un poco como La Sombra.",
+          "starts": [
+            43.1, 43.18, 43.32, 43.45, 43.83, 43.92, 44.02, 44.53, 44.72, 45.14,
+            45.21, 46.76, 46.91, 47.05, 47.59, 47.75, 48.11, 48.49, 48.57,
+            48.68, 49.36, 49.42, 49.5, 49.7, 50.15, 50.47, 50.54, 50.82, 51.53,
+            51.93, 52.14, 52.46, 52.56, 52.63, 52.93, 53.0, 53.07, 55.27, 55.36,
+            55.64, 56.86, 57.23, 57.29, 57.69, 59.02, 59.33, 60.47, 60.53,
+            60.68, 60.84, 60.92
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:26845",
+      "context": "El Tarzán de Johnny Weissmuller y el secreto de su grito",
+      "clip": "tarzan-the-ape-man-4518-4583",
+      "startsAtSeconds": 4518,
+      "loudness": "8958868650899899888968878784756254438888889728988883865665766678998897758788998795992877873001222013469969875988888268778589874688664647561998789688788867676788887398899966376866749998742768865634554409999969788886789877778777788898999872099898520011002886999853189997975368577999764578883789778988887789643222001189889975588788887666778888777769857888687888888778887998598588568679862777657699876378869988857487998578699789824200078888787642453564748786799968847886230077787779887678675787875897858688761107755668767998768477576899666788761251688877658954559777896888898989898486877883667630059998799666300069987888889888876778853233333379989989868985176520",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Nuestro Tarzán en realidad tiene muy poco que ver con el de Edgar Rice Burroughs. Muy poco. Nuestro Tarzán es el que nace en Tarzán de los Monos también, pero el de W. S. Van Dyke, que es el que encarna Johnny Weissmuller.",
+          "starts": [
+            0.02, 0.36, 0.98, 1.07, 1.3, 1.49, 1.64, 1.86, 1.95, 2.05, 2.17,
+            2.44, 2.64, 2.83, 3.03, 3.23, 3.35, 3.62, 3.93, 4.51, 4.65, 4.74,
+            4.88, 5.47, 5.56, 5.84, 5.91, 6.03, 6.28, 6.68, 6.85, 6.97, 7.48,
+            7.98, 8.49, 8.7, 10.47, 10.58, 10.91, 11.01, 11.1, 11.66, 12.04
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Johnny Weissmuller con el pecho alto.",
+          "starts": [12.41, 12.69, 12.97, 13.14, 13.22, 13.52]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "El campeón olímpico de la natación. Era un zepelín ese pecho. Varias veces medallista de oro, no recuerdo ahora el número de ellas. Con su grito legendario, que al menos cuando yo era pequeño repetíamos en los recreos, cada cual a su manera.",
+          "starts": [
+            13.93, 16.01, 16.67, 17.49, 17.55, 17.64, 18.37, 18.45, 18.96,
+            19.47, 19.71, 20.29, 20.69, 20.92, 21.45, 21.53, 21.74, 21.88,
+            22.29, 22.65, 22.81, 23.17, 23.9, 25.32, 25.48, 26.44, 27.28, 28.37,
+            28.48, 28.6, 28.84, 29.04, 29.1, 29.23, 29.63, 30.1, 30.23, 31.47,
+            32.27, 32.49, 32.81, 32.91, 33.18
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Había competiciones para ver, yo no lo voy a hacer, pero había competiciones para ver quién lo hacía mejor y era un desafío, ¿eh? Porque te dejabas media cuerda vocal ahí.",
+          "starts": [
+            33.59, 33.79, 34.44, 34.57, 34.89, 35.0, 35.09, 35.15, 35.21, 35.27,
+            35.46, 35.61, 35.88, 36.43, 36.51, 36.6, 36.83, 36.93, 37.21, 37.77,
+            39.77, 39.86, 39.98, 40.46, 40.59, 40.77, 40.86, 41.16, 41.82,
+            42.07, 42.35
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "main": true,
+          "text": "Sobre todo porque el grito tal cual está hecho de manera manual, quiero decir, no es un señor pegándose gritos, sino que hay leones puestos hacia atrás, o sea, es una cosa de laboratorio.",
+          "starts": [
+            43.09, 43.31, 43.47, 44.54, 44.77, 45.14, 45.36, 45.77, 46.04,
+            47.05, 47.12, 47.46, 47.88, 48.03, 48.24, 48.38, 48.52, 48.62,
+            48.91, 49.43, 49.7, 49.95, 50.08, 51.58, 52.1, 52.53, 52.74, 53.24,
+            53.3, 53.41, 53.54, 55.83, 56.09, 56.17
+          ]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "No cantaba él.",
+          "starts": [57.78, 57.93, 58.32]
+        },
+        {
+          "host": null,
+          "text": "No cantaba él. Era el Milli Vanilli de aquella época.",
+          "starts": [
+            58.58, 58.65, 58.93, 60.93, 61.05, 61.51, 61.98, 62.44, 62.57, 62.83
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "text": "De hacer el ridículo.",
+          "starts": [63.96, 64.03, 64.25, 64.49]
         }
       ]
     },
     {
       "title": "movie:62131",
-      "context": "Las reglas del científico",
-      "clip": "link-rodrigo-reglas",
-      "startsAtSeconds": 6171,
-      "loudness": "8889998785999517787898987476884217789747866332334768997999836878888843333318989988899788689887689978777656278888856587874898778877646898899799533667976475550",
+      "context": "El científico y el orangután resabiado de Link",
+      "clip": "link-6156-6242",
+      "startsAtSeconds": 6155,
+      "loudness": "899786869896286888869876677887618663869887778758887988784737777783777787899862122103997999635666899957986227878737779864413339988875858888786687678972223333498999787879983677858979773749721477886377653223357788979997277688787323333099898887986876886865897877766552888687556868729877788575388988888894336688756767878832222899887623307898988696785988798972156658988859887675787768762376697877878777489984868887312237489885376756399931112009998888887316658899877678876648988757787767877788884987787889986433887899983243530009998288987667545861007757787998456666589998888889888400000000597798868876556379998775577658889693399875776875356798298888876663796986679999994112221007977898789877277768866886778898878818887887622100786786373378987897769887787868701112799987896178788877542210099972179968885785886588668779775088557579899984100187887887417762688788786211332009873",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Una de ellas, por ejemplo, es tener bien claro cuál es la especie dominante. Eso no lo olvida en ningún momento. Y otra, no tomarse demasiado en serio lo que hagan, simplemente perdonarlos, hagan lo que hagan, maten a quien maten, no permitir que las cosas escalen.",
+          "text": "Link es una película que podría haber sido de un mono bueno, con un científico que podría haber sido bueno, que hace experimentos con los monos, pero que no descuida un par de reglas cuando trata con sus monos de experimentación. Una de ellas, por ejemplo, es tener bien claro cuál es la especie dominante; eso no lo olvida en ningún momento. Y otra, no tomarse demasiado en serio lo que hagan, simplemente perdonarlos, hagan lo que hagan, maten a quien maten, no permitir que las cosas escalen, como se dice ahora. Y es una película que empieza no prometiendo demasiado, ni siquiera parece particularmente bien hecha, nos muestra a Elisabeth Shue recién salida de Karate Kid, en una casa alejada, al borde de un cortado, frente al mar, que podría ser casi la de El mar, el mar de Iris Murdoch. Pero empiezan a suceder cosas. Hay chimpancés, hay orangutanes y hay un mono que sabe que van a deshacerse de él, se desarrolla su inteligencia, hay códigos para que puedan expresarse a través de determinadas teclas y símbolos, y efectivamente hay un orangután que, como decíamos antes, es el mono resabiado por excelencia, el mono que lo ha visto todo y que dice: está bien que me quieras matar a mí, pero a mí en este mismo instante me está apeteciendo mucho conservar la vida, y segundo, bueno, hacértelo pagar.",
           "starts": [
-            0.02, 0.27, 0.36, 0.6, 0.7, 1.11, 1.48, 1.71, 1.87, 2.13, 2.3, 2.41,
-            2.5, 3.32, 4.93, 5.16, 5.27, 5.37, 6.07, 6.15, 6.46, 7.53, 7.62,
-            7.88, 7.99, 8.4, 8.74, 8.81, 9.05, 9.15, 9.28, 9.52, 9.76, 10.73,
-            10.97, 11.06, 11.21, 11.57, 11.93, 12.01, 12.67, 13.21, 13.35,
-            13.74, 13.81, 13.93, 14.57
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:62131",
-      "context": "Sobre «Atracción diabólica» (Monkey Shines)",
-      "clip": "link-juan-cuidado",
-      "startsAtSeconds": 6409,
-      "loudness": "6887887998821778988886779984115988711009978788787776978689798894999740154678379889876676887888997785877687987758873178997787533449675",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Psicoterapeuta, persona de servicios sociales dice: mira, te has quedado tetrapléjico, pero te va a cuidar esta mona.",
-          "starts": [
-            0.02, 1.34, 1.65, 1.71, 2.16, 3.15, 3.9, 4.14, 4.22, 4.31, 4.8, 5.3,
-            5.53, 5.67, 5.79, 5.85, 6.19, 6.52
-          ]
-        },
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "Pues está bien pensado. Mira, te has quedado ciego, pero te va a cuidar este perro, y nadie dijo nada.",
-          "starts": [
-            8.62, 8.79, 8.92, 9.07, 9.37, 9.54, 9.62, 9.71, 9.93, 10.2, 10.34,
-            10.44, 10.5, 10.56, 10.82, 11.01, 11.62, 11.7, 11.97, 12.19
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:62131",
-      "context": "Sobre «Atracción diabólica» (Monkey Shines)",
-      "clip": "link-rodrigo-mona",
-      "startsAtSeconds": 6438,
-      "loudness": "889788897859687787888888878768987432200998989673988699985655554029789988887686968778510987640",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Va a desarrollar esa territorialidad asesina y va a ir deshaciéndose de cuanto ser humano quiere acercarse a su amado.",
-          "starts": [
-            0.02, 0.1, 0.21, 0.72, 0.96, 2.55, 3.88, 4.12, 4.19, 4.25, 4.4,
-            5.33, 6.04, 6.75, 6.89, 7.18, 7.34, 7.85, 7.91, 8.12
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:62131",
-      "clip": "link-juan-irresponsable",
-      "startsAtSeconds": 6454,
-      "loudness": "7398688764958889988888776828786889988888588789567988111698789998677898839620588720",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Hace 19 minutos se ha dicho: si pones a alguien al cuidado de un mono, a lo mejor el irresponsable eres tú.",
-          "starts": [
-            0.02, 0.98, 1.45, 1.91, 1.97, 2.03, 2.35, 2.6, 3.08, 3.39, 3.8,
-            3.99, 4.44, 4.51, 4.84, 5.55, 5.63, 5.73, 6.02, 6.16, 6.91, 7.15
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:62131",
-      "clip": "link-rodrigo-mayordomo",
-      "startsAtSeconds": 6508,
-      "loudness": "68989799298987688697599776888784877988956995320111096299888848850889886699842011689988978997766767987788689722208889897798509976888789877553",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Siempre he pensado que el mono mayordomo de «Babe 2» es un homenaje a Link, llamado así, claro, en homenaje al eslabón perdido, que siempre vestía de forma impecable.",
-          "starts": [
-            0.02, 0.27, 0.33, 0.78, 2.45, 2.55, 2.8, 3.5, 3.65, 4.11, 5.08,
-            5.39, 5.57, 7.11, 7.19, 8.28, 8.63, 8.84, 9.22, 9.36, 9.81, 9.91,
-            10.31, 11.73, 11.81, 12.12, 12.61, 12.68, 12.88
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:62131",
-      "context": "Sobre George Miller y «Mad Max: Furia en la carretera»",
-      "clip": "link-juan-tanque",
-      "startsAtSeconds": 6596,
-      "loudness": "7878899888566546457879869766988878778276678898611078799878888887878777984856842487899969310686977884577888896465768898768876859887477982136764550",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Unos señores a hacer acrobacias encima de un tanque de gasolina, y un señor tocando una guitarra en llamas. Quiero decir que yo creo que el loco, o absoluto tarado, aparte de genio, porque es una de las mejores películas de este siglo.",
-          "starts": [
-            0.02, 0.29, 1.34, 1.7, 1.94, 2.58, 3.03, 3.09, 3.27, 3.87, 3.99,
-            5.25, 5.37, 5.58, 5.9, 6.33, 6.5, 6.8, 6.89, 7.25, 7.36, 7.56, 7.97,
-            8.11, 8.25, 8.34, 8.45, 9.35, 9.95, 10.4, 10.94, 11.24, 11.3, 11.71,
-            11.9, 11.99, 12.1, 12.16, 12.24, 12.54, 12.95, 13.01, 13.16
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:62131",
-      "context": "Sobre «Babe 2»",
-      "clip": "link-rodrigo-oscuridad",
-      "startsAtSeconds": 6621,
-      "loudness": "79997875177555433067968886899978628865376678787886712221037877788898988720067889887963077887778899710000000320079897887997768764457777769978981210796774999757765344320787523",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Tiene mucha más oscuridad. Es extraña, es sorprendente. Llegas a ver cosas francamente perturbadoras. Y sobre todo con este mono, precisamente, que nos lleva casi a «El crepúsculo de los dioses».",
-          "starts": [
-            0.02, 1.97, 2.27, 2.45, 2.93, 3.09, 3.9, 4.23, 7.66, 7.91, 7.99,
-            8.08, 8.67, 9.12, 11.4, 11.52, 11.83, 12.13, 12.28, 12.49, 12.85,
-            13.36, 13.44, 13.59, 13.81, 14.13, 14.46, 14.78, 15.41, 15.48, 15.76
+            0.02, 0.42, 0.57, 0.71, 1.26, 1.37, 1.73, 1.85, 2.15, 2.21, 2.36,
+            2.68, 3.13, 3.33, 3.5, 4.07, 4.17, 4.47, 4.59, 5.06, 5.46, 5.57,
+            5.73, 6.54, 6.93, 7.13, 8.38, 8.58, 9.64, 9.92, 10.76, 10.91, 11.37,
+            11.55, 12.48, 12.68, 12.96, 13.11, 13.4, 13.93, 13.99, 15.69, 15.94,
+            16.03, 16.27, 16.37, 16.78, 17.15, 17.38, 17.54, 17.8, 17.97, 18.08,
+            18.17, 18.99, 20.6, 20.83, 20.94, 21.04, 21.74, 21.82, 22.13, 23.2,
+            23.29, 23.55, 23.66, 24.07, 24.41, 24.48, 24.72, 24.82, 24.95,
+            25.19, 25.43, 26.4, 26.64, 26.73, 26.88, 27.24, 27.6, 27.68, 28.34,
+            28.88, 29.02, 29.41, 29.48, 29.6, 30.24, 30.81, 31.0, 31.77, 32.54,
+            33.23, 33.3, 33.37, 33.51, 33.75, 33.88, 34.24, 34.41, 35.64, 36.31,
+            36.41, 36.65, 36.98, 38.3, 38.49, 38.79, 38.94, 39.17, 39.41, 39.64,
+            40.0, 40.29, 41.54, 42.25, 42.61, 43.71, 43.83, 44.01, 44.92, 45.95,
+            46.09, 46.35, 46.41, 46.5, 47.06, 47.32, 47.4, 47.66, 47.77, 48.06,
+            48.21, 48.48, 48.62, 48.89, 49.07, 49.29, 49.45, 49.74, 50.39,
+            50.74, 52.14, 52.59, 52.99, 53.05, 53.45, 54.24, 54.38, 55.36,
+            55.52, 56.36, 56.42, 56.56, 56.86, 58.26, 58.36, 58.92, 59.11,
+            59.24, 59.34, 59.91, 60.0, 60.25, 60.42, 60.85, 60.98, 61.65, 61.87,
+            62.37, 62.54, 62.64, 62.94, 63.79, 63.86, 64.14, 64.2, 64.79, 65.37,
+            65.45, 67.17, 67.28, 68.0, 68.14, 68.49, 69.15, 69.24, 69.46, 69.82,
+            70.06, 70.18, 70.28, 70.87, 72.05, 72.16, 72.98, 73.13, 73.42,
+            73.52, 73.6, 73.66, 73.93, 74.36, 74.48, 74.67, 75.54, 75.78, 75.99,
+            76.08, 76.2, 76.61, 77.01, 77.09, 78.09, 78.71, 78.78, 78.88, 78.96,
+            79.13, 79.37, 79.9, 80.01, 80.24, 80.84, 81.71, 82.18, 82.3, 83.25,
+            83.32, 84.2, 84.68, 85.18
           ]
         }
       ]
     },
     {
       "title": "movie:10329",
-      "clip": "congo-arturo-monetes",
-      "startsAtSeconds": 6694,
-      "loudness": "6678879847998872028888883837636662997799982168878788798887887200758777665965969999858777776555295998866568520698899421188853",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "«Mi colega Dunston», «El chimpancé», «Buddy»: cada monete hace una cosa. O juega al básquetbol, o juega al hockey, o hace una cosa divertida.",
-          "starts": [
-            0.02, 0.14, 1.42, 2.7, 2.85, 3.74, 4.43, 4.65, 5.1, 5.34, 5.58,
-            6.44, 6.53, 6.92, 7.31, 8.19, 8.29, 8.72, 9.48, 9.93, 10.03, 10.2,
-            10.33, 10.97
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:10329",
-      "clip": "congo-juan-curry",
-      "startsAtSeconds": 6768,
-      "loudness": "57685989699967589877986501677621898652100898752",
+      "context": "El tono oscuro de Congo frente a las mejores novelas de Michael Crichton",
+      "clip": "congo-6760-6830",
+      "startsAtSeconds": 6760,
+      "loudness": "798998987764068888988766543578969715778888789600118788895297655100566987687999687345474848887889766787769865003767216896520005999985786788688786787757899865879778865766665687995899615599789448763522156576667511111100998886886567988217882536747998358897799998137757508885003459975997988875788289751788889386877789888869778488720478999887731377465277778685998898556177699853441777748767878998112497887086789888231174978600089789998877886765559740488889879937640353665998876688745788888788868896825636274466406969788788878982795227777885439879888677797101118978677987422435402899998877738888646796056979888788788587858875566576899859986201069978778840688777786899978988679840556781106777777777547766997667653",
       "lines": [
         {
           "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Cada vez que sale Tim Curry, yo estoy viendo a Pennywise debajo.",
+          "text": "Hay un rollo en esa película que es bastante oscurito. También por tener a Tim Curry, y cada vez que sale Tim Curry yo estoy viendo a Pennywise debajo. Pero esa peli tiene algunas cosas bastante...",
           "starts": [
-            0.02, 0.11, 0.24, 0.37, 0.65, 0.84, 1.28, 1.4, 1.61, 1.85, 1.93,
-            3.34
+            1.29, 1.55, 2.92, 3.54, 3.7, 3.95, 4.97, 5.07, 5.18, 5.54, 6.65,
+            6.88, 7.02, 7.2, 7.26, 7.46, 7.9, 8.45, 8.54, 8.67, 8.8, 9.08, 9.27,
+            9.71, 9.83, 10.04, 10.28, 10.36, 11.8, 13.25, 13.39, 13.57, 13.84,
+            14.06, 14.38, 14.71
           ]
-        }
-      ]
-    },
-    {
-      "title": "movie:10329",
-      "context": "Sobre Michael Crichton",
-      "clip": "congo-juan-crichton",
-      "startsAtSeconds": 6795,
-      "loudness": "89998566177799852440778758767778997112697897086789888231076978500289689988778875541",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Tiene novelas estupendísimas. Por ejemplo, «La amenaza de Andrómeda». Por ejemplo, «Parque Jurásico». ¿«Congo»? No estaría en esa categoría.",
-          "starts": [
-            0.02, 0.18, 0.66, 2.0, 2.08, 2.46, 2.55, 2.91, 3.0, 3.86, 3.97, 4.5,
-            4.76, 5.68, 6.6, 6.79, 7.14, 7.23, 7.39
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:10329",
-      "clip": "congo-arturo-programa",
-      "startsAtSeconds": 6875,
-      "loudness": "879888889888887777897869668778886687432897763",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "Después de TP Mono lo que deberíamos es dejar el programa ya, o sea, no hacer más.",
-          "starts": [
-            0.02, 0.28, 0.43, 0.58, 0.9, 0.99, 1.08, 1.54, 1.66, 1.9, 2.03,
-            2.54, 2.72, 2.79, 2.96, 3.14, 3.35
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:10329",
-      "clip": "congo-juan-louis",
-      "startsAtSeconds": 6939,
-      "loudness": "8899898889876400005205665587899688867877777764664788852004338898888877437999860675047579710676678878787777873688788985684566776186776787888999920196633",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "El primero es, por supuesto, el rey Louis.",
-          "starts": [0.02, 0.12, 0.4, 0.48, 0.61, 0.96, 1.05, 1.21]
         },
         {
           "host": "rodrigo-cortes",
-          "main": true,
-          "text": "No solo merece pasar, sino que ha pasado, Juan. Ha pasado.",
+          "text": "¿Más que pensar en Rocky Horror Picture Show?",
+          "starts": [15.64, 16.14, 16.64, 17.14, 17.24, 17.58, 18.17, 18.65]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Yo más, sí. Pero claro, cada uno tiene sus referentes.",
           "starts": [
-            2.64, 2.73, 3.19, 3.51, 3.76, 4.0, 4.08, 4.14, 4.49, 4.72, 4.97
+            19.09, 19.2, 19.42, 19.92, 20.13, 20.38, 20.56, 21.04, 21.52, 22.0
           ]
         },
         {
           "host": "juan-gomez-jurado",
           "main": true,
-          "text": "El rey Louis, que no estaba en la historia original de Rudyard Kipling, y es una invención completamente disneyana.",
+          "text": "Ya está, perdona, es mi cabeza. Y esa peli está bien, curiosamente, porque la novela de Michael Crichton era una novela... Fíjate, Michael Crichton tiene novelas estupendísimas: por ejemplo, La amenaza de Andrómeda, por ejemplo, Parque Jurásico. ¿Y Congo? No estaría en esa categoría. El gran robo del tren, que es espectacular, una de las mejores novelas de robos que se han hecho.",
           "starts": [
-            6.0, 7.2, 7.39, 7.92, 8.36, 8.51, 9.1, 9.25, 9.38, 10.09, 10.58,
-            10.92, 11.32, 11.85, 12.12, 12.34, 12.45, 12.95, 13.66
+            22.47, 22.55, 24.28, 24.77, 25.25, 25.36, 27.87, 28.04, 28.26,
+            28.75, 29.24, 29.65, 30.29, 30.63, 30.76, 31.23, 31.38, 31.86,
+            32.77, 33.12, 33.98, 34.53, 34.87, 35.2, 35.53, 35.69, 36.17, 37.51,
+            37.59, 37.97, 38.06, 38.42, 38.51, 39.37, 39.48, 40.01, 40.27,
+            40.88, 41.5, 42.11, 42.3, 42.65, 42.74, 42.9, 44.48, 44.61, 44.81,
+            45.01, 45.12, 45.46, 45.55, 45.97, 46.69, 46.86, 46.92, 47.05,
+            47.65, 48.39, 48.48, 48.76, 48.85, 48.95, 49.05
           ]
-        }
-      ]
-    },
-    {
-      "title": "movie:10329",
-      "clip": "congo-juan-hijos",
-      "startsAtSeconds": 7145,
-      "loudness": "88978986891000000000996388986778895055877777776667688789887887799767652666759997786757457678768995187874",
-      "lines": [
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "El tercer gemelo.",
+          "starts": [49.45, 49.6, 50.04]
+        },
         {
           "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "En el Zoo de Madrid. Es el único sitio donde te dejan meter a los niños en la jaula de unos animales. Y yo metí a mis hijos en la jaula de los animales.",
+          "text": "No, esa es de Ken Follett y no es buena. Coma, Almas de metal, Westworld, es verdad. Y sin embargo, Congo no está entre sus grandes historias. Y la película, sin embargo, tiene cosas muy bonitas, muy rescatables.",
           "starts": [
-            0.02, 0.21, 0.35, 0.59, 0.66, 2.04, 2.38, 2.59, 2.99, 3.81, 4.35,
-            4.49, 4.93, 5.2, 5.26, 5.44, 5.85, 6.06, 6.15, 6.46, 6.52, 6.7,
-            7.63, 7.75, 7.9, 8.11, 8.17, 8.33, 8.75, 8.86, 8.94, 9.19, 9.25,
-            9.36
+            51.09, 51.3, 51.42, 51.51, 51.6, 51.78, 52.21, 53.08, 53.21, 53.33,
+            54.65, 55.43, 55.9, 55.96, 58.4, 58.95, 59.09, 59.68, 59.78, 59.97,
+            60.37, 60.75, 60.87, 61.84, 62.08, 62.34, 62.73, 63.76, 63.85,
+            63.99, 64.76, 64.92, 65.15, 65.34, 65.67, 65.9, 66.29, 66.48
           ]
         }
       ]

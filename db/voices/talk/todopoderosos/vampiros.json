@@ -1,543 +1,193 @@
 {
   "durationSeconds": 7684,
-  "hosts": [
-    "arturo-gonzalez-campos",
-    "rodrigo-cortes",
-    "juan-gomez-jurado",
-    "javier-cansado"
-  ],
+  "hosts": ["arturo-gonzalez-campos", "rodrigo-cortes", "juan-gomez-jurado"],
   "quotes": [
     {
       "title": "movie:653",
-      "clip": "nosferatu-rodrigo-sombra",
-      "startsAtSeconds": 4939,
-      "loudness": "778777889998863456747557777879768888899577888889798899897986467988768777775786776678664745777886666655646778884787776887766587645455666577575549869987997640",
+      "context": "Las leyendas alrededor de Max Schreck, el actor que interpretó al vampiro",
+      "clip": "nosferatu-4853-4892",
+      "startsAtSeconds": 4853,
+      "loudness": "89699999886732332268484399533688888888775756585797587979533428588321565887799777697988778867677656557874568767667544776565988867888687666887865798797978866999989889878887699978855887763218769993869976988888657678778586764877588832178887637789598888699985997899776288556998889867878898887676988963263852575874223799999856445687787887677555675556755856577775658853278785766658887766876872430",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Hay un momento maravilloso en el que vemos cómo la sombra de Nosferatu llega a la zona del corazón, y allí se cierran los dedos sobre el corazón. Es en realidad su sombra, que es una forma poética y visual maravillosa.",
+          "text": "Además es muy interesante este actor que tiene su propia mítica, que es Max Schreck. Max Schreck, que hizo muy pocas películas. De hecho, había una leyenda que decía que era el propio Murnau. No lo era, existió efectivamente Max Schreck. Había un montón de leyendas sobre eso.",
           "starts": [
-            0.02, 0.17, 0.26, 0.64, 1.68, 1.8, 1.94, 2.3, 2.54, 2.77, 2.91, 3.3,
-            3.38, 4.16, 4.33, 4.39, 4.47, 4.69, 4.82, 5.46, 5.54, 5.76, 5.94,
-            6.63, 6.8, 7.01, 7.17, 7.24, 7.59, 7.7, 7.78, 8.03, 8.12, 8.37,
-            8.44, 8.51, 8.62, 8.82, 9.37, 9.44, 9.77
+            0.18, 0.4, 0.49, 0.6, 1.86, 2.16, 2.9, 2.99, 3.17, 3.27, 3.54, 4.05,
+            4.18, 4.28, 4.71, 5.13, 5.62, 6.1, 6.18, 7.47, 7.69, 8.0, 8.48,
+            8.54, 8.65, 8.73, 8.84, 9.13, 9.19, 9.33, 9.42, 9.48, 9.54, 9.81,
+            10.36, 10.48, 10.62, 10.81, 11.45, 11.91, 12.13, 12.36, 12.51,
+            12.69, 12.9, 12.97, 13.48, 13.79
           ]
         },
         {
-          "host": "arturo-gonzalez-campos",
-          "text": "Que hasta en la última película de Jurassic World hemos visto un homenaje a esa escena de Murnau.",
-          "starts": [
-            10.36, 10.43, 10.62, 10.71, 10.86, 11.38, 11.81, 11.9, 12.36, 12.56,
-            12.8, 13.03, 13.1, 13.49, 13.55, 14.15, 14.46, 15.05
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:653",
-      "clip": "nosferatu-rodrigo-bicho",
-      "startsAtSeconds": 4813,
-      "loudness": "4786989899788787968865668753110017994699658666978754585886656763678999986766788876766626646687647876776876776465300056656665799998887998633",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Fíjate que no recoge nada de esa tradición romántica. Es un bicho.",
-          "starts": [
-            0.02, 0.46, 0.65, 0.94, 1.31, 1.57, 1.63, 1.75, 2.23, 3.42, 4.37,
-            4.6
-          ]
-        },
-        {
-          "host": "javier-cansado",
-          "text": "Nosferatu es repugnante.",
-          "starts": [5.08, 5.57, 5.83]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "text": "¿Sabéis qué película me gusta mucho? La película que hicieron sobre cómo se rodó Nosferatu. Que salía... La sombra del vampiro.",
-          "starts": [
-            6.42, 7.54, 7.62, 7.92, 8.04, 8.26, 8.7, 8.89, 9.37, 9.47, 9.94,
-            10.19, 10.4, 10.54, 11.08, 11.62, 11.73, 12.06, 12.39, 12.73, 12.86
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:653",
-      "context": "Una leyenda sobre Max Schreck.",
-      "clip": "nosferatu-arturo-mordisco",
-      "startsAtSeconds": 4865,
-      "loudness": "7876787787666796883689788888766799979979885877669984883787665216767997677994788888766766857677475587569862118888745769888877779996797799877468744888879975867788878566697983246572222",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "text": "Había un montón de leyendas sobre eso. Sí, que era un verdadero vampiro, incluso.",
-          "starts": [
-            0.02, 0.17, 0.35, 0.56, 0.63, 1.14, 1.45, 2.0, 2.28, 2.39, 2.45,
-            2.54, 2.94, 3.42
-          ]
-        },
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "Que era un vampiro de verdad, que",
-          "starts": [3.87, 3.96, 4.02, 4.1, 4.49, 4.6, 6.34]
+          "host": null,
+          "text": "Sí, que era un verdadero vampiro, incluso.",
+          "starts": [14.34, 14.62, 14.73, 14.79, 14.88, 15.28, 15.76]
         },
         {
           "host": "arturo-gonzalez-campos",
           "main": true,
-          "text": "Murnau le pagó para que en la última escena de verdad mordiera a la víctima,",
+          "text": "Que era un vampiro de verdad, que Murnau le pagó para que en la última escena de verdad mordiera a la víctima, a la chica.",
           "starts": [
-            6.44, 6.83, 6.95, 8.44, 8.59, 8.69, 8.76, 8.83, 9.11, 9.51, 9.61,
-            9.87, 10.81, 11.54, 11.7
+            16.21, 16.3, 16.36, 16.44, 16.83, 16.94, 18.68, 18.78, 19.17, 19.29,
+            20.78, 20.93, 21.03, 21.1, 21.17, 21.45, 21.85, 21.95, 22.21, 23.77,
+            23.88, 24.04, 24.7, 24.8, 24.89
           ]
+        },
+        {
+          "host": null,
+          "text": "Que eran sus uñas.",
+          "starts": [25.36, 25.45, 25.57, 25.76]
+        },
+        {
+          "host": null,
+          "text": "Que eran sus uñas, eso es.",
+          "starts": [26.36, 26.45, 26.65, 26.89, 27.19, 27.41]
         },
         {
           "host": "arturo-gonzalez-campos",
-          "text": "a la chica. Y que se bebiera de verdad su sangre.",
+          "text": "Y que se bebiera de verdad su sangre. Bueno, hay tantas leyendas, ¿no? Que hasta lo retoma Tim Burton cuando lo utiliza como uno de los personajes de Batman vuelve.",
           "starts": [
-            12.36, 12.46, 12.55, 15.31, 15.37, 15.49, 15.65, 15.99, 16.07,
-            16.31, 16.58
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:653",
-      "clip": "nosferatu-juan-cabana",
-      "startsAtSeconds": 4955,
-      "loudness": "868998768865678867656765577464435345777847467778355746757777658568773766676667777648788653644653237999988889976211679888899997876576768889686530",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Entrada del vampiro en la cabaña es absolutamente asombrosa. O sea, la primera vez que entra y tú estás viendo ese rostro, y luego el contraplano de la chica, que dices tú: «Dios mío». Da miedo incluso hoy, ¿eh?",
-          "starts": [
-            0.02, 0.44, 0.58, 0.93, 1.0, 1.08, 1.46, 1.6, 2.18, 2.73, 2.8, 2.94,
-            3.32, 4.11, 4.28, 4.42, 4.91, 4.98, 5.31, 5.62, 5.99, 6.36, 6.89,
-            6.96, 7.19, 7.25, 7.97, 8.06, 8.24, 8.66, 8.79, 8.99, 9.27, 9.43,
-            9.82, 9.93, 10.25, 10.64, 10.92
-          ]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "text": "Puede parecer ridículo.",
-          "starts": [11.53, 11.7, 12.0]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "Sí, o ese contrapicado en el barco.",
-          "starts": [12.19, 12.26, 12.37, 12.5, 13.15, 13.23, 13.38]
-        }
-      ]
-    },
-    {
-      "title": "movie:653",
-      "clip": "nosferatu-juan-gabardina",
-      "startsAtSeconds": 5027,
-      "loudness": "6788999868787787578876767788987899999787898987673799997768831579867777396776768741669821048877778898786777777779988788878658789987869986888862567989878646989989986378987755468888660",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "text": "Simplemente le molestaba el sol. Esto es muy interesante. Al final muere con el sol. Pero",
-          "starts": [
-            0.02, 0.44, 0.55, 0.93, 1.31, 1.55, 1.73, 1.8, 1.92, 4.05, 4.14,
-            4.26, 4.44, 4.57, 4.66, 4.95
-          ]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "él era capaz de estar despierto durante el día, yendo por las sombras, con una gabardina.",
-          "starts": [
-            5.15, 5.27, 5.46, 6.25, 6.52, 6.86, 7.37, 7.65, 7.77, 9.02, 9.34,
-            9.5, 9.68, 10.23, 10.41, 10.69
-          ]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "text": "Sí, con gorrita.",
-          "starts": [11.23, 11.38, 11.54]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "A lo mejor. Un sombrerito. Sí, en días nublados. Pero es verdad que todo esto ha cambiado.",
-          "starts": [
-            11.99, 12.05, 12.11, 12.46, 12.67, 13.24, 13.53, 13.62, 13.75,
-            14.64, 16.41, 16.54, 16.71, 16.8, 16.97, 17.12, 17.18
+            27.65, 27.71, 27.83, 27.99, 28.33, 28.41, 28.65, 28.92, 29.9, 30.2,
+            30.29, 32.54, 33.01, 33.12, 33.58, 33.84, 34.14, 34.49, 34.7, 35.05,
+            35.29, 35.49, 36.26, 36.42, 36.55, 36.63, 36.76, 37.3, 37.67, 38.0
           ]
         }
       ]
     },
     {
       "title": "movie:33521",
-      "context": "Sobre el Drácula de la Hammer.",
-      "clip": "dracula-rodrigo-color",
-      "startsAtSeconds": 6318,
-      "loudness": "78899996896211795546552566763568643566775611288986879747941677777888978864677887767878885678878487665768875997664656875666885889868875400230799886972998988899738897675844789886887210799989899875778772756687122487665",
+      "context": "La puesta en escena de Terence Fisher en el Drácula de la Hammer",
+      "clip": "dracula-6317-6402",
+      "startsAtSeconds": 6317,
+      "loudness": "9995520688998857851017854454525667635786335667756112888868797479326667778888787626778867677788766788774776557678659876546557657667758887688753002308988879619989887996388956768356898868861107999888998657787637566871214868999963187879798678997588577678785678749876878778797796212138889887539967630000898888898599885347989877788786666762887776768878789977867888678877953320788587850000566998666788974888687210010257866789998987977999998787868773214679989557789698752126897877867978779975984886875784222699997699979898677673578858887788866667777555986788889868797899988897989744179765388778689988497997799999888687878885979997777888752267666886686523316655627786888876554878677878766688875433667859842277886698872010888898999888868889888987869757778857878767778677868832577698877765766403207898889945887877687659888688988686107879987877878646679665643",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "El siguiente salto, en el fondo, ya es con la Hammer, en realidad, en el 58. Que es el primer Drácula en color, lo cual no resulta baladí, porque por primera vez se va a ver la sangre, que, por otro lado, parece patrocinada por Titanlux. Pero contra todo pronóstico, es una película que está realmente bien, realmente bien dentro de su enorme ingenuidad.",
+          "text": "El siguiente salto, en el fondo, ya es con la Hammer, en realidad, en el 58. Que es el primer Drácula en color, lo cual no resulta baladí porque por primera vez se va a ver la sangre, que por otro lado parece patrocinada por Titanlux. Si la acosas, si la crees. Pero contra todo pronóstico, es una película que está realmente bien, realmente bien dentro de su enorme ingenuidad. Y la Hammer ha sido constantemente replicada de la peor forma posible a lo largo del tiempo. Y mucha gente que quiere rescatar su infancia remedando lo que hacía la Hammer, y lo que hace es La mansión de los Plaff o algo parecido, una cosa completamente estática y teatral, cuando la fuerza de Fisher está precisamente en la puesta en escena, con determinados movimientos muy elegantes de cámara que consiguen dar enorme fuerza a cosas muy sencillas. La llegada a la estación es asombrosa.",
           "starts": [
-            0.02, 0.09, 0.36, 0.61, 0.68, 0.74, 1.45, 1.53, 1.61, 1.76, 1.86,
-            2.34, 2.44, 2.95, 3.08, 3.46, 4.47, 4.54, 4.6, 4.67, 4.99, 5.32,
-            5.43, 5.93, 6.01, 6.17, 6.29, 6.61, 6.92, 7.15, 7.32, 7.68, 7.8,
-            7.91, 7.97, 8.03, 8.14, 8.29, 8.65, 8.76, 8.92, 9.09, 9.33, 9.69,
-            10.25, 12.16, 14.06, 14.27, 14.9, 15.06, 15.51, 15.62, 16.0, 16.33,
-            16.52, 16.97, 17.69, 18.2, 18.53, 18.68, 18.97, 19.04, 19.36, 19.98
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:33521",
-      "context": "Sobre Christopher Lee y Peter Cushing.",
-      "clip": "dracula-rodrigo-cushing",
-      "startsAtSeconds": 6426,
-      "loudness": "89887577889979999888789878899686677777788967778976555974110798759999997776688687266778777577576302441776877975687998467769566565778888487769864876313320199486",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Es muy alto y tiene ese porte nobiliario que nos va acercando cada vez más a lo atractivo y, sobre todo, el verdadero protagonista de la fiesta, que es Peter Cushing, que tiene una credibilidad absoluta y que encarna con una fuerza enorme a Van Helsing.",
-          "starts": [
-            0.02, 0.59, 1.03, 1.43, 1.49, 1.68, 1.86, 2.36, 2.92, 3.08, 3.34,
-            3.41, 3.86, 4.09, 4.23, 4.48, 4.56, 4.91, 5.95, 6.03, 6.3, 6.5,
-            6.59, 6.98, 8.44, 8.5, 8.58, 8.81, 8.88, 8.94, 9.2, 10.1, 10.2,
-            10.34, 10.56, 11.75, 12.44, 12.52, 12.64, 13.13, 13.23, 13.39,
-            13.71, 14.26, 14.8, 15.35
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:33521",
-      "context": "Sobre Christopher Lee.",
-      "clip": "dracula-rodrigo-escalones",
-      "startsAtSeconds": 6531,
-      "loudness": "8899932067899889785888665445787877876740013106888979989998887877756530000797899997955789735776653430000017998989698886450046768784889779878687877998988988640",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Se le ve arriba de unas escaleras, encima de una escalinata. Baja un montón de escalones y acaba en primerísimo plano. Y en ningún momento mira los escalones. Mira siempre hacia adelante. O sea, yo no sé si es toma uno y estuvo tres días ensayando.",
-          "starts": [
-            0.02, 0.22, 0.31, 0.85, 1.31, 1.37, 1.69, 2.3, 2.92, 3.01, 3.15,
-            4.57, 4.79, 4.88, 5.23, 5.29, 5.65, 5.74, 5.96, 6.04, 6.55, 7.32,
-            7.46, 7.56, 7.84, 8.47, 9.07, 9.21, 10.52, 10.78, 11.18, 11.4,
-            12.22, 12.28, 12.39, 12.48, 12.57, 12.69, 12.81, 12.93, 13.17,
-            13.49, 13.6, 13.91, 14.16, 14.35
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:33521",
-      "context": "Sobre las secuelas de la Hammer.",
-      "clip": "dracula-arturo-unero",
-      "startsAtSeconds": 6613,
-      "loudness": "78657887789887886776658788588867888777995333118988887787996786753566666888888896799997228576766799866764",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "Christopher Lee encarnó siete, ocho veces a Drácula en películas progresivamente peores.",
-          "starts": [
-            0.02, 0.5, 0.65, 1.01, 1.34, 1.54, 1.92, 2.17, 2.55, 2.64, 3.01,
-            3.67
+            0.71, 0.78, 1.05, 1.3, 1.37, 1.43, 2.14, 2.22, 2.3, 2.45, 2.55,
+            3.03, 3.13, 3.64, 3.77, 4.15, 5.16, 5.23, 5.29, 5.36, 5.68, 6.01,
+            6.12, 6.62, 6.7, 6.86, 6.98, 7.29, 7.61, 7.84, 8.01, 8.37, 8.49,
+            8.6, 8.66, 8.72, 8.83, 8.98, 9.34, 9.45, 9.61, 9.78, 10.02, 10.38,
+            10.94, 11.47, 12.0, 12.13, 12.64, 13.24, 13.38, 13.59, 14.75, 14.96,
+            15.59, 15.75, 16.2, 16.31, 16.69, 17.02, 17.21, 17.66, 18.38, 18.89,
+            19.22, 19.37, 19.66, 19.73, 20.05, 20.67, 21.66, 21.74, 21.83, 22.1,
+            22.16, 22.68, 23.43, 23.91, 23.98, 24.1, 24.37, 24.68, 25.24, 25.31,
+            25.38, 25.62, 25.74, 26.01, 26.07, 26.3, 26.48, 26.57, 26.84, 27.87,
+            28.43, 30.03, 30.53, 30.61, 30.68, 30.88, 31.48, 31.85, 31.91,
+            32.02, 32.1, 32.31, 32.58, 32.69, 33.08, 33.15, 33.44, 33.73, 34.26,
+            34.45, 34.97, 35.15, 35.35, 35.76, 36.12, 36.18, 37.02, 37.24,
+            37.33, 38.31, 38.39, 38.83, 39.01, 39.46, 39.53, 39.61, 39.88,
+            39.95, 41.09, 41.24, 42.04, 42.81, 43.05, 43.6, 43.69, 44.45, 44.54,
+            44.99, 45.26, 45.71, 46.49, 46.57, 46.84, 46.96, 47.71, 47.81,
+            48.04, 48.1, 48.16, 48.7, 48.93
           ]
         },
         {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "Ya era siempre Las cicatrices de Drácula, Drácula tiene un uñero...",
-          "starts": [
-            4.96, 5.11, 5.27, 5.86, 6.42, 7.11, 7.7, 8.78, 9.13, 9.31, 9.43
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:33521",
-      "context": "Sobre las secuelas de la Hammer.",
-      "clip": "dracula-juan-cunado",
-      "startsAtSeconds": 6622,
-      "loudness": "7867666589876899987788996899545879999989887689997885797886886678868766676884757766688978498588888877788887875767868788677786650",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "Drácula tiene un uñero, o sea, ya era, ya, claro, habían hecho ya",
-          "starts": [
-            0.02, 0.37, 0.55, 0.67, 1.11, 1.17, 1.3, 1.43, 1.67, 1.85, 2.1,
-            2.35, 2.6
-          ]
+          "host": null,
+          "text": "Bueno, ¿y os acordáis?",
+          "starts": [49.99, 50.26, 50.34, 50.43]
         },
         {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "La tumba de Drácula, Las novias de Drácula, El cuñado de Drácula, esa me la he inventado, o sea, de repente era qué familia le íbamos añadiendo para añadir algo a la historia.",
-          "starts": [
-            4.2, 4.32, 4.58, 4.66, 5.02, 5.18, 5.47, 5.57, 5.92, 6.0, 6.32,
-            6.43, 6.72, 6.85, 6.93, 6.99, 7.05, 7.79, 7.86, 8.02, 8.11, 8.45,
-            8.6, 9.15, 9.59, 9.66, 10.0, 10.53, 10.88, 11.4, 11.6, 11.66, 11.72
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:33521",
-      "context": "Sobre la versión de John Badham.",
-      "clip": "dracula79-rodrigo-williams",
-      "startsAtSeconds": 7065,
-      "loudness": "8878788857668879787998635532999897977789899988896888877897886678999998789887536767877788776531766976789998889765776766457656641",
-      "lines": [
-        {
           "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Tiene un Van Helsing horroroso, horroroso, tiene evidentemente muchas deudas de la época. Y tiene música de John Williams, yo con eso estoy bien. Muy, muy poderosa, pero es muy superior a la de Coppola, por ejemplo, en mi opinión.",
+          "text": "Y el ataque, la reacción a la hostia consagrada o al crucifijo es de una fortaleza enorme en un solo plano, con la combinación de la reacción de la actriz, el paneo fuerte de cámara y lo que está haciendo Van Helsing. Por ejemplo, el final cuando cruza dos candelabros y crea la cruz. Tiene una fuerza que va más allá de lo icónico y algo que podría ser ridículo, con la cámara a veinte centímetros de diferencia de altura, se convierte en enormemente poderoso. Es una historia muy ingenua que reduce muchísimo la historia de Drácula y, sin embargo, lo hace con enorme habilidad.",
           "starts": [
-            0.02, 0.17, 0.41, 0.64, 0.88, 1.67, 2.78, 3.09, 3.6, 3.93, 4.48,
-            4.54, 4.73, 5.07, 5.13, 5.28, 5.57, 5.63, 5.78, 6.08, 6.17, 6.31,
-            6.44, 6.5, 8.13, 8.31, 8.47, 9.37, 9.52, 9.63, 9.77, 10.12, 10.19,
-            10.37, 10.56, 10.99, 11.13, 11.61, 11.72, 11.79
+            50.95, 51.29, 51.35, 52.14, 52.31, 52.9, 53.1, 53.19, 53.46, 53.93,
+            54.03, 54.1, 54.78, 55.16, 55.22, 55.36, 55.94, 56.28, 56.38, 56.46,
+            56.7, 57.54, 58.21, 58.31, 58.83, 58.89, 59.06, 59.53, 59.61, 59.69,
+            60.23, 60.96, 61.46, 61.93, 62.42, 63.23, 63.3, 63.38, 63.45, 63.59,
+            63.82, 63.98, 65.4, 65.49, 65.64, 65.7, 65.96, 66.64, 66.9, 67.03,
+            67.66, 67.92, 68.15, 69.22, 69.83, 70.07, 70.26, 71.23, 71.43,
+            71.52, 71.73, 71.93, 72.0, 72.11, 72.71, 72.81, 72.98, 73.08, 73.36,
+            73.54, 74.03, 74.18, 74.27, 74.65, 74.85, 75.05, 75.54, 75.61,
+            76.01, 76.07, 76.65, 76.79, 77.19, 77.25, 77.72, 78.65, 78.8, 79.02,
+            79.53, 79.69, 80.05, 80.16, 80.48, 80.99, 81.05, 81.39, 81.55,
+            82.23, 82.3, 82.41, 82.65, 82.73, 82.86, 83.09, 83.64
           ]
         }
       ]
     },
     {
       "title": "movie:755",
-      "context": "Sobre «El mariachi» y esta película.",
-      "clip": "amanecer-juan-parte",
-      "startsAtSeconds": 7161,
-      "loudness": "678987876886776867988338899976663656426799739899889799999954896773899998888888688888768863110078763666689852217766665546358776768666646864333227863",
+      "context": "La dirección de Robert Rodríguez y la estructura de Abierto hasta el amanecer",
+      "clip": "from-dusk-till-dawn-7117-7176",
+      "startsAtSeconds": 7117,
+      "loudness": "999999831055564219989977322899998989989877644778899899878957869886466758579998898879888878968689867847759788867686258788958598867788947798888566448897889876786786778675677687444887999988978899788877787987996999767887265466877887576445566687786669565755223179899878678958546663551879779796465652234788677887887747577766666658878998878766767773897765777776688888668857666887866886687978741277654983878989777421677767866488998777887685666588876468987866887676767888427899976663646414689738898889888999964796774799998779887788888678873110078765666689873228867776647468877868777655975334237885",
       "lines": [
         {
           "host": "juan-gomez-jurado",
-          "text": "Es muy interesante toda la primera parte, que es como que fuera del mismo director, casi, que es la que más me recuerda a él.",
+          "text": "Robert Rodríguez. Peliculón. Yo creo que Tarantino le echó una mano, le echó un cable. Eso no, le escribió el guion. Eso es una mano bastante buena. Y hacía un papel. Y aparte de salir en la película, es...",
           "starts": [
-            0.02, 0.15, 0.33, 0.84, 1.04, 1.15, 1.49, 1.74, 1.81, 2.28, 2.42,
-            2.55, 2.73, 2.85, 3.07, 3.39, 4.39, 4.49, 4.58, 4.68, 4.78, 4.95,
-            5.06, 5.39, 5.45
+            0.02, 0.24, 1.7, 2.69, 2.83, 2.98, 3.22, 3.64, 3.71, 3.9, 4.02,
+            4.51, 4.59, 4.74, 4.8, 5.31, 5.51, 5.64, 5.72, 6.26, 6.8, 7.34,
+            7.51, 7.64, 7.86, 8.1, 8.61, 8.95, 9.1, 9.25, 9.34, 9.84, 10.11,
+            10.45, 10.52, 10.77, 10.83, 10.93, 11.57
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Tu sospechazo está muy bien fundado, Juan.",
+          "starts": [11.84, 11.94, 12.69, 12.99, 13.15, 13.48, 13.81]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "No sabía lo del club. ¿Y se ven confirmadas por los títulos de crédito? De Tarantino, no lo sabía. Pero creo que incluso le pudo ayudar un poco en la dirección, porque hay mucho desarrollo que tienen ellos dos por otro lado.",
+          "starts": [
+            14.98, 15.11, 15.31, 15.38, 15.46, 15.64, 15.75, 15.87, 16.01,
+            16.51, 16.62, 16.74, 17.09, 17.15, 18.03, 18.16, 19.3, 19.38, 19.45,
+            19.84, 19.99, 20.15, 20.22, 20.53, 20.62, 20.83, 21.05, 21.15, 21.3,
+            21.36, 21.43, 21.86, 22.2, 22.3, 22.6, 23.09, 23.18, 23.47, 23.73,
+            23.9, 24.02, 24.24
+          ]
+        },
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Ojo, ojo. Robert Rodríguez es un súper realizador, un súper montador. No necesita que le ayuden en la dirección, te lo garantizo. El cuentito de Four Rooms es una auténtica obra maestra de la realización y del montaje.",
+          "starts": [
+            24.48, 24.86, 25.63, 25.85, 26.21, 26.32, 26.56, 27.26, 28.19, 28.3,
+            28.84, 29.64, 29.79, 30.24, 30.36, 30.46, 30.79, 30.86, 30.95,
+            31.26, 31.34, 31.44, 32.14, 32.25, 32.83, 33.0, 33.18, 33.49, 33.6,
+            33.68, 34.19, 34.44, 34.89, 34.95, 35.08, 35.62, 35.69, 36.61
           ]
         },
         {
           "host": "juan-gomez-jurado",
           "main": true,
+          "text": "Pero ojo, porque esa película tiene ecos de El mariachi, en cuanto a que es una road movie, hay una serie de personajes asediados. Es muy interesante toda la primera parte, que es la que...",
+          "starts": [
+            36.95, 37.13, 37.33, 37.56, 38.03, 39.27, 39.64, 39.76, 39.89,
+            40.01, 40.82, 40.92, 41.16, 41.22, 41.3, 41.41, 41.56, 41.79, 42.23,
+            42.4, 42.56, 42.81, 42.87, 43.37, 44.14, 44.27, 44.45, 44.96, 45.16,
+            45.27, 45.61, 45.86, 45.93, 46.0, 46.07
+          ]
+        },
+        {
+          "host": null,
+          "text": "Como que fuera del mismo director, casi.",
+          "starts": [46.4, 46.54, 46.67, 46.85, 46.97, 47.19, 47.51]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "Que es la que más me recuerda a él.",
+          "starts": [48.51, 48.61, 48.7, 48.8, 48.9, 49.07, 49.18, 49.51, 49.57]
+        },
+        {
+          "host": null,
+          "text": "Suena la cucaracha.",
+          "starts": [49.65, 49.88, 49.94]
+        },
+        {
+          "host": "juan-gomez-jurado",
           "text": "Y luego de repente tienes un montón de gente encerrada en un bar hasta el amanecer, como su propio nombre indica.",
           "starts": [
-            6.65, 6.73, 7.0, 7.09, 7.45, 7.66, 7.73, 8.01, 8.07, 8.32, 9.91,
-            10.25, 10.45, 10.99, 11.41, 11.55, 12.19, 12.42, 12.55, 12.88, 13.46
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:755",
-      "clip": "amanecer-rodrigo-montador",
-      "startsAtSeconds": 7137,
-      "loudness": "888978995999777886474575888886676455555687786678566754223389999879689968547764662879779796566652335888786887877747677766666748788996978766857785997767777776778888678767668875620",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "text": "Pero creo que incluso le pudo ayudar un poco en la dirección, porque hay mucho desarrollo que tienen ellos dos por otro lado.",
-          "starts": [
-            0.02, 0.17, 0.33, 0.4, 0.71, 0.8, 1.01, 1.23, 1.33, 1.48, 1.54,
-            1.61, 2.04, 2.38, 2.48, 2.78, 3.27, 3.36, 3.65, 3.91, 4.08, 4.2,
-            4.42
-          ]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "Ojo, ojo.",
-          "starts": [4.66, 5.04]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Robert Rodríguez es un súper realizador. Un súper montador. No necesita que le ayuden en la dirección, te lo garantizo. El cuentito de Four Rooms es una auténtica obra maestra de la realización y del montaje.",
-          "starts": [
-            5.81, 6.03, 6.39, 6.5, 6.74, 7.44, 8.37, 8.48, 9.02, 9.82, 9.97,
-            10.42, 10.54, 10.64, 10.97, 11.04, 11.13, 11.44, 11.52, 11.62,
-            12.32, 12.43, 13.01, 13.18, 13.36, 13.67, 13.78, 13.86, 14.37,
-            14.62, 15.07, 15.13, 15.26, 15.8, 15.87, 16.79
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:246741",
-      "clip": "sombras-rodrigo-dibujo",
-      "startsAtSeconds": 7289,
-      "loudness": "88899999989789867898899587667778857789988787887677678776769788976887722323677651",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Sobre cómo viven los vampiros, cómo, para saber cómo son, uno tiene que dibujar al otro, para saber qué ponerse por la mañana, y cómo no pueden verse los reflejos.",
-          "starts": [
-            0.02, 0.25, 0.55, 0.81, 1.01, 1.58, 1.75, 1.93, 2.3, 2.61, 2.78,
-            2.92, 3.1, 3.21, 3.54, 3.68, 3.94, 4.13, 4.31, 4.44, 4.76, 4.93,
-            5.01, 5.41, 5.47, 5.66, 5.74, 5.99, 6.2, 6.37
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:246741",
-      "clip": "sombras-rodrigo-bestia",
-      "startsAtSeconds": 7296,
-      "loudness": "6888879788886668878676778875767888862232259972898898869986898997868988887887778998999321086996778888847887896686576747766887375676677420",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Aquí ya lucha con la Bestia, y cuando por fin llega la Bestia, simplemente era la expareja de alguien. Y llegan a zonas muy, muy profundas, además muy interesantes, a la hora de exacerbar la lógica, llevar la lógica al extremo de la vida vampírica.",
-          "starts": [
-            0.02, 0.19, 0.25, 0.49, 0.66, 0.79, 1.05, 1.11, 1.28, 1.35, 1.51,
-            1.67, 1.78, 2.04, 2.44, 2.52, 2.6, 3.12, 3.21, 4.83, 4.9, 5.23, 5.3,
-            5.77, 5.98, 6.29, 6.83, 7.11, 7.22, 7.82, 7.89, 7.97, 8.2, 9.07,
-            9.73, 9.93, 10.35, 10.58, 10.7, 11.02, 11.1, 11.72, 11.78, 11.95,
-            12.52
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:246741",
-      "clip": "sombras-juan-hermano",
-      "startsAtSeconds": 7319,
-      "loudness": "689988998767776666657887785999666777677879777766767788754446777764776777999845689888663388333998889788998782852633",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Está muy bien escrita porque además hace una especie de Gran Hermano, es un reality show que está pasando todo en directo, es una especie de cámara, realidad al hombro.",
-          "starts": [
-            0.02, 0.19, 0.3, 0.4, 0.78, 0.91, 1.14, 1.28, 1.36, 1.64, 1.71,
-            1.86, 2.17, 2.26, 2.36, 2.7, 2.98, 3.07, 3.24, 3.62, 3.74, 3.86,
-            4.22, 4.67, 4.91, 5.73, 5.92, 6.87, 7.16, 7.25
-          ]
-        },
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "Repetid el nombre, por favor.",
-          "starts": [7.72, 8.02, 8.1, 8.32, 8.4]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "text": "Lo que hacemos en las sombras.",
-          "starts": [9.29, 9.45, 9.53, 10.03, 10.14, 10.26]
-        }
-      ]
-    },
-    {
-      "title": "movie:246741",
-      "clip": "sombras-juan-marvel",
-      "startsAtSeconds": 7351,
-      "loudness": "898895999889697897888869786887587775868888868978877889775649699989877768879998998626978889598975888878988678868887988740",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Esta película fue lo que le convenció a Marvel, curiosamente, para que Waititi fuera el director de Thor: Ragnarok. Porque ellos querían impregnar de humor una película que Kenneth Branagh le había dado un poquito intensivo.",
-          "starts": [
-            0.02, 0.2, 0.5, 0.68, 0.77, 0.87, 0.96, 1.35, 1.42, 1.76, 2.39,
-            2.63, 3.56, 3.94, 4.1, 4.18, 5.22, 5.28, 5.5, 5.91, 6.16, 6.38,
-            6.67, 7.41, 7.6, 8.58, 8.78, 9.25, 9.69, 9.9, 10.11, 10.18, 10.34,
-            10.5, 10.58, 10.83
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:36647",
-      "clip": "blade-arturo-rollo",
-      "startsAtSeconds": 7378,
-      "loudness": "8799885859985223204997686569959898869388785665789846798766675642456768579877699786837788566551135676864637797783767688678678863474423343355330989877872926320",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "Yo me voy a quedar con Blade. Que es también otra película, porque",
-          "starts": [
-            0.02, 0.13, 0.22, 0.28, 0.34, 0.6, 0.91, 2.66, 2.87, 3.0, 3.4, 3.7,
-            4.19
-          ]
-        },
-        {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "no sé por qué me gusta tanto la primera película, que me parece espectacularmente hecha, bien hecha, bien rodada, y encima, pues claro, tiene mi rollo.",
-          "starts": [
-            4.33, 4.45, 4.55, 4.68, 5.35, 5.48, 5.82, 6.83, 6.99, 7.36, 9.6,
-            9.7, 9.8, 10.15, 11.2, 11.53, 11.7, 11.94, 12.13, 12.47, 12.57,
-            12.88, 13.32, 14.21, 14.56, 14.74
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:36647",
-      "clip": "blade-rodrigo-mala",
-      "startsAtSeconds": 7397,
-      "loudness": "67899898883987666784677567774878668765212377312267985788788997899997898776644",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Como un amigo director, Eugenio Mira, definía Blade como la mejor mala película del año. Y es verdad, tiene algo muy, muy poderoso.",
-          "starts": [
-            0.02, 0.22, 0.31, 0.84, 1.25, 1.62, 1.86, 2.17, 2.37, 2.56, 2.67,
-            2.97, 3.21, 3.5, 3.6, 4.85, 5.32, 5.42, 5.67, 5.88, 6.35, 6.56, 6.69
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:36647",
-      "clip": "blade-arturo-maestra",
-      "startsAtSeconds": 7406,
-      "loudness": "89388778689865464887666776787785832266767288987799958869988899998877878562556676687433333421327668876777898755678737877565999999798969985650",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "Blade, que la tienes que ver y eres consciente de que no estás viendo ninguna obra maestra. Y, sin embargo, está perfectamente.",
-          "starts": [
-            0.02, 0.28, 0.39, 0.56, 0.88, 1.01, 1.19, 1.33, 1.48, 1.86, 1.92,
-            1.99, 2.06, 2.27, 2.47, 2.76, 2.94, 3.58, 3.64, 3.75, 4.03, 4.97
-          ]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "text": "La secuela de Guillermo del Toro es espectacularmente buena. Y aquí es cuando Rodrigo se calla.",
-          "starts": [
-            5.65, 5.71, 6.14, 6.22, 6.59, 6.67, 6.88, 6.98, 8.06, 9.39, 9.5,
-            9.67, 9.75, 9.96, 10.22, 10.35
-          ]
-        },
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "Nos vamos a callar todos ya.",
-          "starts": [12.22, 12.33, 12.52, 12.59, 12.84, 13.27]
-        }
-      ]
-    },
-    {
-      "title": "movie:628",
-      "clip": "entrevista-rodrigo-atractivos",
-      "startsAtSeconds": 7454,
-      "loudness": "76898887878987857657998740778789986220768879987759997678887668788877788899767769988787773000868969998999879868897997887998888778766988876556787344",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Empiezan a convertirse todos en metrosexuales indeseables, la gente quiere ser vampira porque son todos enormemente atractivos. Empiezan a molar, pero de una forma cada vez más diluida y más perversa.",
-          "starts": [
-            0.02, 0.4, 0.47, 0.96, 1.26, 1.94, 2.61, 3.81, 3.93, 4.22, 4.45,
-            4.67, 5.21, 6.08, 6.28, 6.63, 7.54, 8.18, 8.45, 8.51, 10.48, 10.67,
-            10.73, 10.83, 11.25, 11.45, 11.57, 11.73, 12.56, 12.63, 12.85
+            50.77, 50.85, 51.12, 51.21, 51.57, 51.78, 51.85, 52.13, 52.19,
+            52.44, 54.03, 54.37, 54.57, 55.11, 55.53, 55.67, 56.31, 56.54,
+            56.67, 57.0, 57.58
           ]
         }
       ]

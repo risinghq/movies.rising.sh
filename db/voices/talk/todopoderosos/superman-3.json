@@ -9,1316 +9,407 @@
   "quotes": [
     {
       "title": "movie:9531",
-      "clip": "super3-cansado-pryor",
-      "startsAtSeconds": 455,
-      "loudness": "778878788688788878875768888988998898787787699558688777988888775565357655797888865672828377998887665676587989999399987998769878799789988788986788978582886230",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "¿Te acuerdas de esa, Javi, la de Richard Pryor?",
-          "starts": [0.02, 0.08, 0.48, 0.54, 0.87, 1.24, 1.83, 1.92, 2.22]
-        },
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "Pryor murió, sí. Yo soy muy fan de Richard Pryor, pero no me acuerdo de esa película.",
-          "starts": [
-            2.95, 3.23, 3.54, 3.86, 4.17, 4.67, 4.8, 5.01, 5.12, 5.33, 5.56,
-            5.7, 5.89, 5.97, 6.14, 6.21, 6.36
-          ]
-        },
-        {
-          "host": "javier-cansado",
-          "text": "No me acuerdo.",
-          "starts": [7.15, 7.26, 7.33]
-        },
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "Pero vamos, sé que existe, ¿eh? Pero ¿cómo ha lanzado datos, eh? «Richard Pryor murió, soy muy fan y no me acuerdo». Ya está.",
-          "starts": [
-            8.86, 9.07, 9.17, 9.3, 9.37, 9.79, 10.46, 10.67, 11.39, 11.45,
-            11.84, 12.19, 12.37, 12.62, 12.94, 13.35, 13.52, 13.69, 14.11,
-            14.21, 14.31, 14.42, 15.0, 15.09
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:9531",
-      "context": "Cómo piensan los ejecutivos del estudio",
-      "clip": "super3-juan-ejecutivos",
-      "startsAtSeconds": 482,
-      "loudness": "7948989778898598975752466565899620000777789898764000168786698575664995779886778872778877957788977488767786016779973238894888777589969998799796888699988788740001767450",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Esas cosas en las que una película se diseña en una sala de ejecutivos que dicen: «Uy, Richard Pryor lo está petando. Vamos a ponerle un poquito de Richard Pryor a Superman y veréis cómo lo petamos».",
-          "starts": [
-            0.02, 0.23, 0.56, 0.67, 0.8, 0.95, 1.28, 1.79, 2.65, 3.76, 3.89,
-            4.05, 5.42, 5.48, 6.17, 6.27, 6.69, 6.86, 7.19, 7.41, 7.52, 7.67,
-            8.22, 8.43, 8.5, 9.02, 9.13, 9.41, 9.47, 9.76, 10.03, 10.09, 11.07,
-            11.74, 12.07, 12.28, 12.38
-          ]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "Fue aún más casual que eso, fue aún más arbitrario.",
-          "starts": [
-            12.84, 13.18, 13.32, 13.5, 13.89, 14.06, 14.24, 14.56, 14.76, 14.93
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:9531",
-      "context": "Richard Pryor, en un programa de televisión",
-      "clip": "super3-rodrigo-latenight",
-      "startsAtSeconds": 498,
-      "loudness": "868799989887988888688888610000068998488888987863796988677565640000004989976860175766997178875876000000989786798474998788630",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Porque a Pryor en un late night, ahora no recuerdo cuál era, le dio por decir que le gustaría estrenar una película de Superman. Y alguien lo apuntó y dijo: «Ah, ¿que quieres? Pues vale». Vale. Y claro, el resultado es extraño.",
-          "starts": [
-            0.02, 0.23, 0.3, 0.62, 0.74, 0.95, 1.16, 1.42, 1.55, 1.71, 2.06,
-            2.26, 3.66, 3.87, 4.06, 4.24, 4.42, 4.5, 4.6, 4.98, 5.2, 5.39, 5.62,
-            5.68, 6.87, 6.99, 7.23, 7.31, 7.87, 7.95, 8.14, 8.23, 8.33, 8.79,
-            8.95, 9.31, 10.18, 10.27, 10.55, 10.66, 11.03, 11.23
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:9531",
-      "clip": "super3-arturo-pelea",
+      "context": "La pelea entre Clark Kent y Superman y el aspecto del Superman malvado",
+      "clip": "superman-iii-668-726",
       "startsAtSeconds": 668,
-      "loudness": "6698899998777999787887986876887621767848699993200068997898987898883987775666976778779877588872187768869730675888867667893167888938889887878778561",
+      "loudness": "55878889887778887777869757667765106678475889821000579867879777877728877645568756777687775888621766577587306648787575677830577878277897778777787951039668889987998987589741114898764985689999998730566678799888889899989899999899989788887999758898688888665657727766757767655723008988688879961037877887277887748764687676477887656887100044567575677787654688375788898666566746747686665787668978898765869999988999748888552787889786887785765736467687988899987999887786858766688858896678899971000089687898987999607788798997687796611767788888868998530021048788889887998679988989876686766778794740",
       "lines": [
         {
           "host": "arturo-gonzalez-campos",
           "main": true,
-          "text": "El guion parece como de un loco que ha tirado los dados, ¿no? Porque vas pasando de... A mí en esa película, por ejemplo, hay una escena que me resulta maravillosa, que es cuando vemos a Clark Kent luchando contra Superman, que parece que es como de otra película.",
+          "text": "El guion parece como de un loco que ha tirado los dados, ¿no? Porque vas pasando de... A mí en esa película, por ejemplo, hay una escena que me resulta maravillosa, que es cuando vemos a Clark Kent luchando contra Superman, que parece que es como de otra película. De hecho, yo me pasé muchos años pensando que era de la segunda.",
           "starts": [
             0.02, 0.18, 0.34, 0.59, 0.85, 0.95, 1.21, 1.6, 1.7, 1.76, 2.01,
             2.18, 2.48, 3.44, 3.68, 3.95, 4.41, 5.0, 5.07, 5.25, 5.35, 5.54,
             5.92, 6.02, 6.31, 6.43, 6.57, 6.89, 6.99, 7.28, 7.85, 8.67, 8.76,
             8.84, 9.51, 9.76, 9.83, 9.89, 10.64, 11.16, 11.53, 12.25, 12.34,
-            12.6, 12.72, 12.83, 13.14, 13.22, 13.45
+            12.6, 12.72, 12.83, 13.14, 13.22, 13.45, 13.94, 14.0, 14.22, 14.79,
+            14.91, 15.17, 15.44, 15.61, 15.98, 16.06, 16.2, 16.27, 16.37
           ]
-        }
-      ]
-    },
-    {
-      "title": "movie:9531",
-      "clip": "super3-juan-afeita",
-      "startsAtSeconds": 713,
-      "loudness": "987999887776758766688858886678899971000089687788987999607788798997687786601667788888868998530021148788889887998679988988876686766778794740",
-      "lines": [
+        },
+        {
+          "host": null,
+          "text": "No, de la segunda no es.",
+          "starts": [17.88, 18.04, 18.19, 18.77, 19.04, 19.15]
+        },
+        {
+          "host": null,
+          "text": "De la segunda no.",
+          "starts": [19.87, 19.94, 20.01, 20.35]
+        },
         {
           "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Le bajan la tonalidad del traje a Superman, que el traje es casi verde. Y Superman es muy malvado. Y sabemos que es malvado porque no se afeita.",
+          "text": "Cualquier cosa que tú tengas dudas de la segunda película.",
           "starts": [
-            0.02, 0.12, 0.55, 0.66, 1.04, 1.14, 1.43, 1.49, 2.06, 2.53, 2.61,
-            2.81, 2.88, 3.14, 4.03, 4.22, 4.65, 4.75, 4.91, 5.61, 5.74, 6.06,
-            6.14, 6.21, 6.53, 6.74, 6.83, 6.91
+            20.63, 20.94, 21.14, 21.22, 21.33, 21.63, 21.94, 22.04, 22.16, 22.51
+          ]
+        },
+        {
+          "host": "arturo-gonzalez-campos",
+          "text": "Sobre la segunda, siempre a Javi, ¿no? Vale, pues mira, te podía haber llamado, Javi. Pero esa escena, por ejemplo, sí que me parece una escena de cómic y sí que le tengo mucho cariño. Y ese Clark Kent que es malote y rompe un cacahuete de repente con la uña.",
+          "starts": [
+            22.89, 23.12, 23.18, 23.69, 24.94, 25.04, 25.33, 25.6, 25.79, 25.93,
+            26.09, 26.17, 26.34, 26.49, 26.77, 27.44, 27.61, 27.79, 28.08,
+            28.18, 28.79, 29.01, 29.12, 29.23, 29.47, 29.56, 30.23, 30.31,
+            30.64, 30.7, 30.83, 31.5, 31.6, 32.02, 32.24, 33.0, 33.69, 33.87,
+            34.47, 35.07, 35.15, 35.25, 36.66, 36.98, 37.23, 37.4, 38.04, 38.11,
+            38.39, 38.55, 38.64
           ]
         },
         {
           "host": "juan-gomez-jurado",
-          "text": "En los ochenta, si tú no te afeitabas...",
-          "starts": [7.48, 7.56, 7.7, 8.11, 8.17, 8.31, 8.41, 8.49]
+          "main": true,
+          "text": "La peli no es buena, pero esa escena es preciosa.",
+          "starts": [
+            39.18, 39.33, 39.58, 39.67, 39.78, 40.04, 41.49, 41.62, 41.9, 41.96
+          ]
+        },
+        {
+          "host": null,
+          "text": "Claro, esa escena está muy guay.",
+          "starts": [42.73, 43.02, 43.17, 43.42, 43.59, 43.76]
+        },
+        {
+          "host": "juan-gomez-jurado",
+          "text": "De repente, además, le bajan la tonalidad del traje a Superman, que el traje es casi verde. Y Superman es muy malvado. Y sabemos que es malvado porque no se afeita. En los ochenta, si tú no te afeitabas.",
+          "starts": [
+            43.99, 44.1, 44.4, 44.62, 44.72, 45.15, 45.26, 45.64, 45.74, 46.03,
+            46.09, 46.66, 47.13, 47.21, 47.41, 47.48, 47.74, 48.63, 48.82,
+            49.25, 49.35, 49.51, 50.21, 50.34, 50.66, 50.74, 50.81, 51.13,
+            51.34, 51.43, 51.51, 52.08, 52.16, 52.3, 52.71, 52.77, 52.91, 53.01,
+            53.09
+          ]
         },
         {
           "host": "arturo-gonzalez-campos",
           "text": "No se afeita, va a un bar, rompe un espejo con un cacahuete.",
           "starts": [
-            9.82, 9.91, 10.03, 10.51, 10.58, 10.64, 10.77, 11.71, 11.96, 12.04,
-            12.36, 12.49, 12.57
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:9531",
-      "clip": "super3-cansado-calvos",
-      "startsAtSeconds": 758,
-      "loudness": "7988987567899846568778999886688857633001785121489958696968698723899747878874086949987687899985000009952888898998877578897188878653544987640",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "Hay dos tipos de malos: los malos competentes, digamos, y los malos calvos. Es así. Entonces, cualquier tarea que tenga que hacer, cualquier tarea desagradable, que vaya a ser odiado el malo, lo hace un calvo siempre.",
-          "starts": [
-            0.02, 0.14, 0.23, 0.43, 0.96, 1.48, 1.65, 1.91, 2.42, 2.84, 2.91,
-            3.03, 3.26, 3.95, 4.03, 4.82, 5.65, 6.41, 6.81, 6.94, 7.09, 7.16,
-            7.67, 8.0, 8.46, 10.27, 10.37, 10.5, 10.56, 10.75, 11.29, 11.72,
-            12.44, 12.5, 12.61, 12.69, 12.97
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:9531",
-      "clip": "super3-cansado-dedos",
-      "startsAtSeconds": 772,
-      "loudness": "898888769969978787488788787400256978699941579754402588864998499857779699786289988866777710005786778778787536867257768898886576687888830577987688677997876789988686998762",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "Cuando van a pisar los dedos de una persona que se está agarrando, ese malo es calvo siempre.",
-          "starts": [
-            0.02, 0.42, 0.55, 0.62, 0.88, 1.08, 1.35, 1.41, 1.51, 1.73, 1.79,
-            1.98, 2.08, 3.17, 3.74, 4.18, 4.29, 4.56
-          ]
-        },
-        {
-          "host": "javier-cansado",
-          "text": "Y si el capitán este de los malos tiene dos malos a su servicio, le dirá las cosas guais al malo normal y las cosas malas al malo calvo.",
-          "starts": [
-            5.19, 5.25, 6.51, 6.59, 6.88, 7.05, 7.11, 7.27, 7.55, 7.77, 7.91,
-            8.17, 8.23, 8.33, 9.58, 9.7, 9.88, 9.99, 10.62, 11.24, 11.57, 11.87,
-            12.37, 12.45, 12.61, 12.92, 13.49, 13.64, 14.91
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:9531",
-      "context": "El arranque de la película",
-      "clip": "super3-rodrigo-domino",
-      "startsAtSeconds": 881,
-      "loudness": "877769898858979758787981010048999688888778878879989776651332767987797972005787355687855864288687789889988668577775899898989779998888752",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Una sucesión de acontecimientos que se coordinan y se concatenan como un juego de dominó. Y eso es de comedia pura.",
-          "starts": [
-            0.02, 0.12, 0.68, 0.74, 1.59, 2.8, 3.34, 3.7, 3.76, 3.88, 4.37, 4.5,
-            4.57, 4.94, 5.18, 6.01, 6.07, 6.2, 6.31, 6.47, 6.85
-          ]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "No descacharrante, no particularmente. No te mueres de risa, claro, no te preocupes. Pero es bonito.",
-          "starts": [
-            7.44, 7.7, 9.09, 9.41, 9.98, 10.04, 10.14, 10.55, 10.63, 10.94,
-            11.12, 11.31, 11.4, 11.97, 12.09, 12.15
+            54.42, 54.51, 54.63, 55.11, 55.18, 55.24, 55.37, 56.31, 56.56,
+            56.64, 56.96, 57.09, 57.17
           ]
         }
       ]
     },
     {
       "title": "movie:9651",
-      "clip": "supergirl-rodrigo-poster",
-      "startsAtSeconds": 929,
-      "loudness": "89488988899789869737879688898776620115889799888899687987888777888998769699875886777838984978998878887999687766655799888656678986561566630787740",
+      "context": "El recuerdo de Supergirl y la aparición de Superman en un póster",
+      "clip": "supergirl-907-947",
+      "startsAtSeconds": 906,
+      "loudness": "7689888888766857899776557886778857747898777678797798457799879967772837665767698875397958578484324589999899998999698898964202221284699864822669997311899979972068998888857788998898889798678988977657988889987577677999888899898998640797879988888598788518487839997757300116998898887798688887887677888987687889767787578578968869986888888997787666546898687654678875624476305789898998888656787766304775350000023",
       "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "text": "En la puerta del armario de su habitación",
-          "starts": [0.02, 0.13, 0.21, 0.53, 0.63, 1.03, 1.12, 1.3]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "estaba el póster de Superman. Entonces salía Christopher Reeve y eso era lo que había de Superman en la película, el póster de Christopher Reeve. Porque el señor se negó a salir, con muy buen tino, porque aquello era un despropósito.",
-          "starts": [
-            2.03, 2.26, 2.32, 2.72, 2.83, 3.84, 4.14, 4.42, 4.84, 5.12, 5.19,
-            5.33, 5.45, 5.55, 5.64, 5.84, 5.9, 6.26, 6.35, 6.46, 6.82, 6.93,
-            7.69, 7.78, 8.21, 8.27, 8.51, 8.88, 9.24, 9.61, 9.97, 10.03, 10.44,
-            11.31, 11.47, 11.69, 11.92, 12.13, 12.44, 12.53, 12.88
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:9651",
-      "context": "Creyó que en la película salía Susan Sarandon",
-      "clip": "supergirl-cansado-sarandon",
-      "startsAtSeconds": 1021,
-      "loudness": "798587889987786565689888786697899998878648986577667216896897426886476221099788556454450136889999866565554399999999997978886400",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "Que era Susan Sarandon, me volví loco. Digo: «¿Susan Sarandon? ¿Qué es, Susan Sarandon? ¿Pero estáis locos, Susan Sarandon? Susan Sarandon, ¿Sarandon? ¿Cómo?». «Soy americano». «Ah, vale, entonces me callo».",
-          "starts": [
-            0.02, 0.11, 0.25, 0.55, 0.96, 1.06, 1.28, 1.61, 1.78, 2.07, 2.59,
-            2.82, 3.06, 3.35, 3.9, 3.99, 4.25, 4.51, 4.77, 5.3, 5.59, 6.15,
-            6.56, 7.26, 7.42, 7.85, 7.95, 8.1, 8.31, 8.4
-          ]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "text": "Bueno, ni siquiera ellos saben pronunciar.",
-          "starts": [10.61, 10.79, 10.88, 11.2, 11.41, 11.64]
-        }
-      ]
-    },
-    {
-      "title": "movie:9651",
-      "context": "Por qué una palabra se pronuncia distinto en cada país",
-      "clip": "supergirl-rodrigo-lengua",
-      "startsAtSeconds": 1064,
-      "loudness": "77779889888768887899889888767878799877677365578888999898798611777884878889875777875788974887986785677887576769678776500200000889989879998999887687512",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "text": "En Argentina puede ganar la contraria a la tuya.",
-          "starts": [0.02, 0.09, 0.58, 0.78, 0.99, 1.11, 1.5, 1.56, 1.67]
-        },
         {
           "host": "arturo-gonzalez-campos",
-          "text": "Y decimos «wifi» y en América es «Wi-Fi».",
-          "starts": [2.11, 2.64, 3.03, 3.63, 4.62, 4.77, 5.28, 5.37]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "Y ya está,",
-          "starts": [6.4, 6.59, 6.67]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "y no hay ninguna razón para ello, y no es correcto ni incorrecto, simplemente es así: así es como funciona la lengua.",
+          "text": "En 1984 sacan Supergirl, que no sé si tenéis algo que decir sobre esta película.",
           "starts": [
-            6.94, 7.0, 7.08, 7.14, 7.52, 7.8, 8.02, 8.34, 8.46, 8.68, 8.82,
-            9.23, 9.32, 9.87, 10.28, 10.38, 10.65, 10.79, 10.86, 11.01, 11.33,
-            11.42
-          ]
-        },
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "«Todopoderosos de la lengua».",
-          "starts": [12.49, 13.69, 13.76, 13.88]
-        }
-      ]
-    },
-    {
-      "title": "movie:9651",
-      "context": "El logo de Superman, contado por alguien que lo vio de niño",
-      "clip": "supergirl-juan-pececitos",
-      "startsAtSeconds": 1798,
-      "loudness": "68878889888989848789988868986668200001443000099847678671789987757644104663879998477554200679979864109877756530553000",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "«Tardé tres años en enterarme de que eso que llevaba en el pecho era una S», ¿vale? Sí. Y él dice: «Yo veía dos pececitos». Porque miraba el espacio negativo.",
-          "starts": [
-            0.02, 0.32, 0.57, 0.85, 0.93, 1.27, 1.6, 1.68, 1.86, 1.93, 2.11,
-            2.21, 2.31, 2.54, 2.62, 2.78, 3.01, 3.69, 4.5, 4.64, 4.96, 5.61,
-            5.83, 6.04, 6.17, 7.44, 7.66, 7.92, 7.98, 8.28
-          ]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "Todos, todos hacemos eso.",
-          "starts": [9.53, 10.0, 10.24, 10.59]
-        }
-      ]
-    },
-    {
-      "title": "movie:9651",
-      "clip": "supergirl-juan-nino",
-      "startsAtSeconds": 1895,
-      "loudness": "884978868878786202859999989999979889957788756666600300000068899878720000889888535854443535435759999378897887687874677997887898874",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "text": "Pero es que no sabía quién era Superman.",
-          "starts": [0.02, 0.12, 0.24, 0.34, 0.45, 0.73, 0.88, 1.01]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "O sea, ¿tú te imaginas un niño del planeta hoy que no sepa quién es Superman?",
-          "starts": [
-            1.76, 1.83, 1.9, 2.0, 2.08, 2.45, 2.61, 2.87, 2.98, 3.41, 3.71,
-            3.84, 3.93, 4.14, 4.29, 4.35
-          ]
-        },
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "Si Javi fuera más niño, me lo creería.",
-          "starts": [9.97, 10.16, 10.47, 10.71, 10.9, 11.71, 11.8, 11.91]
-        }
-      ]
-    },
-    {
-      "title": "movie:9651",
-      "clip": "supergirl-juan-interior",
-      "startsAtSeconds": 1909,
-      "loudness": "87998879899786888987748895998420079788898999899720000005988874799888889897641011100000277685666106621899898788797677777788777777775357679856676688778788867857543966300009587777588864",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Es muy hermoso que alguien se acerque a una historia recuperando ese niño interior. Y diciendo: «Os lo voy a contar como si no supierais quién es».",
-          "starts": [
-            0.02, 0.16, 0.36, 0.78, 0.9, 1.16, 1.29, 2.17, 2.25, 2.43, 3.35,
-            3.98, 4.13, 4.37, 5.58, 5.68, 6.2, 6.31, 6.4, 6.46, 6.52, 6.77,
-            6.91, 7.0, 7.09, 7.39, 7.57
-          ]
-        },
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "Y crea una imagen de Superman que es como la canónica. O sea, tú ves el Superman de John Byrne y dices: «Este es. Este es Superman».",
-          "starts": [
-            8.71, 10.09, 10.36, 10.6, 11.1, 11.26, 11.72, 11.8, 11.87, 13.23,
-            13.43, 14.0, 14.06, 14.25, 14.38, 14.55, 14.66, 15.11, 15.2, 15.4,
-            15.69, 15.81, 16.14, 16.37, 16.91, 17.14, 17.2
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:9651",
-      "clip": "supergirl-rodrigo-siete",
-      "startsAtSeconds": 1966,
-      "loudness": "8979999882878888568987996978886811039999899988889989756888889888977897647778887638877557698777982268776887756576666610579969696987899879876654",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Toda esta nostalgia ahora con los ochenta, y que entonces sí que simplemente tiene que ver con una vuelta a la época en la que todo era posible, que es cuando teníamos siete años, y consideramos mejor lo que coincide con nuestra infancia,",
-          "starts": [
-            0.02, 0.2, 0.71, 1.29, 1.43, 1.53, 1.69, 2.3, 2.44, 2.55, 2.91,
-            3.03, 3.49, 3.93, 4.13, 4.27, 4.42, 4.55, 4.81, 5.39, 5.5, 5.68,
-            6.02, 6.08, 6.19, 6.29, 6.48, 6.57, 6.97, 7.07, 7.15, 7.35, 7.95,
-            8.28, 8.65, 8.71, 9.2, 9.79, 9.97, 10.09, 10.47, 10.58, 10.83
-          ]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "nada más.",
-          "starts": [11.25, 11.47]
-        },
-        {
-          "host": "javier-cansado",
-          "text": "Me vais a disculpar, pero yo lo veo igual.",
-          "starts": [
-            11.82, 11.91, 12.05, 12.12, 12.64, 12.89, 13.03, 13.14, 13.32
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:11411",
-      "context": "El mismo plano de vuelo, repetido",
-      "clip": "super4-rodrigo-doce",
-      "startsAtSeconds": 2124,
-      "loudness": "998778677986677766878888997777999957488887877886668777659898998579898798978887303789859399888987789985726566499898879997987877512229799883169888763998998775520",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "text": "El reaprovechamiento de planos.",
-          "starts": [0.02, 0.24, 0.99, 1.07]
-        },
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "El mismo plano dado la vuelta, puesto en otro sentido, para que parezca el plano de Superman",
-          "starts": [
-            1.34, 1.5, 1.74, 2.08, 2.24, 2.38, 3.48, 4.15, 4.25, 4.66, 5.1,
-            5.27, 5.36, 5.69, 5.82, 6.48, 6.56
-          ]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "volando a cámara, si no sale doce veces, da igual. Con diferentes fondos, pero doce veces. Siempre viendo los bordes de los cromas.",
-          "starts": [
-            6.97, 7.28, 7.34, 7.98, 8.16, 8.26, 8.6, 8.89, 9.14, 9.65, 10.87,
-            11.02, 11.48, 11.95, 12.2, 12.44, 13.05, 13.39, 13.59, 14.0, 14.35,
-            14.42, 14.62
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:11411",
-      "context": "Otra película de Sidney J. Furie, «Águila de acero»",
-      "clip": "super4-rodrigo-cazas",
-      "startsAtSeconds": 2193,
-      "loudness": "889778995658888886888998978669789764452499888888829787633404247459897997887789897988599589412578784985998855012223998200",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "A mí me flipó cuando tenía nueve años. Por eso. Siete, siete. Claro, un niño en un caza. Pilotando cazas y poniendo música de Queen, pues todo a favor. Pero no tienes que volver a verla.",
-          "starts": [
-            0.02, 0.08, 0.21, 0.34, 1.03, 1.18, 1.42, 1.6, 2.02, 2.21, 2.77,
-            3.14, 3.98, 4.27, 4.42, 4.66, 4.74, 4.98, 6.47, 6.98, 7.34, 7.4,
-            7.63, 7.96, 8.03, 8.3, 8.44, 8.63, 8.69, 9.46, 9.61, 9.81, 10.15,
-            10.25, 10.44, 10.53
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:11411",
-      "clip": "super4-cansado-tarzan",
-      "startsAtSeconds": 2385,
-      "loudness": "78999988998989756899856777676679999887866767769999985979898958873788969999467879778788878898786767766981002976675887764616776467546666654879886881099635588697876767540",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "Escucho ese grito, digo: «¿Será Rodrigo?». No lo conocía entonces. Y me veo a Christopher Reeve, ¿vale? Iba con otro, con un amigo suyo, con una persona, y digo: «Pero Christopher, Christopher, que tú no eres Tarzán, que no eres Tarzán». «¿Y quién soy? ¿Quién soy?». «Superman».",
-          "starts": [
-            0.02, 0.37, 0.53, 1.21, 1.42, 1.69, 2.16, 2.25, 2.33, 2.59, 4.56,
-            4.67, 4.84, 5.11, 5.19, 5.65, 6.11, 7.87, 8.01, 8.12, 8.37, 8.69,
-            8.88, 9.13, 9.39, 9.82, 9.97, 10.68, 10.75, 10.92, 11.06, 11.47,
-            11.73, 11.83, 12.12, 12.24, 12.59, 12.93, 13.03, 13.11, 13.36,
-            13.61, 13.68, 13.88, 14.06, 14.26, 14.65
+            0.02, 0.62, 1.16, 1.42, 1.91, 2.02, 2.12, 2.24, 2.38, 2.74, 2.96,
+            3.11, 3.48, 4.13, 4.4
           ]
         },
         {
           "host": "javier-cansado",
-          "text": "Bueno, en inglés todo esto, ¿eh?",
-          "starts": [15.32, 15.41, 15.5, 15.74, 15.93, 16.11]
-        }
-      ]
-    },
-    {
-      "title": "movie:11411",
-      "clip": "super4-rodrigo-stewart",
-      "startsAtSeconds": 2538,
-      "loudness": "79997995758999885475489897410079997873888885656677366669877888868778742876131077798886676458986799868988999987656667668488585778788956389978530",
-      "lines": [
+          "text": "Sí, pero Supergirl es de aquí, de este programa.",
+          "starts": [4.84, 5.02, 5.32, 5.59, 5.76, 5.87, 5.93, 6.16, 7.39]
+        },
         {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Tiene una energía extrañamente de James Stewart. Hay algo muy americano en ese sentido, en ese sentido de la nobleza del gran boy scout, que dice algo pero de forma sincera y que tiene esa nobleza.",
-          "starts": [
-            0.02, 0.18, 0.28, 0.79, 1.31, 1.44, 1.7, 2.07, 2.22, 3.0, 3.33,
-            4.15, 4.26, 4.46, 5.11, 5.22, 5.38, 5.58, 5.65, 5.76, 6.2, 6.37,
-            6.65, 6.92, 7.8, 7.91, 8.13, 8.34, 8.49, 8.56, 8.87, 9.37, 9.44,
-            9.55, 9.71, 9.89
-          ]
+          "host": null,
+          "text": "A ver, es la prima.",
+          "starts": [9.83, 9.94, 10.09, 10.21, 10.33]
+        },
+        {
+          "host": null,
+          "text": "¿Quieres que hagamos Supergirl 2?",
+          "starts": [10.63, 10.89, 10.97, 11.28, 11.78]
         },
         {
           "host": "rodrigo-cortes",
-          "text": "James Stewart",
-          "starts": [10.26, 10.36]
+          "main": true,
+          "text": "Javi, yo la vi en cine cuando era muy pequeño, en el cine Coliseo de Salamanca, y no la he vuelto a ver.",
+          "starts": [
+            13.0, 14.08, 14.17, 14.3, 15.16, 15.25, 15.85, 16.03, 16.14, 16.27,
+            16.55, 16.83, 17.0, 17.18, 17.63, 17.69, 18.16, 18.22, 18.29, 18.36,
+            18.43, 18.63, 18.69
+          ]
         },
         {
-          "host": "juan-gomez-jurado",
-          "text": "en «Mr. Smith». «Un caballero sin espada», efectivamente.",
-          "starts": [10.65, 11.47, 11.88, 12.75, 12.84, 13.21, 13.38, 13.71]
-        }
-      ]
-    },
-    {
-      "title": "movie:11411",
-      "context": "Christopher Reeve",
-      "clip": "super4-rodrigo-actor",
-      "startsAtSeconds": 2507,
-      "loudness": "8889869998878885889997987424888754465488898999889989799876977778774754102584888877989888485720008799873998859878763000240",
-      "lines": [
+          "host": null,
+          "text": "Aquí empieza ya el superexploitation.",
+          "starts": [19.51, 19.69, 20.02, 20.25, 20.89]
+        },
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Cuando lo han sucedido otros Supermanes. Y nos dimos cuenta de lo que era capaz de hacer al interpretar a Clark Kent, por ejemplo. Que está francamente bien, no es nada fácil. Esa energía Cary Grant.",
+          "text": "Yo me acuerdo que abría la puerta del armario de su habitación y estaba el póster de Superman. Entonces salía Christopher Reeve y eso era lo que había de Superman en la película, el póster de Christopher Reeve. Porque él se negó a salir con muy buen tino, porque aquello era un despropósito. La música creo que era de Jerry Goldsmith.",
           "starts": [
-            0.02, 0.56, 0.86, 1.53, 2.15, 2.69, 3.83, 3.93, 4.07, 4.28, 4.52,
-            4.58, 4.68, 4.77, 4.87, 5.15, 5.21, 5.39, 5.49, 5.89, 5.95, 6.2,
-            6.45, 6.56, 7.21, 7.31, 7.49, 8.16, 8.38, 8.49, 8.6, 8.83, 9.64,
-            9.98, 10.48, 10.98
+            21.54, 21.66, 21.74, 22.05, 22.56, 23.07, 23.15, 23.47, 23.57,
+            23.97, 24.06, 24.24, 24.89, 24.97, 25.2, 25.26, 25.66, 25.77, 26.78,
+            27.08, 27.36, 27.78, 28.06, 28.13, 28.27, 28.39, 28.49, 28.58,
+            28.78, 28.84, 29.2, 29.29, 29.4, 29.76, 29.87, 30.63, 30.72, 31.15,
+            31.21, 31.63, 32.06, 32.48, 32.91, 32.97, 33.38, 34.25, 34.41,
+            34.63, 34.86, 35.07, 35.38, 35.47, 35.82, 36.66, 36.76, 37.07,
+            37.22, 37.29, 37.42, 37.5, 37.79
           ]
-        }
-      ]
-    },
-    {
-      "title": "movie:11411",
-      "clip": "super4-arturo-matar",
-      "startsAtSeconds": 2762,
-      "loudness": "2989989964200046788556564310047987218877888487876411863148897998988889898983169989998999859757879686787638887588776646257747878755466655242",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "¿Qué es lo que deciden? Matar a Superman. Estamos en el año, sí, cargárselo, en 1992, y aparecen los cómics de la muerte de Superman, que vuelve a ser un acontecimiento brutal.",
-          "starts": [
-            0.02, 0.14, 0.24, 0.33, 0.43, 1.44, 2.05, 2.12, 2.98, 3.6, 3.92,
-            4.4, 5.13, 5.72, 6.26, 6.83, 7.74, 7.98, 8.71, 8.94, 9.34, 9.41,
-            9.52, 9.86, 9.93, 10.42, 10.6, 10.85, 10.91, 11.07, 11.33, 12.87
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:11411",
-      "context": "Quién vigila que los cómics encajen entre sí",
-      "clip": "super4-arturo-continuidad",
-      "startsAtSeconds": 2896,
-      "loudness": "8878867789898798998988989975876741036787668887789888875877561089988669969878985516679899999589886779898887888777778887555557879988753",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "text": "Es un trabajo horrible. Se guarda años de continuidad,",
-          "starts": [0.02, 0.14, 0.26, 0.7, 1.1, 1.18, 1.47, 1.77, 1.85]
         },
         {
           "host": "arturo-gonzalez-campos",
-          "text": "claro.",
-          "starts": [2.75]
+          "text": "De Jerry Goldsmith, sí, sí, sí.",
+          "starts": [38.17, 38.28, 38.49, 38.94, 39.27, 39.39]
+        }
+      ]
+    },
+    {
+      "title": "movie:11411",
+      "context": "Cannon compra la franquicia y Christopher Reeve propone un Superman pacifista",
+      "clip": "superman-iv-the-quest-for-peace-2073-2142",
+      "startsAtSeconds": 2072,
+      "loudness": "898897798989688720003766488730110577764769787888877586787876577878667976640010768787739999511110049996768998898299983007898998898400588886788975567846436888977775986477777777878888878687677376877477499844221000899998887652466455568788878897786788787897867789616779957798777788889789898973210000022221096778888676685117400000076555699888887797887699620067887788688589876447887678788866998767687646658985578864771588562111009879687846886863200688743550654645667896798745776479787875647756979886732445398879888989889898868877796768777687888897867899986758888786887767877764979899768889889897888623578987979979897787996742666679999978898889787731224979897337978884799899777675174755722764868667883210698764",
+      "lines": [
+        {
+          "host": "rodrigo-cortes",
+          "main": true,
+          "text": "Lo que hacen efectivamente es comprar una franquicia que los Salkind ya no van a explotar porque consideran perfectamente exprimida, usar la coartada de que tiene una idea el propio Christopher Reeve, una idea de convertir a Superman en un abanderado de la paz, con discurso de Chaplin incluido, y que va a acabar con todas las armas nucleares del planeta para poder resultar aleccionador, imagino, para los niños y hacer algo útil. Y que van a invertir mucho menos dinero, claro. Probablemente más de lo que querrían haber invertido, porque hay determinadas cosas que sí que tienen un costo, ahora hablaremos de ello, no precisamente los efectos visuales, que son de cuarta y además con reaprovechamiento de planos. Es una cosa tipo Asylum, es como lo peor que puedes hacer. Lo que más pobreza vende del mundo es el reaprovechamiento de planos.",
+          "starts": [
+            0.02, 0.19, 0.27, 0.47, 1.16, 2.09, 3.33, 3.77, 4.89, 4.98, 5.24,
+            5.5, 5.63, 5.81, 5.93, 5.99, 6.43, 6.62, 7.83, 8.41, 10.21, 10.58,
+            10.75, 12.08, 12.15, 12.26, 12.46, 12.6, 13.76, 13.84, 14.19, 14.67,
+            15.24, 15.42, 15.82, 15.89, 16.28, 16.37, 16.96, 17.09, 17.34,
+            18.17, 18.24, 18.35, 18.62, 18.79, 19.26, 19.34, 19.73, 22.96,
+            23.17, 23.26, 23.32, 23.38, 23.57, 23.69, 23.86, 24.02, 24.26,
+            24.69, 24.8, 25.29, 25.5, 25.98, 26.35, 26.93, 27.29, 27.46, 27.62,
+            27.95, 28.01, 28.14, 28.35, 30.09, 30.19, 30.32, 30.41, 30.51,
+            30.81, 31.03, 31.25, 31.67, 33.03, 33.46, 33.62, 33.68, 33.78,
+            33.87, 34.14, 34.3, 35.2, 35.38, 35.45, 36.03, 36.37, 36.94, 37.18,
+            37.27, 37.51, 37.63, 37.89, 37.99, 38.41, 38.48, 38.67, 38.78,
+            39.21, 39.34, 39.62, 40.12, 40.21, 40.42, 41.13, 42.21, 42.27,
+            42.47, 42.63, 43.32, 43.39, 45.08, 45.45, 45.62, 45.83, 46.08,
+            47.03, 47.16, 47.34, 47.43, 48.56, 48.68, 49.03, 49.9, 50.01, 50.1,
+            50.26, 50.69, 50.96, 51.08, 51.31, 51.39, 51.61, 52.36, 52.44
+          ]
         },
         {
           "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "Hay departamentos de la continuidad, señores que están en eso. Horrible. Señores que están para eso. Se levanta por la mañana y dice: «Voy a ver cómo llevo la continuidad».",
+          "text": "El mismo plano dado la vuelta, puesto en otro sentido para que parezca el plano de Superman...",
           "starts": [
-            3.56, 3.69, 4.23, 4.29, 4.37, 5.06, 5.32, 5.41, 5.63, 5.74, 6.19,
-            6.75, 7.13, 7.22, 7.45, 7.67, 8.31, 8.95, 9.59, 9.72, 9.81, 10.12,
-            10.2, 10.27, 10.37, 10.43, 10.52, 10.7, 10.89, 10.98
+            52.71, 52.87, 53.11, 53.45, 53.61, 53.75, 54.85, 55.52, 55.62,
+            56.03, 56.47, 56.64, 56.73, 57.06, 57.19, 57.85, 57.93
+          ]
+        },
+        {
+          "host": null,
+          "text": "Volando a cámara, si no sale doce veces, da igual.",
+          "starts": [
+            58.34, 58.65, 58.71, 59.35, 59.53, 59.63, 59.97, 60.26, 60.51, 61.02
           ]
         },
         {
           "host": "rodrigo-cortes",
-          "text": "Y se ponen con eso.",
-          "starts": [12.01, 12.08, 12.23, 12.49, 12.6]
-        }
-      ]
-    },
-    {
-      "title": "movie:11411",
-      "context": "La muerte en los cómics",
-      "clip": "super4-juan-muerte",
-      "startsAtSeconds": 3024,
-      "loudness": "89989899789978988888688848788777877688767876767787300899975249838999787530738889898748799976257983889999977857698878687878899869864789888988886989789975679896565320",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "text": "En el mundo del tebeo, Javi,",
-          "starts": [0.02, 0.13, 0.23, 0.44, 0.64, 0.84]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "la muerte no es un país del que nadie consigue regresar, sino que es más bien como habitual. Sí, y queda un sábado, que es una mierda,",
+          "text": "Con diferentes fondos, pero doce veces. Siempre viendo los bordes de los cromas, muy mal. En fin, es desastrosa en ese sentido.",
           "starts": [
-            1.48, 1.62, 1.88, 1.97, 2.47, 2.69, 2.94, 3.05, 3.15, 3.35, 3.68,
-            4.06, 4.28, 4.35, 4.42, 4.59, 4.71, 5.34, 6.0, 6.38, 6.48, 6.68,
-            6.82, 7.37, 7.46, 7.61, 7.85
-          ]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "text": "pero al final acabas volviendo.",
-          "starts": [8.19, 8.34, 8.4, 8.6, 8.85]
-        },
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "Se ha creado un circo de dos pistas de repente, y están Javier Cansado y Juan Gómez-Jurado hablando ellos a su rollo.",
-          "starts": [
-            9.74, 9.89, 9.95, 10.31, 10.89, 11.25, 11.35, 11.46, 11.9, 11.97,
-            12.41, 12.53, 13.0, 13.42, 13.77, 13.84, 14.21, 14.57, 14.9, 15.12,
-            15.18, 15.38
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:11411",
-      "context": "El día en que el telediario contó la muerte de Superman",
-      "clip": "super4-juan-lentejas",
-      "startsAtSeconds": 3088,
-      "loudness": "4896315898998984797598665745986896797797848997768889788877688898496877100000178562968976975889895308838947879988662378843759842687688885987585333",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Se ha muerto Superman, y todos dijeron... O sea, yo recuerdo, estaba comiendo y la cuchara a mitad de camino de la boca. ¿Y te acuerdas, toda España? Bueno, toda España no, pero yo sí. Y además había lentejas ese día.",
-          "starts": [
-            0.59, 0.73, 0.8, 1.07, 1.57, 1.97, 2.18, 2.35, 2.41, 2.78, 2.91,
-            3.37, 3.66, 4.24, 4.37, 4.55, 4.85, 4.91, 5.13, 5.2, 5.43, 5.49,
-            5.56, 5.77, 5.95, 6.16, 6.44, 6.6, 7.71, 8.18, 8.28, 8.78, 9.07,
-            9.23, 9.38, 9.91, 10.49, 10.8, 10.97, 11.58, 11.8
-          ]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "Ajá. Vamos a profundidad.",
-          "starts": [12.07, 13.14, 13.33, 13.39]
-        }
-      ]
-    },
-    {
-      "title": "movie:11411",
-      "context": "Un cómic en el que hasta los animales tienen superpoderes",
-      "clip": "super4-juan-batvaca",
-      "startsAtSeconds": 3288,
-      "loudness": "75887998887888887899988888878884888988998786857667544752899765678988889977664959886989978897757945346999897775898797988799989878873000000",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "«Este es mi amigo, es la batvaca». Y la batvaca era la batvaca porque tenía la forma del pelo de la cabeza, formaba una especie de murciélago, y era la batvaca. Valía",
-          "starts": [
-            0.02, 0.23, 0.33, 0.43, 0.7, 0.79, 1.04, 1.28, 1.39, 1.61, 1.84,
-            1.9, 2.13, 2.37, 2.73, 2.97, 3.08, 3.5, 3.66, 3.96, 4.02, 4.1, 4.51,
-            4.96, 5.04, 5.32, 5.58, 5.84, 5.9, 5.98, 6.2, 6.42
-          ]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "text": "todo, valía todo.",
-          "starts": [6.66, 6.93, 7.24]
-        },
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "De hecho, esto es de hace un par de años. Pero era valiendo todo, ¿vale?",
-          "starts": [
-            7.69, 7.75, 8.12, 8.35, 8.45, 8.51, 8.69, 8.8, 8.99, 9.06, 10.08,
-            10.21, 10.31, 10.75, 11.04
-          ]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "Era un cruce entre vaca y murciélago.",
-          "starts": [11.36, 11.5, 11.58, 11.86, 12.18, 12.44, 13.1]
-        }
-      ]
-    },
-    {
-      "title": "movie:11411",
-      "context": "El Superman que iba a rodar Tim Burton",
-      "clip": "super4-juan-cage",
-      "startsAtSeconds": 3368,
-      "loudness": "678798589988489888797999988967889788839993169999889888887978888488487749677555666652008858798578877898658892121896743",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "Nicolas Cage iba a Turquía cuando todavía no había allí las clínicas ni nada.",
-          "starts": [
-            0.22, 0.45, 0.67, 0.95, 1.01, 1.51, 1.8, 2.19, 2.3, 2.52, 2.72,
-            2.87, 3.33, 3.43
-          ]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Invito a nuestros oyentes a que busquen fotos de Nicolas Cage vestido de Superman. Una maravilla.",
-          "starts": [
-            4.38, 4.69, 4.75, 5.04, 5.39, 5.45, 5.55, 5.84, 6.13, 6.19, 6.67,
-            6.94, 7.23, 7.35, 7.86, 7.95
-          ]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "Porque aquello no hay por dónde cogerlo.",
-          "starts": [8.6, 8.98, 9.46, 9.62, 9.74, 9.94, 10.19]
-        }
-      ]
-    },
-    {
-      "title": "movie:11411",
-      "context": "Darren Aronofsky, otro director al que tentaron",
-      "clip": "super4-rodrigo-aronofsky",
-      "startsAtSeconds": 3553,
-      "loudness": "3879989788586322148998898839676887888621000899648787999597984789986377855896667887878850330799389888643688899789898886967898778775577767754452",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "«Siempre hago películas que quiero ver yo y que me cuestan Dios y ayuda». Pero de repente tuvo mucho éxito «Cisne negro», y los mandó a freír espárragos en el acto. Se salió inmediatamente y siguió haciendo lo que quería hacer.",
-          "starts": [
-            0.02, 0.34, 0.49, 1.04, 1.82, 2.05, 2.15, 2.33, 2.39, 2.48, 2.6,
-            3.1, 3.34, 3.43, 4.35, 4.72, 4.78, 5.17, 5.36, 5.66, 5.97, 6.29,
-            6.79, 6.99, 7.2, 7.4, 8.19, 8.97, 9.76, 9.82, 9.95, 10.76, 10.88,
-            11.17, 11.96, 12.04, 12.32, 12.61, 12.73, 13.02, 13.23
+            62.24, 62.39, 62.85, 63.32, 63.56, 63.81, 64.42, 64.76, 64.96,
+            65.37, 65.72, 65.79, 65.99, 66.7, 66.87, 67.29, 67.43, 67.77, 68.11,
+            68.62, 68.68, 68.85
           ]
         }
       ]
     },
     {
       "title": "movie:1452",
-      "clip": "returns-rodrigo-maravilla",
-      "startsAtSeconds": 3630,
-      "loudness": "8588798860778988888874876641888765100288839985889885100886988852003768888698998988868889897231087788777877522887542064754468530067986520011008698999416799896798511",
+      "context": "Bryan Singer recupera los créditos y la música del Superman de Richard Donner",
+      "clip": "superman-returns-3597-3649",
+      "startsAtSeconds": 3596,
+      "loudness": "88984302477799742668877728888999642059779888787678986998672786868994198544768885996888756651001047885668889988886776579987489998786778757746511008698876778997567753000000099999972886379997889974897977975005889877788785884778738899996000777534878738587888872486507987787687666766676578751001104985897676788879875278677788318568885074782741000078888998716889999889758866528797752000888589978889872007979989631007688887999999888788999983320688998888877239776531567645395500489876310110047989896247997974997565278878889881010898751",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Te permiten recuperar inmediatamente la energía del niño. Eso es verdad. Durante los primeros ocho minutos, uno siente el sentido de la maravilla que tenía cuando tenía siete años, porque lo rescata. Literalmente. Y tiene cosas valiosas.",
+          "text": "De alguna manera es reboot, porque volvemos a... Pero a la vez, él trata de rescatar la energía de Donner. Lo que hace Singer es decir: solo importa lo que ha hecho Donner. Me interesa el Superman 1, me interesa el 2 de Donner y voy a trabajar con esa energía. De hecho, Donner en gran medida lo apadrina. Y es verdad que ya desde los créditos, que son no solo un homenaje, sino una especie de rescate casi literal de los créditos larguísimos con esas animaciones de las letras y la música de Williams, que rescata con una orquestación exacta, te permiten recuperar inmediatamente la energía del niño. Eso es verdad. Durante los primeros ocho minutos uno siente el sentido de la maravilla que tenía cuando tenía siete años, porque lo rescata literalmente. Y tiene cosas valiosas, creo, tiene cosas interesantes.",
           "starts": [
-            0.02, 0.11, 1.01, 1.43, 1.9, 1.96, 2.29, 2.4, 2.81, 3.0, 3.12, 3.78,
-            4.03, 4.13, 4.47, 4.68, 5.5, 5.68, 6.67, 6.82, 7.71, 7.9, 8.29, 9.5,
-            9.6, 9.86, 10.03, 10.77, 11.09, 11.58, 11.86, 12.03, 12.85, 14.14,
-            14.22, 14.45, 15.06
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:1452",
-      "clip": "returns-juan-padre",
-      "startsAtSeconds": 3800,
-      "loudness": "77716999977777968753066631598887998878898598764677520004657688886677767637998777551000048885758799988755640410898788777997300003787756669977886768798699998777662298762000077735577788688999767855567874",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Nacieron mis hijos, y entonces esa peli, que es una peli de un padre al final, y que es una peli de alguien que descubre lo que es esa responsabilidad y qué es ese auténtico poder, que es la cesión de una especie de legado de alguna forma, resonó conmigo con mucha fuerza.",
-          "starts": [
-            0.02, 1.27, 1.45, 2.66, 2.75, 2.98, 3.15, 3.44, 3.55, 3.66, 3.78,
-            3.98, 4.04, 4.15, 4.54, 4.64, 5.54, 5.61, 5.69, 5.8, 5.91, 6.29,
-            6.57, 6.98, 7.13, 7.66, 7.78, 7.94, 8.79, 9.03, 10.0, 10.98, 11.13,
-            11.29, 11.4, 11.76, 12.75, 12.85, 12.92, 13.24, 14.25, 14.31, 14.44,
-            14.77, 14.84, 15.42, 15.48, 16.14, 17.68, 18.21, 18.65, 18.81, 19.04
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:1452",
-      "clip": "returns-juan-nadie",
-      "startsAtSeconds": 3881,
-      "loudness": "685884199988878859984175767876998557524978879994751677676996588876368989873776546767654324577899721110067656567788998989899947652",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "El que le habían gustado mucho las primeras dice: «No son las primeras». El que no las había visto dice: «¿De qué demonios me estás hablando, Bryan Singer?». Y al final se quedó en tierra de nadie.",
-          "starts": [
-            0.02, 0.21, 0.68, 0.83, 0.98, 1.25, 1.46, 1.61, 2.22, 2.48, 2.65,
-            2.78, 2.92, 3.87, 4.01, 4.12, 4.22, 4.35, 4.57, 5.17, 5.54, 5.63,
-            6.12, 6.51, 6.58, 6.81, 8.05, 9.29, 10.29, 10.75, 10.85, 11.15,
-            11.29, 11.56, 11.68, 11.95, 12.02
+            0.02, 0.08, 0.31, 0.88, 1.04, 1.75, 1.95, 2.3, 2.5, 2.68, 2.74,
+            2.88, 3.67, 3.95, 4.34, 4.48, 4.97, 5.08, 5.38, 5.48, 5.9, 6.02,
+            6.09, 6.27, 6.89, 7.39, 7.9, 8.15, 8.47, 8.55, 8.63, 8.69, 8.85,
+            9.67, 9.74, 10.05, 10.15, 10.62, 10.89, 10.98, 11.26, 11.39, 11.67,
+            11.79, 12.33, 12.43, 12.66, 12.79, 13.24, 13.46, 13.65, 14.51,
+            14.58, 14.76, 15.12, 15.24, 15.33, 15.62, 15.74, 18.29, 18.42,
+            18.53, 18.72, 18.83, 19.0, 19.19, 19.37, 19.82, 19.91, 20.55, 20.67,
+            20.89, 21.07, 21.95, 22.28, 22.47, 22.88, 23.75, 24.67, 24.97,
+            25.83, 25.9, 26.1, 26.7, 27.48, 27.63, 27.87, 29.3, 29.39, 29.61,
+            29.99, 30.05, 30.14, 30.55, 30.65, 31.16, 31.38, 31.72, 31.86,
+            32.18, 32.98, 34.25, 34.34, 35.24, 35.66, 36.13, 36.19, 36.52,
+            36.63, 37.04, 37.23, 37.35, 38.01, 38.26, 38.36, 38.7, 38.91, 39.73,
+            39.91, 40.9, 41.05, 41.94, 42.13, 42.52, 43.73, 43.83, 44.09, 44.26,
+            45.0, 45.32, 45.81, 46.09, 46.26, 47.08, 48.37, 48.45, 48.68, 49.29,
+            49.93, 50.68, 50.84, 51.05
           ]
         }
       ]
     },
     {
       "title": "movie:49521",
-      "context": "Clark Kent, de niño",
-      "clip": "acero-juan-mantel",
-      "startsAtSeconds": 4918,
-      "loudness": "89889987874777898899698889786868598888442488597874897785874798651298899999798893888889877776898867878889687967674440",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Cuando coge el mantel y hace lo que habíamos hecho todos: ponérselo en la espalda.",
-          "starts": [
-            0.02, 0.24, 1.49, 1.55, 2.04, 2.14, 2.3, 2.39, 2.51, 2.92, 3.18,
-            5.32, 5.68, 5.74, 5.8
-          ]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "text": "Es muy bonito.",
-          "starts": [6.14, 6.58, 6.7]
-        },
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "Ajá, creía que era: «Y hace lo que hemos hecho todos, ponérselo como velo y casarse».",
-          "starts": [
-            7.18, 7.38, 7.64, 7.73, 8.01, 8.11, 8.27, 8.35, 8.57, 8.93, 9.14,
-            9.38, 9.88, 10.12, 10.36, 10.43
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:49521",
-      "clip": "acero-rodrigo-malick",
+      "context": "La estética y el largo clímax de acción de El hombre de acero",
+      "clip": "man-of-steel-5064-5114",
       "startsAtSeconds": 5064,
-      "loudness": "899986987873888887887766388731001089874001899898879887698767888288888776477520027788587656578737883587887198897979999897777888889989789999888976898548600",
+      "loudness": "89998698787388888788777638873100108987400189989887988769876788828888877647752002778858765667873788358788719889797999999777788888998978999888797689854870000009996997986685775989968220210798879988889888577665589997888785888798870003564878788767677763488720448787200058878768876768742477776775862001188597357898855287999879888887838977730476884766558887552421788677876848578478665747999797972726269678788988997536886669898978688700002988869886200087879842398888663499988967279838999788889875786775687998651",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "A mí me sucede con esta, la primera, con «Man of Steel». Que tiene como una especie de energía Malick, pero de Malick impostado. Esto es una opinión personal. Como cuando tomas la poesía de algo y lo llevas al terreno de la publicidad.",
+          "text": "A mí me sucede con esta, la primera, con The Man of Steel, primero, que tiene como una especie de energía Malick, pero de Malick impostado. Esto es una opinión personal, como cuando tomas la poesía de algo y lo llevas al terreno de la publicidad.",
           "starts": [
-            0.02, 0.12, 0.24, 0.35, 0.85, 1.22, 1.51, 1.6, 1.89, 2.08, 2.29,
-            2.41, 4.18, 4.28, 4.53, 4.63, 4.75, 5.12, 5.26, 5.84, 6.43, 6.6,
-            6.79, 6.99, 7.99, 8.17, 8.25, 8.35, 8.61, 9.94, 10.14, 10.61, 10.89,
-            10.98, 11.38, 11.45, 11.57, 11.63, 11.71, 11.96, 12.14, 12.32,
-            12.38, 12.59
+            0.02, 0.12, 0.24, 0.35, 0.85, 1.22, 1.51, 1.6, 1.89, 2.02, 2.08,
+            2.29, 2.41, 3.42, 4.18, 4.28, 4.53, 4.63, 4.75, 5.12, 5.26, 5.84,
+            6.43, 6.6, 6.79, 6.99, 7.99, 8.17, 8.25, 8.35, 8.61, 9.94, 10.14,
+            10.61, 10.89, 10.98, 11.38, 11.45, 11.57, 11.63, 11.71, 11.96,
+            12.14, 12.32, 12.38, 12.59
           ]
         },
         {
-          "host": "juan-gomez-jurado",
+          "host": null,
           "text": "¿Lo de la ropa de la madre te parece impostado?",
           "starts": [
             12.8, 12.86, 12.94, 13.1, 13.35, 13.41, 13.51, 13.8, 13.91, 14.14
           ]
-        }
-      ]
-    },
-    {
-      "title": "movie:49521",
-      "context": "Michael Bay",
-      "clip": "acero-rodrigo-bay",
-      "startsAtSeconds": 5187,
-      "loudness": "6998999498708879869887768888898787589761659799988987888985888998888888699541077678888679877777897886786642343336466553999996188999987896798889888887783177985669685764568999878640",
-      "lines": [
+        },
+        {
+          "host": null,
+          "text": "Sí.",
+          "starts": [14.77]
+        },
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "No es un director torpe ni sin talento en absoluto. Es un tío con una gran capacidad visual y con una determinada energía que parece no haber superado los trece años de edad, pero ese es otro tema.",
+          "text": "Y es bonito. Y mira qué bien atraviesa la luz en la capa, en la tela. A eso me refiero con esa cosa Malick, que falta una voz en off diciendo «my grace» o algo parecido. Sí. Pero, en fin, y luego además me parece que hay una hipertrofia en la parte final, que es también...",
           "starts": [
-            0.02, 0.18, 0.36, 0.52, 1.19, 2.45, 2.55, 2.75, 3.16, 3.28, 4.01,
-            4.18, 4.33, 4.58, 4.79, 5.06, 5.16, 5.59, 6.17, 6.26, 6.4, 6.48,
-            6.86, 7.69, 7.86, 8.29, 8.38, 8.49, 8.87, 9.05, 9.23, 9.46, 9.53,
-            9.72, 9.86, 9.94, 10.02, 10.23
+            15.72, 17.33, 17.48, 18.52, 18.58, 18.77, 18.92, 19.29, 20.69,
+            20.82, 21.25, 21.33, 21.48, 21.92, 22.0, 22.1, 23.3, 23.38, 23.53,
+            23.62, 23.83, 23.94, 24.1, 24.76, 25.42, 25.5, 26.46, 26.63, 26.77,
+            26.85, 26.97, 27.32, 27.67, 28.13, 28.24, 28.48, 28.99, 29.72,
+            29.87, 29.94, 31.19, 31.48, 31.66, 31.9, 31.97, 32.15, 32.23, 32.29,
+            32.46, 33.55, 33.64, 33.73, 34.0, 34.4, 34.47, 34.54
           ]
         },
         {
-          "host": "arturo-gonzalez-campos",
-          "text": "Perdón, hizo una película que se llama «La roca», con Nicolas Cage. Para mí, ese tío está salvado.",
-          "starts": [
-            12.5, 12.78, 12.96, 13.08, 13.51, 13.63, 13.74, 13.89, 14.03, 14.3,
-            14.56, 14.82, 15.22, 15.42, 15.67, 15.86, 16.0, 16.18
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:49521",
-      "context": "Las películas de acción de antes",
-      "clip": "acero-rodrigo-persecucion",
-      "startsAtSeconds": 5256,
-      "loudness": "8988886678888797979888778857888687601100787988789888887772750005985867754755611000748869898745000487899865737605263688899971000153",
-      "lines": [
+          "host": null,
+          "text": "Yo voy a hacer la...",
+          "starts": [35.62, 35.71, 35.78, 35.84, 36.0]
+        },
         {
           "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Había dos grandes persecuciones de coche, ibas hablando de eso toda la semana, era increíble. Cuando todo es una grandísima persecución de dos horas y cuarto, tu cuerpo se baja. Dice: «Ya está, pues que explote el mundo».",
+          "text": "Una hipertrofia que proviene casi de Transformers. ¿Os acordáis en el primer Transformers? Que era como un clímax de seis horas quince minutos. Como los de los conejos. Y los clímax no pueden durar dos tercios de película.",
           "starts": [
-            0.02, 0.25, 0.38, 0.63, 1.09, 1.17, 1.53, 1.79, 2.14, 2.2, 2.34,
-            2.53, 2.62, 2.96, 3.04, 4.02, 4.41, 4.61, 4.71, 4.89, 5.35, 6.43,
-            6.71, 6.92, 7.16, 7.23, 8.19, 8.33, 8.8, 9.08, 10.42, 10.59, 10.68,
-            11.09, 11.3, 11.37, 11.79, 11.85
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:49521",
-      "context": "Las persecuciones de coches",
-      "clip": "acero-cansado-fruta",
-      "startsAtSeconds": 5302,
-      "loudness": "99999879867848676978213889887667897897631076211110028998989566106599694986983999995886797888758675740657768878878999898779862466651",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "Mencionabas el puesto de frutas, que lo hacen habitualmente. Además, siempre un puesto de frutas. Digo: «¿Y esto quién lo paga? ¿Quién viene detrás y va pagando esto?». Porque esto es, además, dar muy mal ejemplo a los niños.",
-          "starts": [
-            0.02, 0.98, 1.31, 1.54, 1.61, 2.04, 2.26, 2.33, 2.48, 3.01, 3.2,
-            3.38, 3.47, 3.67, 3.75, 5.24, 5.43, 5.52, 5.7, 5.83, 5.92, 7.68,
-            7.9, 8.14, 8.56, 8.7, 8.84, 9.26, 10.09, 10.41, 10.61, 10.71, 11.27,
-            11.38, 11.49, 11.61, 11.88, 11.94, 12.05
+            37.95, 38.12, 39.64, 39.73, 40.23, 40.49, 40.57, 41.27, 41.38, 41.7,
+            41.76, 41.83, 42.05, 43.06, 43.13, 43.23, 43.37, 43.49, 44.46,
+            44.53, 44.79, 45.26, 45.55, 46.15, 46.33, 46.46, 46.52, 46.62,
+            47.15, 47.33, 47.59, 47.84, 47.93, 48.32, 48.63, 48.79, 49.23, 49.32
           ]
         }
       ]
     },
     {
       "title": "movie:209112",
-      "clip": "batsuper-arturo-cabalgata",
-      "startsAtSeconds": 5053,
-      "loudness": "8998995888889888747887888878888886886878799997987888757899899789887877898687888888776699988999896887420",
-      "lines": [
-        {
-          "host": "arturo-gonzalez-campos",
-          "main": true,
-          "text": "Es una charanga. He visto de repente a Superman y Batman, pero en una cabalgata. Yo he visto a don Pimpón al lado del oso con la cabeza torcida.",
-          "starts": [
-            0.02, 0.37, 0.6, 1.14, 1.22, 1.89, 2.02, 2.41, 2.47, 2.95, 3.02,
-            3.35, 3.56, 3.64, 3.81, 4.25, 4.34, 4.41, 4.66, 4.72, 5.07, 5.43,
-            5.65, 5.87, 6.02, 6.26, 6.39, 6.48, 6.71
-          ]
-        },
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "He visto a Superman y Batman, de verdad.",
-          "starts": [7.17, 7.25, 7.43, 7.49, 7.85, 7.92, 8.25, 8.33]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "Qué peliculón, Batman.",
-          "starts": [8.59, 8.79, 9.44]
-        }
-      ]
-    },
-    {
-      "title": "movie:209112",
-      "clip": "batsuper-rodrigo-dios",
-      "startsAtSeconds": 5409,
-      "loudness": "65897897730000078987996408867847877442000083998686898710829977776679776657665330000009897775767777673620010899888886778766989776384207578536786987776678746786659998999678763133213986578998786620000597662",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Bajando a tierra como un dios que baja del cielo. Está mostrado pictóricamente en esta película como muy pocas veces. Creo que era cuando aterriza precisamente en México. Y hay una cosa que tiene la fuerza de un cuadro religioso, prácticamente. Y con ese aterrizaje lento. Y eso es muy, muy poderoso.",
-          "starts": [
-            0.02, 0.39, 0.45, 1.54, 1.77, 2.01, 2.5, 2.6, 2.87, 3.02, 4.2, 4.75,
-            5.57, 6.25, 6.33, 6.51, 6.83, 7.19, 7.4, 7.75, 8.48, 8.6, 8.71,
-            8.79, 8.96, 9.27, 9.77, 9.89, 10.72, 10.78, 10.86, 11.01, 11.19,
-            11.27, 11.44, 11.53, 11.85, 11.91, 12.09, 12.58, 13.28, 13.93,
-            13.99, 14.14, 15.45, 16.01, 16.56, 17.96, 18.08, 18.25, 18.7, 18.85
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:209112",
-      "clip": "batsuper-juan-calaveras",
-      "startsAtSeconds": 5441,
-      "loudness": "6899897872578877898587687778989988878975889799989798878788978898899637299997400008798777788888875988888513889886877678988686777098774767620",
+      "context": "La pelea entre Batman y Superman y el estilo visual de Zack Snyder",
+      "clip": "batman-v-superman-dawn-of-justice-5685-5764",
+      "startsAtSeconds": 5684,
+      "loudness": "6675789789899885897785477874757887699829754667998789388878983666200000879998765200888876897788899884897877769988788874768722086719999999964087506065449942987898785997775367877377648999777788777787874884588867789977762114988520068488876888879697779758772106899827869988988597866651000099520000657751000079886351300468378878688311088999888639989899588777521268898878888577400007797776729510000005779988678756986512567759946389978777669860000776957748787798987898668776588878877787669978898888688755473761996000000389669898697688473009996676687886777547887778988757775997678674677878885111107878998466521199879768798997423438875884798775453727768778873000039958997689565442004664427767778789997773314766857787799977997788777675586353679879888878786375656688898768879710057887967887777379752988752",
       "lines": [
         {
           "host": "juan-gomez-jurado",
           "main": true,
-          "text": "Es el Día de los Muertos, y todos están con el rostro pintado con calaveras, con lo cual queda claro que nosotros solo somos mortales y tú eres eterno.",
+          "text": "La pelea es absolutamente magistral y podemos, aunque sea de pasada, decir que está basada en ese cómic de Miller, que es The Dark Knight, incluso desde la propia concepción del personaje, y pictóricamente es espectacular.",
           "starts": [
-            0.02, 0.13, 0.23, 0.29, 0.35, 0.47, 1.07, 1.18, 1.46, 1.7, 2.54,
-            2.67, 2.92, 3.23, 3.39, 3.94, 4.06, 4.14, 4.76, 4.93, 5.16, 5.26,
-            5.7, 5.92, 6.19, 6.9, 7.0, 7.3, 8.53
+            0.02, 0.16, 0.5, 0.66, 1.27, 1.95, 2.27, 2.74, 2.97, 3.18, 3.25,
+            3.72, 4.12, 4.2, 4.39, 4.77, 4.91, 5.21, 5.56, 5.65, 6.09, 6.21,
+            7.73, 9.26, 9.43, 9.99, 10.4, 10.61, 10.75, 11.05, 11.5, 11.58,
+            12.52, 12.62, 13.55, 14.03
           ]
         },
-        {
-          "host": "juan-gomez-jurado",
-          "text": "El modo en que todos extienden la mano,",
-          "starts": [8.88, 8.94, 9.14, 9.21, 9.29, 9.59, 9.89, 9.99]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "que es casi como diciendo: «Tócame, bendíceme, cúrame».",
-          "starts": [10.56, 10.63, 10.71, 10.91, 11.06, 11.45, 12.02, 12.77]
-        }
-      ]
-    },
-    {
-      "title": "movie:209112",
-      "context": "Las películas que anuncian otras",
-      "clip": "batsuper-rodrigo-sembrando",
-      "startsAtSeconds": 5526,
-      "loudness": "697999769889889798899987757778887432443589799987899858898982798821555989998989987888888849888389689688887899777977877744577868989696884988797898755585762222358986433",
-      "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "«Están sembrando para la próxima». Digo: «Yo en la próxima no me acuerdo de esto. A mí siembra lo que tú quieras, pero yo no me la voy a estudiar».",
+          "text": "Y esa cosa hipertrofiada, tan punk, de poner enormísimo, con sus grandes armaduras, a Batman. Hay una cosa que decir en favor de Snyder siempre. A mí Snyder me va pareciendo progresivamente más pesado, eso es personal. Pero es un director, es alguien con estilo. Sabemos que muchas de estas pelis, algunas de ellas con gran éxito, están hechas por cualquiera. Casi son intercambiables. Son películas de estudio, películas de comité, películas en las que el director o la directora imprime un tono, le dejan que medio orqueste el ambiente del rodaje, luego las escenas de acción ya nos las hacen estos chavales de veinte años, los efectos visuales nos los hace este chico con la gorra de lado, que es muy bueno. Y luego al final sale una película y a veces están hasta bien y ya está, pero no son de nadie. Y las películas de Snyder son de alguien, son de un director, y están llenas de estilo y están llenas de decisiones. Incluso cuando a mí personalmente me cansan, es indiferente porque a la vez aprecio que hay alguien detrás, al volante.",
           "starts": [
-            0.7, 0.88, 1.33, 1.42, 1.51, 1.92, 2.05, 2.18, 2.28, 2.37, 2.68,
-            2.76, 2.86, 3.18, 3.24, 3.96, 4.05, 4.19, 4.55, 4.65, 4.74, 4.86,
-            5.32, 5.43, 5.53, 5.6, 5.67, 5.75, 5.83, 5.89
-          ]
-        },
-        {
-          "host": "juan-gomez-jurado",
-          "text": "Ya, pero no deberías... A lo mejor que te pusieran una didascalia diciendo cómo se vio.",
-          "starts": [
-            6.61, 6.88, 7.07, 7.22, 7.47, 7.53, 7.6, 7.79, 7.9, 8.01, 8.44,
-            8.56, 9.21, 9.63, 9.92, 10.12
-          ]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "Yo preferiría que hicieran otra diferente con otros y que me dejen en paz.",
-          "starts": [
-            10.57, 10.69, 11.23, 11.29, 11.56, 12.1, 13.48, 13.66, 14.0, 14.1,
-            14.18, 14.26, 14.57, 14.77
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:209112",
-      "clip": "batsuper-rodrigo-segovia",
-      "startsAtSeconds": 5563,
-      "loudness": "799897988887100004989878887885987885650341118888788798987888877777888798996687766466724555565667599989789997789987998788669779986789666656655589799988898899974876340",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Cuando viste una de estas de Marvel, que hace una referencia a siete películas, y dice: «Esto es cuando Segovia volaba y la ciudad recaía». Segovia, bueno,",
-          "starts": [
-            0.02, 0.15, 0.21, 0.39, 0.45, 0.71, 0.78, 1.76, 1.84, 1.99, 2.17,
-            2.67, 2.87, 3.19, 4.42, 4.48, 4.62, 4.77, 4.83, 5.05, 5.66, 6.17,
-            6.38, 6.5, 6.92, 7.45, 7.81
-          ]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "como sea.",
-          "starts": [8.14, 8.34]
-        },
-        {
-          "host": "javier-cansado",
-          "text": "Para el 10 de julio. Castilla y León está. Sí, Castilla y León, sí, sí.",
-          "starts": [
-            9.82, 10.02, 10.21, 10.38, 10.84, 11.02, 11.2, 11.38, 11.56, 12.19,
-            12.36, 12.52, 12.68, 12.85, 12.99
-          ]
-        },
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "Para ti era «Cochinillo Wars».",
-          "starts": [14.2, 14.31, 14.42, 14.93, 15.47]
-        }
-      ]
-    },
-    {
-      "title": "movie:209112",
-      "context": "El cine de superhéroes que no hace Zack Snyder",
-      "clip": "batsuper-rodrigo-estilo",
-      "startsAtSeconds": 5725,
-      "loudness": "366777984629998877775984010087896763978689888399764877658787887678476987888888858776547275798400000259867979789668767003998657658787767745887777888867657799668657476877888311100877998837641119887857889899731436787488589876454655776877886200032984630",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Son películas de estudio, películas de comité, películas en las que el director o la directora imprime un tono, le dejan que medio orqueste el ambiente del rodaje. Luego las escenas de acción ya nos las hacen estos chavales de veinte años, los efectos visuales nos los hace este chico con la gorra de lado, que es muy bueno. Y al final sale una película, y a veces están hasta bien, y ya está, pero no son de nadie.",
-          "starts": [
-            0.02, 0.32, 0.87, 0.93, 1.37, 1.71, 1.88, 2.81, 3.26, 3.35, 3.52,
-            3.64, 3.79, 4.2, 4.26, 4.36, 4.91, 5.4, 5.58, 5.96, 6.54, 6.83, 7.1,
-            8.58, 10.07, 10.25, 10.94, 11.21, 11.97, 12.15, 12.37, 12.64, 12.7,
-            12.96, 13.06, 13.23, 13.39, 13.57, 13.74, 14.1, 14.25, 14.41, 14.73,
-            14.87, 15.18, 15.62, 15.75, 15.88, 16.01, 16.18, 16.43, 16.57,
-            16.65, 16.89, 16.95, 17.69, 17.79, 17.9, 18.03, 19.09, 19.33, 19.39,
-            19.6, 19.77, 19.9, 20.94, 21.03, 21.1, 21.3, 21.49, 21.69, 22.01,
-            22.34, 22.44, 22.76, 22.89, 22.99, 23.22, 23.31
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:209112",
-      "clip": "batsuper-juan-descendimiento",
-      "startsAtSeconds": 5763,
-      "loudness": "88988779989877778742488976899868688988877887887616852899757689986473889866755947758700004887888658887577877598998210877888889979997787773799787788886999679765131",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Incluso en el momento en el que muere Superman y vemos cómo Batman y Wonder Woman le están descendiendo de esa especie de roca en la que se había quedado, tú estás viendo el descendimiento de la cruz de cualquier maestro italiano u holandés.",
-          "starts": [
-            0.02, 0.38, 0.44, 0.5, 0.67, 0.73, 0.79, 0.9, 1.21, 2.09, 2.21, 2.5,
-            3.01, 3.56, 4.05, 4.34, 4.93, 5.09, 5.55, 6.3, 6.36, 6.5, 7.37,
-            7.66, 7.95, 8.03, 8.12, 9.57, 9.72, 10.09, 10.62, 10.69, 10.97,
-            11.6, 11.77, 12.47, 12.53, 12.64, 12.93, 13.0, 13.34, 14.11, 14.9,
-            15.0
+            15.42, 15.48, 15.63, 15.81, 17.15, 17.62, 18.56, 18.63, 18.9, 19.71,
+            19.81, 20.3, 20.66, 21.96, 22.02, 23.51, 23.58, 23.72, 23.88, 23.96,
+            24.08, 24.14, 24.39, 24.45, 24.76, 25.53, 25.6, 25.66, 26.1, 26.5,
+            26.59, 26.94, 27.44, 27.58, 28.4, 28.58, 29.26, 30.27, 30.38, 30.45,
+            30.52, 31.71, 31.84, 32.05, 32.19, 32.9, 33.11, 33.31, 33.57, 33.63,
+            33.83, 34.11, 34.4, 34.46, 34.65, 36.31, 36.58, 37.59, 37.77, 37.98,
+            38.13, 39.35, 40.01, 40.23, 41.15, 41.45, 42.0, 42.06, 42.5, 42.84,
+            43.01, 43.94, 44.39, 44.48, 44.65, 44.77, 44.92, 45.33, 45.39,
+            45.49, 46.04, 46.53, 46.71, 47.09, 47.67, 47.96, 48.23, 49.71, 51.2,
+            51.38, 52.07, 52.34, 53.1, 53.28, 53.5, 53.77, 53.83, 54.09, 54.19,
+            54.36, 54.52, 54.7, 54.87, 55.23, 55.38, 55.54, 55.86, 56.0, 56.31,
+            56.75, 56.88, 57.01, 57.14, 57.31, 57.56, 57.7, 57.78, 58.02, 58.08,
+            58.82, 58.92, 59.03, 59.16, 60.22, 60.31, 60.46, 60.52, 60.73, 60.9,
+            61.03, 62.07, 62.16, 62.23, 62.43, 62.62, 62.82, 63.14, 63.47,
+            63.57, 63.89, 64.02, 64.12, 64.35, 64.44, 65.44, 65.52, 65.65,
+            66.05, 66.12, 66.39, 66.57, 66.65, 67.17, 67.38, 68.2, 68.4, 69.69,
+            70.08, 70.41, 70.72, 70.97, 71.35, 71.41, 71.63, 71.93, 72.23,
+            72.77, 72.97, 73.15, 73.21, 73.33, 73.83, 74.05, 75.06, 75.21, 75.7,
+            75.96, 76.05, 76.17, 76.75, 77.39, 77.48, 77.58, 77.84, 78.2, 78.3
           ]
         }
       ]
     },
     {
       "title": "movie:141052",
-      "clip": "liga-arturo-dos",
-      "startsAtSeconds": 5833,
-      "loudness": "99899978887877979868788867759879888798795874859868687998868876987658898838974210958888799864667894777767659866797898786777787387788588896867883218698964595303998995956888988987777856565878543",
+      "context": "Dos directores y dos versiones de La Liga de la Justicia",
+      "clip": "justice-league-5802-5852",
+      "startsAtSeconds": 5801,
+      "loudness": "868899888768766787756778888576778776879984788887798798774985663777755210416656662896673100585788395566488319986766768756417746955573846778943489731089897898846663767879987585366756676775547697421368999310000897210003977988785797979978799963376666857888847759996310016886699878788867668786777766457889643644768327874321699899899989898878889858799967869879888598886863849778788998878877977677898848964113868888888765566884777757679865796997886776877587868678886857883128498953684203998894855777988986677755644878441",
       "lines": [
         {
           "host": "arturo-gonzalez-campos",
           "main": true,
-          "text": "Es muy curioso, yo no sé si es un caso único en la historia del cine, que tenemos dos versiones de una misma película hecha por dos directores completamente distintos, con intenciones diferentes, con reclamaciones por parte de la productora distintas. A mí solo como caso cinematográfico me parece interesantísimo.",
+          "text": "En realidad es darle paso a dos películas y va a ser interesante, yo creo, hablar desde el punto de vista de la dirección. Decía Rodrigo Cortés, Bryan Singer, perdón, Zack Snyder es un director. Y Singer también, ¿eh? Singer es un director. Sin embargo, algo ocurre en la siguiente película, y es que empieza a rodarla un director, Zack Snyder. De repente le sacan de la ecuación, llaman a otro director, a Joss Whedon. Y lo primero que nos encontramos es con una película que se llama La Liga de la Justicia de Joss Whedon. Y aquí es muy curioso, yo no sé si es un caso único en la historia del cine, que tenemos dos versiones de una misma película hecha por dos directores completamente distintos, con intenciones diferentes, con reclamaciones por parte de la productora distintas. A mí solo como caso cinematográfico me parece interesantísimo.",
           "starts": [
-            0.02, 0.1, 0.25, 0.62, 0.76, 0.85, 0.99, 1.12, 1.24, 1.34, 1.61,
-            2.5, 2.58, 2.67, 2.9, 2.99, 3.19, 3.27, 3.64, 3.86, 5.27, 5.36,
-            5.57, 5.88, 6.4, 6.61, 6.85, 7.04, 8.16, 9.17, 9.73, 10.13, 10.88,
-            11.58, 12.03, 12.81, 12.95, 13.3, 13.41, 13.61, 14.53, 15.23, 15.3,
-            15.69, 16.02, 16.31, 16.65, 17.4, 17.54, 17.78
+            0.02, 0.18, 0.53, 0.64, 0.9, 1.16, 1.24, 1.4, 2.03, 2.82, 2.88,
+            2.94, 3.08, 3.63, 3.74, 4.15, 4.51, 4.67, 4.75, 4.96, 5.03, 5.25,
+            5.33, 5.43, 5.85, 6.25, 6.59, 7.11, 7.63, 8.33, 9.01, 9.2, 9.68,
+            9.93, 10.07, 10.69, 10.75, 11.0, 11.35, 12.4, 13.18, 13.39, 13.52,
+            13.97, 14.12, 14.83, 15.18, 15.77, 15.96, 16.07, 16.45, 16.89,
+            17.02, 17.12, 17.47, 17.93, 17.99, 18.63, 18.79, 19.46, 19.64,
+            21.61, 21.75, 22.13, 22.42, 22.98, 23.06, 23.19, 24.09, 24.42,
+            24.55, 24.89, 25.37, 25.78, 26.18, 26.59, 26.68, 26.85, 27.25,
+            27.33, 27.44, 27.93, 28.06, 28.24, 28.81, 29.14, 29.2, 29.28, 29.55,
+            29.82, 30.28, 30.34, 30.43, 31.11, 31.36, 31.6, 31.85, 32.02, 32.2,
+            32.28, 32.43, 32.8, 32.94, 33.03, 33.17, 33.3, 33.42, 33.52, 33.79,
+            34.68, 34.76, 34.85, 35.08, 35.17, 35.37, 35.45, 35.82, 36.04,
+            37.45, 37.54, 37.75, 38.06, 38.58, 38.79, 39.03, 39.22, 40.34,
+            41.35, 41.91, 42.31, 43.06, 43.76, 44.21, 44.99, 45.13, 45.48,
+            45.59, 45.79, 46.71, 47.41, 47.48, 47.87, 48.2, 48.49, 48.83, 49.58,
+            49.72, 49.96
           ]
         }
       ]
     },
     {
-      "title": "movie:141052",
-      "clip": "liga-cansado-barbilla",
-      "startsAtSeconds": 5928,
-      "loudness": "998888995348998858847798997179966898887698978887858841005586996978857846887673000286125767767788997875578857876783899889682876100667448579997989959987788476778898532235998600",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "Me sorprendió el Batman, claro, que sale casi todo el tiempo con la máscara. Y tiene que actuar con la barbilla, entonces me encantaba. O sea, haces así todo el rato con la barbilla para crear el personaje, y entonces me flipaba. Digo: «Qué maravilla».",
-          "starts": [
-            0.02, 0.18, 1.99, 2.2, 2.83, 3.07, 3.22, 3.79, 3.96, 4.06, 4.13,
-            4.38, 4.51, 5.08, 5.66, 5.73, 5.93, 6.13, 6.45, 6.58, 6.66, 7.11,
-            7.23, 7.32, 8.12, 8.18, 8.59, 8.75, 8.87, 9.0, 9.1, 9.28, 9.37,
-            9.47, 9.84, 11.44, 11.64, 11.71, 13.57, 13.63, 14.65, 14.84, 15.4,
-            15.58, 15.72
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:141052",
-      "context": "Un amigo que tomó ayahuasca y volvió volando a España",
-      "clip": "liga-rodrigo-galicia",
-      "startsAtSeconds": 6098,
-      "loudness": "88689978953678798798788967665898878857888878514131008988999970878888887734784887868999899885677767776448695978989667566666566696764",
+      "title": "movie:791373",
+      "context": "El formato de imagen y la duración de la versión de Zack Snyder",
+      "clip": "zack-snyder-s-justice-league-6311-6354",
+      "startsAtSeconds": 6311,
+      "loudness": "7887999888699888678866610000009976415255678841000000796998889797971777675565799888789778769875786899988777777879887540038898989981997111399689878878777898887487311377786666897666765887677686798787873007976896967779740003298746898988969799971110000798786440068889989888977587877799868875101878887778889777763658884300000085899386998897867573667758998789875994888866866511049885148887998888977678989999887878677799499848999511099873",
       "lines": [
         {
           "host": "rodrigo-cortes",
           "main": true,
-          "text": "Vio su casa desde arriba. Entonces vio la casa, el bosque en el que estaba, en Galicia, lo vio todo. Y luego, cuando aterrizó, al día siguiente, miró Google Maps y no se parecía.",
+          "text": "Luego llega Snyder y dice: voy a hacer la que siempre quiso hacer. Y dices, ¿no es verdad? Dices, son cuatro tercios y no. Hay muchísimos planos que están compuestos para panorámica y que se nota que has recortado después. Creo que lo del cuatro tercios es una cosa que se ha inventado después. Hay encuadres que funcionan y encuadres que no, que todo el rato estás haciendo así como: más ahí, queda más ahí, queda una cara que no se acaba de... Y además, a mí me parece que hay una cosa medio demencial que sé que a Arturo le gusta mucho, que es la parte que menos me interesa del nuevo Snyder. Que es también, una vez más, la hipertrofia, que es como si me das la oportunidad, esto dura cinco horas cincuenta, y además con millones de cámaras lentas, y además con un sentido de la música que para mí es muy publicitario.",
           "starts": [
-            0.02, 0.14, 0.26, 0.5, 0.64, 1.1, 1.45, 1.61, 1.73, 2.11, 2.25,
-            2.57, 2.63, 2.71, 2.81, 3.3, 3.41, 3.97, 4.09, 4.2, 5.27, 5.39, 6.2,
-            6.71, 7.36, 7.52, 7.6, 8.15, 8.63, 8.91, 9.22, 9.31, 9.4, 9.51
+            0.02, 0.13, 0.33, 0.76, 0.89, 1.1, 1.21, 1.27, 1.44, 1.57, 1.66,
+            1.93, 2.14, 3.02, 3.13, 3.79, 4.03, 4.1, 4.75, 5.41, 5.72, 5.98,
+            6.4, 6.71, 7.64, 7.8, 8.29, 8.55, 8.63, 8.82, 9.36, 9.6, 10.31,
+            10.4, 10.53, 10.7, 11.03, 11.96, 12.2, 12.8, 13.67, 13.75, 13.82,
+            13.92, 14.15, 14.21, 14.55, 14.66, 14.79, 14.99, 15.06, 15.15,
+            15.21, 15.64, 16.37, 16.51, 16.9, 17.0, 17.52, 17.59, 18.03, 18.14,
+            18.34, 18.48, 18.59, 18.67, 18.84, 19.04, 19.3, 19.49, 20.14, 20.61,
+            20.71, 21.02, 21.17, 21.26, 22.67, 22.87, 23.07, 23.18, 23.32,
+            23.46, 23.82, 24.76, 24.9, 25.71, 25.81, 25.88, 25.94, 26.13, 26.2,
+            26.26, 26.36, 26.59, 26.9, 27.35, 27.44, 27.55, 27.59, 27.62, 27.88,
+            28.0, 28.24, 28.86, 28.92, 28.98, 29.05, 29.27, 29.36, 29.54, 29.63,
+            29.98, 30.33, 30.68, 32.01, 32.08, 32.14, 32.79, 32.93, 33.03, 33.2,
+            33.27, 34.01, 34.08, 34.16, 34.36, 34.52, 34.62, 34.72, 34.78,
+            35.33, 35.55, 35.7, 36.03, 36.21, 37.17, 37.24, 37.77, 37.98, 38.41,
+            38.48, 38.82, 39.23, 39.31, 39.49, 39.61, 39.67, 39.92, 39.99,
+            40.08, 40.45, 40.58, 40.79, 40.87, 40.98, 41.2
           ]
-        }
-      ]
-    },
-    {
-      "title": "movie:141052",
-      "clip": "liga-juan-pienso",
-      "startsAtSeconds": 6263,
-      "loudness": "99889844398885989858678875668398778757778788874104999886200097999984516987877888630787799978884645988867779973775637885130000000",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "La disfruté mucho. Y luego empecé a pensar sobre ella y dije: «Me está gustando menos cuanto más rato pienso». Luego la he vuelto a ver y entonces me volvió a gustar. Y luego volví a pensar sobre ella y me volvió a gustar un poco. Luego vi la de Zack Snyder y dije: «La buena era esta».",
-          "starts": [
-            0.02, 0.15, 0.46, 0.87, 0.94, 1.4, 1.62, 1.69, 1.97, 2.21, 2.4,
-            2.51, 2.76, 2.87, 3.06, 3.41, 3.63, 4.0, 4.2, 4.4, 4.97, 5.13, 5.2,
-            5.26, 5.47, 5.54, 5.99, 6.08, 6.27, 6.38, 6.57, 6.63, 7.05, 7.11,
-            7.21, 7.43, 7.49, 7.75, 7.96, 8.28, 8.35, 8.67, 8.9, 9.04, 9.33,
-            9.42, 9.76, 9.99, 10.07, 10.18, 10.25, 10.49, 11.05, 11.14, 11.47,
-            11.56, 11.73, 11.84
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:791373",
-      "context": "La película, en formato cuatro tercios",
-      "clip": "snyder-rodrigo-cuadros",
-      "startsAtSeconds": 6321,
-      "loudness": "5777979887540058798889983995111498679868878777897887387311487886666997666767886777687798688873007976896967779740013297747898989969799960000",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Se nota que has recortado después. Creo que lo del cuatro tercios es una cosa que se ha inventado después. Hay encuadres que funcionan y encuadres que no, que todo el rato estás haciendo así, como: «Más, más, ahí queda, más, ahí queda». Que hay una cara que no se acaba.",
-          "starts": [
-            0.02, 0.19, 0.52, 1.45, 1.69, 2.29, 3.16, 3.24, 3.31, 3.41, 3.64,
-            3.7, 4.04, 4.15, 4.28, 4.48, 4.55, 4.64, 4.7, 5.13, 5.86, 6.0, 6.39,
-            6.49, 7.01, 7.08, 7.52, 7.63, 7.83, 7.97, 8.08, 8.16, 8.33, 8.53,
-            8.79, 8.98, 9.63, 9.91, 10.1, 10.2, 10.51, 10.66, 10.75, 11.57,
-            12.03, 12.16, 12.36, 12.56, 12.67, 12.81, 12.95
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:791373",
-      "clip": "snyder-rodrigo-poderosos",
-      "startsAtSeconds": 6442,
-      "loudness": "89886166977447784687253859787778751103888877886413304898321898616878749899899869885687088852998587779797762100488686778778787798998888756653365564",
-      "lines": [
-        {
-          "host": "rodrigo-cortes",
-          "main": true,
-          "text": "Me agota una vez más estar tres horas y media viendo cámaras lentas. Pero a veces, quince minutos de esos, cualesquiera quince minutos de esos, son muy poderosos estéticamente. Y nuevamente hay un director detrás.",
-          "starts": [
-            0.02, 0.57, 1.25, 1.51, 1.71, 2.13, 2.41, 2.71, 2.93, 3.0, 3.78,
-            4.04, 4.45, 5.28, 6.44, 6.51, 6.96, 7.41, 7.88, 7.94, 8.72, 9.26,
-            9.8, 10.16, 10.29, 11.02, 11.32, 11.52, 12.1, 12.66, 12.72, 13.18,
-            13.26, 13.34, 13.7
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:791373",
-      "context": "«Lex Luthor: Hombre de acero», el cómic de Azzarello",
-      "clip": "snyder-juan-luthor",
-      "startsAtSeconds": 6899,
-      "loudness": "3889984279689788899879600398867798887784821879988874000777979699869887768710008424968998985279879899678789898956789888765332000035",
-      "lines": [
-        {
-          "host": "juan-gomez-jurado",
-          "main": true,
-          "text": "Si ahora nos metemos en la mente de Luthor y le consideramos el protagonista, que no un villano, intentamos ver qué es para él Superman. Y está contado de narices, porque de repente Superman... está claro que el Luthor no es bueno.",
-          "starts": [
-            0.02, 0.2, 0.84, 1.08, 1.39, 1.45, 1.52, 1.75, 2.17, 2.59, 2.67,
-            2.78, 3.36, 3.42, 4.26, 4.39, 4.52, 4.67, 5.55, 6.03, 6.16, 6.42,
-            6.52, 6.78, 6.87, 8.16, 8.29, 8.52, 9.33, 9.45, 10.03, 10.24, 10.3,
-            10.57, 11.12, 11.3, 11.5, 11.58, 11.75, 11.93, 12.04, 12.15
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:791373",
-      "clip": "snyder-cansado-coctel",
-      "startsAtSeconds": 6800,
-      "loudness": "88986998368899776553899887898879966489778988878840077775578887654898648587799699956899674463697986578758998592775579988968784688651",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "Que de pronto está en la reunión, lo que sea, y está viendo en una pantalla, en un televisor, que sucede una catástrofe, y dice: «Me cago en mi madre». Entonces dice: «Voy a arreglarlo». Pero quédate ahí tranquilo. Estás en un cóctel, estás en un cóctel, tronco.",
-          "starts": [
-            0.02, 0.11, 0.18, 0.39, 0.87, 0.97, 1.08, 1.35, 1.44, 1.54, 1.83,
-            1.9, 2.1, 2.28, 2.35, 2.51, 2.86, 2.94, 3.05, 3.86, 3.93, 4.19,
-            4.29, 5.15, 5.23, 5.34, 5.45, 5.77, 5.91, 6.06, 6.48, 7.2, 7.46,
-            7.82, 8.25, 8.64, 9.23, 9.52, 9.79, 10.11, 10.34, 10.42, 10.75,
-            11.34, 11.48, 11.56, 11.69, 12.01
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:791373",
-      "context": "Una sesión con su chamana en la que voló",
-      "clip": "snyder-cansado-pajaro",
-      "startsAtSeconds": 7198,
-      "loudness": "48899769821887989735548668886676787388652047277589774565996566997750877665554000078756557676655767688868677788721565789988888798311767686999998999999533110687540",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "Sé que soy un pájaro, puesto que estoy volando. Y estoy utilizando las corrientes térmicas. Soy experto en volar, pero no sé qué pájaro soy. Digo: «¿Qué pájaro soy, qué pájaro soy, qué pájaro soy?». Y voy por mi Guadalajara tan ricamente: «¿Qué pájaro soy?». Mi obsesión era: «¿Qué pájaro soy?».",
-          "starts": [
-            0.02, 0.18, 0.27, 0.41, 0.52, 1.07, 1.29, 1.35, 1.49, 2.65, 2.91,
-            3.08, 4.26, 4.41, 4.77, 5.42, 5.97, 6.37, 6.47, 6.79, 6.93, 6.99,
-            7.1, 7.2, 7.47, 8.14, 8.26, 8.34, 8.56, 8.74, 8.83, 9.08, 9.26,
-            9.34, 9.56, 9.63, 9.69, 9.8, 9.9, 9.98, 10.44, 10.63, 11.33, 11.41,
-            11.68, 12.0, 12.42, 12.74, 13.07, 13.14, 13.41
-          ]
-        },
-        {
-          "host": "rodrigo-cortes",
-          "text": "¿Cómo notabas que era Guadalajara?",
-          "starts": [13.66, 13.89, 14.2, 14.29, 14.39]
-        }
-      ]
-    },
-    {
-      "title": "movie:791373",
-      "context": "Volando descubrió que era un buitre, y bajó a por un corzo",
-      "clip": "snyder-cansado-corzo",
-      "startsAtSeconds": 7336,
-      "loudness": "7897798979878987869837511695988757986885588878894698888857100389967735652278777337999724899943588766997876888899747988889889999999999999987640",
-      "lines": [
-        {
-          "host": "javier-cansado",
-          "main": true,
-          "text": "Lo que quiero que os llevéis de esta anécdota es que, si vais por el campo, tenéis mucha hambre y hay animales muertos, no los comáis. No. Porque saben muy mal.",
-          "starts": [
-            0.02, 0.12, 0.18, 0.3, 0.37, 0.7, 1.03, 1.09, 1.24, 1.81, 2.04,
-            2.46, 2.6, 2.73, 2.88, 2.96, 3.33, 3.52, 3.74, 4.08, 4.18, 5.03,
-            5.36, 6.18, 6.36, 6.54, 6.96, 7.44, 8.04, 8.77, 9.36
-          ]
-        },
-        {
-          "host": "arturo-gonzalez-campos",
-          "text": "Hasta aquí, «Todopoderosos».",
-          "starts": [10.66, 10.91, 12.57]
         }
       ]
     }
