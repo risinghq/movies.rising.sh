@@ -1,7 +1,8 @@
-import { and, asc, count, eq, inArray, min, sql } from "drizzle-orm";
+import { and, asc, count, desc, eq, gte, inArray, min, sql } from "drizzle-orm";
 import { db } from "void/db";
 import { craftPeople, crewCredits, media, people } from "@schema";
-import { insertChunks, runBatch, selectByIds } from "@/db/kernel";
+import { insertChunks, PARAM_CAP, runBatch, selectByIds } from "@/db/kernel";
+import { chunk } from "@/shared/chunk";
 import { CRAFTS, type Craft } from "@/shared/crafts";
 import { listTitles } from "./media";
 
@@ -12,55 +13,80 @@ const MIN_FILMS = 3;
 const PEOPLE_PER_CRAFT = 24;
 const FILMS_PER_PERSON = 4;
 
-type RankedRow = { craft: string; person_id: string; place: number; media_ids: string };
+type Film = { id: string; votes: number };
+type Credit = { mediaId: string; personId: string; job: string };
 
-/**
- * The people of each craft, ordered by their work on the films most rated. The
- * square root keeps one very large film from outweighing a career.
- *
- * It reads the credits of every well-known film, about a million rows, so only a
- * schedule may call it. The `cross join` keeps SQLite on that path: from the
- * films to their credits, never through all four million credits.
- */
-async function rankPeople(): Promise<RankedRow[]> {
-  const slugOfJob = sql.join(
-    CRAFTS.map(
-      (craft: Craft) => sql`when ${inArray(crewCredits.job, [...craft.jobs])} then ${craft.slug}`,
-    ),
-    sql` `,
-  );
-
-  return db.all<RankedRow>(sql`
-    with work as (
-      select distinct
-        case ${slugOfJob} end as craft,
-        ${crewCredits.personId} as person_id,
-        ${media.id} as media_id,
-        ${media.voteCount} as votes
-      from ${media} cross join ${crewCredits} on ${crewCredits.mediaId} = ${media.id}
-      where ${media.mediaType} = 'movie' and ${media.voteCount} >= ${MIN_VOTES}
-    ),
-    ranked as (
-      select
-        craft,
-        person_id,
-        json_group_array(media_id order by votes desc) as media_ids,
-        row_number() over (partition by craft order by sum(sqrt(votes)) desc, person_id) as place
-      from work
-      where craft is not null
-      group by craft, person_id
-      having count(*) >= ${MIN_FILMS}
-    )
-    select craft, person_id, place, media_ids from ranked where place <= ${PEOPLE_PER_CRAFT}
-  `);
+/** Films that many people have rated, the most rated first. It scans every title. */
+async function listWellKnownFilms(): Promise<Film[]> {
+  const rows = await db
+    .select({ id: media.id, votes: media.voteCount })
+    .from(media)
+    .where(and(eq(media.mediaType, "movie"), gte(media.voteCount, MIN_VOTES)))
+    .orderBy(desc(media.voteCount), asc(media.id));
+  return rows.map(({ id, votes }) => ({ id, votes: votes ?? 0 }));
 }
 
+/**
+ * The credits that belong to a craft. These films have about half a million
+ * credits: read in one statement or all at once, they overload D1, which then
+ * fails the visitors too. So the batches are small and wait for each other.
+ */
+async function listCraftCredits(films: Film[]): Promise<Credit[]> {
+  const jobs = CRAFTS.flatMap((craft: Craft) => [...craft.jobs]);
+  const ids = films.map((film) => film.id);
+  const credits: Credit[] = [];
+
+  for (const batch of chunk(ids, PARAM_CAP - jobs.length)) {
+    const rows = await db
+      .select({
+        mediaId: crewCredits.mediaId,
+        personId: crewCredits.personId,
+        job: crewCredits.job,
+      })
+      .from(crewCredits)
+      .where(and(inArray(crewCredits.mediaId, batch), inArray(crewCredits.job, jobs)));
+    credits.push(...rows);
+  }
+  return credits;
+}
+
+/**
+ * The people of a craft, ordered by their work on the films most rated. The
+ * square root keeps one very large film from outweighing a career.
+ */
+function rankPeople(craft: Craft, credits: Credit[], films: Film[]) {
+  const worked = new Map<string, Set<string>>();
+  for (const { personId, mediaId, job } of credits) {
+    if (!craft.jobs.includes(job)) continue;
+    worked.set(personId, (worked.get(personId) ?? new Set()).add(mediaId));
+  }
+
+  const votes = new Map(films.map((film) => [film.id, film.votes]));
+  const weigh = (ids: Set<string>) =>
+    [...ids].reduce((sum, id) => sum + Math.sqrt(votes.get(id) ?? 0), 0);
+
+  return [...worked]
+    .filter(([, ids]) => ids.size >= MIN_FILMS)
+    .map(([personId, ids]) => ({ personId, ids, weight: weigh(ids) }))
+    .sort((a, b) => b.weight - a.weight || a.personId.localeCompare(b.personId))
+    .slice(0, PEOPLE_PER_CRAFT)
+    .map(({ personId, ids }, index) => ({
+      craft: craft.slug,
+      place: index + 1,
+      personId,
+      mediaIds: films
+        .filter((film) => ids.has(film.id))
+        .slice(0, FILMS_PER_PERSON)
+        .map((film) => film.id),
+    }));
+}
+
+/** Ranks every craft again. It reads for seconds, so only a schedule may call it. */
 export async function rankCrafts(now: number): Promise<number> {
-  const rows = (await rankPeople()).map((row) => ({
-    craft: row.craft,
-    place: row.place,
-    personId: row.person_id,
-    mediaIds: (JSON.parse(row.media_ids) as string[]).slice(0, FILMS_PER_PERSON),
+  const films = await listWellKnownFilms();
+  const credits = await listCraftCredits(films);
+  const rows = CRAFTS.flatMap((craft) => rankPeople(craft, credits, films)).map((row) => ({
+    ...row,
     rankedAt: now,
   }));
 
