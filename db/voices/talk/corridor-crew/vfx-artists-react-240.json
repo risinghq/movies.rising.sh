@@ -4,175 +4,236 @@
   "quotes": [
     {
       "title": "movie:335984",
-      "context": "The Trash Mesa is a miniature.",
-      "clip": "human",
+      "context": "Why audiences value handmade effects differently from digital effects",
+      "clip": "blade-runner-2049-talk-1",
       "startsAtSeconds": 153,
-      "loudness": "89867111188997864678768858688864876578763259676964978577857874232867483884784772008897498750596787986982497763975896578640569897898867401978998509817666857750000067988783564398572386630",
+      "loudness": "79867011188997864678668858678864876578763258676864978577857874232867483874684772008896498750596787986982497763875886578640569897888867401868988509717666846750000067988783554397572398877679897997680750110079975989678985986119575959997007638850300985098489936983789985877947785208783798367583668767998886997798969897788899779857887668848867888996768868835977797500099999979899979984689987797888479965949777479798688752177229961955899775418787798764587978868485787686650000896241698798855206852888584877575866731449989989898884669987866786664300059883897358587078785658775767766760099485684058567658873000008972895184276167510087615878678777638667866818778848686687565686247186197587998886075678784589860067774875320676110",
       "lines": [
         {
           "host": "richard-taylor",
-          "text": "When the audience sees something that is handmade, like the shots we're watching right now, this is the Trash Mesa,",
+          "main": true,
+          "text": "When the audience sees something that is handmade, like the shots we're watching right now. This is the Trash Mesa. They go, ah, that's been built by a human just like me. That is amazing. I know that I couldn't have done that. Wow, that's incredible. So there's an incredible wow factor. Now, there is no doubt that the digital effect is equal, if not more, significant in the craftsmanship of the people doing it. Many of them have many years more training. They've gone to university, unlike most of us. They have toiled over their career just like we toil over ours. But I think the audience in their mind subliminally just goes, \"Oh, digital effect. Computer button. Someone pushed a button that did that.\"",
           "starts": [
             0.02, 0.93, 1.09, 1.68, 2.11, 2.73, 2.94, 3.11, 4.26, 4.5, 4.56,
-            4.99, 5.11, 5.53, 5.82, 6.55, 6.73, 6.9, 6.99, 7.61
+            4.99, 5.11, 5.53, 5.82, 6.55, 6.73, 6.9, 6.99, 7.61, 8.23, 8.34,
+            8.66, 9.26, 9.52, 9.77, 10.06, 10.24, 10.3, 10.96, 11.32, 11.66,
+            12.35, 12.59, 12.79, 13.69, 13.84, 14.19, 14.5, 14.69, 15.0, 15.14,
+            15.41, 16.25, 16.74, 17.09, 17.92, 18.11, 18.34, 18.43, 18.97,
+            19.35, 20.41, 20.86, 21.13, 21.32, 21.69, 22.31, 22.5, 22.58, 23.56,
+            24.49, 24.93, 25.41, 25.65, 25.99, 26.49, 27.74, 27.92, 28.0, 29.0,
+            29.09, 29.15, 29.54, 29.97, 30.57, 30.86, 31.0, 31.18, 31.49, 31.74,
+            32.12, 32.38, 33.08, 33.39, 33.65, 33.76, 34.71, 35.23, 35.57,
+            35.68, 37.23, 37.53, 38.13, 38.67, 38.96, 39.18, 39.73, 40.01,
+            40.22, 40.39, 40.83, 41.15, 42.07, 42.19, 42.32, 42.75, 42.89, 43.6,
+            43.77, 43.94, 44.63, 45.33, 45.56, 45.85, 45.95, 46.29, 47.65,
+            48.16, 49.04, 49.42, 49.7, 49.76, 50.13, 50.31, 50.54
           ]
         },
         {
           "host": "richard-taylor",
-          "main": true,
-          "text": "they go, ah, that's been built by a human just like me. That is amazing. I know that I couldn't have done that. Wow, that's incredible.",
+          "text": "That's only going to get even worse. Highly disingenuous to the craftspeople on the computers that have done the work. But I think subconsciously, we think like that. And when you see something physical, you think about these amazing craftspeople, or subliminally think about the craft in the build.",
           "starts": [
-            8.23, 8.34, 8.66, 9.26, 9.52, 9.77, 10.06, 10.24, 10.3, 10.96,
-            11.32, 11.66, 12.35, 12.59, 12.79, 13.69, 13.84, 14.19, 14.5, 14.69,
-            15.0, 15.14, 15.41, 16.25, 16.74, 17.09
+            51.1, 51.34, 51.44, 51.5, 51.56, 51.72, 52.11, 52.55, 52.93, 54.34,
+            54.56, 54.67, 55.86, 56.09, 56.18, 56.85, 56.97, 57.12, 57.35,
+            57.44, 57.89, 58.04, 58.1, 58.4, 60.4, 61.03, 61.5, 61.83, 62.4,
+            62.86, 63.09, 63.22, 63.55, 63.92, 64.62, 64.8, 65.15, 65.46, 65.71,
+            66.47, 67.48, 67.72, 68.69, 68.94, 69.34, 69.41, 70.26, 70.53, 70.62
           ]
         }
       ]
     },
     {
       "title": "movie:335984",
-      "context": "How to fill the rooms behind a miniature's windows.",
-      "clip": "magazine",
-      "startsAtSeconds": 373,
-      "loudness": "8967967495769469787875786785000089972298788888840875572868768659389197994686669966888738866887987510049896338828948877777686888089489838778658778765886867648777541",
+      "context": "How controlled randomness makes miniature buildings feel real",
+      "clip": "blade-runner-2049-talk-2",
+      "startsAtSeconds": 412,
+      "loudness": "89899588899617884883824767540587969844138877962972309987410869898878774688767978885473757987018675175000076869008998798378887255876746567078466878860000089699019808747667627753646467564658577078843655634243088699955967197888857222768888838740598499983388765098750598884389779658830794679825917796675029644296889998609847889549559877778986794627785965899886806937185997880107959699798887672888882268726586856637987799778967887877888898757988998998889976897378966976998720199988888996591288087857789777659468687478855898798999896315947387898173876100488876729889877871098410888277285973574989768489988488568865887707767764777576468750899966986698623997665086797764452305767765376235998650",
       "lines": [
         {
-          "host": "richard-taylor",
-          "main": true,
-          "text": "The easiest one is just to take magazine pages out of an architectural magazine, and you actually slash the picture with a knife so that they're fluttering, and then you just sort of offset them and then hang them inside your miniature.",
+          "host": "niko-pueringer",
+          "text": "You're speaking about miniatures versus digital effects. There's an aspect of decision making that has to happen on a higher level with CGI that kills that grit, in the sense that every single thing needs to be intentionally placed in CGI. Whereas not quite every single thing needs to be as intentional with miniatures, and you bring some of that chaos of nature back into it.",
           "starts": [
-            0.01, 0.02, 0.33, 0.58, 0.75, 0.97, 1.09, 1.39, 2.13, 3.77, 3.97,
-            4.44, 4.91, 5.61, 6.78, 6.97, 7.12, 7.53, 8.24, 8.33, 9.04, 9.21,
-            9.27, 10.09, 10.35, 10.8, 10.96, 11.66, 11.8, 11.99, 12.11, 12.34,
-            12.58, 12.85, 13.5, 13.67, 13.77, 13.97, 14.4, 14.55, 15.07, 15.18
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:335984",
-      "clip": "floppy",
-      "startsAtSeconds": 433,
-      "loudness": "88699962977388888857322668888838750398589985288765088762488885349769657840596659823936797676019744383859998708856899558619776778986296606786984551",
-      "lines": [
-        {
-          "host": "richard-taylor",
-          "text": "We call it the fuzzy logic of model making. My dear friend and colleague used",
-          "starts": [
-            0.02, 0.19, 0.53, 0.95, 1.1, 1.53, 2.33, 2.51, 2.78, 3.58, 3.79,
-            4.39, 5.12, 5.65, 6.67
+            0.28, 0.46, 0.79, 1.28, 2.26, 2.96, 3.29, 3.97, 4.21, 4.34, 5.19,
+            5.9, 6.34, 6.71, 6.83, 7.03, 7.09, 7.39, 7.48, 7.54, 7.83, 8.36,
+            8.51, 9.08, 9.27, 9.61, 9.81, 10.5, 10.58, 10.64, 10.89, 11.26,
+            11.55, 11.91, 12.33, 12.58, 12.69, 13.08, 13.71, 14.12, 14.19,
+            15.34, 15.57, 15.89, 16.29, 16.5, 16.73, 16.98, 17.14, 17.2, 17.3,
+            17.41, 17.87, 18.03, 18.51, 18.58, 18.65, 18.84, 18.95, 19.01,
+            19.15, 19.61, 19.7, 19.97, 20.21, 20.48
           ]
         },
         {
           "host": "richard-taylor",
           "main": true,
-          "text": "to call it floppy model making. Just never stick anything down perfectly.",
+          "text": "We call it the fuzzy logic of model making. My dear friend and colleague, John Besta, is to call it floppy model making. Ha ha ha. Just never stick anything down perfectly. This room is a perfect example. This would be a model maker's delight to make a copy of this room. Every time I'm looking at you, I can't help but glance at that beautiful blue beam there, right? That's got everything that we've been talking about.",
           "starts": [
-            7.69, 7.79, 8.04, 8.17, 8.62, 9.0, 10.89, 11.24, 11.6, 12.09, 12.7,
-            13.07
+            20.7, 20.87, 21.21, 21.63, 21.78, 22.21, 23.01, 23.19, 23.46, 24.26,
+            24.47, 25.07, 25.8, 26.33, 27.0, 27.33, 28.16, 28.37, 28.47, 28.72,
+            28.85, 29.3, 29.68, 30.78, 30.95, 31.02, 31.57, 31.92, 32.28, 32.77,
+            33.38, 33.75, 34.71, 35.0, 35.42, 35.6, 35.67, 36.3, 37.35, 37.58,
+            37.78, 37.92, 37.99, 38.36, 38.86, 39.53, 39.67, 39.99, 40.05,
+            40.46, 40.64, 40.89, 41.76, 42.03, 42.32, 42.48, 42.8, 42.93, 43.85,
+            43.94, 44.36, 44.65, 44.71, 45.22, 45.29, 45.58, 46.35, 47.26, 47.6,
+            47.86, 48.26, 48.57, 48.93, 49.48, 49.62, 49.83, 50.06, 50.56
           ]
-        }
-      ]
-    },
-    {
-      "title": "movie:122",
-      "context": "Making a dead mûmakil from a warm plasticine copy.",
-      "clip": "slammed",
-      "startsAtSeconds": 662,
-      "loudness": "89288696888778777788988988967719999794999878849730007894871867888368777787687158786024100098798249864506999879855558489798897757940339982586548955788786766788386778856877860021797651",
-      "lines": [
+        },
         {
-          "host": "richard-taylor",
-          "text": "Lifted it above my head, and",
-          "starts": [0.02, 0.34, 0.45, 0.78, 0.88, 1.15]
+          "host": null,
+          "text": "Yeah, spectral highlights.",
+          "starts": [51.05, 51.33, 51.67]
         },
         {
           "host": "richard-taylor",
-          "main": true,
-          "text": "I slammed it onto the floor as hard as I could. Because if you think about an animal when they collapse, their rib cage shifts and all their limbs sort of flop and crush down on themselves because of the weight of the animal.",
+          "text": "The spectral highlights, the patina of the paint, the different materialities. In that case, they're bolts, not rivets. Replicating that unit in a miniature would be a joy. So you're trying to find that randomness in the miniature.",
           "starts": [
-            1.27, 1.41, 2.34, 2.54, 2.85, 2.97, 3.51, 3.8, 4.16, 4.34, 4.51,
-            5.22, 5.42, 5.6, 5.76, 6.11, 6.43, 6.65, 7.18, 7.48, 7.7, 9.0, 9.19,
-            9.6, 10.67, 11.47, 11.72, 11.96, 12.17, 12.65, 12.84, 13.08, 13.77,
-            14.0, 14.65, 15.01, 15.23, 15.86, 16.09, 16.15, 16.25, 16.58, 16.64,
-            16.8
+            51.75, 51.81, 52.25, 52.9, 53.08, 53.78, 53.99, 54.07, 54.88, 54.95,
+            55.42, 57.19, 57.35, 57.58, 57.86, 57.99, 58.45, 58.67, 59.39,
+            60.45, 60.73, 61.29, 61.42, 61.48, 62.09, 62.34, 62.5, 62.57, 63.17,
+            63.43, 63.64, 64.08, 64.47, 65.38, 65.62, 66.74, 67.01, 67.1
           ]
         }
       ]
     },
     {
       "title": "movie:122",
-      "clip": "country",
-      "startsAtSeconds": 1427,
-      "loudness": "9987698687111117798698786100059689777381477763109788857845856885787777586987557773276898874843987423398966998637467988858638982111188897776667875000006999748767958846886889551",
+      "context": "How the Mumakil model was scaled up for The Return of the King",
+      "clip": "the-lord-of-the-rings-the-return-of-the-king-talk-1",
+      "startsAtSeconds": 651,
+      "loudness": "89988588222897456486500008889978076848973995467764000379867888597877348987400008844889874098776598476882789884000993896978878888777899889998787299988849899597396001087968677779873777777867863787740340000987942787654079997797555783997988877588414399717755598548886867658873867687568778401208968688469805688876888979999899988989976332058969876938877862883011087886578758960784887658888981767888658974857774758847686788885658417500076858548777577899798976887585200068877558548887753784473476658262806777787558761028276458752200000887798840787488888878832478869999989996898788769889899997883989995467999878635786400037997288634988881599867678767862000454877788664777887652867553786653876744431122200",
       "lines": [
         {
           "host": "richard-taylor",
-          "text": "I will say that I don't know that it could ever be captured again.",
+          "main": true,
+          "text": "I poured a hot Plasticine copy of it, and before the Plasticine fully solidified and went cold, I peeled the silicone off the mold, lifted it above my head, and slammed it onto the floor as hard as I could. Because if you think about an animal when they collapse, their rib cage shifts and all their limbs sort of flop and crush down on themselves because of the weight of the animal. And I only had to do a tiny bit of rearranging of the trunk. And we built a bit more of a rib cage. And then we cast that, bandsawed it up into little slices. We put the slices on an overhead projector and projected them onto a wall about as big as this. And then we created cross sections that you put together like an egg crate. And then filled in all the gaps, and that's how we were able to build the Mumakil so quickly.",
           "starts": [
-            0.02, 0.19, 0.34, 0.74, 1.55, 1.65, 2.0, 2.23, 2.98, 3.1, 3.29,
-            3.52, 3.68, 4.21
+            0.01, 0.02, 0.4, 0.49, 1.07, 2.5, 2.87, 3.06, 3.33, 3.5, 3.9, 4.01,
+            5.31, 5.72, 6.5, 6.65, 6.91, 7.95, 8.23, 9.33, 9.73, 10.14, 10.4,
+            10.48, 11.29, 11.61, 11.72, 12.05, 12.15, 12.42, 12.68, 13.61,
+            13.81, 14.12, 14.24, 14.78, 15.07, 15.43, 15.61, 15.78, 16.49,
+            16.69, 16.87, 17.03, 17.38, 17.7, 17.92, 18.45, 18.75, 18.97, 20.27,
+            20.46, 20.87, 21.94, 22.74, 22.99, 23.23, 23.44, 23.92, 24.11,
+            24.35, 25.04, 25.27, 25.92, 26.28, 26.5, 27.13, 27.36, 27.42, 27.52,
+            27.85, 27.91, 28.07, 28.92, 29.04, 29.21, 29.47, 29.64, 29.73,
+            29.91, 29.97, 30.67, 30.9, 31.04, 32.04, 32.24, 32.35, 33.37, 33.51,
+            33.63, 33.97, 34.03, 34.29, 34.51, 34.62, 34.68, 34.94, 35.74,
+            35.88, 36.03, 36.14, 36.73, 37.28, 38.18, 38.31, 38.63, 38.93,
+            39.23, 40.04, 40.16, 40.37, 40.45, 41.09, 41.28, 41.4, 41.91, 42.93,
+            43.1, 43.7, 43.85, 44.15, 44.28, 44.62, 44.94, 45.12, 45.37, 45.55,
+            46.24, 46.43, 46.84, 47.05, 47.82, 48.19, 48.96, 49.16, 49.3, 49.58,
+            50.02, 51.1, 51.32, 51.56, 52.7, 53.2, 53.71, 54.21, 54.34, 54.52,
+            54.64, 55.23, 55.35, 55.61, 55.74, 55.89, 56.0, 56.18, 56.26, 56.57,
+            56.92, 57.27, 57.52
+          ]
+        },
+        {
+          "host": "niko-pueringer",
+          "text": "That's such a smart way to scale up a model.",
+          "starts": [
+            58.27, 58.38, 58.53, 58.59, 58.87, 59.02, 59.3, 59.88, 60.07, 60.44
           ]
         },
         {
           "host": "richard-taylor",
-          "main": true,
-          "text": "This was a country coming together with a desire to tell the story of this film. I just feel eternally thankful that we happened to be there and to be part of it.",
+          "text": "Very fast, so we were carving the Mumakil's skin within 10 days of having started the project.",
           "starts": [
-            4.81, 5.04, 5.23, 5.29, 5.95, 6.33, 6.75, 6.93, 7.0, 7.55, 7.74,
-            8.3, 8.37, 8.88, 9.07, 9.33, 10.1, 10.23, 10.52, 11.14, 11.93,
-            13.16, 13.34, 13.7, 14.06, 14.17, 15.09, 15.6, 15.82, 15.95, 16.12,
-            16.49, 16.59
+            61.27, 61.67, 62.21, 62.49, 62.67, 62.81, 63.58, 64.16, 64.74,
+            65.35, 65.83, 66.21, 66.82, 66.99, 67.29, 67.85, 67.92
           ]
         }
       ]
     },
     {
       "title": "movie:121",
-      "context": "Where Saruman's tower could come from.",
-      "clip": "obsidian",
+      "context": "How Orthanc’s design was made plausible as an ancient volcano",
+      "clip": "the-lord-of-the-rings-the-two-towers-talk-1",
       "startsAtSeconds": 785,
-      "loudness": "81799669837985876179699478651000019860874874848948768500000098698649869566978875056898741695899877602649746988637659778775982698765262756978799658778679657898777797785886478676108678540007998877776997668887118996200009776587762000772",
+      "loudness": "8179966983798587627969937865100001986087487484894776850000009869864986956697887515689874169589887760264974698863765977877599269876526275697879965877867965789877779778598647867610867854000799887877699766888721899620000977658776200089698558977526869948579975739837867797877773776617864652000095883499988510008775708877854785115975209978974087669710498851",
       "lines": [
         {
           "host": "richard-taylor",
           "main": true,
-          "text": "A plausible ecology for Orthanc is an ancient volcano that had an obsidian shaft of lava that cooled and turned into black glass. And the mountain has washed away just like the Grand Canyon exists, leaving a sole shaft of black obsidian.",
+          "text": "A plausible ecology for Orthanc is an ancient volcano that had an obsidian shaft of lava that cooled and turned into black glass. And the mountain has washed away, just like the Grand Canyon exists, leaving a sole shaft of black obsidian, of which then a group of master craftspeople numbering in the tens of thousands have both hollowed and chipped away the outside. Love it. All things can sit.",
           "starts": [
             0.02, 0.16, 0.84, 1.7, 2.11, 3.38, 3.75, 4.13, 4.61, 6.04, 6.21,
             6.61, 7.01, 8.1, 8.97, 9.21, 10.37, 10.57, 11.19, 11.4, 11.8, 12.11,
             12.52, 13.68, 13.89, 13.96, 14.68, 14.98, 15.48, 15.88, 16.16,
             16.44, 16.57, 17.03, 17.8, 18.74, 19.34, 19.45, 19.98, 20.85, 21.69,
-            21.98
+            21.98, 23.06, 23.3, 23.72, 24.37, 24.47, 24.92, 25.12, 25.67, 26.45,
+            27.02, 27.16, 27.25, 27.73, 27.92, 29.0, 29.22, 29.51, 30.65, 30.9,
+            31.24, 31.48, 31.66, 32.46, 32.66, 33.0, 33.39, 33.77, 34.02
           ]
         }
       ]
     },
     {
       "title": "movie:120",
-      "context": "The first chainmail was knitted.",
-      "clip": "knitting",
-      "startsAtSeconds": 1152,
-      "loudness": "8889965599966642568998773009843699865898889877764206972792679885888686871887587641783593889788888600799778987898778577385877786878636987668876668749499988582000387997795863000499899636666787798778979578400798764",
+      "context": "How chainmail was knitted, pressed and replaced with a faster process",
+      "clip": "the-lord-of-the-rings-the-fellowship-of-the-ring-talk-1",
+      "startsAtSeconds": 1126,
+      "loudness": "999699699998189853477779888767654099999950999788718762664650888998788988858999874997998776756476653079886475756076300087688868847876007785657760058783487757039878789878666766587786776575283476096198687988570687787777776867877568687778667985786788599985887668473432398999558998766507799988540898048997629978898677540089619847888739788788678868775319659619796888883019796799878977784836778868878875489876696675787898998977711008889867948430026998975566567878957889886874009797988289748988448879703986386589732868886310024997873899886649767618677057988987788776776368876201899888689788699508829667828187785840488778768984877689569559772888668888477685646747640007859766655410000078995698741009765976778648638752564004899879897200834986668885588968858984376877757558677773000088777786686765866486878820298865",
       "lines": [
+        {
+          "host": "niko-pueringer",
+          "main": true,
+          "text": "Okay, so you have a real forge. You're forging real swords, forging real plate armor, I assume, to some degree. Has modern technology made swords and armor any easier?",
+          "starts": [
+            0.02, 0.29, 0.65, 0.76, 0.92, 0.98, 1.18, 2.07, 2.18, 2.6, 2.74,
+            3.4, 3.8, 4.19, 4.39, 4.71, 4.82, 5.25, 5.31, 5.52, 6.06, 6.21,
+            6.65, 7.57, 7.99, 8.36, 8.44, 8.71, 8.87
+          ]
+        },
+        {
+          "host": "richard-taylor",
+          "text": "Yes. Armor specifically. We knew that we had to make massive metal swords and armor, and we knew we wanted them to be as authentic as possible. The only way that chainmail had ever been made was either using real chainmail or using knitting.",
+          "starts": [
+            9.42, 10.07, 10.44, 11.8, 12.0, 12.3, 12.46, 12.55, 12.77, 12.86,
+            13.52, 13.92, 14.47, 15.08, 15.26, 15.81, 16.12, 16.27, 16.48,
+            16.64, 17.08, 17.32, 17.42, 17.6, 17.77, 18.45, 18.61, 19.34, 19.6,
+            20.02, 20.41, 20.66, 21.43, 21.57, 21.82, 22.04, 22.68, 22.89,
+            23.18, 23.68, 23.94, 24.75, 25.18, 25.68
+          ]
+        },
         {
           "host": "richard-taylor",
           "main": true,
-          "text": "We ourselves hired twelve older ladies, which, they were happy if they were getting cups of tea every hour and round wine biscuits, which is a New Zealand plain dunking biscuit for your tea. And they knitted for weeks and weeks.",
+          "text": "We ourselves hired twelve older ladies, who were happy if they were getting cups of tea every hour and round wine biscuits, which is a New Zealand plain dunking biscuit for your tea. And they knitted for weeks and weeks, knitting armor, and then we would put it through this special press that's used for putting silver foiling onto fabrics. We just happened to have managed to buy one. They had done a beautiful job, but it didn't have the kinetic energy that real chainmail had. You can see it so perfectly when Viggo's putting on this chainmail, because that's real chainmail here.",
           "starts": [
-            0.02, 0.32, 1.64, 3.04, 3.75, 4.14, 5.51, 6.43, 6.58, 6.73, 7.13,
-            7.27, 7.44, 7.58, 8.21, 8.59, 8.81, 9.09, 9.41, 10.23, 10.56, 10.95,
-            11.39, 11.92, 12.13, 12.28, 12.36, 12.63, 13.15, 13.82, 14.39,
-            14.86, 14.92, 15.14, 16.08, 16.32, 16.55, 17.45, 17.87, 18.84, 19.1
+            26.48, 26.78, 28.1, 29.5, 30.21, 30.6, 31.82, 33.04, 33.19, 33.59,
+            33.73, 33.9, 34.04, 34.67, 35.05, 35.27, 35.55, 35.87, 36.69, 37.02,
+            37.41, 37.85, 38.38, 38.59, 38.74, 38.82, 39.09, 39.61, 40.28,
+            40.85, 41.32, 41.38, 41.6, 42.54, 42.78, 43.01, 43.91, 44.33, 45.3,
+            45.56, 45.98, 46.45, 47.03, 47.2, 47.39, 47.54, 47.79, 47.96, 48.12,
+            48.4, 48.61, 49.48, 49.91, 50.2, 50.64, 50.83, 51.71, 52.34, 53.28,
+            53.74, 54.54, 54.68, 54.92, 55.27, 55.62, 55.83, 56.16, 56.24,
+            56.52, 57.03, 57.22, 57.34, 57.54, 57.6, 58.15, 58.69, 58.82, 59.0,
+            59.28, 59.6, 59.69, 60.68, 61.23, 61.37, 61.52, 61.66, 61.8, 61.91,
+            62.1, 62.35, 62.48, 62.85, 63.47, 63.88, 64.28, 64.59, 64.8, 65.0,
+            65.84, 65.99, 66.18, 66.35, 66.74
+          ]
+        },
+        {
+          "host": null,
+          "text": "No, it's not.",
+          "starts": [67.63, 67.96, 68.19]
+        },
+        {
+          "host": "richard-taylor",
+          "text": "But it's not knitted chainmail. Okay. So we needed to pivot, and pivot very, very fast, because obviously chainmail was going to be a major thing, and it was coming up very quickly.",
+          "starts": [
+            68.88, 69.03, 69.27, 69.54, 70.16, 70.78, 71.34, 71.61, 71.79,
+            72.56, 72.7, 73.23, 73.4, 73.75, 74.22, 74.53, 75.11, 75.47, 75.95,
+            76.52, 77.19, 77.4, 77.46, 77.61, 77.67, 78.06, 78.3, 78.38, 78.44,
+            78.56, 78.84, 78.96, 79.18
           ]
         }
       ]
     },
     {
       "title": "movie:120",
-      "clip": "timeline",
+      "context": "Why The Lord of the Rings became a once-in-a-lifetime New Zealand production",
+      "clip": "the-lord-of-the-rings-the-fellowship-of-the-ring-talk-2",
       "startsAtSeconds": 1419,
-      "loudness": "9999978974867777755664411122898996979586899488997100077774758467455442210765420",
+      "loudness": "99999789748677777556644111228989969795868994889971000778747584674564433108777620898748877750001187967877730000857877737627756410887875686486277667777767688745377526659888486479762228988489873565488787774398411100859868276768600000589983876787786677788998989958787688889887520488698827899789768855998658739948975008966199840899609969087888965878998949789857964000397696985886976887788978589887997868878608856699689878960885699874099648998857978598843788707883768888888678870787857858348775698418786559887435765997888799714887889864878986597466688678878877449737085747978740008899658748477377587010888897879947647874788745885100059888529778787750288998788888877986200976887877867798888797324799888997796889888612197976",
       "lines": [
         {
           "host": "niko-pueringer",
@@ -182,6 +243,31 @@
             0.02, 0.1, 0.25, 0.32, 0.39, 0.6, 0.78, 0.88, 0.96, 1.24, 1.31,
             1.37, 1.65, 1.92, 2.82, 2.96, 3.04, 3.23, 3.36, 3.56, 4.02, 4.15,
             4.31, 5.32, 5.47, 5.59, 5.78, 5.85, 6.25, 6.38, 6.47, 6.63, 6.73
+          ]
+        },
+        {
+          "host": "richard-taylor",
+          "text": "Even I will say that I don't know that it could ever be captured again. This was a country coming together with a desire to tell the story of this film. I just feel eternally thankful that we happened to be there and to be part of it. I'd love you all to come to New Zealand and visit our Unleashed experience in Auckland, which is our effort to demystify what we do. Just like these two gentlemen and the other two that are behind the camera, it's critical that we tell our stories of how we did it so that other people will do it as well. Keep it secret, keep it safe is a silly idea, right? So Unleashed is a way that we can share it. We've invented three fictitious movies: a horror, a science fiction, and a fantasy. And in this immersive experience, we unpack how those films are made, and while you're there, you might as well have a look around the country, go to Hobbiton, and enjoy some good Kiwi beer.",
+          "starts": [
+            7.32, 8.06, 8.23, 8.38, 8.78, 9.59, 9.69, 10.04, 10.27, 11.02,
+            11.14, 11.33, 11.56, 11.72, 12.25, 12.85, 13.08, 13.27, 13.33,
+            13.99, 14.37, 14.79, 14.97, 15.04, 15.59, 15.78, 16.34, 16.41,
+            16.92, 17.11, 17.37, 18.14, 18.27, 18.56, 19.18, 19.97, 21.2, 21.38,
+            21.74, 22.1, 22.21, 23.13, 23.64, 23.86, 23.99, 24.16, 24.53, 24.63,
+            24.96, 25.09, 25.33, 25.54, 25.8, 25.96, 26.28, 26.43, 26.66, 27.58,
+            27.85, 28.35, 28.62, 29.28, 30.15, 30.41, 31.32, 31.8, 32.31, 32.85,
+            33.28, 33.43, 34.61, 34.89, 35.05, 36.27, 36.58, 36.81, 37.09,
+            37.31, 37.99, 38.2, 38.34, 38.56, 38.9, 39.05, 39.11, 39.53, 39.63,
+            40.34, 40.64, 41.52, 41.91, 42.11, 42.92, 43.15, 43.74, 43.89,
+            44.11, 44.3, 44.59, 44.84, 45.12, 45.46, 45.71, 46.1, 46.26, 46.53,
+            46.65, 46.83, 47.31, 47.58, 47.74, 48.33, 48.58, 48.73, 49.3, 49.52,
+            49.62, 50.88, 51.55, 52.03, 52.36, 53.0, 53.16, 53.22, 53.47, 53.65,
+            53.89, 54.15, 54.49, 54.64, 54.86, 55.45, 55.79, 56.52, 57.44,
+            57.52, 57.86, 57.93, 58.28, 58.64, 58.7, 58.76, 59.62, 59.8, 60.03,
+            60.26, 60.78, 61.44, 61.6, 62.7, 62.98, 63.31, 63.72, 63.78, 64.48,
+            64.68, 64.87, 65.04, 65.32, 65.48, 65.68, 65.85, 66.72, 66.83,
+            66.89, 67.08, 67.27, 67.35, 67.71, 67.89, 67.98, 68.93, 69.29,
+            69.67, 69.86, 70.07, 70.42
           ]
         }
       ]
