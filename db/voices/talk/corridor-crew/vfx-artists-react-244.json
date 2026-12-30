@@ -5,7 +5,7 @@
     {
       "title": "movie:22",
       "context": "Building a storm around a miniature ship brought UFO reports from the neighborhood",
-      "clip": "pirates-of-the-caribbean-the-curse-of-the-black-talk-1",
+      "clip": "pirates-of-the-caribbean-the-curse-of-the-black-222-267",
       "startsAtSeconds": 221,
       "loudness": "9888785887888888598988688786898887999888857899999889889885999778898898887888898889878888888789898968987899988887888889978889988888778779888888888877884881058888888988888388600078887618888888893999886253897978998999998988886888887889888899998987788578886768385888877899888789989868788999889988899999999988648978998998787988986988888789988978898888888888888888788996988878898887788989888788887887388878988878998988999989999987878998784886998988598978898840787752",
       "lines": [
@@ -33,24 +33,24 @@
     {
       "title": "movie:22",
       "context": "Compositing full-scale water into a miniature ship storm shot",
-      "clip": "pirates-of-the-caribbean-the-curse-of-the-black-talk-2",
+      "clip": "pirates-of-the-caribbean-the-curse-of-the-black-285-347",
       "startsAtSeconds": 284,
       "loudness": "8999989988988898886888878998489799988798888888889878886657999987898898887688989999868787788568688867885128868887897898887888558877777887778886888777773499979898998878789878788888878888874788888888724530983888215999999851988998858888888868868878888874544888888888888888788888678887788877798996988860778898355319798798898877888777678988788988887887976988996552889877388999889888858889689888988588979998887888888888888762988888899996988971988888859638887778888788846538985878878989888889989898768889860887799984304986999999989389988888998888885855458779998999973437998759999878898999788889888277889887787428988876876556465554210",
       "lines": [
         {
           "host": null,
-          "text": "Can you tell me more about what sort of compositing work would be done to a shot like this? You capture it in camera, you have the whole miniature ship, which is miniature but huge in a big wave",
+          "text": "Can you tell me more about what sort of compositing work would be done to a shot like this? You capture it in camera, you have the whole miniature ship, which is miniature but huge in a big wave tank.",
           "starts": [
             0.02, 0.11, 0.19, 0.31, 0.39, 0.56, 0.85, 0.99, 1.1, 1.16, 1.69,
             1.91, 2.03, 2.11, 2.32, 2.41, 2.47, 2.72, 2.87, 3.05, 3.11, 3.51,
             3.58, 3.68, 3.95, 4.02, 4.13, 4.19, 4.38, 4.78, 5.05, 5.21, 5.74,
-            6.41, 6.69, 7.41, 7.57, 7.63, 7.82
+            6.41, 6.69, 7.41, 7.57, 7.63, 7.82, 8.04
           ]
         },
         {
           "host": "john-knoll",
-          "text": "tank. 24 feet long.",
-          "starts": [8.04, 8.56, 9.12, 9.45]
+          "text": "24 feet long.",
+          "starts": [8.56, 9.12, 9.45]
         },
         {
           "host": null,
@@ -88,14 +88,14 @@
     {
       "title": "show:82856",
       "context": "Why a Razor Crest miniature helped make the CG spacecraft look real",
-      "clip": "the-mandalorian-talk-1",
+      "clip": "the-mandalorian-500-584",
       "startsAtSeconds": 499,
       "loudness": "8989789999789988887898874000688858858878877888877888778864212998854108898897989988788887889897888688488768156898757888988887728882299889858399589886289898883888238970008999798998898879798899778988898788888998399999799899887897885998598979898888884778898872211989971898882018998688684988898867899996899769998977589899886878899998871888897389998996989685888888758866899888476777678837886479999999998799989999988798888844698979899999688888888568760856899986699899973320978989889887888998885988888898889878888878875435999878978868999888868899925868988988788688888988878978889788430998999989848700008999889888687687850888881088888899989888888886687899998996331888898988888898987888868778981288888859989788725967988988898888851887799898969989988689687288878887389889888989588787888878778875488878887499899999868888889786078888888789947778888997787788833888762",
       "lines": [
         {
           "host": "john-knoll",
           "main": true,
-          "text": "Well, let me start with how the miniature Razor Crest thing happened on season one. They were working on one of the first shots of the Razor Crest, just flying through space, heading to a planet. They were getting some pushback from Favreau. Is it too reflective? Is it not reflective enough? Does it need more bling? Bare metal finishes on spacecraft are harder than you might think. You'd think that, oh, well, you just apply a reflective shader and there you go. There's very little diffuse, and sure, it's a reflective thing. But really, making it look completely real is harder than you think it is.",
+          "text": "Well, let me start with how the miniature Razor Crest thing happened on season one. They were working on one of the first shots of the Razor Crest, just flying through space, heading to a planet. They were getting some pushback from Favreau. Is it too reflective? Is it not reflective enough? Does it need more bling? Bare metal finishes on spacecraft are harder than you might think. You'd think that, oh, well, you just apply a reflective shader and there you go. There's very little diffuse, and sure, it's a reflective thing. But really, making it look completely real is harder than you think it is. There's a lot of subtlety to it. In particular, anisotropy on the paneling. How much diffuse and reflectivity actually interact with each other, because there's a layer of dirt that is diffuse, attenuates reflection, and modulates roughness, and really getting all that stuff really right is kind of a tricky balance. And so John suggested building a miniature. Let's build a miniature. We'll shoot some reference photographs of it that will inform what we do with the CG model. I talked to John Goodson, who had previously worked in our model shop, and I kind of knew him well. And he's got a little shop in his garage where he's done miniature work. And so I asked if he would be willing to build this model of the Razor Crest for us.",
           "starts": [
             0.02, 0.15, 0.22, 0.57, 0.89, 1.06, 1.47, 1.59, 2.88, 3.21, 3.58,
             3.79, 4.29, 4.44, 4.85, 6.91, 7.04, 7.22, 7.77, 8.54, 8.68, 8.74,
@@ -107,32 +107,21 @@
             26.08, 26.49, 30.7, 30.94, 31.39, 31.64, 32.25, 32.66, 33.11, 33.28,
             33.37, 33.41, 33.44, 33.48, 33.52, 33.56, 33.59, 33.63, 33.67,
             33.71, 33.74, 33.78, 33.91, 34.36, 34.67, 34.79, 34.98, 35.46,
-            35.98, 36.25, 36.74, 36.9, 36.99, 37.29, 37.37
-          ]
-        },
-        {
-          "host": null,
-          "text": "There's like the, well,",
-          "starts": [37.74, 37.92, 38.13, 38.65]
-        },
-        {
-          "host": "john-knoll",
-          "text": "there's a lot of subtlety to it. In particular, anisotropy on the paneling. How much diffuse and reflectivity actually interact with each other, because there's a layer of dirt that is diffuse, attenuates reflection, and modulates roughness, and really getting all that stuff really right is kind of a tricky balance. And so John suggested building a miniature. Let's build a miniature. We'll shoot some reference photographs of it that will inform what we do with the CG model. I talked to John Goodson, who had previously worked in our model shop, and I kind of knew him well. And he's got a little shop in his garage where he's done miniature work. And so I asked if he would be willing to build this model of the Razor Crest for us.",
-          "starts": [
-            38.98, 39.13, 39.28, 39.56, 40.51, 40.94, 41.15, 42.09, 42.24,
-            42.65, 43.53, 43.71, 44.72, 45.45, 45.58, 46.61, 47.33, 47.63,
-            48.68, 49.56, 50.06, 50.2, 50.39, 50.59, 50.77, 51.37, 51.44, 51.74,
-            51.92, 52.21, 52.51, 53.22, 54.31, 54.98, 55.63, 55.83, 56.43,
-            57.13, 57.69, 57.91, 58.19, 58.31, 58.48, 59.41, 59.82, 60.27, 60.4,
-            60.55, 60.62, 60.68, 61.32, 62.03, 62.15, 62.54, 62.8, 63.34, 63.61,
-            63.67, 64.1, 64.29, 64.51, 64.6, 65.59, 65.7, 65.95, 66.11, 66.48,
-            67.06, 67.19, 67.29, 67.49, 67.8, 68.59, 68.83, 68.96, 69.11, 69.27,
-            69.35, 69.74, 70.31, 70.55, 70.75, 70.83, 71.12, 71.59, 72.11,
-            72.44, 72.88, 73.21, 73.31, 73.41, 73.69, 74.02, 74.09, 74.22,
-            74.38, 74.6, 74.8, 74.95, 75.26, 75.62, 75.8, 76.0, 76.06, 76.28,
-            76.7, 76.78, 76.98, 77.54, 77.66, 77.86, 78.53, 78.99, 79.4, 79.68,
-            79.85, 79.97, 80.26, 80.36, 80.54, 80.74, 80.84, 81.15, 81.57,
-            82.38, 83.06, 83.34, 83.4, 83.48, 83.77, 84.1, 84.34
+            35.98, 36.25, 36.74, 36.9, 36.99, 37.29, 37.37, 37.74, 40.23, 40.29,
+            40.42, 40.51, 40.94, 41.15, 42.09, 42.24, 42.65, 43.53, 43.71,
+            44.72, 45.45, 45.58, 46.61, 47.33, 47.63, 48.68, 49.56, 50.06, 50.2,
+            50.39, 50.59, 50.77, 51.37, 51.44, 51.74, 51.92, 52.21, 52.51,
+            53.22, 54.31, 54.98, 55.63, 55.83, 56.43, 57.13, 57.69, 57.91,
+            58.19, 58.31, 58.48, 59.41, 59.82, 60.27, 60.4, 60.55, 60.62, 60.68,
+            61.32, 62.03, 62.15, 62.54, 62.8, 63.34, 63.61, 63.67, 64.1, 64.29,
+            64.51, 64.6, 65.59, 65.7, 65.95, 66.11, 66.48, 67.06, 67.19, 67.29,
+            67.49, 67.8, 68.59, 68.83, 68.96, 69.11, 69.27, 69.35, 69.74, 70.31,
+            70.55, 70.75, 70.83, 71.12, 71.59, 72.11, 72.44, 72.88, 73.21,
+            73.31, 73.41, 73.69, 74.02, 74.09, 74.22, 74.38, 74.6, 74.8, 74.95,
+            75.26, 75.62, 75.8, 76.0, 76.06, 76.28, 76.7, 76.78, 76.98, 77.54,
+            77.66, 77.86, 78.53, 78.99, 79.4, 79.68, 79.85, 79.97, 80.26, 80.36,
+            80.54, 80.74, 80.84, 81.15, 81.57, 82.38, 83.06, 83.34, 83.4, 83.48,
+            83.77, 84.1, 84.34
           ]
         }
       ]
@@ -140,7 +129,7 @@
     {
       "title": "show:82856",
       "context": "How old motion-control code powered a much faster Teensy microcontroller",
-      "clip": "the-mandalorian-talk-2",
+      "clip": "the-mandalorian-734-779",
       "startsAtSeconds": 734,
       "loudness": "999898899986999750888988868888888688898899878885888988888788859988888999798999999889877443999899898988989778889989989888977878863886878788999888972059988896887888888888888788988887325539989888860878868787887328876000010898898878787788588779413048888888300076788885788677787749986467758998989998958789888866678888777998988866888888788888878988888888798877888533321878898669889899878618988888848678886210788750000778858888898830000898778877788864487898653",
       "lines": [
@@ -155,18 +144,18 @@
         },
         {
           "host": null,
-          "text": "It was eleven hundred times lighter. And",
-          "starts": [9.17, 9.26, 9.36, 9.66, 9.88, 10.14, 11.04]
+          "text": "It was eleven hundred times lighter.",
+          "starts": [9.17, 9.26, 9.36, 9.66, 9.88, 10.14]
         },
         {
           "host": "john-knoll",
-          "text": "it's the size of a stick of gum. And so I ported all that code to run on the Teensy, and I thought it was delightful that half of the software stack I was running was code that I wrote back in 1990.",
+          "text": "And it's the size of a stick of gum. And so I ported all that code to run on the Teensy, and I thought it was delightful that half of the software stack I was running was code that I wrote back in 1990.",
           "starts": [
-            11.17, 11.5, 11.59, 11.9, 11.96, 12.02, 12.32, 12.42, 12.92, 13.82,
-            14.35, 14.84, 15.21, 15.38, 15.57, 15.84, 15.94, 16.21, 16.44, 17.1,
-            18.48, 18.62, 18.71, 18.85, 18.91, 19.54, 20.17, 21.95, 22.21,
-            22.27, 22.34, 22.77, 23.22, 23.29, 23.51, 23.8, 24.46, 24.69, 24.8,
-            24.91, 26.05, 26.39, 26.95
+            11.04, 11.17, 11.5, 11.59, 11.9, 11.96, 12.02, 12.32, 12.42, 12.92,
+            13.82, 14.35, 14.84, 15.21, 15.38, 15.57, 15.84, 15.94, 16.21,
+            16.44, 17.1, 18.48, 18.62, 18.71, 18.85, 18.91, 19.54, 20.17, 21.95,
+            22.21, 22.27, 22.34, 22.77, 23.22, 23.29, 23.51, 23.8, 24.46, 24.69,
+            24.8, 24.91, 26.05, 26.39, 26.95
           ]
         },
         {
@@ -192,7 +181,7 @@
     {
       "title": "show:202879",
       "context": "How a miniature gave the CG Onyx Cinder a better visual reference",
-      "clip": "star-wars-skeleton-crew-talk-1",
+      "clip": "star-wars-skeleton-crew-780-832",
       "startsAtSeconds": 780,
       "loudness": "88888899869998898078888878788748837889885898998886888898988778860589897988889899988888888888888423888989988888885798687885897189998799727979788899888887788846898984888888889788888887998899989710579999999532789887969888898898888708879888899888998888882309879988888786878753678999879976788988889700898886498989998898788889978896997899998588889777877999798741218779998999899748779988878588661098779898998788887888899778688650777712388999889886978899878887789887857677666752677687887679988998887888888488411158877858788776287765",
       "lines": [
@@ -218,68 +207,18 @@
         },
         {
           "host": "john-knoll",
-          "text": "And that was our",
-          "starts": [28.44, 28.66, 28.87, 29.07]
+          "text": "And that was our standard.",
+          "starts": [28.44, 28.66, 28.87, 29.07, 29.64]
         },
         {
           "host": null,
-          "text": "Standard. So it's",
-          "starts": [29.64, 30.25, 30.37]
-        },
-        {
-          "host": null,
-          "text": "about kind of",
-          "starts": [30.47, 30.69, 30.82]
-        },
-        {
-          "host": null,
-          "text": "like getting that",
-          "starts": [30.89, 31.04, 31.22]
-        },
-        {
-          "host": null,
-          "text": "informed intent of",
-          "starts": [31.36, 31.76, 32.2]
-        },
-        {
-          "host": null,
-          "text": "like everything is",
-          "starts": [32.39, 32.62, 33.02]
-        },
-        {
-          "host": null,
-          "text": "trying to aim",
-          "starts": [33.14, 33.43, 33.6]
-        },
-        {
-          "host": null,
-          "text": "to replicate this",
-          "starts": [33.87, 34.02, 34.66]
-        },
-        {
-          "host": null,
-          "text": "bar.",
-          "starts": [35.0]
-        },
-        {
-          "host": null,
-          "text": "Like this, it's",
-          "starts": [35.81, 36.09, 36.35]
-        },
-        {
-          "host": null,
-          "text": "supposed to hit",
-          "starts": [36.84, 37.03, 37.12]
-        },
-        {
-          "host": null,
-          "text": "this caliber of",
-          "starts": [37.6, 37.85, 38.28]
-        },
-        {
-          "host": null,
-          "text": "quality.",
-          "starts": [38.37]
+          "text": "So it's about kind of like getting that informed intent of like everything is trying to aim to replicate this bar. Like this, it's supposed to hit this caliber of quality.",
+          "starts": [
+            30.25, 30.37, 30.47, 30.69, 30.82, 30.89, 31.04, 31.22, 31.36,
+            31.76, 32.2, 32.39, 32.62, 33.02, 33.14, 33.43, 33.6, 33.87, 34.02,
+            34.66, 35.0, 35.81, 36.09, 36.35, 36.84, 37.03, 37.12, 37.6, 37.85,
+            38.28, 38.37
+          ]
         },
         {
           "host": "john-knoll",
@@ -297,7 +236,7 @@
     {
       "title": "movie:11",
       "context": "How John Knoll found his way into Industrial Light and Magic",
-      "clip": "star-wars-talk-1",
+      "clip": "star-wars-116-186",
       "startsAtSeconds": 115,
       "loudness": "8889989888998898982788877868897788778888318899989888585988779778988678432189887888889885269989888988877788885976589897201899898899887899724798898888888408898879989888989998898899879988488889988888988885885887278988875766898988999999999988789889999889884747888978898778688788778534888888888888888872789888898981889789887988869988788888848878888888684368888888987588778888978888788788887887378878788989989978988864999997988898888997988999999877699887888886888778788967888868887778886178867787757787758878888770498879972798713878898788887887888841088878777878888548742888899797888888888886888876778878777678707898998799898899989875107889885136899989799998999898999999997888989987678878888888888878887867878888763",
       "lines": [
@@ -321,7 +260,8 @@
         },
         {
           "host": "john-knoll",
-          "text": "So I just read this Cinefantastique, and we got checked into the hotel. This is in the days of printed phone books, and there was a phone book in the hotel room. I'm just going to look and see if there's a listing for Industrial Light and Magic. Oh wow. Oh, and there was. Like, there it is. There's the number. What do I do with",
+          "main": true,
+          "text": "So I just read this Cinefantastique, and we got checked into the hotel. This is in the days of printed phone books, and there was a phone book in the hotel room. I'm just going to look and see if there's a listing for Industrial Light and Magic. Oh wow. Oh, and there was. Like, there it is. There's the number. What do I do with this power? Okay, I'm just going to do it and I just picked up the phone and called the number, and Grant McCune, who was the head of the model shop, answered. At this point, I'd spent a lot of time building models and I had gotten reasonably good at it. I talked to Grant and told him I was a model maker and was interested in working in film. He said, well, why don't you come on down and we'll show you around? Oh wow. And so that's what I did instead of Disneyland, and I have no regrets about that.",
           "starts": [
             23.83, 23.96, 24.12, 25.85, 26.1, 26.83, 27.56, 27.98, 28.1, 28.29,
             28.55, 28.74, 28.83, 29.95, 30.1, 30.2, 30.28, 30.36, 30.78, 31.0,
@@ -329,36 +269,18 @@
             33.14, 33.83, 34.32, 35.04, 35.14, 35.24, 35.33, 35.43, 35.64,
             35.73, 35.97, 36.54, 36.73, 36.79, 37.14, 37.35, 37.76, 37.99,
             38.05, 38.39, 38.45, 38.94, 39.15, 39.27, 39.38, 40.74, 41.18,
-            41.39, 41.47, 41.75, 41.97, 42.09, 42.66, 42.77, 42.88, 42.94, 43.1
-          ]
-        },
-        {
-          "host": null,
-          "text": "this power?",
-          "starts": [43.25, 43.41]
-        },
-        {
-          "host": "john-knoll",
-          "text": "Okay, I'm just going to do it and I just",
-          "starts": [
-            44.15, 44.36, 44.49, 44.57, 44.64, 44.72, 44.78, 44.94, 45.04, 45.16
-          ]
-        },
-        {
-          "host": "john-knoll",
-          "main": true,
-          "text": "picked up the phone and called the number, and Grant McCune, who was the head of the model shop, answered. At this point, I'd spent a lot of time building models and I had gotten reasonably good at it. I talked to Grant and told him I was a model maker and was interested in working in film. He said, well, why don't you come on down and we'll show you around? Oh wow. And so that's what I did instead of Disneyland, and I have no regrets about that.",
-          "starts": [
-            46.16, 46.34, 46.47, 46.55, 46.87, 47.03, 47.3, 47.38, 47.82, 48.25,
-            48.57, 49.22, 49.3, 49.49, 49.66, 49.93, 50.0, 50.07, 50.36, 50.66,
-            50.97, 51.06, 51.21, 51.77, 52.31, 52.59, 52.65, 52.82, 52.88,
-            53.21, 53.52, 53.98, 54.05, 54.48, 54.61, 54.87, 55.38, 55.64,
-            55.83, 56.17, 56.51, 56.72, 56.79, 57.19, 57.33, 57.58, 57.81,
-            57.89, 58.01, 58.07, 58.32, 58.69, 58.89, 59.22, 59.63, 59.71,
-            60.04, 60.15, 60.65, 60.74, 60.91, 61.07, 61.28, 61.36, 61.48,
-            61.54, 61.62, 61.83, 61.89, 61.98, 62.17, 62.28, 63.06, 63.16,
-            63.98, 64.11, 66.1, 66.4, 66.49, 66.6, 66.84, 67.36, 67.86, 68.55,
-            68.66, 68.75, 68.95, 69.12, 69.6, 69.9
+            41.39, 41.47, 41.75, 41.97, 42.09, 42.66, 42.77, 42.88, 42.94, 43.1,
+            43.25, 43.41, 44.15, 44.36, 44.49, 44.57, 44.64, 44.72, 44.78,
+            44.94, 45.04, 45.16, 46.16, 46.34, 46.47, 46.55, 46.87, 47.03, 47.3,
+            47.38, 47.82, 48.25, 48.57, 49.22, 49.3, 49.49, 49.66, 49.93, 50.0,
+            50.07, 50.36, 50.66, 50.97, 51.06, 51.21, 51.77, 52.31, 52.59,
+            52.65, 52.82, 52.88, 53.21, 53.52, 53.98, 54.05, 54.48, 54.61,
+            54.87, 55.38, 55.64, 55.83, 56.17, 56.51, 56.72, 56.79, 57.19,
+            57.33, 57.58, 57.81, 57.89, 58.01, 58.07, 58.32, 58.69, 58.89,
+            59.22, 59.63, 59.71, 60.04, 60.15, 60.65, 60.74, 60.91, 61.07,
+            61.28, 61.36, 61.48, 61.54, 61.62, 61.83, 61.89, 61.98, 62.17,
+            62.28, 63.06, 63.16, 63.98, 64.11, 66.1, 66.4, 66.49, 66.6, 66.84,
+            67.36, 67.86, 68.55, 68.66, 68.75, 68.95, 69.12, 69.6, 69.9
           ]
         }
       ]
