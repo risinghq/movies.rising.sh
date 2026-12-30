@@ -4,271 +4,238 @@
   "quotes": [
     {
       "title": "movie:1091",
-      "clip": "remake",
-      "startsAtSeconds": 237,
-      "loudness": "7899986887765686864687899968899865488446677655585754535621089868439886476652",
-      "lines": [
-        {
-          "host": "colin-cunningham",
-          "main": true,
-          "text": "This is the way to do a remake, where you kind of look at the original, go back to the source, and do something completely different. And improve on it.",
-          "starts": [
-            0.02, 0.21, 0.29, 0.37, 0.53, 0.62, 0.8, 0.86, 1.36, 1.44, 1.56,
-            1.72, 2.16, 2.3, 2.37, 2.46, 2.87, 3.0, 3.2, 3.29, 3.36, 3.86, 4.05,
-            4.16, 4.42, 5.0, 6.24, 6.33, 6.79, 6.95
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:1091",
-      "context": "On Ennio Morricone.",
-      "clip": "score",
-      "startsAtSeconds": 528,
-      "loudness": "656577886877647644748775798877864288597868875867878679699999553",
+      "context": "The score’s restrained atmosphere and Ennio Morricone’s orchestral work",
+      "clip": "the-thing-talk-1",
+      "startsAtSeconds": 531,
+      "loudness": "576796666757458778587699999797666585769888842076086008888877697685986788653676477797887976656647766886555674488637553077654777485787646477763845655565554665776557776653332222227766998777758875898367896846899874766536765411398664332588798896887637875898534116792661000000016766887868667665845576675777665448887678567586765133249836897986678668853765799842114678897568867864867857887445688769888687578765658627677766565665433486775742000899988978888888636878778766686846565666676422676757778684577874279999999789894769998988646478999995886458766787764765988899862131266998743442363077999865856386758662221248999995897998795789979798889887777588768856466799875777630232177389875888787787632577868846878988868787677656775766746765565222247365888877756667399999999999999999988888788777777899785554688576477776456642225788887788586656777688677865521023",
       "lines": [
         {
           "host": "jay-bauman",
-          "text": "He's worked on all these movies and he's a classic composer. And then",
+          "main": true,
+          "text": "His score for this movie is just a John Carpenter score. And you’re like, “Wait a minute, it’s just some tones.”",
           "starts": [
-            0.02, 0.23, 0.44, 0.56, 0.69, 0.86, 1.37, 1.46, 1.77, 1.96, 2.34,
-            3.37, 3.44
+            0.18, 0.26, 0.48, 0.59, 0.75, 0.98, 1.07, 1.28, 1.34, 1.58, 2.03,
+            2.39, 2.49, 2.58, 2.71, 2.87, 2.93, 3.2, 3.37, 3.55, 3.71
+          ]
+        },
+        {
+          "host": "colin-cunningham",
+          "text": "But I think what the situation was is that he had a pretty big budget. It was like fifteen million dollars, which was pretty big at the time. So I think he felt, “Okay, you can outsource the music at least so we can concentrate on everything else.” So they got Ennio Morricone, but the movie took a very long time to finish. I think Ennio Morricone saw a rough cut of the movie with unfinished effects and, from the notes that Carpenter was giving him, composed all this orchestral score and pieces, and gave it to Carpenter and said, “Feel free to edit it and place it around the movie as you see fit.”",
+          "starts": [
+            5.62, 5.72, 5.78, 6.05, 6.29, 6.36, 6.95, 7.3, 7.71, 8.11, 8.18,
+            8.3, 8.36, 8.53, 8.7, 8.97, 9.05, 9.17, 9.29, 9.61, 9.85, 10.26,
+            10.41, 10.51, 10.93, 11.09, 11.16, 11.22, 12.15, 12.33, 12.39,
+            12.55, 12.62, 12.9, 13.12, 13.19, 13.86, 14.3, 14.37, 14.73, 14.82,
+            14.98, 15.09, 15.18, 15.28, 15.83, 16.1, 16.42, 17.88, 17.98, 18.09,
+            18.46, 18.84, 19.21, 19.59, 19.7, 20.03, 20.34, 20.41, 20.67, 20.91,
+            21.44, 22.17, 23.21, 23.27, 23.48, 23.68, 24.82, 25.76, 25.82,
+            26.11, 27.5, 27.59, 27.67, 27.95, 28.25, 28.69, 29.06, 29.69, 30.49,
+            30.59, 30.96, 31.09, 31.45, 31.59, 31.84, 32.87, 33.33, 33.44,
+            33.61, 34.69, 35.67, 35.78, 36.75, 36.85, 37.0, 37.07, 37.14, 38.25,
+            38.48, 38.88, 39.06, 39.27, 39.68, 39.93, 40.14, 40.66, 40.94,
+            41.02, 41.24, 41.31, 42.41, 42.58, 42.64, 42.83
+          ]
+        },
+        {
+          "host": "jay-bauman",
+          "text": "Carpenter went in with Alan Howarth, who he’d worked with a few times, to piece in some other bits here and there.",
+          "starts": [
+            44.23, 44.56, 44.71, 44.88, 45.47, 45.71, 46.13, 46.3, 46.48, 46.69,
+            46.81, 46.87, 47.02, 47.31, 48.01, 48.27, 48.42, 48.62, 48.92,
+            49.26, 49.39, 49.48
+          ]
+        },
+        {
+          "host": "colin-cunningham",
+          "text": "It was amazing watching the Blu-ray. I don’t know if the audio was a lot better than the copies I’d seen before, but I was like, “Wow, I didn’t remember all this orchestral music throughout the movie.”",
+          "starts": [
+            50.15, 50.21, 50.32, 51.06, 51.36, 51.61, 51.86, 51.92, 51.99,
+            52.16, 52.57, 52.7, 53.05, 53.13, 53.19, 53.37, 54.09, 54.22, 54.28,
+            54.55, 54.81, 54.99, 55.33, 55.44, 56.0, 56.56, 56.68, 56.87, 56.93,
+            58.01, 58.48, 58.64, 59.23, 60.79, 61.18, 61.47, 61.54
           ]
         },
         {
           "host": "jay-bauman",
           "main": true,
-          "text": "his score for this movie is just a John Carpenter score.",
+          "text": "John Carpenter always refers to his scores as wallpaper. He never wants them to inform or manipulate the scene like some other filmmakers do, where the score drives the feeling or emotion of the scene. He always wants it to create an atmosphere. It’s in the background, and it just kind of lulls you in.",
           "starts": [
-            3.53, 3.61, 3.83, 3.94, 4.1, 4.33, 4.42, 4.63, 4.69, 4.93, 5.38
+            62.76, 62.93, 63.21, 63.42, 63.7, 63.79, 63.9, 64.27, 64.39, 64.98,
+            65.07, 65.3, 65.48, 65.67, 66.72, 67.79, 68.91, 69.44, 69.51, 69.84,
+            70.03, 70.18, 70.31, 70.78, 70.99, 71.12, 71.21, 72.18, 73.65,
+            73.71, 74.18, 74.33, 74.65, 74.72, 74.79, 78.47, 78.53, 78.7, 78.89,
+            78.96, 79.81, 80.09, 80.17, 81.44, 81.88, 81.94, 82.01, 82.67,
+            82.77, 82.91, 82.97, 83.06, 83.12, 83.58, 83.73
           ]
         }
       ]
     },
     {
       "title": "movie:1091",
-      "clip": "wallpaper",
-      "startsAtSeconds": 594,
-      "loudness": "788788767475687758765566799773767510321375698857788787777530677778657778888778685777657766776647754654222256455888777766576499999999999999999888888777777776888675343676365476655355522225868787686766556677687677754410010",
-      "lines": [
-        {
-          "host": "jay-bauman",
-          "main": true,
-          "text": "John Carpenter always refers to his scores as wallpaper. He never wants it to, like, inform the scene or manipulate the scene like some other filmmakers do, where the score is really what drives the feeling or the emotion of the scene. He always wants it to just kind of create an atmosphere. And so it's always in the background, and it just kind of lulls you in.",
-          "starts": [
-            0.02, 0.19, 0.47, 0.68, 0.96, 1.05, 1.16, 1.53, 1.65, 2.24, 2.33,
-            2.56, 2.83, 2.93, 3.1, 3.98, 4.54, 4.62, 5.05, 6.17, 6.7, 6.77, 7.1,
-            7.29, 7.44, 7.57, 8.04, 8.25, 8.38, 8.47, 8.8, 8.92, 9.21, 9.44,
-            9.88, 10.97, 11.44, 11.51, 11.59, 11.91, 11.98, 12.05, 15.73, 15.79,
-            15.96, 16.15, 16.22, 16.38, 16.85, 17.0, 17.07, 17.35, 17.43, 18.51,
-            18.6, 18.7, 18.82, 19.14, 19.2, 19.27, 19.93, 20.03, 20.17, 20.23,
-            20.32, 20.38, 20.84, 20.99
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:1091",
-      "clip": "trust",
-      "startsAtSeconds": 658,
-      "loudness": "9989998698879987788755984875886754786698859675977733227897587878999887776788778888888997655997786775332100",
-      "lines": [
-        {
-          "host": "jay-bauman",
-          "main": true,
-          "text": "There are long stretches of the movie where it's just these characters and they do not trust each other, and they're just, like, kind of losing their mind because they're in the middle of nowhere in the dead of winter.",
-          "starts": [
-            0.02, 0.19, 0.25, 0.66, 1.07, 1.13, 1.19, 1.58, 1.84, 2.02, 2.48,
-            2.69, 3.36, 3.5, 3.62, 3.9, 4.12, 4.43, 4.61, 5.42, 5.55, 5.68,
-            5.93, 6.08, 6.2, 6.3, 6.62, 6.71, 7.12, 7.29, 7.43, 7.51, 7.57,
-            7.82, 7.92, 8.58, 8.72, 9.01, 9.25, 9.4
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:1091",
-      "context": "The dog, once it is in the kennel.",
-      "clip": "dog",
-      "startsAtSeconds": 1136,
-      "loudness": "999625684887655667775256631586776867357977774586567958889999998889988998868977877636687998757503677640588747776775543406464651233221000",
-      "lines": [
-        {
-          "host": "colin-cunningham",
-          "text": "Sits down in the middle of the kennel, and he's got like this thousand-yard stare.",
-          "starts": [
-            0.51, 0.88, 1.43, 1.54, 1.61, 1.93, 2.04, 2.12, 2.75, 2.88, 3.31,
-            3.48, 3.66, 4.06, 4.46
-          ]
-        },
-        {
-          "host": "colin-cunningham",
-          "main": true,
-          "text": "That's the best performance by a dog. It's amazing acting by a dog. It's so incredible.",
-          "starts": [
-            4.86, 5.02, 5.09, 5.29, 5.62, 5.69, 5.78, 5.86, 5.93, 6.25, 6.65,
-            6.79, 6.86, 7.23, 7.35, 7.58
-          ]
-        },
-        {
-          "host": "colin-cunningham",
-          "text": "You just know something's, you know, and all the other dogs are getting kind of creeped out by it.",
-          "starts": [
-            8.43, 8.51, 8.68, 8.97, 9.52, 9.7, 9.86, 10.7, 10.79, 10.92, 11.07,
-            11.38, 11.44, 11.62, 11.76, 11.84, 12.08, 12.25, 12.44
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:1091",
-      "context": "The blood test.",
-      "clip": "tension",
-      "startsAtSeconds": 1745,
-      "loudness": "7645355652578879776757657755499667887997476543576475333579987769598786777856457778765778997547578874365333336598988776777689467886668758988889757997998788588797387996130",
-      "lines": [
-        {
-          "host": "jay-bauman",
-          "main": true,
-          "text": "It's perfectly executed tension. It's so well paced, and it goes on just long enough where, even if you've seen the movie before, you kind of forget when the scare happens. So when it does, like, it's still effective.",
-          "starts": [
-            0.02, 1.0, 1.67, 2.35, 2.9, 3.18, 3.65, 3.95, 4.65, 5.56, 5.69,
-            5.96, 6.17, 6.48, 6.69, 7.04, 7.15, 7.38, 7.48, 7.61, 7.94, 8.01,
-            8.31, 9.26, 9.41, 9.76, 12.02, 12.52, 12.87, 12.94, 13.4, 14.44,
-            14.58, 14.67, 14.77, 15.14, 15.29, 15.41, 15.7
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:1091",
-      "clip": "earn",
+      "context": "How the blood-test scene earns its jump scare",
+      "clip": "the-thing-talk-2",
       "startsAtSeconds": 1772,
-      "loudness": "889966888574865776657887788568657556655766227665757685776376656888989986756899886999886668887786777775674777877775520",
+      "loudness": "7899668885748657766578877875686575566557661276657576857763766568889899867568998869998866688877867777756747788777868666418641257687778786576456638997979787998988659986778578754665559997999998858758996671887266155479988779662545562784766663546548651047554399998987598989879885877959678766747777689798976899769889874774997597868999999988687998998666687853466786675507740266676876764423365778888886465887987786575767663764646666999999876543888759849975767676576568654552635235658656478875899998654418987594765787662757366778886765776578767555574110006577868976565636741566766466676655775776877587757724371476557764865756786532116886678656246877847676655455535887998487005667545476655544447534646751677687569878776475553546765137788776686486765631573463647677676546555554578999875847476465117898769979772756665767457778665667457355645410568676777877766644278767864665653797334",
       "lines": [
         {
           "host": "jay-bauman",
-          "text": "I always complain about cheap jump scares in movies. I think when I mention jump scares, people assume that I think all jump scares are created equal. No, this is earned.",
+          "main": true,
+          "text": "I always complain about cheap jump scares in movies. I think when I mention jump scares, people assume that I think all jump scares are created equal. No, this is not. You have to earn a jump. You can use jump scares, but it has to be earned and it has to have a point.",
           "starts": [
             0.02, 0.21, 0.44, 0.77, 0.93, 1.16, 1.37, 1.7, 1.81, 2.2, 2.28,
             2.44, 2.52, 2.59, 2.86, 3.06, 3.4, 3.69, 4.36, 4.5, 4.56, 4.93, 5.1,
-            5.33, 5.61, 5.67, 6.04, 6.33, 6.46, 6.62, 7.12
+            5.33, 5.61, 5.67, 6.04, 6.33, 6.46, 6.62, 6.74, 7.62, 7.77, 7.92,
+            8.07, 8.3, 8.36, 8.75, 8.85, 9.12, 9.31, 9.54, 9.92, 10.05, 10.15,
+            10.45, 10.52, 10.73, 11.13, 11.32, 11.4, 11.59, 11.66, 11.8, 11.86
+          ]
+        },
+        {
+          "host": "colin-cunningham",
+          "text": "This isn’t like a cat being thrown at someone.",
+          "starts": [
+            12.47, 12.62, 12.82, 12.98, 13.04, 13.39, 13.63, 13.92, 14.02
+          ]
+        },
+        {
+          "host": "jay-bauman",
+          "text": "It’s just a loud noise that startles you after moments of silence.",
+          "starts": [
+            15.0, 15.12, 15.28, 15.34, 15.63, 15.91, 16.03, 16.6, 16.83, 17.05,
+            17.38, 17.47
+          ]
+        },
+        {
+          "host": "colin-cunningham",
+          "text": "It works so well because the scene is quiet up to that point, and they all kind of want to kill Kurt Russell at this stage. At one point, they think he’s the thing. He’s locked outside and gets back in.",
+          "starts": [
+            18.06, 18.16, 18.35, 18.63, 18.91, 19.04, 19.11, 19.34, 20.15,
+            20.46, 20.56, 20.64, 20.86, 21.18, 21.29, 21.37, 22.27, 22.44,
+            22.56, 22.75, 22.81, 23.12, 23.34, 23.67, 23.78, 23.89, 25.49,
+            25.57, 25.71, 26.34, 26.44, 26.63, 26.83, 26.93, 27.39, 27.63, 27.9,
+            28.21, 28.52, 28.78, 29.03
+          ]
+        },
+        {
+          "host": "colin-cunningham",
+          "text": "He’s doing this test while everybody’s just lost their mind. Oh my God, it’s amazing.",
+          "starts": [
+            29.71, 30.84, 31.07, 31.22, 31.62, 32.38, 32.96, 33.13, 33.46,
+            33.58, 33.81, 33.87, 34.0, 34.31, 34.45
           ]
         },
         {
           "host": "jay-bauman",
           "main": true,
-          "text": "You have to earn a jump. You can use jump scares, but it has to be earned.",
+          "text": "The shot where the thing jumps out of the Petri dish is shot in a way where it’s like, “Okay, that was probably a fake hand.”",
           "starts": [
-            7.62, 7.77, 7.92, 8.07, 8.3, 8.36, 8.75, 8.85, 9.12, 9.31, 9.54,
-            9.92, 10.05, 10.15, 10.45, 10.52, 10.73
+            35.41, 35.48, 35.82, 36.0, 36.31, 36.95, 37.29, 37.45, 37.52, 38.05,
+            38.59, 39.12, 39.65, 39.87, 39.94, 40.02, 40.29, 40.5, 40.66, 40.91,
+            41.25, 41.37, 41.46, 41.69, 41.75, 42.03
+          ]
+        },
+        {
+          "host": null,
+          "text": "It was a fake hand, I think.",
+          "starts": [42.64, 42.7, 42.83, 42.89, 43.07, 43.24, 43.31]
+        },
+        {
+          "host": "jay-bauman",
+          "text": "What’s great is they use that shot earlier in the sequence, from that exact same angle. You’re accustomed to seeing it, which makes it even more of a surprise when something happens. You see that shot and, thinking like a filmmaker, you think, “That hand might be fake, so something’s going to happen,” but then nothing happens. Then they use that shot again and nothing happens.",
+          "starts": [
+            44.19, 44.36, 44.61, 44.76, 44.92, 45.23, 45.43, 45.86, 46.3, 46.43,
+            46.56, 46.86, 47.16, 47.27, 47.61, 47.9, 49.65, 49.83, 50.34, 50.42,
+            50.82, 51.07, 51.27, 51.49, 51.58, 51.88, 52.23, 52.37, 52.43,
+            52.96, 53.09, 53.37, 54.6, 54.71, 54.92, 55.12, 55.6, 57.41, 57.68,
+            57.78, 57.89, 58.55, 59.21, 59.87, 60.09, 60.63, 60.82, 60.91,
+            61.18, 61.28, 61.41, 61.54, 61.67, 62.37, 62.47, 62.62, 62.89,
+            63.66, 63.72, 63.8, 63.98, 64.12, 64.34, 64.69, 64.83, 65.12
+          ]
+        },
+        {
+          "host": "colin-cunningham",
+          "text": "I didn’t know. I looked it up afterwards, and I didn’t know it was a fake hand, so it works for me.",
+          "starts": [
+            65.58, 65.69, 65.78, 65.91, 65.99, 66.19, 66.27, 66.66, 67.2, 67.31,
+            67.41, 67.58, 67.67, 67.73, 67.82, 67.88, 68.05, 68.36, 68.71,
+            68.83, 69.03, 69.11
+          ]
+        },
+        {
+          "host": "jay-bauman",
+          "text": "It makes sense. There’s probably a hole underneath it, and you shoot something up through it. But by using that shot a few times, it kind of lulls you in.",
+          "starts": [
+            69.55, 69.61, 69.74, 69.94, 70.15, 70.34, 70.4, 70.61, 70.99, 71.05,
+            71.15, 71.22, 71.45, 71.75, 71.86, 72.09, 72.32, 72.43, 72.54,
+            72.83, 72.99, 73.23, 73.29, 73.5, 74.78, 74.94, 75.05, 75.15, 75.54,
+            75.69
+          ]
+        },
+        {
+          "host": null,
+          "text": "You don’t notice a difference, like a jump. Exactly.",
+          "starts": [
+            76.91, 76.99, 77.1, 77.34, 77.46, 77.95, 78.04, 78.1, 78.65
+          ]
+        },
+        {
+          "host": "jay-bauman",
+          "text": "If that was the first time they cut to that shot, you’d be like, “Well, that’s an effects shot.” But the fact that it’s incorporated earlier really sells the whole thing.",
+          "starts": [
+            79.37, 79.47, 79.59, 79.7, 79.78, 80.1, 80.35, 80.44, 80.64, 80.71,
+            80.91, 81.46, 81.61, 81.69, 81.84, 81.91, 82.07, 82.25, 82.42,
+            83.24, 83.32, 83.4, 83.58, 83.68, 83.79, 84.36, 85.09, 85.44, 85.85,
+            85.92, 86.1
           ]
         }
       ]
     },
     {
       "title": "movie:1091",
-      "context": "How Dean Cundey lit the blood test.",
-      "clip": "eyes",
-      "startsAtSeconds": 1864,
-      "loudness": "997888787864699824487879952574987514275752276477687326883769825575547886363099999958748778688864641239744557775174465542",
+      "context": "Why the ending leaves the Thing’s identity unresolved",
+      "clip": "the-thing-talk-3",
+      "startsAtSeconds": 2093,
+      "loudness": "5776578888877553678666874889979857487887997763447766773749785876999767769989873777774110000796999987688504799789877689898877757886599898775388787557886876867754998798777788685668737747527978876100675010399886575554549484423654778838876534346666565366655766874107683676576775535842000398589478994745597409972100198958699885899988354048998999789988588555688999868777766400376468776236888966098866858728876666756765557673752441000288989965667888777776772778784000387428989688687767775772767635676769686899999788646989799988859667695787997977879867776777356846666655768878768766777764776209814112232320",
       "lines": [
         {
-          "host": "colin-cunningham",
-          "text": "Very common in movies, just a little glint, a little highlight that sort of gives life to the character, to the eyes.",
+          "host": "jay-bauman",
+          "main": true,
+          "text": "The bleak ending is something people love to debate. Well, what I think is funny is that people always try to debate or find clues about whether he’s really the Thing or not. The whole point of the ending is that we don’t know, and it doesn’t matter. That paranoia is still there, and that’s where we end.",
           "starts": [
-            0.02, 0.23, 0.56, 0.68, 1.69, 1.91, 1.97, 2.29, 2.69, 2.75, 2.92,
-            3.49, 3.64, 3.81, 5.67, 5.9, 6.15, 6.25, 6.34, 6.74, 6.86, 6.98
+            0.27, 0.42, 0.74, 1.0, 1.26, 1.52, 1.76, 1.95, 2.03, 2.52, 2.69,
+            2.79, 3.01, 3.23, 3.45, 3.57, 3.68, 3.8, 4.05, 4.71, 4.94, 5.04,
+            5.87, 5.99, 6.28, 6.59, 6.89, 7.2, 7.38, 7.7, 7.81, 8.09, 8.18,
+            9.12, 9.19, 9.31, 9.53, 9.6, 9.67, 9.91, 10.25, 10.6, 10.79, 10.99,
+            11.19, 11.26, 11.33, 11.58, 12.82, 13.02, 13.67, 13.79, 14.2, 14.74,
+            15.11, 15.35, 15.49, 15.65
           ]
         },
         {
           "host": "colin-cunningham",
-          "main": true,
-          "text": "The only character that doesn't have an eyelight is Palmer, and he's one of the things.",
+          "text": "Yeah, again, Dean Cundey sort of came back to that kind of eye-light clue that he did in the blood-test scene, and then he asked Carpenter, “Are we going to do the same thing?” Carpenter said, “No. Don’t do it. I want it to be ambiguous.” People say you can’t see Childs’s breath, which is bullshit. You can. He kind of leans forward and you see it, you see an eye light on both of them. You know, even if he was the Thing, it would be a perfect copy of him. He would be breathing and you’d have breath. So that’s all bullshit. Everybody, you know, this and that. Carpenter.",
           "starts": [
-            7.32, 7.6, 7.97, 8.42, 8.6, 8.86, 9.0, 9.29, 9.57, 10.06, 10.43,
-            10.62, 10.84, 10.94, 11.0, 11.09
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:1091",
-      "clip": "arms",
-      "startsAtSeconds": 1975,
-      "loudness": "89889868876375446786886689989878794887421106887988999788798683788867878898766678784777665876657995874688748873876769898586598898868849977675548565585838887798899995976587766766506100077638964336877207364754454201",
-      "lines": [
-        {
-          "host": "jay-bauman",
-          "text": "There's like one shot, it's like a second long, where his arms are ripped off. And that wide shot,",
-          "starts": [
-            0.02, 0.26, 0.4, 0.63, 1.05, 1.21, 1.36, 1.42, 1.93, 2.39, 2.6,
-            2.79, 3.15, 3.25, 3.53, 4.32, 4.46, 4.64, 4.91
+            16.01, 16.28, 16.67, 16.95, 17.22, 17.41, 17.49, 17.7, 17.93, 18.03,
+            18.22, 18.38, 19.28, 20.18, 20.61, 20.76, 20.84, 21.07, 21.19,
+            21.57, 21.95, 22.61, 22.69, 22.79, 22.85, 23.08, 23.91, 24.0, 24.07,
+            24.17, 24.25, 24.37, 24.45, 24.71, 25.23, 25.52, 25.7, 26.08, 26.25,
+            26.39, 26.53, 26.61, 26.72, 26.81, 26.9, 27.09, 28.89, 29.16, 29.35,
+            29.42, 29.64, 29.93, 30.21, 31.1, 31.31, 31.47, 31.94, 32.13, 33.62,
+            33.69, 33.81, 33.92, 34.11, 34.43, 34.52, 34.59, 34.83, 35.06,
+            35.14, 35.37, 35.53, 35.7, 35.87, 36.03, 36.25, 36.33, 37.08, 37.19,
+            37.54, 37.73, 38.34, 38.45, 38.69, 38.78, 39.17, 39.26, 39.38,
+            39.47, 39.53, 39.87, 40.2, 40.3, 40.51, 40.62, 40.77, 40.86, 41.34,
+            41.46, 41.6, 41.79, 42.07, 42.76, 42.95, 43.29, 43.63, 44.23, 44.36,
+            44.56, 44.74, 44.83, 45.09
           ]
         },
         {
           "host": "jay-bauman",
-          "main": true,
-          "text": "they cast a guy who's missing his arms and put a mask of the actor on him for just like one second.",
+          "text": "If you have fun trying to find this stuff, I guess, whatever. But someone, I’m sure, has theories. It kind of defeats the purpose, which is that we don’t know and we’re not supposed to know. It almost doesn’t matter, because either way, these guys are fucked.",
           "starts": [
-            5.76, 5.85, 6.19, 6.25, 6.53, 6.7, 7.06, 7.18, 7.67, 7.81, 7.92,
-            7.98, 8.37, 8.45, 8.63, 8.98, 9.19, 9.38, 9.53, 9.79, 10.19, 10.43
-          ]
-        },
-        {
-          "host": "colin-cunningham",
-          "text": "And you don't notice it. If you kind of pause it and look, yeah, it kind of doesn't look like him, but I never noticed that until I kind of read about it. It's all old school trickery.",
-          "starts": [
-            11.28, 11.36, 11.44, 11.67, 12.0, 12.1, 12.2, 12.27, 12.4, 12.49,
-            12.82, 12.94, 13.04, 13.27, 13.5, 13.56, 13.71, 13.8, 14.04, 14.2,
-            14.41, 14.62, 15.73, 15.8, 16.05, 16.38, 16.64, 16.91, 16.97, 17.13,
-            17.24, 17.39, 17.6, 19.17, 19.38, 19.54, 19.73, 20.02
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:1091",
-      "context": "Who is still human at the end.",
-      "clip": "unknown",
-      "startsAtSeconds": 2145,
-      "loudness": "899889497474967979979779899778777786548667666667789878788766542",
-      "lines": [
-        {
-          "host": "jay-bauman",
-          "text": "It kind of defeats the purpose, which is that we don't know and",
-          "starts": [
-            0.02, 0.18, 0.41, 0.51, 0.95, 1.05, 1.7, 1.87, 2.0, 2.22, 2.49,
-            2.83, 3.13
-          ]
-        },
-        {
-          "host": "jay-bauman",
-          "main": true,
-          "text": "we're not supposed to know, and it almost doesn't matter.",
-          "starts": [3.24, 3.36, 3.58, 4.01, 4.12, 4.47, 4.88, 4.98, 5.25, 5.49]
-        }
-      ]
-    },
-    {
-      "title": "movie:1091",
-      "clip": "attacks",
-      "startsAtSeconds": 2388,
-      "loudness": "9648999697877758476311249998887876347925457457339997535779996976664575337754547868886976633986433227768766665653664474478654",
-      "lines": [
-        {
-          "host": "colin-cunningham",
-          "text": "The good thing about the Carpenter film is, like, you",
-          "starts": [0.02, 0.34, 0.45, 0.57, 0.69, 0.75, 1.07, 1.37, 1.51, 1.7]
-        },
-        {
-          "host": "colin-cunningham",
-          "main": true,
-          "text": "rarely ever see the attacks if it's just one other person that it's attacking. You would only see it when it's cornered by a bunch of people and is trying to escape.",
-          "starts": [
-            2.34, 2.8, 2.95, 3.16, 3.3, 4.12, 4.23, 4.42, 5.62, 5.83, 6.02,
-            6.41, 6.54, 6.69, 7.83, 7.94, 8.12, 8.38, 8.61, 8.72, 8.84, 8.98,
-            10.15, 10.34, 10.4, 10.61, 10.7, 10.96, 11.06, 11.18, 11.35, 11.45
+            46.65, 46.74, 46.84, 46.95, 47.24, 47.51, 47.57, 47.88, 48.01, 48.4,
+            48.5, 48.89, 49.41, 49.95, 50.4, 50.55, 50.75, 50.96, 51.5, 51.66,
+            51.89, 51.99, 52.43, 52.53, 53.18, 53.35, 53.48, 53.7, 53.97, 54.31,
+            54.61, 54.72, 54.84, 55.06, 55.49, 55.6, 56.36, 56.46, 56.73, 56.97,
+            57.22, 57.43, 57.62, 57.78, 57.95, 58.23, 58.3
           ]
         }
       ]
