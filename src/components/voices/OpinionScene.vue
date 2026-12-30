@@ -12,6 +12,8 @@ const props = defineProps<{
   opinion: Opinion;
   /** The film to offer once this one's quotes end. */
   nextFilm?: string;
+  /** Whether the page is about this voice, so its name need not be repeated. */
+  oneVoice?: boolean;
 }>();
 const emit = defineEmits<{ next: [] }>();
 
@@ -20,8 +22,9 @@ const heard = computed(() => props.opinion.quotes.filter(isHeard));
 
 const source = computed(() => {
   const { post, voice } = props.opinion;
+  const label = props.oneVoice ? post.title : `${voice.name}, ${post.title}`;
   return post.slug
-    ? { href: `/voices/${voice.slug}/${post.slug}`, label: `${voice.name}, ${post.title}` }
+    ? { href: `/voices/${voice.slug}/${post.slug}`, label }
     : { href: `/voices/${voice.slug}`, label: voice.name };
 });
 

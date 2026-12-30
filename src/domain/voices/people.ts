@@ -37,7 +37,8 @@ export function hostsOf(voice: HostedVoice): Speaker[] {
 }
 
 export function guestsOf(voice: PeopledVoice): Speaker[] {
-  return voice.guests.map((guest) => toSpeaker(voice.slug, guest));
+  const guests = voice.guests.map((guest) => toSpeaker(voice.slug, guest));
+  return [...guests.filter((guest) => guest.face), ...guests.filter((guest) => !guest.face)];
 }
 
 /** Who was in each of these posts of a voice, by the post's id. */

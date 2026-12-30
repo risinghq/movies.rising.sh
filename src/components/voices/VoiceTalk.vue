@@ -5,7 +5,7 @@ import SideRow from "@/components/ui/SideRow.vue";
 import { isHeard, mainText } from "@/shared/spoken-words";
 import { postUrlAt } from "@/shared/voices";
 import PostDetails from "./PostDetails.vue";
-import MentionQuotes from "@/islands/MentionQuotes.vue";
+import Conversation from "@/islands/Conversation.vue";
 import { Island } from "@/pages-runtime/Island";
 
 const props = defineProps<{
@@ -32,7 +32,7 @@ function postHref(mention: Mention) {
     <ul class="divide-y divide-border border-t border-border">
       <li v-for="mention in voice.mentions" :key="mention.postId">
         <SideRow>
-          <h3 class="font-mono text-base font-medium leading-snug">
+          <h3 class="font-mono text-lg font-medium leading-snug">
             <a
               :href="postHref(mention)"
               class="rounded text-fg transition-colors hover:text-accent focus-ring"
@@ -50,7 +50,7 @@ function postHref(mention: Mention) {
           <template v-if="mention.quotes.length" #content>
             <div class="flex min-w-0 flex-col gap-6">
               <Island
-                :of="MentionQuotes"
+                :of="Conversation"
                 v-if="mention.quotes.some(isHeard)"
                 :quotes="mention.quotes.filter(isHeard)"
                 :film="{ title: film.title, posterPath: film.posterPath }"
@@ -61,7 +61,7 @@ function postHref(mention: Mention) {
                 <blockquote
                   v-if="!isHeard(quote)"
                   :lang="voice.language"
-                  class="max-w-prose text-pretty font-sans text-lg leading-snug text-fg"
+                  class="max-w-prose text-pretty font-sans text-lg leading-normal text-fg md:text-xl"
                 >
                   “{{ mainText(quote.lines) }}”
                 </blockquote>

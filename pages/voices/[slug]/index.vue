@@ -5,16 +5,14 @@ import MediaCollection from "@/components/media/MediaCollection.vue";
 import ButtonLink from "@/components/ui/ButtonLink.vue";
 import ChipGroup from "@/components/ui/ChipGroup.vue";
 import EmptyState from "@/components/ui/EmptyState.vue";
-import PageTitle from "@/components/ui/PageTitle.vue";
 import SectionTitle from "@/components/ui/SectionTitle.vue";
 import EpisodeRow from "@/components/voices/EpisodeRow.vue";
 import GuestGrid from "@/components/voices/GuestGrid.vue";
 import MadeFilms from "@/components/voices/MadeFilms.vue";
 import MentionCard from "@/components/voices/MentionCard.vue";
-import OpinionReel from "@/islands/OpinionReel.vue";
-import { Island } from "@/pages-runtime/Island";
-import PersonList from "@/components/voices/PersonList.vue";
 import PostTitles from "@/components/voices/PostTitles.vue";
+import VoiceHeader from "@/components/voices/VoiceHeader.vue";
+import VoiceOpening from "@/components/voices/VoiceOpening.vue";
 import VoicePager from "@/components/voices/VoicePager.vue";
 import { slugify } from "@/shared/slug";
 import { countText, type PostFilter } from "@/shared/voices";
@@ -46,6 +44,14 @@ const progressText = computed(() => {
   return props.progress ? `${props.progress.seenCount} of ${titles} seen` : titles;
 });
 
+const header = computed(() => ({
+  name: props.voice.name,
+  about: props.voice.about,
+  progress: progressText.value,
+  origin: origin.value,
+  hosts: props.hosts,
+}));
+
 const filters = computed(() => {
   if (!isShow.value) return [];
   const { quotedCount, progress } = props;
@@ -72,82 +78,69 @@ const filters = computed(() => {
 </script>
 
 <template>
-  <main class="page-shell font-mono">
-    <header class="flex flex-col gap-1.5 sm:gap-2">
-      <PageTitle>{{ voice.name }}</PageTitle>
-      <p class="max-w-prose font-sans text-sm leading-relaxed text-fg-muted text-pretty">
-        {{ voice.about }}
-      </p>
-      <p class="flex flex-wrap gap-x-3 gap-y-1 text-xs text-fg-subtle">
-        <span>{{ progressText }}</span>
-        <a :href="origin.href" class="quiet-link rounded underline underline-offset-2">
-          {{ origin.label }}
-        </a>
-      </p>
-      <PersonList v-if="hosts.length" :people="hosts" label="hosts" class="mt-1" />
-    </header>
+  <main class="flex-1">
+    <VoiceOpening v-if="opinions.length" :opinions="opinions">
+      <VoiceHeader v-bind="header" />
+    </VoiceOpening>
 
-    <section v-if="opinions.length" class="flex flex-col gap-4">
-      <SectionTitle>what they say</SectionTitle>
-      <div class="[container-type:inline-size] overflow-hidden rounded-xl">
-        <Island :of="OpinionReel" :opinions="opinions" />
-      </div>
-    </section>
+    <div class="page-shell font-mono">
+      <VoiceHeader v-if="!opinions.length" v-bind="header" />
 
-    <MadeFilms v-if="made.length" :titles="made" />
+      <MadeFilms v-if="made.length" :titles="made" />
 
-    <GuestGrid v-if="guests.length" :guests="guests" />
+      <GuestGrid v-if="guests.length" :guests="guests" />
 
-    <section v-if="isShow" class="flex flex-col gap-4">
-      <div class="flex flex-wrap items-center justify-between gap-x-6 gap-y-2">
-        <SectionTitle>episodes</SectionTitle>
-        <ChipGroup
-          v-if="filters.length"
-          :model-value="filter"
-          label="episodes"
-          :options="filters"
-          class="-mx-2.5 flex-wrap"
-        />
-      </div>
-
-      <EmptyState
-        v-if="posts.length === 0"
-        icon="i-lucide:list-filter"
-        title="no episode yet whose titles you have all seen"
-      >
-        <template #actions>
-          <ButtonLink :href="pageHref('all', 1)">show all episodes</ButtonLink>
-        </template>
-      </EmptyState>
-
-      <MediaCollection v-else-if="oneGrid" layout="grid">
-        <template v-for="post in posts" :key="post.id">
-          <MentionCard
-            v-for="mention in post.titles"
-            :key="mention.mediaId"
-            :post="post"
-            :mention="mention"
-            captioned
+      <section v-if="isShow" class="flex flex-col gap-4">
+        <div class="flex flex-wrap items-center justify-between gap-x-6 gap-y-2">
+          <SectionTitle>episodes</SectionTitle>
+          <ChipGroup
+            v-if="filters.length"
+            :model-value="filter"
+            label="episodes"
+            :options="filters"
+            class="-mx-2.5 flex-wrap"
           />
-        </template>
-      </MediaCollection>
+        </div>
 
-      <ul v-else class="flex flex-col divide-y divide-border border-y border-border">
-        <li v-for="post in posts" :key="post.id">
-          <EpisodeRow :voice-slug="voice.slug" :post="post" />
-        </li>
-      </ul>
-    </section>
+        <EmptyState
+          v-if="posts.length === 0"
+          icon="i-lucide:list-filter"
+          title="no episode yet whose titles you have all seen"
+        >
+          <template #actions>
+            <ButtonLink :href="pageHref('all', 1)">show all episodes</ButtonLink>
+          </template>
+        </EmptyState>
 
-    <template v-else>
-      <PostTitles v-for="post in posts" :key="post.id" :post="post" />
-    </template>
+        <MediaCollection v-else-if="oneGrid" layout="grid">
+          <template v-for="post in posts" :key="post.id">
+            <MentionCard
+              v-for="mention in post.titles"
+              :key="mention.mediaId"
+              :post="post"
+              :mention="mention"
+              captioned
+            />
+          </template>
+        </MediaCollection>
 
-    <VoicePager
-      v-if="pageCount > 1"
-      :page="page"
-      :page-count="pageCount"
-      :href="(target) => pageHref(filter, target)"
-    />
+        <ul v-else class="flex flex-col divide-y divide-border border-y border-border">
+          <li v-for="post in posts" :key="post.id">
+            <EpisodeRow :voice-slug="voice.slug" :post="post" />
+          </li>
+        </ul>
+      </section>
+
+      <template v-else>
+        <PostTitles v-for="post in posts" :key="post.id" :post="post" />
+      </template>
+
+      <VoicePager
+        v-if="pageCount > 1"
+        :page="page"
+        :page-count="pageCount"
+        :href="(target) => pageHref(filter, target)"
+      />
+    </div>
   </main>
 </template>

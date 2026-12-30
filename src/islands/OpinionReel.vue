@@ -7,7 +7,11 @@ import OpinionScene from "@/components/voices/OpinionScene.vue";
 import ReelStrip from "@/components/voices/ReelStrip.vue";
 
 /** Films on one screen, one at a time, with what was said about each as its subtitles. */
-const props = defineProps<{ opinions: readonly Opinion[] }>();
+const props = defineProps<{
+  opinions: readonly Opinion[];
+  /** On the page of the voice itself, which need not name it again. */
+  oneVoice?: boolean;
+}>();
 
 const index = ref(0);
 const opinion = computed(() => props.opinions[index.value]);
@@ -55,6 +59,7 @@ async function playNext() {
       class="scene"
       :opinion="opinion"
       :next-film="nextFilm"
+      :one-voice="oneVoice"
       @next="playNext"
     />
 
@@ -69,16 +74,17 @@ async function playNext() {
 </template>
 
 <style scoped>
-/* The page sets --reel-height, and is the container that --edge measures. */
+/* The page sets the --reel values, and is the container that --edge measures. */
 .reel {
   --edge: max(clamp(1rem, 3cqi, 1.5rem), calc((100cqi - 72rem) / 2 + 1.5rem));
 
   position: relative;
   isolation: isolate;
   display: grid;
+  grid-area: var(--reel-area, auto);
   grid-template-columns: minmax(0, 1fr);
-  grid-template-rows: minmax(0, 1fr) auto;
-  gap: 2rem;
+  grid-template-rows: var(--reel-rows, minmax(0, 1fr) auto);
+  row-gap: 2rem;
   min-block-size: var(--reel-height, 34rem);
   overflow: hidden;
   background: var(--bg);
@@ -111,12 +117,15 @@ async function playNext() {
   opacity: 0;
 }
 
+/* Both count from the last row, since a page may have a row of its own above. */
 .scene {
+  grid-row: -3;
   align-self: end;
-  padding: 8rem var(--edge) 0;
+  padding: var(--scene-start, 8rem) var(--edge) 0;
 }
 
 .strip {
+  grid-row: -2;
   padding: 0 var(--edge) 1.5rem;
 }
 

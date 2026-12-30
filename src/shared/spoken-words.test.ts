@@ -1,5 +1,13 @@
 import { describe, expect, it } from "vite-plus/test";
-import { lastStarted, loudnessAt, mainText, openingOf, phrasesOf, rowsOf } from "./spoken-words";
+import {
+  lastStarted,
+  loudnessAt,
+  mainText,
+  openingOf,
+  phrasesOf,
+  rowsOf,
+  turnsOf,
+} from "./spoken-words";
 
 /** A line whose words start one second apart. */
 function line(text: string) {
@@ -48,6 +56,23 @@ describe("phrasesOf", () => {
 
     expect(phrases.map((phrase) => phrase.line)).toEqual([0, 1]);
     expect(phrases[1].starts).toEqual([0, 1, 2, 3, 4, 5, 6, 7]);
+  });
+});
+
+describe("turnsOf", () => {
+  it("joins what one person says in a row, and starts again when someone else talks", () => {
+    const lines = [
+      { speaker: "Niko", text: "Look at that.", starts: [0, 1, 2] },
+      { speaker: "Niko", text: "Wow.", starts: [3] },
+      { speaker: "Wren", text: "How?", starts: [4] },
+      { speaker: "Niko", text: "Miniatures.", starts: [5] },
+    ];
+
+    expect(turnsOf(lines, (line) => line.speaker)).toEqual([
+      { line: lines[0], words: ["Look", "at", "that.", "Wow."], starts: [0, 1, 2, 3] },
+      { line: lines[2], words: ["How?"], starts: [4] },
+      { line: lines[3], words: ["Miniatures."], starts: [5] },
+    ]);
   });
 });
 
