@@ -15,12 +15,11 @@ const props = defineProps<{
 const nameOf = (line: SpokenLine) => line.speaker?.name ?? "";
 
 const faces = computed(() => {
-  const lit = props.spokenLine ? [props.spokenLine] : props.lines.filter((line) => line.main);
-  const litNames = new Set(lit.map(nameOf));
+  const litName = nameOf(props.spokenLine ?? props.lines[0]);
   const speakers = new Map(props.lines.map((line) => [nameOf(line), line.speaker]));
-  return [...speakers].map(([name, speaker]) => ({ name, speaker, isLit: litNames.has(name) }));
+  return [...speakers].map(([name, speaker]) => ({ name, speaker, isLit: name === litName }));
 });
-const litFaces = computed(() => faces.value.filter((face) => face.isLit));
+const litFace = computed(() => faces.value.find((face) => face.isLit));
 </script>
 
 <template>
@@ -36,7 +35,7 @@ const litFaces = computed(() => faces.value.filter((face) => face.isLit));
     </div>
 
     <div class="names">
-      <SpeakerName v-for="face in litFaces" :key="face.name" :speaker="face.speaker" />
+      <SpeakerName v-if="litFace" :key="litFace.name" :speaker="litFace.speaker" />
     </div>
   </div>
 </template>

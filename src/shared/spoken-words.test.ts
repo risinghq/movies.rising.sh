@@ -127,6 +127,8 @@ describe("mainText", () => {
       { main: false, text: "¿Y esta?" },
       { main: true, text: "Es la mejor." },
       { main: true, text: "De largo." },
+      { main: false, text: "¿Seguro?" },
+      { main: true, text: "Seguro." },
     ];
 
     expect(mainText(lines)).toBe("Es la mejor. De largo.");
