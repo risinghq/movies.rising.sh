@@ -46,6 +46,11 @@ const credit = computed(() => creditLine(props.craft.people));
   min-block-size: 0;
 }
 
+/* The still fades out itself: a shade over it leaves a bright line at the rounded corners. */
+.still {
+  mask-image: linear-gradient(to top, transparent, rgb(0 0 0 / 0.15) 35%, black 85%);
+}
+
 .words {
   z-index: 1;
   display: flex;
@@ -53,12 +58,6 @@ const credit = computed(() => creditLine(props.craft.people));
   justify-content: flex-end;
   gap: 0.25rem;
   padding: 1rem;
-  background: linear-gradient(
-    to top,
-    var(--bg),
-    oklch(from var(--bg) l c h / 0.85) 35%,
-    transparent 85%
-  );
   overflow-wrap: anywhere;
 }
 
