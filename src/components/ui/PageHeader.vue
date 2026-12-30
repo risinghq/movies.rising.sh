@@ -13,7 +13,7 @@ defineSlots<{
     <PageTitle>{{ title }}</PageTitle>
     <p
       v-if="$slots.default"
-      class="max-w-[36rem] text-pretty font-mono text-xs leading-relaxed text-fg-muted sm:text-[0.8125rem]"
+      class="max-w-[36rem] text-pretty font-mono text-sm leading-relaxed text-fg-muted"
     >
       <slot />
     </p>

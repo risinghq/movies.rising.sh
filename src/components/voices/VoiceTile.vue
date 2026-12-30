@@ -84,7 +84,7 @@ const counts = computed(() => {
 .about {
   margin-block-start: 0.5rem;
   color: var(--fg-muted);
-  font-size: 0.9375rem;
+  font-size: 0.875rem;
   line-height: 1.5;
   text-wrap: pretty;
 }

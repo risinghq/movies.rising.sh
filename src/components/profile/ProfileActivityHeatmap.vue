@@ -156,7 +156,7 @@ function utcWeekday(date: string): number {
 .summary {
   margin-block-start: 0.75rem;
   color: var(--fg-muted);
-  font-size: 0.8125rem;
+  font-size: 0.875rem;
 }
 
 @container (width < 40rem) {

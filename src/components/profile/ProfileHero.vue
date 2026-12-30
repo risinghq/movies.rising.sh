@@ -104,7 +104,7 @@ const facts = computed(() => {
 .handle {
   margin-block: 0.5rem 1rem;
   color: var(--fg-muted);
-  font-size: 0.8125rem;
+  font-size: 0.875rem;
   overflow-wrap: anywhere;
 }
 

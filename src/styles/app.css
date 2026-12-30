@@ -99,7 +99,7 @@ input[type="search"]::-webkit-search-results-decoration {
   background-repeat: no-repeat;
   color: var(--fg);
   font-family: inherit;
-  font-size: 0.8125rem;
+  font-size: 0.875rem;
   font-weight: 500;
   cursor: pointer;
 }
@@ -137,7 +137,7 @@ input[type="search"]::-webkit-search-results-decoration {
   background: var(--bg-muted);
   color: var(--fg);
   font-family: inherit;
-  font-size: 0.8125rem;
+  font-size: 0.875rem;
 }
 
 .number::-webkit-inner-spin-button,
@@ -203,7 +203,7 @@ input[type="search"]::-webkit-search-results-decoration {
   background: none;
   color: var(--fg-muted);
   font-family: inherit;
-  font-size: 0.8125rem;
+  font-size: 0.875rem;
   font-variant-numeric: tabular-nums;
   scroll-snap-align: start;
   cursor: pointer;

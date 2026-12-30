@@ -19,7 +19,6 @@ export type PanelState = {
 export type PanelEvent =
   | { type: "log" }
   | { type: "setStatus"; status: LibraryStatus }
-  | { type: "writeNote" }
   | { type: "remove" };
 
 type PanelConfirm = { question: string; yes: string; danger: boolean };
@@ -150,11 +149,7 @@ function quietActions(s: PanelState): PanelAction[] {
     event: { type: "remove" },
     confirm: { question: removeQuestion(s), yes: "yes, remove", danger: true },
   };
-  const writeNote: PanelAction = {
-    label: s.hasNote ? "edit note" : "add a note",
-    event: { type: "writeNote" },
-  };
-  return [...stepActions(s), writeNote, remove];
+  return [...stepActions(s), remove];
 }
 
 export function trackingPanelView(s: PanelState, now = new Date()): PanelView {

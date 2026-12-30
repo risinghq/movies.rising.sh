@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, nextTick, ref } from "vue";
+import { computed } from "vue";
 import { Button } from "@risinghq/ui/vapor/button";
 import type { LibraryStatus } from "@/shared/library-status";
 import type { EpisodeRef } from "@/shared/tracking";
@@ -34,20 +34,9 @@ const emit = defineEmits<{
   remove: [];
 }>();
 
-const panel = ref<HTMLElement | null>(null);
-const isWriting = ref(false);
-
-/** The action that opened the box takes the focus back. */
-async function closeNote() {
-  isWriting.value = false;
-  await nextTick();
-  panel.value?.querySelector<HTMLElement>("[data-action$=note]")?.focus();
-}
-
 function send(event: PanelEvent) {
   if (event.type === "setStatus") emit("setStatus", event.status);
   else if (event.type === "log") emit("log");
-  else if (event.type === "writeNote") isWriting.value = true;
   else emit("remove");
 }
 
@@ -63,7 +52,7 @@ const quietActions = computed<QuietAction[]>(() =>
 </script>
 
 <template>
-  <section ref="panel" aria-label="you and this title" class="flex flex-col gap-2.5 font-mono">
+  <section aria-label="you and this title" class="flex flex-col gap-2.5 font-mono">
     <p v-if="view.stateLine" class="text-sm text-fg" aria-live="polite">
       {{ view.stateLine }}
     </p>
@@ -97,19 +86,9 @@ const quietActions = computed<QuietAction[]>(() =>
       />
     </div>
 
-    <TitleNote v-if="isWriting" :note="note" :save="saveNote" @close="closeNote" />
-    <p
-      v-else-if="note"
-      class="max-w-prose whitespace-pre-line text-sm text-fg-muted [overflow-wrap:anywhere]"
-    >
-      {{ note }}
-    </p>
-
-    <QuietActions
-      v-if="tracked && !isWriting"
-      class="text-xs"
-      :actions="quietActions"
-      :busy="busy"
-    />
+    <template v-if="tracked">
+      <TitleNote :note="note" :save="saveNote" />
+      <QuietActions class="text-xs" :actions="quietActions" :busy="busy" />
+    </template>
   </section>
 </template>

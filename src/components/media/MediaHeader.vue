@@ -38,10 +38,10 @@ const meta = computed(() =>
 
     <div class="flex flex-col gap-1.5 sm:gap-2 min-w-0 self-end sm:self-start">
       <PageTitle>{{ media.title }}</PageTitle>
-      <p v-if="meta.length" class="font-mono text-xs sm:text-[0.8125rem] text-fg-muted">
+      <p v-if="meta.length" class="font-mono text-sm text-fg-muted">
         {{ meta.join(" · ") }}
       </p>
-      <p v-if="media.tagline" class="font-mono text-[0.8125rem] sm:text-sm italic">
+      <p v-if="media.tagline" class="font-mono text-sm italic">
         {{ media.tagline }}
       </p>
     </div>
@@ -62,7 +62,7 @@ const meta = computed(() =>
       <nav
         aria-label="title navigation"
         data-tabs
-        class="flex max-w-full gap-4 sm:gap-6 -mb-px overflow-x-auto font-mono text-[0.8125rem] sm:text-[0.9375rem] media-nav"
+        class="flex max-w-full gap-4 sm:gap-6 -mb-px overflow-x-auto font-mono text-sm media-nav"
       >
         <a
           v-for="tab in MEDIA_PAGES"

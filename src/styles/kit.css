@@ -22,7 +22,7 @@
   --control-shadow: 0 0 #0000;
   --button-padding: 0.875rem;
   --label-font: var(--font-mono);
-  --label-size: 0.8125rem;
+  --label-size: 0.875rem;
 }
 
 @media (min-width: 40rem) {

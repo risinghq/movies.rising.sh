@@ -47,7 +47,7 @@ defineProps<{ guests: readonly FrequentGuest[] }>();
 .name {
   overflow: hidden;
   margin-block-start: 0.5rem;
-  font-size: 0.8125rem;
+  font-size: 0.875rem;
   line-height: 1.4;
   text-overflow: ellipsis;
   white-space: nowrap;

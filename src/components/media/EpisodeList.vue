@@ -71,7 +71,7 @@ onMounted(ensureLoaded);
 <template>
   <div
     v-if="seasons.length === 0"
-    class="rounded-lg border border-dashed border-border px-4 py-6 text-[0.8125rem] font-mono text-fg-subtle"
+    class="rounded-lg border border-dashed border-border px-4 py-6 text-sm font-mono text-fg-subtle"
   >
     episodes are still loading, check back in a moment
   </div>
@@ -88,7 +88,7 @@ onMounted(ensureLoaded);
       :aria-label="picked === null ? undefined : seasonName(picked)"
       class="overflow-hidden rounded-lg border border-border bg-bg-subtle text-sm"
     >
-      <p v-if="failed" class="px-3.5 sm:px-4 py-3.5 text-[0.8125rem] text-fg-muted">
+      <p v-if="failed" class="px-3.5 sm:px-4 py-3.5 text-sm text-fg-muted">
         episodes failed to load.
         <button
           type="button"
@@ -98,11 +98,7 @@ onMounted(ensureLoaded);
           try again
         </button>
       </p>
-      <p
-        v-else-if="!rows"
-        class="px-3.5 sm:px-4 py-3.5 text-[0.8125rem] text-fg-subtle"
-        aria-live="polite"
-      >
+      <p v-else-if="!rows" class="px-3.5 sm:px-4 py-3.5 text-sm text-fg-subtle" aria-live="polite">
         loading episodes…
       </p>
       <ul v-else>

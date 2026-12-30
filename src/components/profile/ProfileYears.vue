@@ -93,7 +93,7 @@ const pathOf = (year: number) => `/u/${props.username}/${year}`;
 
 .locked {
   color: var(--fg-subtle);
-  font-size: 0.8125rem;
+  font-size: 0.875rem;
 }
 
 @container (width >= 40rem) {

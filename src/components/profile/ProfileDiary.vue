@@ -58,7 +58,7 @@ function factOf({ finished, lastDay, mediaType, watchCount }: DiaryEntry) {
 
 .name {
   font-family: var(--font-mono, monospace);
-  font-size: 0.9375rem;
+  font-size: 0.875rem;
   font-weight: 500;
 }
 

@@ -161,6 +161,6 @@ onMounted(() => {
   border: 1px solid oklch(1 0 0 / 0.35);
   border-radius: 0.375rem;
   padding: 0.5rem 1.25rem;
-  font-size: 0.8125rem;
+  font-size: 0.875rem;
 }
 </style>

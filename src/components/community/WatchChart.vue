@@ -26,7 +26,7 @@ const lastDay = computed(() => props.timeline.days.at(-1)?.date.slice(5));
         :title="`${day.date} · ${watchesText(day.watches)}`"
       />
     </div>
-    <div class="flex justify-between text-[0.6875rem] text-fg-subtle tabular-nums">
+    <div class="flex justify-between text-xs text-fg-subtle tabular-nums">
       <span>{{ firstDay }}</span>
       <span>{{ lastDay }}</span>
     </div>
