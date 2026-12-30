@@ -11,6 +11,7 @@ export type Phrase = {
 };
 
 type TimedLine = { text: string; starts: readonly number[] };
+type SpokenBy = TimedLine & { speaker: { name: string } | null };
 
 // In letters. A remark that fits one row takes one. Anything longer is set in two rows,
 // phrase after phrase, so the words keep one shape for as long as someone talks.
@@ -172,10 +173,20 @@ export function isHeard<Quote extends { clip: unknown }>(
   return quote.clip !== null;
 }
 
-/** The quoted part of what is said. It stands alone, so it opens with a capital. */
+/** What the first person says before someone else talks, which is where a clip starts. */
+export function firstWords(lines: readonly SpokenBy[]): string {
+  return turnsOf(lines, (line) => line.speaker?.name)[0].words.join(" ");
+}
+
+/**
+ * The quoted part of what is said, up to where someone cuts in: words said a minute apart
+ * must not read as one sentence. It stands alone, so it opens with a capital.
+ */
 export function mainText(lines: readonly { main: boolean; text: string }[]): string {
+  const start = lines.findIndex((line) => line.main);
+  const end = lines.findIndex((line, index) => index > start && !line.main);
   const quoted = lines
-    .filter((line) => line.main)
+    .slice(start, end === -1 ? undefined : end)
     .map((line) => line.text)
     .join(" ");
   return quoted.charAt(0).toUpperCase() + quoted.slice(1);
