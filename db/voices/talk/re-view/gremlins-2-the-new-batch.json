@@ -4,44 +4,80 @@
   "quotes": [
     {
       "title": "movie:928",
-      "context": "The cable station inside Clamp's tower.",
-      "clip": "satire",
-      "startsAtSeconds": 600,
-      "loudness": "649668687877999977776755865488586776799333310498674233126878899989876786873458968996758789887421078863268986798798737875887762032006886993498888979976472555689789743333193986789675",
+      "context": "How Gremlins 2 turns a futuristic TV mall into nonstop gags",
+      "clip": "gremlins-2-the-new-batch-talk-1",
+      "startsAtSeconds": 579,
+      "loudness": "6766777677698868678767498889996747887899988665585675779999877868989777466865767757777446423989876559687875788658875489765786541227988967834377847647654433798999968898888689986745877645787233777987989887977555873727776679887667574475537757667659933221008866411301677799998987667687445797899665887988741104887335899669889975777769777302300588699448989897997737455567987984332319498488989988688567884984778666676687678759797977837777879599998987899998444220079898988878786689787989858775756468520058146979897876684478777777647763434848756553218986854776763675656966747821111000374898346531112698767974873000000087240756676758767733655574886563754585979886864",
       "lines": [
         {
           "host": "jay-bauman",
-          "text": "The first few floors are like a mall, and then there's like a cable TV station up top. And at the time the movie was made,",
+          "text": "There's a little sequence that takes place at a frozen yogurt stand. The health nut lady. Yeah, and just the idea of smart technology, which I don't even know if it's satire. That was just ahead of its time. He predicted the future.",
           "starts": [
-            0.02, 0.11, 0.46, 0.57, 0.91, 0.97, 1.1, 1.16, 1.66, 1.78, 1.9,
-            2.08, 2.22, 2.28, 2.66, 3.0, 3.49, 3.62, 5.62, 5.77, 5.83, 5.9,
-            6.08, 6.15, 6.35, 6.49
+            0.38, 0.55, 0.7, 0.98, 1.4, 1.5, 1.7, 1.95, 2.16, 2.22, 2.61, 3.6,
+            4.56, 4.63, 4.88, 5.14, 5.42, 6.25, 6.39, 6.53, 6.62, 6.83, 7.13,
+            7.51, 8.33, 9.28, 9.38, 9.47, 9.57, 9.63, 9.73, 9.82, 10.27, 10.38,
+            10.5, 10.64, 10.85, 10.91, 11.06, 11.46, 11.53, 11.96, 12.04
+          ]
+        },
+        {
+          "host": null,
+          "text": "Yeah.",
+          "starts": [12.92]
+        },
+        {
+          "host": "mike-stoklasa",
+          "text": "The Archery Channel.",
+          "starts": [14.01, 14.14, 14.59]
+        },
+        {
+          "host": "jay-bauman",
+          "text": "Well, that's the other thing too: Clamp, in the same building with all these... The first few floors are like a mall, and then there's a cable TV station up top.",
+          "starts": [
+            15.44, 15.54, 15.71, 15.78, 15.93, 16.18, 18.35, 19.25, 19.43,
+            19.49, 19.75, 20.09, 20.22, 20.35, 20.64, 20.73, 21.08, 21.19,
+            21.53, 21.59, 21.72, 21.78, 22.28, 22.4, 22.52, 22.84, 22.9, 23.28,
+            23.62, 24.11, 24.24
           ]
         },
         {
           "host": "jay-bauman",
           "main": true,
-          "text": "it was like laughable that there would be all these different channels for all these very specific things. But that's not satire anymore. That's just what exists.",
+          "text": "And at the time the movie was made, it was laughable that there would be all these different channels for all these very specific things. But that's not satire anymore. That's just what exists.",
           "starts": [
-            6.93, 7.0, 7.17, 7.72, 8.41, 8.56, 8.66, 8.78, 8.91, 9.02, 9.74,
-            10.26, 10.77, 10.92, 10.98, 11.19, 11.43, 11.99, 13.15, 13.21,
-            13.48, 13.82, 14.43, 14.86, 15.05, 15.68, 15.88
+            26.24, 26.39, 26.45, 26.52, 26.7, 26.77, 26.97, 27.11, 27.55, 27.62,
+            28.34, 29.03, 29.18, 29.28, 29.4, 29.53, 29.64, 30.36, 30.88, 31.39,
+            31.54, 31.6, 31.81, 32.05, 32.61, 33.77, 33.83, 34.1, 34.44, 35.05,
+            35.48, 35.67, 36.3, 36.5
           ]
-        }
-      ]
-    },
-    {
-      "title": "movie:928",
-      "clip": "gag",
-      "startsAtSeconds": 633,
-      "loudness": "8998974887785787677986767842112110285899647651223499878984894101100078452776776778867853656374886662754484879786875",
-      "lines": [
+        },
         {
           "host": "mike-stoklasa",
-          "text": "One of the big scenes is the introduction of the genetics lab.",
+          "text": "But those are some great gags on the Archery Channel. A guy comes out. He's dressed like Robin Hood for no reason. He snaps his bow.",
           "starts": [
-            0.02, 0.22, 0.28, 0.34, 0.59, 1.04, 1.31, 1.65, 2.27, 2.42, 3.59,
-            4.22
+            38.09, 38.92, 39.11, 39.17, 39.38, 39.65, 40.04, 40.11, 40.23,
+            40.54, 40.91, 40.97, 41.16, 41.38, 41.52, 41.66, 41.89, 42.04,
+            42.37, 42.55, 42.66, 42.77, 43.51, 43.65, 44.17, 44.29
+          ]
+        },
+        {
+          "host": "jay-bauman",
+          "text": "Well, that's all those little details, all those little Joe Dante, like just quick",
+          "starts": [
+            45.55, 45.71, 45.92, 46.05, 46.24, 46.42, 47.0, 47.1, 47.28, 47.46,
+            47.65, 48.39, 48.59, 48.78
+          ]
+        },
+        {
+          "host": null,
+          "text": "Quick visual gags. There's",
+          "starts": [49.39, 50.02, 50.45, 50.89]
+        },
+        {
+          "host": "mike-stoklasa",
+          "text": "So many gags. The one of the big scenes is the introduction of the genetics lab. Oh, and that's like...",
+          "starts": [
+            51.07, 51.55, 52.12, 52.88, 54.0, 54.2, 54.26, 54.32, 54.57, 55.02,
+            55.29, 55.63, 56.25, 56.4, 57.57, 58.2, 58.96, 59.34, 59.49, 59.8
           ]
         },
         {
@@ -49,131 +85,113 @@
           "main": true,
           "text": "I wouldn't say gag a minute, Jay. I'd say gag every five seconds.",
           "starts": [
-            7.55, 7.65, 7.88, 8.03, 8.33, 8.39, 8.72, 8.98, 9.14, 9.3, 9.67,
-            9.88, 10.19
+            61.53, 61.63, 61.86, 62.01, 62.31, 62.37, 62.7, 62.96, 63.12, 63.28,
+            63.65, 63.86, 64.17
           ]
         }
       ]
     },
     {
       "title": "movie:928",
-      "context": "Daniel Clamp, who owns the tower.",
-      "clip": "clamp",
-      "startsAtSeconds": 1064,
-      "loudness": "98797987875938987656598896777467698875436422489875677969897874778777566665688776412089979968767998553685256778998999889696977487787887586885655859453",
-      "lines": [
-        {
-          "host": "jay-bauman",
-          "text": "On paper, in script form, is clearly meant to be an antagonist. But then they cast John Glover, who was recently seen in Shazam.",
-          "starts": [
-            0.02, 0.19, 0.72, 0.92, 1.26, 1.83, 2.03, 2.35, 2.57, 2.65, 3.0,
-            3.11, 4.47, 4.58, 5.11, 5.2, 5.45, 5.66, 6.18, 6.27, 6.44, 6.82,
-            7.21, 7.33
-          ]
-        },
-        {
-          "host": "jay-bauman",
-          "main": true,
-          "text": "And he just has this like boyish, like excited about everything, that gives the character a different kind of dimension.",
-          "starts": [
-            8.39, 8.52, 8.59, 8.78, 8.94, 9.13, 9.43, 10.16, 10.69, 11.2, 11.42,
-            11.79, 12.23, 12.42, 12.5, 12.94, 13.0, 13.45, 13.57, 13.66
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:928",
-      "context": "The gremlins take over a bar in the first film.",
-      "clip": "barscene",
-      "startsAtSeconds": 1529,
-      "loudness": "7687858774748863885763000488767466772339855543768988898996685301",
-      "lines": [
-        {
-          "host": "jay-bauman",
-          "text": "The sequel to me, when I first saw it, it felt like",
-          "starts": [
-            0.02, 0.11, 0.49, 0.62, 0.75, 0.86, 0.92, 1.14, 1.36, 1.45, 1.57,
-            1.86
-          ]
-        },
-        {
-          "host": "jay-bauman",
-          "main": true,
-          "text": "an elaboration of that bar scene where it's like, \"Oh, that's just the whole movie.\"",
-          "starts": [
-            2.56, 2.66, 3.27, 3.42, 3.87, 4.11, 4.59, 4.67, 4.75, 4.85, 4.94,
-            5.11, 5.23, 5.31, 5.46
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:928",
-      "clip": "filmbreak",
-      "startsAtSeconds": 1803,
-      "loudness": "7798888599876777986400008899887887973545868778869876557666416611011659998769997879968789754477477775001056888988547987856665540000000",
-      "lines": [
-        {
-          "host": "jay-bauman",
-          "text": "I remember vividly that moment in the film where the film breaks and people in the theater being like, \"Oh, fuck.\" He pulled a joke on the audience,",
-          "starts": [
-            0.02, 0.13, 0.7, 1.29, 1.53, 2.39, 2.51, 2.57, 2.86, 2.97, 3.05,
-            3.37, 3.96, 4.15, 4.49, 4.64, 4.72, 5.06, 5.22, 5.38, 5.85, 6.71,
-            6.82, 7.11, 7.98, 8.35, 8.51, 8.64
-          ]
-        },
-        {
-          "host": "jay-bauman",
-          "main": true,
-          "text": "and that's something that you can't get away with very often in movies.",
-          "starts": [
-            9.2, 9.29, 9.43, 9.81, 10.4, 10.49, 10.72, 10.82, 11.04, 11.51,
-            11.74, 12.03, 12.14
-          ]
-        }
-      ]
-    },
-    {
-      "title": "movie:928",
-      "clip": "newyorkers",
-      "startsAtSeconds": 2491,
-      "loudness": "9998883496787963324697958737828976868886128699788861167897865300279799887779497398534",
+      "context": "Clamp's boyish performance turns him into more than a standard antagonist",
+      "clip": "gremlins-2-the-new-batch-talk-2",
+      "startsAtSeconds": 1050,
+      "loudness": "98951875489978966649775355510054896997788869887798997576668967567547368989975578776664756699758898987557887866664531216765787659865237776442288697887774947877646488887677557678875435411079885566859898874776866655665568765422069878887866899553385355768888999789586696677676877476776655779889688495888622056976788656446554459859986768877845596354231542898798799999643899798710000000000887628973764315585895654646765753552333310",
       "lines": [
         {
           "host": "mike-stoklasa",
           "main": true,
-          "text": "There is a winged lizard monster attacking Dick Miller in broad daylight. And New Yorkers are just... One guy doesn't even look up.",
+          "text": "There's so much to cover in this movie.",
+          "starts": [0.48, 0.65, 1.2, 1.72, 1.8, 2.11, 2.18, 2.39]
+        },
+        {
+          "host": null,
+          "text": "There's",
+          "starts": [3.24]
+        },
+        {
+          "host": "jay-bauman",
+          "text": "too much. That's why we're not going to talk about every specific reference because it's just insane. But as far as we were talking earlier about supporting characters, there's Clamp, of course, who on paper, in script form, is clearly meant to be an antagonist. But then they cast John Glover, who was recently seen in Shazam. And he just has this boyish, excited-about-everything quality that gives the character a different kind of dimension.",
           "starts": [
-            0.02, 0.25, 0.78, 0.93, 1.85, 2.37, 2.83, 3.28, 3.57, 4.18, 4.34,
-            4.64, 5.35, 5.48, 5.56, 5.94, 6.0, 6.48, 6.8, 7.01, 7.22, 7.51, 7.71
+            3.42, 3.6, 4.14, 4.29, 4.4, 4.5, 4.66, 4.72, 4.78, 4.96, 5.09, 5.31,
+            5.81, 6.32, 6.51, 6.64, 7.05, 7.81, 8.83, 8.97, 9.16, 9.37, 9.46,
+            9.52, 9.77, 9.98, 10.17, 10.63, 12.0, 12.18, 12.55, 12.65, 13.26,
+            14.15, 14.32, 14.85, 15.05, 15.39, 15.96, 16.16, 16.48, 16.7, 16.78,
+            17.13, 17.24, 18.6, 18.71, 19.24, 19.33, 19.58, 19.79, 20.31, 20.4,
+            20.57, 20.95, 21.34, 21.46, 22.52, 22.65, 22.72, 22.91, 23.07,
+            23.56, 24.42, 25.27, 26.13, 26.36, 26.55, 26.63, 27.07, 27.13,
+            27.58, 27.7, 27.79
+          ]
+        },
+        {
+          "host": "mike-stoklasa",
+          "text": "I don't think he was meant to be an antagonist. The antagonist in the film is Robert Picardo. Sure, of course, we all know him from Innerspace. He played the cowboy in Innerspace.",
+          "starts": [
+            28.86, 29.12, 29.35, 29.57, 29.7, 30.44, 30.69, 30.78, 30.93, 31.03,
+            32.15, 32.34, 32.92, 32.99, 33.05, 33.32, 33.43, 33.64, 35.31,
+            35.71, 35.94, 36.48, 36.65, 36.81, 37.54, 38.27, 39.0, 39.72, 39.82,
+            39.99, 40.06, 40.71, 41.64
           ]
         }
       ]
     },
     {
       "title": "movie:928",
-      "clip": "standard",
-      "startsAtSeconds": 2235,
-      "loudness": "7888989778686984599878898877688889986657798785858877887965765197204877799899635398666998756977521283889968865396777858744879966878867774775587611212497777576677630",
+      "context": "Why Gremlins 2 feels like an expanded version of the first film's bar scene",
+      "clip": "gremlins-2-the-new-batch-talk-3",
+      "startsAtSeconds": 1492,
+      "loudness": "7947939779610000697896763059689778984100010036878988997300000007986783898889989759898899867311797587887889742945872463699789689998998885868668388877731199887987776657876588666775777673877667765000297888798760022378956567767677675788857347764874877777647574884678667787100089888786767463663686730000007865200799799975597488677873688847789975996897999868583876755443785768786777475876288575300058886756677136975554375898789899678643687887689776576675666778752589410032279987896545677578787958875776546336547777300000799888775778888766886877778589998876886642099889889878987886887488876977268869875456779677674566678621100566579887587889584767775676668547574110079878778767865757878764221777340",
       "lines": [
         {
-          "host": "jay-bauman",
-          "text": "You could do a version of this exact story without all like the meta gags and without going so far with the Looney Tunes stuff, and",
+          "host": "mike-stoklasa",
+          "main": true,
+          "text": "But let's backtrack. As a youth, did you enjoy Gremlins 2? Oh yeah, you're more of an anarchist than me. I'm more of a structure guy. I'm a tear-it-all-down-in-your-sequel, just-make-fun-of-everything kind of person.",
           "starts": [
-            0.02, 0.12, 0.27, 0.41, 0.47, 0.8, 0.9, 1.1, 1.55, 2.06, 2.46, 2.61,
-            2.85, 2.91, 3.19, 3.84, 4.05, 4.31, 4.52, 4.72, 4.9, 5.02, 5.09,
-            5.37, 5.68, 7.04
+            0.02, 0.09, 0.55, 3.06, 3.18, 3.24, 4.61, 4.8, 4.96, 6.33, 6.71,
+            7.09, 7.23, 7.4, 7.59, 7.69, 8.48, 8.58, 9.77, 10.01, 10.27, 10.4,
+            10.58, 10.67, 10.73, 11.83, 12.2, 12.33, 12.86, 13.38, 13.91, 14.44,
+            14.82
           ]
         },
         {
           "host": "jay-bauman",
-          "main": true,
-          "text": "you would have a pretty standard sequel. And I think that's what makes it special and what makes it stand out, is all the extra stuff that went into it.",
+          "text": "No, as a kid, I liked it just because the famous scene in the first Gremlins, when they're partying in the bar, had all sorts of goofy little gags. I loved that scene as a kid more than anything else. It kind of sticks out from the rest of the movie in the original film because the rest of it is so much darker.",
           "starts": [
-            7.16, 7.24, 7.39, 7.79, 7.86, 8.22, 8.94, 9.99, 10.08, 10.17, 10.3,
-            10.5, 10.62, 10.84, 10.93, 11.34, 11.53, 11.71, 11.93, 12.0, 12.29,
-            12.64, 12.9, 13.16, 13.72, 14.75, 15.02, 15.15, 15.26, 15.59
+            15.2, 15.39, 15.5, 15.56, 15.8, 15.9, 16.16, 16.27, 16.41, 17.36,
+            17.43, 17.73, 17.95, 18.03, 18.09, 18.33, 18.82, 18.98, 19.63,
+            20.03, 20.14, 20.21, 20.79, 21.37, 21.49, 21.74, 21.81, 22.11,
+            22.32, 23.04, 23.13, 23.39, 23.6, 23.87, 23.97, 24.03, 24.36, 24.52,
+            24.65, 24.9, 25.06, 25.15, 25.25, 25.31, 25.65, 25.87, 26.02, 26.09,
+            26.33, 26.39, 26.45, 27.2, 27.31, 27.42, 27.69, 27.98, 28.13, 28.2,
+            28.38, 28.44, 28.52, 28.59, 28.71, 28.89
+          ]
+        },
+        {
+          "host": "mike-stoklasa",
+          "text": "See, I like the darker stuff. I like the monster lore.",
+          "starts": [
+            30.7, 30.83, 30.9, 31.06, 31.14, 31.52, 31.98, 32.05, 32.24, 32.32,
+            33.28
+          ]
+        },
+        {
+          "host": "jay-bauman",
+          "text": "Sure, yeah. I mean, I like that stuff too, but the sequel to me, when I first saw it, felt like an elaboration of that bar scene where it's like, oh, that's just the whole movie. Yeah, yeah, yeah. It's just goofy. I didn't necessarily get the meta stuff until I was older. And so I liked the movie as a kid, just as this goofy comedy. And then when I got older, I was like, \"Oh, they're making fun of the merchandising.\" Yeah, yeah, yeah. They're referencing the fact that the rules don't make any sense, which is a great scene in this movie where they're all doing the internet nitpicky thing and picking apart the fact that nothing about the lore of the gremlins makes any sense.",
+          "starts": [
+            33.93, 34.32, 34.54, 34.71, 34.84, 34.92, 35.1, 35.26, 35.5, 35.72,
+            36.71, 36.8, 37.18, 37.31, 37.44, 37.55, 37.61, 37.83, 38.14, 38.26,
+            38.55, 39.25, 39.35, 39.96, 40.11, 40.56, 40.8, 41.28, 41.36, 41.44,
+            41.54, 41.63, 41.8, 41.92, 42.0, 42.15, 42.56, 42.68, 42.81, 43.02,
+            43.15, 43.29, 43.65, 43.78, 44.0, 44.57, 44.81, 44.89, 45.64, 46.68,
+            46.94, 47.0, 47.18, 47.73, 47.86, 48.17, 48.6, 48.84, 48.92, 49.13,
+            49.22, 49.28, 49.5, 49.67, 49.94, 50.1, 50.36, 51.39, 51.52, 51.59,
+            51.68, 51.74, 51.87, 52.13, 52.19, 52.29, 52.44, 52.72, 53.14,
+            53.43, 53.59, 53.68, 53.74, 55.0, 55.15, 55.29, 56.28, 56.7, 57.27,
+            57.34, 57.64, 57.78, 57.86, 58.25, 58.45, 58.72, 59.01, 59.63,
+            59.81, 59.9, 59.96, 60.18, 60.38, 60.47, 60.66, 60.93, 61.05, 61.17,
+            62.33, 62.87, 63.03, 63.48, 63.97, 64.27, 64.39, 64.66, 64.95,
+            65.02, 65.3, 65.91, 66.22, 66.41, 66.48, 66.71, 66.79, 66.86, 67.31,
+            67.54, 67.74
           ]
         }
       ]
