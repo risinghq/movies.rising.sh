@@ -304,12 +304,15 @@ quoted. The main lines are what the quote is about; the rest is what others say
 around them. A line whose speaker is unknown has no host, and the page shows it
 without a name.
 
-`/explore`, the guest's home page and the first page of a hosted show open with
-opinions: a film and what one post said about it, taken in turn from the newest
-posts that hold quotes. [`loadOpinions`](../src/read-models/opinions.ts) picks
-them, and [`OpinionReel`](../src/islands/OpinionReel.vue) shows one at a time on
-a still of the film. The part that lies on the still has `data-ground="dark"`,
-which gives it the dark colours in both themes.
+`/explore`, the guest's home page and the first page of a show that is quoted
+open with opinions: a film and what one post said about it, taken in turn from
+the newest posts that hold quotes.
+[`loadOpinions`](../src/read-models/opinions.ts) picks them, and
+[`OpinionReel`](../src/islands/OpinionReel.vue) shows one at a time on a still
+of the film. On the show's own page
+[`VoiceOpening`](../src/components/voices/VoiceOpening.vue) lays the name of the
+show and its hosts on the same still. The part that lies on the still has
+`data-ground="dark"`, which gives it the dark colours in both themes.
 
 `/explore` then lists the titles that more than one voice came to, each voice as
 a tile with its hosts and newest films, and the guests who came most often.
@@ -341,9 +344,10 @@ file of ours. Clips and our own faces are in the `STORAGE` bucket under
 them. [`useClipPlayer`](../src/composables/useClipPlayer.ts) plays every clip
 through one audio element, so starting one stops the other.
 [`useQuoteSequence`](../src/composables/useQuoteSequence.ts) plays the quotes of
-one film in a row. They play in the order of the talk file, which is chosen by
-hand and need not follow the episode. `QuoteStage` shows the sequence in the
-page, and on a phone it opens `ListeningRoom` over it.
+one film in a row, in the order of the talk file. The talk tab shows them as a
+[`Conversation`](../src/islands/Conversation.vue) to read, where each turn can
+start the clip. The other pages show one quote at a time on a `QuoteStage`. On a
+phone both open `ListeningRoom` over the page.
 
 Each word of a line has the second of the clip at which it starts, so the page
 can colour it as it is said. A clip's `loudness` is a row of digits, one for

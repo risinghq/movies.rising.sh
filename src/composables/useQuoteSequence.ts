@@ -61,6 +61,12 @@ export function useQuoteSequence(quotes: () => readonly HeardQuote[]) {
     playCurrent();
   }
 
+  function playFrom(position: number, startSeconds: number) {
+    endGap();
+    index.value = position;
+    playClip(current.value.clip.src, startSeconds);
+  }
+
   function pause() {
     if (!isBetweenQuotes.value) return pauseClip();
     stop();
@@ -92,6 +98,7 @@ export function useQuoteSequence(quotes: () => readonly HeardQuote[]) {
     isPlaying,
     isSpoken,
     play,
+    playFrom,
     pause,
     stop,
     toggle: () => (isPlaying.value ? pause() : play()),

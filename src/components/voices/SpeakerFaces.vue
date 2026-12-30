@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed } from "vue";
 import type { SpokenLine } from "@/domain/voices/quotes";
+import SpeakerFace from "./SpeakerFace.vue";
 import SpeakerName from "./SpeakerName.vue";
 
 const props = defineProps<{
@@ -24,22 +25,14 @@ const litFaces = computed(() => faces.value.filter((face) => face.isLit));
 
 <template>
   <div class="speakers">
-    <!-- The names link to the same pages. -->
-    <div class="faces" aria-hidden="true">
-      <component
-        :is="face.speaker ? 'a' : 'span'"
+    <div class="faces">
+      <SpeakerFace
         v-for="face in faces"
         :key="face.name"
-        :href="face.speaker?.href"
-        :title="face.speaker?.name"
-        tabindex="-1"
-        class="face"
-        :class="{ lit: face.isLit, speaking: face.isLit && spokenLine }"
-        :style="{ '--loudness': face.isLit && spokenLine ? loudness : 0 }"
-      >
-        <img v-if="face.speaker?.face" :src="face.speaker.face" alt="" width="72" height="72" />
-        <span v-else class="unknown"><span class="i-lucide:user-round size-1/2" /></span>
-      </component>
+        :speaker="face.speaker"
+        :is-lit="face.isLit"
+        :loudness="face.isLit && spokenLine ? loudness : null"
+      />
     </div>
 
     <div class="names">
@@ -71,65 +64,5 @@ const litFaces = computed(() => faces.value.filter((face) => face.isLit));
   min-inline-size: 0;
   font-family: var(--font-mono, monospace);
   line-height: 1.4;
-}
-
-.face {
-  position: relative;
-  isolation: isolate;
-  flex: none;
-  inline-size: var(--face-size, 3rem);
-  block-size: var(--face-size, 3rem);
-  border-radius: 50%;
-}
-
-/* A disc behind the face, so its visible edge gets wider as the voice gets louder. */
-.face::before {
-  position: absolute;
-  z-index: -1;
-  inset: 0;
-  border-radius: 50%;
-  background: var(--accent);
-  content: "";
-  opacity: 0;
-  transform: scale(calc(1.07 + 0.15 * var(--loudness) * var(--loudness)));
-  transition:
-    transform 120ms linear,
-    opacity 150ms ease-out;
-}
-
-.face.speaking::before {
-  opacity: 1;
-}
-
-.face img,
-.unknown {
-  inline-size: 100%;
-  block-size: 100%;
-  border-radius: 50%;
-  object-fit: cover;
-  opacity: 0.45;
-  transition: opacity 150ms ease-out;
-}
-
-.face.lit img,
-.face.lit .unknown {
-  opacity: 1;
-}
-
-.unknown {
-  display: grid;
-  place-items: center;
-  background: var(--bg-elevated);
-  color: var(--fg-muted);
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .face::before {
-    transform: scale(1.09);
-  }
-
-  .face.speaking::before {
-    opacity: calc(0.45 + 0.55 * var(--loudness));
-  }
 }
 </style>

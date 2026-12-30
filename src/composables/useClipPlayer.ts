@@ -49,14 +49,18 @@ function createElement(): HTMLAudioElement {
   return audio;
 }
 
-/** Plays a clip, or goes on with it where it was paused. Call it from a click. */
-export function playClip(src: string) {
+/**
+ * Plays a clip from a second of it, or goes on with it where it was paused. Call it
+ * from a click.
+ */
+export function playClip(src: string, startSeconds?: number) {
   element ??= createElement();
   if (now.src !== src || now.state === "failed") {
     element.src = src;
     now.src = src;
     startsOver = true;
   }
+  if (startSeconds !== undefined) element.currentTime = startSeconds;
   now.state = "loading";
   now.seconds = element.ended ? 0 : element.currentTime;
 

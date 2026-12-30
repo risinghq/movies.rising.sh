@@ -9,7 +9,7 @@ import { pageHead } from "@/shared/head";
 import { tmdbImage } from "@/shared/tmdb-image";
 import type { PostFilter } from "@/shared/voices";
 
-const OPINIONS = 4;
+const OPINIONS = 6;
 
 export type Props = InferProps<typeof loader>;
 

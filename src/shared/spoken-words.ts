@@ -130,6 +130,26 @@ export function phrasesOf(lines: readonly TimedLine[]): Phrase[] {
   return lines.flatMap(linePhrases);
 }
 
+/** What one person says until someone else talks. `line` is the first of its lines. */
+export type Turn<Line> = { line: Line; words: string[]; starts: number[] };
+
+export function turnsOf<Line extends TimedLine>(
+  lines: readonly Line[],
+  speakerOf: (line: Line) => string | undefined,
+): Turn<Line>[] {
+  const turns: Turn<Line>[] = [];
+  for (const line of lines) {
+    const last = turns.at(-1);
+    if (last && speakerOf(last.line) === speakerOf(line)) {
+      last.words.push(...wordsOf(line.text));
+      last.starts.push(...line.starts);
+    } else {
+      turns.push({ line, words: wordsOf(line.text), starts: [...line.starts] });
+    }
+  }
+  return turns;
+}
+
 /** The index of the last start that has come, or -1 before the first. */
 export function lastStarted(starts: readonly number[], seconds: number): number {
   return starts.findLastIndex((start) => start <= seconds + LEAD_SECONDS);
