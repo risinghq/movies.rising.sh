@@ -1,8 +1,7 @@
 <script setup lang="ts">
-import "@risinghq/ui/theme/components.css";
 import { nextTick, ref } from "vue";
 import { Button } from "@risinghq/ui/vapor/button";
-import { Dialog } from "@risinghq/ui/vapor/overlay";
+import { Dialog } from "@risinghq/ui/vapor/dialog";
 import { NOTE_MAX_LENGTH } from "@/shared/tracking";
 
 /** The member's note on a title: one line on the page, and a window to read and
