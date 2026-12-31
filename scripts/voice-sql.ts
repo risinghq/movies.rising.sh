@@ -138,8 +138,7 @@ export function voiceStatements(voice: VoiceSource, now: number): string[] {
   const mentions = voice.posts.flatMap((post, index) => mentionRows(post, posts[index].id));
   const present = voice.posts.map((post) => presentIn(voice, post, talkOf(post)));
   const appearances = present.flatMap((people, index) => appearanceRows(people, posts[index].id));
-  // The posts go from the newest to the oldest, and so do the people in them.
-  const guests = [...new Set(present.flat())].filter((person) => voice.guests.includes(person));
+  const guests = voice.guests.map((guest) => ({ ...personJson(guest), knownFor: guest.knownFor }));
   const quotes = voice.posts.flatMap((post, index) =>
     (talkOf(post)?.quotes ?? ownQuotes(post)).map((quote, position) =>
       quoteRow(quote, posts[index].id, position),
@@ -157,7 +156,7 @@ export function voiceStatements(voice: VoiceSource, now: number): string[] {
     title_count: new Set(mentions.map((mention) => mention.media_id)).size,
     poster_paths: JSON.stringify(coverPosters(voice)),
     hosts: JSON.stringify(voice.hosts.map(personJson)),
-    guests: JSON.stringify(guests.map(personJson)),
+    guests: JSON.stringify(guests),
     speakers: JSON.stringify(
       speakersOf(voice).map((person) => ({ slug: person.slug, ...personJson(person) })),
     ),

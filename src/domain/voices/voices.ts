@@ -42,61 +42,34 @@ export async function findVoiceOfPerson(personTmdbId: number) {
   return VOICE_ROLES.flatMap((wanted) => rows.find((row) => row.role === wanted) ?? [])[0] ?? null;
 }
 
-/** Titles that more than one voice came to, the one with the most voices first. */
-export async function listSharedTitles(limit: number) {
-  const voiceCount = sql`count(distinct ${posts.voiceSlug})`;
-  const episodeCount = sql<number>`count(distinct ${posts.id})`;
-  const rows = await db
-    .select({
-      slug: media.slug,
-      title: media.title,
-      posterPath: media.posterPath,
-      episodeCount,
-      voices: sql<string>`json_group_array(distinct ${voices.name})`,
-    })
-    .from(mentions)
-    .innerJoin(posts, eq(mentions.postId, posts.id))
-    .innerJoin(voices, eq(posts.voiceSlug, voices.slug))
-    .innerJoin(media, eq(mentions.mediaId, media.id))
-    .where(isNotNull(media.posterPath))
-    .groupBy(media.id)
-    .having(sql`${voiceCount} > 1`)
-    .orderBy(desc(voiceCount), desc(episodeCount), asc(media.title))
-    .limit(limit);
-  return rows.map((row) => ({ ...row, voices: JSON.parse(row.voices) as string[] }));
-}
-
-export type SharedTitle = Awaited<ReturnType<typeof listSharedTitles>>[number];
-
 /** The films and shows a voice came to last, each once. */
 export async function listNewestTitles(voiceSlug: string, limit: number) {
   // Newer posts repeat few titles, so this many posts fill the list without
   // reading every mention of a long show.
   const newestPosts = limit * 4;
-  const rows = await db
-    .select({
-      mediaId: media.id,
-      slug: media.slug,
-      title: media.title,
-      posterPath: media.posterPath,
-      releaseDate: media.releaseDate,
-    })
-    .from(posts)
-    .innerJoin(mentions, eq(mentions.postId, posts.id))
-    .innerJoin(media, eq(mentions.mediaId, media.id))
-    .where(
-      and(
-        eq(posts.voiceSlug, voiceSlug),
-        lt(posts.position, newestPosts),
-        isNotNull(media.posterPath),
-      ),
-    )
-    .groupBy(media.id)
-    // One number for both positions, so that the place within a post is the one
-    // in the newest post. No post has a thousand titles.
-    .orderBy(sql`min(${posts.position} * 1000 + ${mentions.position})`)
-    .limit(limit);
-  return rows.flatMap(({ posterPath, ...title }) => (posterPath ? { ...title, posterPath } : []));
+  return (
+    db
+      .select({
+        title: media.title,
+        posterPath: media.posterPath,
+        backdropPath: media.backdropPath,
+      })
+      .from(posts)
+      .innerJoin(mentions, eq(mentions.postId, posts.id))
+      .innerJoin(media, eq(mentions.mediaId, media.id))
+      .where(
+        and(
+          eq(posts.voiceSlug, voiceSlug),
+          lt(posts.position, newestPosts),
+          isNotNull(media.posterPath),
+        ),
+      )
+      .groupBy(media.id)
+      // One number for both positions, so that the place within a post is the one
+      // in the newest post. No post has a thousand titles.
+      .orderBy(sql`min(${posts.position} * 1000 + ${mentions.position})`)
+      .limit(limit)
+  );
 }
 
 export async function listPosts(

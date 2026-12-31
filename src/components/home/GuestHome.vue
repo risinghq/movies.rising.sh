@@ -1,15 +1,15 @@
 <script setup lang="ts">
 import type { Opinion } from "@/read-models/opinions";
-import type { VoiceTile } from "@/read-models/voice-tiles";
+import type { ShowTile } from "@/read-models/show-tiles";
 import ButtonLink from "@/components/ui/ButtonLink.vue";
 import PageHeader from "@/components/ui/PageHeader.vue";
 import SectionTitle from "@/components/ui/SectionTitle.vue";
 import OpinionReel from "@/islands/OpinionReel.vue";
 import { Island } from "@/pages-runtime/Island";
-import VoiceTiles from "@/components/voices/VoiceTiles.vue";
+import ShowTiles from "@/components/voices/ShowTiles.vue";
 import { SIGN_UP_HREF } from "@/shared/next-path";
 
-defineProps<{ opinions: readonly Opinion[]; voices: readonly VoiceTile[] }>();
+defineProps<{ opinions: readonly Opinion[]; shows: readonly ShowTile[] }>();
 </script>
 
 <template>
@@ -32,9 +32,9 @@ defineProps<{ opinions: readonly Opinion[]; voices: readonly VoiceTile[] }>();
       </div>
     </section>
 
-    <section v-if="voices.length" class="flex flex-col gap-4">
-      <SectionTitle>shows and people</SectionTitle>
-      <VoiceTiles :voices="voices" />
+    <section v-if="shows.length" class="flex flex-col gap-4">
+      <SectionTitle>shows to follow</SectionTitle>
+      <ShowTiles :shows="shows" />
     </section>
   </main>
 </template>

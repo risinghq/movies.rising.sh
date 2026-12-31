@@ -4,8 +4,7 @@ import { getUser } from "void/auth";
 import { entriesWithProgress, libraryGenres } from "@/domain/tracking/library-entries";
 import { userRatingSystem } from "@/domain/user";
 import { loadOpinions } from "@/read-models/opinions";
-import { listVoices } from "@/domain/voices/voices";
-import { voiceTiles } from "@/read-models/voice-tiles";
+import { loadShowTiles } from "@/read-models/show-tiles";
 import { loadComingUp } from "@/read-models/coming-up";
 import { continueWatching } from "@/shared/continue-watching";
 import { readChoice } from "@/shared/view-choices";
@@ -13,14 +12,13 @@ import { readChoice } from "@/shared/view-choices";
 export type Props = InferProps<typeof loader>;
 
 const HOME_OPINIONS = 4;
-const HOME_VOICES = 4;
 
 async function loadGuestHome() {
-  const [opinions, voices] = await Promise.all([
+  const [opinions, shows] = await Promise.all([
     loadOpinions({ limit: HOME_OPINIONS }),
-    listVoices().then((all) => voiceTiles(all.slice(0, HOME_VOICES))),
+    loadShowTiles(),
   ]);
-  return { opinions, voices };
+  return { opinions, shows };
 }
 
 function savedView(cookies: string | undefined) {

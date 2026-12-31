@@ -74,12 +74,18 @@ const voiceFile = v.strictObject({
   ),
 });
 
-/** The guests who are on TMDB. The voice's posts name them in `featuring`. */
+/**
+ * The guests who are on TMDB, whom the voice's posts name in `featuring`. The
+ * best known is first. A person writes the order, since no count of episodes,
+ * votes or views gives it.
+ */
 const guestsFile = v.array(
   v.strictObject({
     /** Set for a guest whom a quote names. */
     slug: v.optional(slug),
     ...personFields,
+    /** Their work in a few words, such as "director, Deadpool". */
+    knownFor: v.string(),
   }),
 );
 
@@ -132,11 +138,12 @@ type VoiceFile = v.InferOutput<typeof voiceFile>;
 type Starts = v.InferOutput<typeof startsFile>;
 export type Talk = v.InferOutput<typeof talkFile>;
 export type Post = VoiceFile["posts"][number];
+type NamedGuest = v.InferOutput<typeof guestsFile>[number];
 /** A host or a guest. */
-export type NamedPerson = v.InferOutput<typeof guestsFile>[number];
+export type NamedPerson = Omit<NamedGuest, "knownFor">;
 /** A voice with its guests, and the talk of its posts by the post's page. */
 export type VoiceSource = VoiceFile & {
-  guests: readonly NamedPerson[];
+  guests: readonly NamedGuest[];
   talks: ReadonlyMap<string, Talk>;
 };
 
@@ -241,7 +248,7 @@ function readStarts(voiceSlug: string): Starts {
   return existsSync(path) ? readJson(startsFile, path) : {};
 }
 
-function readGuests(voiceSlug: string): NamedPerson[] {
+function readGuests(voiceSlug: string): NamedGuest[] {
   const path = join(GUESTS_DIR, `${voiceSlug}.json`);
   return existsSync(path) ? readJson(guestsFile, path) : [];
 }

@@ -1,46 +1,54 @@
 [
   {
     "name": "Macaulay Culkin",
+    "knownFor": "actor, Home Alone",
     "face": "/5We9Y4zUJ5TUnRgfmkzWQx0mLIF.jpg",
     "personTmdbId": 11510
   },
   {
     "name": "Jack Quaid",
+    "knownFor": "actor, The Boys",
     "face": "/320qW5yEbxpmyxQ3evmClJbtKag.jpg",
     "personTmdbId": 1030513
   },
   {
     "name": "Simon Barrett",
+    "knownFor": "writer, Godzilla x Kong: The New Empire",
     "face": "/fGRXfx4dXSmMMBjhWAnotdMXcq4.jpg",
     "personTmdbId": 83858
   },
   {
-    "name": "Len Kabasinski",
-    "face": "/qavRkxdh7tL2XBk6jyPoHAFNtcM.jpg",
-    "personTmdbId": 100022
-  },
-  {
     "name": "Freddie Williams II",
     "aliases": ["Freddie Williams"],
+    "knownFor": "comic artist, Batman/Teenage Mutant Ninja Turtles",
     "face": "/rFbUDtME6NnMvPnaFdn3zRGme41.jpg",
     "personTmdbId": 1522153
   },
   {
     "name": "Josh Robert Thompson",
+    "knownFor": "voice actor, Family Guy",
     "face": "/3zee6V6TzPvgZosq3MJFWoR1DLW.jpg",
     "personTmdbId": 1852993
+  },
+  {
+    "name": "Len Kabasinski",
+    "knownFor": "director of independent action films",
+    "face": "/qavRkxdh7tL2XBk6jyPoHAFNtcM.jpg",
+    "personTmdbId": 100022
+  },
+  {
+    "name": "Jim Maxwell",
+    "aliases": ["Jim"],
+    "knownFor": "matte painter, Crimson Peak",
+    "face": "/qEV5El1BnN3BjEd2qAydQEnBtn6.jpg",
+    "personTmdbId": 3094949
   },
   {
     "slug": "colin-cunningham",
     "name": "Colin Cunningham",
     "aliases": ["Colin"],
+    "knownFor": "visual effects, The Incredible Hulk",
     "face": "/t5jW8lKrfNv9xGJwlcqyJb2hyIx.jpg",
     "personTmdbId": 2057522
-  },
-  {
-    "name": "Jim Maxwell",
-    "aliases": ["Jim"],
-    "face": "/qEV5El1BnN3BjEd2qAydQEnBtn6.jpg",
-    "personTmdbId": 3094949
   }
 ]

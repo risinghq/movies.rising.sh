@@ -1,8 +1,7 @@
 <script setup lang="ts">
-import type { FrequentGuest } from "@/domain/voices/people";
-import { countText } from "@/shared/voices";
+import type { FacedGuest } from "@/domain/voices/people";
 
-defineProps<{ guests: readonly FrequentGuest[] }>();
+defineProps<{ guests: readonly FacedGuest[] }>();
 </script>
 
 <template>
@@ -11,7 +10,7 @@ defineProps<{ guests: readonly FrequentGuest[] }>();
       <a :href="guest.href" class="guest focus-ring">
         <img :src="guest.face" alt="" loading="lazy" class="face" />
         <span class="name">{{ guest.name }}</span>
-        <span class="count">{{ countText(guest.episodeCount, "episode") }}</span>
+        <span class="known-for">{{ guest.knownFor }}</span>
       </a>
     </li>
   </ul>
@@ -54,9 +53,11 @@ defineProps<{ guests: readonly FrequentGuest[] }>();
   transition: color 150ms ease-out;
 }
 
-.count {
+.known-for {
   color: var(--fg-subtle);
   font-size: 0.75rem;
+  line-height: 1.4;
+  text-wrap: pretty;
 }
 
 @media (hover: hover) and (pointer: fine) {
