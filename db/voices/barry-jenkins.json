@@ -1,0 +1,101 @@
+{
+  "slug": "barry-jenkins",
+  "name": "Barry Jenkins",
+  "kind": "person",
+  "about": "The director of Moonlight and If Beale Street Could Talk.",
+  "url": "https://www.themoviedb.org/person/92784",
+  "language": "en",
+  "personTmdbId": 92784,
+  "hosts": [
+    {
+      "slug": "barry-jenkins",
+      "name": "Barry Jenkins",
+      "face": "/6nld5eQwiJmuLmyesk4EUeCaoo3.jpg",
+      "personTmdbId": 92784
+    }
+  ],
+  "titles": {
+    "movie:5801": {
+      "title": "Pather Panchali",
+      "releaseDate": "1955-08-26",
+      "posterPath": "/frZj5djlU9hFEjMcL21RJZVuG5O.jpg"
+    },
+    "movie:79120": {
+      "title": "Weekend",
+      "releaseDate": "2011-09-23",
+      "posterPath": "/ksg3QX2iMLzEkvS6AwIGh5A9CXT.jpg"
+    },
+    "movie:29845": {
+      "title": "A Woman Under the Influence",
+      "releaseDate": "1974-11-18",
+      "posterPath": "/6EJ4JoTxnH1QmGTE9pPzgtW1cLW.jpg"
+    },
+    "show:42699": {
+      "title": "Dekalog",
+      "releaseDate": "1989-12-10",
+      "posterPath": "/v390wlQKSVpnuGuM3ynruH6PX7x.jpg"
+    },
+    "movie:406": {
+      "title": "La Haine",
+      "releaseDate": "1995-05-31",
+      "posterPath": "/OHdz4GxlkcdLubyo7bSoIBkibu.jpg"
+    },
+    "movie:29698": {
+      "title": "Ratcatcher",
+      "releaseDate": "1999-11-12",
+      "posterPath": "/dvrN33jql75Bd0I0i75oSJ9pXzX.jpg"
+    },
+    "movie:18292": {
+      "title": "George Washington",
+      "releaseDate": "2000-10-27",
+      "posterPath": "/g9nZi8u5LqSrVKEpSm199EM4hk5.jpg"
+    },
+    "movie:548": {
+      "title": "Rashomon",
+      "releaseDate": "1950-08-26",
+      "posterPath": "/vL7Xw04nFMHwnvXRFCmYYAzMUvY.jpg"
+    }
+  },
+  "posts": [
+    {
+      "title": "Closet picks",
+      "url": "https://www.youtube.com/watch?v=R7HLpe65fHY",
+      "publishedBy": "The Criterion Collection",
+      "publishedOn": "2017-01-24",
+      "mentions": [
+        {
+          "title": "movie:5801",
+          "startsAtSeconds": 4
+        },
+        {
+          "title": "movie:79120",
+          "startsAtSeconds": 19
+        },
+        {
+          "title": "movie:29845",
+          "startsAtSeconds": 25
+        },
+        {
+          "title": "show:42699",
+          "startsAtSeconds": 51
+        },
+        {
+          "title": "movie:406",
+          "startsAtSeconds": 64
+        },
+        {
+          "title": "movie:29698",
+          "startsAtSeconds": 82
+        },
+        {
+          "title": "movie:18292",
+          "startsAtSeconds": 105
+        },
+        {
+          "title": "movie:548",
+          "startsAtSeconds": 145
+        }
+      ]
+    }
+  ]
+}

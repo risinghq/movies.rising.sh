@@ -1,0 +1,47 @@
+{
+  "slug": "emma-stone",
+  "name": "Emma Stone",
+  "kind": "person",
+  "about": "The actor of La La Land and Poor Things.",
+  "url": "https://www.themoviedb.org/person/54693",
+  "language": "en",
+  "personTmdbId": 54693,
+  "hosts": [
+    {
+      "slug": "emma-stone",
+      "name": "Emma Stone",
+      "face": "/mstXxlDqhoK0s0molsNpskJ1wLH.jpg",
+      "personTmdbId": 54693
+    }
+  ],
+  "titles": {
+    "movie:10774": {
+      "title": "Network",
+      "releaseDate": "1976-11-14",
+      "posterPath": "/qZomlHsaALUtkFeMDwdYmwS2Pbo.jpg"
+    },
+    "movie:59143": {
+      "title": "Mikey and Nicky",
+      "releaseDate": "1976-12-21",
+      "posterPath": "/fnHC1OJ1EbdOX97nmXVYrXFgiQT.jpg"
+    }
+  },
+  "posts": [
+    {
+      "title": "Four favorites",
+      "url": "https://www.youtube.com/watch?v=OHc_EPLqiLw",
+      "publishedBy": "Letterboxd",
+      "publishedOn": "2026-12-25",
+      "mentions": [
+        {
+          "title": "movie:10774",
+          "startsAtSeconds": 32
+        },
+        {
+          "title": "movie:59143",
+          "startsAtSeconds": 33
+        }
+      ]
+    }
+  ]
+}

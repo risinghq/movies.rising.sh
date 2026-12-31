@@ -1,0 +1,83 @@
+{
+  "slug": "matthew-lillard",
+  "name": "Matthew Lillard",
+  "kind": "person",
+  "about": "The actor of Scream, Scooby-Doo and Five Nights at Freddy's.",
+  "url": "https://www.themoviedb.org/person/26457",
+  "language": "en",
+  "personTmdbId": 26457,
+  "hosts": [
+    {
+      "slug": "matthew-lillard",
+      "name": "Matthew Lillard",
+      "face": "/mIEKAfe0iC41RDXibbTy48LtNOi.jpg",
+      "personTmdbId": 26457
+    }
+  ],
+  "titles": {
+    "movie:679": {
+      "title": "Aliens",
+      "releaseDate": "1986-07-18",
+      "posterPath": "/r1x5JGpyqZU8PYhbs4UcrO1Xb6x.jpg"
+    },
+    "movie:1662": {
+      "title": "State of Grace",
+      "releaseDate": "1990-09-14",
+      "posterPath": "/dNMeRLY3MeY2FFeh639plHai3F1.jpg"
+    },
+    "movie:438631": {
+      "title": "Dune",
+      "releaseDate": "2021-09-15",
+      "posterPath": "/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg"
+    },
+    "movie:693134": {
+      "title": "Dune: Part Two",
+      "releaseDate": "2024-02-27",
+      "posterPath": "/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg"
+    },
+    "movie:97365": {
+      "title": "Rust and Bone",
+      "releaseDate": "2012-05-17",
+      "posterPath": "/6bcerd7CeQ5y5Dilym1O2C8c8Gl.jpg"
+    },
+    "movie:11": {
+      "title": "Star Wars",
+      "releaseDate": "1977-05-25",
+      "posterPath": "/fai0rspsNeJCS69wHNjOdWxcI7P.jpg"
+    }
+  },
+  "posts": [
+    {
+      "title": "Four favorites",
+      "url": "https://www.youtube.com/watch?v=T-rWVlNgn6E",
+      "publishedBy": "Letterboxd",
+      "publishedOn": "2026-10-31",
+      "mentions": [
+        {
+          "title": "movie:679",
+          "startsAtSeconds": 11
+        },
+        {
+          "title": "movie:1662",
+          "startsAtSeconds": 27
+        },
+        {
+          "title": "movie:438631",
+          "startsAtSeconds": 42
+        },
+        {
+          "title": "movie:693134",
+          "startsAtSeconds": 43
+        },
+        {
+          "title": "movie:97365",
+          "startsAtSeconds": 52
+        },
+        {
+          "title": "movie:11",
+          "startsAtSeconds": 106
+        }
+      ]
+    }
+  ]
+}

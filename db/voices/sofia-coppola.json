@@ -1,0 +1,83 @@
+{
+  "slug": "sofia-coppola",
+  "name": "Sofia Coppola",
+  "kind": "person",
+  "about": "The director of The Virgin Suicides and Lost in Translation.",
+  "url": "https://www.themoviedb.org/person/1769",
+  "language": "en",
+  "personTmdbId": 1769,
+  "hosts": [
+    {
+      "slug": "sofia-coppola",
+      "name": "Sofia Coppola",
+      "face": "/dzHC2LxmarkBxWLhjp2DRa5oCev.jpg",
+      "personTmdbId": 1769
+    }
+  ],
+  "titles": {
+    "movie:843": {
+      "title": "In the Mood for Love",
+      "releaseDate": "2000-09-29",
+      "posterPath": "/8BgGbbWiLNhPtkMkN0gGTnbtvBv.jpg"
+    },
+    "movie:25673": {
+      "title": "A Place in the Sun",
+      "releaseDate": "1951-06-12",
+      "posterPath": "/tkaFbPy8kEQ06xggPqhdiGJuVA4.jpg"
+    },
+    "movie:769": {
+      "title": "GoodFellas",
+      "releaseDate": "1990-09-12",
+      "posterPath": "/9OkCLM73MIU2CrKZbqiT8Ln1wY2.jpg"
+    },
+    "movie:346": {
+      "title": "Seven Samurai",
+      "releaseDate": "1954-04-26",
+      "posterPath": "/lOMGc8bnSwQhS4XyE1S99uH8NXf.jpg"
+    },
+    "movie:713": {
+      "title": "The Piano",
+      "releaseDate": "1993-05-18",
+      "posterPath": "/rx8RKXn8OtuS6lqloYsjyrGOUp4.jpg"
+    },
+    "movie:16858": {
+      "title": "All That Jazz",
+      "releaseDate": "1979-12-16",
+      "posterPath": "/culCEdj4srLljefgn4XKd6k3C5t.jpg"
+    }
+  },
+  "posts": [
+    {
+      "title": "Four favorites",
+      "url": "https://www.youtube.com/watch?v=iWt1pb_OpYY",
+      "publishedBy": "Letterboxd",
+      "publishedOn": "2026-05-14",
+      "mentions": [
+        {
+          "title": "movie:843",
+          "startsAtSeconds": 5
+        },
+        {
+          "title": "movie:25673",
+          "startsAtSeconds": 16
+        },
+        {
+          "title": "movie:769",
+          "startsAtSeconds": 28
+        },
+        {
+          "title": "movie:346",
+          "startsAtSeconds": 40
+        },
+        {
+          "title": "movie:713",
+          "startsAtSeconds": 50
+        },
+        {
+          "title": "movie:16858",
+          "startsAtSeconds": 53
+        }
+      ]
+    }
+  ]
+}

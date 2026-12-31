@@ -1,0 +1,65 @@
+{
+  "slug": "robert-downey-jr",
+  "name": "Robert Downey Jr.",
+  "kind": "person",
+  "about": "The actor of Chaplin, Iron Man and Oppenheimer.",
+  "url": "https://www.themoviedb.org/person/3223",
+  "language": "en",
+  "personTmdbId": 3223,
+  "hosts": [
+    {
+      "slug": "robert-downey-jr",
+      "name": "Robert Downey Jr.",
+      "face": "/5qHNjhtjMD4YWH3UP0rm4tKwxCL.jpg",
+      "personTmdbId": 3223
+    }
+  ],
+  "titles": {
+    "movie:947": {
+      "title": "Lawrence of Arabia",
+      "releaseDate": "1962-12-11",
+      "posterPath": "/AiAm0EtDvyGqNpVoieRw4u65vD1.jpg"
+    },
+    "movie:783": {
+      "title": "Gandhi",
+      "releaseDate": "1982-12-01",
+      "posterPath": "/rOXftt7SluxskrFrvU7qFJa5zeN.jpg"
+    },
+    "movie:603": {
+      "title": "The Matrix",
+      "releaseDate": "1999-03-31",
+      "posterPath": "/dXNAPwY7VrqMAo51EKhhCJfaGb5.jpg"
+    },
+    "movie:284054": {
+      "title": "Black Panther",
+      "releaseDate": "2018-02-13",
+      "posterPath": "/uxzzxijgPIY7slzFvMotPv8wjKA.jpg"
+    }
+  },
+  "posts": [
+    {
+      "title": "Four favorites",
+      "url": "https://www.youtube.com/watch?v=FCPzp6V5zAc",
+      "publishedBy": "Letterboxd",
+      "publishedOn": "2026-12-02",
+      "mentions": [
+        {
+          "title": "movie:947",
+          "startsAtSeconds": 11
+        },
+        {
+          "title": "movie:783",
+          "startsAtSeconds": 44
+        },
+        {
+          "title": "movie:603",
+          "startsAtSeconds": 59
+        },
+        {
+          "title": "movie:284054",
+          "startsAtSeconds": 105
+        }
+      ]
+    }
+  ]
+}

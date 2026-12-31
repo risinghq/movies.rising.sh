@@ -1,0 +1,92 @@
+{
+  "slug": "bill-hader",
+  "name": "Bill Hader",
+  "kind": "person",
+  "about": "The actor and creator of Barry.",
+  "url": "https://www.themoviedb.org/person/19278",
+  "language": "en",
+  "personTmdbId": 19278,
+  "hosts": [
+    {
+      "slug": "bill-hader",
+      "name": "Bill Hader",
+      "face": "/qyT50vQ9PQIEctE1IxDTEsBKstU.jpg",
+      "personTmdbId": 19278
+    }
+  ],
+  "titles": {
+    "movie:5336": {
+      "title": "Salò, or the 120 Days of Sodom",
+      "releaseDate": "1976-01-10",
+      "posterPath": "/xnaDdiRfZlJaTf6JRc4in40eaeI.jpg"
+    },
+    "movie:3782": {
+      "title": "Ikiru",
+      "releaseDate": "1952-10-09",
+      "posterPath": "/dgNTS4EQDDVfkzJI5msKuHu2Ei3.jpg"
+    },
+    "movie:3175": {
+      "title": "Barry Lyndon",
+      "releaseDate": "1975-12-16",
+      "posterPath": "/gZFoY1aL5x7AlfCbLPp3ysAmHt6.jpg"
+    },
+    "movie:426426": {
+      "title": "Roma",
+      "releaseDate": "2018-11-21",
+      "posterPath": "/dtIIyQyALk57ko5bjac7hi01YQ.jpg"
+    },
+    "movie:33250": {
+      "title": "Real Life",
+      "releaseDate": "1979-03-02",
+      "posterPath": "/ihN6hpMI8IUGgUvivU5HUT2M16c.jpg"
+    },
+    "movie:3088": {
+      "title": "My Darling Clementine",
+      "releaseDate": "1946-10-17",
+      "posterPath": "/o7G5klSt9i8LQZdUNvrWUJbbxAO.jpg"
+    },
+    "movie:440298": {
+      "title": "Cold War",
+      "releaseDate": "2018-06-08",
+      "posterPath": "/6rbS8oPIgUMhQgIX8oGVTtlNgLR.jpg"
+    }
+  },
+  "posts": [
+    {
+      "title": "Closet picks",
+      "url": "https://www.youtube.com/watch?v=y2TK8IHWIcY",
+      "publishedBy": "The Criterion Collection",
+      "publishedOn": "2024-09-27",
+      "mentions": [
+        {
+          "title": "movie:5336",
+          "startsAtSeconds": 45
+        },
+        {
+          "title": "movie:3782",
+          "startsAtSeconds": 88
+        },
+        {
+          "title": "movie:3175",
+          "startsAtSeconds": 111
+        },
+        {
+          "title": "movie:426426",
+          "startsAtSeconds": 134
+        },
+        {
+          "title": "movie:33250",
+          "startsAtSeconds": 147
+        },
+        {
+          "title": "movie:3088",
+          "startsAtSeconds": 168
+        },
+        {
+          "title": "movie:440298",
+          "startsAtSeconds": 217
+        }
+      ]
+    }
+  ]
+}

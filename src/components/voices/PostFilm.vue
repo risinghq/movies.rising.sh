@@ -24,7 +24,7 @@ const heardQuotes = computed(() => props.title.quotes.filter(isHeard));
 const details = computed(() =>
   [
     yearOf(props.title.releaseDate),
-    props.title.talkSeconds ? `${minutesText(props.title.talkSeconds)} in this episode` : null,
+    props.title.talkSeconds ? `${minutesText(props.title.talkSeconds)} on this title` : null,
   ]
     .filter(Boolean)
     .join(" · "),

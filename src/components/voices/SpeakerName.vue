@@ -12,5 +12,5 @@ defineProps<{ speaker: Speaker | null }>();
   >
     {{ speaker.name }}
   </a>
-  <span v-else class="text-sm text-fg-muted">someone else</span>
+  <span v-else class="text-sm text-fg-muted">unnamed voice</span>
 </template>

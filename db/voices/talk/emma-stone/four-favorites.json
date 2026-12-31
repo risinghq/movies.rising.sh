@@ -1,0 +1,25 @@
+{
+  "durationSeconds": 55,
+  "hosts": ["emma-stone"],
+  "quotes": [
+    {
+      "title": "movie:59143",
+      "clip": "mikey-and-nicky-32-44",
+      "startsAtSeconds": 32,
+      "loudness": "887897988888886882769396667777783698310796488788852879961897784997886788588982223279897787785986775987897888789877589883397663",
+      "lines": [
+        {
+          "host": "emma-stone",
+          "main": true,
+          "text": "I love Network, Mikey and Nicky. I just saw it for the first time a couple weeks ago. Absolutely in love. I love almost every Cassavetes movie. That one wasn't Cassavetes, he's just in it. It's obviously Elaine May, who's a genius.",
+          "starts": [
+            0.02, 0.1, 0.33, 0.81, 1.14, 1.48, 1.82, 1.89, 2.15, 2.3, 2.38,
+            2.45, 2.51, 2.7, 2.85, 2.91, 3.12, 3.34, 3.97, 5.09, 5.26, 5.7,
+            5.77, 6.0, 6.33, 6.8, 7.27, 8.47, 8.66, 8.81, 9.2, 9.58, 9.69, 9.9,
+            10.03, 10.15, 10.25, 10.63, 10.95, 11.22, 11.41, 11.47
+          ]
+        }
+      ]
+    }
+  ]
+}

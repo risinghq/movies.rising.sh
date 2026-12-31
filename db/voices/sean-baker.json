@@ -1,0 +1,92 @@
+{
+  "slug": "sean-baker",
+  "name": "Sean Baker",
+  "kind": "person",
+  "about": "The director of Tangerine, The Florida Project and Anora.",
+  "url": "https://www.themoviedb.org/person/118415",
+  "language": "en",
+  "personTmdbId": 118415,
+  "hosts": [
+    {
+      "slug": "sean-baker",
+      "name": "Sean Baker",
+      "face": "/4AxE5n80tlTBS7ePWZtZJgBoH1y.jpg",
+      "personTmdbId": 118415
+    }
+  ],
+  "titles": {
+    "movie:21450": {
+      "title": "Naked",
+      "releaseDate": "1993-08-06",
+      "posterPath": "/xMYP4uaNeyPmX4FQ2xxWk2eIN6K.jpg"
+    },
+    "movie:36843": {
+      "title": "Life Is Sweet",
+      "releaseDate": "1991-03-22",
+      "posterPath": "/zdkKNQzzwyciP9vAohAPFZdujlA.jpg"
+    },
+    "movie:13384": {
+      "title": "Kes",
+      "releaseDate": "1970-04-03",
+      "posterPath": "/r1FMq75irhsQBVGjXhPU4xA9SDo.jpg"
+    },
+    "movie:59058": {
+      "title": "Riff-Raff",
+      "releaseDate": "1991-06-21",
+      "posterPath": "/4IMy908JxRDw9xYPuJ0OLFy0cjK.jpg"
+    },
+    "movie:25538": {
+      "title": "Yi Yi",
+      "releaseDate": "2000-09-20",
+      "posterPath": "/mR8dSQZI8X6Z1NClJhFrtJp636z.jpg"
+    },
+    "movie:17435": {
+      "title": "El Norte",
+      "releaseDate": "1983-10-11",
+      "posterPath": "/bgpz7gTpWmmBb26CcjVtiPE7Kfo.jpg"
+    },
+    "movie:2860": {
+      "title": "Claire's Knee",
+      "releaseDate": "1970-12-11",
+      "posterPath": "/wekWNf0Nj6fkfR6pOjPojMAqz69.jpg"
+    }
+  },
+  "posts": [
+    {
+      "title": "Closet picks",
+      "url": "https://www.youtube.com/watch?v=lCv5MnpDqYc",
+      "publishedBy": "The Criterion Collection",
+      "publishedOn": "2015-12-07",
+      "mentions": [
+        {
+          "title": "movie:21450",
+          "startsAtSeconds": 24
+        },
+        {
+          "title": "movie:36843",
+          "startsAtSeconds": 29
+        },
+        {
+          "title": "movie:13384",
+          "startsAtSeconds": 54
+        },
+        {
+          "title": "movie:59058",
+          "startsAtSeconds": 54
+        },
+        {
+          "title": "movie:25538",
+          "startsAtSeconds": 86
+        },
+        {
+          "title": "movie:17435",
+          "startsAtSeconds": 109
+        },
+        {
+          "title": "movie:2860",
+          "startsAtSeconds": 175
+        }
+      ]
+    }
+  ]
+}

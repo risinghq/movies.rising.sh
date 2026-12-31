@@ -93,7 +93,7 @@ defineExpose({ play });
       :href="postUrlAt(postUrl, sequence.current.startsAtSeconds)"
       class="inline-flex min-h-11 items-center self-start rounded font-mono text-xs quiet-link sm:min-h-6"
     >
-      in the episode at {{ timestampText(sequence.current.startsAtSeconds) }}
+      hear the rest from {{ timestampText(sequence.current.startsAtSeconds) }}
     </a>
 
     <ListeningRoom

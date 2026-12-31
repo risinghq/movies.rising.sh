@@ -1,0 +1,83 @@
+{
+  "slug": "agnes-varda",
+  "name": "Agnès Varda",
+  "kind": "person",
+  "about": "The director of Cléo from 5 to 7 and Vagabond.",
+  "url": "https://www.themoviedb.org/person/6817",
+  "language": "en",
+  "personTmdbId": 6817,
+  "hosts": [
+    {
+      "slug": "agnes-varda",
+      "name": "Agnès Varda",
+      "face": "/aXnFLmz9EaRCt93uEXns8WVPmSG.jpg",
+      "personTmdbId": 6817
+    }
+  ],
+  "titles": {
+    "movie:2891": {
+      "title": "An Angel at My Table",
+      "releaseDate": "1990-09-20",
+      "posterPath": "/sDICHxQRDkS4TvIDcUgO9URJxu1.jpg"
+    },
+    "movie:65015": {
+      "title": "Sweetie",
+      "releaseDate": "1989-09-28",
+      "posterPath": "/25lpQtxNWXzOimnXmbwF0Y0GYej.jpg"
+    },
+    "movie:30020": {
+      "title": "Taste of Cherry",
+      "releaseDate": "1997-10-10",
+      "posterPath": "/vgPwjgbSdbYWrS1ty8TIZtmi6Tn.jpg"
+    },
+    "movie:24183": {
+      "title": "La Promesse",
+      "releaseDate": "1996-08-07",
+      "posterPath": "/pmGx73cJ3gVCCli1JAVQOaLbdnY.jpg"
+    },
+    "movie:8073": {
+      "title": "Band of Outsiders",
+      "releaseDate": "1964-08-05",
+      "posterPath": "/9oqyj79xmcypxLajJdefOtrYx64.jpg"
+    },
+    "movie:661": {
+      "title": "The Marriage of Maria Braun",
+      "releaseDate": "1979-03-23",
+      "posterPath": "/tXjZEzlf4WQwZ4Dt53gXeJVuO7p.jpg"
+    }
+  },
+  "posts": [
+    {
+      "title": "Closet picks",
+      "url": "https://www.youtube.com/watch?v=s7Jx0Pjq_kQ",
+      "publishedBy": "The Criterion Collection",
+      "publishedOn": "2017-10-04",
+      "mentions": [
+        {
+          "title": "movie:2891",
+          "startsAtSeconds": 11
+        },
+        {
+          "title": "movie:65015",
+          "startsAtSeconds": 13
+        },
+        {
+          "title": "movie:30020",
+          "startsAtSeconds": 24
+        },
+        {
+          "title": "movie:24183",
+          "startsAtSeconds": 53
+        },
+        {
+          "title": "movie:8073",
+          "startsAtSeconds": 64
+        },
+        {
+          "title": "movie:661",
+          "startsAtSeconds": 93
+        }
+      ]
+    }
+  ]
+}

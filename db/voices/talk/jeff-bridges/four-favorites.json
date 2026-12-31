@@ -1,0 +1,51 @@
+{
+  "durationSeconds": 62,
+  "hosts": ["jeff-bridges"],
+  "quotes": [
+    {
+      "title": "movie:115",
+      "clip": "the-big-lebowski-10-17",
+      "startsAtSeconds": 9,
+      "loudness": "777698698984640000887868878989738744554637728950695997994378889898886889689963017550",
+      "lines": [
+        {
+          "host": "jeff-bridges",
+          "main": true,
+          "text": "I'm gonna go with Lebowski. Now, I'm biased, but it's a great film. Those brothers, you know, they know how to do it, right?",
+          "starts": [
+            0.02, 0.15, 0.3, 0.51, 0.66, 1.8, 2.47, 2.64, 3.22, 3.7, 3.95, 4.01,
+            4.36, 4.87, 5.06, 5.81, 5.96, 6.18, 6.33, 6.5, 6.68, 6.79, 7.12,
+            7.31
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:10875",
+      "clip": "the-fabulous-baker-boys-22-60",
+      "startsAtSeconds": 22,
+      "loudness": "72988882896769763117884887977766977489952206875856962997835759838826984087746418657418862103899854999513202787849877511997172974676185428829978898676579738651893486010698988988874886489688847985978998879982003868579840211868898856966886113888787958758998869877211188879940008878829798598674101878688699997748789986577677007278279999587558777776421377764988997865175441110099896789657547540",
+      "lines": [
+        {
+          "host": "jeff-bridges",
+          "main": true,
+          "text": "The Fabulous Baker Boys. I got to do it with my brother, Beau. And Steve Kloves, it was his first film. Wonderful, wonderful experience. We asked Steve, me and my brother, could we gaff the fight scene, because my father, Lloyd Bridges, taught us how to stage fight. And we had a wonderful time staging that fight, but we made a very big mistake. We didn't have a safe word. So we're both playing piano players. And I'm there bending his fingers back. And he says, \"You're hurting me, you're hurting me.\" And I like, \"Act your ass off, brother.\" You know. I really did hurt his finger. Gotta have a safe word.",
+          "starts": [
+            0.02, 0.1, 0.82, 1.15, 2.09, 2.21, 2.44, 2.53, 2.67, 2.75, 2.91,
+            3.06, 3.71, 4.35, 4.81, 5.32, 5.84, 5.91, 6.11, 6.34, 6.73, 7.2,
+            7.88, 8.28, 9.2, 9.42, 9.63, 10.69, 10.89, 10.98, 11.1, 11.46,
+            11.68, 11.89, 12.28, 12.37, 12.75, 13.2, 13.59, 13.79, 14.22, 14.65,
+            14.98, 15.23, 15.38, 15.56, 15.64, 16.09, 16.75, 16.95, 17.05,
+            17.19, 17.27, 17.75, 18.18, 18.74, 18.97, 19.37, 19.56, 19.7, 20.0,
+            20.13, 20.89, 21.1, 22.1, 22.21, 22.51, 22.73, 22.79, 23.25, 23.77,
+            24.34, 24.43, 24.71, 25.01, 25.45, 26.4, 26.55, 26.77, 27.43, 27.75,
+            27.93, 28.43, 29.29, 29.47, 29.65, 29.93, 30.22, 30.66, 30.89,
+            31.09, 31.49, 31.66, 31.77, 32.2, 32.45, 32.75, 32.92, 33.29, 33.65,
+            34.2, 34.34, 34.83, 35.31, 35.56, 35.82, 36.04, 36.22, 37.2, 37.46,
+            37.69, 37.75, 38.15
+          ]
+        }
+      ]
+    }
+  ]
+}

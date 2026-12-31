@@ -17,6 +17,7 @@ import { resetDb } from "@/test/d1";
 import { addEntry, addMedia, addUser, addWatch } from "@/test/fixtures";
 import { loadFilmTalk } from "./film-talk";
 import { loadOpinions, type Opinion } from "./opinions";
+import { loadPickTiles } from "./pick-tiles";
 import { loadShowTiles } from "./show-tiles";
 import { loadPersonVoice, loadPostPage, loadVoicePage, POSTS_PER_PAGE } from "./voice-page";
 
@@ -327,6 +328,34 @@ describe("loadShowTiles", () => {
       "Ana",
       "Leo",
     ]);
+  });
+});
+
+describe("loadPickTiles", () => {
+  /** Someone with a list of `films` from a day. */
+  function pickedBy(slug: string, publishedOn: string, films: number[]): VoiceSource {
+    const list = voiceFile(slug, [films]);
+    return {
+      ...list,
+      kind: "person",
+      hosts: [{ slug, name: slug, aliases: [], face: `/${slug}.jpg`, personTmdbId: 9 }],
+      posts: list.posts.map((post) => ({ ...post, publishedOn })),
+    };
+  }
+
+  it("lists the people of film by their newest list, without shows or other lists", async () => {
+    await load(talkShow());
+    await load({ ...voiceFile("influencer", [[1]]), kind: "person" });
+    await load(pickedBy("ada", "2025-01-01", [5, 4, 3, 2, 1]));
+    await load(pickedBy("bo", "2026-01-01", [6]));
+
+    const picks = await loadPickTiles();
+
+    expect(picks.map(({ slug, films }) => [slug, films.map((film) => film.title)])).toEqual([
+      ["bo", ["Film 6"]],
+      ["ada", ["Film 5", "Film 4", "Film 3", "Film 2"]],
+    ]);
+    expect((await loadPickTiles(1)).map((pick) => pick.slug)).toEqual(["bo"]);
   });
 });
 

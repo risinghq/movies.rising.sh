@@ -3,8 +3,10 @@ import type { Props } from "./index.server";
 import CraftTiles from "@/components/crafts/CraftTiles.vue";
 import PageSection from "@/components/ui/PageSection.vue";
 import PageTitle from "@/components/ui/PageTitle.vue";
+import PickTiles from "@/components/voices/PickTiles.vue";
 import ShowTiles from "@/components/voices/ShowTiles.vue";
 import { CRAFTS_PATH } from "@/shared/crafts";
+import { PICKS_PATH } from "@/shared/voices";
 
 defineProps<Props>();
 </script>
@@ -20,6 +22,13 @@ defineProps<Props>();
 
     <PageSection v-if="shows.length" title="shows to follow">
       <ShowTiles :shows="shows" />
+    </PageSection>
+
+    <PageSection v-if="picks.length" title="their favorite films">
+      <template #aside>
+        <a :href="PICKS_PATH" class="accent-link">all lists</a>
+      </template>
+      <PickTiles :picks="picks" />
     </PageSection>
 
     <PageSection title="the people behind the picture">

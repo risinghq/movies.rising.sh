@@ -1,0 +1,65 @@
+{
+  "slug": "philomena-cunk",
+  "name": "Philomena Cunk",
+  "kind": "person",
+  "about": "The presenter of Cunk on Earth, played by Diane Morgan.",
+  "url": "https://www.themoviedb.org/person/1543364",
+  "language": "en",
+  "personTmdbId": 1543364,
+  "hosts": [
+    {
+      "slug": "diane-morgan",
+      "name": "Diane Morgan",
+      "face": "/46Mdcr9ycOaLCKApoj101Cx1c1S.jpg",
+      "personTmdbId": 1543364
+    }
+  ],
+  "titles": {
+    "movie:601": {
+      "title": "E.T. the Extra-Terrestrial",
+      "releaseDate": "1982-06-11",
+      "posterPath": "/an0nD6uq6byfxXCfk6lQBzdL2J1.jpg"
+    },
+    "movie:562": {
+      "title": "Die Hard",
+      "releaseDate": "1988-07-15",
+      "posterPath": "/7Bjd8kfmDSOzpmhySpEhkUyK2oH.jpg"
+    },
+    "movie:630": {
+      "title": "The Wizard of Oz",
+      "releaseDate": "1939-08-21",
+      "posterPath": "/uCC3j4pV9eOZwzDUWp2ilbcTf1f.jpg"
+    },
+    "movie:621": {
+      "title": "Grease",
+      "releaseDate": "1978-06-16",
+      "posterPath": "/2rM7fQKpb7cs1Iq7IBqub9LFDzJ.jpg"
+    }
+  },
+  "posts": [
+    {
+      "title": "Four favorites",
+      "url": "https://www.youtube.com/watch?v=qJ_zqLt5Bdc",
+      "publishedBy": "Letterboxd",
+      "publishedOn": "2026-11-25",
+      "mentions": [
+        {
+          "title": "movie:601",
+          "startsAtSeconds": 5
+        },
+        {
+          "title": "movie:562",
+          "startsAtSeconds": 23
+        },
+        {
+          "title": "movie:630",
+          "startsAtSeconds": 33
+        },
+        {
+          "title": "movie:621",
+          "startsAtSeconds": 48
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "slug": "jim-jarmusch",
+  "name": "Jim Jarmusch",
+  "kind": "person",
+  "about": "The director of Down by Law, Dead Man and Paterson.",
+  "url": "https://www.themoviedb.org/person/4429",
+  "language": "en",
+  "personTmdbId": 4429,
+  "hosts": [
+    {
+      "slug": "jim-jarmusch",
+      "name": "Jim Jarmusch",
+      "face": "/iMpIrvhoO9SZWhiDkSzaUt9Yd4N.jpg",
+      "personTmdbId": 4429
+    }
+  ],
+  "titles": {
+    "movie:23160": {
+      "title": "Werckmeister Harmonies",
+      "releaseDate": "2001-02-01",
+      "posterPath": "/ix3pquGqTkCW86UbVTdRcrhGEFm.jpg"
+    },
+    "movie:1396": {
+      "title": "Mirror",
+      "releaseDate": "1975-03-07",
+      "posterPath": "/AttDP5OEsMxtHPPN7Z92p2Ntnmd.jpg"
+    },
+    "movie:95597": {
+      "title": "Black Girl",
+      "releaseDate": "1966-03-17",
+      "posterPath": "/hYYAk9I9KkscSr8DC30KyDjzsVu.jpg"
+    },
+    "movie:52109": {
+      "title": "Love Streams",
+      "releaseDate": "1984-03-22",
+      "posterPath": "/c5uyQfWvzCVsCHL13J5JBZ61SQJ.jpg"
+    },
+    "movie:24188": {
+      "title": "Il Sorpasso",
+      "releaseDate": "1962-12-05",
+      "posterPath": "/4h1ckrJQVcQYjeOkqS8i9BqZ9MI.jpg"
+    },
+    "movie:59336": {
+      "title": "I Knew Her Well",
+      "releaseDate": "1965-12-01",
+      "posterPath": "/eyQibuSHTg2lwSeWj3VRF4EJKoN.jpg"
+    },
+    "movie:25955": {
+      "title": "Pickup on South Street",
+      "releaseDate": "1953-05-27",
+      "posterPath": "/et4fY4BxLyAPwxvUFUbzCUrGsjR.jpg"
+    }
+  },
+  "posts": [
+    {
+      "title": "Closet picks",
+      "url": "https://www.youtube.com/watch?v=H8sJXDeRUsg",
+      "publishedBy": "The Criterion Collection",
+      "publishedOn": "2026-03-16",
+      "mentions": [
+        {
+          "title": "movie:23160",
+          "startsAtSeconds": 19
+        },
+        {
+          "title": "movie:1396",
+          "startsAtSeconds": 35
+        },
+        {
+          "title": "movie:95597",
+          "startsAtSeconds": 59
+        },
+        {
+          "title": "movie:52109",
+          "startsAtSeconds": 69
+        },
+        {
+          "title": "movie:24188",
+          "startsAtSeconds": 97
+        },
+        {
+          "title": "movie:59336",
+          "startsAtSeconds": 109
+        },
+        {
+          "title": "movie:25955",
+          "startsAtSeconds": 148
+        }
+      ]
+    }
+  ]
+}

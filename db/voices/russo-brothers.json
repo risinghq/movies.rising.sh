@@ -1,0 +1,106 @@
+{
+  "slug": "russo-brothers",
+  "name": "The Russo Brothers",
+  "kind": "person",
+  "about": "The directors of Captain America: The Winter Soldier and four Avengers films.",
+  "url": "https://en.wikipedia.org/wiki/Russo_brothers",
+  "language": "en",
+  "hosts": [
+    {
+      "slug": "anthony-russo",
+      "name": "Anthony Russo",
+      "face": "/adZKicRealrYLH3iuXclnqUqX1O.jpg",
+      "personTmdbId": 19271
+    },
+    {
+      "slug": "joe-russo",
+      "name": "Joe Russo",
+      "face": "/8aI7fipvtufHOI4rfvnSxFvq40f.jpg",
+      "personTmdbId": 19272
+    }
+  ],
+  "titles": {
+    "movie:525": {
+      "title": "The Blues Brothers",
+      "releaseDate": "1980-06-16",
+      "posterPath": "/b0hq1d2d7FIvRGNLewKLm79JNTK.jpg"
+    },
+    "movie:11527": {
+      "title": "Excalibur",
+      "releaseDate": "1981-04-10",
+      "posterPath": "/cTWF6zkr5mUOnheowKODIijWYcN.jpg"
+    },
+    "movie:679": {
+      "title": "Aliens",
+      "releaseDate": "1986-07-18",
+      "posterPath": "/r1x5JGpyqZU8PYhbs4UcrO1Xb6x.jpg"
+    },
+    "movie:8816": {
+      "title": "My Life as a Dog",
+      "releaseDate": "1985-12-12",
+      "posterPath": "/eVg9IsX2HtR1BNYH0UAhF4JPHi7.jpg"
+    },
+    "movie:769": {
+      "title": "GoodFellas",
+      "releaseDate": "1990-09-12",
+      "posterPath": "/9OkCLM73MIU2CrKZbqiT8Ln1wY2.jpg"
+    },
+    "movie:105": {
+      "title": "Back to the Future",
+      "releaseDate": "1985-07-03",
+      "posterPath": "/vN5B5WgYscRGcQpVhHl6p9DDTP0.jpg"
+    },
+    "movie:28": {
+      "title": "Apocalypse Now",
+      "releaseDate": "1979-05-19",
+      "posterPath": "/gQB8Y5RCMkv2zwzFHbUJX3kAhvA.jpg"
+    },
+    "movie:335": {
+      "title": "Once Upon a Time in the West",
+      "releaseDate": "1968-12-21",
+      "posterPath": "/qbYgqOczabWNn2XKwgMtVrntD6P.jpg"
+    }
+  },
+  "posts": [
+    {
+      "title": "Four favorites",
+      "url": "https://www.youtube.com/watch?v=rlCH6Z7P9xc",
+      "publishedBy": "Letterboxd",
+      "publishedOn": "2026-12-20",
+      "mentions": [
+        {
+          "title": "movie:525",
+          "startsAtSeconds": 9
+        },
+        {
+          "title": "movie:11527",
+          "startsAtSeconds": 13
+        },
+        {
+          "title": "movie:679",
+          "startsAtSeconds": 15
+        },
+        {
+          "title": "movie:8816",
+          "startsAtSeconds": 42
+        },
+        {
+          "title": "movie:769",
+          "startsAtSeconds": 52
+        },
+        {
+          "title": "movie:105",
+          "startsAtSeconds": 53
+        },
+        {
+          "title": "movie:28",
+          "startsAtSeconds": 55
+        },
+        {
+          "title": "movie:335",
+          "startsAtSeconds": 82
+        }
+      ]
+    }
+  ]
+}

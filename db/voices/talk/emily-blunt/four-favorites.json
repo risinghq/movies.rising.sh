@@ -1,0 +1,41 @@
+{
+  "durationSeconds": 48,
+  "hosts": ["emily-blunt"],
+  "quotes": [
+    {
+      "title": "movie:578",
+      "clip": "jaws-23-28",
+      "startsAtSeconds": 23,
+      "loudness": "88978485999698878788678787877522773879987986299876773500",
+      "lines": [
+        {
+          "host": "emily-blunt",
+          "main": true,
+          "text": "I mean, I always say Jaws, people are sick of hearing me say that, but it's an incredible, perfect film.",
+          "starts": [
+            0.02, 0.09, 0.2, 0.3, 0.54, 0.71, 1.22, 1.49, 1.55, 1.77, 1.83,
+            2.01, 2.09, 2.25, 2.37, 2.49, 2.66, 3.27, 4.04, 4.43
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:9326",
+      "clip": "romancing-the-stone-35-47",
+      "startsAtSeconds": 35,
+      "loudness": "889778669988858886688685788764365748878728786884787788874879966621011167579998467599785554697974887887899488489993248979732",
+      "lines": [
+        {
+          "host": "emily-blunt",
+          "main": true,
+          "text": "Romancing the Stone. I must have seen it 50 times. I think for me, my favorite love stories are the ones that aren't too serious, too earnest. They're messy, they're chaotic, they're life.",
+          "starts": [
+            0.02, 0.54, 0.62, 1.42, 1.51, 1.76, 1.86, 2.06, 2.16, 2.46, 3.14,
+            3.22, 3.42, 3.56, 3.75, 3.93, 4.48, 4.71, 5.11, 5.17, 5.27, 5.68,
+            5.9, 6.99, 7.19, 7.91, 8.2, 9.05, 9.19, 9.88, 10.06, 10.93, 11.84
+          ]
+        }
+      ]
+    }
+  ]
+}
