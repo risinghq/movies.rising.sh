@@ -13,7 +13,7 @@ defineProps<Props>();
 </script>
 
 <template>
-  <GuestHome v-if="guest" :opinions="guest.opinions" :voices="guest.voices" />
+  <GuestHome v-if="guest" :opinions="guest.opinions" :shows="guest.shows" />
 
   <main v-else class="page-shell">
     <section v-if="rotation.length" class="flex flex-col gap-4">

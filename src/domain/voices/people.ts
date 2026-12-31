@@ -1,18 +1,27 @@
-import { and, asc, count, eq, inArray } from "drizzle-orm";
+import { and, asc, eq, inArray } from "drizzle-orm";
 import { db } from "void/db";
 import { appearances, posts } from "@schema";
 import { selectByIds } from "@/db/kernel";
 import { slugify } from "@/shared/slug";
 import { tmdbImage } from "@/shared/tmdb-image";
-import { voiceFileUrl, type QuotedPerson, type VoicePerson } from "@/shared/voices";
+import {
+  voiceFileUrl,
+  type QuotedPerson,
+  type VoiceGuest,
+  type VoicePerson,
+} from "@/shared/voices";
 import type { Post } from "./voices";
 
 /** Someone a page shows. `face` is an image's URL, `href` their own page. */
 export type Speaker = { name: string; face: string | null; href: string };
 
+export type Guest = Speaker & { knownFor: string };
+export type FacedGuest = Guest & { face: string };
+
 type HostedVoice = { slug: string; hosts: readonly VoicePerson[] };
+type VisitedVoice = { slug: string; guests: readonly VoiceGuest[] };
 type QuotedVoice = { slug: string; speakers: readonly QuotedPerson[] };
-type PeopledVoice = HostedVoice & { guests: readonly VoicePerson[] };
+type PeopledVoice = HostedVoice & VisitedVoice;
 
 /** A face is a path on TMDB, which starts with a slash, or the name of our own file. */
 function faceUrl(voiceSlug: string, face: string): string {
@@ -36,9 +45,12 @@ export function hostsOf(voice: HostedVoice): Speaker[] {
   return voice.hosts.map((host) => toSpeaker(voice.slug, host));
 }
 
-export function guestsOf(voice: PeopledVoice): Speaker[] {
-  const guests = voice.guests.map((guest) => toSpeaker(voice.slug, guest));
-  return [...guests.filter((guest) => guest.face), ...guests.filter((guest) => !guest.face)];
+/** The best known first. */
+export function guestsOf(voice: VisitedVoice): Guest[] {
+  return voice.guests.map((guest) => ({
+    ...toSpeaker(voice.slug, guest),
+    knownFor: guest.knownFor,
+  }));
 }
 
 /** Who was in each of these posts of a voice, by the post's id. */
@@ -65,29 +77,29 @@ export async function listPeople(voice: PeopledVoice, postIds: readonly string[]
   return byPost;
 }
 
-/** The guests with a photo who came most often, to any of these voices. */
-export async function listFrequentGuests(voices: readonly PeopledVoice[], limit: number) {
-  // Someone who came to two shows is one guest.
-  const guests = new Map(
-    voices.flatMap((voice) =>
-      voice.guests.map((guest) => [guest.personTmdbId, toSpeaker(voice.slug, guest)]),
-    ),
-  );
-  const rows = await db
-    .select({ personTmdbId: appearances.personTmdbId, episodeCount: count() })
-    .from(appearances)
-    .groupBy(appearances.personTmdbId);
-  const episodeCounts = new Map(rows.map((row) => [row.personTmdbId, row.episodeCount]));
+/**
+ * The matching guests who have a photo, the best known first. Each voice orders
+ * only its own, so a guest's place as a share of that whole list compares them.
+ */
+export function bestKnownGuests(
+  voices: readonly VisitedVoice[],
+  matches: (guest: VoiceGuest) => boolean,
+): FacedGuest[] {
+  const placed = voices.flatMap((voice) => {
+    const guests = guestsOf(voice);
+    return voice.guests.flatMap((guest, index) =>
+      matches(guest) ? [{ guest: guests[index]!, place: index / guests.length }] : [],
+    );
+  });
 
-  return [...guests]
-    .flatMap(([id, { name, face, href }]) =>
-      face ? [{ name, face, href, episodeCount: episodeCounts.get(id) ?? 0 }] : [],
-    )
-    .toSorted((a, b) => b.episodeCount - a.episodeCount)
-    .slice(0, limit);
+  // Someone who came to two shows is one guest, at the better of their places.
+  const guests = new Map<string, FacedGuest>();
+  for (const { guest } of placed.toSorted((a, b) => a.place - b.place)) {
+    const { face, href } = guest;
+    if (face && !guests.has(href)) guests.set(href, { ...guest, face });
+  }
+  return [...guests.values()];
 }
-
-export type FrequentGuest = Awaited<ReturnType<typeof listFrequentGuests>>[number];
 
 /** The posts of a voice that someone was in, newest first. */
 export async function listPostsWith(voiceSlug: string, personTmdbId: number): Promise<Post[]> {

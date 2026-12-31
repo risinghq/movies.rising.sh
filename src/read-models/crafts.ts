@@ -1,7 +1,7 @@
 import { crewByMedia } from "@/domain/catalog/credits";
 import { listCraftPeople, whoDid } from "@/domain/catalog/crafts";
 import { findMediaByTmdbIds } from "@/domain/catalog/media";
-import { listFrequentGuests } from "@/domain/voices/people";
+import { bestKnownGuests } from "@/domain/voices/people";
 import { listVoices } from "@/domain/voices/voices";
 import { CRAFTS, type Craft } from "@/shared/crafts";
 import { sql } from "drizzle-orm";
@@ -57,11 +57,7 @@ async function listCraftGuests(craft: Craft) {
   const voices = await listVoices();
   const guestIds = voices.flatMap((voice) => voice.guests.map((guest) => guest.personTmdbId));
   const skilled = await whoDid(craft, guestIds);
-  const narrowed = voices.map((voice) => ({
-    ...voice,
-    guests: voice.guests.filter((guest) => skilled.has(guest.personTmdbId)),
-  }));
-  return listFrequentGuests(narrowed, GUESTS);
+  return bestKnownGuests(voices, (guest) => skilled.has(guest.personTmdbId)).slice(0, GUESTS);
 }
 
 export async function loadCraftPage(craft: Craft) {

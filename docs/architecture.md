@@ -304,21 +304,26 @@ quoted. The main lines are what the quote is about; the rest is what others say
 around them. A line whose speaker is unknown has no host, and the page shows it
 without a name.
 
-`/explore`, the guest's home page and the first page of a show that is quoted
-open with opinions: a film and what one post said about it, taken in turn from
-the newest posts that hold quotes.
-[`loadOpinions`](../src/read-models/opinions.ts) picks them, and
-[`OpinionReel`](../src/islands/OpinionReel.vue) shows one at a time on a still
-of the film. On the show's own page
+The guest's home page and the first page of a show that is quoted open with
+opinions: a film and what one post said about it, taken in turn from the newest
+posts that hold quotes. [`loadOpinions`](../src/read-models/opinions.ts) picks
+them, and [`OpinionReel`](../src/islands/OpinionReel.vue) shows one at a time on
+a still of the film. On the show's own page
 [`VoiceOpening`](../src/components/voices/VoiceOpening.vue) lays the name of the
 show and its hosts on the same still. The part that lies on the still has
 `data-ground="dark"`, which gives it the dark colours in both themes.
 
-`/explore` then lists the titles that more than one voice came to, each voice as
-a tile with its hosts and newest films, and the guests who came most often.
-[`voiceTiles`](../src/read-models/voice-tiles.ts) reads the tiles, and the
-guest's home page shows the first few. A voice with post pages lists its posts
-as rows that open the post's page.
+`/explore` is an index: the shows, then the crafts. It repeats nothing that a
+show's own page holds. A show and a craft are both a
+[`StillTile`](../src/components/media/StillTile.vue), words on a still of a
+film. [`loadShowTiles`](../src/read-models/show-tiles.ts) reads the shows, for
+the guest's home page too. A voice with post pages lists its posts as rows that
+open the post's page.
+
+A show's guests are on its own page, the best known first. That order and the
+few words on each guest's work (`knownFor`) are written by hand in
+`db/voices/guests/`, since episodes, votes and views all put the wrong people
+first. A craft's page shows the guests who do that craft.
 
 A film's page shows the quotes that have audio from the post that quotes it
 most, and the other films of that post.

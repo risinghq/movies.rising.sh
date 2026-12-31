@@ -7,7 +7,14 @@ import type { LibraryStatus } from "@/shared/library-status";
 import type { ImportSource, ImportState } from "@/shared/import";
 import type { UsageEvent, UsagePlace } from "@/shared/usage";
 import type { FilmSeriesFilm } from "@/shared/types/metadata";
-import type { QuotedPerson, QuoteLine, TextPart, VoiceKind, VoicePerson } from "@/shared/voices";
+import type {
+  QuotedPerson,
+  QuoteLine,
+  TextPart,
+  VoiceGuest,
+  VoiceKind,
+  VoicePerson,
+} from "@/shared/voices";
 
 // SQLite takes a partial index only for a query that repeats its condition word
 // for word, without bound values. So the index and the query share this one.
@@ -413,8 +420,8 @@ export const voices = sqliteTable(
     titleCount: integer("title_count").notNull(),
     posterPaths: text("poster_paths", { mode: "json" }).$type<string[]>().notNull(),
     hosts: text("hosts", { mode: "json" }).$type<VoicePerson[]>().notNull().default([]),
-    // Who came to a show, the newest guest first.
-    guests: text("guests", { mode: "json" }).$type<VoicePerson[]>().notNull().default([]),
+    // Who came to a show, the best known first.
+    guests: text("guests", { mode: "json" }).$type<VoiceGuest[]>().notNull().default([]),
     // The hosts and the guests whom a quote names. A show has far more guests than these.
     speakers: text("speakers", { mode: "json" }).$type<QuotedPerson[]>().notNull().default([]),
     // The ids of the films and shows its people made, the newest first.

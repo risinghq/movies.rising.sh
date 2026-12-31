@@ -8,19 +8,17 @@ import {
   findPost,
   findVoice,
   findVoiceOfPerson,
-  listSharedTitles,
   listTalk,
-  listVoices,
   type Voice,
 } from "@/domain/voices/voices";
-import { listFrequentGuests } from "@/domain/voices/people";
+import { bestKnownGuests } from "@/domain/voices/people";
 import type { PostFilter } from "@/shared/voices";
 import { resetDb } from "@/test/d1";
 import { addEntry, addMedia, addUser, addWatch } from "@/test/fixtures";
 import { loadFilmTalk } from "./film-talk";
 import { loadOpinions, type Opinion } from "./opinions";
+import { loadShowTiles } from "./show-tiles";
 import { loadPersonVoice, loadPostPage, loadVoicePage, POSTS_PER_PAGE } from "./voice-page";
-import { voiceTiles } from "./voice-tiles";
 
 const movieKey = (tmdbId: number) => `movie:${tmdbId}`;
 
@@ -64,8 +62,14 @@ function guestShow(): VoiceSource {
       { slug: "sam", name: "Sam Gorski", aliases: ["Sam"], face: "/sam.jpg", personTmdbId: 1 },
     ],
     guests: [
-      { name: "Zoë Bell", aliases: [], face: null, personTmdbId: 2 },
-      { name: "Edward Lee", aliases: ["Ed Lee"], face: "/ed.jpg", personTmdbId: 3 },
+      { name: "Zoë Bell", aliases: [], knownFor: "stunts", face: null, personTmdbId: 2 },
+      {
+        name: "Edward Lee",
+        aliases: ["Ed Lee"],
+        knownFor: "food",
+        face: "/ed.jpg",
+        personTmdbId: 3,
+      },
     ],
     posts: show.posts.map((post, index) => ({ ...post, featuring: lineups[index] })),
   };
@@ -268,31 +272,39 @@ describe("loadFilmTalk", () => {
   });
 });
 
-describe("listSharedTitles", () => {
-  it("lists what several voices came to, and counts each episode once", async () => {
-    await load(voiceFile("a", [[1, 2], [2], [3]]));
-    await load(voiceFile("b", [[1], [2]]));
+describe("bestKnownGuests", () => {
+  const guest = (name: string, personTmdbId: number, face: string | null = "/face.jpg") => ({
+    name,
+    personTmdbId,
+    face,
+    knownFor: "films",
+  });
+  const long = {
+    slug: "long",
+    guests: [guest("First", 1), guest("Second", 2), guest("Third", 3), guest("Last", 4)],
+  };
+  const short = {
+    slug: "short",
+    guests: [guest("Third", 3), guest("No photo", 5, null), guest("Regular", 6)],
+  };
 
-    expect(await listSharedTitles(5)).toMatchObject([
-      { title: "Film 2", episodeCount: 3, voices: ["a", "b"] },
-      { title: "Film 1", episodeCount: 2, voices: ["a", "b"] },
-    ]);
+  it("lists each guest with a photo once, at the better of their places", () => {
+    const names = bestKnownGuests([long, short], () => true).map(({ name }) => name);
+
+    expect(names).toEqual(["First", "Third", "Second", "Regular", "Last"]);
+  });
+
+  it("keeps the place a guest has among all the guests of their show", () => {
+    const some = new Set([2, 6]);
+
+    const names = bestKnownGuests([short, long], ({ personTmdbId }) => some.has(personTmdbId));
+
+    expect(names.map(({ name }) => name)).toEqual(["Second", "Regular"]);
   });
 });
 
-describe("listFrequentGuests", () => {
-  it("lists a guest with a photo once, with the episodes of every show", async () => {
-    const show = await load(guestShow());
-    const other = await load({ ...guestShow(), slug: "other" });
-
-    expect(await listFrequentGuests([show, other], 5)).toMatchObject([
-      { name: "Edward Lee", episodeCount: 4 },
-    ]);
-  });
-});
-
-describe("voiceTiles", () => {
-  it("gives each voice its hosts, its newest films once and its newest post", async () => {
+describe("loadShowTiles", () => {
+  it("gives each show its hosts and its newest films once, and leaves out a person", async () => {
     await load(
       voiceFile("show", [
         [3, 1],
@@ -300,8 +312,9 @@ describe("voiceTiles", () => {
       ]),
     );
     await load({ ...talkShow(), slug: "hosted" });
+    await load({ ...voiceFile("someone", [[4]]), kind: "person", personTmdbId: 9 });
 
-    const rows = await voiceTiles(await listVoices());
+    const rows = await loadShowTiles();
 
     const films = Object.fromEntries(
       rows.map((row) => [row.slug, row.films.map((film) => film.title)]),
@@ -314,7 +327,6 @@ describe("voiceTiles", () => {
       "Ana",
       "Leo",
     ]);
-    expect(rows.find((row) => row.slug === "show")?.latest).toBe("post 1");
   });
 });
 
@@ -344,7 +356,7 @@ describe("the people in a post", () => {
     ]);
   });
 
-  it("shows who was in each post, and the show's guests from the newest", async () => {
+  it("shows who was in each post, and the show's guests in the order of the file", async () => {
     const page = await pageFor(await load(guestShow()), "all");
 
     expect(page.posts.map((post) => post.people.map((person) => person.name))).toEqual([
@@ -352,8 +364,10 @@ describe("the people in a post", () => {
       ["Sam Gorski"],
       ["Zoë Bell", "Edward Lee"],
     ]);
-    expect(page.guests.map((guest) => guest.name)).toEqual(["Edward Lee", "Zoë Bell"]);
-    expect(page.guests[1].face).toBeNull();
+    expect(page.guests).toMatchObject([
+      { name: "Zoë Bell", face: null, knownFor: "stunts" },
+      { name: "Edward Lee", knownFor: "food" },
+    ]);
   });
 
   it("lists the episodes of a guest on their own page, and only links a host to the show", async () => {

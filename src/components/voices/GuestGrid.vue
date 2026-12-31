@@ -1,13 +1,13 @@
 <script setup lang="ts">
-import type { Speaker } from "@/domain/voices/people";
+import type { Guest } from "@/domain/voices/people";
 import SectionTitle from "@/components/ui/SectionTitle.vue";
 import ShowAll from "@/components/ui/ShowAll.vue";
 import PersonFace from "./PersonFace.vue";
 
-defineProps<{ guests: readonly Speaker[] }>();
+defineProps<{ guests: readonly Guest[] }>();
 
-// Two rows: 4 faces wide on a phone, 8 on a desk.
-const PREVIEW = { phone: 8, desk: 16 };
+// Three rows of 3 on a phone, two rows of 6 on a desk.
+const PREVIEW = { phone: 9, desk: 12 };
 </script>
 
 <template>
@@ -21,8 +21,9 @@ const PREVIEW = { phone: 8, desk: 16 };
         :data-rest="index < PREVIEW.phone ? null : ''"
       >
         <a :href="guest.href" class="guest quiet-link rounded">
-          <PersonFace :person="guest" :size="64" />
-          {{ guest.name }}
+          <PersonFace :person="guest" :size="72" />
+          <span class="name">{{ guest.name }}</span>
+          <span class="known-for">{{ guest.knownFor }}</span>
         </a>
       </li>
     </ul>
@@ -38,28 +39,37 @@ const PREVIEW = { phone: 8, desk: 16 };
 <style scoped>
 .guests {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 1rem 0.5rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem 0.75rem;
 }
 
 .guest {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 0.5rem;
-  font-size: 0.75rem;
+  gap: 0.25rem;
   line-height: 1.35;
   text-align: center;
   text-wrap: balance;
 }
 
+.name {
+  margin-block-start: 0.25rem;
+  font-size: 0.8125rem;
+}
+
+.known-for {
+  color: var(--fg-subtle);
+  font-size: 0.75rem;
+}
+
 @media (width >= 48rem) {
   .guests {
-    grid-template-columns: repeat(8, minmax(0, 1fr));
-    gap: 1.5rem 1rem;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 2rem 1rem;
   }
 
-  .guests > :nth-child(-n + 16) {
+  .guests > :nth-child(-n + 12) {
     display: list-item;
   }
 }
