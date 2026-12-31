@@ -509,12 +509,16 @@ endpoint with `POST /__void/scheduled` when testing a cron locally.
 
 The craft pages read the `craft_people` table, never the credits. The crafts are
 in `src/shared/crafts.ts`, each with its TMDB jobs and the film that stands for
-it. `crons/crafts.ts` asks four times an hour, and the ranking runs when a week
-has passed: it reads the credits of every film with 2,000 votes or more, which
-is too much work for a page request. The partial index `idx_media_well_known`
-finds those films without a scan of all titles. The job reads the credits a few
-films at a time, rests after each read and ranks in the Worker, because D1
-refuses work when it did too much in the last 10 seconds.
+it. They are in three groups: the people who do the work by hand, those who run
+a crew, and those who decide how the film looks and sounds. The first group
+leads, because the credits put supervisors ahead of the performers and artists
+whose work is in the shot. After a craft is added, its page lists nobody until
+the next ranking. `crons/crafts.ts` asks four times an hour, and the ranking
+runs when a week has passed: it reads the credits of every film with 2,000 votes
+or more, which is too much work for a page request. The partial index
+`idx_media_well_known` finds those films without a scan of all titles. The job
+reads the credits a few films at a time, rests after each read and ranks in the
+Worker, because D1 refuses work when it did too much in the last 10 seconds.
 
 The title page reads public episode data and per-user watch marks separately.
 The show view carries a per-season episode count, the episodes of the first

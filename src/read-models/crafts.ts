@@ -3,13 +3,13 @@ import { listCraftPeople, whoDid } from "@/domain/catalog/crafts";
 import { findMediaByTmdbIds } from "@/domain/catalog/media";
 import { bestKnownGuests } from "@/domain/voices/people";
 import { listVoices } from "@/domain/voices/voices";
-import { CRAFTS, type Craft } from "@/shared/crafts";
+import { CRAFT_GROUPS, CRAFTS, type Craft } from "@/shared/crafts";
 import { sql } from "drizzle-orm";
 
 const GUESTS = 8;
 
 /** Each craft with the picture of one film, and who did the craft on it. */
-export async function loadCraftTiles(crafts: readonly Craft[] = CRAFTS) {
+export async function loadCraftTiles(crafts: readonly Craft[]) {
   const films = await findMediaByTmdbIds(
     crafts.map((craft) => ({ mediaType: "movie", tmdbId: craft.filmTmdbId })),
   );
@@ -51,6 +51,18 @@ function toTile({ slug, name, about }: Craft, film: Film | undefined, people: st
 }
 
 export type CraftTile = Awaited<ReturnType<typeof loadCraftTiles>>[number];
+
+/** Every craft as a tile, under the part its people play in a film. */
+export async function loadCraftGroups() {
+  const tiles = await loadCraftTiles(CRAFTS);
+  const bySlug = new Map(tiles.map((tile) => [tile.slug, tile]));
+
+  return CRAFT_GROUPS.map(({ title, hint, crafts }) => ({
+    title,
+    hint,
+    crafts: crafts.flatMap(({ slug }) => bySlug.get(slug) ?? []),
+  }));
+}
 
 /** The guests of every show who do this craft themselves. */
 async function listCraftGuests(craft: Craft) {
