@@ -6,7 +6,13 @@ import { countText } from "@/shared/voices";
 import PersonFace from "./PersonFace.vue";
 
 /** A show, on stills of the films it came to last. */
-const props = defineProps<{ show: ShowTile }>();
+const props = defineProps<{ show: ShowTile; wide: boolean }>();
+
+const sizes = computed(() =>
+  props.wide
+    ? "(width >= 64rem) 72rem, 100vw"
+    : "(width >= 64rem) 36rem, (width >= 40rem) 50vw, 100vw",
+);
 
 const counts = computed(() => {
   const { titleCount, postCount } = props.show;
@@ -19,8 +25,9 @@ const counts = computed(() => {
     :href="`/voices/${show.slug}`"
     :name="show.name"
     :films="show.films"
-    sizes="(width >= 64rem) 36rem, (width >= 40rem) 50vw, 100vw"
+    :sizes="sizes"
     class="show"
+    :class="{ wide }"
   >
     <template v-if="show.hosts.length" #faces>
       <span class="hosts" aria-hidden="true">
@@ -65,8 +72,14 @@ const counts = computed(() => {
   font-size: 0.75rem;
 }
 
+@media (width >= 40rem) {
+  .wide {
+    --tile-ratio: 21 / 9;
+  }
+}
+
 @media (width >= 64rem) {
-  .show {
+  .show:not(.wide) {
     --tile-ratio: 16 / 9;
   }
 }
