@@ -1,11 +1,13 @@
 <script setup lang="ts">
 import type { Props } from "./index.server";
+import StudioTiles from "@/components/company/StudioTiles.vue";
 import CraftTiles from "@/components/crafts/CraftTiles.vue";
 import PageSection from "@/components/ui/PageSection.vue";
 import PageTitle from "@/components/ui/PageTitle.vue";
 import PickTiles from "@/components/voices/PickTiles.vue";
 import ShowTiles from "@/components/voices/ShowTiles.vue";
 import { CRAFTS_PATH } from "@/shared/crafts";
+import { STUDIOS_PATH } from "@/shared/studios";
 import { PICKS_PATH } from "@/shared/voices";
 
 defineProps<Props>();
@@ -36,6 +38,13 @@ defineProps<Props>();
         <a :href="CRAFTS_PATH" class="accent-link">all crafts</a>
       </template>
       <CraftTiles :crafts="crafts" />
+    </PageSection>
+
+    <PageSection title="studios with a hand of their own">
+      <template #aside>
+        <a :href="STUDIOS_PATH" class="accent-link">all studios</a>
+      </template>
+      <StudioTiles :studios="studios" />
     </PageSection>
   </main>
 </template>

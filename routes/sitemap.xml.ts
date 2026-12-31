@@ -1,7 +1,9 @@
 import { defineHandler } from "void";
 import { listIndexedSlugs } from "@/domain/catalog/media";
 import { listPostPaths, listVoices } from "@/domain/voices/voices";
+import { companySlug } from "@/shared/company";
 import { CRAFTS, CRAFTS_PATH, craftPath } from "@/shared/crafts";
+import { STUDIOS, STUDIOS_PATH } from "@/shared/studios";
 import { PICKS_PATH } from "@/shared/voices";
 
 // The sitemap protocol allows 50,000 URLs per file.
@@ -16,6 +18,8 @@ export const GET = defineHandler(async (c) => {
     PICKS_PATH,
     CRAFTS_PATH,
     ...CRAFTS.map((craft) => craftPath(craft.slug)),
+    STUDIOS_PATH,
+    ...STUDIOS.map(({ tmdbId }) => `/company/${companySlug("company", tmdbId)}`),
     ...voices.map((voice) => `/voices/${voice.slug}`),
     ...postPaths,
   ];

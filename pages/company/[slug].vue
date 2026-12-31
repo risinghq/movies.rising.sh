@@ -3,6 +3,7 @@ import { computed } from "vue";
 import type { Props } from "./[slug].server";
 import CompanyFilterNav from "@/components/company/CompanyFilterNav.vue";
 import CompanyHeader from "@/components/company/CompanyHeader.vue";
+import StudioNotes from "@/components/company/StudioNotes.vue";
 import CompanyTitles from "@/islands/CompanyTitles.vue";
 import { Island } from "@/pages-runtime/Island";
 import ButtonLink from "@/components/ui/ButtonLink.vue";
@@ -24,6 +25,10 @@ function filterHref(filter: CompanyFilter) {
 <template>
   <main class="flex-1 font-mono">
     <CompanyHeader :company="company" />
+
+    <div v-if="studio" class="container w-full pt-6 pb-4">
+      <StudioNotes :studio="studio" />
+    </div>
 
     <div class="container w-full flex flex-col gap-4 pt-4 pb-10 sm:(gap-5 pt-5 pb-16)">
       <div class="flex flex-col gap-2 sm:(flex-row items-center justify-between)">
