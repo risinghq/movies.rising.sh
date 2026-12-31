@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import type { Props } from "./index.server";
 import CraftTiles from "@/components/crafts/CraftTiles.vue";
+import PageSection from "@/components/ui/PageSection.vue";
 import PageTitle from "@/components/ui/PageTitle.vue";
 
 defineProps<Props>();
@@ -14,6 +15,8 @@ defineProps<Props>();
         each craft, with a film that shows it and who did it there.
       </p>
     </div>
-    <CraftTiles :crafts="crafts" />
+    <PageSection v-for="group in groups" :key="group.title" :title="group.title" :hint="group.hint">
+      <CraftTiles :crafts="group.crafts" />
+    </PageSection>
   </main>
 </template>

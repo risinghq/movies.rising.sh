@@ -35,7 +35,7 @@ const rest = () => new Promise((resolve) => setTimeout(resolve, REST_MS));
  * fails the visitors too. So the batches are small, with a rest after each.
  */
 async function listCraftCredits(films: Film[]): Promise<Credit[]> {
-  const jobs = CRAFTS.flatMap((craft: Craft) => [...craft.jobs]);
+  const jobs = CRAFTS.flatMap((craft) => craft.jobs);
   const ids = films.map((film) => film.id);
   const credits: Credit[] = [];
 
