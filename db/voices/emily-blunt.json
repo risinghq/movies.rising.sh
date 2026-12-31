@@ -1,0 +1,65 @@
+{
+  "slug": "emily-blunt",
+  "name": "Emily Blunt",
+  "kind": "person",
+  "about": "The actor of Edge of Tomorrow, A Quiet Place and Oppenheimer.",
+  "url": "https://www.themoviedb.org/person/5081",
+  "language": "en",
+  "personTmdbId": 5081,
+  "hosts": [
+    {
+      "slug": "emily-blunt",
+      "name": "Emily Blunt",
+      "face": "/5nCSG5TL1bP1geD8aaBfaLnLLCD.jpg",
+      "personTmdbId": 5081
+    }
+  ],
+  "titles": {
+    "movie:578": {
+      "title": "Jaws",
+      "releaseDate": "1975-06-20",
+      "posterPath": "/lxM6kqilAdpdhqUl2biYp5frUxE.jpg"
+    },
+    "movie:947": {
+      "title": "Lawrence of Arabia",
+      "releaseDate": "1962-12-11",
+      "posterPath": "/AiAm0EtDvyGqNpVoieRw4u65vD1.jpg"
+    },
+    "movie:770": {
+      "title": "Gone with the Wind",
+      "releaseDate": "1939-12-15",
+      "posterPath": "/lNz2Ow0wGCAvzckW7EOjE03KcYv.jpg"
+    },
+    "movie:9326": {
+      "title": "Romancing the Stone",
+      "releaseDate": "1984-03-30",
+      "posterPath": "/qfIlVOYZH5RiZ0ndFKUpr5Zn2Bx.jpg"
+    }
+  },
+  "posts": [
+    {
+      "title": "Four favorites",
+      "url": "https://www.youtube.com/watch?v=QFWcv5rN7KE",
+      "publishedBy": "Letterboxd",
+      "publishedOn": "2024-05-05",
+      "mentions": [
+        {
+          "title": "movie:578",
+          "startsAtSeconds": 24
+        },
+        {
+          "title": "movie:947",
+          "startsAtSeconds": 30
+        },
+        {
+          "title": "movie:770",
+          "startsAtSeconds": 33
+        },
+        {
+          "title": "movie:9326",
+          "startsAtSeconds": 35
+        }
+      ]
+    }
+  ]
+}

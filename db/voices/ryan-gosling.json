@@ -1,0 +1,83 @@
+{
+  "slug": "ryan-gosling",
+  "name": "Ryan Gosling",
+  "kind": "person",
+  "about": "The actor of Drive, La La Land and Barbie.",
+  "url": "https://www.themoviedb.org/person/30614",
+  "language": "en",
+  "personTmdbId": 30614,
+  "hosts": [
+    {
+      "slug": "ryan-gosling",
+      "name": "Ryan Gosling",
+      "face": "/9VNFtyuhEe1yx2uG5ZIjF4EFbLS.jpg",
+      "personTmdbId": 30614
+    }
+  ],
+  "titles": {
+    "movie:12721": {
+      "title": "No Retreat, No Surrender",
+      "releaseDate": "1986-05-02",
+      "posterPath": "/bDwcHvRXIRVCD2RLACEsykzoHPe.jpg"
+    },
+    "movie:901": {
+      "title": "City Lights",
+      "releaseDate": "1931-02-06",
+      "posterPath": "/bXNvzjULc9jrOVhGfjcc64uKZmZ.jpg"
+    },
+    "movie:10328": {
+      "title": "Cocoon",
+      "releaseDate": "1985-06-21",
+      "posterPath": "/1rMrT8GW90as9kd4oVGhYQgGCLM.jpg"
+    },
+    "movie:105": {
+      "title": "Back to the Future",
+      "releaseDate": "1985-07-03",
+      "posterPath": "/vN5B5WgYscRGcQpVhHl6p9DDTP0.jpg"
+    },
+    "movie:38442": {
+      "title": "The Firemen's Ball",
+      "releaseDate": "1967-12-15",
+      "posterPath": "/yylEjPttmTDar0o92StlrO5ghmw.jpg"
+    },
+    "movie:1366": {
+      "title": "Rocky",
+      "releaseDate": "1976-12-03",
+      "posterPath": "/raayaQ9WTUGolsYHPWc2bGonu58.jpg"
+    }
+  },
+  "posts": [
+    {
+      "title": "Four favorites",
+      "url": "https://www.youtube.com/watch?v=OHc_EPLqiLw",
+      "publishedBy": "Letterboxd",
+      "publishedOn": "2026-12-25",
+      "mentions": [
+        {
+          "title": "movie:12721",
+          "startsAtSeconds": 16
+        },
+        {
+          "title": "movie:901",
+          "startsAtSeconds": 30
+        },
+        {
+          "title": "movie:10328",
+          "startsAtSeconds": 32
+        },
+        {
+          "title": "movie:105",
+          "startsAtSeconds": 48
+        },
+        {
+          "title": "movie:38442",
+          "startsAtSeconds": 50
+        },
+        {
+          "title": "movie:1366",
+          "startsAtSeconds": 53
+        }
+      ]
+    }
+  ]
+}

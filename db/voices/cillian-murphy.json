@@ -1,0 +1,65 @@
+{
+  "slug": "cillian-murphy",
+  "name": "Cillian Murphy",
+  "kind": "person",
+  "about": "The actor of Peaky Blinders and Oppenheimer.",
+  "url": "https://www.themoviedb.org/person/2037",
+  "language": "en",
+  "personTmdbId": 2037,
+  "hosts": [
+    {
+      "slug": "cillian-murphy",
+      "name": "Cillian Murphy",
+      "face": "/llkbyWKwpfowZ6C8peBjIV9jj99.jpg",
+      "personTmdbId": 2037
+    }
+  ],
+  "titles": {
+    "movie:4946": {
+      "title": "The Swimming Pool",
+      "releaseDate": "1969-01-31",
+      "posterPath": "/pIR9bZM0bN1TwM1tppP7wZ2eJrL.jpg"
+    },
+    "movie:11489": {
+      "title": "Rosetta",
+      "releaseDate": "1999-09-29",
+      "posterPath": "/buwLjQPPA9FaATvKzeAppLXiGMB.jpg"
+    },
+    "movie:29845": {
+      "title": "A Woman Under the Influence",
+      "releaseDate": "1974-11-18",
+      "posterPath": "/6EJ4JoTxnH1QmGTE9pPzgtW1cLW.jpg"
+    },
+    "movie:30970": {
+      "title": "Code Unknown",
+      "releaseDate": "2000-11-15",
+      "posterPath": "/kJJx2FNmiaep8WT21uMPY9qPzxL.jpg"
+    }
+  },
+  "posts": [
+    {
+      "title": "Closet picks",
+      "url": "https://www.youtube.com/watch?v=v4Ze7Yo9jgY",
+      "publishedBy": "The Criterion Collection",
+      "publishedOn": "2025-10-03",
+      "mentions": [
+        {
+          "title": "movie:4946",
+          "startsAtSeconds": 12
+        },
+        {
+          "title": "movie:11489",
+          "startsAtSeconds": 44
+        },
+        {
+          "title": "movie:29845",
+          "startsAtSeconds": 143
+        },
+        {
+          "title": "movie:30970",
+          "startsAtSeconds": 208
+        }
+      ]
+    }
+  ]
+}

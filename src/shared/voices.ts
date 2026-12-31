@@ -1,3 +1,5 @@
+export const PICKS_PATH = "/picks";
+
 export type VoiceKind = "show" | "person";
 
 /** Someone who was on a show. `face` is a path on TMDB or the name of our own file. */

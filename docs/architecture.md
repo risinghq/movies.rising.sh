@@ -319,12 +319,17 @@ a still of the film. On the show's own page
 show and its hosts on the same still. The part that lies on the still has
 `data-ground="dark"`, which gives it the dark colours in both themes.
 
-`/explore` is an index: the shows, then the crafts. It repeats nothing that a
-show's own page holds. A show and a craft are both a
+`/explore` is an index: the shows, then a few people's favorite films, then the
+crafts. It repeats nothing that a show's own page holds. Each of them is a
 [`StillTile`](../src/components/media/StillTile.vue), words on a still of a
 film. [`loadShowTiles`](../src/read-models/show-tiles.ts) reads the shows, for
-the guest's home page too. A voice with post pages lists its posts as rows that
+the guest's home page too. A show with post pages lists its posts as rows that
 open the post's page.
+
+`/picks` lists the actors and directors who chose films of their own, the newest
+list first. Each is a voice of kind `person` with itself in `hosts`, which gives
+it a face. A list by someone who does not make films has no `hosts`, so it stays
+out. [`loadPickTiles`](../src/read-models/pick-tiles.ts) reads them.
 
 A show's guests are on its own page, the best known first. That order and the
 few words on each guest's work (`knownFor`) are written by hand in

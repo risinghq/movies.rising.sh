@@ -1,0 +1,23 @@
+{
+  "durationSeconds": 12,
+  "hosts": ["amanda-seyfried"],
+  "quotes": [
+    {
+      "title": "movie:454",
+      "clip": "romeo-juliet-0-12",
+      "startsAtSeconds": 0,
+      "loudness": "5556863285658963676648976554863061999889989765578665557766786555886766898465665889877666655888756889878878789958769956400",
+      "lines": [
+        {
+          "host": "amanda-seyfried",
+          "main": true,
+          "text": "That's insane. That's an insane question. Luhrmann's Romeo and Juliet, Fried Green Tomatoes, The Philadelphia Story, and, oh, another one, Nosferatu.",
+          "starts": [
+            0.02, 0.16, 0.77, 0.96, 1.03, 1.51, 3.45, 5.38, 5.62, 5.68, 6.41,
+            6.66, 6.89, 7.73, 7.82, 8.45, 9.09, 9.64, 10.02, 10.38, 11.11
+          ]
+        }
+      ]
+    }
+  ]
+}

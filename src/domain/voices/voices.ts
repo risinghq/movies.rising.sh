@@ -72,6 +72,23 @@ export async function listNewestTitles(voiceSlug: string, limit: number) {
   );
 }
 
+/** The people of film who have a list of their own, with the films of the newest one. */
+export async function listNewestPicks(limit?: number) {
+  const lists = await db
+    .select({ voice: voices, postId: posts.id })
+    .from(voices)
+    .innerJoin(posts, and(eq(posts.voiceSlug, voices.slug), eq(posts.position, 0)))
+    .where(and(eq(voices.kind, "person"), sql`json_array_length(${voices.hosts}) > 0`))
+    .orderBy(desc(posts.publishedOn), asc(voices.name))
+    .limit(limit ?? -1);
+  const titles = await listPostTitles(lists.map(({ postId }) => postId));
+
+  return lists.map(({ voice, postId }) => ({
+    voice,
+    films: titles.filter((title) => title.postId === postId),
+  }));
+}
+
 export async function listPosts(
   voiceSlug: string,
   page: { limit: number; offset: number },

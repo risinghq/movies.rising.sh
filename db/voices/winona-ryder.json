@@ -1,0 +1,101 @@
+{
+  "slug": "winona-ryder",
+  "name": "Winona Ryder",
+  "kind": "person",
+  "about": "The actor of Beetlejuice, Heathers and Stranger Things.",
+  "url": "https://www.themoviedb.org/person/1920",
+  "language": "en",
+  "personTmdbId": 1920,
+  "hosts": [
+    {
+      "slug": "winona-ryder",
+      "name": "Winona Ryder",
+      "face": "/8RVrlgtua8b53wmK7oZAAkm0N5O.jpg",
+      "personTmdbId": 1920
+    }
+  ],
+  "titles": {
+    "movie:1786": {
+      "title": "Au Revoir les Enfants",
+      "releaseDate": "1987-10-07",
+      "posterPath": "/lXP90Vx7OcviBfbbokcaG6zVnPG.jpg"
+    },
+    "movie:91737": {
+      "title": "The Learning Tree",
+      "releaseDate": "1969-08-06",
+      "posterPath": "/kxA20n5Oiy4Xx9nAqeXAMJ00S2K.jpg"
+    },
+    "movie:29845": {
+      "title": "A Woman Under the Influence",
+      "releaseDate": "1974-11-18",
+      "posterPath": "/6EJ4JoTxnH1QmGTE9pPzgtW1cLW.jpg"
+    },
+    "movie:4816": {
+      "title": "Ghost Dog: The Way of the Samurai",
+      "releaseDate": "1999-10-06",
+      "posterPath": "/gjcl07r9zgQ9tVo9alyHmysPFfX.jpg"
+    },
+    "movie:1554": {
+      "title": "Down by Law",
+      "releaseDate": "1986-09-20",
+      "posterPath": "/4IyxoUQ7BB5kcSd7gASe2dTyWu7.jpg"
+    },
+    "movie:27223": {
+      "title": "Lost in America",
+      "releaseDate": "1985-02-08",
+      "posterPath": "/j7QiwUekGiYOmjKratNORIr35zg.jpg"
+    },
+    "movie:24276": {
+      "title": "Matewan",
+      "releaseDate": "1987-08-28",
+      "posterPath": "/kdQ2MCsrsC39Ta9x05sWOb9wi5B.jpg"
+    },
+    "movie:17962": {
+      "title": "After Life",
+      "releaseDate": "1999-04-17",
+      "posterPath": "/bs2M1hqAQl5LeAOPPRV4drwouZS.jpg"
+    }
+  },
+  "posts": [
+    {
+      "title": "Closet picks",
+      "url": "https://www.youtube.com/watch?v=7qAT_K_YQOA",
+      "publishedBy": "The Criterion Collection",
+      "publishedOn": "2024-08-28",
+      "mentions": [
+        {
+          "title": "movie:1786",
+          "startsAtSeconds": 22
+        },
+        {
+          "title": "movie:91737",
+          "startsAtSeconds": 67
+        },
+        {
+          "title": "movie:29845",
+          "startsAtSeconds": 95
+        },
+        {
+          "title": "movie:4816",
+          "startsAtSeconds": 143
+        },
+        {
+          "title": "movie:1554",
+          "startsAtSeconds": 181
+        },
+        {
+          "title": "movie:27223",
+          "startsAtSeconds": 184
+        },
+        {
+          "title": "movie:24276",
+          "startsAtSeconds": 218
+        },
+        {
+          "title": "movie:17962",
+          "startsAtSeconds": 235
+        }
+      ]
+    }
+  ]
+}

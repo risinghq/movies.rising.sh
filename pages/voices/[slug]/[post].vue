@@ -35,7 +35,7 @@ const details = computed(() =>
       <p class="flex flex-wrap gap-x-3 gap-y-1 text-xs text-fg-subtle">
         <span>{{ details }}</span>
         <a :href="post.url" class="quiet-link rounded underline underline-offset-2">
-          full episode
+          {{ voice.kind === "show" ? "full episode" : "full video" }}
         </a>
       </p>
       <PersonList v-if="people.length" :people="people" label="who was there" />

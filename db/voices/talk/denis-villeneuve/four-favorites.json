@@ -1,0 +1,81 @@
+{
+  "durationSeconds": 53,
+  "hosts": ["denis-villeneuve"],
+  "quotes": [
+    {
+      "title": "movie:62",
+      "clip": "2001-a-space-odyssey-6-15",
+      "startsAtSeconds": 6,
+      "loudness": "999998887898898995887886596898889898889999976887788878889878666999779887888878998888887753",
+      "lines": [
+        {
+          "host": "denis-villeneuve",
+          "main": true,
+          "text": "There's one of my favorite of all time that's at top there, that stayed there after many years, 2001: A Space Odyssey. For me, a perfect movie for many reasons.",
+          "starts": [
+            0.02, 0.28, 0.46, 0.61, 0.96, 1.33, 1.46, 1.72, 2.06, 2.24, 2.47,
+            2.72, 2.92, 3.09, 3.34, 3.58, 3.84, 4.12, 4.49, 4.92, 5.35, 5.72,
+            6.21, 6.37, 6.66, 6.73, 7.18, 7.55, 7.75, 7.98
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:28",
+      "clip": "apocalypse-now-15-22",
+      "startsAtSeconds": 15,
+      "loudness": "89898899789669957887889788888789877888689868988757789888988677799999888754",
+      "lines": [
+        {
+          "host": "denis-villeneuve",
+          "main": true,
+          "text": "Apocalypse Now from Coppola is probably the movie I watched the most in my life. It's a movie that I absolutely adore.",
+          "starts": [
+            0.02, 0.53, 0.8, 2.01, 2.27, 2.36, 2.69, 2.88, 3.43, 3.67, 3.91,
+            3.98, 4.29, 4.41, 4.55, 5.0, 5.12, 5.18, 5.41, 5.64, 5.75, 6.32
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:797",
+      "clip": "persona-23-45",
+      "startsAtSeconds": 23,
+      "loudness": "78888777899998788888888898788777899998887778889968868787578998878878886877655668887697788888877755547768998789888899898888778878888888989889776688999997887889778888988756889999888789788888885699898988778989867799999885987542",
+      "lines": [
+        {
+          "host": "denis-villeneuve",
+          "main": true,
+          "text": "I will say that a movie that absolutely floored me when I discovered Bergman in my twenties, it was like an earthquake in my life, and I have to put a Bergman movie there, and it will be definitely Persona, for a psychological exploration of this relationship between two women. To this day, one of my favorite film of all time.",
+          "starts": [
+            0.02, 0.11, 0.25, 0.52, 0.79, 0.88, 1.14, 1.36, 1.79, 2.17, 2.35,
+            2.52, 2.59, 3.14, 4.53, 4.68, 4.81, 5.76, 5.94, 6.15, 7.29, 8.42,
+            9.1, 9.23, 9.38, 9.99, 10.99, 11.1, 11.26, 11.34, 11.53, 11.59,
+            12.11, 12.37, 12.71, 12.85, 12.99, 13.09, 13.18, 13.65, 14.35,
+            14.84, 15.16, 15.76, 17.01, 17.12, 17.32, 17.97, 18.25, 18.46,
+            19.15, 19.24, 19.48, 19.64, 19.79, 19.92, 20.05, 20.41, 20.66,
+            20.96, 21.16
+          ]
+        }
+      ]
+    },
+    {
+      "title": "movie:78",
+      "clip": "blade-runner-45-53",
+      "startsAtSeconds": 45,
+      "loudness": "89877979999889887898868989888888778857868889987888989998887888788756788798899",
+      "lines": [
+        {
+          "host": "denis-villeneuve",
+          "main": true,
+          "text": "And the fourth one, my God, you're tough. I will cheat. I will put the Blade Runner and Close Encounters of the Third Kind together.",
+          "starts": [
+            0.02, 0.2, 0.28, 0.68, 0.99, 1.18, 1.42, 1.74, 2.24, 2.32, 2.42,
+            2.96, 3.02, 3.13, 3.39, 3.93, 4.23, 4.66, 4.79, 5.12, 5.44, 5.53,
+            5.6, 5.85, 6.35
+          ]
+        }
+      ]
+    }
+  ]
+}

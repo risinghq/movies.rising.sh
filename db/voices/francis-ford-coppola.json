@@ -1,0 +1,65 @@
+{
+  "slug": "francis-ford-coppola",
+  "name": "Francis Ford Coppola",
+  "kind": "person",
+  "about": "The director of The Godfather and Apocalypse Now.",
+  "url": "https://www.themoviedb.org/person/1776",
+  "language": "en",
+  "personTmdbId": 1776,
+  "hosts": [
+    {
+      "slug": "francis-ford-coppola",
+      "name": "Francis Ford Coppola",
+      "face": "/aKu99RyqE6Hoxu3d65YPqqG1fvW.jpg",
+      "personTmdbId": 1776
+    }
+  ],
+  "titles": {
+    "movie:10227": {
+      "title": "PlayTime",
+      "releaseDate": "1967-12-13",
+      "posterPath": "/kQOrS0DLUXYsqPMedM2G6NJcJBq.jpg"
+    },
+    "movie:232": {
+      "title": "Rumble Fish",
+      "releaseDate": "1983-10-09",
+      "posterPath": "/nwIUWs7cexC8Wk9c6ey8nFltAZd.jpg"
+    },
+    "movie:32196": {
+      "title": "Dance, Girl, Dance",
+      "releaseDate": "1940-08-30",
+      "posterPath": "/1gJuUG7SeVAbhmO9qXvkEVKY3Pq.jpg"
+    },
+    "movie:1052": {
+      "title": "Blow-Up",
+      "releaseDate": "1966-12-18",
+      "posterPath": "/jVDVpydUw8Z50naUDAG4NbRCrSa.jpg"
+    }
+  },
+  "posts": [
+    {
+      "title": "Closet picks",
+      "url": "https://www.youtube.com/watch?v=ZgWDtPVNQ7Y",
+      "publishedBy": "The Criterion Collection",
+      "publishedOn": "2024-12-25",
+      "mentions": [
+        {
+          "title": "movie:10227",
+          "startsAtSeconds": 9
+        },
+        {
+          "title": "movie:232",
+          "startsAtSeconds": 94
+        },
+        {
+          "title": "movie:32196",
+          "startsAtSeconds": 189
+        },
+        {
+          "title": "movie:1052",
+          "startsAtSeconds": 328
+        }
+      ]
+    }
+  ]
+}

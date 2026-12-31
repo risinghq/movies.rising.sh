@@ -1,0 +1,65 @@
+{
+  "slug": "jeff-bridges",
+  "name": "Jeff Bridges",
+  "kind": "person",
+  "about": "The actor of The Big Lebowski and Crazy Heart.",
+  "url": "https://www.themoviedb.org/person/1229",
+  "language": "en",
+  "personTmdbId": 1229,
+  "hosts": [
+    {
+      "slug": "jeff-bridges",
+      "name": "Jeff Bridges",
+      "face": "/xms1RAY6q7Lzp7wNeRCB0kzhucn.jpg",
+      "personTmdbId": 1229
+    }
+  ],
+  "titles": {
+    "movie:15": {
+      "title": "Citizen Kane",
+      "releaseDate": "1941-04-17",
+      "posterPath": "/sav0jxhqiH0bPr2vZFU0Kjt2nZL.jpg"
+    },
+    "movie:62": {
+      "title": "2001: A Space Odyssey",
+      "releaseDate": "1968-04-02",
+      "posterPath": "/ve72VxNqjGM69Uky4WTo2bK6rfq.jpg"
+    },
+    "movie:115": {
+      "title": "The Big Lebowski",
+      "releaseDate": "1998-03-06",
+      "posterPath": "/3bv6WAp6BSxxYvB5ozKFUYuRA8C.jpg"
+    },
+    "movie:10875": {
+      "title": "The Fabulous Baker Boys",
+      "releaseDate": "1989-10-13",
+      "posterPath": "/1nS8AxnoYE2Y1ANMpVKZnm8iLxP.jpg"
+    }
+  },
+  "posts": [
+    {
+      "title": "Four favorites",
+      "url": "https://www.youtube.com/watch?v=M3rcZ-7ZFvw",
+      "publishedBy": "Letterboxd",
+      "publishedOn": "2026-12-04",
+      "mentions": [
+        {
+          "title": "movie:15",
+          "startsAtSeconds": 3
+        },
+        {
+          "title": "movie:62",
+          "startsAtSeconds": 6
+        },
+        {
+          "title": "movie:115",
+          "startsAtSeconds": 10
+        },
+        {
+          "title": "movie:10875",
+          "startsAtSeconds": 15
+        }
+      ]
+    }
+  ]
+}

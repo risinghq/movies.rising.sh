@@ -1,0 +1,65 @@
+{
+  "slug": "amanda-seyfried",
+  "name": "Amanda Seyfried",
+  "kind": "person",
+  "about": "The actor of Mean Girls, Mamma Mia! and Mank.",
+  "url": "https://www.themoviedb.org/person/71070",
+  "language": "en",
+  "personTmdbId": 71070,
+  "hosts": [
+    {
+      "slug": "amanda-seyfried",
+      "name": "Amanda Seyfried",
+      "face": "/gPNOoCM0Wk2qzUMAonnFY6hI80a.jpg",
+      "personTmdbId": 71070
+    }
+  ],
+  "titles": {
+    "movie:454": {
+      "title": "Romeo + Juliet",
+      "releaseDate": "1996-11-01",
+      "posterPath": "/dJCDUkXhfRdc4q8e4VCKEBbqzBT.jpg"
+    },
+    "movie:1633": {
+      "title": "Fried Green Tomatoes",
+      "releaseDate": "1991-12-27",
+      "posterPath": "/g71l1vbJwyAAYk8zKCkIQQ58qcb.jpg"
+    },
+    "movie:981": {
+      "title": "The Philadelphia Story",
+      "releaseDate": "1940-12-05",
+      "posterPath": "/dKUubjvxO78XDts6VP1Ggcp4R9O.jpg"
+    },
+    "movie:426063": {
+      "title": "Nosferatu",
+      "releaseDate": "2024-12-25",
+      "posterPath": "/d0B8xDdqBZlzlPEzES8lu5LlNQn.jpg"
+    }
+  },
+  "posts": [
+    {
+      "title": "Four favorites",
+      "url": "https://www.youtube.com/watch?v=u1nzwmQ3wyY",
+      "publishedBy": "Letterboxd",
+      "publishedOn": "2026-12-03",
+      "mentions": [
+        {
+          "title": "movie:454",
+          "startsAtSeconds": 2
+        },
+        {
+          "title": "movie:1633",
+          "startsAtSeconds": 4
+        },
+        {
+          "title": "movie:981",
+          "startsAtSeconds": 6
+        },
+        {
+          "title": "movie:426063",
+          "startsAtSeconds": 10
+        }
+      ]
+    }
+  ]
+}
