@@ -6,7 +6,7 @@ import { voiceFileUrl, type QuoteLine } from "@/shared/voices";
 import { speakerOf, type Speaker } from "./people";
 
 /** No speaker when it is unclear who talks. */
-export type SpokenLine = Omit<QuoteLine, "host"> & { speaker: Speaker | null };
+export type SpokenLine = Omit<QuoteLine, "host" | "unclear"> & { speaker: Speaker | null };
 type Clip = { src: string; loudness: string };
 /** No clip when the quote was written. */
 type Quote = ReturnType<typeof toQuote>;
@@ -23,7 +23,13 @@ function fingerprint(content: string): string {
   return hash.toString(36);
 }
 
-function clipOf({ quote, postSlug, voice }: QuoteRow): Clip | null {
+type ClipRow = {
+  quote: { clip: string | null; loudness: string | null };
+  postSlug: string | null;
+  voice: { slug: string };
+};
+
+export function clipOf({ quote, postSlug, voice }: ClipRow): Clip | null {
   if (!quote.clip || !quote.loudness || !postSlug) return null;
   // A clip that is cut again keeps its file name, and a browser keeps the old
   // sound for a day. A new address keeps the sound and the words together.
@@ -43,8 +49,10 @@ function toQuote(row: QuoteRow) {
     context: quote.context,
     startsAtSeconds: quote.startsAtSeconds,
     clip: clipOf(row),
-    lines: quote.lines.map(({ host, ...line }): SpokenLine => ({
-      ...line,
+    lines: quote.lines.map(({ host, main, text, starts }): SpokenLine => ({
+      main,
+      text,
+      starts,
       speaker: speakerOf(voice, host),
     })),
   };

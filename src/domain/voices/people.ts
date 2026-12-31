@@ -15,6 +15,9 @@ import type { Post } from "./voices";
 /** Someone a page shows. `face` is an image's URL, `href` their own page. */
 export type Speaker = { name: string; face: string | null; href: string };
 
+/** Someone whom a quote can name, by the slug it uses. */
+export type CastMember = Speaker & { slug: string };
+
 export type Guest = Speaker & { knownFor: string };
 export type FacedGuest = Guest & { face: string };
 
@@ -39,6 +42,11 @@ function toSpeaker(voiceSlug: string, person: VoicePerson): Speaker {
 export function speakerOf(voice: QuotedVoice, slug: string | null): Speaker | null {
   const speaker = voice.speakers.find((candidate) => candidate.slug === slug);
   return speaker ? toSpeaker(voice.slug, speaker) : null;
+}
+
+/** Everyone whom a quote of this voice can name. */
+export function castOf(voice: QuotedVoice): CastMember[] {
+  return voice.speakers.map((person) => ({ slug: person.slug, ...toSpeaker(voice.slug, person) }));
 }
 
 export function hostsOf(voice: HostedVoice): Speaker[] {

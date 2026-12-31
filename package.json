@@ -18,6 +18,7 @@
     "db:seed:remote": "bun scripts/setup.ts --remote",
     "voices": "bun scripts/load-voices.ts",
     "voices:files": "bun scripts/upload-voice-files.ts",
+    "voices:names": "bun scripts/write-line-names.ts",
     "fixtures:fetch": "bun --env-file .env scripts/fetch-metadata.ts --all",
     "fixtures:trending": "bun --env-file .env scripts/fetch-metadata.ts --trending",
     "deploy": "vp exec void deploy --platform cloudflare",

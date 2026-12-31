@@ -245,10 +245,10 @@ is disallowed. GPTBot was about 80% of crawler requests, and Googlebot and
 Bingbot are separate user agents, so the opt-out does not touch search.
 `robots.txt` is voluntary. Add an edge block only if a crawler ignores it.
 
-The admin page at `/admin` is the one place a title is indexed by hand. It is
-visible to the user whose email equals `ADMIN_EMAIL` and answers 404 to anyone
-else, as do `/api/admin/*`. It shows tier counts, how many indexed titles are
-due and the age of the oldest, and the last 20 `ingest_runs`. Each run is a cron
+The admin page at `/admin` is the one place a title is indexed by hand. Every
+page under it, and `/api/admin/*`, answers 401 to a guest and 404 to a user
+without the `admin` role. It shows tier counts, how many indexed titles are due
+and the age of the oldest, and the last 20 `ingest_runs`. Each run is a cron
 batch that queued titles, or an admin action with its actor
 (`src/services/catalog-admin.ts`). A jump in D1 writes traces to a row there.
 
@@ -303,6 +303,12 @@ names its speaker by slug: every host has one, and so does a guest who is
 quoted. The main lines are what the quote is about; the rest is what others say
 around them. A line whose speaker is unknown has no host, and the page shows it
 without a name.
+
+An admin names those speakers by ear at `/admin/talk`, or marks a line `unclear`
+when listening does not tell. [`nameLine`](../src/domain/voices/line-names.ts)
+puts the name in the quote, so the page shows it at once, and in `line_names`,
+where it waits to be written to the talk file. The files stay the source: a load
+stops while a voice has a name that its files lack.
 
 The guest's home page and the first page of a show that is quoted open with
 opinions: a film and what one post said about it, taken in turn from the newest

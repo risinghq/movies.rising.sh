@@ -100,6 +100,8 @@ const talkLine = v.pipe(
   v.strictObject({
     /** Null when it is unclear who talks. */
     host: v.nullable(slug),
+    /** Set once someone listened and could not tell. */
+    unclear: v.optional(v.boolean()),
     /** The part of the clip that is quoted. The other lines are around it. */
     main: v.optional(v.boolean(), false),
     /** Word for word, without stutters. */
@@ -251,6 +253,11 @@ function readStarts(voiceSlug: string): Starts {
 function readGuests(voiceSlug: string): NamedGuest[] {
   const path = join(GUESTS_DIR, `${voiceSlug}.json`);
   return existsSync(path) ? readJson(guestsFile, path) : [];
+}
+
+/** Where the talk of a post is kept. */
+export function talkPath(voiceSlug: string, page: string): string {
+  return join(TALK_DIR, voiceSlug, `${page}.json`);
 }
 
 function readTalks(voiceSlug: string): Map<string, Talk> {

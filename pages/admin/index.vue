@@ -41,6 +41,10 @@ function timeText(ms: number) {
         <Island :of="CatalogRefresh" />
       </PageSection>
 
+      <PageSection title="who is talking" hint="Listen to a show and name the voices in it.">
+        <a href="/admin/talk" class="accent-link self-start">lines without a name</a>
+      </PageSection>
+
       <PageSection title="recent runs">
         <p v-if="runs.length === 0" class="font-mono text-sm text-fg-subtle">no runs yet</p>
         <ul v-else class="divide-y divide-border font-mono text-xs">

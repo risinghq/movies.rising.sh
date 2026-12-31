@@ -513,3 +513,23 @@ export const quotes = sqliteTable(
   },
   (t) => [primaryKey({ columns: [t.postId, t.position] }), index("idx_quotes_media").on(t.mediaId)],
 );
+
+// Who says a line of a talk file, as an admin heard it. A row waits here until
+// its name is in the file and the voice is loaded again. It refers to no row
+// above, since a load replaces them.
+export const lineNames = sqliteTable(
+  "line_names",
+  {
+    voiceSlug: text("voice_slug").notNull(),
+    postSlug: text("post_slug").notNull(),
+    clip: text("clip").notNull(),
+    // The line's place in the clip.
+    line: integer("line").notNull(),
+    // What the line said then, so a name never lands on other words.
+    text: text("text").notNull(),
+    // Null when the admin could not tell.
+    speaker: text("speaker"),
+    namedAt: integer("named_at").notNull(),
+  },
+  (t) => [primaryKey({ columns: [t.voiceSlug, t.postSlug, t.clip, t.line] })],
+);
