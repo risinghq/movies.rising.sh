@@ -7,7 +7,7 @@ import PersonFaces from "./PersonFaces.vue";
 import PostDetails from "./PostDetails.vue";
 import PosterRow from "./PosterRow.vue";
 
-const props = defineProps<{ voiceSlug: string; post: ListedPost }>();
+const props = defineProps<{ voiceSlug: string; post: ListedPost; showPeople: boolean }>();
 
 const FILMS = 6;
 
@@ -43,7 +43,7 @@ const counts = computed(() => {
       :published-on="post.publishedOn"
     />
     <PersonFaces
-      v-if="post.people.length"
+      v-if="showPeople && post.people.length"
       :people="post.people"
       label="who was there"
       class="mt-1"

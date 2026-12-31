@@ -23,6 +23,8 @@ const props = defineProps<Props>();
 const isShow = computed(() => props.voice.kind === "show");
 // A show that mostly covers one film an episode reads as one grid, not a page of headings.
 const oneGrid = computed(() => isShow.value && props.voice.titleCount < props.voice.postCount * 2);
+// The header already shows the one person of a show that never has anybody else.
+const castVaries = computed(() => props.hosts.length + props.guests.length > 1);
 
 const origin = computed(() => {
   const { personTmdbId, name, url } = props.voice;
@@ -126,7 +128,7 @@ const filters = computed(() => {
 
         <ul v-else class="flex flex-col divide-y divide-border border-y border-border">
           <li v-for="post in posts" :key="post.id">
-            <EpisodeRow :voice-slug="voice.slug" :post="post" />
+            <EpisodeRow :voice-slug="voice.slug" :post="post" :show-people="castVaries" />
           </li>
         </ul>
       </section>
