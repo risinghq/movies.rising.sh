@@ -6,7 +6,7 @@ import { clipSeconds } from "@/shared/spoken-words";
 import type { QuoteLine } from "@/shared/voices";
 import { clipOf } from "./quotes";
 
-export type LineName = Omit<typeof lineNames.$inferSelect, "namedAt">;
+type LineName = Omit<typeof lineNames.$inferSelect, "namedAt">;
 
 export type UnnamedPost = Awaited<ReturnType<typeof listUnnamedPosts>>[number];
 
