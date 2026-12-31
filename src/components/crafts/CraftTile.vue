@@ -14,11 +14,11 @@ const credit = computed(() => creditLine(props.craft.people));
 <template>
   <StillTile
     :href="craftPath(craft.slug)"
+    :name="craft.name"
     :films="craft.film ? [craft.film] : []"
     sizes="(width >= 64rem) 17rem, (width >= 40rem) 50vw, 100vw"
     class="craft"
   >
-    <span class="name">{{ craft.name }}</span>
     <span v-if="craft.film && credit" class="credit">
       {{ credit }}
       <span class="film">{{ craft.film.title }}</span>
@@ -27,13 +27,6 @@ const credit = computed(() => creditLine(props.craft.people));
 </template>
 
 <style scoped>
-.name {
-  font-size: 1.125rem;
-  font-weight: 500;
-  line-height: 1.25;
-  transition: color 150ms ease-out;
-}
-
 .credit {
   color: var(--fg-muted);
   font-family: var(--font-mono, monospace);
@@ -47,12 +40,6 @@ const credit = computed(() => creditLine(props.craft.people));
   color: var(--fg-subtle);
   text-overflow: ellipsis;
   white-space: nowrap;
-}
-
-@media (hover: hover) and (pointer: fine) {
-  .craft:hover .name {
-    color: var(--accent);
-  }
 }
 
 @media (width >= 64rem) {

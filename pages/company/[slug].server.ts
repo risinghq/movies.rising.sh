@@ -4,8 +4,10 @@ import { pageHead } from "@/shared/head";
 import { getUser } from "void/auth";
 import { logger } from "void/log";
 import { findCompany } from "@/domain/catalog/metadata";
+import { loadStudioTiles } from "@/read-models/studios";
 import { listCompanyTitles, type CompanyTitle } from "@/services/company-titles";
 import { parseCompanyFilter, parseCompanySlug } from "@/shared/company";
+import { findStudio } from "@/shared/studios";
 
 export type Props = InferProps<typeof loader>;
 
@@ -15,6 +17,9 @@ export const loader = defineHandler(async (c) => {
   if (!company) return c.notFound();
 
   const filter = parseCompanyFilter(c.req.query("type"));
+  const known = company.kind === "company" ? findStudio(company.tmdbId) : undefined;
+  const [studio] = known && filter === "all" ? await loadStudioTiles([known]) : [];
+
   const user = getUser();
   let titles: CompanyTitle[] = [];
   let hasMore = false;
@@ -33,16 +38,15 @@ export const loader = defineHandler(async (c) => {
     c.header("Cache-Control", "no-store"); // The next visitor should get another try.
   }
 
-  return { company, filter, titles, hasMore, failed };
+  return { company, studio, filter, titles, hasMore, failed };
 });
 
-export const head = defineHead<Props>((c, { company }) =>
-  pageHead({
+export const head = defineHead<Props>((c, { company, studio }) => {
+  const works = company.kind === "network" ? "Shows on" : "Films and shows from";
+
+  return pageHead({
     title: company.name,
     canonicalPath: c.req.path,
-    description:
-      company.kind === "network"
-        ? `Shows on ${company.name}, with what you have tracked.`
-        : `Films and shows from ${company.name}, with what you have tracked.`,
-  }),
-);
+    description: studio?.about ?? `${works} ${company.name}, with what you have tracked.`,
+  });
+});

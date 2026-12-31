@@ -9,11 +9,17 @@ type Film = { posterPath: string | null; backdropPath: string | null };
  */
 defineProps<{
   href: string;
+  name: string;
   films: readonly Film[];
   /** The width the card shows at, as the `sizes` of an image. */
   sizes: string;
 }>();
-defineSlots<{ default: () => unknown }>();
+defineSlots<{
+  /** Faces, over the name. */
+  faces?: () => unknown;
+  /** What to know before opening it, under the name. */
+  default?: () => unknown;
+}>();
 </script>
 
 <template>
@@ -29,7 +35,11 @@ defineSlots<{ default: () => unknown }>();
         :style="{ '--turn': index }"
       />
     </span>
-    <span class="words"><slot /></span>
+    <span class="words">
+      <slot name="faces" />
+      <span class="name">{{ name }}</span>
+      <slot />
+    </span>
   </a>
 </template>
 
@@ -75,6 +85,20 @@ defineSlots<{ default: () => unknown }>();
   gap: 0.25rem;
   padding: 1rem;
   overflow-wrap: anywhere;
+}
+
+.name {
+  font-family: var(--font-sans, sans-serif);
+  font-size: var(--tile-name-size, 1.125rem);
+  font-weight: 500;
+  line-height: 1.25;
+  transition: color 150ms ease-out;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .tile:hover .name {
+    color: var(--accent);
+  }
 }
 
 @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {

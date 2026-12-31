@@ -17,14 +17,16 @@ const counts = computed(() => {
 <template>
   <StillTile
     :href="`/voices/${show.slug}`"
+    :name="show.name"
     :films="show.films"
     sizes="(width >= 64rem) 36rem, (width >= 40rem) 50vw, 100vw"
     class="show"
   >
-    <span v-if="show.hosts.length" class="hosts" aria-hidden="true">
-      <PersonFace v-for="host in show.hosts" :key="host.href" :person="host" :size="40" />
-    </span>
-    <span class="name">{{ show.name }}</span>
+    <template v-if="show.hosts.length" #faces>
+      <span class="hosts" aria-hidden="true">
+        <PersonFace v-for="host in show.hosts" :key="host.href" :person="host" :size="40" />
+      </span>
+    </template>
     <span class="about">{{ show.about }}</span>
     <span class="counts">{{ counts }}</span>
   </StillTile>
@@ -33,6 +35,7 @@ const counts = computed(() => {
 <style scoped>
 .show {
   --tile-ratio: 4 / 3;
+  --tile-name-size: 1.375rem;
 }
 
 .hosts {
@@ -48,13 +51,6 @@ const counts = computed(() => {
   margin-inline-start: -0.5rem;
 }
 
-.name {
-  font-size: 1.375rem;
-  font-weight: 500;
-  line-height: 1.25;
-  transition: color 150ms ease-out;
-}
-
 .about {
   max-inline-size: 26rem;
   color: var(--fg-muted);
@@ -67,12 +63,6 @@ const counts = computed(() => {
   color: var(--fg-subtle);
   font-family: var(--font-mono, monospace);
   font-size: 0.75rem;
-}
-
-@media (hover: hover) and (pointer: fine) {
-  .show:hover .name {
-    color: var(--accent);
-  }
 }
 
 @media (width >= 64rem) {

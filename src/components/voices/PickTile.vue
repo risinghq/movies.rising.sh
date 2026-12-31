@@ -10,14 +10,16 @@ defineProps<{ pick: PickTile }>();
 <template>
   <StillTile
     :href="`/voices/${pick.slug}`"
+    :name="pick.name"
     :films="pick.films"
     sizes="(width >= 64rem) 23rem, (width >= 40rem) 50vw, 100vw"
     class="pick"
   >
-    <span class="faces" aria-hidden="true">
-      <PersonFace v-for="person in pick.people" :key="person.href" :person="person" :size="56" />
-    </span>
-    <span class="name">{{ pick.name }}</span>
+    <template #faces>
+      <span class="faces" aria-hidden="true">
+        <PersonFace v-for="person in pick.people" :key="person.href" :person="person" :size="56" />
+      </span>
+    </template>
     <span class="films">{{ pick.films.map((film) => film.title).join(", ") }}</span>
   </StillTile>
 </template>
@@ -40,13 +42,6 @@ defineProps<{ pick: PickTile }>();
   margin-inline-start: -0.75rem;
 }
 
-.name {
-  font-size: 1.125rem;
-  font-weight: 500;
-  line-height: 1.25;
-  transition: color 150ms ease-out;
-}
-
 .films {
   display: -webkit-box;
   overflow: hidden;
@@ -56,11 +51,5 @@ defineProps<{ pick: PickTile }>();
   line-height: 1.4;
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 2;
-}
-
-@media (hover: hover) and (pointer: fine) {
-  .pick:hover .name {
-    color: var(--accent);
-  }
 }
 </style>
