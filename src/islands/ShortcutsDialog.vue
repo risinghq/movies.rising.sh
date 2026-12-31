@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { onMounted, ref } from "vue";
-import { Dialog } from "@risinghq/ui/vapor/overlay";
+import { Dialog } from "@risinghq/ui/vapor/dialog";
 import PaletteKey from "@/components/ui/PaletteKey.vue";
 
 const isOpen = ref(false);

@@ -2,8 +2,14 @@
 // find in the cache. Pages render on the server, so no script would import theirs.
 import "@fontsource-variable/geist";
 import "@fontsource-variable/geist-mono";
-import "@risinghq/ui/theme/components.css";
+import "@risinghq/ui/theme/part.css";
+import "@risinghq/ui/theme/visually-hidden.css";
+import "@risinghq/ui/theme/button.css";
+import "@risinghq/ui/theme/field.css";
+import "@risinghq/ui/theme/input.css";
+import "@risinghq/ui/theme/dialog.css";
 import "@risinghq/ui/theme/overlay.css";
+import "@risinghq/ui/theme/toast.css";
 import "./kit.css";
 import "./theme.css";
 import "virtual:uno.css";
