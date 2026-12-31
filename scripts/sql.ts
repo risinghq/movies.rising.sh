@@ -1,4 +1,4 @@
-import { execSync } from "node:child_process";
+import { execFileSync, execSync } from "node:child_process";
 import { mkdirSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
@@ -50,6 +50,18 @@ export function deleteWhere(table: string, column: string, value: string): strin
 
 export function run(command: string) {
   execSync(command, { stdio: "inherit" });
+}
+
+/** The rows that one statement reads. */
+export function querySql<Row>(statement: string, target: { remote: boolean }): Row[] {
+  const place = target.remote ? ["--remote", "--yes"] : [];
+  const output = execFileSync(
+    "vp",
+    ["exec", "void", "db", "execute", ...place, "--json", statement],
+    { encoding: "utf8" },
+  );
+  const [{ results }] = JSON.parse(output) as [{ results: Row[] }];
+  return results;
 }
 
 export function executeSql(statements: readonly string[], target: { remote: boolean }) {

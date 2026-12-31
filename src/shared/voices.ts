@@ -13,6 +13,8 @@ export type TextPart = { text: string; href: string | null };
 /** What one person says in a quote. No host when the voice is unclear or is the author's. */
 export type QuoteLine = {
   host: string | null;
+  /** Someone listened and could not tell who talks. */
+  unclear?: boolean;
   /** The part that is quoted. The other lines are what is said around it. */
   main: boolean;
   text: string;

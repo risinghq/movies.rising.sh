@@ -103,6 +103,21 @@ Without a slug it loads every file. `--remote` loads the deployed database, and
 a deploy does not do it for you. Anonymous visitors may see the previous version
 for up to an hour.
 
+Names given to speakers at `/admin/talk` wait in the database. Write them to the
+talk files, commit the diff, then load the voice, which clears them:
+
+```sh
+bun run voices:names --remote
+bun run voices todopoderosos --remote
+```
+
+`ADMIN_EMAIL` only acts when an account is created. To make an existing account
+an admin, set its `role`:
+
+```sh
+vp exec void db execute --remote "UPDATE user SET role = 'admin' WHERE username = '<name>'"
+```
+
 Audio clips and hosts' faces are not in the repository. Upload a folder of them
 under the post's address, or under `faces`:
 
