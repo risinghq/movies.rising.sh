@@ -11,6 +11,7 @@ const tmdb = vi.hoisted(() => ({
   fetchMovieDetail: vi.fn<(tmdbId: number) => Promise<unknown>>(),
   fetchShowDetail: vi.fn<(tmdbId: number) => Promise<unknown>>(),
   fetchFilmSeries: vi.fn<(tmdbId: number) => Promise<unknown>>(),
+  TmdbNotFoundError: class extends Error {},
 }));
 vi.mock("@/integrations/tmdb", () => ({ ...tmdb, tmdbToken: () => "token" }));
 const catalog = vi.hoisted(() => ({
@@ -193,6 +194,18 @@ describe("reconcile", () => {
 
     expect(await reconcileMediaDetails()).toBe(1);
     expect(queue.send).toHaveBeenCalledWith({ kind: "media-details", mediaId: indexed });
+  });
+
+  it("leaves a title that TMDB deleted alone, and retries one that failed", async () => {
+    const mediaId = await addMedia({ tmdbId: 1 });
+
+    tmdb.fetchMovieDetail.mockRejectedValue(new Error("down"));
+    expect((await runHydrationMessage({ kind: "media-details", mediaId })).ok).toBe(false);
+    expect(await reconcileMediaDetails()).toBe(1);
+
+    tmdb.fetchMovieDetail.mockRejectedValue(new tmdb.TmdbNotFoundError("gone"));
+    expect((await runHydrationMessage({ kind: "media-details", mediaId })).ok).toBe(true);
+    expect(await reconcileMediaDetails()).toBe(0);
   });
 });
 
