@@ -56,6 +56,7 @@ export default defineConfig({
     // a Worker whose workers.dev and preview URL state the config leaves out.
     workers_dev: false,
     preview_urls: false,
+    observability: { enabled: true, redact_query_string: true, issues: { enabled: true } },
     // Voice clips and hosts' faces, which scripts/upload-voice-files.ts puts there.
     r2_buckets: [{ binding: "STORAGE", bucket_name: "movies-files" }],
     // rising.sh is onboarded for Email Sending on the account. Leaving
