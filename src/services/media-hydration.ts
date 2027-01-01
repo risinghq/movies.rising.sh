@@ -5,6 +5,7 @@ import {
   fetchMovieDetail,
   fetchSeasonEpisodes,
   fetchShowDetail,
+  TmdbNotFoundError,
   tmdbToken,
 } from "@/integrations/tmdb";
 import {
@@ -12,6 +13,7 @@ import {
   findMediaBySlug,
   listMediaNeedingDetails,
   markDetailsFailedWrite,
+  markDetailsGoneWrite,
   mediaScalarsWrite,
   promoteMedia,
   type MediaRecord,
@@ -62,7 +64,13 @@ async function hydrateMediaDetails(item: MediaRecord): Promise<HydrationOutcome>
     (cause): HydrationError => ({ kind: "tmdb_unavailable", cause }),
   );
   if (!fetched.ok) {
-    await recordFailure(markDetailsFailedWrite(item.id, summarizeCause(fetched.error.cause)));
+    const { cause } = fetched.error;
+    if (cause instanceof TmdbNotFoundError) {
+      await recordFailure(markDetailsGoneWrite(item.id, cause.message));
+      return { ok: true, skipped: true };
+    }
+
+    await recordFailure(markDetailsFailedWrite(item.id, summarizeCause(cause)));
     return { ok: false, error: fetched.error };
   }
 

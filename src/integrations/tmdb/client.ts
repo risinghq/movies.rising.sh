@@ -3,6 +3,14 @@ import { edgeCache } from "@/shared/edge-cache";
 
 const TMDB_BASE = "https://api.themoviedb.org/3";
 
+/** TMDB has no such record, or has deleted it. */
+export class TmdbNotFoundError extends Error {
+  constructor(path: string) {
+    super(`TMDB ${path} → 404`);
+    this.name = "TmdbNotFoundError";
+  }
+}
+
 export function tmdbToken(): string | null {
   const token = env.TMDB_READ_ACCESS_TOKEN;
   return typeof token === "string" && token.trim() !== "" ? token : null;
@@ -26,6 +34,7 @@ export async function tmdbFetch<T>(path: string, params: Record<string, string> 
     await new Promise((resolve) => setTimeout(resolve, retryDelay(response)));
     response = await fetch(url, { headers });
   }
+  if (response.status === 404) throw new TmdbNotFoundError(path);
   if (!response.ok) throw new Error(`TMDB ${path} → ${response.status}`);
   const body = await response.text();
   await cache?.put(url, cachedResponse(body)).catch(() => undefined);

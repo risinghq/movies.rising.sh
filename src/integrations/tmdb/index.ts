@@ -1,4 +1,4 @@
-export { tmdbToken } from "./client";
+export { TmdbNotFoundError, tmdbToken } from "./client";
 export {
   searchTmdb,
   fetchTmdbShowTotals,

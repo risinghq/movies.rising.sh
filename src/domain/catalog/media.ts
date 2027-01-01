@@ -254,6 +254,18 @@ export function mediaScalarsWrite(
   ];
 }
 
+// A title that TMDB deleted keeps its stored details and is asked for again only
+// after the TTL, like any other title.
+export function markDetailsGoneWrite(mediaId: string, error: string): Statement[] {
+  const now = Date.now();
+  return [
+    db
+      .update(media)
+      .set({ detailsHydratedAt: now, detailsError: error, updatedAt: now })
+      .where(eq(media.id, mediaId)),
+  ];
+}
+
 export function markDetailsFailedWrite(mediaId: string, error: string): Statement[] {
   const now = Date.now();
   return [

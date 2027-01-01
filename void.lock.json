@@ -10,6 +10,13 @@
     ],
     "workers_dev": false,
     "preview_urls": false,
+    "observability": {
+      "enabled": true,
+      "redact_query_string": true,
+      "issues": {
+        "enabled": true
+      }
+    },
     "r2_buckets": [
       {
         "binding": "STORAGE",
@@ -54,6 +61,9 @@
       "mode": "targeted",
       "region": "aws:us-east-1"
     },
+    "cache": {
+      "enabled": true
+    },
     "account_id": "87dbfa4b79d775c28dda68b15f58a0cb",
     "d1_databases": [
       {
@@ -64,9 +74,13 @@
       }
     ],
     "compatibility_date": "2026-02-24",
-    "cache": {
-      "enabled": true
+    "observability": {
+      "enabled": true,
+      "redact_query_string": true,
+      "issues": {
+        "enabled": true
+      }
     }
   },
-  "text": "{\n  \"name\": \"movies\",\n  \"routes\": [\n    {\n      \"pattern\": \"movies.rising.sh\",\n      \"custom_domain\": true\n    }\n  ],\n  \"workers_dev\": false,\n  \"preview_urls\": false,\n  \"r2_buckets\": [\n    {\n      \"binding\": \"STORAGE\",\n      \"bucket_name\": \"movies-files\"\n    }\n  ],\n  \"send_email\": [\n    {\n      \"name\": \"SEND_EMAIL\"\n    }\n  ],\n  \"placement\": {\n    \"mode\": \"targeted\",\n    \"region\": \"aws:us-east-1\"\n  },\n  \"account_id\": \"87dbfa4b79d775c28dda68b15f58a0cb\",\n  \"d1_databases\": [\n    {\n      \"binding\": \"DB\",\n      \"database_name\": \"movies-db\",\n      \"database_id\": \"421ef1fd-2272-456e-af5f-3c22cdbecfeb\",\n      \"migrations_dir\": \"./db/migrations\"\n    }\n  ],\n  \"compatibility_date\": \"2026-02-24\",\n  \"cache\": {\n    \"enabled\": true\n  }\n}\n"
+  "text": "{\n  \"name\": \"movies\",\n  \"routes\": [\n    {\n      \"pattern\": \"movies.rising.sh\",\n      \"custom_domain\": true\n    }\n  ],\n  \"workers_dev\": false,\n  \"preview_urls\": false,\n  \"r2_buckets\": [\n    {\n      \"binding\": \"STORAGE\",\n      \"bucket_name\": \"movies-files\"\n    }\n  ],\n  \"send_email\": [\n    {\n      \"name\": \"SEND_EMAIL\"\n    }\n  ],\n  \"placement\": {\n    \"mode\": \"targeted\",\n    \"region\": \"aws:us-east-1\"\n  },\n  \"cache\": {\n    \"enabled\": true\n  },\n  \"account_id\": \"87dbfa4b79d775c28dda68b15f58a0cb\",\n  \"d1_databases\": [\n    {\n      \"binding\": \"DB\",\n      \"database_name\": \"movies-db\",\n      \"database_id\": \"421ef1fd-2272-456e-af5f-3c22cdbecfeb\",\n      \"migrations_dir\": \"./db/migrations\"\n    }\n  ],\n  \"compatibility_date\": \"2026-02-24\",\n  \"observability\": {\n    \"enabled\": true,\n    \"redact_query_string\": true,\n    \"issues\": {\n      \"enabled\": true\n    }\n  }\n}\n"
 }
