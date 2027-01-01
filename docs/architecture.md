@@ -240,10 +240,11 @@ background writes are bounded by who asked for the title. `media.tier` is
   stub or promotes a tier (`loadMedia` takes `canIngest`).
 
 [`public/robots.txt`](../public/robots.txt) keeps search crawlers allowed and
-opts out of AI training: `Content-Signal: search=yes, ai-train=no`, and `GPTBot`
-is disallowed. GPTBot was about 80% of crawler requests, and Googlebot and
-Bingbot are separate user agents, so the opt-out does not touch search.
-`robots.txt` is voluntary. Add an edge block only if a crawler ignores it.
+opts out of AI training: `Content-Signal: search=yes, ai-train=no`, and the
+training crawlers that read the whole catalog are disallowed by name. Each view
+is a different page, so the edge cache cannot answer them. Googlebot and Bingbot
+are separate user agents, so the opt-out does not touch search. `robots.txt` is
+voluntary. Add an edge block only if a crawler ignores it.
 
 The admin page at `/admin` is the one place a title is indexed by hand. Every
 page under it, and `/api/admin/*`, answers 401 to a guest and 404 to a user

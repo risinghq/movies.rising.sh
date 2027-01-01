@@ -3,6 +3,8 @@ Content-Signal: search=yes, ai-train=no
 Disallow: /login
 
 User-agent: GPTBot
+User-agent: Reflectionbot
+User-agent: meta-externalagent
 Disallow: /
 
 Sitemap: https://movies.rising.sh/sitemap.xml
